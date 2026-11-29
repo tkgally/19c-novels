@@ -4,7 +4,7 @@ IA: `hermitnovel01lond` (Vol. I, 214 leaves) and `hermitnovel02lond` (Vol. II, 2
 Eligibility: checked 2026-11-29 (vetting subagent + Google Search verification): first edition London: Printed for H. Gardner, J. Walter, and G. Pearch, 1769, 2 vols., published anonymously (“By a Lady”; 1770 Dublin ed. names Miss Minifie). Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page; no post-1914 non-POD print edition (modern scholarly editions cover *Barford Abbey*, not *The Hermit*). Margaret Minifie (1734–1803) died >70 years ago.
 
 ## Status
-Stage reached: Stage 1 (scan check, Drive cache, cover) | Next step: Stage 2 (Pro drafting, 384 leaves)
+Stage reached: Stage 2 (Pro draft complete, 384/384, 0 blocks, normalized) | Next step: Stage 3 (Flash second pass, review, and blind Pro judge)
 
 ## Page map
 - **Volume I (`p0000`–`p0213`, 214 leaves, `hermitnovel01lond`)**:
@@ -29,6 +29,7 @@ Stage reached: Stage 1 (scan check, Drive cache, cover) | Next step: Stage 2 (Pr
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-11-29 | Gemini Pro (`pro`, 16 batches) | 384 (`p0007`–`p0202`, `p1007`–`p1194`) | 384/384 complete, 0 recitation blocks, 0 `〓`; `normalize.py` changed 14 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
