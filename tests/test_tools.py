@@ -372,6 +372,26 @@ class PrepAndDriveCache(unittest.TestCase):
         plain_out = f'Created folder {slug} (id: 1IZzd2wsmJwRPMe2aMuGKuCwGL9XxYO-C)'
         self.assertEqual(drive_cache._extract_id(plain_out, exclude=(slug,)), "1IZzd2wsmJwRPMe2aMuGKuCwGL9XxYO-C")
 
+    def test_italic_brackets_ignores_corr_markup(self):
+        pages = [
+            ("p0010", "[[page 10]]\n\nHe said <i>[[corr bonjour|bonjour]]</i> and <i>(aside)</i>.\n"),
+        ]
+        hits = preflight.check_italic_brackets(pages)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("(aside)", hits[0])
+
+    def test_catchwords_check_flags_repeats_and_ignores_dialogue_echo(self):
+        pages = [
+            ("p0010", "[[page 10]]\n\nShe resolved to prevent\n"),
+            ("p0011", "[[page 11]]\n\n[[cont]]prevent it, if possible. “Where is he going?”\n"),
+            ("p0012", "[[page 12]]\n\n“Going! I know not.” And their Ma-\n"),
+            ("p0013", "[[page 13]]\n\n[[cont]]Majesties arrived.\n"),
+        ]
+        hits = preflight.check_catchwords(pages)
+        self.assertEqual(len(hits), 2)
+        self.assertTrue(any("p0010→p0011" in h for h in hits))
+        self.assertTrue(any("p0012→p0013" in h for h in hits))
+
     def test_upload_creates_subfolder_when_root_id_in_source(self):
         from unittest import mock
         with tempfile.TemporaryDirectory() as tmp:

@@ -66,6 +66,7 @@ CHECKS = collections.OrderedDict([
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("lowercase-after-stop", ("observe", "a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?")),
     ("italic-brackets", ("observe", "parentheses or square brackets placed inside <i>…</i> tags: check whether the brackets themselves are roman")),
+    ("catchwords",      ("observe", "word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?")),
     ("images",          ("enforce", "image files not used by any page")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
 ])
@@ -869,8 +870,42 @@ def check_italic_brackets(pages):
     items = []
     rx = re.compile(r"<i>\s*[\(\[][^<]*?[\)\]]\s*</i>")
     for leaf, text in pages:
-        for m in rx.finditer(text):
+        cleaned = re.sub(r"\[\[corr\s+[^|\]]+\|([^\]]+)\]\]", r"\1", text)
+        cleaned = re.sub(r"\[\[supplied\s+([^\]]+)\]\]", r"\1", cleaned)
+        for m in rx.finditer(cleaned):
             items.append(f"{leaf}: {m.group(0)[:60]!r}")
+    return items[:60]
+
+
+def check_catchwords(pages):
+    """Flag trailing 1-3 words or a hyphenated prefix at the foot of a page repeated at the top of the next page (kept catchwords)."""
+    items = []
+    cl = lambda w: re.sub(r"[^a-z]", "", w.lower())
+    strip_tags = lambda s: re.sub(r"\[\[.*?\]\]|<[^>]+>", "", s).strip()
+    for (l1, t1), (l2, t2) in zip(pages, pages[1:]):
+        if len(l1) >= 2 and len(l2) >= 2 and l1[1] != l2[1]:
+            continue  # across volume boundary
+        lines1 = [ln.strip() for ln in t1.splitlines() if ln.strip() and not ln.strip().startswith("[[page")]
+        lines2 = [ln.strip() for ln in t2.splitlines() if ln.strip() and not ln.strip().startswith("[[page")]
+        if not lines1 or not lines2:
+            continue
+        if lines1[-1] == "[[blank]]" or lines2[0] == "[[blank]]":
+            continue
+        end1, beg2 = strip_tags(lines1[-1]), strip_tags(lines2[0])
+        w1, w2 = end1.split(), beg2.split()
+        if not w1 or not w2:
+            continue
+        matched = False
+        for k in (3, 2, 1):
+            if len(w1) >= k and len(w2) >= k and [cl(x) for x in w1[-k:]] == [cl(x) for x in w2[:k]] and cl(w1[-1]):
+                # ignore dialogue echoes like `"going?"` || `"Going!"`
+                if k == 1 and w1[-1].endswith(("?”", "!”", ".”")) and w2[0].startswith(("“", "‘")):
+                    break
+                items.append(f"{l1}→{l2}: …{' '.join(w1[-3:])} | {' '.join(w2[:3])}…")
+                matched = True
+                break
+        if not matched and end1.endswith("-") and len(cl(w1[-1])) >= 2 and cl(w2[0]).startswith(cl(w1[-1])):
+            items.append(f"{l1}→{l2}: …{' '.join(w1[-3:])} | {' '.join(w2[:3])}…")
     return items[:60]
 
 
@@ -990,6 +1025,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["misprints"] = check_misprints(pages)
         res["missing-stop"] = check_missing_stop(pages)
         res["italic-brackets"] = check_italic_brackets(pages)
+        res["catchwords"] = check_catchwords(pages)
         pub = os.path.join(os.path.dirname(HERE), "books")
         corpus = corpus_counts(pub)
         if os.path.normpath(os.path.dirname(bookdir)) == os.path.normpath(pub):
