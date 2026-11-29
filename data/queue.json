@@ -470,9 +470,11 @@
    "images": 332,
    "setting": "Boston, Massachusetts and the Philippines (Manila and Luzon)",
    "period": "1898–1902 (Philippine–American War)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-11-27: Qualifies under all four rules. Complete, readable 600 ppi UC Berkeley / CDL scan on IA (loyaltraitorssto00bridrich_jp2.zip, 332 images; _page_numbers.json shows continuous pages 7–309 with zero gaps and zero Delete leaves in scandata.zip), covering title page, dedication, epigraphs, Contents, and Ch. I–XXX (pp. 9–310). Original English novel published 1903 (Boston: James H. West Company; Raymond Landon Bridgman, 1848–1925). Not in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or Google quoted-phrase searches; Online Books Page lists only HathiTrust page images (1903). Open Library (OL1494084W) and web search show only the 1903 edition, NDLI’s IA mirror, and modern POD scan reprints (Creative Media Partners, Gyan/Facsimile Publisher).",
-   "started": "2026-11-28"
+   "started": "2026-11-28",
+   "version": 1,
+   "published": "2026-11-28"
   }
  ],
  "rejected": [
