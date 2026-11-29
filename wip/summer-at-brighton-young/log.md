@@ -4,7 +4,7 @@ IA: `summeratbrighton01youn` (Vol. I, 278 prepared leaves), `summeratbrighton02y
 Eligibility: re-checked 2026-11-28: qualifies under all five rules (1807 English novel by Mary Julia Young, first edition in 3 vols., published anonymously; no digital reading edition in PG, Standard Ebooks, Wikisource, Faded Page, or Celebration of Women Writers; no post-1914 non-POD print edition; complete 500 ppi UIUC scans with `_jp2.zip`).
 
 ## Status
-Stage reached: Stage 1 (scan check, Drive cache, cover crop) | Next step: Stage 2 (Pro draft)
+Stage reached: Stage 2 (Pro draft complete, 762/762, normalized) | Next step: Stage 3 (Flash second pass + blind Pro judge)
 
 ## Page map
 - **Volume I (`p0000`–`p0277`):** `p0000` cover (plain black library binding) · `p0001`–`p0006` marbled endpapers, flyleaves, IA sheet, blank · `p0007` Vol. I title page (used for `cover.jpg`) · `p0008` blank verso · `p0009`–`p0231` text pp. [1]–223 (Ch. I–XI) · `p0232`–`p0233` excluded (blurry finger-obscured duplicate camera captures of pp. 222–223; clean captures on `p0230`–`p0231`, prose continuous `p0231`→`p0234`) · `p0234`–`p0266` text pp. 224–256 (`END OF THE FIRST VOLUME.`) · `p0267`–`p0277` blank endleaves, barcode, colour cards, back cover.
@@ -20,6 +20,7 @@ Stage reached: Stage 1 (scan check, Drive cache, cover crop) | Next step: Stage 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-11-28 | Gemini Pro (`pro`) | 762 | 31 batches of 25 pp.; 0 recitation blocks; `check-draft` 762/762; normalized (`222` files changed) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
