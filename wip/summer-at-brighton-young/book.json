@@ -24,22 +24,22 @@
   "courtship",
   "fashionable life"
  ],
- "summary": "Draft summary — to be completed after transcription.",
+ "summary": "Published anonymously in three volumes in 1807 by Mary Julia Young, an English novelist and poet active around 1775–1810, A Summer at Brighton opens during a storm at Beacon Priory on the Sussex coast near Brighton, where sisters Sybella and Amelia Woodland and their married sister Mrs. Howard shelter a traveller named Selby. Soon afterward, their brother, Lord Orient, arrives with his fashionable London wife, Orinda, and a circle of aristocratic guests, drawing the household into Brighton’s summer season of assemblies, concerts, theatre outings, a masquerade, and rival courtships. Meanwhile, an abandoned infant left in a wicker basket at the Priory gate sets in motion a subplot linking Lord Orient’s past to a local village family. This digital edition combines the three volumes of the 1807 first edition into a single volume.",
  "source": {
   "ia_identifier": "summeratbrighton01youn",
   "contributor": "University of Illinois Urbana-Champaign",
-  "hidden_leaves": [0],
+  "hidden_leaves": [0, 232, 233],
   "items": [
    {
     "ia_identifier": "summeratbrighton01youn",
     "first_leaf": "p0000",
-    "hidden_leaves": [0],
+    "hidden_leaves": [0, 232, 233],
     "label": "Volume I"
    },
    {
     "ia_identifier": "summeratbrighton02youn",
     "first_leaf": "p1000",
-    "hidden_leaves": [0],
+    "hidden_leaves": [0, 50, 51],
     "label": "Volume II"
    },
    {
@@ -51,7 +51,15 @@
   ]
  },
  "omitted_from_reading": "The title pages of Volumes II and III are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The three volumes of the 1807 first edition (printed by D. N. Shury for J. F. Hughes) are combined into one digital volume, with each volume presented as a Part retaining its own chapter numbering.",
+  "Four blurry, finger-obscured duplicate camera captures in the Internet Archive scans (Volume I pp. 222–223 on leaves p0232–p0233 and Volume II pp. 42–43 on leaves p1050–p1051) are excluded; the corresponding clean captures are present on adjacent leaves with continuous text.",
+  "Unmistakable printer’s errors (such as Volume II’s Chapter IV misprinted as “Chap. III.”, dropped or transposed letters, duplicated “the the”, and stray or missing quotation marks) are corrected and recorded in the JSON with their original readings. Running left-margin quotation marks in the inset verse on Volume III p. 130 are omitted in accordance with project convention."
+ ],
+ "keep_hyphens": [
+  "p1200",
+  "p2154"
+ ],
  "history": [
   {
    "version": 1,
