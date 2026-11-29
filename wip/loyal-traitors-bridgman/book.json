@@ -1,0 +1,28 @@
+{
+ "id": "loyal-traitors-bridgman",
+ "version": 1,
+ "date": "2026-11-28",
+ "title": "Loyal Traitors",
+ "subtitle": "A Story of Friendship for the Filipinos",
+ "short_title": "Loyal Traitors",
+ "authors": [{"name": "Raymond L. Bridgman", "sort": "Bridgman, Raymond L.", "born": 1848, "died": 1925}],
+ "place": "Boston",
+ "publisher": "James H. West Company",
+ "year": 1903,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Boston, Massachusetts, and the Philippines (Manila and Luzon)",
+ "period": "1898–1902 (Philippine–American War)",
+ "subjects": [],
+ "summary": "",
+ "source": {
+  "ia_identifier": "loyaltraitorssto00bridrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "history": [{"version": 1, "date": "2026-11-28", "note": "First publication."}],
+ "audit": {},
+ "divisions": []
+}
