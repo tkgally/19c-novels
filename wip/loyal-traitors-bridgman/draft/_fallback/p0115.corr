@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nPOV “OR ALORS 105\n\nconquest has", "replace": "[[page 105]]\n\n[[cont]]conquest has"}
+{"find": "«But the beggar", "replace": "“But the beggar"}
+{"find": "‘«‘The Administration does not", "replace": "“The Administration does not"}
