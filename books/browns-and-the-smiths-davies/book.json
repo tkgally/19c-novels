@@ -1,7 +1,7 @@
 {
  "id": "browns-and-the-smiths-davies",
- "version": 2,
- "date": "2026-11-26",
+ "version": 3,
+ "date": "2026-11-29",
  "title": "The Browns and the Smiths",
  "subtitle": "",
  "short_title": "The Browns and the Smiths",
@@ -80,10 +80,15 @@
    "version": 2,
    "date": "2026-11-26",
    "note": "Rebuilt with fixed page-break hyphen joining inside italic tags (p0009–p0010, “ad nauseam”; GitHub #2)."
+  },
+  {
+   "version": 3,
+   "date": "2026-11-29",
+   "note": "Removed spurious section break on p0298 (Vol. I p. 290) that came from a bottom-of-page printer’s asterisk (GitHub #3)."
   }
  ],
  "audit": {
-  "version": 2,
+  "version": 3,
   "date": "2026-11-26",
   "pages": 6,
   "recall": "28/30",

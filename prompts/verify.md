@@ -8,7 +8,7 @@ You are transcribing one scanned page of a novel printed in English before 1914,
 - Typographic characters as printed: curly quotes “ ” ‘ ’, em dash —, accented letters, £, ½, °. Ligatures as plain letters (fi, fl, æ and œ stay as æ, œ). Long s (ſ) is written s.
 - Italics: mark every italic run with `<i>…</i>` (foreign words, titles, emphasis, stage directions), with punctuation, parentheses, or brackets inside the tag ONLY if those marks themselves are printed in italic (`(<i>aside</i>)`, NOT `<i>(aside)</i>`).
 - Small capitals: wrap in `<sc>…</sc>` and type them in lower case, with a capital only where the print has a visibly taller full capital (`<sc>London</sc>`, a chapter's opening words `T<sc>he</sc>`). Text in full-size capitals stays as plain capitals, without the tag.
-- OMIT: running heads and feet, the page number, printers' signature marks at the foot of the page (`B 2`, `VOL. I. C`), catchwords, the “To face p. N” line printed under a plate, library stamps, and pencil marks.
+- OMIT: running heads and feet, the page number, printers' signature marks and press figures at the foot of the page (`B 2`, `VOL. I. C`, or a single centered `*` at the foot of a page — not a `[[break]]`), catchwords, the “To face p. N” line printed under a plate, library stamps, and pencil marks.
 - Quotation marks repeated at the start of each printed line of a quotation (common in 18th-century printing): type only the quotation's own opening mark and its closing mark, not the repeats.
 
 ## Output format ("page markup")
