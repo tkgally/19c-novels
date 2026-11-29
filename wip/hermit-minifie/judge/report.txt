@@ -1,6 +1,0 @@
-judge gemini-pro: 19 spots on 19 pages: {'verified': 15, 'draft': 4}
-p0012 #1 [verified, sure: medium] draft 'though <i>Phæbus</i>, in' | verified 'though <i>Phœbus</i>, in' | judge reads 'though <i>Phœbus</i>, in'
-p0169 #1 [draft, sure: high] draft '“Kill,” or be killed,” ' | verified '“Kill,” or “be killed,” ' | judge reads '“Kill,” or be killed,” '
-p1034 #1 [draft, sure: high] draft '“E<sc>dward</sc>, on' | verified '“EDWARD, on' | judge reads '“E<sc>dward</sc>, on'
-p1083 #1 [draft, sure: high] draft '[[cont]]and Sir' | verified '[[cont]]<i>ford</i> and Sir' | judge reads '[[cont]]and Sir'
-p1103 #1 [draft, sure: high] draft '[[cont]]ways (returned M' | verified '“I <sc>always</sc> (returned M' | judge reads '[[cont]]ways (returned M'
