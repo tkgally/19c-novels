@@ -1,7 +1,0 @@
-judge gemini-pro: 14 spots on 13 pages: {'neither': 2, 'verified': 10, 'draft': 2}
-p0010 #1 [neither, sure: high] draft 'PRINTED BY SCHULZE AND CO., 13, POLAND STREET.' | verified '<sc>Printed by Schulze and Co., 13, Poland Street.</sc>' | judge reads '<sc>Printed by Schulze and Co.</sc>, 13, <sc>Poland Street.</sc>'
-p0293 #1 [verified, sure: medium] draft 'ia’s brother.' | verified 'ia’s brother' | judge reads 'ia’s brother'
-p1218 #1 [draft, sure: high] draft 'them off tiil the last.' | verified 'them off till the last.' | judge reads 'them off tiil the last.'
-p2010 #1 [draft, sure: high] draft '<sc>Printed by Schulze and Co.,</sc> 13, <sc>Poland Street.</sc>' | verified '<sc>printed by schulze and co.,</sc> 13, <sc>poland street.</sc>' | judge reads '<sc>Printed by Schulze and Co.,</sc> 13, <sc>Poland Street.</sc>'
-p2331 #1 [verified, sure: medium] draft '<sc>london</sc>:' | verified '<sc>London</sc>:' | judge reads '<sc>London</sc>:'
-p2331 #2 [neither, sure: high] draft '<sc>printed by schulze and co., 13, poland street.</sc>' | verified '<sc>Printed by Schulze and Co.</sc>, 13, <sc>Poland Street</sc>.' | judge reads '<sc>Printed by Schulze and Co.,</sc> 13, <sc>Poland Street.</sc>'
