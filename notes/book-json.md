@@ -55,6 +55,7 @@ Key notes:
 
 Written and updated by `tools/drive_cache.py`:
 `{"ia_identifier": "…", "drive_folder_id": "…", "parts": [{"name", "sha256", "bytes", "files", "drive_id"}]}`.
+Leave `drive_folder_id` unset when initializing `source.json` — `drive_cache.py upload --slug <slug>` creates or reuses the novel’s own `<slug>` subfolder inside “19C Novels” (`1ecaIjeQldRJ8cfAD1-mGtNbofezQLbcy`) and records that subfolder’s ID. Never set `drive_folder_id` to the root folder ID.
 
 ## log.md template
 

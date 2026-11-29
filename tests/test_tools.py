@@ -372,6 +372,41 @@ class PrepAndDriveCache(unittest.TestCase):
         plain_out = f'Created folder {slug} (id: 1IZzd2wsmJwRPMe2aMuGKuCwGL9XxYO-C)'
         self.assertEqual(drive_cache._extract_id(plain_out, exclude=(slug,)), "1IZzd2wsmJwRPMe2aMuGKuCwGL9XxYO-C")
 
+    def test_upload_creates_subfolder_when_root_id_in_source(self):
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as tmp:
+            slug = "sample-novel-author"
+            bdir = os.path.join(tmp, slug)
+            parts = os.path.join(tmp, "parts")
+            os.makedirs(bdir); os.makedirs(parts)
+            zpath = os.path.join(parts, "pages-001.zip")
+            open(zpath, "wb").write(b"PK\x05\x06" + b"\x00" * 18)
+            src_path = os.path.join(bdir, "source.json")
+            json.dump({
+                "ia_identifier": "sample01",
+                "drive_folder_id": drive_cache.ROOT_FOLDER_ID,
+                "parts": [{"name": "pages-001.zip", "sha256": "abc", "bytes": 22, "files": ["p0001.jpg"]}],
+            }, open(src_path, "w", encoding="utf-8"))
+            calls = []
+            def fake_run(cmd, **kw):
+                calls.append(cmd)
+                r = mock.Mock(returncode=0)
+                if cmd[:3] == ["gdrive", "readonly", "ls"]:
+                    r.stdout = "[]"
+                elif cmd[:3] == ["gdrive", "mutate", "mkdir"]:
+                    r.stdout = '{"id": "1SubFolderId123456789012345"}'
+                elif cmd[:3] == ["gdrive", "mutate", "upload"]:
+                    r.stdout = '{"id": "1UploadedFileId123456789012"}'
+                return r
+            with mock.patch("shutil.which", return_value="/opt/antigravity/bin/gdrive"), \
+                 mock.patch("subprocess.run", side_effect=fake_run):
+                drive_cache.upload(src_path, parts, slug=slug)
+            updated = json.load(open(src_path, encoding="utf-8"))
+            self.assertEqual(updated["drive_folder_id"], "1SubFolderId123456789012345")
+            self.assertEqual(updated["parts"][0]["drive_id"], "1UploadedFileId123456789012")
+            upload_call = next(c for c in calls if c[:3] == ["gdrive", "mutate", "upload"])
+            self.assertIn("1SubFolderId123456789012345", upload_call)
+
 
 class RepoLedgerAndPublishedBooks(unittest.TestCase):
     def test_ledger_consistency(self):
@@ -387,6 +422,13 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
             full = os.path.join(bdir, slug)
             if not os.path.exists(os.path.join(full, "book.json")):
                 continue
+            src_path = os.path.join(full, "source.json")
+            if os.path.exists(src_path):
+                src = json.load(open(src_path, encoding="utf-8"))
+                self.assertNotEqual(
+                    src.get("drive_folder_id"), drive_cache.ROOT_FOLDER_ID,
+                    f"{slug}/source.json points to root Drive folder instead of per-book subfolder",
+                )
             _, warnings = compile_book.compile_book(full)
             blockers = [w for w in warnings if not w.startswith("hyphen join")]
             self.assertEqual(blockers, [], f"{slug} has compile warnings: {blockers}")

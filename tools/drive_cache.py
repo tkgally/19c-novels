@@ -136,7 +136,7 @@ def upload(source, out_dir, slug=None, parent=ROOT_FOLDER_ID):
     src = load(source)
     slug = slug or os.path.basename(os.path.dirname(os.path.abspath(source)))
     folder_id = src.get("drive_folder_id")
-    if not folder_id or folder_id == slug:
+    if not folder_id or folder_id in (slug, parent, ROOT_FOLDER_ID):
         ls = subprocess.run(["gdrive", "readonly", "ls", parent, "--json"], capture_output=True, text=True, check=True)
         items = json.loads(ls.stdout)
         rows = items if isinstance(items, list) else items.get("files", items.get("items", []))

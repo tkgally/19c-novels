@@ -37,6 +37,7 @@ $R/tools/run_tests.sh        # must say OK
    ```
 4. **Completeness and quality check — before spending subagent runs.** Inspect ALL contact sheets (`$B/sheets/sheet-*.jpg`) and at least a dozen full-size leaves across the novel. Verify printed page numbers run continuously with no missing, duplicated, clipped, or obscured leaves. Write the complete leaf/page map in `$W/log.md`.
 5. **Cache in Google Drive (“19C Novels”, `1ecaIjeQldRJ8cfAD1-mGtNbofezQLbcy`):**
+   Keep each novel’s zip parts in its own `<slug>` subfolder inside “19C Novels” — **never** pre-fill `drive_folder_id` in `source.json` with the root folder ID (`1ecaIjeQldRJ8cfAD1-mGtNbofezQLbcy`) or upload loose files to the root folder. Omit `drive_folder_id` when initializing `source.json`; `drive_cache.py upload --slug <slug>` creates (or reuses) the per-book subfolder automatically and writes its ID into `source.json`:
    ```bash
    python3 $R/tools/drive_cache.py pack $B/pages $B/parts --source $W/source.json
    python3 $R/tools/drive_cache.py upload $W/source.json $B/parts --slug <slug>
