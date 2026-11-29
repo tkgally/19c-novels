@@ -1,0 +1,25 @@
+{"page": "p0013", "n": 1, "who": "draft", "draft": "[[page ?]]", "verified": "[[page 3]]", "judge": {"n": 1, "is": "A", "print": "[[page ?]]", "sure": "high"}}
+{"page": "p0014", "n": 1, "who": "draft", "draft": "[[page ?]]", "verified": "[[page 4]]", "judge": {"n": 1, "is": "B", "print": "[[page ?]]", "sure": "high"}}
+{"page": "p0018", "n": 1, "who": "verified", "draft": "[[page 8]]", "verified": "[[page ?]]", "judge": {"n": 1, "is": "B", "print": "[[page ?]]", "sure": "high"}}
+{"page": "p0019", "n": 1, "who": "verified", "draft": "O<sc>ne</sc> of the", "verified": "ONE of the", "judge": {"n": 1, "is": "B", "print": "ONE of the", "sure": "high"}}
+{"page": "p0036", "n": 1, "who": "verified", "draft": "[[cont]]to the memor", "verified": "[[cont]]‘to the memor", "judge": {"n": 1, "is": "A", "print": "[[cont]]‘to the memor", "sure": "high"}}
+{"page": "p0067", "n": 1, "who": "verified", "draft": "<sc>To the Clerk", "verified": "<sc>To The Clerk", "judge": {"n": 1, "is": "B", "print": "<sc>To The Clerk", "sure": "high"}}
+{"page": "p0079", "n": 1, "who": "draft", "draft": "ALFRED WHEELWRIGHT’S", "verified": "A<sc>lfred</sc> W<sc>heelwright’s</sc>", "judge": {"n": 1, "is": "A", "print": "ALFRED WHEELWRIGHT’S", "sure": "high"}}
+{"page": "p0097", "n": 1, "who": "verified", "draft": "m up to the the same plane", "verified": "m up to the [[corr the |]]same plane", "judge": {"n": 1, "is": "B", "print": "m up to the [[corr the |]]same plane", "sure": "high"}}
+{"page": "p0127", "n": 1, "who": "verified", "draft": "I<sc>t</sc> was about N", "verified": "IT was about N", "judge": {"n": 1, "is": "A", "print": "IT was about N", "sure": "high"}}
+{"page": "p0136", "n": 1, "who": "verified", "draft": "I<sc>t</sc> was not onl", "verified": "IT was not onl", "judge": {"n": 1, "is": "B", "print": "IT was not onl", "sure": "high"}}
+{"page": "p0142", "n": 1, "who": "verified", "draft": "I<sc>t</sc> was near", "verified": "IT was near", "judge": {"n": 1, "is": "A", "print": "IT was near", "sure": "high"}}
+{"page": "p0155", "n": 1, "who": "neither", "draft": "F<sc>aith Fessenden’s</", "verified": "F<sc>aith fessenden’s</", "judge": {"n": 1, "is": "neither", "print": "FAITH FESSENDEN’S", "sure": "high"}}
+{"page": "p0164", "n": 1, "who": "draft", "draft": "ing the darkness of night", "verified": "ing the darkess of night", "judge": {"n": 1, "is": "B", "print": "ing the darkness of night", "sure": "high"}}
+{"page": "p0177", "n": 1, "who": "neither", "draft": "c>aith</sc> F<sc>essenden</sc", "verified": "c>aith</sc> <sc>fessenden</sc", "judge": {"n": 1, "is": "neither", "print": "c>AITH FESSENDEN", "sure": "high"}}
+{"page": "p0186", "n": 1, "who": "draft", "draft": " the forest, a little di", "verified": " the forest, at a little di", "judge": {"n": 1, "is": "A", "print": " the forest, a little di", "sure": "high"}}
+{"page": "p0189", "n": 1, "who": "verified", "draft": "ortification, Wheelwright", "verified": "ortification. Wheelwright", "judge": {"n": 1, "is": "A", "print": "ortification. Wheelwright", "sure": "high"}}
+{"page": "p0205", "n": 1, "who": "verified", "draft": "after that was merely", "verified": "after that, was merely", "judge": {"n": 1, "is": "A", "print": "after that, was merely", "sure": "high"}}
+{"page": "p0234", "n": 1, "who": "neither", "draft": "G<sc>eorge Brown</sc>", "verified": "G<sc>eorge brown</sc>", "judge": {"n": 1, "is": "neither", "print": "GEORGE BROWN", "sure": "high"}}
+{"page": "p0245", "n": 1, "who": "draft", "draft": "ns of earth.’”", "verified": "ns of earth.”", "judge": {"n": 1, "is": "B", "print": "ns of earth.’”", "sure": "high"}}
+{"page": "p0257", "n": 1, "who": "verified", "draft": "erce demand.", "verified": "erce demand.”", "judge": {"n": 1, "is": "A", "print": "erce demand.”", "sure": "high"}}
+{"page": "p0274", "n": 1, "who": "draft", "draft": "ited States of America</s", "verified": "ited States Of America</s", "judge": {"n": 1, "is": "A", "print": "ited States of America</s", "sure": "high"}}
+{"page": "p0302", "n": 1, "who": "neither", "draft": "C<sc>aptain</sc> D<sc>exter</sc>", "verified": "C<sc>aptain dexter</sc>", "judge": {"n": 1, "is": "neither", "print": "CAPTAIN DEXTER", "sure": "high"}}
+{"page": "p0308", "n": 1, "who": "verified", "draft": "“As a result", "verified": "[[fn cont]] “As a result", "judge": {"n": 1, "is": "B", "print": "[[fn cont]] “As a result", "sure": "high"}}
+{"page": "p0308", "n": 2, "who": "verified", "draft": "“In order th", "verified": "[[fn cont]] “In order th", "judge": {"n": 2, "is": "B", "print": "[[fn cont]] “In order th", "sure": "high"}}
+{"page": "p0308", "n": 3, "who": "verified", "draft": "“We people o", "verified": "[[fn cont]] “We people o", "judge": {"n": 3, "is": "B", "print": "[[fn cont]] “We people o", "sure": "high"}}

@@ -1,0 +1,3 @@
+{"find": "[[cont]]disposed of,", "replace": "<blockquote>\n[[cont]]disposed of,"}
+{"find": "[[center]] “With all due respect,", "replace": "[[right]] “With all due respect,"}
+{"find": "[[right]] “<sc>George Brown</sc>.”", "replace": "[[right]] “G<sc>eorge</sc> B<sc>rown</sc>.”\n</blockquote>"}

@@ -1,0 +1,2 @@
+{"find": "“<sc>Colonel Philip Hotspur</sc>:", "replace": "<blockquote>\n“C<sc>olonel</sc> P<sc>hilip</sc> H<sc>otspur</sc>:"}
+{"find": "has been\n", "replace": "has been\n</blockquote>\n"}

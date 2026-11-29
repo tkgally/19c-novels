@@ -1,0 +1,4 @@
+{"find": "[[page 8]]", "replace": "[[page ?]]"}
+{"find": "The safety of", "replace": "The <i>safety</i> of"}
+{"find": "[[right]] —W. E. H. L<sc>ecky</sc>.", "replace": "[[right]] — W. E. H. L<sc>ecky</sc>."}
+{"find": "</verse>\n[[right]] —J<sc>ohn</sc> G. W<sc>hittier</sc>.", "replace": "</verse>\n\n[[right]] — J<sc>ohn</sc> G. W<sc>hittier</sc>."}
