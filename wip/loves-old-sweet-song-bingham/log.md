@@ -4,7 +4,7 @@ IA: `lovesoldsweetson00bing` (University of Toronto, 300 ppi; 312 leaves).
 Eligibility: re-checked 2026-11-28 via web search: only the 1912 editions (Toronto: Copp, Clark; London: Stanley Paul) and modern POD scan reprints (Forgotten Books, leather-bound facsimile); no free digital reading edition elsewhere; no post-1914 trade or scholarly print edition; published before 1914 (Rule 5 met; Graham Clifton Bingham, 1859–1913). Queue-row checks of 2026-11-27 (PG, Standard Ebooks, Wikisource, Faded Page, Online Books Page, Open Library) stand.
 
 ## Status
-Stage reached: 1 done (scan inspected, Drive cached, cover cropped); Stage 2 Pro draft running (13 batches, `p0005`–`p0306`). | Next step: check-draft, fallback if needed, normalize, commit; then Flash verify.
+Stage reached: 4 (pages/ built from judge; divisions set; preflight clean apart from summary and audit). | Next step: summary, blind audit (running), preflight PASS, publish.
 
 ## Page map
 `p0000` colour card · `p0001` front cover (title readable; used for `images/cover.jpg`) · `p0002` front pastedown with Murray-Kay’s Booklovers Library label · `p0003` free endpaper · `p0004` IA notice · `p0005` half-title [p. 1] · `p0006` blank [2] · `p0007` title page [3] · `p0008` blank [4] · `p0009` dedication `TO JOAN` [5] · `p0010` song lyric “Love’s Old Sweet Song.” signed Clifton Bingham [6] · `p0011`–`p0306` body pp. [7]–302 (Chapters I–XLIV and Epilogue; each opens with a verse epigraph; printer’s imprint at foot of p. 302) · `p0307`–`p0309` rear endpapers/pastedown · `p0310` back cover · `p0311` colour card.
@@ -13,13 +13,20 @@ Scan check: all 8 contact sheets and 12+ full-size leaves checked 2026-11-28 (Pr
 
 ## Decisions
 - Front cover (`p0001`) has a clearly readable gilt title and is used as `images/cover.jpg` (colour, cropped just inside the board edges).
+- Drop-title `“LOVE’S OLD SWEET SONG”` above `Chapter I` on `p0011` omitted so the title page opens cleanly; stanza breaks added before each refrain of the song on `p0010` as spaced on the scan.
+- Song lyric page (`p0010`) is a reading `front` division titled “Love’s Old Sweet Song”; half-title `p0005` is JSON only.
 - Leaves outside `p0005`–`p0306` (cards, boards, endpapers, library label, IA notice) are not transcribed.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Scan inspection | 2026-11-28 | Gemini Pro subagent | 312 leaves | no problems |
-| Draft | 2026-11-28 | Gemini Pro (13 subagents) | `p0005`–`p0306` (302) | running |
+| Draft | 2026-11-28 | Gemini Pro (13 subagents) | `p0005`–`p0306` (302) | 302/302, 0 recitation blocks |
+| Word-stream check | 2026-11-28 | script vs IA `_djvu.txt` | all | 0 dropped lines (only the library label on `p0002`, not transcribed) |
+| Second pass | 2026-11-28 | Gemini Flash (13 subagents) | 302 | 3 corrections (2 markup, 1 punctuation), 0 skipped |
+| Word-level check | 2026-11-28 | script vs IA `_djvu.txt` | all | 354 small disagreements, 96 after removing OCR word splits; all IA OCR misreads on inspection (scan crop checked `p0043` `flick’ring`) |
+| Judge | 2026-11-28 | Gemini Pro (blind A/B) | 1 spot | `p0279` `arms;` (Flash), confirmed on crop |
+| Scan checks | 2026-11-28 | main session | — | `p0071` `[[cont]]` (flush-left, kept); `p0279`; `p0291` `là là` (genuine, vs `la, la` elsewhere); `p0010` full lyric checked line by line |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
