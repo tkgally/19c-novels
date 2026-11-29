@@ -1,0 +1,80 @@
+{
+ "id": "loves-old-sweet-song-bingham",
+ "version": 1,
+ "date": "2026-11-28",
+ "title": "“Love’s Old Sweet Song”",
+ "subtitle": "A Novel",
+ "short_title": "Love’s Old Sweet Song",
+ "authors": [
+  {
+   "name": "Clifton Bingham",
+   "sort": "Bingham, Clifton",
+   "born": 1859,
+   "died": 1913
+  }
+ ],
+ "place": "Toronto",
+ "publisher": "The Copp, Clark Co., Limited",
+ "year": 1912,
+ "volumes": 1,
+ "edition_statement": "Canadian edition (also published in London by Stanley Paul & Co.)",
+ "setting": "London (Gray’s Inn, Kilburn, and Hampstead Heath) and Surrey (Redhill Common)",
+ "period": "Early twentieth century",
+ "subjects": [
+  "London life",
+  "concert singing",
+  "courtship",
+  "fathers and sons",
+  "estranged marriage"
+ ],
+ "summary": "Clifton Bingham (1859–1913), an English lyricist best known for the words of the 1884 song “Love’s Old Sweet Song,” also wrote verses for children’s books. In this 1912 novel, told in the first person and set in London and Surrey in the early twentieth century, Francis Secretan lives in Gray’s Inn with his dog Pat, apart from his wife. After a taxi carrying him kills an elderly woman, he takes responsibility for her destitute daughter, Irene Forrester, places her with his old French nurse, Madame Julie Brema, and helps her toward a career as a concert singer. Their growing attachment is complicated by his marriage and by his son Christopher, who courts Daisy Westerham, a waitress in Kilburn. The song’s lyric is printed at the front, and each chapter opens with a verse epigraph.",
+ "source": {
+  "ia_identifier": "lovesoldsweetson00bing",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0
+  ]
+ },
+ "omitted_from_reading": "The half-title is in the JSON only.",
+ "notes_on_text": [
+  "The author’s spellings, French phrases, and colloquial speech are kept as printed, including forms such as “headdest” and “it’s sake.”",
+  "The running title printed above Chapter I is omitted so that the edition opens with the title page."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-28",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-28",
+  "pages": 6,
+  "recall": "29/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": true,
+   "title": "Love’s Old Sweet Song"
+  }
+ ]
+}

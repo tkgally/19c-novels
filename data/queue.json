@@ -454,9 +454,11 @@
    "images": 312,
    "setting": "London (Hampstead Heath) and Surrey (Redhill Common)",
    "period": "Early 20th century (c. 1910s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-11-27: Qualifies under all four rules. Complete, readable 300 ppi University of Toronto scan on IA (lovesoldsweetson00bing_jp2.zip, 312 images; _scandata.xml shows zero gaps and zero internal Delete leaves), comprising front matter, song lyrics, Ch. I–XLIV, and Epilogue (pp. [7]–302 plus end ads). Original English novel published 1912 (Toronto: Copp, Clark Co. / London: Stanley Paul & Co.; Graham Clifton Bingham, 1859–1913). Not in PG pg_catalog.csv (PG #54148 is an unrelated anthology with the same title), Standard Ebooks, Wikisource (only the 1884 song lyric is on Wikisource), Faded Page, Online Books Page, or Google quoted-phrase searches. Open Library (OL10491223W) and web search show only 1912 editions and modern POD scan reprints (Forgotten Books, LeatherBound).",
-   "started": "2026-11-28"
+   "started": "2026-11-28",
+   "version": 1,
+   "published": "2026-11-28"
   },
   {
    "slug": "loyal-traitors-bridgman",
