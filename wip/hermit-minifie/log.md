@@ -1,0 +1,35 @@
+# The Hermit: A Novel — Margaret Minifie (1769)
+
+IA: `hermitnovel01lond` (Vol. I, 214 leaves) and `hermitnovel02lond` (Vol. II, 206 leaves) — University of Illinois Urbana-Champaign, 500 ppi, 420 leaves total.
+Eligibility: checked 2026-11-29 (vetting subagent + Google Search verification): first edition London: Printed for H. Gardner, J. Walter, and G. Pearch, 1769, 2 vols., published anonymously (“By a Lady”; 1770 Dublin ed. names Miss Minifie). Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page; no post-1914 non-POD print edition (modern scholarly editions cover *Barford Abbey*, not *The Hermit*). Margaret Minifie (1734–1803) died >70 years ago.
+
+## Status
+Stage reached: Stage 1 (scan check, Drive cache, cover) | Next step: Stage 2 (Pro drafting, 384 leaves)
+
+## Page map
+- **Volume I (`p0000`–`p0213`, 214 leaves, `hermitnovel01lond`)**:
+  - `p0000` black backdrop (`Delete`/hidden) · `p0001` marbled front cover · `p0002` inside front cover + UIUC bookplate · `p0003`–`p0006` blank front flyleaves (`p0003` manuscript pencil note, `p0004` IA digitization overlay)
+  - `p0007` half-title (`THE / HERMIT. / VOL. I.`) · `p0008` blank verso
+  - `p0009` title page (`MDCCLXIX.`, manuscript ink `ATKINS` in margin omitted) · `p0010` blank verso
+  - `p0011`–`p0202` body text, printed pp. `[1]`–`192` (`scan - 10 = printed_page`; `CHAP. I.`–`CHAP. XIV.`, with `CHAP. VII.` skipped in the 1769 printing between `p0048` `CHAP. VI.` and `p0078` `CHAP. VIII.`; `p0202` ends `END of the FIRST VOLUME.`)
+  - `p0203`–`p0207` blank endpapers/pastedown · `p0208` marbled back cover · `p0209`–`p0213` black backdrop, ColorChecker targets, white cards (hidden)
+- **Volume II (`p1000`–`p1205`, 206 leaves, `hermitnovel02lond`)**:
+  - `p1000` black backdrop (`Delete`/hidden) · `p1001` marbled front cover · `p1002` inside front cover + UIUC bookplate · `p1003`–`p1006` blank front flyleaves
+  - `p1007` half-title (`THE / HERMIT. / VOL. II.`) · `p1008` blank verso
+  - `p1009` title page (`MDCCLXIX.`, manuscript ink `Miss` / `ATKINS.` crossing out `A LADY.` omitted) · `p1010` blank verso
+  - `p1011`–`p1194` body text, printed pp. `[1]`–`184` (`scan - 1010 = printed_page`; `CHAP. XV.`–`CHAP. XIX.`; `p1194` ends `F I N I S.`)
+  - `p1195`–`p1199` blank endpapers/pastedown · `p1200` marbled back cover · `p1201`–`p1205` black backdrop, ColorChecker targets, white cards (hidden)
+- **Scan check**: All 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`) and >150 full-size leaves inspected 2026-11-29; zero missing, duplicated, clipped, blurry, or hand-in-frame leaves; continuous pagination across both volumes. Minor printer quirks noted: `CHAP. VII.` skipped in numbering; `p1083` prints `VOL. I.` on directional line; `p0097` repeats signature `E 3`; `p0013` top-right `3` heavily inked.
+
+## Decisions
+- Transcribe `p0007`–`p0202` (Vol. I, 196 leaves) and `p1007`–`p1194` (Vol. II, 188 leaves) = 384 leaves total (including 4 blank versos `p0008`, `p0010`, `p1008`, `p1010`).
+- Cover image: full-colour Volume I title page (`p0009`).
+- 18th-century typography: long `ſ` → `s`; omit bottom-right catchwords and printer’s signatures (`VOL. I. B`, etc.); strip running left-margin `“` marks via `tools/running_quotes.py` while keeping modern multi-paragraph quotation marks; preserve small-caps paragraph openings (`T<sc>he</sc>`, etc.) and authentic 1769 spellings (`sympathetick`, `cambrick`, `shewn`, etc.) and italic proper names.
+
+## Runs
+| Stage | Date | Model | Pages | Notes |
+|---|---|---|---|---|
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
