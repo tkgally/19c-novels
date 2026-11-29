@@ -4,7 +4,7 @@ IA: `hermitnovel01lond` (Vol. I, 214 leaves) and `hermitnovel02lond` (Vol. II, 2
 Eligibility: checked 2026-11-29 (vetting subagent + Google Search verification): first edition London: Printed for H. Gardner, J. Walter, and G. Pearch, 1769, 2 vols., published anonymously (“By a Lady”; 1770 Dublin ed. names Miss Minifie). Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page; no post-1914 non-POD print edition (modern scholarly editions cover *Barford Abbey*, not *The Hermit*). Margaret Minifie (1734–1803) died >70 years ago.
 
 ## Status
-Stage reached: Stage 2 (Pro draft complete, 384/384, 0 blocks, normalized) | Next step: Stage 3 (Flash second pass, review, and blind Pro judge)
+Stage reached: Stage 3–4 complete (Flash verify, blind Pro judge, scan crops, ornaments, full `_djvu.txt` diff, preflight 0 text fails) | Next step: Stage 5 (blind Pro audit & publish)
 
 ## Page map
 - **Volume I (`p0000`–`p0213`, 214 leaves, `hermitnovel01lond`)**:
@@ -23,13 +23,16 @@ Stage reached: Stage 2 (Pro draft complete, 384/384, 0 blocks, normalized) | Nex
 
 ## Decisions
 - Transcribe `p0007`–`p0202` (Vol. I, 196 leaves) and `p1007`–`p1194` (Vol. II, 188 leaves) = 384 leaves total (including 4 blank versos `p0008`, `p0010`, `p1008`, `p1010`).
-- Cover image: full-colour Volume I title page (`p0009`).
-- 18th-century typography: long `ſ` → `s`; omit bottom-right catchwords and printer’s signatures (`VOL. I. B`, etc.); strip running left-margin `“` marks via `tools/running_quotes.py` while keeping modern multi-paragraph quotation marks; preserve small-caps paragraph openings (`T<sc>he</sc>`, etc.) and authentic 1769 spellings (`sympathetick`, `cambrick`, `shewn`, etc.) and italic proper names.
+- Cover image: full-colour Volume I title page (`p0009`). Ornaments cropped (`--gray --max 600`) and listed in `book.json` `ornaments`: `p0009-1` (Vol. I title fleuron), `p0011-1` (Vol. I headpiece), `p1011-1` (Vol. II headpiece); single-line typographic rules above Chapters II–XIV and XVI–XIX omitted as decorative chapter rules.
+- 18th-century typography: long `ſ` → `s`; omit bottom-right catchwords and printer’s signatures (`VOL. I. B`, etc.); strip repeated left-margin `“` marks on continuation lines while keeping modern multi-paragraph quotation marks; preserve small-caps paragraph openings (`T<sc>he</sc>`, etc.), full-cap drop-initial chapter openings (verified on all 18 chapter scans), authentic 1769 spellings (`sympathetick`, `cambrick`, `shewn`, dialect `<i>keey</i>`, Scipio’s `fater`/`moter`), and italic proper names.
+- Marked 9 scan-verified compositor errors with `[[corr]]`: `p0092` (`reservé`→`reserve`), `p0098` (`parties.`→`partner.`), `p0123` (`bear dwhich`→`beard which`), `p0129` (`misfortnnes`→`misfortunes`), `p0131` (`relianee`→`reliance`), `p0139` (`enaged`→`engaged`), `p0169` (`be`→`“be`), `p1038` (`interupt`→`interrupt`), `p1144` (`thy`→`they`).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft | 2026-11-29 | Gemini Pro (`pro`, 16 batches) | 384 (`p0007`–`p0202`, `p1007`–`p1194`) | 384/384 complete, 0 recitation blocks, 0 `〓`; `normalize.py` changed 14 files |
+| Second pass | 2026-11-29 | Gemini Flash (`flash`, 16 batches) | 384 | 82 corrections applied (`15` words, `63` markup, `4` punctuation), `0` skipped; confirmed 3 `[[cont]]` removals (`p0019`, `p1103`, `p1186`) and restored 6 false `<sc>` removals by Flash Batch 06 (`p0143`, `p0144`, `p0146`, `p0147`, `p0149`, `p0151`) |
+| Blind judge & scan checks | 2026-11-29 | Gemini Pro (`pro`) + visual crops | 19 spots on 19 pp + 35+ scans/crops | Judge picked `15` verified / `4` draft; visual scans overturned 3 draft picks (`p1034` `“EDWARD`, `p1083` `<i>ford</i>`, `p1103` `“I <sc>always</sc>`); fixed `p1082` double `</i>`, all 18 chapter drop-cap openings, and 9 magnified-crop `[[corr]]` marks; full `_djvu.txt` word-stream diff showed 0 dropped lines across 43,221 words |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
