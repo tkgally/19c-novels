@@ -18,6 +18,8 @@ Keep this file short and actionable. Delete any lesson once a tool or preflight 
 - **Distrust Flash second-pass changes to markup.** Flash often adds `[[page N]]` on unnumbered pages, turns full capitals into small caps, or drops the blank line after `[[page N]]`; `apply-verify` takes them, so read `review.py` output with this in mind and check chapter openings on a contact sheet.
 - **Run a word-level diff against IA `_djvu.txt` even after two passes and the judge.** On *Loyal Traitors* it found a dropped word (“that,”) and a silently normalized spelling (“pronunciamiento” for printed “pronunciamento”) that both passes kept; the judge also chose “darkness” where the scan prints “darkess” (settled by a crop read). Strip only known tags (a stray `<` breaks naive stripping) and expect false splits at non-ASCII letters such as `ñ`.
 - **Chapter openings with a drop initial followed by full capitals** are transcribed in full capitals (`ONE`, `FAITH FESSENDEN’S`), not `X<sc>…</sc>`; check one opening on the scan per book.
+- **Books with printed catchwords (especially 1700–1830):** explicitly tell drafters to omit bottom-right catchwords and printer’s signatures, and run a page-boundary repeat scan (checking whether the last 1–3 words of page N repeat the first 1–3 words of page N+1) after judging — on *A Summer at Brighton* (1807), the blind judge overturned Flash’s catchword deletions because catchwords are visibly printed at the foot of the page.
+- **Short-page 12mo/18mo editions in `audit_sample.py`:** if default `--min-chars` selects 0 pages, pass `--min-chars 500` so 6 full random pages are audited.
 
 ## Vetting candidates (`select-novel`)
 
