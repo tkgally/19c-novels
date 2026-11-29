@@ -4,7 +4,7 @@ IA: `stanleythorn01cock` (350 leaves), `stanleythorn02cock` (336 leaves), `stanl
 Eligibility: re-checked 2026-11-29 (`data/queue.json`, `blog_2021` #18): original English novel published in 1841 (London: Richard Bentley, 3 vols., first book edition after serialization in *Bentley’s Miscellany* 1840–1841; illustrated with 15 etched plates by George Cruikshank, John Leech, and Alfred Crowquill). Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or Online Books Page reading editions; no post-1914 non-POD print edition. Author Henry Cockton (1807–1853).
 
 ## Status
-Stage reached: Stage 1 (scan check, Drive cache, cover & plate extraction) | Next step: Stage 2 Pro draft (`p0008`–`p0338`, `p1008`–`p1324`, `p2008`–`p2331`).
+Stage reached: Stage 2 (Pro draft 972/972 complete, 0 blocks; 15 plates cropped) | Next step: Stage 3 Flash verification (`batch-01`–`batch-39`) and blind Pro judging.
 
 ## Page map
 **Important binder swap in UIUC copy (corrected via `leaf_order` in `book.json`):** the Victorian binder swapped the bodies of Volume I and Volume III after printed p. 2 (also noted in pencil on `p0011`, `p0014`, `p0015`, `p2012`, `p2013`). Every leaf remains under its original IA leaf ID so all scan links point to the exact IA page; `leaf_order` restores the true Vol. I → Vol. II → Vol. III reading sequence.
