@@ -4,7 +4,7 @@ IA: `poorpeoplenovel00frie` (Boston Public Library; 500 ppi; 264 leaves).
 Eligibility: re-checked 2026-11-29: qualifies under all five rules (1900 Houghton, Mifflin and Company first edition; complete 500 ppi BPL `_jp2.zip` scan; no free digital reading edition on PG, Standard Ebooks, Wikisource, Faded Page, or Online Books Page; no post-1914 trade/scholarly print edition, only POD scan reprints; author Isaac Kahn Friedman, 1870–1931, published before 1914).
 
 ## Status
-Stage reached: Stage 2 (Pro draft 81 pp + Tesseract/Pro OCR fallback 169 pp, 0 skipped patches, 250/250 normalized) | Next step: Stage 3 Flash independent second-pass verification (`p0007`–`p0256`).
+Stage reached: Stage 4 (Flash verify, blind Pro judge, full `_djvu.txt` word-stream diff, scan checks, preflight 1/1 audit remaining) | Next step: Stage 5 blind sampled audit (`p0044`, `p0073`, `p0122`, `p0195`, `p0219`, `p0227`) and publish.
 
 ## Page map
 - `p0000` colour card (`hidden_leaves: [0]`)

@@ -1,0 +1,24 @@
+{
+ "p0068": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "rooms tonight as he",
+   "replace": "rooms to-night as he",
+   "draft": "rooms tonight as he",
+   "verified": "rooms to-night as he",
+   "context": "olph Calls on Ida ⏎  ⏎ W<sc>hen</sc> Ida called Adolph into our rooms tonight as he was passing down the stairs, I doubt if that young man was "
+  }
+ ],
+ "p0200": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "making of earsplitting mistakes;",
+   "replace": "making of ear-splitting mistakes;",
+   "draft": "aking of earsplitting mi",
+   "verified": "aking of ear-splitting mi",
+   "context": "verance she may learn to play the simplest airs without the making of earsplitting mistakes; but I have my doubts. ⏎  ⏎ My second pupil is one by the name o"
+  }
+ ]
+}
