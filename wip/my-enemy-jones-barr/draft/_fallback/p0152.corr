@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\nMY ENEMY JONES", "replace": "[[page 142]]"}
-{"find": "““Now, is there", "replace": "“Now, is there"}
-{"find": "a person could get out", "replace": "a person <i>could</i> get out"}
-{"find": "“Excellent!’’ Jones", "replace": "“Excellent!” Jones"}
-{"find": "at Ghent >?”", "replace": "at Ghent?”"}
-{"find": "“How about your ankle?”’ I", "replace": "“How about your ankle?” I"}
-{"find": "off-handedly. ‘‘Now, if", "replace": "off-handedly. “Now, if"}
-{"find": "monsieur,”’ he went on,\n\n142", "replace": "monsieur,” he went on,"}

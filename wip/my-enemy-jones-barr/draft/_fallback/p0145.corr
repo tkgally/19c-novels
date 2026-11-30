@@ -1,4 +1,0 @@
-{"find": "[[page ?]]\n\nTHE PIED PIPER OF BRUGES\n\nEnglish Ladies.", "replace": "[[page 135]]\n\n[[cont]]English Ladies."}
-{"find": "Wordsworth’s poem— “In Bruges town is many a street Whence busy life has fled;\n\nWhere, without hurry, noiseless feet The grass-grown pavement tread.”", "replace": "Wordsworth’s poem—\n\n<verse>\n“In Bruges town is many a street\nWhence busy life has fled;\nWhere, without hurry, noiseless feet\nThe grass-grown pavement tread.”\n</verse>"}
-{"find": "of the word “‘Bruges”’ is not", "replace": "of the word “Bruges” is not"}
-{"find": "asked them to\n\n135", "replace": "asked them to"}

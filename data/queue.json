@@ -671,9 +671,11 @@
    "images": 258,
    "setting": "London (Victoria Station) and Belgium / northern France (Lille, Bruges, Brussels, and Ghent)",
    "period": "Early 20th century (c. 1910s)",
-   "status": "in progress",
+   "status": "published",
    "started": "2026-11-30",
-   "eligibility": "Checked 2026-11-29 (re-checked 2026-11-30): original English novel published in 1913 (London: Eveleigh Nash; note publication date satisfies 1700 <= year <= 1913; Robert Barr, 1849–1912). Complete 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (myenemyjonesextr00barr: 258 images, half-title + title page + Contents + Ch. I–XIX pp. [1]–225 signed “THE AMERICAN.” followed by Morrison & Gibb colophon and 15-page Eveleigh Nash catalog; zero scandata gaps in novel text, zero internal Delete leaves, _jp2.zip present; all 7 contact sheets and 12 full-size leaves visually verified 2026-11-30). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks (hosts only The Triumphs of Eugene Valmont), Wikisource, Faded Page, or Penn Online Books Page (note commercial $1.99 PDF seller kindlebooks.online is not a free digital reading edition). Open Library (OL1796901W) and Google Search show only the 1913 Eveleigh Nash edition and its 1996 CIHM microform catalog record (OL18685253M, Physical Format: Microform), no post-1914 print edition or free digital reading text. Robert Barr (1849–1912) died >70 years ago (Rule 5 met)."
+   "eligibility": "Checked 2026-11-29 (re-checked 2026-11-30): original English novel published in 1913 (London: Eveleigh Nash; note publication date satisfies 1700 <= year <= 1913; Robert Barr, 1849–1912). Complete 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (myenemyjonesextr00barr: 258 images, half-title + title page + Contents + Ch. I–XIX pp. [1]–225 signed “THE AMERICAN.” followed by Morrison & Gibb colophon and 15-page Eveleigh Nash catalog; zero scandata gaps in novel text, zero internal Delete leaves, _jp2.zip present; all 7 contact sheets and 12 full-size leaves visually verified 2026-11-30). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks (hosts only The Triumphs of Eugene Valmont), Wikisource, Faded Page, or Penn Online Books Page (note commercial $1.99 PDF seller kindlebooks.online is not a free digital reading edition). Open Library (OL1796901W) and Google Search show only the 1913 Eveleigh Nash edition and its 1996 CIHM microform catalog record (OL18685253M, Physical Format: Microform), no post-1914 print edition or free digital reading text. Robert Barr (1849–1912) died >70 years ago (Rule 5 met).",
+   "version": 1,
+   "published": "2026-11-30"
   }
  ],
  "rejected": [
