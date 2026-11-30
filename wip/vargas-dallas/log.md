@@ -2,7 +2,7 @@
 
 ## Status
 
-- **Stage:** Stage 2 complete (987/987 leaves drafted directly by Gemini Pro, 0 recitation blocks, normalized). Next: Stage 3 (Flash second-pass verification + blind Pro judge).
+- **Stage:** Stages 3–4 complete (Flash second pass: 71 corrections; blind Pro judge: 33 spots on 29 pp. [20 verified, 13 draft]; full `_djvu.txt` word-stream diff: 0 dropped lines across 129,964 words; all judge spots, `quote-balance`, `accents`, `rare-forms`, `lowercase-after-stop`, and 39 `[[corr]]` printer’s errors visually verified on scans; fast preflight 0 failures except pending audit). Next: Stage 5 (blind sampled audit + full preflight + publish).
 - **IA items:**
   - Vol. I: `vargastaleofspai01whit` (UIUC, 500 ppi, 334 leaves: `p0000`–`p0333`)
   - Vol. II: `vargastaleofspai02whi` (UIUC, 400 ppi, 364 leaves: `p1000`–`p1363`)

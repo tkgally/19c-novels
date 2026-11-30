@@ -1,0 +1,357 @@
+{
+ "p0305": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "in his countenance which",
+   "replace": "in his countenence which",
+   "draft": " his countenance which",
+   "verified": " his countenence which",
+   "context": "t death-cries of his happiness. ⏎  ⏎ With an expression of fire in his countenance which really alarmed the Archbishop, especially as it was accompa"
+  }
+ ],
+ "p1011": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>There is no harme done Philautus; for whether you love, or Euphues jest, this shall breed no jarre.</i>",
+   "replace": "There is no harme done Philautus; for whether You love, or Euphues jest, this shall breed no jarre.",
+   "draft": "<i>There is no harme done Philautus; for whether you love, or Euphues jest, this shall breed no jarre.</i>",
+   "verified": "There is no harme done Philautus; for whether You love, or Euphues jest, this shall breed no jarre.",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] VARGAS. ⏎  ⏎ # Chapter XI. ⏎  ⏎ <blockquote> ⏎ <i>There is no harme done Philautus; for whether you love, or Euphues jest, this shall breed no jarre.</i> ⏎  ⏎ [[right]] <i>Euphues and his England.</i> ⏎ </blockquote> ⏎  ⏎ T"
+  }
+ ],
+ "p1021": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "rather than Aonian aptness, more",
+   "replace": "rather than Aonïan aptness, more",
+   "draft": "her than Aonian aptness, ",
+   "verified": "her than Aonïan aptness, ",
+   "context": " in a somewhat more mundane manner, with Bœotian bluntness, rather than Aonian aptness, more terrestrially terse, than celestially seasoned.” ⏎ "
+  }
+ ],
+ "p1022": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "‘So is’t the parent, not the child, of her,",
+   "replace": "So is’t the parent, not the child, of her,",
+   "draft": "‘So is’t the ",
+   "verified": "So is’t the ",
+   "context": "at Court, ⏎  ⏎ <verse> ⏎ ‘Which but that it might be, Iberia was; ⏎ ‘So is’t the parent, not the child, of her, ⏎ ‘That bears it on her treasure-yielding bosom:’ ⏎ </verse> ⏎  ⏎ b"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "‘That bears it on her treasure-yielding bosom:’",
+   "replace": "That bears it on her treasure-yielding bosom:’",
+   "draft": "‘That bears i",
+   "verified": "That bears i",
+   "context": " be, Iberia was; ⏎ So is’t the parent, not the child, of her, ⏎ ‘That bears it on her treasure-yielding bosom:’ ⏎ </verse> ⏎  ⏎ but prythee, good muse, let me drop ⏎ "
+  }
+ ],
+ "p1034": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Striving to cumber it with empty thoughts,",
+   "replace": "Striving to cumber it with empty thoughts,",
+   "draft": "“Striving to ",
+   "verified": "Striving to ",
+   "context": "<verse> ⏎ “‘The cheating grape, that makes the mind to laugh, ⏎ “Striving to cumber it with empty thoughts, ⏎ “That it may pick its pocket of good sense.’ ⏎ </verse> ⏎  ⏎ but "
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "“That it may pick its pocket of good sense.’",
+   "replace": "That it may pick its pocket of good sense.’",
+   "draft": "“That it may ",
+   "verified": "That it may ",
+   "context": "e mind to laugh, ⏎ Striving to cumber it with empty thoughts, ⏎ “That it may pick its pocket of good sense.’ ⏎ </verse> ⏎  ⏎ but how seest thou the antiquity of my faith?” ⏎  ⏎ “"
+  }
+ ],
+ "p1045": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 35]]",
+   "replace": "[[page ?]]",
+   "draft": "[[page 35]]",
+   "verified": "[[page ?]]",
+   "context": "[[page 35]] ⏎  ⏎ # Chapter XII. ⏎  ⏎ <verse> ⏎ Back to thy hell! ⏎ Thou hast no pow"
+  }
+ ],
+ "p1122": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Hold—pollute not",
+   "replace": "“Hold——pollute not",
+   "draft": "“Hold—pollute not",
+   "verified": "“Hold——pollute not",
+   "context": "k, when she burst forth in the loudest tone of her voice:— ⏎  ⏎ “Hold—pollute not the air with one word more, thou livid mass of carrion corr"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "thy conscience—?”",
+   "replace": "thy conscience——?”",
+   "draft": " conscience—?”",
+   "verified": " conscience——?”",
+   "context": " the thunder of the Almighty in thy ears speaking curses to thy conscience—?” ⏎  ⏎ While her heavy imprecations found meet and powerful expre"
+  }
+ ],
+ "p1197": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to salvation——”",
+   "replace": "to salvation—”",
+   "draft": "o salvation——”",
+   "verified": "o salvation—”",
+   "context": "re.—You have falsified the truth, and made it of non-effect to salvation——” ⏎  ⏎ While Vargas imprudently permitted his feelings to carry h"
+  }
+ ],
+ "p1199": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "away!——”",
+   "replace": "away!—”",
+   "draft": "away!——”",
+   "verified": "away!—”",
+   "context": "reat name of the holy patron of this chapel, away—away—away—away!——” ⏎  ⏎ As he said this with the most impassioned gestures and act"
+  }
+ ],
+ "p1210": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "este miserable criatura",
+   "replace": "este miserabile criatura",
+   "draft": "este miserable criatura",
+   "verified": "este miserabile criatura",
+   "context": " a vociferation of “<i>Exorciso te Diabolo qui venit vexare este miserable criatura et mando te sub pene excommunicatione, et poniente in laco "
+  }
+ ],
+ "p1253": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "21. 5 cap. 11:",
+   "replace": "21. cap. 11:",
+   "draft": "21. 5 cap. 11:",
+   "verified": "21. cap. 11:",
+   "context": "t. 7. The Fathers of Salamanca, vol. 5. Curs. Moral. tract. 21. 5 cap. 11: Thomas Hurtado, <i>Resol. Moral</i>. vol. 1. Tract. 5. cap."
+  }
+ ],
+ "p1285": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to the staccatoed notes that",
+   "replace": "to the stuccatoed notes that",
+   "draft": "to the staccatoed note",
+   "verified": "to the stuccatoed note",
+   "context": "[[page 275]] ⏎  ⏎ [[cont]]kept up a continuous sound, to the staccatoed notes that filled up the same time, but left a kind of pause between e"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "in a less staccatoed way, and",
+   "replace": "in a less stuccatoed way, and",
+   "draft": "in a less staccatoed way,",
+   "verified": "in a less stuccatoed way,",
+   "context": ", however, the impatience of the people was again expressed in a less staccatoed way, and ⏎ "
+  }
+ ],
+ "p1301": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "The effect of the whole",
+   "replace": "The efeffect of the whole",
+   "draft": "The effect of th",
+   "verified": "The efeffect of th",
+   "context": "and the sacristan supporting the higher tones of the women. The effect of the whole was striking; and Vargas stood still while the sacred music"
+  }
+ ],
+ "p1322": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Marchioness de Montemolin. But as",
+   "replace": "Marchioness de Montemolin: But as",
+   "draft": "e Montemolin. But as",
+   "verified": "e Montemolin: But as",
+   "context": " of the palace, and admit him into the chamber of the dying Marchioness de Montemolin. But as his conference with that lady was important, it shall have "
+  }
+ ],
+ "p1337": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "cried the Marchioness, “for I have",
+   "replace": "cried the Marchioness. “for I have",
+   "draft": " Marchioness, “for I have",
+   "verified": " Marchioness. “for I have",
+   "context": "you have no hope.” ⏎  ⏎ “I <i>have</i> hope in the next world,” cried the Marchioness, “for I have <i>much</i> to give in this; I tell you I will endow a conv"
+  }
+ ],
+ "p1341": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "eyes far within",
+   "replace": "eyes, far within",
+   "draft": "eyes far within",
+   "verified": "eyes, far within",
+   "context": "[[page 331]] ⏎  ⏎ [[cont]]tain him. Her deep sunken eyes far within the recesses of her scarcely covered forehead, gave her the"
+  }
+ ],
+ "p1342": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "next you have",
+   "replace": "next, you have",
+   "draft": "next you have",
+   "verified": "next, you have",
+   "context": "e in exactly the same situation as to this world:—as to the next you have your choice of happiness and misery. Never had human being "
+  }
+ ],
+ "p1346": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to go further he earnestly",
+   "replace": "to go further, he earnestly",
+   "draft": "o go further he earnestl",
+   "verified": "o go further, he earnestl",
+   "context": "onfessor. He knew no more than this; but without attempting to go further he earnestly assured her that her horrible purpose had ⏎ "
+  }
+ ],
+ "p2015": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to his Excellency but that that",
+   "replace": "to his Excellency, but that that",
+   "draft": "s Excellency but that th",
+   "verified": "s Excellency, but that th",
+   "context": " charge. The Inquisitor would have despatched Diego Cachuco to his Excellency but that that worthy alguazil happened to be warmly engaged in the espial"
+  }
+ ],
+ "p2016": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "recommend his protegè, of whom",
+   "replace": "recommend his protegé, of whom",
+   "draft": "d his protegè, of whom",
+   "verified": "d his protegé, of whom",
+   "context": "suit could not be transferred to another, Diego ventured to recommend his protegè, of whom he had now made some trial, and to whose advancement he was"
+  }
+ ],
+ "p2156": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "audacity?”—",
+   "replace": "audacity?”——",
+   "draft": "audacity?”—",
+   "verified": "audacity?”——",
+   "context": "rnal possession darest thou venture upon such inconceivable audacity?”— ⏎  ⏎ “Hold thy tongue, wretch,” said Meneses, giving him a powe"
+  }
+ ],
+ "p2190": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "now approaching",
+   "replace": "now approaching,",
+   "draft": " approaching",
+   "verified": " approaching,",
+   "context": "uld not have been absent half an hour, although the sun was now approaching ⏎ "
+  }
+ ],
+ "p2194": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "let us not wantonly fret the",
+   "replace": "let us not wantoly fret the",
+   "draft": "us not wantonly fret the",
+   "verified": "us not wantoly fret the",
+   "context": "ny—” ⏎  ⏎ Vargas prevented him from proceeding, saying “no, no, let us not wantonly fret the sore mind; read him this paper, and you,” turning to the Ar"
+  }
+ ],
+ "p2233": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "of which, nevertheless, he was",
+   "replace": "of which, nevertherless, he was",
+   "draft": "ch, nevertheless, he was",
+   "verified": "ch, nevertherless, he was",
+   "context": "that he was not ruffian enough to be reckless of the crime, of which, nevertheless, he was weak and wicked enough to undertake the commission. Poignar"
+  }
+ ],
+ "p2238": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "conference with father Lawrence, and",
+   "replace": "conference with father Laurence, and",
+   "draft": "th father Lawrence, and",
+   "verified": "th father Laurence, and",
+   "context": "ht was considerably advanced before Vargas had finished his conference with father Lawrence, and the moon served only to set him on his way to the town of A"
+  }
+ ],
+ "p2255": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "as traitorous, by",
+   "replace": "as traiterous, by",
+   "draft": "as traitorous, by",
+   "verified": "as traiterous, by",
+   "context": "page 245]] ⏎ [[cont]]—had been denounced as unconstitutional, as traitorous, by almost every man; and almost every man had determined that "
+  }
+ ],
+ "p2280": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the King despatched a confidential",
+   "replace": "the King despached a confidential",
+   "draft": "e King despatched a confi",
+   "verified": "e King despached a confi",
+   "context": "ot yet been entered; and, during this pause of preparation, the King despatched a confidential agent in a private manner to Zaragoza, to endeavour, if pos"
+  }
+ ],
+ "p2329": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "in both particulars.",
+   "replace": "in both particulars.”",
+   "draft": "particulars.",
+   "verified": "particulars.”",
+   "context": " token he had given was sufficient to procure him obedience in both particulars. ⏎  ⏎ When Manuel heard the word Inquisitor mentioned, and saw t"
+  }
+ ],
+ "p2337": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] T<sc>he</sc> E<sc>nd.</sc>",
+   "replace": "[[center]] THE END.",
+   "draft": "[[center]] T<sc>he</sc> E<sc>nd.</sc>",
+   "verified": "[[center]] THE END.",
+   "context": "his conduct would be the best means of setting it at rest. ⏎  ⏎ [[center]] T<sc>he</sc> E<sc>nd.</sc> ⏎  ⏎ C. Baldwin, Printer, New Bridge-street, London. ⏎ "
+  }
+ ]
+}
