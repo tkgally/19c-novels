@@ -1,0 +1,104 @@
+{
+  "slug": "vargas-dallas",
+  "title": "Vargas: A Tale of Spain",
+  "short_title": "Vargas",
+  "subtitle": "A Tale of Spain",
+  "author": "Alexander Robert Charles Dallas",
+  "author_sort": "Dallas, Alexander Robert Charles",
+  "year": 1822,
+  "volumes": 3,
+  "publisher": "Baldwin, Cradock, and Joy",
+  "place": "London",
+  "language": "en",
+  "setting": "Spain (Seville, Cadiz, Zufre)",
+  "period": "16th century (reign of Philip II)",
+  "version": 1,
+  "date": "2026-11-30",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-11-30",
+      "note": "First edition."
+    }
+  ],
+  "summary": "Placeholder — to be written from the verified text.",
+  "source": {
+    "ia_identifier": "vargastaleofspai01whit",
+    "library": "University of Illinois Urbana-Champaign",
+    "items": [
+      {
+        "label": "Volume I",
+        "ia_identifier": "vargastaleofspai01whit",
+        "offset": 0
+      },
+      {
+        "label": "Volume II",
+        "ia_identifier": "vargastaleofspai02whi",
+        "offset": 1000
+      },
+      {
+        "label": "Volume III",
+        "ia_identifier": "vargastaleofspai03whi",
+        "offset": 2000
+      }
+    ]
+  },
+  "cover": "images/cover.jpg",
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "front",
+      "reading": false
+    },
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "preface",
+      "title": "Preface"
+    },
+    {
+      "at": "p0017",
+      "kind": "chapter",
+      "title": "Chapter I.—Introductory"
+    },
+    {
+      "at": "p1009",
+      "kind": "front",
+      "reading": false
+    },
+    {
+      "at": "p1011",
+      "kind": "chapter",
+      "title": "Chapter XI"
+    },
+    {
+      "at": "p2009",
+      "kind": "front",
+      "reading": false
+    },
+    {
+      "at": "p2011",
+      "kind": "chapter",
+      "title": "Chapter XXII"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0017",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1011",
+      "title": "Volume II"
+    },
+    {
+      "before": "p2011",
+      "title": "Volume III"
+    }
+  ],
+  "omitted_from_reading": "Volume I half-title and printer’s imprint leaf, Volume II and Volume III title pages, and blank versos and endpapers.",
+  "notes_on_text": "Placeholder — to be completed after verification and audit."
+}
