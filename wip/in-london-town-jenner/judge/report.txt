@@ -1,0 +1,7 @@
+judge gemini-pro: 21 spots on 21 pages: {'draft': 2, 'verified': 18, 'draft kept: the verifier dropped a picture': 1}
+p0097 #1 [draft, sure: high] draft 'owy picture upon it, and' | verified 'owy picture on it, and' | judge reads 'owy picture upon it, and'
+p0207 #1 [verified, sure: medium] draft 'fairhaired girl' | verified 'fair-haired girl' | judge reads 'fair-haired girl'
+p1256 #1 [verified, sure: medium] draft ' on the lookout for them' | verified ' on the look-out for them' | judge reads ' on the look-out for them'
+p1258 #1 [verified, sure: medium] draft 'vid had wellnigh eclipse' | verified 'vid had well-nigh eclipse' | judge reads 'vid had well-nigh eclipse'
+p2053 #1 [draft, sure: high] draft ' had fallen upon him deceived' | verified ' had fallen him deceived' | judge reads ' had fallen upon him deceived'
+p2106 #1 [draft kept: the verifier dropped a picture, sure: high] draft ' the others.\n\n[[image: decorative tailpiece]]' | verified ' the others.' | judge reads ' the others.'

@@ -4,7 +4,7 @@ IA: `inlondontownnove01jenn` (Vol. I, 306 leaves), `inlondontownnove02jenn` (Vol
 Eligibility: re-checked 2026-11-30 (`data/queue.json`, `blog_2021` #28): original English novel published in 1884 under pseudonym “Katharine Lee” (London: Richard Bentley and Son, 3 vols., first ed.; Kitty Lee [Katharine] Jenner, née Rawlings, 1853–1936). Complete, crisp 500 ppi UIUC `_jp2.zip` scans for all three volumes; not on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or VWWP (Celebration of Women Writers and Penn Online Books Page link only to HathiTrust/Google page images); Google Search confirms only the 1884 Bentley edition and modern POD scan replicas (Forgotten Books, British Library Historical Print Editions).
 
 ## Status
-Stage reached: Stage 2 complete (`834/834` drafted & normalized: 88 Pro direct + 746 `ocr_fallback.py` with 0 skipped patches) | Next step: Stage 3 Flash second-pass verification + blind Pro judge.
+Stage reached: Stages 3–4 complete (Flash verify, blind Pro judge, 79 cropped ornaments visually verified, word-stream diff 0 dropped lines, all preflight observe items verified on scans) | Next step: Stage 5 blind Pro audit and publication.
 
 ## Page map
 - **Volume I (`p0000`–`p0305`, 306 leaves):**
@@ -35,6 +35,8 @@ Stage reached: Stage 2 complete (`834/834` drafted & normalized: 88 Pro direct +
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft | 2026-11-30 | `gemini-pro` + `ocr_fallback.py` (`tesseract` + `gemini-pro` JSONL) | 834 (`p0005`–`p0293`, `p1005`–`p1263`, `p2005`–`p2290`) | 88 Pro direct + 746 `ocr_fallback.py` after widespread recitation filter blocks across all 3 volumes; 0 skipped patches after fixing 12 exact-match/adjacent-page items; normalized |
+| Verify | 2026-11-30 | `gemini-flash` | 834 | 28 batches; 49 changes applied (`0` real skipped, 1 already-applied on `p0083`: 29 markup, 8 words, 13 punctuation) -> 21 spots on 21 pages; scan checks rejected 4 Flash markup slips (`p0007` italic parens, `p0082` `[[cont]]`, `p0293`/`p1008` colophon caps) |
+| Judge | 2026-11-30 | `gemini-pro` (blind A/B) | 21 (21 spots) | `draft`: 2 (`p0097`, `p2053`), `verified`: 18, `draft kept (dropped image)`: 1 (`p2106` confirmed no tailpiece on scan and removed); all 6 report items + key verified spots checked on scans |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
