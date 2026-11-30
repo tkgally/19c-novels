@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 109]]"}
-{"find": "\n\nTHE CONFESSION 109\n\nbut it was too late;", "replace": "\n\n[[cont]]but it was too late;"}
-{"find": "“{—]—spoke without thinking", "replace": "“I—I—spoke without thinking"}
-{"find": "“TI meant to tell", "replace": "“I meant to tell"}
-{"find": "« T drink, Ida.”", "replace": "“I drink, Ida.”"}
-{"find": "SeeVOulconia", "replace": "“You do!”"}
-{"find": "give it up.”\n\nJ cannot.”", "replace": "give it up.”\n\n“I cannot.”"}
-{"find": "“T am surprised to hear", "replace": "“I am surprised to hear"}
-{"find": "“*T promised my mother", "replace": "“I promised my mother"}

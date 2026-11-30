@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 123]]"}
-{"find": "\n\nHUNGER 123\n\nking in the pack", "replace": "\n\n[[cont]]king in the pack"}
-{"find": "now-you-see-it and nowyou-don’t-see-it like rapidity that was truly magieal.", "replace": "now-you-see-it and now-you-don’t-see-it like rapidity that was truly magical."}
-{"find": "“Tf you would like", "replace": "“If you would like"}
-{"find": "burst upon the Ivishman", "replace": "burst upon the Irishman"}
