@@ -4,7 +4,7 @@ IA: `myenemyjonesextr00barr` (Thomas Fisher Rare Book Library, University of Tor
 Eligibility: re-checked 2026-11-30: qualifies under all five rules (1913 Eveleigh Nash first edition, `1700 <= 1913 <= 1913`; complete 500 ppi Toronto `_jp2.zip` scan; no free digital reading edition on PG, Standard Ebooks, Wikisource, Faded Page, or Online Books Page; no post-1914 print edition — only 1996 CIHM microform catalog record; Robert Barr, 1849–1912, died >70 years ago).
 
 ## Status
-Stage reached: Stage 2 (Pro draft 60 pp + Tesseract/Pro OCR fallback 172 pp, 0 skipped patches, 232/232 normalized) | Next step: Stage 3 Flash independent second-pass verification (`p0005`–`p0236`).
+Stage reached: Stage 4 (Flash verify, blind Pro judge, full `_djvu.txt` diff, scan checks, preflight 1/1 audit remaining) | Next step: Stage 5 blind sampled audit (`p0046`, `p0071`, `p0133`, `p0163`, `p0199`, `p0214`) and publish.
 
 ## Page map
 - `p0000` colour card (`hidden_leaves: [0]`)

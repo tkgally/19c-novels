@@ -1,0 +1,174 @@
+{
+ "p0007": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“THE MUTABLE MANY” “STRANLEIGH’S MILLIONS” ETC.",
+   "replace": "“T<sc>he</sc> M<sc>utable</sc> M<sc>any</sc>” “S<sc>tranleigh’s</sc> M<sc>illions</sc>” ETC.",
+   "draft": "“THE MUTABLE MANY” “STRANLEIGH’S MILLIONS” ETC.",
+   "verified": "“T<sc>he</sc> M<sc>utable</sc> M<sc>any</sc>” “S<sc>tranleigh’s</sc> M<sc>illions</sc>” ETC.",
+   "context": "Y ⏎  ⏎ [[center]] ROBERT BARR ⏎  ⏎ [[center]] AUTHOR OF ⏎  ⏎ [[center]] “THE MUTABLE MANY” “STRANLEIGH’S MILLIONS” ETC. ⏎  ⏎ [[center]] LONDON ⏎  ⏎ [[center]] EVELEIGH NASH ⏎  ⏎ [[center]] 19"
+  }
+ ],
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "# Contents.",
+   "replace": "# Contents",
+   "draft": "# Contents.",
+   "verified": "# Contents",
+   "context": "[[page v]] ⏎  ⏎ # Contents. ⏎  ⏎ [[center]] Chapter I. ⏎  ⏎ [[center]] A Little Unpleasantness "
+  }
+ ],
+ "p0011": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "# Chapter I.",
+   "replace": "# Chapter I",
+   "draft": "# Chapter I.",
+   "verified": "# Chapter I",
+   "context": "[[page 1]] ⏎  ⏎ # Chapter I. ⏎  ⏎ [[subtitle]] A Little Unpleasantness ⏎  ⏎ A<sc>t</sc> exactly "
+  }
+ ],
+ "p0060": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "your ticket,’’ said Jones",
+   "replace": "your ticket,” said Jones",
+   "draft": "your ticket,’’ said Jones",
+   "verified": "your ticket,” said Jones",
+   "context": "en came back after an ineffectual search. ⏎  ⏎ “He wants to see your ticket,’’ said Jones, interpreting the <i>douanier’s</i> remark. ⏎  ⏎ I showed it to"
+  }
+ ],
+ "p0076": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "said Jones. ‘‘You came on",
+   "replace": "said Jones. “You came on",
+   "draft": "said Jones. ‘‘You came on",
+   "verified": "said Jones. “You came on",
+   "context": ". ⏎  ⏎ “I imagine there was no time for them to make a search,” said Jones. ‘‘You came on the scene so promptly and so unexpectedly that they were no"
+  }
+ ],
+ "p0082": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“What for? ’’ I asked.",
+   "replace": "“What for?” I asked.",
+   "draft": "“What for? ’’ I asked.",
+   "verified": "“What for?” I asked.",
+   "context": "with the utmost politeness, explained that I was arrested. ⏎  ⏎ “What for? ’’ I asked. ⏎  ⏎ They refused to tell me. I was to accompany the officers, "
+  }
+ ],
+ "p0104": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Thanks awfully,’ he murmured",
+   "replace": "“Thanks awfully,” he murmured",
+   "draft": "nks awfully,’ he murmured",
+   "verified": "nks awfully,” he murmured",
+   "context": "ne who would.” ⏎  ⏎ “Well, I’ll see about it,” I promised him. ⏎  ⏎ “Thanks awfully,’ he murmured, as though I had done him a personal favour. “By the way, d"
+  }
+ ],
+ "p0109": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "idler, Mr. Derwent.",
+   "replace": "idler, Mr. Derwent",
+   "draft": " Mr. Derwent.",
+   "verified": " Mr. Derwent",
+   "context": "[[page 99]] ⏎  ⏎ [[cont]]Hotel, where I found that elegant idler, Mr. Derwent. ⏎  ⏎ “Look here,” I said, “I can’t get a second in Bruges. I am"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "“T am afraid,”",
+   "replace": "“I am afraid,”",
+   "draft": "“T am afraid,”",
+   "verified": "“I am afraid,”",
+   "context": "u to second both of us, so long as your principal agrees.” ⏎  ⏎ “T am afraid,” he replied thoughtfully, “that such a thing would be imposs"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "we can arrange everything.”",
+   "replace": "we can arrange everything.’",
+   "draft": " everything.”",
+   "verified": " everything.’",
+   "context": " your hotel in half an hour, if you are agreeable, and then we can arrange everything.” ⏎  ⏎ “How is your cousin’s ankle?” ⏎  ⏎ “A great deal better, thank"
+  }
+ ],
+ "p0113": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "explained apologetically—",
+   "replace": "explained apologetically——",
+   "draft": "logetically—",
+   "verified": "logetically——",
+   "context": "do.” ⏎  ⏎ Derwent noticed the disparagement in my voice, for he explained apologetically— ⏎  ⏎ “They are the only things approximating to a bowie that we"
+  }
+ ],
+ "p0114": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Courage, mon vieux</i>.",
+   "replace": "<i>Couraze, mon vieux</i>.",
+   "draft": "<i>Courage, mon vieux",
+   "verified": "<i>Couraze, mon vieux",
+   "context": "b is following us. I always like to be first on the ground. <i>Courage, mon vieux</i>.” ⏎  ⏎ “Oh, I’m not afraid,” I assured him airily. “I have kille"
+  }
+ ],
+ "p0141": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "he cried, ‘‘and I am glad",
+   "replace": "he cried, “and I am glad",
+   "draft": "he cried, ‘‘and I am gla",
+   "verified": "he cried, “and I am gla",
+   "context": "s feet. ⏎  ⏎ “It was the most heartless thing I ever saw done,” he cried, ‘‘and I am glad I was here when it <i>was</i> done. You may leave your reve"
+  }
+ ],
+ "p0165": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "you think?”",
+   "replace": "you think?’",
+   "draft": "you think?”",
+   "verified": "you think?’",
+   "context": "No,” said Jones, feeling in his pockets. ⏎  ⏎ “Are you hurt, do you think?” ⏎  ⏎ “I thought I was at first, but I imagine it must have been"
+  }
+ ],
+ "p0190": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Yes, I saw nothing",
+   "replace": "“Yes. I saw nothing",
+   "draft": "“Yes, I saw nothi",
+   "verified": "“Yes. I saw nothi",
+   "context": "ed, but he refrained from expressing his thought in words. ⏎  ⏎ “Yes, I saw nothing of the trouble, though. My American acquaintances must have"
+  }
+ ],
+ "p0195": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "asked him what scene he had in mind",
+   "replace": "asked him what scheme he had in mind",
+   "draft": " him what scene he had in ",
+   "verified": " him what scheme he had in ",
+   "context": "her I told him the result of my interview with Derwent, and asked him what scene he had in mind to prevent any tragedy working its way into the farce of th"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+judge gemini-pro: 16 spots on 14 pages: {'neither': 1, 'verified': 13, 'draft': 2}
+p0007 #1 [neither, sure: high] draft '“THE MUTABLE MANY” “STRANLEIGH’S MILLIONS” ETC.' | verified '“T<sc>he</sc> M<sc>utable</sc> M<sc>any</sc>” “S<sc>tranleigh’s</sc> M<sc>illions</sc>” ETC.' | judge reads '“T<sc>he</sc> M<sc>utable</sc> M<sc>any</sc>” “S<sc>tranleigh’s</sc> M<sc>illions</sc>” <sc>etc.</sc>'
+p0009 #1 [verified, sure: high] draft '# Contents.' | verified '# Contents' | judge reads '# Contents'
+p0011 #1 [verified, sure: high] draft '# Chapter I.' | verified '# Chapter I' | judge reads '# Chapter I'
+p0109 #1 [draft, sure: low] draft ' Mr. Derwent.' | verified ' Mr. Derwent' | judge reads ' Mr. Derwent.'
+p0195 #1 [draft, sure: high] draft ' him what scene he had in ' | verified ' him what scheme he had in ' | judge reads ' him what scene he had in '

@@ -1,0 +1,33 @@
+# Second-Pass Verification Batch 7 (24 pages)
+
+1. Read `/home/antigravity/tkgally/19c-novels/prompts/verify.md` carefully.
+2. For each page below, view the scan image (`view_file`) AND view the draft `.txt` file (`view_file`), comparing every word, letter, punctuation mark, italic/small-caps tag, heading, paragraph join (`[[cont]]`), and footnote against the scan.
+3. Write ONLY the corrections output to the `.corr` file: either the single word `NONE` if the draft matches the scan under the rules, or one JSON object per line: `{"find": "exact unique substring from draft", "replace": "corrected text"}`.
+4. Never modernize old spellings (`shew`, `connexion`, `to-day`), and never pull roman brackets/parentheses inside `<i>…</i>`.
+
+## Pages in this batch
+
+- `p0149`: image `/tmp/novels/my-enemy-jones-barr/pages/p0149.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0149.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0149.corr`
+- `p0150`: image `/tmp/novels/my-enemy-jones-barr/pages/p0150.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0150.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0150.corr`
+- `p0151`: image `/tmp/novels/my-enemy-jones-barr/pages/p0151.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0151.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0151.corr`
+- `p0152`: image `/tmp/novels/my-enemy-jones-barr/pages/p0152.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0152.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0152.corr`
+- `p0153`: image `/tmp/novels/my-enemy-jones-barr/pages/p0153.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0153.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0153.corr`
+- `p0154`: image `/tmp/novels/my-enemy-jones-barr/pages/p0154.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0154.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0154.corr`
+- `p0155`: image `/tmp/novels/my-enemy-jones-barr/pages/p0155.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0155.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0155.corr`
+- `p0156`: image `/tmp/novels/my-enemy-jones-barr/pages/p0156.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0156.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0156.corr`
+- `p0157`: image `/tmp/novels/my-enemy-jones-barr/pages/p0157.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0157.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0157.corr`
+- `p0158`: image `/tmp/novels/my-enemy-jones-barr/pages/p0158.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0158.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0158.corr`
+- `p0159`: image `/tmp/novels/my-enemy-jones-barr/pages/p0159.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0159.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0159.corr`
+- `p0160`: image `/tmp/novels/my-enemy-jones-barr/pages/p0160.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0160.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0160.corr`
+- `p0161`: image `/tmp/novels/my-enemy-jones-barr/pages/p0161.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0161.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0161.corr`
+- `p0162`: image `/tmp/novels/my-enemy-jones-barr/pages/p0162.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0162.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0162.corr`
+- `p0163`: image `/tmp/novels/my-enemy-jones-barr/pages/p0163.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0163.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0163.corr`
+- `p0164`: image `/tmp/novels/my-enemy-jones-barr/pages/p0164.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0164.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0164.corr`
+- `p0165`: image `/tmp/novels/my-enemy-jones-barr/pages/p0165.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0165.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0165.corr`
+- `p0166`: image `/tmp/novels/my-enemy-jones-barr/pages/p0166.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0166.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0166.corr`
+- `p0167`: image `/tmp/novels/my-enemy-jones-barr/pages/p0167.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0167.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0167.corr`
+- `p0168`: image `/tmp/novels/my-enemy-jones-barr/pages/p0168.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0168.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0168.corr`
+- `p0169`: image `/tmp/novels/my-enemy-jones-barr/pages/p0169.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0169.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0169.corr`
+- `p0170`: image `/tmp/novels/my-enemy-jones-barr/pages/p0170.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0170.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0170.corr`
+- `p0171`: image `/tmp/novels/my-enemy-jones-barr/pages/p0171.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0171.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0171.corr`
+- `p0172`: image `/tmp/novels/my-enemy-jones-barr/pages/p0172.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/draft/p0172.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/my-enemy-jones-barr/verify/p0172.corr`

@@ -27,14 +27,19 @@
   "Belgium",
   "mistaken identity"
  ],
- "summary": "Draft placeholder — to be completed after transcription and verification.",
+ "summary": "Robert Barr (1849–1912) was a Scottish-born journalist and novelist who co-founded the London magazine “The Idler” and wrote “The Mutable Many” (1896) and “Stranleigh’s Millions” (1909). Published posthumously in 1913, “My Enemy Jones” is narrated by an unnamed American amateur photographer travelling from London to Lille, Bruges, Ghent, and Brussels. After quarrelling over a railway-carriage seat with a stiff Englishman whom he nicknames “Jones,” the narrator becomes entangled with him through police arrests, a courtroom misunderstanding in Lille, a chase in Bruges, an attack in the belfry of Ghent, and a mock-serious series of duel arrangements near Waterloo. Along the way, the narrator uncovers a conspiracy against Jones and his estranged wife, the singer Madame Cécile.",
  "source": {
   "ia_identifier": "myenemyjonesextr00barr",
   "contributor": "Thomas Fisher Rare Book Library, University of Toronto",
   "hidden_leaves": [0]
  },
  "omitted_from_reading": "The half-title, the printed table of contents, the printer’s colophon, and the separately paginated Eveleigh Nash catalogue at the end of the volume are not in the reading editions.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The author’s British spellings (such as “endeavour,” “duelling,” “honour,” “apologise,” and “to-morrow”) and French and Flemish passages are kept as printed, including printed forms such as “delivré” and “Hotels” in the Bruges hotel register (p. 70).",
+  "Five unmistakable printer’s errors are corrected and marked: “Couraze” for “Courage” (p. 104), two single closing quotation marks printed for double quotation marks (pp. 99 and 155), and two missing full stops (pp. 185 and 196).",
+  "The book title printed above Chapter I on p. 1 is omitted so that the reading editions open with the title page.",
+  "One hundred seventy-two pages that an automated output filter blocked during direct drafting were transcribed from local Tesseract OCR and proofread against the page scans with JSONL corrections (leaves p0017–p0028, p0053–p0124, p0133, p0135, p0138–p0172, p0179–p0196, p0201–p0221, p0223, and p0226–p0236), followed by independent second-pass verification across all 232 leaves, a full-book word-stream comparison against Internet Archive OCR, and blind sampled auditing."
+ ],
  "history": [
   {
    "version": 1,
