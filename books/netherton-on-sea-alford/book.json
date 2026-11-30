@@ -1,0 +1,165 @@
+{
+ "id": "netherton-on-sea-alford",
+ "version": 1,
+ "date": "2026-11-30",
+ "title": "Netherton-on-Sea",
+ "subtitle": "A Story",
+ "short_title": "Netherton-on-Sea",
+ "authors": [
+  {
+   "name": "Elizabeth Mary Alford",
+   "sort": "Alford, Elizabeth Mary",
+   "born": 1840,
+   "died": 1905
+  }
+ ],
+ "place": "London",
+ "publisher": "Tinsley Brothers",
+ "year": 1869,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Netherton-on-Sea (an English coastal port) and Rome",
+ "period": "Mid-19th century",
+ "subjects": [
+  "English coastal towns",
+  "family life",
+  "Rome",
+  "Victorian fiction"
+ ],
+ "summary": "Published anonymously in three volumes in 1869 by Elizabeth Mary Alford (1840–1905) and edited by her uncle Henry Alford, Dean of Canterbury, this Victorian novel opens in the English coastal town of Netherton-on-Sea. It follows Emmy, a girl raised in the town, and Pak, a boy of uncertain parentage, from their school days and a Fifth of November fire through youth and separation. In the third volume the action shifts southward through Lyons and Nice to Rome in the autumn of 1867 during Garibaldi’s campaign, where letters in West Country dialect from the servants Tom and Amey accompany the unravelling of Pak’s family history and the characters’ return to Netherton-on-Sea.",
+ "source": {
+  "ia_identifier": "nethertononseast01alfo",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   225,
+   226,
+   227,
+   228,
+   229
+  ],
+  "items": [
+   {
+    "ia_identifier": "nethertononseast01alfo",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     225,
+     226,
+     227,
+     228,
+     229
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "nethertononseast02alfo",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     209,
+     210,
+     211,
+     212,
+     213
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "nethertononseast03alfo",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     225,
+     226,
+     227,
+     228,
+     229
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The printer’s imprint leaves, printed volume tables of contents, and later volume title pages are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously in three volumes in 1869 (London: Tinsley Brothers) by Elizabeth Mary Alford (1840–1905), and edited by her uncle Henry Alford, Dean of Canterbury (1810–1871); combined here into a single digital volume.",
+  "The author’s nineteenth-century spellings, West Country dialect, foreign phrases, and punctuation are kept as printed. Twelve unmistakable printer’s errors (dropped or transposed letters, dittography, missing apostrophe, and missing or stray quotation marks) are corrected and marked.",
+  "Seventy-one leaves in Volume III (p2008, p2070–p2089, p2098, p2100–p2114, p2145, p2148–p2164, p2170, and p2175–p2189) encountered automated recitation filters during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, then independently verified by Gemini Flash."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s Imprint (Volume I)"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents of Vol. I"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p1007",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents of Vol. II"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume III)"
+  },
+  {
+   "at": "p2007",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents of Vol. III"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ],
+ "keep_hyphens": [
+  "p2015",
+  "p2180",
+  "p2203"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-30",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
