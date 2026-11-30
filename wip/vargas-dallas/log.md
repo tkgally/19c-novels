@@ -2,7 +2,7 @@
 
 ## Status
 
-- **Stage:** Stage 1 complete (fetched, all 27 contact sheets & 75+ full-size leaves inspected, cached to Google Drive, cover extracted). Next: Stage 2 (Pro drafting).
+- **Stage:** Stage 2 complete (987/987 leaves drafted directly by Gemini Pro, 0 recitation blocks, normalized). Next: Stage 3 (Flash second-pass verification + blind Pro judge).
 - **IA items:**
   - Vol. I: `vargastaleofspai01whit` (UIUC, 500 ppi, 334 leaves: `p0000`–`p0333`)
   - Vol. II: `vargastaleofspai02whi` (UIUC, 400 ppi, 364 leaves: `p1000`–`p1363`)
