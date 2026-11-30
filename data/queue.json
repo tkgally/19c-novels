@@ -138,9 +138,11 @@
    "period": "16th century (Spanish Inquisition under Philip II)",
    "from": "blog_2021",
    "blog_2021": 48,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-11-30",
-   "eligibility": "Checked 2026-11-26 (re-checked 2026-11-30): original English novel published anonymously in 1822 (London: Printed for Baldwin, Cradock, and Joy, 3 vols.; historically misattributed to Joseph Blanco White in catalogs and blog_2021.json, actually by Alexander Robert Charles Dallas, 1791–1869). Complete UIUC scans on Internet Archive (vargastaleofspai01whit: 334 leaves at 500 ppi, half-title + TP + Preface pp. [v]–xii + text pp. [1]–308; 02whi: 364 leaves at 400 ppi, TP + text pp. [1]–339; 03whi: 352 leaves at 400 ppi, TP + text pp. [1]–327; all 27 contact sheets and 75+ full-size leaves visually verified 2026-11-30 with zero missing or duplicated pages, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library and web search (finding only academic articles/essays, Spanish translations, and POD editions) confirm no post-1914 English reset print edition or free digital reading text. Both A. R. C. Dallas (1791–1869) and Blanco White (1775–1841) died >70 years ago (Rule 5 met)."
+   "eligibility": "Checked 2026-11-26 (re-checked 2026-11-30): original English novel published anonymously in 1822 (London: Printed for Baldwin, Cradock, and Joy, 3 vols.; historically misattributed to Joseph Blanco White in catalogs and blog_2021.json, actually by Alexander Robert Charles Dallas, 1791–1869). Complete UIUC scans on Internet Archive (vargastaleofspai01whit: 334 leaves at 500 ppi, half-title + TP + Preface pp. [v]–xii + text pp. [1]–308; 02whi: 364 leaves at 400 ppi, TP + text pp. [1]–339; 03whi: 352 leaves at 400 ppi, TP + text pp. [1]–327; all 27 contact sheets and 75+ full-size leaves visually verified 2026-11-30 with zero missing or duplicated pages, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library and web search (finding only academic articles/essays, Spanish translations, and POD editions) confirm no post-1914 English reset print edition or free digital reading text. Both A. R. C. Dallas (1791–1869) and Blanco White (1775–1841) died >70 years ago (Rule 5 met).",
+   "version": 1,
+   "published": "2026-11-30"
   },
   {
    "slug": "country-houses-moore",

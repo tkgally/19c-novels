@@ -1,0 +1,92 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the sampled audit of this version
+[look (21)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0104: …the avowed mas-|tery of one, or… (hyphen removed; check)
+            - hyphen join at p0119: …ing two reluct-|ant and trembli… (hyphen removed; check)
+            - hyphen join at p0188: …diculous varia-|tions and dimin… (hyphen removed; check)
+            - hyphen join at p0196: …ous, by the re-|finements of fa… (hyphen removed; check)
+            - hyphen join at p0197: …renewed and ri-|pened into frie… (hyphen removed; check)
+            - hyphen join at p0203: … erected, dedi-|cated to Santia… (hyphen removed; check)
+            - hyphen join at p1056: …hen hastily re-|placing the sto… (hyphen removed; check)
+            - hyphen join at p1057: …h a strange in-|consistency the… (hyphen removed; check)
+            - hyphen join at p1072: …tronimical pre-|tension, having… (hyphen removed; check)
+            - hyphen join at p1086: …iracle unclaim-|ed by any canon… (hyphen removed; check)
+            - hyphen join at p1101: …ars of the bit-|terest agony; b… (hyphen removed; check)
+            - hyphen join at p1137: …ly and simulta-|neously arisen … (hyphen removed; check)
+            - hyphen join at p1160: …o Felix, he un-|rolled the pape… (hyphen removed; check)
+            - hyphen join at p1234: …lebeian and un-|popular station… (hyphen removed; check)
+            - hyphen join at p1263: …ed by the invi-|sible ligature … (hyphen removed; check)
+            - hyphen join at p1306: …ed and worship-|ped as a saint … (hyphen removed; check)
+            - hyphen join at p2039: …een what a pan-|demonium the pr… (hyphen removed; check)
+            - hyphen join at p2182: … for the algua-|zilship, and wh… (hyphen removed; check)
+            - hyphen join at p2226: …nd the last in-|cluding his bre… (hyphen removed; check)
+            - hyphen join at p2336: …, which was co-|piously pouring… (hyphen removed; check)
+            - (and 123 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1012: page 2 after page 308 (p0324)
+            - p2012: page 2 after page 339 (p1349)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (4)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p1014: closing ” with no opening “: '‘Thy tears are swords.’”'
+            - p1022: closing ” with no opening “: 'but prythee, good muse, let me drop on the earth for a while'
+            - p1034: closing ” with no opening “: 'but how seest thou the antiquity of my faith?”'
+            - p1183: closing ” with no opening “: 'Lend an ear, then, and mark me down in your memory the story'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (4)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0138: verse continued from p0137: stanzas before [4, 4, 2] | here [2, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p1186: verse continued from p1185: stanzas before [5, 5, 2] | here [3, 5, 5] (a stanza ending at the page foot needs no [[cont]])
+            - p2116: verse continued from p2115: stanzas before [7, 7, 2] | here [5, 7, 7] (a stanza ending at the page foot needs no [[cont]])
+            - p2181: verse continued from p2180: stanzas before [13, 4] | here [9] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (8)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0215, p1306)
+            - alcala: alcala (p1021, p2061); alcalá (p0196)
+            - arre: arre (p2105); arré (p0138)
+            - conde: conde (p0022, p0060, p0095, p0104, p0105, p0107…); condé (p2171)
+            - pena: pena (p0211); peña (p0160, p0162, p0170, p0201, p0202, p0211…)
+            - protege: protegè (p2016); protegé (p0286)
+            - senor: senor (p2062); señor (p0051, p0052, p0054, p0055, p0074, p0079…)
+            - seville: seville (p0010, p0021, p0027, p0138, p0139, p0144…); sèville (p1096)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0205: “wou” — “won” is common (393)
+            - p1090: “salve” — “slave” is common (63; a letter dropped or transposed?)
+            - p1128: “truck” — “struck” is common (246; a letter dropped or transposed?)
+            - p1132: “bated” — “hated” is common (59)
+            - p1268: “inter” — “winter” is common (81; a letter dropped or transposed?)
+            - p2116: “prais” — “praise” is common (65; a letter dropped or transposed?)
+            - p2325: “throughly” — “thoroughly” is common (69; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json notes_on_text: …ttography, missing word spaces, and missing or stray quotation mark…
+            - book.json omitted_from_reading: …-title, printer’s imprint leaf, and the title pages of Volumes II and III are in the JSON …
+[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p1251: “after His” in …mony in the 16th century after His birth. Neither…
+            - p2282: “without His” in …of circumstances which, without His interposition, I could…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: vargas-dallas v1 — 0 to fix, 0 waived; to look at: hyphen-joins 21, folios 2, quote-balance 4, verse-joins 4, accents 8, rare-forms 7, serial-commas 2, missing-stop 2 — tools@156719b 2026-11-30
