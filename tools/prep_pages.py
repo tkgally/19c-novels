@@ -15,6 +15,10 @@ import xml.etree.ElementTree as ET
 
 
 def archive(src):
+    if os.path.isfile(src):
+        if re.search(r"\.(zip|tar)$", src, flags=re.I):
+            return src
+        sys.exit("not a page-image archive: " + src)
     for f in sorted(os.listdir(src)):
         if re.search(r"_(jp2|tif|jpg|images)\.(zip|tar)$", f):
             return os.path.join(src, f)
@@ -37,9 +41,10 @@ def read_member(path, name):
 
 def scandata(src):
     out, hidden = {}, []
-    for f in os.listdir(src):
+    sdir = os.path.dirname(os.path.abspath(src)) if os.path.isfile(src) else src
+    for f in os.listdir(sdir):
         if f.endswith("scandata.xml"):
-            root = ET.parse(os.path.join(src, f)).getroot()
+            root = ET.parse(os.path.join(sdir, f)).getroot()
             for p in root.iter("page"):
                 n = int(p.get("leafNum"))
                 acc = (p.findtext("addToAccessFormats") or "true").strip().lower()

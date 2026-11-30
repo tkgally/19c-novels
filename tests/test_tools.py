@@ -457,6 +457,52 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
                     im = Image.open(os.path.join(full, "images", img))
                     self.assertLessEqual(max(im.size), 1000, f"{slug}/images/{img} exceeds 1000 px: {im.size}")
 
+    def test_italic_brackets_enforced(self):
+        self.assertEqual(preflight.CHECKS["italic-brackets"][0], "enforce")
+        self.assertEqual(preflight.check_italic_brackets([("p0001", "[[page 1]]\n\n(<i>aside</i>) and <i>[[corr foo|bar]]</i>.\n")]), [])
+        bad = preflight.check_italic_brackets([("p0002", "[[page 2]]\n\n<i>(aside)</i>.\n")])
+        self.assertEqual(len(bad), 1)
+        self.assertIn("p0002", bad[0])
+
+    def test_lowercase_after_stop_exempts_sterling_pounds(self):
+        fake_book = {
+            "divisions": [{
+                "kind": "chapter",
+                "reading": True,
+                "blocks": [{
+                    "type": "paragraph",
+                    "leaf": "p0010",
+                    "text": "She had 20,000l. into the bargain and 300l. yearly, while he was penurious. my father said so.",
+                }],
+            }]
+        }
+        hits = preflight.check_lowercase_after_stop(fake_book)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("penurious. my", hits[0])
+
+    def test_chapter_levels_flags_subordinate_chapter_heading(self):
+        pages = [
+            ("p0001", "[[page 1]]\n\n# Chap. I.\n\nFirst chapter.\n"),
+            ("p0002", "[[page 2]]\n\n# Chap. II.\n\nSecond chapter.\n"),
+            ("p0003", "[[page 3]]\n\n## Chap. III.\n\nBuried chapter.\n"),
+            ("p0004", "[[page 4]]\n\n## A Section Heading\n\nOrdinary subheading.\n"),
+        ]
+        hits = preflight.check_chapter_levels(pages)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("p0003", hits[0])
+        self.assertIn("## Chap. III.", hits[0])
+
+    def test_prep_pages_accepts_archive_file_path(self):
+        import prep_pages
+        with tempfile.TemporaryDirectory() as td:
+            zpath = os.path.join(td, "sample_jp2.zip")
+            with zipfile.ZipFile(zpath, "w") as zf:
+                zf.writestr("sample_jp2/sample_0000.jp2", b"fake")
+            self.assertEqual(prep_pages.archive(zpath), zpath)
+            self.assertEqual(prep_pages.archive(td), zpath)
+            info, hidden = prep_pages.scandata(zpath)
+            self.assertEqual((info, hidden), ({}, []))
+
 
 if __name__ == "__main__":
     unittest.main()

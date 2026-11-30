@@ -65,8 +65,9 @@ CHECKS = collections.OrderedDict([
     ("serial-commas",   ("observe", "book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("lowercase-after-stop", ("observe", "a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?")),
-    ("italic-brackets", ("observe", "parentheses or square brackets placed inside <i>…</i> tags: check whether the brackets themselves are roman")),
+    ("italic-brackets", ("enforce", "parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>")),
     ("catchwords",      ("observe", "word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?")),
+    ("chapter-levels",  ("observe", "## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)")),
     ("images",          ("enforce", "image files not used by any page")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
 ])
@@ -752,7 +753,7 @@ def check_lowercase_after_stop(book):
                         w1 = m.group(1)
                         if len(w1) == 1 or w1.lower() in STOP_ABBR:
                             continue
-                        if re.fullmatch(r"[IVXLCDM]+|\d+[sd]", w1):
+                        if re.fullmatch(r"[IVXLCDM]+|\d+[lsd]", w1):
                             continue
                         if re.search(r"\.\s*\.\s*$", t[:m.start() + len(w1) + 1]):
                             continue
@@ -909,6 +910,22 @@ def check_catchwords(pages):
     return items[:60]
 
 
+def check_chapter_levels(pages):
+    """Flag ## Chapter / ## Chap. headings when the book uses # for chapter headings (caught 6 buried chapters in *The Stage Coach*)."""
+    h1_chaps, h2_chaps = 0, []
+    chap_rx = re.compile(r"^(#{1,2})\s+(?:Chap(?:ter)?\.?\s+(?:[IVXLCDM]+|\d+)\b.*)$", re.I)
+    for leaf, text in pages:
+        for ln in text.splitlines():
+            m = chap_rx.match(ln.strip())
+            if not m:
+                continue
+            if m.group(1) == "#":
+                h1_chaps += 1
+            else:
+                h2_chaps.append(f"{leaf}: {ln.strip()!r} (book uses # for chapter headings)")
+    return h2_chaps if h1_chaps >= 2 else []
+
+
 def check_site_text(cfg):
     """Straight quotes in the book.json text that the site and the editions show as it is written."""
     items, fields = [], []
@@ -1026,6 +1043,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["missing-stop"] = check_missing_stop(pages)
         res["italic-brackets"] = check_italic_brackets(pages)
         res["catchwords"] = check_catchwords(pages)
+        res["chapter-levels"] = check_chapter_levels(pages)
         pub = os.path.join(os.path.dirname(HERE), "books")
         corpus = corpus_counts(pub)
         if os.path.normpath(os.path.dirname(bookdir)) == os.path.normpath(pub):
