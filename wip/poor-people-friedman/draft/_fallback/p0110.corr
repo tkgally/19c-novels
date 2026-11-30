@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 100]]"}
+{"find": "\n\n100 POOR PEOPLE\n\nSaYos.'2", "replace": "\n\n“Yes.”"}
+{"find": "“T have a sort", "replace": "“I have a sort"}
+{"find": "“T started to", "replace": "“I started to"}
+{"find": "“T hardly know.", "replace": "“I hardly know."}
+{"find": "“JT thought of you,", "replace": "“I thought of you,"}
+{"find": "add, ‘‘More often", "replace": "add, “More often"}
+{"find": "“SodolI. Are", "replace": "“So do I. Are"}
+{"find": "“T am not exactly", "replace": "“I am not exactly"}
+{"find": "thither. “T never go in", "replace": "thither. “I never go in"}

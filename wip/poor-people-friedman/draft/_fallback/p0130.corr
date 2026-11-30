@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 120]]"}
+{"find": "\n\n120 POOR PEOPLE\n\n", "replace": "\n\n"}
+{"find": "“‘The same story always,”", "replace": "“The same story always,”"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 101]]"}
+{"find": "\n\nTHE CONFESSION 101\n\naching heart.", "replace": "\n\n[[cont]]aching heart."}
+{"find": "“Tt would be better,", "replace": "“It would be better,"}
+{"find": "‘So there is, human", "replace": "“So there is, human"}

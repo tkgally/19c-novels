@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 121]]"}
+{"find": "\n\nHUNGER 121\n\ndoings.", "replace": "\n\n[[cont]]doings."}
+{"find": "doings. Shell be ten", "replace": "doings. She’ll be ten"}
+{"find": "about the girl. Youll play", "replace": "about the girl. You’ll play"}
+{"find": "knows all the Ivish songs.", "replace": "knows all the Irish songs."}
+{"find": "“T put you down, too,”", "replace": "“I put you down, too,”"}

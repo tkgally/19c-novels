@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nTHE RETURN 223\n\ncrazy, out of my head", "replace": "[[page 223]]\n\n[[cont]]crazy, out of my head"}
+{"find": "burst into tears, ‘I lied to you,", "replace": "burst into tears, “I lied to you,"}
+{"find": "“« We have been lying, too,", "replace": "“We have been lying, too,"}
+{"find": "‘Well, we shall end that right here.", "replace": "“Well, we shall end that right here."}

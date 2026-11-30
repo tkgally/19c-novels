@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 116]]"}
+{"find": "\n\n116 POOR PEOPLE\n\n", "replace": "\n\n"}
+{"find": "rejoined; ‘it’s just one", "replace": "rejoined; “it’s just one"}
+{"find": "a second. Ill have", "replace": "a second. I’ll have"}
+{"find": "“‘How are you, Adolph?” asked the fat saloonkeeper.", "replace": "“How are you, Adolph?” asked the fat saloon-keeper."}
+{"find": "“H.a.i-r,” he drawled.", "replace": "“F-a-i-r,” he drawled."}
+{"find": "father’s debts, did 1?”", "replace": "father’s debts, did I?”"}
+{"find": "“N=.”", "replace": "“N-o.”"}

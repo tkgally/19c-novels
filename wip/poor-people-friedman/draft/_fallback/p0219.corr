@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nTHE NEW HOME 209\n\nand the indirect.", "replace": "[[page 209]]\n\n[[cont]]and the indirect."}
+{"find": "‘“Now there’s the Barker family, quite a comme il faut family", "replace": "“Now there’s the Barker family, quite a <i>comme il faut</i> family"}
+{"find": "“Well, comme il faut is the French", "replace": "“Well, <i>comme il faut</i> is the French"}
+{"find": "‘just as it ought to be’ express it?” Task.", "replace": "‘just as it ought to be’ express it?” I ask."}
+{"find": "Where wasI? Oh, yes, I was saying that the Barkers are a comme il faut family", "replace": "Where was I? Oh, yes, I was saying that the Barkers are a <i>comme il faut</i> family"}
+{"find": "there is nothing comme il faut about their", "replace": "there is nothing <i>comme il faut</i> about their"}

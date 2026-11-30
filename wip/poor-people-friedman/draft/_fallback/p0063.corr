@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nIDA CALLS ON ADOLPH 53", "replace": "[[page 53]]"}
+{"find": "answered. Ida,", "replace": "[[cont]]answered Ida,"}
+{"find": "“T didn’t know", "replace": "“I didn’t know"}
+{"find": "“JT have seen", "replace": "“I have seen"}
+{"find": "“T do my work", "replace": "“I do my work"}
+{"find": "“T sew from", "replace": "“I sew from"}
+{"find": "“Tim! I don’t", "replace": "“Hm! I don’t"}
+{"find": "‘‘There are always", "replace": "“There are always"}

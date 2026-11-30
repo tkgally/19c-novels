@@ -4,7 +4,7 @@ IA: `poorpeoplenovel00frie` (Boston Public Library; 500 ppi; 264 leaves).
 Eligibility: re-checked 2026-11-29: qualifies under all five rules (1900 Houghton, Mifflin and Company first edition; complete 500 ppi BPL `_jp2.zip` scan; no free digital reading edition on PG, Standard Ebooks, Wikisource, Faded Page, or Online Books Page; no post-1914 trade/scholarly print edition, only POD scan reprints; author Isaac Kahn Friedman, 1870–1931, published before 1914).
 
 ## Status
-Stage reached: Stage 1 (scan check, Drive cache upload, cover/ornament crops) | Next step: Stage 2 Pro draft (`p0007`–`p0256`).
+Stage reached: Stage 2 (Pro draft 81 pp + Tesseract/Pro OCR fallback 169 pp, 0 skipped patches, 250/250 normalized) | Next step: Stage 3 Flash independent second-pass verification (`p0007`–`p0256`).
 
 ## Page map
 - `p0000` colour card (`hidden_leaves: [0]`)
@@ -34,6 +34,8 @@ Drive cache: 7 zip parts (47.4 MB) uploaded 2026-11-29 into subfolder `poor-peop
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-11-29 | Gemini Pro (`pro`) | 81/250 | 10 parallel batches; heavy recitation blocking on batches 1–3, 5–6, 8–10 |
+| Draft (OCR fallback) | 2026-11-29 | Tesseract 5.3.4 + Gemini Pro (`pro`) | 169/250 | `ocr_fallback.py` across 7 parallel Pro subagents; 0 recitation blocks; 6 initial skipped patches fixed and re-applied (0 skipped); recorded in `draft/fallback.json` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

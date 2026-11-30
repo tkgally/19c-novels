@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nALL IN A WEEK 143\n\nthe last week", "replace": "[[page 143]]\n\n[[cont]]the last week"}
+{"find": "begging the question. IJ must ask.", "replace": "begging the question. I must ask."}
+{"find": "* You here?” he said", "replace": "“You here?” he said"}
+{"find": "I answered: ‘Yes, I am here; in person.”", "replace": "I answered: “Yes, I am here; in person.”"}
+{"find": "“T am afraid that you might", "replace": "“I am afraid that you might"}
