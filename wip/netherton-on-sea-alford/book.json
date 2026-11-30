@@ -1,0 +1,138 @@
+{
+ "id": "netherton-on-sea-alford",
+ "version": 1,
+ "date": "2026-11-30",
+ "title": "Netherton-on-Sea",
+ "subtitle": "A Story",
+ "short_title": "Netherton-on-Sea",
+ "authors": [
+  {
+   "name": "Elizabeth Mary Alford",
+   "sort": "Alford, Elizabeth Mary",
+   "born": 1840,
+   "died": 1905
+  }
+ ],
+ "place": "London",
+ "publisher": "Tinsley Brothers",
+ "year": 1869,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Netherton-on-Sea (an English coastal port) and Rome",
+ "period": "Mid-19th century",
+ "subjects": [
+  "English coastal towns",
+  "family life",
+  "Rome",
+  "Victorian fiction"
+ ],
+ "summary": "Draft summary — to be completed after transcription.",
+ "source": {
+  "ia_identifier": "nethertononseast01alfo",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   225,
+   226,
+   227,
+   228,
+   229
+  ],
+  "items": [
+   {
+    "ia_identifier": "nethertononseast01alfo",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     225,
+     226,
+     227,
+     228,
+     229
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "nethertononseast02alfo",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     209,
+     210,
+     211,
+     212,
+     213
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "nethertononseast03alfo",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     225,
+     226,
+     227,
+     228,
+     229
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The printer’s imprint leaves, printed volume tables of contents, and the title pages of Volumes II and III are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously in three volumes in 1869 (London: Tinsley Brothers) by Elizabeth Mary Alford (1840–1905), and edited by her uncle Henry Alford, Dean of Canterbury (1810–1871); combined here into a single digital volume."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s Imprint (Volume I)"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents of Vol. I"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}

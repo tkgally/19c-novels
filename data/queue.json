@@ -263,8 +263,9 @@
    "period": "Mid-19th century",
    "from": "blog_2021",
    "blog_2021": 5,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1869 (London: Tinsley Brothers, 3 vols.; title page undated, BL/IA/Victoria Research Web verify 1869; edited/co-credited in contemporaries to Dean Henry Alford, 1810–1871). Complete UIUC scans on Internet Archive (668 images total: 228, 212, 228; note 300 ppi across all 3 vols and Chapman & Hall Lever/Trollope ad endpapers; _jp2.zip present for all 3, zero scandata gaps). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show only 1869–1870 editions and no post-1914 print edition or free digital reading text. Both Elizabeth Mary Alford (1840–1905) and Henry Alford (1810–1871) died >70 years ago (Rule 5 met)."
+   "status": "in progress",
+   "started": "2026-11-30",
+   "eligibility": "Checked 2026-11-26 (re-checked 2026-11-30): original English novel published in 1869 (London: Tinsley Brothers, 3 vols.; title page undated, BL/IA/Victoria Research Web verify 1869; edited/co-credited in contemporaries to Dean Henry Alford, 1810–1871). Complete UIUC scans on Internet Archive (674 prepared leaves: Vol. I 230 leaves pp. [1]–212, Vol. II 214 leaves pp. [1]–195, Vol. III 230 leaves pp. [1]–212; all 17 contact sheets and 100+ full-size leaves visually verified 2026-11-30 with zero missing or duplicated pages; _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show only 1869–1870 editions and POD scan reprints (British Library Historical Print Editions, Forgotten Books), no post-1914 reset print edition or free digital reading text. Both Elizabeth Mary Alford (1840–1905) and Henry Alford (1810–1871) died >70 years ago (Rule 5 met)."
   },
   {
    "slug": "lescar-the-universalist-grant",
