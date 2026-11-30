@@ -293,35 +293,6 @@
    "eligibility": "Checked 2026-11-26: original English novel published in 1874 (London: Chapman and Hall, 3 vols., first ed.; anonymous on title page as 'By the Author of \"Artiste,\" \"Bright Morning,\" etc.'). Complete UIUC scans on Internet Archive (lescaruniversali01gran: 306 images at 500 ppi; 02gran: 324 images at 300 ppi; 03gran: 342 images at 500 ppi; zero scandata gaps, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show no post-1914 print edition or free digital reading text. Maria M. Grant (1841–1928) died >70 years ago (Rule 5 met)."
   },
   {
-   "slug": "lost-cause-aldred",
-   "title": "A Lost Cause: A Story of the Last Rebellion in Poland",
-   "author": "W. W. Aldred",
-   "year": 1881,
-   "volumes": 3,
-   "ia": "lostcausestoryof01aldr",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "lostcausestoryof01aldr"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "lostcausestoryof02aldr"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "lostcausestoryof03aldr"
-    }
-   ],
-   "images": 884,
-   "setting": "London and Poland",
-   "period": "1862–1863 (London 1862 International Exhibition and the Polish January Uprising)",
-   "from": "blog_2021",
-   "blog_2021": 4,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1881 (London: W. H. Allen & Co., 3 vols., first ed.). Complete 500 ppi UIUC scans on Internet Archive (lostcausestoryof01aldr: 300 images; 02aldr: 304 images; 03aldr: 280 images; zero scandata gaps, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv 'A Lost Cause' #40539 is Guy Thorne's 1910 novel), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library and web search show only the 1881 Allen edition and no post-1914 print edition or free digital reading text. Published 1881; Rule 5 met."
-  },
-  {
    "slug": "transgression-of-terence-clancy-vallings",
    "title": "The Transgression of Terence Clancy",
    "author": "Harold Vallings",
@@ -910,6 +881,14 @@
    "year": 1913,
    "ia": "timewomannovel00pryc",
    "why": "Excluded from 1900–1913 candidates: 1913 R. F. Fenno New York edition is a later reprint of an 1893 2-volume Methuen novel (not an original 1900–1913 novel), and the Library of Congress scan is only 300 ppi."
+  },
+  {
+   "title": "A Lost Cause: A Story of the Last Rebellion in Poland",
+   "author": "W. W. Aldred",
+   "year": 1881,
+   "ia": "lostcausestoryof01aldr",
+   "blog_2021": 4,
+   "why": "Rule 1 (incomplete IA scan): Contact-sheet and full-leaf inspection on 2026-11-30 found 6 printed text pages missing from UIUC Vol. II (lostcausestoryof02aldr): pp. 76–77 (between p1083=p. 75 and p1084=p. 78), pp. 92–93 (between p1097=p. 91 and p1098=p. 94), and pp. 100–101 (between p1103=p. 99 and p1106=p. 102), masked in _scandata.xml by 6 duplicate scans (p1104–p1105 duplicating pp. 96–97; p1120–p1123 duplicating pp. 112–115). No alternate IA scan of Vol. II exists."
   }
  ]
 }
