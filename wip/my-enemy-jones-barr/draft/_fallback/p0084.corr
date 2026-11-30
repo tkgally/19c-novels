@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nMY ENEMY JONES\n\nI had admitted", "replace": "[[page 74]]\n\n[[cont]]I had admitted"}
+{"find": "of what I am accused?”’ was", "replace": "of what I am accused?” was"}
+{"find": "send for a friend?”’ I asked.", "replace": "send for a friend?” I asked."}
+{"find": "“Ts your friend in Bruges?”’\n\nLES\n\n“Ts he an Englishman?”\n\nTONES", "replace": "“Is your friend in Bruges?”\n\n“Yes.”\n\n“Is he an Englishman?”\n\n“Yes.”"}
+{"find": "What was his name? I said", "replace": "What <i>was</i> his name? I said"}
+{"find": "I could not tell.\n\n74", "replace": "I could not tell."}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nKedah des IAD ARG 6 WOUTE A COUPLE OF LETTERS\n\nTHE moment", "replace": "[[page 203]]\n\n# Chapter XVIII\n\n[[subtitle]] A Couple of Letters\n\nT<sc>he</sc> moment"}
+{"find": "““Do you want to fight me too?”\n\n* Will you come?”", "replace": "“Do you want to fight me too?”\n\n“Will you come?”"}
+{"find": "and held\n\n203\n", "replace": "and held\n"}

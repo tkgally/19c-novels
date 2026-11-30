@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nI PUT MY FOOT IN IT\n\nI wasn’t sure", "replace": "[[page 133]]\n\n[[cont]]I wasn’t sure"}
+{"find": "about it myself. JI believe", "replace": "about it myself. I believe"}
+{"find": "meet you with pistols.”:", "replace": "meet you with pistols.”"}
+{"find": "“T am much obliged", "replace": "“I am much obliged"}
+{"find": "“Now I have put my foot in it,” said I to myself.\n\n133", "replace": "“Now I <i>have</i> put my foot in it,” said I to myself."}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nMY ENEMY JONES\n\nI left Mr.", "replace": "[[page 102]]\n\nI left Mr."}
+{"find": "bowies, eh?”’ I asked", "replace": "bowies, eh?” I asked"}
+{"find": "“That is an objection. Have you arranged the time and place?”’", "replace": "“That <i>is</i> an objection. Have you arranged the time and place?”"}
+{"find": "to-morrow\n\n102", "replace": "to-morrow"}

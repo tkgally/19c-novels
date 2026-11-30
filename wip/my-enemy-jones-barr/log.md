@@ -4,7 +4,7 @@ IA: `myenemyjonesextr00barr` (Thomas Fisher Rare Book Library, University of Tor
 Eligibility: re-checked 2026-11-30: qualifies under all five rules (1913 Eveleigh Nash first edition, `1700 <= 1913 <= 1913`; complete 500 ppi Toronto `_jp2.zip` scan; no free digital reading edition on PG, Standard Ebooks, Wikisource, Faded Page, or Online Books Page; no post-1914 print edition — only 1996 CIHM microform catalog record; Robert Barr, 1849–1912, died >70 years ago).
 
 ## Status
-Stage reached: Stage 1 (scan check, Drive cache upload, cover crop) | Next step: Stage 2 Pro draft (`p0005`–`p0236`).
+Stage reached: Stage 2 (Pro draft 60 pp + Tesseract/Pro OCR fallback 172 pp, 0 skipped patches, 232/232 normalized) | Next step: Stage 3 Flash independent second-pass verification (`p0005`–`p0236`).
 
 ## Page map
 - `p0000` colour card (`hidden_leaves: [0]`)
@@ -35,6 +35,8 @@ Drive cache: 7 zip parts (53.3 MB) uploaded 2026-11-30 into subfolder `my-enemy-
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-11-30 | Gemini Pro (`pro`) | 60/232 | 10 parallel batches with fast-bail after 2 consecutive recitation blocks (completed in 15 min) |
+| Draft (OCR fallback) | 2026-11-30 | Tesseract 5.3.4 + Gemini Pro (`pro`) | 172/232 | `ocr_fallback.py` across 7 parallel Pro subagents; 0 recitation blocks; 2 initial skipped patches fixed (`p0076`, `p0139`, 0 skipped); recorded in `draft/fallback.json` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

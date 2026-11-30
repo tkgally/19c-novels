@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nMY ENEMY JONES\n\ninterested", "replace": "[[page 92]]\n\n[[cont]]interested"}
+{"find": "“T say,” he cried, “have you made it all up\n\n““No;", "replace": "“I say,” he cried, “have you made it all up?”\n\n“No;"}
+{"find": "“T believe so.”", "replace": "“I believe so.”"}
+{"find": "you know.”\n\ngz", "replace": "you know.”"}

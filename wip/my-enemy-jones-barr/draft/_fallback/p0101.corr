@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nA CLERICAL ERROR\n\nto London", "replace": "[[page 91]]\n\n[[cont]]to London"}
+{"find": "from a friend.”’", "replace": "from a friend.”"}
+{"find": "I suppose?”’", "replace": "I suppose?”"}
+{"find": "“JT am not a believer", "replace": "“I am not a believer"}
+{"find": "lending,’’ answered", "replace": "lending,” answered"}
+{"find": "Those ‘two towns", "replace": "Those two towns"}
+{"find": "that intention.”’", "replace": "that intention.”"}
+{"find": "curious,’ said I. ‘‘You are\n\ngi", "replace": "curious,” said I. “You are"}

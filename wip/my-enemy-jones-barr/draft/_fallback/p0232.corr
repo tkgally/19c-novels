@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nMY ENEMY JONES\n\n“Madame Cécile!”", "replace": "[[page 222]]\n\n“Madame Cécile!”"}
+{"find": "stage waits!’’ wailed", "replace": "stage waits!” wailed"}
+{"find": "hands. “‘The stage is", "replace": "hands. “The stage is"}
+{"find": "* Let it wait,’”’ said Stansford hoarsely. ‘‘Come, Adele.”", "replace": "“Let it wait,” said Stansford hoarsely. “Come, Adèle.”"}
+{"find": "“Madame Cécile!”” shouted", "replace": "“<i>Madame Cécile!</i>” shouted"}
+{"find": "dear,’’ answered", "replace": "dear,” answered"}
+{"find": "thrilled the air,", "replace": "thrilled the air."}
+{"find": "clasped ‘in front of her, and sang again ‘“‘Home, Sweet Home.’”’ She sang", "replace": "clasped in front of her, and sang again “Home, Sweet Home.” She sang"}
+{"find": "soul seemed\n\n222", "replace": "soul seemed"}

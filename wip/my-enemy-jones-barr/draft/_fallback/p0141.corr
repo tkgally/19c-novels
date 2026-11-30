@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n“I PUT MY FOOT IN IT\n\nfor my clumsy", "replace": "[[page 131]]\n\n[[cont]]for my clumsy"}
+{"find": "here when it was done.", "replace": "here when it <i>was</i> done."}
+{"find": "“TI don’t mind it now,”", "replace": "“I don’t mind it now,”"}
+{"find": "said Jones severely,\n\n", "replace": "said Jones severely.\n\n"}
+{"find": "“Remember that I’m going to be there.”\n\nI3I", "replace": "“Remember that <i>I’m</i> going to be there.”"}
