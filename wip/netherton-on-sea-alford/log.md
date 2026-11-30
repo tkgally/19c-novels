@@ -2,7 +2,8 @@
 
 ## Status
 
-- **Stage:** 1 (Scan inspection complete; caching to Google Drive and preparing Stage 2 draft)
+- **Stage:** 2 complete (631/631 leaves drafted: 560 Gemini Pro direct + 71 `ocr_fallback.py` with 0 skipped patches, normalized); starting Stage 3 (Flash second pass)
+- **Fallback pages (71):** `p2008`, `p2070`–`p2089`, `p2098`, `p2100`–`p2114`, `p2145`, `p2148`–`p2164`, `p2170`, `p2175`–`p2189`
 - **Started:** 2026-11-30
 - **Source:** Three-volume first edition (London: Tinsley Brothers, 1869), University of Illinois Urbana-Champaign scans on Internet Archive:
   - Vol. I: `nethertononseast01alfo` (230 leaves, `p0000`–`p0229`, offset `0`)
