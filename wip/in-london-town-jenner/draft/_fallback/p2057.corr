@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 49\n\n* Tell him", "replace": "[[page 49]]\n\n[[cont]] “Tell him"}
+{"find": "“‘T have not hurt", "replace": "“I have not hurt"}
+{"find": "she said. ‘Mamma, David", "replace": "she said. “Mamma, David"}
+{"find": "bear for yow to", "replace": "bear for <i>you</i> to"}
+{"find": "to London. ‘Perhaps it", "replace": "to London. “Perhaps it"}
+{"find": "“T shall do nothing", "replace": "“I shall do nothing"}
+{"find": "deliberately. ‘‘David behaved", "replace": "deliberately. “David behaved"}
+{"find": "without a word;’’ and,", "replace": "without a word;” and,"}
+{"find": "“Tf it really", "replace": "“If it really"}
+{"find": "a quarrel,’’ she said", "replace": "a quarrel,” she said"}
+{"find": "to herself, ‘perhaps after", "replace": "to herself, “perhaps after"}
+{"find": "after all\n\nVOL. Il, 38", "replace": "after all"}

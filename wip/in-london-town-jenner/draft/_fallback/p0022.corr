@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n14 IN LONDON TOWN.\n\n", "replace": "[[page 14]]\n\n"}
+{"find": "after his mother", "replace": "[[cont]] after his mother"}
+{"find": "\n\n‘Ah, my boy!” said", "replace": "\n\n“Ah, my boy!” said"}
+{"find": "ejaculated, ‘“‘Ah, dear, dear, dear!” ina manner", "replace": "ejaculated, “Ah, dear, dear, dear!” in a manner"}

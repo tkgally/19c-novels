@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. oT", "replace": "[[page 271]]"}
+{"find": "the hulks, have you?”", "replace": "[[cont]] the hulks, have you?”"}
+{"find": "“‘N-n-n-no,”’ said Mr. Fowler, dismally; “¢ worse than that!”", "replace": "“N-n-n-no,” said Mr. Fowler, dismally; “worse than that!”"}
+{"find": "‘“Oh, come, that’s nonsense!’ said David, heartily; “it couldn’t be worse", "replace": "“Oh, come, that’s nonsense!” said David, heartily; “it <i>couldn’t</i> be worse"}
+{"find": "bread and butter?”’", "replace": "bread and butter?”"}
+{"find": "“Hiverest,” said Mr. Fowler,", "replace": "“Everest,” said Mr. Fowler,"}
+{"find": "with excitement, ‘“‘I—I—I’ll", "replace": "with excitement, “I—I—I’ll"}
+{"find": "gone out—vanished, collapsed —like an air", "replace": "gone out—vanished, collapsed—like an air"}
+{"find": "‘‘H-H-Hiverest,” said Mr. Fowler, suddenly jumping up— E-E-Everest, you", "replace": "“E-E-Everest,” said Mr. Fowler, suddenly jumping up—“E-E-Everest, you"}

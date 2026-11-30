@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n164 IN LONDON TOWN.\n\nregular price", "replace": "[[page 164]]\n\n[[cont]] regular price"}
+{"find": "would reply, ‘“‘as the men", "replace": "would reply, “as the men"}
+{"find": "attention to it,”’ the masters", "replace": "attention to it,” the masters"}
+{"find": "of the “‘hands”’ employed.", "replace": "of the “hands” employed."}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 33\n\n‘“T don’t see", "replace": "[[page 33]]\n\n“I don’t see"}
+{"find": "letter,’ mused Mrs.", "replace": "letter,” mused Mrs."}
+{"find": "Everest. ‘‘If he had", "replace": "Everest. “If he had"}
+{"find": "As it is, | must keep", "replace": "As it is, I must keep"}
+{"find": "weatherbeaten pines", "replace": "weather-beaten pines"}
+{"find": "leaves, and\n\nthe mossy stones hid treasures of tender VOL. I. 21", "replace": "leaves, and the mossy stones hid treasures of tender"}

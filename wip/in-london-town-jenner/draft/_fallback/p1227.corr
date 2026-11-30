@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 219\n\n", "replace": "[[page 219]]\n\n"}
+{"find": "man’s voice answer; ‘“‘he died", "replace": "man’s voice answer; “he died"}
+{"find": "policeman upstairs, ‘my!", "replace": "policeman upstairs, “my!"}
+{"find": "staring stupidly at the terrorstruck,", "replace": "staring stupidly at the terror-struck,"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 265\n\n", "replace": "[[page 265]]\n\n"}
+{"find": "her aunt. ‘Thomas has noble", "replace": "her aunt. “Thomas has noble"}
+{"find": "““T am quite sure", "replace": "“I am quite sure"}
+{"find": "tears with it, —‘‘I am quite", "replace": "tears with it,—“I am quite"}
+{"find": "Tom’s highflown talk.", "replace": "Tom’s high-flown talk."}

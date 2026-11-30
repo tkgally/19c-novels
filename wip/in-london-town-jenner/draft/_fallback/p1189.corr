@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 181\n\n", "replace": "[[page 181]]\n\n"}
+{"find": "‘“‘Yes, for their", "replace": "“Yes, for their"}
+{"find": "“Tor!” said Miss Hatchard, as the girl clasped her hands and looked wildly about her; ‘‘now, don’t take on so. Come down and have a cup of tea; it ‘ull do you good.”", "replace": "“Lor!” said Miss Hatchard, as the girl clasped her hands and looked wildly about her; “now, don’t take on so. Come down and have a cup of tea; it ’ull do you good.”"}
+{"find": "‘“No. Oh, Miss", "replace": "“No. Oh, Miss"}

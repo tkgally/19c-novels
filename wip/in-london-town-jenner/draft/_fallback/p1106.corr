@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n98 IN LONDON TOWN.\n\nan excuse", "replace": "[[page 98]]\n\n[[cont]] an excuse"}
+{"find": "“T have brought you your book,”", "replace": "“I have brought you your book,”"}
+{"find": "after his office hours. ‘‘Go and get", "replace": "after his office hours. “Go and get"}
+{"find": "else to do: your work.", "replace": "else to do your work."}

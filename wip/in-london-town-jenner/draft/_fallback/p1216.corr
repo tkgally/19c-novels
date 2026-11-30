@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n208 IN LONDON TOWN.\n\nlike her mother", "replace": "[[page 208]]\n\n[[cont]] like her mother"}
+{"find": "“‘T hope you are feeling", "replace": "“I hope you are feeling"}
+{"find": "replied feebly—‘‘very like", "replace": "replied feebly—“very like"}
+{"find": "“‘Yes, quite right,”", "replace": "“Yes, quite right,”"}
+{"find": "in the bedclothes.", "replace": "in the bed-clothes."}
+{"find": "repeated weakly. ‘I have got", "replace": "repeated weakly. “I have got"}
+{"find": "the bedside. ‘‘Nota bit of anything has he touched since he has been here.”’", "replace": "the bedside. “Not a bit of anything has he touched since he has been here.”"}

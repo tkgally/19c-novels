@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n174 IN LONDON TOWN.\n\n", "replace": "[[page 174]]\n\n"}
+{"find": "some one else, do not", "replace": "[[cont]] some one else, do not"}
+{"find": "from her eyes. ‘‘Itis hard to give", "replace": "from her eyes. “It is hard to give"}

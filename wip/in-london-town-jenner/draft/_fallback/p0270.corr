@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n262 IN LONDON TOWN.\n\nvery best", "replace": "[[page 262]]\n\n[[cont]] very best"}
+{"find": "*“Good evening,”", "replace": "“Good evening,”"}
+{"find": "of herself; ‘‘I hope", "replace": "of herself; “I hope"}
+{"find": "““Won’t you come?”’ he said", "replace": "“Won’t you come?” he said"}
+{"find": "‘* No; really I am", "replace": "“No; really I am"}
+{"find": "Miss Markham’s ‘“engagements” for", "replace": "Miss Markham’s “engagements” for"}

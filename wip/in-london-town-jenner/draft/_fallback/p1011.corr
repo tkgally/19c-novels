@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 3)", "replace": "[[page 3]]"}
+{"find": "such a serious way", "replace": "[[cont]] such a serious way"}
+{"find": "said Fanny; ‘“but perhaps", "replace": "said Fanny; “but perhaps"}
+{"find": "“Ah, that is just it!’ said Mrs. Everest, shaking her head. ‘‘Not that I", "replace": "“Ah, that is just it!” said Mrs. Everest, shaking her head. “Not that I"}
+{"find": "worship now.”’", "replace": "worship now.”"}
+{"find": "“Dear mamma ’”’—for so she had been instructed to call Mrs. Everest in her. youthful days—‘‘I think", "replace": "“Dear mamma”—for so she had been instructed to call Mrs. Everest in her youthful days—“I think"}

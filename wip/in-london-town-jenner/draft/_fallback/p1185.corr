@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. LUT\n\n", "replace": "[[page 177]]\n\n"}
+{"find": "‘Yes, he did,” she said wearily. ‘‘He told me", "replace": "“Yes, he did,” she said wearily. “He told me"}
+{"find": "“T will try and get leave for you to go and see him,” said David. ‘In the mean time", "replace": "“I will try and get leave for you to go and see him,” said David. “In the mean time"}
+{"find": "for a little\n\nVOL. II. 30\n", "replace": "for a little\n"}

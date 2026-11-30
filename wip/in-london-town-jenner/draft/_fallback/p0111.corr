@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 103\n\nsubject pretty well", "replace": "[[page 103]]\n\n[[cont]] subject pretty well"}
+{"find": "““T really thought,”", "replace": "“I really thought,”"}
+{"find": "voice, ‘‘that I should", "replace": "voice, “that I should"}
+{"find": "all about paleontological conchology.”’", "replace": "all about palæontological conchology.”"}
+{"find": "“Ts it very difficult?”", "replace": "“Is it <i>very</i> difficult?”"}
+{"find": "“T—I really", "replace": "“I—I really"}
+{"find": "“T don’t know what", "replace": "“I don’t know what"}

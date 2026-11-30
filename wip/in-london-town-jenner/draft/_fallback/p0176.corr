@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n168 IN LONDON TOWN.\n\n“Well, no;", "replace": "[[page 168]]\n\n“Well, no;"}
+{"find": "the stairs. ‘‘I was hoping", "replace": "the stairs. “I was hoping"}
+{"find": "“T was just trying to crawl out for a little,” said David, gently. ‘I feel the", "replace": "“I was just trying to crawl out for a little,” said David, gently. “I feel the"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n120 IN LONDON TOWN.\n\ncanvas,", "replace": "[[page 120]]\n\n[[cont]]canvas,"}
+{"find": "while, ‘‘as how", "replace": "while, “as how"}
+{"find": "quickly; ‘“‘it doesn’t", "replace": "quickly; “it doesn’t"}
+{"find": "palette; “‘’*pears", "replace": "palette; “’pears"}
+{"find": "‘‘Miss Hatchard,”", "replace": "“Miss Hatchard,”"}
+{"find": "her, ‘‘you pretend", "replace": "her, “you pretend"}
+{"find": "this?”’", "replace": "this?”"}
+{"find": "‘Tf it’s true,", "replace": "“If it’s true,"}
+{"find": "s’pose.””", "replace": "s’pose.”"}
+{"find": "‘Not by those", "replace": "“Not by those"}

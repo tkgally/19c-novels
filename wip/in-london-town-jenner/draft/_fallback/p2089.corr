@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 81\n\nfusion increased", "replace": "[[page 81]]\n\n[[cont]] fusion increased"}
+{"find": "*“T do not know", "replace": "“I do not know"}
+{"find": "coldest tones. ‘‘Perhaps you", "replace": "coldest tones. “Perhaps you"}
+{"find": "persisted David. ‘In fact, I ought to have told you before——’”’ But here", "replace": "persisted David. “In fact, I ought to have told you before——” But here"}
+{"find": "\n\nVOL. IIL. 40", "replace": ""}

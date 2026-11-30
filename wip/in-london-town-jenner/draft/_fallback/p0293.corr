@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 285", "replace": "[[page 285]]"}
+{"find": "anything but a good night", "replace": "[[cont]] anything but a good night"}
+{"find": "Miss Hatchard. ‘If I had only", "replace": "Miss Hatchard. “If I had only"}
+{"find": "night, ‘‘who he was,", "replace": "night, “who he was,"}
+{"find": "END OF VOL. I.\n\nPRINTED BY WILLIAM CLOWES AND SONS, LIMITED, LONDON AND BECCLES, G. C. & Co.", "replace": "[[center]] END OF VOL. I.\n\n[[center]] PRINTED BY WILLIAM CLOWES AND SONS, LIMITED, LONDON AND BECCLES.\n\n[[right]] <i>G. C. & Co.</i>"}

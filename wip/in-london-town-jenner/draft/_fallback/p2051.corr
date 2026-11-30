@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 43\n\nabout Fanny", "replace": "[[page 43]]\n\n[[cont]] about Fanny"}
+{"find": "no other wish at all.”’", "replace": "no other wish at all.”"}
+{"find": "“Tf you have,”", "replace": "“If you have,”"}
+{"find": "no wish at all.” -", "replace": "no wish at all.”"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n18 IN LONDON TOWN.\n\nthat the name", "replace": "[[page 18]]\n\n[[cont]] that the name"}
+{"find": "looked like a ¢ at the end;", "replace": "looked like a <i>t</i> at the end;"}
+{"find": "was Everest. She took", "replace": "was Everest.\n\nShe took"}
+{"find": "name was. ‘David,’ he had answered. From other", "replace": "name was. “David,” he had answered.\n\nFrom other"}

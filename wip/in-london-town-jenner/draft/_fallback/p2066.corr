@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n58 IN LONDON TOWN.\n\n“Where", "replace": "[[page 58]]\n\n“Where"}
+{"find": "he said. “Don’t cry", "replace": "he said.\n\n“Don’t cry"}
+{"find": "I suppose?”’", "replace": "I suppose?”"}
+{"find": "David, a_ little pettishly; “‘you were", "replace": "David, a little pettishly; “you were"}
+{"find": "over you,”’ said", "replace": "over you,” said"}

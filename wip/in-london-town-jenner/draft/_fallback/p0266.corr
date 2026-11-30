@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n258 IN LONDON TOWN.\n\n", "replace": "[[page 258]]\n\n"}
+{"find": "‘“‘Can’t you go", "replace": "“Can’t you go"}
+{"find": "‘Oh dear! and we are", "replace": "“Oh dear! and we are"}
+{"find": "where can my gloves be? Jane,’ to", "replace": "where <i>can</i> my gloves be? Jane,” to"}
+{"find": "“T am not coming,” said Nellie, in", "replace": "“I am not coming,” said Nellie, in"}
+{"find": "message. ‘Tell aunt", "replace": "message. “Tell aunt"}
+{"find": "bedroom door. ‘Tell her", "replace": "bedroom door. “Tell her"}
+{"find": "“JT am not coming,”", "replace": "“I am not coming,”"}

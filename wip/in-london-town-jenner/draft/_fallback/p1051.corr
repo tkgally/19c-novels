@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 43.\n\nhave had", "replace": "[[page 43]]\n\n[[cont]] have had"}
+{"find": "“T don’t want", "replace": "“I don’t want"}
+{"find": "‘Nor do I,” said David; ‘and you", "replace": "“Nor do I,” said David; “and you"}
+{"find": "“Hh, Davie— London?", "replace": "“Eh, Davie—London?"}
+{"find": "none so peaceful.”’\n\n9\n\n“Just so,’", "replace": "none so peaceful.”\n\n“Just so,”"}
+{"find": "and fare\n\n?\n\nworse;”", "replace": "and fare worse;”"}
+{"find": "before her. Fanny blushed and looked down.\n\nDavid, unconscious of the double entendre", "replace": "before her.\n\nFanny blushed and looked down. David, unconscious of the <i>double entendre</i>"}

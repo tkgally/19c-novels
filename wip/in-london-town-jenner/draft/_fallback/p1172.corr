@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n164 IN LONDON TOWN.\n\n", "replace": "[[page 164]]\n\n"}
+{"find": "“T do not think so now,” she answered. ‘““T believe", "replace": "“<i>I</i> do not think so now,” she answered. “I believe"}
+{"find": "about it,’ said Nellie, shaking her head. ‘It sounds", "replace": "about it,” said Nellie, shaking her head. “It sounds"}
+{"find": "those dreadful things", "replace": "those <i>dreadful</i> things"}
+{"find": "‘Nod", "replace": "“No.”"}
+{"find": "“T am glad of that,”", "replace": "“I am glad of that,”"}
+{"find": "relief. ‘‘And what", "replace": "relief. “And what"}
+{"find": "‘“‘Because it would", "replace": "“Because it would"}
+{"find": "learn to cook, And", "replace": "learn to cook. And"}

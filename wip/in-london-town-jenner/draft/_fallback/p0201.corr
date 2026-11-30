@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 193\n\nhis heart;", "replace": "[[page 193]]\n\n[[cont]]his heart;"}
+{"find": "the artist; ‘‘well, he is", "replace": "the artist; “well, he is"}
+{"find": "* T am glad", "replace": "“I am glad"}
+{"find": "the girl, shortly; ‘‘it would", "replace": "the girl, shortly; “it would"}
+{"find": "person's benefit.", "replace": "person’s benefit."}
+{"find": "**Go to bed", "replace": "“Go to bed"}
+{"find": "artist, tartly; ‘‘and I wish", "replace": "artist, tartly; “and I wish"}
+{"find": "good whipping for\n\nVOL. I. 13", "replace": "good whipping for"}

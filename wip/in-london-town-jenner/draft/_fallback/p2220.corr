@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n212, IN LONDON TOWN.\n\nshe tried", "replace": "[[page 212]]\n\n[[cont]] she tried"}
+{"find": "rest,’ she said nervously; “* 90 away", "replace": "rest,” she said nervously; “go away"}
+{"find": "‘« She is so weak,” she explained, ‘‘that the least", "replace": "“She is so weak,” she explained, “that the least"}
+{"find": "poor dear!”’ said Miss Hatchard, sympathisingly. ‘‘You must", "replace": "poor dear!” said Miss Hatchard, sympathisingly. “You must"}
+{"find": "“Tt is a great", "replace": "“It is a great"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 153\n\nlow bookworm", "replace": "[[page 153]]\n\n[[cont]]low bookworm"}
+{"find": "remarkable pedigree?”’ asked", "replace": "remarkable pedigree?” asked"}
+{"find": "“Whom do I know? I tell you I know\n\nnone of them,", "replace": "“Whom do I know? I tell you I know none of them,"}
+{"find": "dictate to me—to me, who have", "replace": "dictate to me—to <i>me</i>, who have"}
+{"find": "that is.” And a fine thing our ancestors have done for us,’’ she answered. ‘‘Theirs,", "replace": "that is.”\n\n“And a fine thing our ancestors have done for us,” she answered. “Theirs,"}
+{"find": "“T tell you they are insolent jack-inoffices, who have", "replace": "“I tell you they are insolent jack-in-offices, who have"}

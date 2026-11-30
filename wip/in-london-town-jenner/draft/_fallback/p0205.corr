@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 197\n\nlady’s bonnet", "replace": "[[page 197]]\n\n[[cont]]lady’s bonnet"}
+{"find": "through him; ‘the bonnet", "replace": "through him; “the bonnet"}
+{"find": "‘““M-m-miss Nellie,” stammered Mr. Fowler, ‘‘J n-n-n-never was so pleased —so miserable", "replace": "“M-m-miss Nellie,” stammered Mr. Fowler, “I n-n-n-never was so pleased—so miserable"}
+{"find": "“T have been in the reading-room,”’ said the girl; ‘‘and, oh, it does make my head ache so; and isn’t this rain horrid, just when I want to go away?”’", "replace": "“I have been in the reading-room,” said the girl; “and, oh, it does make my head ache so; and isn’t this rain horrid, just when I want to go away?”"}

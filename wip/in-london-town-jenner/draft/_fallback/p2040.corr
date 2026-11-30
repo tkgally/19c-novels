@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n32 IN LONDON TOWN.\n\n“marriage", "replace": "[[page 32]]\n\n[[cont]] “marriage"}
+{"find": "feelings lay ?—and", "replace": "feelings lay?—and"}
+{"find": "‘But we have had no experience,’’ he said, as David concluded. ‘‘And, David", "replace": "“But we have had no experience,” he said, as David concluded. “And, David"}
+{"find": "shown before. ‘Don’t, Uncle Theo;", "replace": "shown before. “Don’t, Uncle Theo;"}
+{"find": "“My dear lad!’ said", "replace": "“My dear lad!” said"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n182 IN LONDON TOWN.\n\n", "replace": "[[page 182]]\n\n"}
+{"find": "and Mr. Lethbury", "replace": "[[cont]] and Mr. Lethbury"}
+{"find": "walking up and. down the path", "replace": "walking up and down the path"}
+{"find": "““T am afraid you", "replace": "“I am afraid you"}
+{"find": "to his question. ‘If so, we", "replace": "to his question. “If so, we"}
+{"find": "said Mrs. Hiverest; but", "replace": "said Mrs. Everest; but"}
+{"find": "“T am afraid I shall", "replace": "“I am afraid I shall"}
+{"find": "David, gently, ‘‘unless the", "replace": "David, gently, “unless the"}

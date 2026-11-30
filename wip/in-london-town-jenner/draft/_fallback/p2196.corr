@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n188 IN LONDON TOWN.\n\n", "replace": "[[page 188]]\n\n"}
+{"find": "yet, but they have", "replace": "[[cont]] yet, but they have"}
+{"find": "or she liked.” “Thank you, David,”", "replace": "or she liked.”\n\n“Thank you, David,”"}
+{"find": "bestowed upon me. This, David, I shall", "replace": "bestowed upon me. <i>This</i>, David, I shall"}
+{"find": "a widowed mother;”’ and in spite", "replace": "a widowed mother;” and in spite"}

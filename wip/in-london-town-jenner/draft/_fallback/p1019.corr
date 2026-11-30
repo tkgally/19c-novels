@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. ati\n\nhaunts", "replace": "[[page 11]]\n\n[[cont]]haunts"}
+{"find": "here,”’ said", "replace": "here,” said"}
+{"find": "““And I am", "replace": "“And I am"}
+{"find": "eyes. ‘‘But, Uncle", "replace": "eyes. “But, Uncle"}
+{"find": "considerations. ‘‘My dear lad!”’ he cried again, ‘‘and you", "replace": "considerations. “My dear lad!” he cried again, “and you"}
+{"find": "“‘T will square", "replace": "“I will square"}

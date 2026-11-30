@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 87\n\n“Indeed!”", "replace": "[[page 87]]\n\n“Indeed!”"}
+{"find": "“You forget that yow were her friend.”", "replace": "“You forget that <i>you</i> were her friend.”"}
+{"find": "““Oh yes, of course", "replace": "“Oh yes, of course"}
+{"find": "‘«Possibly she has", "replace": "“Possibly she has"}
+{"find": "cared about this gil as he", "replace": "cared about this girl as he"}

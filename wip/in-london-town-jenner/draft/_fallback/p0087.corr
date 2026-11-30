@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 79\n\nno means", "replace": "[[page 79]]\n\n[[cont]] no means"}
+{"find": "Iwould not", "replace": "I would not"}
+{"find": "this offer.”’", "replace": "this offer.”"}
+{"find": "“T don’t quite", "replace": "“I don’t quite"}
+{"find": "““T know you", "replace": "“I know you"}
+{"find": "live on?”’", "replace": "live on?”"}
+{"find": "‘“You have a", "replace": "“You have a"}

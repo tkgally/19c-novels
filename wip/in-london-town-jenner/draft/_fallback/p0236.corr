@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n228 IN LONDON TOWN.\n\na Vercelli.", "replace": "[[page 228]]\n\n[[cont]]a Vercelli."}
+{"find": "‘So it is,” said David, ‘‘very.", "replace": "“So it is,” said David, “very."}
+{"find": "“«T have no money,” he said, laying his long claw-like fingers on the table, ‘“‘none at all.”” He was", "replace": "“I have no money,” he said, laying his long claw-like fingers on the table, “none at all.” He was"}
+{"find": "““Have a glass", "replace": "“Have a glass"}
+{"find": "common com-\n\nplaint. Your", "replace": "common complaint. Your"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n220 IN LONDON TOWN.\n\n", "replace": "[[page 220]]\n\n"}
+{"find": "would allow. “At four", "replace": "[[cont]] would allow. “At four"}
+{"find": "o'clock this morning", "replace": "o’clock this morning"}
+{"find": "the nurse said.”’", "replace": "the nurse said.”"}
+{"find": "“Come downstairs,’ said David", "replace": "“Come downstairs,” said David"}
+{"find": "‘“There’s the funeral,” said the man. “Would the young lady like——”’", "replace": "“There’s the funeral,” said the man. “Would the young lady like——”"}
+{"find": "down to your mistress; and David", "replace": "down to your mistress;” and David"}
+{"find": "not even look at me,’’ the girl", "replace": "not even look at me,” the girl"}
+{"find": "heart to hear. ‘‘What have I really done?”’", "replace": "heart to hear. “What have I really done?”"}
+{"find": "‘“* Lor, come in, my", "replace": "“Lor, come in, my"}

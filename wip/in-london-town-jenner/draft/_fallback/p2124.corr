@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n116 IN LONDON TOWN.\n\nsitting by", "replace": "[[page 116]]\n\n[[cont]] sitting by"}
+{"find": "‘Cecily, do you", "replace": "“Cecily, do you"}
+{"find": "Irene isin.", "replace": "Irene is in."}
+{"find": "see her?”’", "replace": "see her?”"}
+{"find": "“T don’t care.”’", "replace": "“I don’t care.”"}
+{"find": "“JT will call her,”", "replace": "“I will call her,”"}
+{"find": "Trene came in slowly and quietly. Trene always", "replace": "Irene came in slowly and quietly. Irene always"}

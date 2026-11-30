@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n118 IN LONDON TOWN.\n\nthem", "replace": "[[page 118]]\n\n[[cont]]them"}
+{"find": "‘‘They are very beautiful,’ she", "replace": "“They are very beautiful,” she"}
+{"find": "said, ‘‘You", "replace": "said, “You"}
+{"find": "“JT don’t", "replace": "“I don’t"}
+{"find": "** At least,’’", "replace": "“At least,”"}
+{"find": "went on, ‘there", "replace": "went on, “there"}
+{"find": "flowers.”’", "replace": "flowers.”"}
+{"find": "roses,”’ he", "replace": "roses,” he"}
+{"find": "Fanny; ‘they", "replace": "Fanny; “they"}

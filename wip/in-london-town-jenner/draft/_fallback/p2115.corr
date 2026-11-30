@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 107\n\nDo not", "replace": "[[page 107]]\n\n[[cont]] Do not"}
+{"find": "““T don’t want", "replace": "“I don’t want"}
+{"find": "“T don’t know", "replace": "“I don’t know"}
+{"find": "suffering,’ she said, dreamily. ‘I cannot", "replace": "suffering,” she said, dreamily. “I cannot"}
+{"find": "Hverything will", "replace": "Everything will"}

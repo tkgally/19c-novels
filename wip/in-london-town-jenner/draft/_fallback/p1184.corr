@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n176 IN LONDON TOWN.\n\ndid not know", "replace": "[[page 176]]\n\n[[cont]] did not know"}
+{"find": "she said; ‘“‘he knew.", "replace": "she said; “he knew."}
+{"find": "‘Fortunately, he sent for me,” continued David, ‘‘for I was able", "replace": "“Fortunately, he sent for me,” continued David, “for I was able"}
+{"find": "‘He will be in prison", "replace": "“He will be in prison"}
+{"find": "‘© Tf he had known what he was about, it might be,” said David, gently; ‘but, dear", "replace": "“If he had known what he was about, it might be,” said David, gently; “but, dear"}

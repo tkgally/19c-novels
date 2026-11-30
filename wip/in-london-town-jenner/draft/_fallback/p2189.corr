@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 181\n\n", "replace": "[[page 181]]\n\n"}
+{"find": "was as happy", "replace": "[[cont]] was as happy"}
+{"find": "\n\n”\n\n“He won’t last long,’ whispered Mrs. Hiverest to her son. ‘‘How Fanny could ever like such a hop-pole of a man I cannot understand!”’", "replace": "\n\n“He won’t last long,” whispered Mrs. Everest to her son. “How Fanny could ever like such a hop-pole of a man I cannot understand!”"}
+{"find": "‘He is a very", "replace": "“He is a very"}
+{"find": "the question is —what is to", "replace": "the question is—what is to"}
+{"find": "took place at the\n\nHall the night", "replace": "took place at the Hall the night"}

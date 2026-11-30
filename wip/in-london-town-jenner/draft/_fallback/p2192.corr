@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n184 IN LONDON TOWN.\n\n", "replace": "[[page 184]]\n\n"}
+{"find": "yet disclosed to him.", "replace": "[[cont]] yet disclosed to him."}
+{"find": "the remark, “‘how old do you consider Iam?”", "replace": "the remark, “how old do you consider I am?”"}
+{"find": "with indignation. ;", "replace": "with indignation."}
+{"find": "though I do\n\n”?\n\nnot seem so", "replace": "though I do not seem so"}
+{"find": "‘You are uncommonly well preserved, of course,”’ blundered", "replace": "“You are uncommonly well preserved, of course,” blundered"}
+{"find": "dress or manner, ‘indeed, she had always insisted on her ‘‘experience ’”’ having been", "replace": "dress or manner, indeed, she had always insisted on her “experience” having been"}

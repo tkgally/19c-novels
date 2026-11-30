@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\n8 IN LONDON TOWN.", "replace": "[[page 8]]"}
+{"find": "and drove off", "replace": "[[cont]] and drove off"}

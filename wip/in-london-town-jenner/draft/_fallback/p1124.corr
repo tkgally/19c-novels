@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n116 IN LONDON TOWN.\n\n", "replace": "[[page 116]]\n\n"}
+{"find": "please me;’’", "replace": "please me;”"}
+{"find": "“You must,’ David", "replace": "“You must,” David"}
+{"find": "asIam.", "replace": "as I am."}
+{"find": "you won't have", "replace": "you won’t have"}

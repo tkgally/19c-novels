@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 113\n\nhe bought a hat.", "replace": "[[page 113]]\n\n[[cont]] he bought a hat."}
+{"find": "so he uissed seeing", "replace": "so he missed seeing"}
+{"find": "saw ‘‘Helen” again.", "replace": "saw “Helen” again."}
+{"find": "\n\nVOL. I. 8", "replace": ""}

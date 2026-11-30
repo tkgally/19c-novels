@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n248 IN LONDON TOWN.\n\nNellie, with a pout.", "replace": "[[page 248]]\n\n[[cont]] Nellie, with a pout."}
+{"find": "pout. ‘I don’t care", "replace": "pout. “I don’t care"}
+{"find": "could you ?—do you?", "replace": "could you?—do you?"}
+{"find": "care about me?”’", "replace": "care about me?”"}
+{"find": "“T think I could,’”’ she said;", "replace": "“I think I could,” she said;"}
+{"find": "rushed hallooimg on their way", "replace": "rushed hallooing on their way"}

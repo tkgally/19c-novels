@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n254 IN LONDON TOWN.", "replace": "[[page 254]]"}
+{"find": "he said feebly. ‘* Will you say", "replace": "he said feebly. “Will you say"}
+{"find": "said Mrs. Everest. ‘Theophilus,", "replace": "said Mrs. Everest. “Theophilus,"}
+{"find": "David arrived. Old Mr, Burney", "replace": "David arrived. Old Mr. Burney"}
+{"find": "‘My dear lad, my dear lad!”’ he said,", "replace": "“My dear lad, my dear lad!” he said,"}
+{"find": "‘““Oh, Uncle Theo, dear old Uncle Theo!” was all", "replace": "“Oh, Uncle Theo, dear old Uncle Theo!” was all"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n170 IN LONDON TOWN.\n\nif you will", "replace": "[[page 170]]\n\n[[cont]]if you will"}
+{"find": "‘‘Won’t you", "replace": "“Won’t you"}
+{"find": "she said. ‘‘What good", "replace": "she said. “What good"}
+{"find": "‘Neither am I?” he said. ‘Shall I", "replace": "“Neither am I?” he said. “Shall I"}
+{"find": "“Tf you like.”", "replace": "“If you like.”"}
+{"find": "tell you all: about me, and you", "replace": "tell you all about me, and you"}

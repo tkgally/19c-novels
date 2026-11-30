@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 179\n\nis a little girl", "replace": "[[page 179]]\n\n[[cont]]is a little girl"}
+{"find": "«Gone out, I believe,’ said", "replace": "“Gone out, I believe,” said"}
+{"find": "of the window, ‘“‘it is a fine", "replace": "of the window, “it is a fine"}
+{"find": "little while?”’", "replace": "little while?”"}
+{"find": "your company,’ responded", "replace": "your company,” responded"}
+{"find": "tender melancholy. ‘Are you sure you're comfortable?”", "replace": "tender melancholy. “Are you sure you’re comfortable?”"}
+{"find": "‘Very, thank you.", "replace": "“Very, thank you."}
+{"find": "to you, but— but—-—”’", "replace": "to you, but—but——”"}
+{"find": "“T know what you mean,”", "replace": "“I know what you mean,”"}

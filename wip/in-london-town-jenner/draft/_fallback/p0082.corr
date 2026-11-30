@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n74 IN LONDON TOWN.\n\nHere", "replace": "[[page 74]]\n\n[[cont]] Here"}
+{"find": "milder tone—‘As I am", "replace": "milder tone—“As I am"}
+{"find": "““The old answer,", "replace": "“The old answer,"}
+{"find": "Mr. Burney, ‘“‘you have", "replace": "Mr. Burney, “you have"}
+{"find": "‘‘In Hebrew, I suppose?”", "replace": "“In Hebrew, I suppose?”"}

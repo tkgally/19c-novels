@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n124 IN LONDON TOWN.\n\nand", "replace": "[[page 124]]\n\n[[cont]]and"}
+{"find": "“Tt will be", "replace": "“It will be"}
+{"find": "parting, ‘“‘to have", "replace": "parting, “to have"}
+{"find": "is not quite alady.", "replace": "is not <i>quite</i> a lady."}
+{"find": "lectures!’ and", "replace": "lectures!” and"}
+{"find": "‘She will be", "replace": "“She will be"}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n162 IN LONDON TOWN.\n\nanswer. Women", "replace": "[[page 162]]\n\n[[cont]] answer. Women"}
+{"find": "would reply. ‘‘Men do not", "replace": "would reply. “Men do not"}
+{"find": "risk it;’’ and", "replace": "risk it;” and"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. QAT", "replace": "[[page 247]]"}
+{"find": "heard the news, whatever it might be,", "replace": "[[cont]] heard the news, whatever it might be,"}
+{"find": "how is my uncle?”’ he asked,", "replace": "how is my uncle?” he asked,"}
+{"find": "«Ti an’t no better,’ he said.", "replace": "“’E an’t no better,” he said."}
+{"find": "Is he very all???", "replace": "Is he very ill?”"}
+{"find": "“Has, ill eneugh; e’ve ’ad a vit.”", "replace": "“Eas, ill eneugh; e’ve ’ad a vit.”"}
+{"find": "“‘What they du call peralasy,” said the man. ‘Vell down,", "replace": "“What they du call peralasy,” said the man. “Vell down,"}

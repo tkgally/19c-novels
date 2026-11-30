@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\n162 IN LONDON TOWN.\n\nlunch of bread", "replace": "[[page 162]]\n\n[[cont]] lunch of bread"}
+{"find": "out of the readingroom.", "replace": "out of the reading-room."}

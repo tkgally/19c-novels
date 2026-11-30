@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 181\n\n““My respected", "replace": "[[page 181]]\n\n“My respected"}
+{"find": "mother,’’ he said", "replace": "mother,” he said"}
+{"find": "lazily about him—‘my respected", "replace": "lazily about him—“my respected"}
+{"find": "to their offspring.”’", "replace": "to their offspring.”"}
+{"find": "““T suppose because", "replace": "“I suppose because"}
+{"find": "leaves of her spray, ‘‘and drink", "replace": "leaves of her spray, “and drink"}
+{"find": "“T don’t know about that,”", "replace": "“I don’t know about that,”"}
+{"find": "It would be an awful thing.", "replace": "It would be an awful thing.”"}

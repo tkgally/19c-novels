@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. DOF\n\n", "replace": "[[page 221]]\n\n"}
+{"find": "is almost turned.", "replace": "[[cont]] is almost turned."}
+{"find": "bit,”’ sobbed the artist. ‘‘Oh, my dear, if you would only cry, it would do you\n\n”?\n\ngood! Come in;”", "replace": "bit,” sobbed the artist. “Oh, my dear, if you would only cry, it would do you good! Come in;”"}
+{"find": "She did\n\nso in a silent", "replace": "She did so in a silent"}

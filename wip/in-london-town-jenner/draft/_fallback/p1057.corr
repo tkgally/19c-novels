@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 49", "replace": "[[page 49]]"}
+{"find": "‘No; I did not", "replace": "“No; I did not"}
+{"find": "meekly. ‘I was", "replace": "meekly. “I was"}
+{"find": "should goto London.", "replace": "should go to London."}
+{"find": "scorn. ‘‘Couldn’t you", "replace": "scorn. “Couldn’t you"}
+{"find": "to the window,\n\nVOL. II. 22", "replace": "to the window,"}

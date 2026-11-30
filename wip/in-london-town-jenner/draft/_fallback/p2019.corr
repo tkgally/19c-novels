@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. Me", "replace": "[[page 11]]"}
+{"find": "for her—helped to make", "replace": "[[cont]] for her—helped to make"}
+{"find": "Mr. Hatchard was a quite man,", "replace": "Mr. Hatchard was a <i>quite</i> man,"}
+{"find": "and a certain ‘public” round", "replace": "and a certain “public” round"}

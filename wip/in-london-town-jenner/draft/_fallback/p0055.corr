@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. AT\n\n", "replace": "[[page 47]]\n\n"}
+{"find": "““T cannot understand", "replace": "“I can<i>not</i> understand"}
+{"find": "‘¢ Well, I don’t know", "replace": "“Well, I don’t know"}
+{"find": "thoughtfully; ‘‘it never", "replace": "thoughtfully; “it never"}
+{"find": "only an\n\nuncle who pays", "replace": "only an uncle who pays"}

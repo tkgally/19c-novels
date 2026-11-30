@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n106 IN LONDON TOWN.\n", "replace": "[[page 106]]\n"}
+{"find": "general information?”’", "replace": "general information?”"}
+{"find": "‘““T—TI know a little,”", "replace": "“I—I know a little,”"}
+{"find": "here?”’ inquired", "replace": "here?” inquired"}

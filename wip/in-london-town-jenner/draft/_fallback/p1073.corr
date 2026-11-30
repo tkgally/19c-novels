@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 65", "replace": "[[page 65]]"}
+{"find": "grate, ‘“‘it may", "replace": "grate, “it may"}
+{"find": "‘“‘Ts she very young?”’ his", "replace": "“Is she very young?” his"}
+{"find": "‘““Ah! dear", "replace": "“Ah! dear"}
+{"find": "man. ‘Fanny, I", "replace": "man. “Fanny, I"}
+{"find": "can’t you,’ he", "replace": "can’t you,” he"}
+{"find": "David—‘“‘can’t you wait a little", "replace": "David—“can’t you <i>wait</i> a little"}
+{"find": "loved\n\nand trusted him. ‘‘Yes, I will wait; but, VOL. II. 23", "replace": "loved and trusted him. “Yes, I will wait; but,"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 115\n\n", "replace": "[[page 115]]\n\n"}
+{"find": "for “‘these ’ere”", "replace": "for “these ’ere”"}
+{"find": "** Dear me,", "replace": "“Dear me,"}
+{"find": "Everest!’’ said", "replace": "Everest!” said"}
+{"find": "wife. ‘‘R-r-really, _ my", "replace": "wife. “R-r-really, my"}
+{"find": "coat. ‘‘Here", "replace": "coat. “Here"}
+{"find": "‘“* B-b-but, my love, I——”", "replace": "“B-b-but, my love, I——”"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 91\n\nMiss Hatchard", "replace": "[[page 91]]\n\nMiss Hatchard"}
+{"find": "‘“T couldn’t do it for less than five\n\n”\n\npounds,” she said,", "replace": "“I couldn’t do it for less than five pounds,” she said,"}
+{"find": "“Done,” said David. ‘I shall not", "replace": "“Done,” said David. “I shall not"}
+{"find": "not succeeding very well, ‘I aim much obliged", "replace": "not succeeding very well, “I am much obliged"}
+{"find": "‘Make it like; reproduce those features, them hair, they bangles,” said David, sentimentally. ‘That is all I ask.”", "replace": "“Make it <i>like</i>; reproduce those features, them hair, they bangles,” said David, sentimentally. “That is all I ask.”"}

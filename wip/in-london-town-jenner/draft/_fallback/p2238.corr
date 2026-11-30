@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n230 IN LONDON TOWN.\n\n", "replace": "[[page 230]]\n\n"}
+{"find": "Monica”’—this to", "replace": "Monica”—this to"}
+{"find": "voice—‘thank\n\ned\n\nGod, we have found her\n\n2", "replace": "voice—“thank God, we have found her!”"}
+{"find": "‘“‘Come in, come in,” she answered; ‘bring her in", "replace": "“Come in, come in,” she answered; “bring her in"}
+{"find": "‘‘A fire!’’ he gasped; ‘‘let me take her to a fire.”’", "replace": "“A fire!” he gasped; “let me take her to a fire.”"}

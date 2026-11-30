@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 185\n\n", "replace": "[[page 185]]\n\n"}
+{"find": "that does not convey", "replace": "[[cont]] that does not convey"}
+{"find": "‘Well preserved!’ she", "replace": "“Well preserved!” she"}
+{"find": "was going off.”’", "replace": "was going off.”"}
+{"find": "‘Well, how old", "replace": "“Well, how old"}
+{"find": "“‘Forty-three,” said", "replace": "“Forty-three,” said"}
+{"find": "other account. ‘‘Forty-three, when some people", "replace": "other account. “Forty-three, when <i>some</i> people"}
+{"find": "Ah,” said David, thinking of Fiametta, and her girlish loveliness—‘ah, I don’t", "replace": "“Ah,” said David, thinking of Fiametta, and her girlish loveliness—“ah, I don’t"}
+{"find": "- “Well, really, David, of all the rude things——”’", "replace": "“Well, really, David, of all the rude things——”"}
+{"find": "‘‘T didn’t mean to be rude,” interposed David, meekly. ‘Is there", "replace": "“I didn’t mean to be rude,” interposed David, meekly. “Is there"}

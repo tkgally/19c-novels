@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 103\n\n", "replace": "[[page 103]]\n\n"}
+{"find": "“T am glad", "replace": "“I am glad"}
+{"find": "‘‘Now you", "replace": "“Now you"}
+{"find": "subject.”’", "replace": "subject.”"}

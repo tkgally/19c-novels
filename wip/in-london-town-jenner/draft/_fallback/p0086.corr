@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n78 IN LONDON TOWN.\n\nnot David", "replace": "[[page 78]]\n\n[[cont]] not David"}
+{"find": "‘‘Because I have", "replace": "“Because I have"}
+{"find": "of his olduncle. ‘‘Youneed not", "replace": "of his old uncle. “You need not"}
+{"find": "well as Mr, Burney,", "replace": "well as Mr. Burney,"}

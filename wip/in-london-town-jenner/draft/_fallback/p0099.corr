@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 91\n", "replace": "[[page 91]]\n"}
+{"find": "‘Well, however", "replace": "“Well, however"}
+{"find": "she said, ‘‘look at", "replace": "she said, “look at"}
+{"find": "**T will stand", "replace": "“I will stand"}
+{"find": "girl said; ‘that is,", "replace": "girl said; “that is,"}
+{"find": "‘¢ Worth while?", "replace": "“Worth while?"}
+{"find": "little artist. ‘‘That’s very", "replace": "little artist. “That’s very"}

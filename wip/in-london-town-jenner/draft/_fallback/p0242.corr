@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n234 IN LONDON TOWN.\n\n", "replace": "[[page 234]]\n\n"}
+{"find": "‘“M-Marlow, how do youdo?", "replace": "“M-Marlow, how do you do?"}
+{"find": "upon a chair. .", "replace": "upon a chair."}
+{"find": "«T_J_—”’ began Mr. Fowler; ‘‘really", "replace": "“I—I—” began Mr. Fowler; “really"}
+{"find": "‘‘No,” responded his visitor. ‘You", "replace": "“No,” responded his visitor. “You"}

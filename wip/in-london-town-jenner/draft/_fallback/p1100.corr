@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n92, IN LONDON TOWN.\n\n“What colour", "replace": "[[page 92]]\n\n“What colour"}
+{"find": "“* Hum—colour?", "replace": "“Hum—colour?"}
+{"find": "“Blue,” said David, promptly. ‘I know they are blue; I have seen them.”’", "replace": "“Blue,” said David, promptly. “I know they are blue; I have seen them.”"}
+{"find": "‘Well, how else would you know?” snapped Miss Hatchard. ‘Ill go bail you've seen ’em.”", "replace": "“Well, how else would you know?” snapped Miss Hatchard. “I’ll go bail you’ve seen ’em.”"}
+{"find": "“T stake my life on that,”", "replace": "“I stake my life on that,”"}
+{"find": "“T dessay. Now about her dress?’’", "replace": "“I dessay. Now about her dress?”"}
+{"find": "‘My country calls me,”’ replied David, looking at his watch, ‘calls me in the\n\nmost persistent manner,", "replace": "“My country calls me,” replied David, looking at his watch, “calls me in the most persistent manner,"}

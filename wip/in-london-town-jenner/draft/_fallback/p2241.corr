@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. O33\n\nvery ill health", "replace": "[[page 233]]\n\n[[cont]] very ill health"}
+{"find": "*“Your cousin!”’ said David, a light beginving to break", "replace": "“Your cousin!” said David, a light beginning to break"}
+{"find": "poor child?”’", "replace": "poor child?”"}
+{"find": "suspect her of haying stolen out", "replace": "suspect her of having stolen out"}
+{"find": "“JT am a stranger in this neighbourhood,” he said, speaking very slowly, ‘‘and in coming", "replace": "“I am a stranger in this neighbourhood,” he said, speaking very slowly, “and in coming"}

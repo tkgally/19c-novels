@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 235\n\nleft before", "replace": "[[page 235]]\n\n[[cont]]left before"}
+{"find": "he said. ‘I remember", "replace": "he said. “I remember"}
+{"find": "“J-T—T am an as-as-ass-”’ (“You\n\n”\n\nalways were,” muttered the visitor) ‘“assistant", "replace": "“I—I—I am an as-as-ass-” (“You always were,” muttered the visitor) “assistant"}
+{"find": "“That's a poor thing", "replace": "“That’s a poor thing"}
+{"find": "answer, ‘‘I am a professor of sociology, and also lecturer at Newton, the women’s\n\ncollege.”", "replace": "answer, “I am a professor of sociology, and also lecturer at Newton, the women’s college.”"}

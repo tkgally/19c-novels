@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 183\n\n", "replace": "[[page 183]]\n\n"}
+{"find": "Trish Church;", "replace": "[[cont]] Irish Church;"}
+{"find": "‘“‘Fanny has asked me,” said Mrs. Everest, ‘“‘to stay", "replace": "“Fanny has asked me,” said Mrs. Everest, “to stay"}
+{"find": "“‘Very kind indeed", "replace": "“Very kind indeed"}
+{"find": "““Why not?” snapped Mrs. Everest, turning upon him suddenly. ‘Do you suppose Fanny has no more affection for me, or I for her, than you have?”’\n\n79:\n\n““T was thinking of her,” said David, meekly. ‘‘Of course I have", "replace": "“Why not?” snapped Mrs. Everest, turning upon him suddenly. “Do you suppose Fanny has no more affection for me, or I for her, than you have?”\n\n“I was thinking of her,” said David, meekly. “Of course I have"}
+{"find": "fiddlestick!”’ said Mrs. Everest", "replace": "fiddlestick!” said Mrs. Everest"}
+{"find": "his mother had\n\nsome plan", "replace": "his mother had some plan"}

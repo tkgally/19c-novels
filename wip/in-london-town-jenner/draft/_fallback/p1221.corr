@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 213\n\nagain, his face", "replace": "[[page 213]]\n\n[[cont]] again, his face"}
+{"find": "“Tt’s all right,” he said nervously, and in an excited manner. ‘I dropped my— my purse,”", "replace": "“It’s all right,” he said nervously, and in an excited manner. “I dropped my—my purse,”"}
+{"find": "‘“‘T will ring for somebody to take you out,” he said, suiting the action to the word. ‘I don’t leave this place again.”’", "replace": "“I will ring for somebody to take you out,” he said, suiting the action to the word. “I don’t leave this place again.”"}
+{"find": "“Ag you will,”", "replace": "“As you will,”"}

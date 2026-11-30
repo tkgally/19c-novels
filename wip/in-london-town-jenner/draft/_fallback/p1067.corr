@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 59\n\nhere he", "replace": "[[page 59]]\n\n[[cont]]here he"}
+{"find": "unawares—‘‘women, my dear lad, are very extraordinary creatures.”’", "replace": "unawares—“women, my dear lad, are very extraordinary creatures.”"}
+{"find": "kept for show,”’ said", "replace": "kept for show,” said"}
+{"find": "humour—‘‘then a man", "replace": "humour—“then a man"}
+{"find": "“Me! Oh dear, no!’ cried", "replace": "“Me! Oh dear, no!” cried"}
+{"find": "“Nor you to them?”’ he", "replace": "“Nor you to them?” he"}
+{"find": "“Oh dear me, no!”’ answered", "replace": "“Oh dear me, <i>no!</i>” answered"}
+{"find": "before. ““No, David;", "replace": "before. “No, David;"}

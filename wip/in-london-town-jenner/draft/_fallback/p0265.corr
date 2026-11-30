@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 257\n\nman is", "replace": "[[page 257]]\n\n[[cont]] man is"}
+{"find": "Helen’s.”’", "replace": "Helen’s.”"}
+{"find": "called ‘Helen! Helen!”’ from", "replace": "called “Helen! Helen!” from"}
+{"find": "\n\nVOU IL. 17", "replace": ""}

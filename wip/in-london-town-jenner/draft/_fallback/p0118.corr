@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n110 IN LONDON TOWN.\n\nvery neat,”", "replace": "[[page 110]]\n\n[[cont]] very neat,”"}
+{"find": "head again. ‘‘Women ought", "replace": "head again. “Women ought"}
+{"find": "she said, ‘‘come quickly with me. Mr. Daffy the poet is walking about just outside, and I do so want", "replace": "she said, “come quickly with me. Mr. Daffy the poet is walking about just outside, and I do <i>so</i> want"}
+{"find": "Mr. Fowler, and he\n\nees\n\nhas been so kind, he is", "replace": "Mr. Fowler, and he has been so kind, he is—”"}

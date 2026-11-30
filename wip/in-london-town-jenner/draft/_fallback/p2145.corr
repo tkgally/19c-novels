@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 137\n\nhour or so", "replace": "[[page 137]]\n\n[[cont]] hour or so"}
+{"find": "back. ‘“B-b-but", "replace": "back. “B-b-but"}
+{"find": "right again now.”’", "replace": "right again now.”"}
+{"find": "said David; ‘I am fond", "replace": "said David; “I am fond"}
+{"find": "“T will never rest,’ he said", "replace": "“I will never rest,” he said"}
+{"find": "the fire—‘‘TI will never rest until I have found her.’’", "replace": "the fire—“I will never rest until I have found her.”"}

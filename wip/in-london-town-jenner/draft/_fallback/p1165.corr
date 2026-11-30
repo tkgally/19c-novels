@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 157\n\na gentleman!", "replace": "[[page 157]]\n\n[[cont]]a gentleman!"}
+{"find": "with them. The erovelling, gutter-bred, low-born, plebeian tradesmen!”’", "replace": "with them. The grovelling, gutter-bred, low-born, plebeian tradesmen!”"}
+{"find": "“‘What does it matter what they say?”’ she asked,", "replace": "“What does it matter what they say?” she asked,"}
+{"find": "“TJ tell you they insult me;", "replace": "“I tell you they insult me;"}

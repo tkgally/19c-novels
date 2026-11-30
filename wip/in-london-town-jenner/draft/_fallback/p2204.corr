@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n196 IN LONDON TOWN.\n\n", "replace": "[[page 196]]\n\n"}
+{"find": "fiantly at him", "replace": "[[cont]] fiantly at him"}
+{"find": "“JT withdraw my expressions of last night,” he said gravely; ‘they were spoken", "replace": "“I withdraw my expressions of last night,” he said gravely; “they were spoken"}
+{"find": "“Tt is for your sake", "replace": "“It is for your sake"}
+{"find": "“‘T hope you will", "replace": "“I hope you will"}
+{"find": "she said. ‘‘You will be better without\n\nme.”", "replace": "she said. “You will be better without me.”"}

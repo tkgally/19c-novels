@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n172 IN LONDON TOWN.\n\nthe girl.", "replace": "[[page 172]]\n\n[[cont]]the girl."}
+{"find": "that lady; ‘and what ‘ull your", "replace": "that lady; “and what ’ull your"}
+{"find": "that for a young gent and a young", "replace": "that for a <i>young</i> gent and a young"}
+{"find": "walking about ain’t——”’", "replace": "walking about ain’t——”"}
+{"find": "Italian eyes. ‘Do you see,” she said, “‘if by keeping", "replace": "Italian eyes. “Do you see,” she said, “if by keeping"}

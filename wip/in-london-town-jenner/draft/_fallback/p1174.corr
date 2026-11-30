@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n166 IN LONDON TOWN.\n\nher that David", "replace": "[[page 166]]\n\n[[cont]] her that David"}
+{"find": "““Oh yes,” echoed the bride, enthusiastically, clasping her hands. ‘And do you know, he actually sent me yesterday some roses, swch lovely ones, and a basket of fruit. I think he is just dehghtful, don’t you?”", "replace": "“Oh yes,” echoed the bride, enthusiastically, clasping her hands. “And do you know, he actually sent me yesterday some roses, <i>such</i> lovely ones, and a basket of fruit. I think he is just delightful, don’t you?”"}
+{"find": "alarm. ‘*«T think he is lazy, shuftling, and scoffing.", "replace": "alarm. “I think he is lazy, shuffling, and scoffing."}
+{"find": "““Good gracious!’’ said Nellie, considerably puzzled by the words and the tone. ‘Of course, that is what makes him so nice; he is a gentleman. Don’t you like gentlemen?”’", "replace": "“Good gracious!” said Nellie, considerably puzzled by the words and the tone. “Of course, that is what makes him so nice; he is a gentleman. Don’t you like gentlemen?”"}
+{"find": "‘‘No. I would", "replace": "“No. I would"}
+{"find": "figure up. ‘‘Sweep my Frederick", "replace": "figure up. “Sweep my Frederick"}

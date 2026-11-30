@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 29\n\nhead.", "replace": "[[page 29]]\n\n[[cont]]head."}
+{"find": "head. ‘I must not", "replace": "head. “I must not"}
+{"find": "if you will.’", "replace": "if you will.”"}
+{"find": "hurriedly. ‘‘But, David,", "replace": "hurriedly. “But, David,"}
+{"find": "at her. ‘‘Now my", "replace": "at her. “Now my"}

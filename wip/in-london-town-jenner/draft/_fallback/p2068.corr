@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n60 IN LONDON TOWN. |\n\n“Tn", "replace": "[[page 60]]\n\n“In"}
+{"find": "place,’ said David. ‘Please", "replace": "place,” said David. “Please"}
+{"find": "to please\n\nRogers.” “Oh dear,", "replace": "to please Rogers.”\n\n“Oh dear,"}
+{"find": "into the hall. ‘‘He might", "replace": "into the hall. “He might"}

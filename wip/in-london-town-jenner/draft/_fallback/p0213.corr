@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 208\n\nfrom newspapers", "replace": "[[page 205]]\n\n[[cont]]from newspapers"}
+{"find": "anti-vaccination, antidrink, anti-aristocracy, anti-sense, antieverything", "replace": "anti-vaccination, anti-drink, anti-aristocracy, anti-sense, anti-everything"}

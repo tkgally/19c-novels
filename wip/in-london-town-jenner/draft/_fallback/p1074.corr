@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n66 IN LONDON TOWN.\n\nUncle Theo,", "replace": "[[page 66]]\n\n[[cont]]Uncle Theo,"}
+{"find": "David’s gomg away", "replace": "David’s going away"}
+{"find": "“‘T need not", "replace": "“I need not"}
+{"find": "pain— a few days", "replace": "pain—“a few days"}
+{"find": "‘Ave in evum,’", "replace": "‘Ave in ævum,’"}

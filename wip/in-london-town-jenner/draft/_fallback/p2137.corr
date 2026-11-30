@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 129\n\nevening the", "replace": "[[page 129]]\n\n[[cont]] evening the"}
+{"find": "“‘There is only", "replace": "“There is only"}
+{"find": "of tea,’’ said", "replace": "of tea,” said"}
+{"find": "premises. ‘‘And, Frederick, I do not see", "replace": "premises. “And, Frederick, I do <i>not</i> see"}
+{"find": "keep thejmeat.”", "replace": "keep the meat.”"}
+{"find": "‘“N-n-nor do I,", "replace": "“N-n-nor do I,"}
+{"find": "rather spacious.”’", "replace": "rather spacious.”"}
+{"find": "The road is in a\n\n?\n\nshocking condition;’’ and", "replace": "The road is in a shocking condition;” and"}
+{"find": "‘‘There is a cab", "replace": "“There is a cab"}
+{"find": "remarked, ‘‘and the man", "replace": "remarked, “and the man"}
+{"find": "things about the\n\nVOL. III. 43", "replace": "things about the"}

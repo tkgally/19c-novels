@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 191\n\n", "replace": "[[page 191]]\n\n"}
+{"find": "was no matter", "replace": "[[cont]] was no matter"}
+{"find": "“Dear Fanny,’’ he said", "replace": "“Dear Fanny,” he said"}
+{"find": "somewhere in a corner\n\nby the altar rails", "replace": "somewhere in a corner by the altar rails"}

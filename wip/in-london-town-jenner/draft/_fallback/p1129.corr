@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 121\n\n", "replace": "[[page 121]]\n\n"}
+{"find": "“‘T shouldn’t", "replace": "“I shouldn’t"}
+{"find": "herself; ‘‘only to ycu.’”’", "replace": "herself; “only to you.”"}
+{"find": "** You should", "replace": "“You should"}
+{"find": "anybody,” said David; ‘‘it", "replace": "anybody,” said David; “it"}
+{"find": "is very. queer.”’", "replace": "is very queer.”"}
+{"find": "‘So would you", "replace": "“So would you"}
+{"find": "her life,’ retorted", "replace": "her life,” retorted"}
+{"find": "door. ‘‘You", "replace": "door. “You"}
+{"find": "won’t you?”’", "replace": "won’t you?”"}
+{"find": "yes, Tll see", "replace": "yes, I’ll see"}
+{"find": "artist; ‘“‘and", "replace": "artist; “and"}

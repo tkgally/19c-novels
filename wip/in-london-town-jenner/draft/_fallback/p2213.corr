@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 205\n\ndilated,", "replace": "[[page 205]]\n\n[[cont]] dilated,"}
+{"find": "““My poor child!’ he said tenderly, “T had", "replace": "“My poor child!” he said tenderly, “I had"}
+{"find": "she gasped. ‘‘Have you", "replace": "she gasped. “Have you"}
+{"find": "you are to\n\n”\n\nme as one of my own daughters;’’", "replace": "you are to me as one of my own daughters;”"}
+{"find": "this patheticeyed girl", "replace": "this pathetic-eyed girl"}
+{"find": "‘‘T have been investigating,’ he said", "replace": "“I have been investigating,” he said"}

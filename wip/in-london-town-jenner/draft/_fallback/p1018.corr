@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n10 IN LONDON TOWN.", "replace": "[[page 10]]"}
+{"find": "old rector, with a beaming", "replace": "[[cont]] old rector, with a beaming"}
+{"find": "delight. ‘‘Ha, ha! not", "replace": "delight. “Ha, ha! not"}
+{"find": "see us again.”’", "replace": "see us again.”"}
+{"find": "“Tt is delightful", "replace": "“It is delightful"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 9", "replace": "[[page 9]]"}
+{"find": "don’t want no trouble", "replace": "[[cont]] don’t want no trouble"}
+{"find": "away to her;”’ and she", "replace": "away to <i>her</i>;” and she"}
+{"find": "her own handiwork, ‘“‘smirk so", "replace": "her own handiwork, “smirk so"}
+{"find": "“Fiametta will have some money, too, she went on. ‘Oh, he\n\nis a good one, that heir! Treated as his\n\n<e)\n\nI reckon, now,\n\nown daughter, he said she should be;", "replace": "“Fiametta will have some money, too, I reckon, now,” she went on. “Oh, he is a good one, that <i>heir</i>! Treated as his own daughter, he said she should be;"}

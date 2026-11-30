@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n278 IN LONDON TOWN.", "replace": "[[page 278]]"}
+{"find": "shipping me,” she said", "replace": "[[cont]] shipping me,” she said"}
+{"find": "*“So Ido,” he said. ‘‘Regina Ceeli;’”’ and", "replace": "“So I do,” he said. “<i>Regina Cœli</i>;” and"}
+{"find": "timidly, ‘‘I have been", "replace": "timidly, “I have been"}
+{"find": "‘*No,” he said; ‘‘terribly", "replace": "“No,” he said; “terribly"}
+{"find": "‘*T thought,” she faltered, ‘‘that death was better than dishonour.”’", "replace": "“I thought,” she faltered, “that death was better than dishonour.”"}
+{"find": "“T am so ignorant,’”’ she said;", "replace": "“I am so ignorant,” she said;"}
+{"find": "‘What is that?” said David. ‘‘Some", "replace": "“What is that?” said David. “Some"}

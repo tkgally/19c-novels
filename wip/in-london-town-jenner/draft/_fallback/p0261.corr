@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 253\n\n", "replace": "[[page 253]]\n\n"}
+{"find": "“JT don’t want", "replace": "“I don’t want"}
+{"find": "said Nellie. ‘And, oh,", "replace": "said Nellie. “And, oh,"}
+{"find": "and——”’", "replace": "and——”"}
+{"find": "‘But we haven’t", "replace": "“But we haven’t"}
+{"find": "“But I have,” said Miss Markham,", "replace": "“But I <i>have</i>,” said Miss Markham,"}
+{"find": "before her. ‘“‘Philippina ’’—to one of her friends—‘have you a pencil?", "replace": "before her. “Philippina”—to one of her friends—“<i>have</i> you a pencil?"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n208 IN LONDON TOWN.\n\nI believe", "replace": "[[page 208]]\n\n[[cont]]I believe"}
+{"find": "‘© W-w-w-well,”", "replace": "“W-w-w-well,”"}
+{"find": "contrast, ‘‘I—I don’t", "replace": "contrast, “I—I don’t"}
+{"find": "‘*T—_I__I really", "replace": "“I—I—I really"}
+{"find": "Fowler. ‘‘W-won’t", "replace": "Fowler. “W-won’t"}
+{"find": "Everest? I—lI am sure", "replace": "Everest? I—I am sure"}
+{"find": "“T can quite imagine", "replace": "“I can quite imagine"}
+{"find": "‘““N-n-no, no; I mean laugh at her again. Hverest, you really are so very quick.”\n\n”\n\n“My dear boy,” said David, taking his\n\npipe from his mouth and looking earnestly", "replace": "“N-n-no, no; I mean laugh at her again. Everest, you really are so very quick.”\n\n“My dear boy,” said David, taking his pipe from his mouth and looking earnestly"}

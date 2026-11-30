@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n92 IN LONDON TOWN.\n\nas steady as a rock.", "replace": "[[page 92]]\n\n[[cont]] as steady as a rock."}
+{"find": "““T never see", "replace": "“I never see"}
+{"find": "For an. instant", "replace": "For an instant"}
+{"find": "“No; Iam English", "replace": "“No; I am English"}
+{"find": "know ’em,”’ responded", "replace": "know ’em,” responded"}

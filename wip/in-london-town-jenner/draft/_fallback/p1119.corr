@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 111\n\n*“Oh,", "replace": "[[page 111]]\n\n“Oh,"}
+{"find": "table?”’", "replace": "table?”"}
+{"find": "“Dear me!”’", "replace": "“Dear me!”"}
+{"find": "them. ‘‘W-w-why,", "replace": "them. “W-w-why,"}
+{"find": "thoughtful of ~ him!", "replace": "thoughtful of him!"}
+{"find": "how y-v-very kind", "replace": "how v-v-very kind"}
+{"find": "“'T-¢-that,’’", "replace": "“T-t-that,”"}
+{"find": "bashfully, ‘‘is", "replace": "bashfully, “is"}
+{"find": "I—I—TI don’t", "replace": "I—I—I don’t"}

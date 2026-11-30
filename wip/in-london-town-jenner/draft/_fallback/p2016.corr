@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n8 IN LONDON TOWN.", "replace": "[[page 8]]"}
+{"find": "in two months. Lor,", "replace": "[[cont]] in two months. Lor,"}
+{"find": "“T am sure you deserve", "replace": "“I am sure you deserve"}
+{"find": "strange nusses!’’ cried", "replace": "strange nusses!” cried"}
+{"find": "remembrance of the “‘monthlies,’’ several", "replace": "remembrance of the “monthlies,” several"}
+{"find": "Harcourt Street. ‘No, no strange nusses forme. I can manage the poor dear—and the last night, too\n\nAnd so Mr. Thorold departed.\n\nHe had only just gone, when David’s telegram was brought. Miss Hatchard\n\n(e\n\nread it in some surprise.", "replace": "Harcourt Street. “No, no strange nusses for me. I can manage the poor dear—and the last night, too!”\n\nAnd so Mr. Thorold departed.\n\nHe had only just gone, when David’s telegram was brought. Miss Hatchard read it in some surprise."}
+{"find": "she mused. ‘‘Gone off,", "replace": "she mused. “Gone off,"}

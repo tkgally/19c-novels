@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n118 IN LONDON TOWN.\n\namount of ignorance", "replace": "[[page 118]]\n\n[[cont]] amount of ignorance"}
+{"find": "“JT am so glad", "replace": "“I am so glad"}
+{"find": "dusty museum, “TI was afraid you would forget all about abit", "replace": "dusty museum. “I was afraid you would forget all about it.”"}
+{"find": "“T_I that is,", "replace": "“I—I that is,"}
+{"find": "anything else,’’ Mr.", "replace": "anything else,” Mr."}

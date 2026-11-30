@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 101\n", "replace": "[[page 101]]\n"}
+{"find": "elbow, ‘Oh, if you", "replace": "elbow, “Oh, if you"}
+{"find": "‘‘specimens”’ before", "replace": "“specimens” before"}
+{"find": "continued, ‘‘can you tell me anything about paleontological conchology?”’", "replace": "continued, “can you tell me anything about palæontological conchology?”"}

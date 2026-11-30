@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 53\n\nas sharply", "replace": "[[page 53]]\n\n[[cont]] as sharply"}
+{"find": "playful ‘“scrouge”’ of", "replace": "playful “scrouge” of"}
+{"find": "for the ‘*“scrouge;’’ for", "replace": "for the “scrouge;” for"}
+{"find": "“bring him to,”’ as he", "replace": "“bring him to,” as he"}
+{"find": "came ‘to,’’ for the", "replace": "came “to,” for the"}

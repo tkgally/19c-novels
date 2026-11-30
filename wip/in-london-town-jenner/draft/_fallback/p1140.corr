@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n132 IN LONDON TOWN.\n\nincrement.", "replace": "[[page 132]]\n\n[[cont]]increment."}
+{"find": "pay up the unearned decrement when it comes", "replace": "pay up the unearned <i>decrement</i> when it comes"}
+{"find": "any of them, You know", "replace": "any of them. You know"}
+{"find": "very well that all property is theft.”", "replace": "very well that <i>all</i> property is theft.”"}
+{"find": "““T don’t know anything", "replace": "“I don’t know anything"}
+{"find": "c’est la vol.’”’", "replace": "c’est la vol.’”"}
+{"find": "“JT don’t know Mr. Proudhon,” said David, ‘‘but if he is a real Frenchman he probably said ‘de vol’; but that again", "replace": "“I don’t know Mr. Proudhon,” said David, “but if he is a real Frenchman he probably said ‘<i>le vol</i>’; but that again"}
+{"find": "called the Bible —discountenanced", "replace": "called the Bible—discountenanced"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 185\n\nyear.", "replace": "[[page 185]]\n\n[[cont]]year."}
+{"find": "very ‘andy,’ said Miss Hatchard, slowly, ‘‘very ‘andy; but", "replace": "very ’andy,” said Miss Hatchard, slowly, “very ’andy; but"}
+{"find": "** Lor, why", "replace": "“Lor, why"}
+{"find": "thoughtfully. ‘‘We were going", "replace": "thoughtfully. “We were going"}

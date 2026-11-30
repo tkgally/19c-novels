@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nA? IN LONDON TOWN.", "replace": "[[page 42]]"}
+{"find": "“T must go back,”", "replace": "“I must go back,”"}
+{"find": "“Not at once?’’", "replace": "“Not at once?”"}
+{"find": "lightly. ‘‘I am", "replace": "lightly. “I am"}
+{"find": "‘‘Tdo not see", "replace": "“I do not see"}
+{"find": "answered. ‘‘Nobody", "replace": "answered. “Nobody"}

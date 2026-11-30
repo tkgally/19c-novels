@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n266 IN LONDON TOWN.\n\n", "replace": "[[page 266]]\n\n"}
+{"find": "angrily. “Tf you don’t", "replace": "angrily. “If you don’t"}
+{"find": "‘¢Oh no, dear aunt, J must do that!” cried the girl, clasping her hand. ‘Please", "replace": "“Oh no, dear aunt, I must do that!” cried the girl, clasping her hand. “Please"}
+{"find": "“Tt’s for your own good, Helen,”’ said her aunt, preparing to leave the room. ‘‘Now, don’t cry,", "replace": "“It’s for your own good, Helen,” said her aunt, preparing to leave the room. “Now, don’t cry,"}
+{"find": "must not see that dreadful", "replace": "must <i>not</i> see that dreadful"}
+{"find": "“Tl never speak", "replace": "“I’ll never speak"}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\n60 IN LONDON TOWN.\n\nafter my", "replace": "[[page 60]]\n\n[[cont]]after my"}
+{"find": "thought——”’", "replace": "thought——”"}
+{"find": "David. ‘Uncle Theo,", "replace": "David. “Uncle Theo,"}
+{"find": "success?”’", "replace": "success?”"}
+{"find": "“TI can’t say", "replace": "“I can’t say"}
+{"find": "slowly. ‘‘You see,", "replace": "slowly. “You see,"}
+{"find": "‘‘Well, no,", "replace": "“Well, no,"}
+{"find": "‘But, my dear", "replace": "“But, my dear"}
+{"find": "astonishment—‘‘oh, my", "replace": "astonishment—“oh, my"}
+{"find": "mean that?”’", "replace": "mean that?”"}
+{"find": "“‘T haven’t any", "replace": "“I haven’t any"}
+{"find": "yawning. ‘I wish", "replace": "yawning. “I wish"}

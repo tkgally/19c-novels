@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 149\n\n““T want", "replace": "[[page 149]]\n\n“I want"}
+{"find": "fire, “it ’ard;", "replace": "fire, “’it ’ard;"}
+{"find": "asked aloud. ;", "replace": "asked aloud."}
+{"find": "““T have been nearly three months without a word of her,’’ said", "replace": "“I have been nearly three months without a word of her,” said"}
+{"find": "desperate. ‘‘Miss Hatchard", "replace": "desperate. “Miss Hatchard"}
+{"find": "‘““Oh yes, she is", "replace": "“Oh yes, she is"}
+{"find": "coolly. ‘‘Perhaps you", "replace": "coolly. “Perhaps you"}
+{"find": "humbly, ‘“‘I don’t", "replace": "humbly, “I don’t"}
+{"find": "‘*Oh, don’t you be", "replace": "“Oh, don’t you be"}

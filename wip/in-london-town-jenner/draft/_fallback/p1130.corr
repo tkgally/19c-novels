@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n122 IN LONDON TOWN.\n\nabout", "replace": "[[page 122]]\n\n[[cont]]about"}
+{"find": "‘‘M-m-my dear", "replace": "“M-m-my dear"}
+{"find": "furiously, ‘‘is", "replace": "furiously, “is"}
+{"find": "“Allright; you", "replace": "“All right; you"}
+{"find": "David. ‘‘You", "replace": "David. “You"}
+{"find": "“« W-w-won’t", "replace": "“W-w-won’t"}
+{"find": "‘“‘T can’t stay now,’’", "replace": "“I can’t stay now,”"}
+{"find": "watch; ‘“‘T’ll come", "replace": "watch; “I’ll come"}
+{"find": "evening.”’", "replace": "evening.”"}

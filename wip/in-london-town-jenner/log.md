@@ -4,7 +4,7 @@ IA: `inlondontownnove01jenn` (Vol. I, 306 leaves), `inlondontownnove02jenn` (Vol
 Eligibility: re-checked 2026-11-30 (`data/queue.json`, `blog_2021` #28): original English novel published in 1884 under pseudonym “Katharine Lee” (London: Richard Bentley and Son, 3 vols., first ed.; Kitty Lee [Katharine] Jenner, née Rawlings, 1853–1936). Complete, crisp 500 ppi UIUC `_jp2.zip` scans for all three volumes; not on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or VWWP (Celebration of Women Writers and Penn Online Books Page link only to HathiTrust/Google page images); Google Search confirms only the 1884 Bentley edition and modern POD scan replicas (Forgotten Books, British Library Historical Print Editions).
 
 ## Status
-Stage reached: Stage 1 complete (all 23 contact sheets + 50+ full leaves inspected, 19 parts cached to Drive subfolder `1NNjHcDRK6SAkQMkoqkZYJmfvnKGm44gV`, crimson cloth `cover.jpg` cropped and verified) | Next step: Stage 2 Pro drafting (`834` leaves).
+Stage reached: Stage 2 complete (`834/834` drafted & normalized: 88 Pro direct + 746 `ocr_fallback.py` with 0 skipped patches) | Next step: Stage 3 Flash second-pass verification + blind Pro judge.
 
 ## Page map
 - **Volume I (`p0000`–`p0305`, 306 leaves):**
@@ -34,6 +34,7 @@ Stage reached: Stage 1 complete (all 23 contact sheets + 50+ full leaves inspect
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-11-30 | `gemini-pro` + `ocr_fallback.py` (`tesseract` + `gemini-pro` JSONL) | 834 (`p0005`–`p0293`, `p1005`–`p1263`, `p2005`–`p2290`) | 88 Pro direct + 746 `ocr_fallback.py` after widespread recitation filter blocks across all 3 volumes; 0 skipped patches after fixing 12 exact-match/adjacent-page items; normalized |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

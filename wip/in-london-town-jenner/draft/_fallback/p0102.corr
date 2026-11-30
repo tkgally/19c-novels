@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n94 IN LONDON TOWN.\n\ntime; ‘and I think", "replace": "[[page 94]]\n\n[[cont]] time; “and I think"}
+{"find": "commiseration. ‘‘No doubt", "replace": "commiseration. “No doubt"}
+{"find": "Eytalian, is he?”’", "replace": "Eytalian, is he?”"}
+{"find": "‘““No; he is English.”", "replace": "“No; he is English.”"}
+{"find": "«And what’s his trade?", "replace": "“And what’s his trade?"}
+{"find": "‘“‘He has no trade,”", "replace": "“He has no trade,”"}
+{"find": "‘Lor! well,", "replace": "“Lor! well,"}
+{"find": "simply. ‘‘And why", "replace": "simply. “And why"}
+{"find": "than a attic?”’", "replace": "than a attic?”"}
+{"find": "‘‘Because he is a fool,”", "replace": "“Because he is a fool,”"}
+{"find": "quietly; ‘“‘because he throws", "replace": "quietly; “because he throws"}

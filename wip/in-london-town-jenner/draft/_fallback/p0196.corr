@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n188 IN LONDON TOWN.\n\ncouldn’t he", "replace": "[[page 188]]\n\n[[cont]]couldn’t he"}
+{"find": "talking all’is nonsense", "replace": "talking all ’is nonsense"}
+{"find": "*“Come in,”", "replace": "“Come in,”"}
+{"find": "all the evening?”’", "replace": "all the evening?”"}
+{"find": "delighted. ‘For Mr.", "replace": "delighted. “For Mr."}

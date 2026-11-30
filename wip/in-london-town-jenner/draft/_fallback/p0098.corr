@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n90 IN LONDON TOWN.\n", "replace": "[[page 90]]\n"}
+{"find": "paint-brush. ‘Most girls", "replace": "paint-brush. “Most girls"}
+{"find": "‘** No,” said", "replace": "“No,” said"}
+{"find": "reply. ‘‘What are you", "replace": "reply. “What are you"}
+{"find": "‘* Nothing,” said", "replace": "“Nothing,” said"}
+{"find": "in the air. ‘Well, I never!", "replace": "in the air. “Well, I never!"}
+{"find": "that picture?”’ she continued", "replace": "that picture?” she continued"}
+{"find": "she said; ‘it’s badly", "replace": "she said; “it’s badly"}

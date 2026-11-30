@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n236 IN LONDON TOWN.\n\n", "replace": "[[page 236]]\n\n"}
+{"find": "carelessly; ‘‘it was", "replace": "carelessly; “it was"}
+{"find": "Mr. Fowler. ‘I shouldn’t", "replace": "Mr. Fowler. “I shouldn’t"}
+{"find": "“T saw you", "replace": "“I saw you"}
+{"find": "he said; ‘‘a nice", "replace": "he said; “a nice"}
+{"find": "“Hasn't M-m-m-miss", "replace": "“Hasn’t M-m-m-miss"}

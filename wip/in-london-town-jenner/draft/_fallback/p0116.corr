@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\n108 IN LONDON TOWN.\n\n—feminine;", "replace": "[[page 108]]\n\n[[cont]] —feminine;"}
+{"find": "““T am so glad you think so,\n\n”\n\nshe said with a little sigh. ‘“‘I never mention", "replace": "“I am so glad you think so,” she said with a little sigh. “I never mention"}

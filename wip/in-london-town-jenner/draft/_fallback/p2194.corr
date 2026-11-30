@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n186 IN LONDON TOWN.\n\n", "replace": "[[page 186]]\n\n"}
+{"find": "lady of forty-three", "replace": "[[cont]] lady of forty-three"}
+{"find": "youthful bride?”’", "replace": "youthful bride?”"}
+{"find": "‘Really, David", "replace": "“Really, David"}
+{"find": "to you ona matter", "replace": "to you on a matter"}
+{"find": "for many years; ’,and Mrs. Hiverest, from", "replace": "for many years;” and Mrs. Everest, from"}
+{"find": "“J did not know", "replace": "“I did not know"}
+{"find": "answered David; ‘it’s very", "replace": "answered David; “it’s very"}
+{"find": "“Tt would serve you right if I did not.", "replace": "“It would serve you right if I did not"}

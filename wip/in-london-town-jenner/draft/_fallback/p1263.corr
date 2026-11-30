@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 255", "replace": "[[page 255]]"}
+{"find": "knelt beside the bed", "replace": "[[cont]] knelt beside the bed"}
+{"find": "“My dear lad, my dear lad!”’ the old man said,", "replace": "“My dear lad, my dear lad!” the old man said,"}
+{"find": "stiffened mouth, ‘“Nunc dimittis servum tuum, Domine, secundum verbum tuum, in pace!”", "replace": "stiffened mouth, “<i>Nunc dimittis servum tuum, Domine, secundum verbum tuum, in pace!</i>”"}
+{"find": "\n\n?\n\n“Davie,” said Mr. Burney at last, in his muffled indistinct voice, ‘Davie, I should like to know what you have settled\n\nabout the Gallican Sacramentary?”\n\nPRINTED BY WILLIAM CLOWES AND SONS, LIMITED, LONDON AND BECCLES. GC. & Co.", "replace": "\n\n“Davie,” said Mr. Burney at last, in his muffled indistinct voice, “Davie, I should like to know what you have settled about the Gallican Sacramentary?”\n\n[[center]] PRINTED BY WILLIAM CLOWES AND SONS, LIMITED, LONDON AND BECCLES.\n\n[[right]] <i>G. C. & Co.</i>"}

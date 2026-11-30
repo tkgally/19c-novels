@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n4 IN LONDON TOWN.", "replace": "[[page 4]]"}
+{"find": "yesterday that David", "replace": "[[cont]] yesterday that David"}
+{"find": "‘‘Some papistical place of worship!” said Mrs. Everest, angrily. ‘‘I have no doubt his uncle’s teaching has led him there often enough. I am sure,” she added, with a deep sigh, ‘“‘I have often", "replace": "“Some papistical place of worship!” said Mrs. Everest, angrily. “I have no doubt his uncle’s teaching has led him there often enough. I am sure,” she added, with a deep sigh, “I have often"}

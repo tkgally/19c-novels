@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n6 IN LONDON TOWN.", "replace": "[[page 6]]"}
+{"find": "that old Sir John Thorold", "replace": "[[cont]] that old Sir John Thorold"}
+{"find": "‘‘Lor, now!” said", "replace": "“Lor, now!” said"}
+{"find": "very wide; ‘“‘and to think", "replace": "very wide; “and to think"}
+{"find": "‘“« His losses and his", "replace": "“His losses and his"}
+{"find": "Mr. Thorold, sadly. ‘Poor fellow!", "replace": "Mr. Thorold, sadly. “Poor fellow!"}
+{"find": "‘‘T’m a going to sit up", "replace": "“I’m a going to sit up"}
+{"find": "stoutly. ‘You jes go", "replace": "stoutly. “You jes go"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 105\n\nwould be dreadful", "replace": "[[page 105]]\n\n[[cont]] would be dreadful"}
+{"find": "whisper, “‘J_I am not quite sure, but I think it’s about shells.”’", "replace": "whisper, “I—I am not quite sure, but I <i>think</i> it’s about shells.”"}
+{"find": "nice!”’ cried the girl. ‘Shells are", "replace": "nice!” cried the girl. “Shells are"}
+{"find": "‘But these have", "replace": "“But these have"}
+{"find": "what they are,’ said", "replace": "what they are,” said"}

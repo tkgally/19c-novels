@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n92. IN LONDON TOWN.\n\nlisten", "replace": "[[page 22]]\n\n[[cont]] listen"}
+{"find": "“Tf I am", "replace": "“If I am"}
+{"find": "said David. ‘‘Besides, nonsense", "replace": "said David. “Besides, nonsense"}
+{"find": "“God grant it!’’ he replied. ‘I only", "replace": "“God grant it!” he replied. “I only"}
+{"find": "“Tt was what I asked you to do,” she said angrily; ‘“‘but, there", "replace": "“It was what <i>I</i> asked you to do,” she said angrily; “but, there"}
+{"find": "one great wish, ‘let me hope", "replace": "one great wish, “let me hope"}

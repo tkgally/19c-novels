@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 113\n\noh,", "replace": "[[page 113]]\n\n[[cont]]oh,"}
+{"find": "slippers?”’", "replace": "slippers?”"}
+{"find": "“Oh, Frederick!’ and", "replace": "“Oh, Frederick!” and"}
+{"find": "face; ‘oh,", "replace": "face; “oh,"}
+{"find": "wives always put", "replace": "wives <i>always</i> put"}
+{"find": "home. T know", "replace": "home. I know"}
+{"find": "‘Good wives", "replace": "“Good wives"}
+{"find": "said; «and", "replace": "said; “and"}
+{"find": "good wife.”’", "replace": "good wife.”"}
+{"find": "she was, They", "replace": "she was. They"}
+{"find": "\n\nVOL. Il. 26", "replace": ""}

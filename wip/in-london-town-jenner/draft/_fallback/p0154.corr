@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n146 IN LONDON TOWN.\n\n“JT have come to tell you that the\n\nartist who lives", "replace": "[[page 146]]\n\n“I have come to tell you that the artist who lives"}
+{"find": "is over.”; David looked", "replace": "is over.”\n\nDavid looked"}
+{"find": "“Tam not surprised", "replace": "“I am not surprised"}
+{"find": "sweetly. ‘‘You have a very", "replace": "sweetly. “You have a very"}
+{"find": "curious bafiled", "replace": "curious baffled"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n58 IN LONDON TOWN.\n\n", "replace": "[[page 58]]\n\n"}
+{"find": "a girl she had", "replace": "[[cont]] a girl she had"}
+{"find": "(Hanny’s last holidays", "replace": "(Fanny’s last holidays"}
+{"find": "friends.) Mrs, Everest", "replace": "friends.) Mrs. Everest"}
+{"find": "behaved as an aftlicted", "replace": "behaved <i>as</i> an afflicted"}

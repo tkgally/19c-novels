@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n32 IN LONDON TOWN.\n\nThis same", "replace": "[[page 32]]\n\nThis same"}
+{"find": "““Tt’s about some", "replace": "“It’s about some"}
+{"find": "said his mother. ©", "replace": "said his mother."}
+{"find": "“$0 it is,” he replied. ‘‘Probably his", "replace": "“So it is,” he replied. “Probably his"}

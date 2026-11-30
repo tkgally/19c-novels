@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n280 IN LONDON TOWN.", "replace": "[[page 280]]"}
+{"find": "have learned, and it will", "replace": "[[cont]] have learned, and it will"}
+{"find": "he concluded, ‘‘that what", "replace": "he concluded, “that what"}
+{"find": "will say— “Come, too, let us play,’ and", "replace": "will say—‘Come, too, let us play,’ and"}
+{"find": "to play?’ she asked.", "replace": "to play?” she asked."}
+{"find": "‘““Yes, I do.”", "replace": "“Yes, I do.”"}

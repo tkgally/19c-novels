@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 237\n\n", "replace": "[[page 237]]\n\n"}
+{"find": "““T will come again,” he said to Miss Hatchard. ‘‘My dear effort to get Fiametta to listen to him.\n\n” making a last", "replace": "“I will come again,” he said to Miss Hatchard. “My dear——” making a last effort to get Fiametta to listen to him."}
+{"find": "she said. ‘I will not", "replace": "she said. “I will not"}
+{"find": "hands loosed. their hold.", "replace": "hands loosed their hold."}
+{"find": "“There!”’ cried the artist", "replace": "“There!” cried the artist"}
+{"find": "girl now?”’ For Fiametta", "replace": "girl now?” For Fiametta"}

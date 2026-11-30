@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n10 IN LONDON TOWN.\n\n", "replace": "[[page 10]]\n\n"}
+{"find": "been a grief to her.", "replace": "[[cont]] been a grief to her."}
+{"find": "power. The rector shook", "replace": "power.\n\nThe rector shook"}
+{"find": "delight. Mrs. Everest heard", "replace": "delight.\n\nMrs. Everest heard"}

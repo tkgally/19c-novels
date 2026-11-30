@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 45\n\narranged for", "replace": "[[page 45]]\n\n[[cont]] arranged for"}
+{"find": "“¢A pbower!’”", "replace": "“‘A bower!’”"}
+{"find": "himself; ‘“‘‘very neat, veryairy.", "replace": "himself; “‘very neat, very airy."}
+{"find": "in vain.’”’", "replace": "in vain.’”"}
+{"find": "‘‘T don’t think", "replace": "“I don’t think"}
+{"find": "sitting-room.”’", "replace": "sitting-room.”"}
+{"find": "‘Nothing on earth", "replace": "“Nothing on earth"}
+{"find": "“Fanny dear,’", "replace": "“Fanny dear,”"}
+{"find": "the poultryyard?”", "replace": "the poultry-yard?”"}
+{"find": "“Tsn’t Uncle Theo", "replace": "“Isn’t Uncle Theo"}

@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. Dest\n\nStation;", "replace": "[[page 251]]\n\n[[cont]] Station;"}
+{"find": "‘“* Very beautiful,” said her companion, looking into her face.", "replace": "“Very beautiful,” said her companion, looking into her face.\n\n[[image: decorative tailpiece]]"}

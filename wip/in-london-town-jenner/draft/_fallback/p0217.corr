@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 209\n\nat his companion", "replace": "[[page 209]]\n\n[[cont]]at his companion"}
+{"find": "companion, ‘‘I never", "replace": "companion, “I never"}
+{"find": "with levity.”’\n\nVOL. J. 14", "replace": "with levity.”\n\n[[image: decorative tailpiece]]"}

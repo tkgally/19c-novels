@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nIN LONDON TOWN. 187\n\n", "replace": "[[page 187]]\n\n"}
+{"find": "do anything of the kind,”", "replace": "[[cont]] do anything of the kind,”"}
+{"find": "Mrs. Everest; ‘‘but as", "replace": "Mrs. Everest; “but as"}
+{"find": "mystery to me—— David, you", "replace": "mystery to me——David, you"}
+{"find": "‘What, the new rector?”", "replace": "“What, the new rector?”"}
+{"find": "went on. ‘“‘Yes; what of him?”", "replace": "went on. “Yes; what of him?”"}
+{"find": "*‘T should like to know,”", "replace": "“I should like to know,”"}
+{"find": "“‘That he is very fat and very stupid,”’ said", "replace": "“That he is very fat and very stupid,” said"}
