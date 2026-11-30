@@ -1,0 +1,220 @@
+{
+ "p0007": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[center]] Development <pref>199</pref>",
+   "replace": "[[center]] Development. <pref>199</pref>",
+   "draft": " Development <pref>199</",
+   "verified": " Development. <pref>199</",
+   "context": "e Talk on the Beach <pref>176</pref> ⏎  ⏎ [[center]] Chap. XI. ⏎  ⏎ [[center]] Development <pref>199</pref> ⏎ "
+  }
+ ],
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]\n\n[[center]] NETHERTON-ON-SEA.",
+   "replace": "[[page ?]]\n\n[[image: decorative headpiece of foliage around a central medallion]]\n\n[[center]] NETHERTON-ON-SEA.",
+   "draft": "[[page ?]]\n\n[[center",
+   "verified": "[[page ?]]\n\n[[image: decorative headpiece of foliage around a central medallion]]\n\n[[center",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] NETHERTON-ON-SEA. ⏎  ⏎ # Chapter I. ⏎  ⏎ [[subtitle]] Netherton. ⏎  ⏎ THE town of Nethert"
+  }
+ ],
+ "p0022": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "leading his companion by his side.",
+   "replace": "leading his companion by his side.\n\n[[image: decorative floral tailpiece]]",
+   "draft": "by his side.",
+   "verified": "by his side.\n\n[[image: decorative floral tailpiece]]",
+   "context": " saying it, he limped off with somewhat of a grandiose air, leading his companion by his side. ⏎ "
+  }
+ ],
+ "p0023": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 15]]\n# Chapter II.",
+   "replace": "[[page 15]]\n[[image: decorative thistle and foliage headpiece]]\n\n# Chapter II.",
+   "draft": "[[page 15]]\n# Chapter I",
+   "verified": "[[page 15]]\n[[image: decorative thistle and foliage headpiece]]\n\n# Chapter I",
+   "context": "[[page 15]] ⏎ # Chapter II. ⏎  ⏎ [[subtitle]] Emmy. ⏎  ⏎ THE little girl thus borne off in triu"
+  }
+ ],
+ "p0034": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "come up to Emmy’s expectations",
+   "replace": "come up to Emmys expectations",
+   "draft": "e up to Emmy’s expectatio",
+   "verified": "e up to Emmys expectatio",
+   "context": "t the mother’s delight at the large store of apples did not come up to Emmy’s expectations, so much was it damped by their connection with the young A"
+  }
+ ],
+ "p0041": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "before the villa district begun",
+   "replace": "before the villa district began",
+   "draft": "district begun",
+   "verified": "district began",
+   "context": " Paradise-place. ⏎  ⏎ ON the rise between the town and Overton, before the villa district begun, a narrow lane led up on the right of the main-road to the "
+  }
+ ],
+ "p0063": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "And so she dashed out, leaving peace behind her.",
+   "replace": "And so she dashed out, leaving peace behind her.\n\n[[image: ornamental tailpiece of an ivy branch]]",
+   "draft": " behind her.",
+   "verified": " behind her.\n\n[[image: ornamental tailpiece of an ivy branch]]",
+   "context": "e’s tenor bell, an’ I shall be late, an paason’ll noisee.” ⏎  ⏎ And so she dashed out, leaving peace behind her. ⏎ "
+  }
+ ],
+ "p0064": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 56]]\n\n# Chapter IV.",
+   "replace": "[[page 56]]\n\n[[image: ornamental headpiece of ivy leaves]]\n\n# Chapter IV.",
+   "draft": "[[page 56]]\n\n# Chapte",
+   "verified": "[[page 56]]\n\n[[image: ornamental headpiece of ivy leaves]]\n\n# Chapte",
+   "context": "[[page 56]] ⏎  ⏎ # Chapter IV. ⏎  ⏎ [[subtitle]] The School. ⏎  ⏎ THE grammar-school of Netherton-"
+  }
+ ],
+ "p0077": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "doubt the word of a “scholar.”",
+   "replace": "doubt the word of a “scholar.”\n\n[[image: ornamental tailpiece of an ivy branch]]",
+   "draft": "a “scholar.”",
+   "verified": "a “scholar.”\n\n[[image: ornamental tailpiece of an ivy branch]]",
+   "context": "ut. No Nethertonian could say that it was a common thing to doubt the word of a “scholar.” ⏎ "
+  }
+ ],
+ "p0078": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 70]]\n\n# Chapter V.",
+   "replace": "[[page 70]]\n\n[[image: ornamental headpiece of foliage and flowers]]\n\n# Chapter V.",
+   "draft": "[[page 70]]\n\n# Chapte",
+   "verified": "[[page 70]]\n\n[[image: ornamental headpiece of foliage and flowers]]\n\n# Chapte",
+   "context": "[[page 70]] ⏎  ⏎ # Chapter V. ⏎  ⏎ [[subtitle]] “Bones.” ⏎  ⏎ MAY had come round, with its deligh"
+  }
+ ],
+ "p0117": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]\n\n# Chapter VII.",
+   "replace": "[[page ?]]\n\n[[image: decorative foliage head-piece]]\n\n# Chapter VII.",
+   "draft": "[[page ?]]\n\n# Chapte",
+   "verified": "[[page ?]]\n\n[[image: decorative foliage head-piece]]\n\n# Chapte",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter VII. ⏎  ⏎ [[subtitle]] The Fifth of November. ⏎  ⏎ “GUNPOWDER treason” i"
+  }
+ ],
+ "p0139": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "pile.",
+   "replace": "pile.\n\n[[image: floral tail-piece]]",
+   "draft": "pile.",
+   "verified": "pile.\n\n[[image: floral tail-piece]]",
+   "context": "l had dropped asleep; and the fire had been but her funeral pile. ⏎ "
+  }
+ ],
+ "p0140": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]\n\n# Chapter VIII.",
+   "replace": "[[page ?]]\n\n[[image: decorative head-piece]]\n\n# Chapter VIII.",
+   "draft": "[[page ?]]\n\n# Chapte",
+   "verified": "[[page ?]]\n\n[[image: decorative head-piece]]\n\n# Chapte",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter VIII. ⏎ [[subtitle]] In the Hospital. ⏎  ⏎ WHAT a strange process is th"
+  }
+ ],
+ "p0162": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[subtitle]] The Day after the Fire.",
+   "replace": "[[subtitle]] The Day After the Fire.",
+   "draft": "e]] The Day after the Fir",
+   "verified": "e]] The Day After the Fir",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter IX. ⏎  ⏎ [[subtitle]] The Day after the Fire. ⏎  ⏎ ON the morning of the 6th of November, the Mayor, like oth"
+  }
+ ],
+ "p2090": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]\n# Chapter VI.",
+   "replace": "[[page ?]]\n\n[[image: ornamental ivy leaf headpiece]]\n\n# Chapter VI.",
+   "draft": "[[page ?]]\n# Chapter V",
+   "verified": "[[page ?]]\n\n[[image: ornamental ivy leaf headpiece]]\n\n# Chapter V",
+   "context": "[[page ?]] ⏎ # Chapter VI. ⏎ [[subtitle]] Notes from Rome. ⏎  ⏎ THE Colonel, following the s"
+  }
+ ],
+ "p2111": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "just sot down a second on the corner",
+   "replace": "just sot down a 2nd on the corner",
+   "draft": " sot down a second on the co",
+   "verified": " sot down a 2nd on the co",
+   "context": "s it?’ ‘Well, miss, you shall judge,’ said I. So, Amey, she just sot down a second on the corner of a bed, and then she said, ‘That’ll do, Tom; I can go now"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "‘That’s well, Tom,’ said she.’",
+   "replace": "‘That’s well, Tom,’ said she.",
+   "draft": ",’ said she.’",
+   "verified": ",’ said she.",
+   "context": " And when we nearly came, I just said, ‘He’s asleep, miss.’ ‘That’s well, Tom,’ said she.’ ⏎  ⏎ “Well, we stood and looked; and she says, ‘You’re right, T"
+  }
+ ],
+ "p2114": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "wrote all ready; and lots of news, mind.”",
+   "replace": "wrote all ready; and lots of news, mind.”\n\n[[image: ornamental floral tailpiece]]",
+   "draft": "news, mind.”",
+   "verified": "news, mind.”\n\n[[image: ornamental floral tailpiece]]",
+   "context": "o just time to say, mind you write directly, if you haven’t wrote all ready; and lots of news, mind.” ⏎ "
+  }
+ ],
+ "p2135": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to in lots o’ things",
+   "replace": "to in lots ’o things",
+   "draft": "to in lots o’ things",
+   "verified": "to in lots ’o things",
+   "context": " of my lord Pak. But I shall keep my ’pinion, an’ so I mean to in lots o’ things, or else where’s the use of we women if the men is to do al"
+  }
+ ],
+ "p2151": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] <sc>e. e.</sc>\n\n[[center]] <sc>vivas in christo.</sc>",
+   "replace": "[[center]] E. E.\n\n[[center]] <sc>vivas in christo.</sc>",
+   "draft": "[[center]] <sc>e. e.</sc>\n\n[[center]]",
+   "verified": "[[center]] E. E.\n\n[[center]]",
+   "context": "lane leading down into Mentana; and on it the inscription: ⏎  ⏎ [[center]] <sc>e. e.</sc> ⏎  ⏎ [[center]] <sc>vivas in christo.</sc> ⏎ "
+  }
+ ]
+}
