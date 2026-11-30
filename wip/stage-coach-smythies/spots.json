@@ -1,0 +1,381 @@
+{
+ "p0031": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "till the fingers struck up;",
+   "replace": "till the singers struck up;",
+   "draft": "till the fingers struc",
+   "verified": "till the singers struc",
+   "context": "[[page 23]] ⏎  ⏎ [[cont]]after I was seated, I did not wake till the fingers struck up; when methought I heard a very fine voice amongst them, and "
+  }
+ ],
+ "p0066": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "like on’t very, well, for she",
+   "replace": "like on’t very well, for she",
+   "draft": "ke on’t very, well, for s",
+   "verified": "ke on’t very well, for s",
+   "context": "[[page 58]] ⏎  ⏎ “Yes, yes, I should like on’t very, well, for she don’t seem a flirty body; but I and my daughter are engaged"
+  }
+ ],
+ "p0104": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Accordingly, he was",
+   "replace": "Accordingly, he was",
+   "draft": "“Accordingly,",
+   "verified": "Accordingly,",
+   "context": "nt]]it would be introductory to a more considerable place. ⏎  ⏎ “Accordingly, he was instated in it, and performed the office some time; when fi"
+  }
+ ],
+ "p0131": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "on his heart; from the time",
+   "replace": "on his heart, from the time",
+   "draft": "on his heart; from the ti",
+   "verified": "on his heart, from the ti",
+   "context": "23]] ⏎  ⏎ [[cont]]month acknowledged the impression he received on his heart; from the time he saw me at the rehearsal, induced him to seek my acquaint"
+  }
+ ],
+ "p0144": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "had a gout sore,",
+   "replace": "had a gout fore,",
+   "draft": "had a gout sore,",
+   "verified": "had a gout fore,",
+   "context": "by my parents; he informed us, that his uncle, Lord Richly, had a gout sore, which his physician pronounced to be fatal; and if so, the "
+  }
+ ],
+ "p0161": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "slenderly attended, he could not",
+   "replace": "slenderly attended; he could not",
+   "draft": "rly attended, he could no",
+   "verified": "rly attended; he could no",
+   "context": "med; for if the stranger should prove to be his lordship so slenderly attended, he could not pretend to remove her by force out of the company; protesti"
+  }
+ ],
+ "p0220": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "compositions; of which",
+   "replace": "compositions, of which",
+   "draft": "compositions; of which",
+   "verified": "compositions, of which",
+   "context": "ry person for whom he had solicited a sight of Miss Fanny’s compositions; of which she might perceive his sentiments expressed in the poetry h"
+  }
+ ],
+ "p0222": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "he brought her to acknowledge a sensibility",
+   "replace": "he brought, her to acknowledge, a sensibility",
+   "draft": "he brought her to acknowledge a sensibili",
+   "verified": "he brought, her to acknowledge, a sensibili",
+   "context": "g more plainly, and having a powerful second in Miss Auger, he brought her to acknowledge a sensibility of the gentleman’s merit; upon which, Mr. Goldson was embol"
+  }
+ ],
+ "p0242": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "want of a servant, having been",
+   "replace": "want of a servant; having been",
+   "draft": "of a servant, having been",
+   "verified": "of a servant; having been",
+   "context": ", who lives within a few doors of me, that was in immediate want of a servant, having been obliged to part from one at a minute’s warning, on account "
+  }
+ ],
+ "p1031": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "\nThe fellow replied,",
+   "replace": "\n“The fellow replied,",
+   "draft": "\nThe fellow r",
+   "verified": "\n“The fellow r",
+   "context": " door, and enquire into the cause of the bustle they heard. ⏎  ⏎ The fellow replied, “No, no, Mrs. Bell, I thank you for that; I know my ⏎ "
+  }
+ ],
+ "p1048": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "T<sc>o</sc> M<sc>r</sc>. P<sc>atrick</sc> M<sc>ackshane</sc>, &c.",
+   "replace": "<sc>to mr. patrick mackshane</sc>, &c.",
+   "draft": "T<sc>o</sc> M<sc>r</sc>. P<sc>atrick</sc> M<sc>ackshane</sc",
+   "verified": "<sc>to mr. patrick mackshane</sc",
+   "context": " of the young woman.” ⏎  ⏎ The contents were these— ⏎  ⏎ [[center]] T<sc>o</sc> M<sc>r</sc>. P<sc>atrick</sc> M<sc>ackshane</sc>, &c. ⏎  ⏎ “CONFOUND you, Patrick! what a devil are you about? I am p"
+  }
+ ],
+ "p1069": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“T<sc>o arabella murrells</sc>, &c.",
+   "replace": "“<sc>to arabella murrells</sc>, &c.",
+   "draft": "“T<sc>o arabella m",
+   "verified": "“<sc>to arabella m",
+   "context": "t Hampstead, she received the following letter— ⏎  ⏎ [[center]] “T<sc>o arabella murrells</sc>, &c. ⏎  ⏎ “<sc>Murrells</sc>, ⏎  ⏎ “I AM sorry for the accident that mad"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "“<sc>Murrells</sc>,",
+   "replace": "“<sc>murrells</sc>,",
+   "draft": "“<sc>Murrells</sc>",
+   "verified": "“<sc>murrells</sc>",
+   "context": "ng letter— ⏎  ⏎ [[center]] “<sc>to arabella murrells</sc>, &c. ⏎  ⏎ “<sc>Murrells</sc>, ⏎  ⏎ “I AM sorry for the accident that made you leave my family"
+  }
+ ],
+ "p1096": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 85]]",
+   "replace": "[[page 86]]",
+   "draft": "[[page 85]]",
+   "verified": "[[page 86]]",
+   "context": "[[page 85]] ⏎  ⏎ “He told her, the person who occasioned their separation, "
+  }
+ ],
+ "p1106": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "against you. But—",
+   "replace": "against you. But—.",
+   "draft": "st you. But—",
+   "verified": "st you. But—.",
+   "context": "s to the purpose?—I do not apprehend she has any accusation against you. But— ⏎  ⏎ Here he stopt me, with, “If she has not, I am certain no o"
+  }
+ ],
+ "p1111": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>manly, esq.</sc> &C.",
+   "replace": "<sc>manly, esq. &c.</sc>",
+   "draft": ">manly, esq.</sc> &C.",
+   "verified": ">manly, esq. &c.</sc>",
+   "context": "rs. Severn, who read as follows: ⏎  ⏎ [[center]] <sc>to</sc> —— <sc>manly, esq.</sc> &C. ⏎  ⏎ “<sc>good sir,</sc> ⏎  ⏎ “THESE lines comes to let you know I "
+  }
+ ],
+ "p1116": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[cont]]“what an injury",
+   "replace": "[[cont]]what an injury",
+   "draft": "[[cont]]“what an inju",
+   "verified": "[[cont]]what an inju",
+   "context": "[[page 106]] ⏎  ⏎ [[cont]]“what an injury I have got, by attending upon you? but now I have you once "
+  }
+ ],
+ "p1177": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "as encreased my",
+   "replace": "as increased my",
+   "draft": "as encreased my",
+   "verified": "as increased my",
+   "context": " of piety, good sense, and good nature, in her composition, as encreased my wonder at, and detestation of, the treatment she had met wi"
+  }
+ ],
+ "p1194": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "such a fer-brawn thing;",
+   "replace": "such a ser-brawn thing;",
+   "draft": "such a fer-brawn thi",
+   "verified": "such a ser-brawn thi",
+   "context": "ed he, “sister Severn should be such a ninny-hammer, to buy such a fer-brawn thing; she knew well enough I never grudged to pay for your cloath"
+  }
+ ],
+ "p1202": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "hold much dis-",
+   "replace": "hold much",
+   "draft": "hold much dis-",
+   "verified": "hold much",
+   "context": " man, and I wish you would tell her so, for I don’t care to hold much dis- ⏎ "
+  }
+ ],
+ "p1231": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Whilst he was",
+   "replace": "Whilst he was",
+   "draft": "“Whilst he wa",
+   "verified": "Whilst he wa",
+   "context": "[[page 221]] ⏎  ⏎ “Whilst he was exclaiming in this manner, the surgeon, who had attended hi"
+  }
+ ],
+ "p1241": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "friend and well wisher, but",
+   "replace": "friend and well-wisher, but",
+   "draft": "end and well wisher, but",
+   "verified": "end and well-wisher, but",
+   "context": "ing such a fortune as he could answer, he should remain her friend and well wisher, but could never think of engaging in marriage with one, who cou"
+  }
+ ],
+ "p1250": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "another volume.",
+   "replace": "another volume,",
+   "draft": "other volume.",
+   "verified": "other volume,",
+   "context": "n acquainted him with those particulars which I reserve for another volume. ⏎  ⏎ [[center]] E<sc>nd of the</sc> S<sc>econd</sc> VOL. ⏎ "
+  }
+ ],
+ "p2006": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[center]] BOOKS",
+   "replace": "[[center]] BOOKS.",
+   "draft": "nter]] BOOKS",
+   "verified": "nter]] BOOKS.",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] BOOKS ⏎  ⏎ [[center]] PRINTED FOR ⏎  ⏎ [[center]] THOMAS JONES, ⏎  ⏎ [[center"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "| 1 | Anna Jestet, 2 vols.",
+   "replace": "| 1 | Anna Jesset, 2 vols.",
+   "draft": "1 | Anna Jestet, 2 vols.",
+   "verified": "1 | Anna Jesset, 2 vols.",
+   "context": "nster</i>. ⏎  ⏎ | | | <i>s.</i> | <i>d.</i> | ⏎ |---|---|---|---| ⏎ | 1 | Anna Jestet, 2 vols. | 6 | 0 | ⏎ | 2 | Appearance is against Them, 3 Vols. | 9 | 0"
+  }
+ ],
+ "p2019": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "shall have with them.”",
+   "replace": "shall have with them.””",
+   "draft": " with them.”",
+   "verified": " with them.””",
+   "context": "fairs involve one in; but my comfort is, this is the last I shall have with them.” ⏎  ⏎ “You must think I was in raptures at this beginning, and f"
+  }
+ ],
+ "p2045": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "but my sister being gone",
+   "replace": "but my siser being gone",
+   "draft": "but my sister being gon",
+   "verified": "but my siser being gon",
+   "context": "[[page 39]] ⏎  ⏎ “He sent this very morning, but my sister being gone to chapel, the fool of a maid never thought to ask his name"
+  }
+ ],
+ "p2077": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "that I go upon a secret",
+   "replace": "that I go on a secret",
+   "draft": "that I go upon a secret",
+   "verified": "that I go on a secret",
+   "context": "me, an putten me in a passion, yet he shan’t have it to say that I go upon a secret expedition, so I sent ’en a packet to let ’en know which wa"
+  }
+ ],
+ "p2117": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "that dear creature appear,",
+   "replace": "that dear creature; appear,",
+   "draft": "ear creature appear,",
+   "verified": "ear creature; appear,",
+   "context": "uce him to her immediately. “Oh! cry’d he, How amiable must that dear creature appear, divested of that haughtiness which was the only foible I ev"
+  }
+ ],
+ "p2123": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "of the Dutchess of Cleveland;",
+   "replace": "of the Dutchess of Cleve-",
+   "draft": "ess of Cleveland;",
+   "verified": "ess of Cleve-",
+   "context": "anced pretty near us, with her eyes fixed upon the portrait of the Dutchess of Cleveland; ⏎ "
+  }
+ ],
+ "p2124": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[cont]]and I, willing",
+   "replace": "[[cont]]land; and I, willing",
+   "draft": "[[cont]]and I, willi",
+   "verified": "[[cont]]land; and I, willi",
+   "context": "[[page 118]] ⏎  ⏎ [[cont]]and I, willing to make her old acquaintance known to her, took occasion to"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "attended Mrs. More-",
+   "replace": "attended Mrs.",
+   "draft": "ttended Mrs. More-",
+   "verified": "ttended Mrs.",
+   "context": "r Charles told us, that after passing a month at Bath, they attended Mrs. More- ⏎ "
+  }
+ ],
+ "p2125": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[cont]]ton to her house",
+   "replace": "[[cont]]Moreton to her house",
+   "draft": "[[cont]]ton to her h",
+   "verified": "[[cont]]Moreton to her h",
+   "context": "[[page 119]] ⏎  ⏎ [[cont]]ton to her house at Windsor, where she proposed staying a week, before she w"
+  }
+ ],
+ "p2154": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "mared to-morrow morning",
+   "replace": "mared to morrow morning",
+   "draft": "mared to-morrow morni",
+   "verified": "mared to morrow morni",
+   "context": "r, I may stere what coarse I see fitten, so I purpuss to be mared to-morrow morning to Peggy, at her parrishe church, and shood be glad if you "
+  }
+ ],
+ "p2183": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Mr. Hinsum’s last speech.",
+   "replace": "Mr. Hinsum’s last speeeh.",
+   "draft": "’s last speech.",
+   "verified": "’s last speeeh.",
+   "context": "er the colonel relieved them by demanding an explanation of Mr. Hinsum’s last speech. “Colonel,” answered he, “you may remember in the detail I g"
+  }
+ ]
+}

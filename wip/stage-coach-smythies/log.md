@@ -4,7 +4,7 @@ IA: `stagecoachcontai01bany` (Vol. I, 256 leaves), `stagecoachcontai02bany` (Vol
 Eligibility: re-checked 2026-11-30 — original English novel first published in 1753 (London: T. Osborne, 2 vols.), here in the 1791 London “New Edition, in Three Vols.” (Printed for Thomas Jones, Westminster; “By a Lady of Colchester” = Susan Smythies, 1720–before 1799). Complete 650 ppi BPL scans with `_jp2.zip` for all three volumes; no free digital reading edition on PG, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Online Books Page; no post-1914 trade/scholarly print edition (only Forgotten Books POD replicas).
 
 ## Status
-Stage reached: Stage 2 complete (720/720 leaves drafted & normalized: 653 Pro direct + 67 `ocr_fallback.py`, 0 skipped patches) | Next step: Stage 3 (Flash second-pass verification + blind Pro judge).
+Stage reached: Stages 3–4 complete (Flash verify 83 applied / 0 real skipped; blind Pro judge 35 spots on 32 pp.; scan-crop inspections of all 14 report items, 4 catchwords, 5 hyphen-joins, 82 rare-forms/typos, 6 special pages, and 9 subtitles; 74 `[[corr]]` marks; full `_djvu.txt` word-stream diff 0 dropped lines; preflight 0 text/build issues) | Next step: Stage 5 (blind sampled audit + publication).
 
 ## Page map
 - **Vol. I (`p0000`–`p0255`, 256 leaves; `hidden_leaves: [0, 255]`):**
