@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\nIN LONDON TOWN. 107\n\ninterview.", "replace": "[[page 107]]\n\n[[cont]] interview."}
-{"find": "““Hix-ex-excuse me,", "replace": "“Ex-ex-excuse me,"}
-{"find": "I mean,’’ he", "replace": "I mean,” he"}
-{"find": "you'll tell some", "replace": "you’ll tell some"}
-{"find": "voice, ‘“‘it’s—but I’m sure you'll be disgusted—it’s plain sewing.”’", "replace": "voice, “it’s—but I’m sure you’ll be disgusted—it’s plain sewing.”"}
-{"find": "‘No, really, is it?’ said", "replace": "“No, really, is it?” said"}
-{"find": "charming !—at", "replace": "charming!—at"}
-{"find": "“‘Oh dear, no; not in the least. It— why it’s", "replace": "“Oh dear, no; not in the least. It—why it’s"}

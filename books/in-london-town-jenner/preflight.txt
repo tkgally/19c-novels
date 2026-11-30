@@ -1,0 +1,71 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the sampled audit of this version
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0065: …tection and in-|voluntary defer… (hyphen removed; check)
+            - hyphen join at p0067: …woman. Her com-|plexion was ver… (hyphen removed; check)
+            - hyphen join at p1069: … system of pur-|chasing a subst… (hyphen removed; check)
+            - hyphen join at p2059: …ount of irrita-|tion, so to avo… (hyphen removed; check)
+            - hyphen join at p2094: …d Fanny, break-|ing the silence… (hyphen removed; check)
+            - hyphen join at p2286: …f you were wor-|shipping me,” s… (hyphen removed; check)
+            - (and 23 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1010: page 2 after page 285 (p0293)
+            - p2010: page 2 after page 255 (p1263)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0077)
+[ look (8)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0207: “Th” in …owers and everything!”
+
+“Th-they are b-b-b-beautiful…
+            - p0215: “th” in …Mr. Fowler, reddening; “th-th-they are most interes…
+            - p0215: “th” in …. Fowler, reddening; “th-th-they are most interestin…
+            - p0216: “Th” in …bt they are interesting. Th-th-the fact is——”
+
+“That…
+            - p0216: “th” in …they are interesting. Th-th-the fact is——”
+
+“That a…
+            - p0281: “th” in …ing extremely confused, “th-th-that was all right, I…
+            - p0281: “th” in …extremely confused, “th-th-that was all right, I as…
+            - p0285: “th” in …y-you don’t really think th-that I could m-m-marry h…
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0198: “orrid” — “horrid” is common (55; a letter dropped or transposed?)
+            - p1055: “bandy” — “brandy” is common (48; a letter dropped or transposed?)
+            - p2033: “religions” — “religious” is common (82)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …nner (née Rawlings, 1853–1936), an English novelist and writer on art whose …
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p1213→p1214: …deed is safe, | safe. I was…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: in-london-town-jenner v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, folios 2, accents 1, misprints 8, rare-forms 3, serial-commas 1, catchwords 1 — tools@1ac0882 2026-11-30

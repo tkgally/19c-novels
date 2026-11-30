@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\n178 IN LONDON TOWN.\n\nwalk with me.", "replace": "[[page 178]]\n\n[[cont]] walk with me."}
-{"find": "‘«« Promise me", "replace": "“Promise me"}
-{"find": "“T have no appetite", "replace": "“I have no appetite"}
-{"find": "“Well, I never!’ ejaculated that lady, as she came to the top of the garret stairs, and saw David and Fiametta there alone; ‘‘well, I never! And what do you do ere, may I ask?”", "replace": "“Well, I never!” ejaculated that lady, as she came to the top of the garret stairs, and saw David and Fiametta there alone; “well, I never! And what do <i>you</i> do ’ere, may I ask?”"}
-{"find": "little room. ‘‘He is committed", "replace": "little room. “He is committed"}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]\n\nIN LONDON TOWN. 235\n\n", "replace": "[[page 235]]\n\n"}
-{"find": "he said, ‘‘and be to me", "replace": "he said, “and be to me"}
-{"find": "“‘T will be a curse for others,”", "replace": "“I will be a curse <i>for</i> others,”"}
-{"find": "a curse to them.” Then", "replace": "a curse <i>to</i> them.” Then"}
-{"find": "thoughts, ‘‘There is no", "replace": "thoughts, “There is no"}
-{"find": "he said, ‘and we will", "replace": "he said, “and we will"}
-{"find": "Té was unfortunate", "replace": "It was unfortunate"}
-{"find": "“JT am not a ghoul,”", "replace": "“I am not a ghoul,”"}
-{"find": "the poor. Hvery grain", "replace": "the poor. Every grain"}

@@ -1,7 +1,0 @@
-{"find": "[[page ?]]\n\n70 IN LONDON TOWN.\n\nasks", "replace": "[[page 70]]\n\n[[cont]] asks"}
-{"find": "*T don’t know, mother. I suppose I must do something some day, and I rather like tatking.”’", "replace": "“I don’t know, mother. I suppose I must do something some day, and I rather like talking.”"}
-{"find": "‘‘Then, why don’t you talk to Fanny of something she likes?”’", "replace": "“Then, why don’t you talk to Fanny of something she likes?”"}
-{"find": "‘“Hanny hasn’t.”’", "replace": "“Fanny hasn’t.”"}
-{"find": "‘Yes, she has; she likes you.”", "replace": "“Yes, she has; she likes you.”"}
-{"find": "‘<T dare say she does.”", "replace": "“I dare say she does.”"}
-{"find": "‘You don’t seem to care much.”", "replace": "“You don’t seem to care much.”"}

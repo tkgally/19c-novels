@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\n226 IN LONDON TOWN.\n\n", "replace": "[[page 226]]\n\n"}
-{"find": "wildly. ‘Well, I never!”", "replace": "[[cont]] wildly. “Well, I never!”"}
-{"find": "“T was only yesterday aware that I had such a relation,’ he explained. “TI saw in the Times yesterday", "replace": "“I was only yesterday aware that I had such a relation,” he explained. “I saw in the <i>Times</i> yesterday"}
-{"find": "to which I refer?”’", "replace": "to which I refer?”"}
-{"find": "“T came up to town", "replace": "“I came up to town"}

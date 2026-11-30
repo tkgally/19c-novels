@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\n256 IN LONDON TOWN.\n\nI never", "replace": "[[page 256]]\n\n[[cont]] I never"}
-{"find": "viciously, ‘“‘have no taste", "replace": "viciously, “have no taste"}
-{"find": "ever asked you to marry him;”", "replace": "ever asked <i>you</i> to marry him;”"}
-{"find": "“T don’t know that,”", "replace": "“I don’t know that,”"}
-{"find": "strongminded friend", "replace": "strong-minded friend"}
-{"find": "surprised. ‘‘I am not bound", "replace": "surprised. “I am not bound"}
-{"find": "happpened or not.”", "replace": "[[corr happpened|happened]] or not.”"}
-{"find": "“7,” said Philippina, drawing herself up majestically, ‘‘am proud to say that no man has ever presumed to insult me in such a manner. Others may think\n\ndifferently.", "replace": "“<i>I</i>,” said Philippina, drawing herself up majestically, “am proud to say that no man has ever presumed to insult <i>me</i> in such a manner. Others may think differently."}

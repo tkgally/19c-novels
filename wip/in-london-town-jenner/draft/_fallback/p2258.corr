@@ -1,3 +1,0 @@
-{"find": "[[page ?]]\n\n250 IN LONDON TOWN.\n\nexact name", "replace": "[[page 250]]\n\n[[cont]] exact name"}
-{"find": "“‘T can’t write", "replace": "“I can’t write"}
-{"find": "godfather.\n\n“Yours very sincerely, “Neti Fow er.”", "replace": "godfather.\n\n[[right]] “Yours very sincerely,\n\n[[right]] “N<sc>ellie</sc> F<sc>owler</sc>.”"}

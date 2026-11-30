@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\n110 IN LONDON TOWN.\n\nin", "replace": "[[page 110]]\n\n[[cont]]in"}
-{"find": "Terrace, ‘‘that", "replace": "Terrace, “that"}
-{"find": "loves. ‘‘I like", "replace": "loves. “I like"}
-{"find": "rooms. ‘They do", "replace": "rooms. They do"}
-{"find": "“‘Y-you think", "replace": "“Y-you think"}
-{"find": "“* C-certainly,", "replace": "“C-certainly,"}
-{"find": "“‘And, oh,", "replace": "“And, oh,"}
-{"find": "“TT don’t know,", "replace": "“I—I don’t know,"}
