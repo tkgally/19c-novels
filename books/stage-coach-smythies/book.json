@@ -1,0 +1,129 @@
+{
+ "id": "stage-coach-smythies",
+ "version": 1,
+ "date": "2026-11-30",
+ "title": "The Stage Coach: Containing the Character of Mr. Manly, and the History of His Fellow Travellers",
+ "subtitle": "",
+ "short_title": "The Stage Coach",
+ "authors": [
+  {
+   "name": "Susan Smythies",
+   "sort": "Smythies, Susan",
+   "born": 1720
+  }
+ ],
+ "place": "London",
+ "publisher": "Thomas Jones",
+ "year": 1791,
+ "volumes": 3,
+ "edition_statement": "A new edition, in three volumes (first published 1753)",
+ "setting": "England (the stagecoach road, London, Yorkshire, Suffolk, Windsor, and Bath)",
+ "period": "Mid-18th century",
+ "subjects": [
+  "stagecoach travel",
+  "18th-century England",
+  "interwoven life stories",
+  "courtship and family fortune"
+ ],
+ "summary": "Written by the Colchester novelist Susan Smythies (1720–before 1799) and first published in 1753, The Stage Coach opens with the wealthy widower Mr. Manly boarding a London-bound stagecoach after touring England. His five fellow passengers include the blunt country magistrate Justice Moody, his daughter Miss Moody, the impoverished gentlewoman Arabella Murrells, the boastful valet Captain Cannon, and a quiet clergyman. Across three volumes set in London, Yorkshire, Suffolk, Windsor, and Bath, the travellers share their histories. Their journeys soon entangle them in Miss Murrells’s pursuit by the rakish Lord Courtall, Justice Moody’s match-making plans for his daughter, and a series of unexpected family reunions. Transcribed from Thomas Jones’s 1791 three-volume London edition, combined here into a single volume.",
+ "source": {
+  "ia_identifier": "stagecoachcontai01bany",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   255
+  ],
+  "items": [
+   {
+    "ia_identifier": "stagecoachcontai01bany",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     255
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "stagecoachcontai02bany",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     259
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "stagecoachcontai03bany",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     247
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages of Volumes II and III and Thomas Jones’s publisher’s advertisement list on the verso of Volume III’s title page are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously as “By a Lady of Colchester, Author of the Brothers, &c.”; the novel first appeared in 1753 in two volumes and is transcribed here from Thomas Jones’s 1791 three-volume London edition.",
+  "Long s (ſ) is transcribed as modern s; bottom-right catchwords and printer’s signatures are omitted.",
+  "The 1791 printer’s chapter numbering is kept as printed: Volume II skips Chapter IV between pp. 41 and 42; Volume III skips Chapter XIV and prints three consecutive chapters as Chapter XV on pp. 154, 164, and 174. On Volume III p. 174 (p2180), two final letters uninked at the right margin (“she”, “that”) are supplied in the JSON.",
+  "Sixty-seven pages whose direct draft hit an automated output filter (p0077–p0081, p0087, p0097–p0106, p0122–p0132, p0200–p0231, p0242, p1015–p1016, p1054, p1056, p1062, p1087, and p1131) were drafted from local Tesseract OCR corrected against the scans by Gemini Pro and then proofread by Gemini Flash like every other page."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-11-30",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-11-30",
+  "pages": 6,
+  "recall": "29/29",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "keep_hyphens": [
+  "p1194"
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1009",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  },
+  {
+   "at": "p2006",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Books Printed for Thomas Jones"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2007",
+   "title": "Volume III"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the sampled audit of this version
+[look (18)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0072: …her extravagan-|cies, kept race… (hyphen removed; check)
+            - hyphen join at p0137: …eavoured to ex-|tirpate, I cont… (hyphen removed; check)
+            - hyphen join at p0180: …it of the rheu-|matism, at a co… (hyphen removed; check)
+            - hyphen join at p0209: …opinion was in-|[[corr allible|… (hyphen removed; check)
+            - hyphen join at p0225: …, with a pater-|nal affection; … (hyphen removed; check)
+            - hyphen join at p0245: …s such a hatch-|et face, that ’… (hyphen removed; check)
+            - hyphen join at p1015: …e was a detest-|able plot again… (hyphen removed; check)
+            - hyphen join at p1023: …ou have not im-|prudently consi… (hyphen removed; check)
+            - hyphen join at p1061: …he expences at-|[[corr teding|t… (hyphen removed; check)
+            - hyphen join at p1196: …—a pair of vir-|ginals at the u… (hyphen removed; check)
+            - hyphen join at p1220: … it more eligi-|bly to retain a… (hyphen removed; check)
+            - hyphen join at p2082: …bserved a whis-|pering between … (hyphen removed; check)
+            - hyphen join at p2102: …sful in my mer-|chandize, that,… (hyphen removed; check)
+            - hyphen join at p2115: … submitted thy-|self to be ensl… (hyphen removed; check)
+            - hyphen join at p2124: …chess of Cleve-|land; and I, wi… (hyphen removed; check)
+            - hyphen join at p2176: …nd wholly unin-|telligible to r… (hyphen removed; check)
+            - hyphen join at p2186: …itorious perse-|verance, as she… (hyphen removed; check)
+            - (and 90 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (3)] folios: printed page numbers that break the sequence
+            - p1012: page 2 after page 240 (p0248)
+            - p1096: page 85 after page 85 (p1095)
+            - p2008: page 2 after page 240 (p1250)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (66)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0038: unclosed “ (next block does not continue quotation): '“Courage! repeated Cannon, why he is commanded by his wife, '
+            - p0047: unclosed “ (next block does not continue quotation): '“All this time we were moving on, and I found he carried me '
+            - p0048: closing ” with no opening “: 'This last sentence made some amends for his brutality, and s'
+            - p0050: closing ” with no opening “: '“Had a cannon-ball that instant struck me, I could not have '
+            - p0077: unclosed “ (next block does not continue quotation): 'The justice very composedly replied, “’Tis only a fit of the'
+            - p0085: closing ” with no opening “: 'IN the morning Miss Murrells made many apologies for the dis'
+            - p0100: closing ” with no opening “: 'Nurse positively denied the assertion, protesting, she never'
+            - p0101: closing ” with no opening “: 'Miss Murrells had, by this time, entertained so good an opin'
+            - p0103: unclosed “ (next block does not continue quotation): '“I think, sir, I told you of the earl’s offering the post of'
+            - p0112: unclosed “ (next block does not continue quotation): '“Thus adorned, I was going to set out with my father, in his'
+            - p0126: 2 quotations left open: '“Whilst I was sitting there the mountebank entered the shop,'
+            - p0139: closing ” with no opening “: 'BEFORE Miss Murrells proceeded in her story the justice said'
+            - p0172: closing ” with no opening “: 'At this offer Miss Murrells cast her eyes upon Miss Moody, a'
+            - p0175: unclosed “ (next block does not continue quotation): 'Upon his asking her from whence she came? she replied, “From'
+            - p0177: closing ” with no opening “: 'MRS. Durant’s admission into the company did not much enlive'
+            - p0182: unclosed “ (next block does not continue quotation): '“This exclamation induced me to enquire after her; and from '
+            - p0185: closing ” with no opening “: 'This gentleman being thus fortified against the assaults of '
+            - p0195: unclosed “ (next block does not continue quotation): 'Mr. Manly went on—“Miss Fanny’s father was told by his wife '
+            - p0207: unclosed “ (next block does not continue quotation): '“She had not been many days with Mrs. Dover, before she foun'
+            - p0216: unclosed “ (next block does not continue quotation): '“Before he left Miss Auger, at this time, he earnestly solic'
+            - p0222: unclosed “ (next block does not continue quotation): '“To this Mr. Goldson was no stranger, before he received the'
+            - p1017: closing ” with no opening “: 'Mrs. Durant said, to prove that, she must suffer her portman'
+            - p1028: unclosed “ (next block does not continue quotation): '“Upon this Mrs. Durant left the room and her distressed serv'
+            - p1031: unclosed “ (next block does not continue quotation): '“The fellow replied, “No, no, Mrs. Bell, I thank you for tha'
+            - p1033: unclosed “ (next block does not continue quotation): '“At the conclusion of this speech an heavy trampling was hea'
+            - p1034: closing ” with no opening “: 'The afflicted young lady was unable to reply for some minute'
+            - p1034: unclosed “ (next block does not continue quotation): '“And is this your final resolution? “It is indeed, and not a'
+            - p1042: closing ” with no opening “: 'Upon this she gave him a brief account of her story; which s'
+            - p1043: unclosed “ (next block does not continue quotation): '“Pray, madam,” said the surgeon, “Whence had you the girl wh'
+            - p1048: unclosed “ (next block does not continue quotation): '“CONFOUND you, Patrick! what a devil are you about? I am pla'
+            - p1049: closing ” with no opening “: 'Courtall.”'
+            - p1069: unclosed “ (next block does not continue quotation): '“I AM sorry for the accident that made you leave my family i'
+            - p1070: closing ” with no opening “: 'F. Snarler.”'
+            - p1085: unclosed “ (next block does not continue quotation): '“It is impossible to describe the grief this rash proceeding'
+            - p1106: unclosed “ (next block does not continue quotation): '“Miss Murrells, returned I peevishly, what’s Miss Murrells t'
+            - p1109: unclosed “ (next block does not continue quotation): '“Having expressed the just sense I had of the honour Sir Cha'
+            - p1111: unclosed “ (next block does not continue quotation): '“THESE lines comes to let you know I am in health, though I '
+            - p1118: closing ” with no opening “: '“You puppy!” answered Manly (accompanying his words with a s'
+            - p1161: closing ” with no opening “: 'Mr. Manly seconded him, and inveighed against the encouragem'
+            - p1178: unclosed “ (next block does not continue quotation): '“At their first interview, a flood of tears flowed mutually,'
+            … 26 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0014: “materia” — “material” is common (48; a letter dropped or transposed?)
+            - p0053: “percieve” — “perceive” is common (77; a letter dropped or transposed?)
+            - p0061: “larned” — “learned” is common (142; a letter dropped or transposed?)
+            - p0087: “slily” — “silly” is common (71; a letter dropped or transposed?)
+            - p0200: “recieve” — “receive” is common (165; a letter dropped or transposed?)
+            - p1120: “curosity” — “curiosity” is common (115; a letter dropped or transposed?)
+            - p1136: “meerly” — “merely” is common (148; a letter dropped or transposed?)
+            - p1145: “disagreable” — “disagreeable” is common (66; a letter dropped or transposed?)
+            - p1208: “harms” — “charms” is common (72; a letter dropped or transposed?)
+            - p1245: “prefered” — “preferred” is common (61; a letter dropped or transposed?)
+            - p2033: “lifed” — “lifted” is common (68; a letter dropped or transposed?)
+            - p2153: “ofended” — “offended” is common (44; a letter dropped or transposed?)
+            - p2153: “beyon” — “beyond” is common (248; a letter dropped or transposed?)
+            - p2154: “mared” — “marked” is common (83; a letter dropped or transposed?)
+            - p2154: “honourd” — “honoured” is common (50; a letter dropped or transposed?)
+            - p2199: “chare” — “charge” is common (145; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[look (12)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0021: “000l. into” in …you herself and 20,000l. into the bargain? p…
+            - p0032: “1500l. left” in …ession; that he had 1500l. left him by a relat…
+            - p0039: “1000l. half” in …of my fortune than 1000l. half of which I gav…
+            - p0041: “3000l. was” in …small fortune; for 3000l. was the most she h…
+            - p0073: “2000l. which” in …demand of the earl 2000l. which he had formerl…
+            - p0144: “300l. in” in …annuity, which was 300l. in all, for me.…
+            - p0198: “3000l. upon” in …o give his daughter 3000l. upon the day of mar…
+            - p0211: “6000l. out” in …ve up to his sister 6000l. out of it, which h…
+            - p1069: “20l. which” in …lose a bank note of 20l. which you must think…
+            - p1071: “000l. whose” in …he possession of 30,000l. whose character was…
+            - p1085: “500l. with” in …ough to transmit me 500l. with a promise if h…
+            - p1085: “100l. yearly” in …ived of allowing me 100l. yearly out of his inc…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: check whether the brackets themselves are roman
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p1049→p1050: …has delivered you, | you must persuade…
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: stage-coach-smythies v1 — 0 to fix, 0 waived; to look at: hyphen-joins 18, folios 3, quote-balance 66, rare-forms 16, lowercase-after-stop 12, catchwords 1 — tools@eab33ce 2026-11-30
