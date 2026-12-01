@@ -1,0 +1,6 @@
+judge gemini-pro: 9 spots on 7 pages: {'verified': 4, 'draft': 5}
+p1330 #1 [draft, sure: high] draft 'R. BORN, PRINTER, GLOUCESTER STREET, REGENT’S PARK.' | verified '<sc>R. Born, Printer, Gloucester Street, Regent’s Park.</sc>' | judge reads 'R. BORN, PRINTER, GLOUCESTER STREET, REGENT’S PARK.'
+p2006 #1 [draft, sure: medium] draft '[[center]] LONDON:' | verified '[[center]] <sc>London:</sc>' | judge reads '[[center]] LONDON:'
+p2006 #2 [draft, sure: high] draft 'PRINTED BY R. BORN, GLOUCESTER STREET,' | verified '<sc>Printed by R. Born, Gloucester Street,</sc>' | judge reads 'PRINTED BY R. BORN, GLOUCESTER STREET,'
+p2006 #3 [draft, sure: high] draft 'REGENT’S PARK.' | verified '<sc>Regent’s Park.</sc>' | judge reads 'REGENT’S PARK.'
+p2141 #1 [draft, sure: high] draft 'elberg—FrankFURT!”' | verified 'elberg—Frank<sc>furt</sc>!”' | judge reads 'elberg—FrankFURT!”'

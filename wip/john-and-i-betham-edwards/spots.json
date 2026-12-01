@@ -1,0 +1,97 @@
+{
+ "p0173": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "only—only—”",
+   "replace": "only—only——”",
+   "draft": "only—only—”",
+   "verified": "only—only——”",
+   "context": "hat you caught me crying. I have nothing to cry about—it is only—only—” ⏎  ⏎ Then she sobbed afresh, and I could bear it no longer. I t"
+  }
+ ],
+ "p1043": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "M<sc>y</sc> D<sc>earest</sc> C<sc>hild</sc>",
+   "replace": "M<sc>y</sc> <sc>dearest</sc> C<sc>hild</sc>",
+   "draft": "M<sc>y</sc> D<sc>earest</sc> ",
+   "verified": "M<sc>y</sc> <sc>dearest</sc> ",
+   "context": "me to place Marie’s letter before the reader:— ⏎  ⏎ [[break]] ⏎  ⏎ “M<sc>y</sc> D<sc>earest</sc> C<sc>hild</sc>, M<sc>y</sc> H<sc>ermine</sc>,—Though you parted from me in"
+  }
+ ],
+ "p1072": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“(Signed) C<sc>arl</sc>",
+   "replace": "“(Signed) “C<sc>arl</sc>",
+   "draft": "“(Signed) C<sc>arl</sc",
+   "verified": "“(Signed) “C<sc>arl</sc",
+   "context": "cont]]nority of the aforesaid Carl Weiler, my son and heir. ⏎ “(Signed) C<sc>arl</sc> M<sc>aurice</sc>, ⏎ [[right]]“Baron Weiler. ⏎ In the presence o"
+  }
+ ],
+ "p1101": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "herself in a few days.",
+   "replace": "herself in a few days,",
+   "draft": "n a few days.",
+   "verified": "n a few days,",
+   "context": " knows me better.’ Of this more anon. She will write to you herself in a few days. ⏎ "
+  }
+ ],
+ "p1330": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "R. BORN, PRINTER, GLOUCESTER STREET, REGENT’S PARK.",
+   "replace": "<sc>R. Born, Printer, Gloucester Street, Regent’s Park.</sc>",
+   "draft": "R. BORN, PRINTER, GLOUCESTER STREET, REGENT’S PARK.",
+   "verified": "<sc>R. Born, Printer, Gloucester Street, Regent’s Park.</sc>",
+   "context": "d—and we parted so. ⏎  ⏎ [[center]] END OF VOL. II. ⏎  ⏎ [[center]] R. BORN, PRINTER, GLOUCESTER STREET, REGENT’S PARK. ⏎ "
+  }
+ ],
+ "p2006": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] LONDON:",
+   "replace": "[[center]] <sc>London:</sc>",
+   "draft": "[[center]] LONDON:",
+   "verified": "[[center]] <sc>London:</sc>",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] LONDON: ⏎  ⏎ [[center]] PRINTED BY R. BORN, GLOUCESTER STREET, ⏎  ⏎ [[cente"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "PRINTED BY R. BORN, GLOUCESTER STREET,",
+   "replace": "<sc>Printed by R. Born, Gloucester Street,</sc>",
+   "draft": "PRINTED BY R. BORN, GLOUCESTER STREET,",
+   "verified": "<sc>Printed by R. Born, Gloucester Street,</sc>",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] <sc>London:</sc> ⏎  ⏎ [[center]] PRINTED BY R. BORN, GLOUCESTER STREET, ⏎  ⏎ [[center]] REGENT’S PARK. ⏎ "
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "REGENT’S PARK.",
+   "replace": "<sc>Regent’s Park.</sc>",
+   "draft": "REGENT’S PARK.",
+   "verified": "<sc>Regent’s Park.</sc>",
+   "context": "<sc>Printed by R. Born, Gloucester Street,</sc> ⏎  ⏎ [[center]] REGENT’S PARK. ⏎ "
+  }
+ ],
+ "p2141": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Heidelberg—FrankFURT!”",
+   "replace": "Heidelberg—Frank<sc>furt</sc>!”",
+   "draft": "elberg—FrankFURT!”",
+   "verified": "elberg—Frank<sc>furt</sc>!”",
+   "context": "se, and not fret or grow low-spirited or——” ⏎  ⏎ “Nach Bruchsal—Heidelberg—FrankFURT!” cried the guard stentoriously, as he rang the last bell, an"
+  }
+ ]
+}

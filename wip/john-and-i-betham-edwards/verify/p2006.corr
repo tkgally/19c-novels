@@ -1,0 +1,3 @@
+{"find": "[[center]] LONDON:", "replace": "[[center]] <sc>London:</sc>"}
+{"find": "PRINTED BY R. BORN, GLOUCESTER STREET,", "replace": "<sc>Printed by R. Born, Gloucester Street,</sc>"}
+{"find": "REGENT’S PARK.", "replace": "<sc>Regent’s Park.</sc>"}

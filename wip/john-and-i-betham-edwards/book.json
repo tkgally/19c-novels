@@ -18,15 +18,16 @@
  "year": 1862,
  "volumes": 3,
  "edition_statement": "First edition, in three volumes",
- "setting": "Württemberg (Stuttgart, Cannstatt, and Ludwigsburg) and Hesse (Frankfurt and Homburg)",
- "period": "Mid-19th century",
+ "setting": "Württemberg (Stuttgart, Cannstatt, Marbach, and Ludwigsburg), Frankfurt, and Homburg",
+ "period": "1850s",
  "subjects": [
-  "Germany",
-  "Stuttgart",
-  "Frankfurt",
-  "courtship and marriage"
+  "Württemberg",
+  "brothers",
+  "English expatriates",
+  "courtship and marriage",
+  "family conflict"
  ],
- "summary": "Draft summary — to be completed after reading and verifying the full text.",
+ "summary": "Published anonymously in three volumes in 1862 by the English novelist Matilda Betham-Edwards (1836–1919), “John and I” is narrated by Henderson (“Hendy”) Brown, who travels to Württemberg in the 1850s with his younger brother John after their banker father’s ruin and death. Aided in Stuttgart by their uncle, Colonel von Blum, the brothers seek employment: John takes a clerkship in Cannstatt, and Henderson tutors young Count Carl at Schloss Weiler, the estate of the widowed Baroness Marie Weiler. John marries Marie, prompting Carl’s aunt Carline to claim custody of the boy near Ludwigsburg. While Henderson follows his pupil and courts his cousin Sophie, Marie’s daughter Hermine breaks off a marriage to Prince Heutingsheim and returns to her mother’s house, setting off jealousy, estrangement, and debt that draw Henderson to Frankfurt and Homburg.",
  "source": {
   "ia_identifier": "johni01beth",
   "contributor": "University of Illinois Urbana-Champaign",
@@ -65,7 +66,15 @@
   ]
  },
  "omitted_from_reading": "Volume I’s half-title, the title pages and printer versos of Volumes II and III, and the publisher’s advertisements at the end of Volume III are omitted from the reading editions.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Published anonymously in three volumes in 1862 by Matilda Betham-Edwards (1836–1919); combined here into a single digital volume. In Volume III, the original edition prints the heading “Chapter VI.” twice (pp. 92 and 102) before continuing with “Chapter VII.”; the printed chapter numbering is preserved.",
+  "The author’s Victorian spellings, German, French, Latin, and Italian words and phrases (including Swabian dialect verse and authorial forms such as “Stuttgard”, “Würtemberg”/“Wirtemberg”/“Württemberg”, “Fraule”, “Städchen”, and “Eschenheimur Chassé”), and punctuation are kept as printed. Twenty-two unmistakable printer’s errors (dropped, turned, or wrong letters, two line-break repeated words, and missing or stray punctuation and quotation marks) are corrected and marked."
+ ],
+ "keep_hyphens": [
+  "p1175",
+  "p1292",
+  "p2186"
+ ],
  "history": [
   {
    "version": 1,
