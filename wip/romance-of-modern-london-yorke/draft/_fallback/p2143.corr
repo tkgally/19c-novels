@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n“THE LIGHTS OF LONDON!” 135\n\nmust not", "replace": "[[page 135]]\n\n[[cont]]must not"}
+{"find": "“‘T hope so,”", "replace": "“I hope so,”"}
+{"find": "«You hope so, my", "replace": "“You <i>hope</i> so, my"}
+{"find": "“Tn that case,”", "replace": "“In that case,”"}
+{"find": "do not hope— we know.”", "replace": "do not hope—we know.”"}

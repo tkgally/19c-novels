@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n124 A ROMANCE OF MODERN LONDON,\n\ngasped the", "replace": "[[page 124]]\n\n[[cont]]gasped the"}
+{"find": "Louder— louder—nearer.", "replace": "Louder—louder—nearer."}
+{"find": "you came —in time,”", "replace": "you came—in time,”"}
+{"find": "murmured. ‘“Kiss me", "replace": "murmured. “Kiss me"}
+{"find": "\n\n* ~ * * *\n\n", "replace": "\n\n[[break]]\n\n"}
+{"find": "kind of way,\n\nthe pleadings", "replace": "kind of way, the pleadings"}

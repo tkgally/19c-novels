@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 22]]"}
+{"find": "22 A ROMANCE OF MODERN LONDON.\n\n", "replace": ""}
+{"find": "“Yet come to me in dreams that I may live My very life again though cold in death: Come back to me in dreams that I may give Pulse for pulse, breath for breath; Speak low, lean low— As long ago, my love, how long ago!”", "replace": "<verse>\n“Yet come to me in dreams that I may live\n  My very life again though cold in death:\nCome back to me in dreams that I may give\n  Pulse for pulse, breath for breath;\n    Speak low, lean low—\nAs long ago, my love, how long ago!”\n</verse>"}
+{"find": "soul and” pathos", "replace": "soul and pathos"}
+{"find": "Conrath—and Fenwicke", "replace": "Conrath and Fenwicke"}

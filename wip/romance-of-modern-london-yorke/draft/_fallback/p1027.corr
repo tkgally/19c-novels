@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 13]]"}
+{"find": "“ALL UNKNOWING!” 13\n\n", "replace": ""}
+{"find": "this arrangement should not meet your\n\n29\n\nviews", "replace": "[[cont]]this arrangement should not meet your views——”"}
+{"find": "* * * * *", "replace": "[[break]]"}
+{"find": "by ‘Michael Armstrong,”", "replace": "by “Michael Armstrong,”"}

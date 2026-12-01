@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 89]]"}
+{"find": "NO ALTERNATIVE! 89\n\n", "replace": ""}
+{"find": "I shall not interfere", "replace": "[[cont]]I shall not interfere"}
+{"find": "* * * * %*", "replace": "[[break]]"}
+{"find": "“T shall be glad", "replace": "“I shall be glad"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n“IT IS WRITTEN!” 221\n\nthink.", "replace": "[[page 221]]\n\n[[cont]]think."}
+{"find": "times—but you're a nice lad—a nice lad— if you had", "replace": "times—but you’re a nice lad——a nice lad—if you had"}
+{"find": "and half-anhour later", "replace": "and half-an-hour later"}
+{"find": "elbow on the the mantelshelf,", "replace": "elbow on [[corr the the|the]] mantelshelf,"}
+{"find": "* * * * *", "replace": "[[break]]"}

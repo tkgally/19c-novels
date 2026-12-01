@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 90]]"}
+{"find": "90 A ROMANCE OF MODERN LONDON,\n\n", "replace": ""}
+{"find": "rug, his eyes", "replace": "[[cont]]rug, his eyes"}
+{"find": "“T also wished", "replace": "“I also wished"}
+{"find": "all about it,’ was", "replace": "all about it,” was"}
+{"find": "is of the\n\nlast importance", "replace": "is of the last importance"}

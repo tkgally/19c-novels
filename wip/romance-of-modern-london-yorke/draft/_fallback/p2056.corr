@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n48 A ROMANCE OF MODERN LONDON,\n\nthat bird?”", "replace": "[[page 48]]\n\n[[cont]]that bird?”"}
+{"find": "“Tam going to cook", "replace": "“I am going to cook"}
+{"find": "“T am trying to truss it!” she said desperately. ‘And to tell", "replace": "“I am trying to <i>truss</i> it!” she said desperately. “And to tell"}
+{"find": "truss it! What's that?”", "replace": "truss it! What’s that?”"}
+{"find": "“‘Er—isn’t there", "replace": "“Er—isn’t there"}
+{"find": "“Oh no!” in a quick,", "replace": "“Oh <i>no!</i>” in a quick,"}

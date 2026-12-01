@@ -1,0 +1,6 @@
+{"find": "A ROMANCE OF MODERN LONDON. ~\n\n", "replace": ""}
+{"find": "CHAPTER WE. “ALL. UNKNOWING!”", "replace": "# Chapter I.\n[[subtitle]] “All Unknowing!”"}
+{"find": "“And should the twilight deepen into night,\n\nAnd sorrow grow to anguish, be thou strong;\n\nThou art in God, and nothing can go wrong\n\nThat a fresh life-pulse cannot set aright\n\nThat thou dost know the darkness, proves the light.\n\nWeep if thou wilt, but weep not thou too long;\n\nOr weep and work, for work will lead to song.”\n\n—Geroree Macponazp. Wet, Conrath", "replace": "<verse>\n“And should the twilight deepen into night,\n  And sorrow grow to anguish, be thou strong;\nThou art in God, and nothing can go wrong\nThat a fresh life-pulse cannot set aright\nThat thou dost know the darkness, proves the light.\nWeep if thou wilt, but weep not thou too long;\nOr weep and work, for work will lead to song.”\n</verse>\n[[right]] —G<sc>eorge</sc> M<sc>acdonald</sc>.\n\nW<sc>ell</sc>, Conrath"}
+{"find": "according to. the doctor’s", "replace": "according to the doctor’s"}
+{"find": "Fenwicke— who", "replace": "Fenwicke—who"}
+{"find": "of cheerful. VOL. II. 17", "replace": "of cheerful."}

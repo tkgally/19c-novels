@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n106 A ROMANCE OF MODERN LONDON.\n\nalong the Embankment hand-in-hand in the\n\nlevel light of the setting sun, the light\n\nsummer wind blowing velvety against their\n\nfaces, and ruffling Bee’s short feathery curls. * * * * *", "replace": "[[page 106]]\n\n[[cont]]along the Embankment hand-in-hand in the level light of the setting sun, the light summer wind blowing velvety against their faces, and ruffling Bee’s short feathery curls.\n\n[[break]]"}
+{"find": "No sign of care about her. Her frock", "replace": "No sign of care about <i>her</i>. Her frock"}
+{"find": "pinned round her\n\nwaist, @ la Mrs. Dobbs", "replace": "pinned round her waist, <i>à la</i> Mrs. Dobbs"}

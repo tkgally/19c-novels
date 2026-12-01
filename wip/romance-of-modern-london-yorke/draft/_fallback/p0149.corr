@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nA PRECOCIOUS YOUNG WOMAN. 135\n\nyou like", "replace": "[[page 135]]\n\n[[cont]]you like"}
+{"find": "J’dl take you— whenever we get a chance.", "replace": "<i>I’ll</i> take you—whenever we get a chance."}
+{"find": "impressively, ““be sure you don’t speak", "replace": "impressively, “be <i>sure</i> you don’t speak"}

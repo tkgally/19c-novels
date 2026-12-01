@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n“TT IS WRITTEN!” 219\n\nworld—a world", "replace": "[[page 219]]\n\n[[cont]]world—a world"}
+{"find": "providence -and a creator", "replace": "providence and a creator"}
+{"find": "dismayed exclamation\n\n“By Jove!", "replace": "dismayed [[corr exclamation|exclamation.]]\n\n“By Jove!"}
+{"find": "Good God! ——dying!", "replace": "Good God!——dying!"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n116 A ROMANCE OF MODERN LONCON.\n\nown father", "replace": "[[page 116]]\n\n[[cont]]own father"}
+{"find": "that they were her relatives.)", "replace": "that they <i>were</i> her relatives.)"}
+{"find": "the same, yet not the same?", "replace": "the same, yet <i>not</i> the same?"}
+{"find": "“you won't sell me? You won't send me away, will you?”", "replace": "“you won’t sell me? You <i>won’t</i> send me away, <i>will</i> you?”"}
+{"find": "“IT do—I do,” wept the little creature. “‘] know", "replace": "“I do—I do,” wept the little creature. “I know"}

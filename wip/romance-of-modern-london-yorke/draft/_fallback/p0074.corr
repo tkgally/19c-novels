@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n60 A ROMANCE OF MODERN LONDON.\n\n", "replace": "[[page 60]]\n\n"}
+{"find": "“Yes—quite, quite good”—burrowing", "replace": "“Yes—quite, <i>quite</i> good”—burrowing"}
+{"find": "“But Bee has such a headache.”", "replace": "“But Bee has <i>such</i> a headache.”"}
+{"find": "life in Douglas's heart.", "replace": "life in Douglas’s heart."}
+{"find": "going to be ill?— perhaps to die.", "replace": "going to be ill?—perhaps to die."}
+{"find": "Was everything going to be", "replace": "Was <i>everything</i> going to be"}

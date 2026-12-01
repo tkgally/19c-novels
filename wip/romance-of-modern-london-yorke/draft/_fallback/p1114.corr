@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n100 A ROMANCE OF MODERN LONDON.\n\nsuppose there’s", "replace": "[[page 100]]\n\n[[cont]]suppose there’s"}
+{"find": "does care for her?”:", "replace": "<i>does</i> care for her?”"}
+{"find": "‘Why, my dear Cyril, he adores her—simply adores her!”", "replace": "“Why, my dear Cyril, he adores her—simply <i>adores</i> her!”"}
+{"find": "“You couldn't look like that,” she made answer saucily. ‘You always", "replace": "“You <i>couldn’t</i> look like that,” she made answer saucily. “You always"}
+{"find": "only asked for one dance —a waltz; and to that waltz he had been\n\nlooking forward", "replace": "only asked for one dance—a waltz; and to that waltz he had been looking forward"}

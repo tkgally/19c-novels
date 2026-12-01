@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\n98 A ROMANCE OF MODERN LONDON,\n\nwho had ever lived", "replace": "[[page 98]]\n\n[[cont]]who had ever lived"}
+{"find": "thoughtfully. ‘“But of course you know I should live wherever you did.”", "replace": "thoughtfully. “But of course you know I should live wherever <i>you</i> did.”"}

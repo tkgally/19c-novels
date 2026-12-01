@@ -1,0 +1,5 @@
+{"find": "CHAPTER II. “THE ONE LITTLE WOMAN!”", "replace": "# Chapter II.\n[[subtitle]] “The One Little Woman!”"}
+{"find": "“Then the round of weary duties, cold and formal, came to meet her, With the life within departed that had given them each a soul; And her sick heart even slighted gentle words that came to greet her, For grief spread its shadowy pinions like a blight upon\n\nthe whole.” —A. A. Proctor.", "replace": "<verse>\n“Then the round of weary duties, cold and formal, came to meet her,\nWith the life within departed that had given them each a soul;\nAnd her sick heart even slighted gentle words that came to greet her,\nFor grief spread its shadowy pinions like a blight upon the whole.”\n</verse>\n[[right]] —A. A. P<sc>roctor</sc>."}
+{"find": "‘To be observed, when observation is not sympathy\n\nIs simply to be tortured.” eee", "replace": "<verse>\n“To be observed, when observation is not sympathy\nIs simply to be tortured.”\n</verse>\n[[right]] * * * * * *"}
+{"find": "Cyriz NortupurcH was", "replace": "C<sc>yril</sc> N<sc>orthburgh</sc> was"}
+{"find": "very deeplyrooted idea.", "replace": "very deeply-rooted idea."}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n“THE OLD ORDER CHANGES!” 23\n\n", "replace": "[[page 23]]\n\n"}
+{"find": "“Tt is late, dear,", "replace": "“It is late, dear,"}
+{"find": "thinking— thinking—far", "replace": "thinking—thinking—far"}
+{"find": "* * * * *", "replace": "[[break]]"}
+{"find": "a mansion in\n\nPortland Place", "replace": "a mansion in Portland Place"}
