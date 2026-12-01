@@ -1,0 +1,108 @@
+{
+ "p0104": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "her ladyship was of “no character",
+   "replace": "her ladyship of “no character",
+   "draft": "her ladyship was of “no char",
+   "verified": "her ladyship of “no char",
+   "context": "d in Parliamentary affairs, and was of a serious character; her ladyship was of “no character at all.” There was no fear of finding a Mr. and Mrs. St. Jo"
+  }
+ ],
+ "p0128": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "a few shillings.”",
+   "replace": "a few [[corr shillings.|shillings.”]]",
+   "draft": "a few shillings.”",
+   "verified": "a few [[corr shillings.|shillings.”]]",
+   "context": "owledge, sent all her last quarter to her mother, excepting a few shillings.” ⏎  ⏎ “And if she had not, we must not borrow from her,” said An"
+  }
+ ],
+ "p0178": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "There is no fireplace;",
+   "replace": "There is no fire-place;",
+   "draft": "e is no fireplace;",
+   "verified": "e is no fire-place;",
+   "context": " glow of cheerfulness around and teach desolation to smile. There is no fireplace; but why should there be one to mock the sight? Fuel for tha"
+  }
+ ],
+ "p1005": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "que des personnes!”",
+   "replace": "que des personnes![[corr ’”|”]]",
+   "draft": "s personnes!”",
+   "verified": "s personnes![[corr ’”|”]]",
+   "context": "[[center]] “Il faut ôter les masques des choses, aussi bien que des personnes!” ⏎  ⏎ [[right]] M<sc>ontaigne</sc>. ⏎  ⏎ <verse> ⏎ “Per me si va nella"
+  }
+ ],
+ "p1006": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] LONDON:",
+   "replace": "[[center]] L<sc>ondon</sc>:",
+   "draft": "[[center]] LONDON:",
+   "verified": "[[center]] L<sc>ondon</sc>:",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] LONDON: ⏎  ⏎ [[center]] SAVILL AND EDWARDS, PRINTERS, CHANDOS STREET, ⏎  ⏎ "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[center]] SAVILL AND EDWARDS, PRINTERS, CHANDOS STREET,",
+   "replace": "[[center]] S<sc>avill and</sc> E<sc>dwards</sc>, P<sc>rinters</sc>, C<sc>handos</sc> S<sc>treet</sc>,",
+   "draft": "[[center]] SAVILL AND EDWARDS, PRINTERS, CHANDOS STREET,",
+   "verified": "[[center]] S<sc>avill and</sc> E<sc>dwards</sc>, P<sc>rinters</sc>, C<sc>handos</sc> S<sc>treet</sc>,",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] L<sc>ondon</sc>: ⏎  ⏎ [[center]] SAVILL AND EDWARDS, PRINTERS, CHANDOS STREET, ⏎  ⏎ [[center]] COVENT GARDEN. ⏎ "
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "[[center]] COVENT GARDEN.",
+   "replace": "[[center]] C<sc>ovent</sc> G<sc>arden</sc>.",
+   "draft": "[[center]] COVENT GARDEN.",
+   "verified": "[[center]] C<sc>ovent</sc> G<sc>arden</sc>.",
+   "context": "/sc>, P<sc>rinters</sc>, C<sc>handos</sc> S<sc>treet</sc>, ⏎  ⏎ [[center]] COVENT GARDEN. ⏎ "
+  }
+ ],
+ "p1241": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>Et ce fut un réve!</i>",
+   "replace": "<i>Et ce fut un rêve!</i>",
+   "draft": " ce fut un réve!</i>",
+   "verified": " ce fut un rêve!</i>",
+   "context": "t length she left the church, she involuntarily whispered, “<i>Et ce fut un réve!</i>” ⏎  ⏎ When Annie re-entered it was half-past seven, too late fo"
+  }
+ ],
+ "p1331": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "un bal.’” A",
+   "replace": "un bal.” A",
+   "draft": "un bal.’” A",
+   "verified": "un bal.” A",
+   "context": "r Rome with you. ⏎  ⏎ “I was entreated last night ‘d’assister à un bal.’” A ball in Rome! dancing in Rome! The suggestion is painful. O"
+  }
+ ],
+ "p2097": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "said of them. I knew",
+   "replace": "said of them: I knew",
+   "draft": "said of them. I knew",
+   "verified": "said of them: I knew",
+   "context": "our books, dear Annie; yet prouder to hear what people have said of them. I knew the world would one day do you justice; that you had only t"
+  }
+ ]
+}

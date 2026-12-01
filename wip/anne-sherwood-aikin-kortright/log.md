@@ -4,7 +4,7 @@ IA: `annesherwoodorso01aiki`, `annesherwoodorso02aiki`, `annesherwoodorso03aiki`
 Eligibility: re-checked 2026-12-01 — original 1857 English novel (London: Richard Bentley, 3 vols., anonymous on title page, dedication to Mrs. Beecher Stowe signed “Berkeley-Aikin”; Fanny Aikin-Kortright, 1821–1900). Complete UIUC scans with `_jp2.zip` for all 3 volumes; not in Project Gutenberg, Standard Ebooks, Wikisource (unlinked on author page), Faded Page, Celebration of Women Writers, VWWP, or Online Books Page (HathiTrust page images only); Open Library and web search show only 1857 editions and modern POD scan replicas (British Library Historical Print Editions, Forgotten Books, Kessinger).
 
 ## Status
-Stage reached: Stage 2 complete (944/944 leaves drafted directly by Gemini Pro, 0 recitation blocks, 0 fallback pages; normalized) | Next step: Stage 3 (Gemini Flash second-pass verification + blind Pro judge).
+Stage reached: Stages 3–4 complete (Flash verify, blind Pro judge, `worddiff.py`, full scan-crop checks, 26 `[[corr]]` marks, preflight 0 real errors) | Next step: Stage 5 (blind sampled audit + publish).
 
 ## Page map
 - **Volume I (`annesherwoodorso01aiki`, `p0000`–`p0337`, 338 leaves, 300 ppi):**
@@ -40,6 +40,8 @@ Scan check: all 25 contact sheets (`sheet-01.jpg`–`sheet-25.jpg`) and 35+ full
 |---|---|---|---|---|
 | Stage 1 (fetch, prep, inspect, Drive, cover) | 2026-12-01 | pro (2 subagents) | 992 leaves / 25 sheets | All 25 contact sheets verified clean; 944 leaves selected (`p0005`–`p0317`, `p0320`–`p0328`, `p1005`–`p1336`, `p2007`–`p2296`) |
 | Stage 2 (draft) | 2026-12-01 | pro (38 subagents) | 944/944 leaves | 0 recitation blocks, 0 fallback pages; `normalize.py` adjusted 134 files |
+| Stage 3 (verify + judge) | 2026-12-01 | flash (38) + pro (judge) | 944 leaves; 10 spots / 8 pp. | 16 Flash corrections (0 skipped); judge 4 draft / 6 verified; 2× crop checks overturned 4 judge picks (`p1005`, `p1006`, `p1241`, `p1331`) + `p2008` colophon; restored `[[cont]]` on `p0177`, confirmed `p2290` |
+| Stage 4 (worddiff + preflight) | 2026-12-01 | pro (2 spot-checkers) | 171,797 words | `worddiff.py` caught and restored 1 dropped bottom line on `p1187` (Vol. II p. 181), 0 other drops; fixed stanza break `p1235`; fixed 2 italic accents (`p1107` `déjeúner`, `p1212` `boná`); marked 26 unmistakable printer’s errors `[[corr]]`; added 6 `keep_hyphens` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

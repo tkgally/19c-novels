@@ -18,15 +18,15 @@
  "year": 1857,
  "volumes": 3,
  "edition_statement": "First edition, in three volumes",
- "setting": "Yorkshire (Merton near L—) and London",
- "period": "1850s (concluding during the Crimean War)",
+ "setting": "Yorkshire (Merton), London, Brussels, and the Scottish Highlands",
+ "period": "1850s (concluding with the Crimean War)",
  "subjects": [
   "governesses",
-  "social institutions",
   "Victorian society",
+  "class",
   "Crimean War"
  ],
- "summary": "Published anonymously in three volumes in 1857 by Fanny Aikin-Kortright (1821–1900) with a dedication to Harriet Beecher Stowe signed “Berkeley-Aikin,” this novel examines the position of governesses and other social institutions in mid-nineteenth-century England. Opening in Yorkshire and moving through country houses and London, the story follows Anne Sherwood’s experiences in households marked by class hierarchy and pretension, concluding around the Crimean War. (Draft summary; to be refined after full transcription.)",
+ "summary": "Published anonymously in three volumes in 1857 by Fanny Aikin-Kortright (1821–1900), with a dedication to Harriet Beecher Stowe signed “Berkeley-Aikin,” this novel examines the position of governesses and class conventions in mid-nineteenth-century England. After the death of their father, the vicar of Merton in Yorkshire, sisters Annie and Ellen Sherwood are left unprovided for and seek employment as governesses in London and country households, including those of the Maberlys and the Curzons. Accompanying the Curzon family to Brussels, Annie becomes attached to Lord Claude Douglas; later events carry her through an unhappy marriage to Lord Ellaby, a retreat to the Scottish Highlands, and the outbreak of the Crimean War.",
  "source": {
   "ia_identifier": "annesherwoodorso01aiki",
   "contributor": "University of Illinois Urbana-Champaign",
@@ -85,7 +85,19 @@
   ]
  },
  "omitted_from_reading": "The title pages of Volumes II and III and the final printer’s colophon leaf are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Published anonymously in three volumes in 1857 by Fanny Aikin-Kortright (1821–1900), with the dedication to Harriet Beecher Stowe signed “Berkeley-Aikin”; combined here into a single digital volume.",
+  "Two blurry duplicate retake leaves in the Volume I scan (leaves 318–319, duplicating clean pp. 302–303 on leaves 316–317) are excluded.",
+  "The author’s Victorian spellings, dialect, French and Italian passages, italic accent forms (boná, déjeúner), and punctuation (including “But yet it not quite true” on p0050 and “en s’en souvient” on p1205) are kept as printed. Twenty-six unmistakable printer’s errors (dropped, turned, or missing letters, run-together words, and missing or stray quotation marks and full stops) are corrected and marked."
+ ],
+ "keep_hyphens": [
+  "p0011",
+  "p0106",
+  "p1049",
+  "p1122",
+  "p1227",
+  "p2289"
+ ],
  "history": [
   {
    "version": 1,
