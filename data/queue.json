@@ -574,7 +574,7 @@
   {
    "slug": "history-of-miss-greville-keir",
    "title": "The History of Miss Greville",
-   "author": "Susanna Harvey Keir",
+   "author": "Elizabeth Keir",
    "year": 1787,
    "volumes": 3,
    "ia": "historyofmissgre00keir",
@@ -595,8 +595,9 @@
    "images": 916,
    "setting": "English country estates (Stanley Farm, the Grove, Harwood), Yorkshire, Bath, and London",
    "period": "Late 18th century (c. 1780s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-11-29: original English epistolary novel published anonymously (“By the Author of Interesting Memoirs”) in 1787 (London: Printed and sold for the Author at Mr. Carruthers’s, and by T. Cadell, 3 vols.; Edinburgh issue also 1787; by Susanna [Elizabeth] Harvey Keir, 1747–1802). Complete 500 ppi Boston Public Library scans on Internet Archive (historyofmissgre00keir: 292 images, pp. [iii]–vii + [1]–270 “END of VOL. I.”; 00kei: 322 images, pp. [1]–308 “End of Volume Second.”; 00ke: 302 images, pp. [1]–283 “FINIS.”; 916 images total; _jp2.zip present for all 3; internal scandata Delete pairs at Vol. II leaves 132–133, 218–219, 244–245 and Vol. III leaves 286–287 verified in _djvu.xml and _jp2.zip directory to hold continuous printed pp. 125–126, 211–212, 237–238, and 279–280). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library (OL16825742W / OL44299499W) and Google Search show only 1787 editions and POD scan reprints (Forgotten Books, Gale ECCO Print Editions), no post-1914 trade/scholarly print edition or free digital reading text. Susanna Harvey Keir (1747–1802) died >70 years ago (Rule 5 met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-11-29: original English epistolary novel published anonymously (“By the Author of Interesting Memoirs”) in 1787 (London: Printed and sold for the Author at Mr. Carruthers’s, and by T. Cadell, 3 vols.; Edinburgh issue also 1787; by Susanna [Elizabeth] Harvey Keir, 1747–1802). Complete 500 ppi Boston Public Library scans on Internet Archive (historyofmissgre00keir: 292 images, pp. [iii]–vii + [1]–270 “END of VOL. I.”; 00kei: 322 images, pp. [1]–308 “End of Volume Second.”; 00ke: 302 images, pp. [1]–283 “FINIS.”; 916 images total; _jp2.zip present for all 3; internal scandata Delete pairs at Vol. II leaves 132–133, 218–219, 244–245 and Vol. III leaves 286–287 verified in _djvu.xml and _jp2.zip directory to hold continuous printed pp. 125–126, 211–212, 237–238, and 279–280). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library (OL16825742W / OL44299499W) and Google Search show only 1787 editions and POD scan reprints (Forgotten Books, Gale ECCO Print Editions), no post-1914 trade/scholarly print edition or free digital reading text. Susanna Harvey Keir (1747–1802) died >70 years ago (Rule 5 met).",
+   "started": "2026-11-30"
   },
   {
    "slug": "stage-coach-smythies",
