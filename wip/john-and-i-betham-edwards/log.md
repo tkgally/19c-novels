@@ -4,7 +4,7 @@ IA: `johni01beth`, `johni02beth`, `johni03beth` (University of Illinois Urbana-C
 Eligibility: re-checked 2026-12-01 — original 1862 English novel published anonymously in three volumes (London: Hurst and Blackett; by Matilda Betham-Edwards, 1836–1919). Complete 500 ppi UIUC scans with `_jp2.zip` for all 3 volumes; not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Online Books Page (HathiTrust page images only); Open Library and web search show only 1862/1876 editions and Kessinger POD scan replicas.
 
 ## Status
-Stage reached: Stage 1 (fetch, prep, full 26-sheet inspection, Drive cache, cover crop) | Next step: Stage 2 (Pro draft)
+Stage reached: Stage 2 complete (975/975 Pro direct draft normalized, 0 recitation blocks, 0 fallback pages) | Next step: Stage 3 (Flash verify + blind Pro judge)
 
 ## Page map
 - **Volume I (`johni01beth`, `p0000`–`p0327`, 328 leaves, 500 ppi):**
@@ -35,7 +35,8 @@ Scan check: all 26 contact sheets (`sheet-01.jpg`–`sheet-26.jpg`) and 40+ full
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
-| Stage 1 (fetch, prep, inspect, Drive, cover) | 2026-12-01 | pro (2 subagents) | 1,024 leaves / 26 sheets | All 26 contact sheets verified spotless; 975 leaves selected (`p0005`–`p0318`, `p1005`–`p1330`, `p2005`–`p2339`) |
+| Stage 1 (fetch, prep, inspect, Drive, cover) | 2026-12-01 | pro (2 subagents) | 1,024 leaves / 26 sheets | All 26 contact sheets verified spotless; 20 zip parts uploaded to Drive subfolder `john-and-i-betham-edwards`; 975 leaves selected (`p0005`–`p0318`, `p1005`–`p1330`, `p2005`–`p2339`) |
+| Stage 2 (draft) | 2026-12-01 | pro (39 subagents) | 975/975 leaves | 975/975 Pro direct (`0` recitation blocks, `0` fallback pages); `normalize.py` adjusted 371 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
