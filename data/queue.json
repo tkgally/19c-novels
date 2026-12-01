@@ -1,1080 +1,1081 @@
 {
- "books": [
-  {
-   "slug": "browns-and-the-smiths-davies",
-   "title": "The Browns and the Smiths",
-   "author": "Christiana Jane Davies",
-   "year": 1863,
-   "volumes": 2,
-   "ia": "brownssmithsintw01davi",
-   "ia_items": [
+  "books": [
     {
-     "label": "vol. 1",
-     "ia_identifier": "brownssmithsintw01davi"
+      "slug": "browns-and-the-smiths-davies",
+      "title": "The Browns and the Smiths",
+      "author": "Christiana Jane Davies",
+      "year": 1863,
+      "volumes": 2,
+      "ia": "brownssmithsintw01davi",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "brownssmithsintw01davi"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "brownssmithsintw02davi"
+        }
+      ],
+      "images": 658,
+      "setting": "Goslingford, an English market town",
+      "period": "Mid-19th century",
+      "from": "blog_2021",
+      "blog_2021": 21,
+      "status": "published",
+      "eligibility": "Checked 2026-11-26: original English novel published in 1863 (London: Hurst and Blackett, 2 vols., first ed.). Complete, crisp 500 ppi UIUC scans on Internet Archive (brownssmithsintw01davi: 326 images, pp. [1]–311; brownssmithsintw02davi: 332 images, pp. [1]–309 plus publisher ads; zero pagination gaps in scandata, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource (Author:Christiana_Jane_Douglas lists it unlinked), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search (incl. title/author and post-1914 reprint publishers) show no post-1914 print edition or free digital reading text. Christiana Jane Davies (née Douglas, 1822–1887) died >70 years ago (Rule 5 met).",
+      "started": "2026-11-26",
+      "version": 4,
+      "published": "2026-11-30"
     },
     {
-     "label": "vol. 2",
-     "ia_identifier": "brownssmithsintw02davi"
+      "slug": "by-the-cornish-sea-isabell",
+      "title": "By the Cornish Sea",
+      "author": "John Isabell",
+      "year": 1885,
+      "volumes": 2,
+      "ia": "bycornishsea01isab",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "bycornishsea01isab"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "bycornishsea02isab"
+        }
+      ],
+      "images": 672,
+      "setting": "St. Enodoc, coastal Cornwall",
+      "period": "1870s–1880s",
+      "from": "blog_2021",
+      "blog_2021": 27,
+      "status": "published",
+      "started": "2026-11-26",
+      "eligibility": "Checked 2026-11-26: original English novel published in 1885 (London: Sampson Low, Marston, Searle, & Rivington, 2 vols., first ed.; note notes/book-json.md uses this title and slug as a schema illustration). Complete 500 ppi UIUC scans on Internet Archive preferred over the single Oxford Google scan bycornishsea00isabgoog (bycornishsea01isab: 316 images, pp. [1]–297; bycornishsea02isab: 356 images, pp. [1]–308 followed by Sampson Low Oct. 1885 32-page catalogue; zero scandata gaps, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or VWWP; Online Books Page links only to HathiTrust page images. Open Library and web search show no post-1914 print edition or free digital reading text. Rev. John Isabell (1851–1921) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-26"
+    },
+    {
+      "slug": "middle-aged-lover-fitzgerald",
+      "title": "The Middle-Aged Lover: A Story",
+      "author": "Percy Fitzgerald",
+      "year": 1873,
+      "volumes": 2,
+      "ia": "middleagedlovers01fitz",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "middleagedlovers01fitz"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "middleagedlovers02fitz"
+        }
+      ],
+      "images": 688,
+      "setting": "Brickford, an English manufacturing town",
+      "period": "1860s–1870s",
+      "from": "blog_2021",
+      "blog_2021": 24,
+      "status": "published",
+      "started": "2026-11-27",
+      "eligibility": "Checked 2026-11-26: original English novel published in 1873 (London: Richard Bentley and Son, 2 vols., first ed.). Complete 500 ppi UIUC scans on Internet Archive preferred over the Oxford Google scans middleagedlover00fitzgoog / 01fitzgoog (middleagedlovers01fitz: 328 images, pp. [1]–311; middleagedlovers02fitz: 360 images, pp. [1]–342; zero scandata gaps, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library and web search show only the 1873 Bentley edition and no post-1914 print edition or free digital reading text. Percy Hetherington Fitzgerald (1834–1925) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-27"
+    },
+    {
+      "slug": "story-of-a-life-sherer",
+      "title": "The Story of a Life",
+      "author": "Joseph Moyle Sherer",
+      "year": 1825,
+      "volumes": 2,
+      "ia": "storyoflife01sher",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "storyoflife01sher"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "storyoflife02sher"
+        }
+      ],
+      "images": 722,
+      "setting": "Southampton / New Forest, Ireland, Portugal, Venice, and the Mediterranean",
+      "period": "Late 18th to early 19th century (frame opens 1790)",
+      "from": "blog_2021",
+      "blog_2021": 37,
+      "status": "published",
+      "started": "2026-11-26",
+      "eligibility": "Checked 2026-11-26: original English novel published in 1825 (London: Longman, Hurst, Rees, Orme, Brown, and Green, 2 vols., first ed.; anonymous on title page as 'By the Author of Scenes and Impressions in Egypt and Italy, Recollections of the Peninsula, &c.'). Complete 500 ppi UIUC scans on Internet Archive (storyoflife01sher: 342 images, pp. v–xii + [1]–316; storyoflife02sher: 380 images, pp. [1]–364; zero scandata gaps, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv lists only Sherer's The Broken Font), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library and web search show only 1825 London/Edinburgh editions and print-on-demand replicas (Palala/Forgotten Books/etc.), no post-1914 trade/scholarly print edition or free digital reading text. Joseph Moyle Sherer (1789–1869) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-26"
+    },
+    {
+      "slug": "vargas-dallas",
+      "title": "Vargas: A Tale of Spain",
+      "author": "Alexander Robert Charles Dallas",
+      "year": 1822,
+      "volumes": 3,
+      "ia": "vargastaleofspai01whit",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "vargastaleofspai01whit"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "vargastaleofspai02whi"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "vargastaleofspai03whi"
+        }
+      ],
+      "images": 1044,
+      "setting": "Spain (Seville, Cadiz, Zufre)",
+      "period": "16th century (Spanish Inquisition under Philip II)",
+      "from": "blog_2021",
+      "blog_2021": 48,
+      "status": "published",
+      "started": "2026-11-30",
+      "eligibility": "Checked 2026-11-26 (re-checked 2026-11-30): original English novel published anonymously in 1822 (London: Printed for Baldwin, Cradock, and Joy, 3 vols.; historically misattributed to Joseph Blanco White in catalogs and blog_2021.json, actually by Alexander Robert Charles Dallas, 1791–1869). Complete UIUC scans on Internet Archive (vargastaleofspai01whit: 334 leaves at 500 ppi, half-title + TP + Preface pp. [v]–xii + text pp. [1]–308; 02whi: 364 leaves at 400 ppi, TP + text pp. [1]–339; 03whi: 352 leaves at 400 ppi, TP + text pp. [1]–327; all 27 contact sheets and 75+ full-size leaves visually verified 2026-11-30 with zero missing or duplicated pages, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library and web search (finding only academic articles/essays, Spanish translations, and POD editions) confirm no post-1914 English reset print edition or free digital reading text. Both A. R. C. Dallas (1791–1869) and Blanco White (1775–1841) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "country-houses-moore",
+      "title": "Country Houses",
+      "author": "Charlotte Trimmer Moore",
+      "year": 1832,
+      "volumes": 3,
+      "ia": "countryhouses01moor",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "countryhouses01moor"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "countryhouses02moor"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "countryhouses03moor"
+        }
+      ],
+      "images": 1114,
+      "setting": "English country houses, industrial districts, and Brighton / London society",
+      "period": "Early 1830s (late Regency / Reform era)",
+      "from": "blog_2021",
+      "blog_2021": 33,
+      "status": "published",
+      "started": "2026-11-27",
+      "eligibility": "Checked 2026-11-26 (re-checked 2026-11-27): original English silver-fork novel published in 1832 (London: Saunders and Otley, 3 vols., anonymous; Vol. I flyleaf provenance note by great-grandson Robert Henry Hobart Cust identifies author as Mrs. Richard Moore, née Charlotte Trimmer, 1763–1836, eldest daughter of Sarah Trimmer). Complete 500 ppi UIUC scans on Internet Archive (countryhouses01moor: 338 leaves, pp. [1]–312; 02moor: 380 leaves, pp. [1]–353; 03moor: 396 leaves, pp. [1]–372; zero scandata gaps, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show only the 1832 London edition and POD scan reprints (2018–2023), no post-1914 trade/scholarly edition or free digital reading text. Charlotte Trimmer Moore (1763–1836) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-27"
+    },
+    {
+      "slug": "reginald-hastings-warburton",
+      "title": "Reginald Hastings: Or, A Tale of the Troubles in 164–",
+      "author": "Eliot Warburton",
+      "year": 1850,
+      "volumes": 3,
+      "ia": "reginaldhastings01warb",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "reginaldhastings01warb"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "reginaldhastings02warb"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "reginaldhastings03warb"
+        }
+      ],
+      "images": 1018,
+      "setting": "England and Holland",
+      "period": "1640s (English Civil War)",
+      "from": "blog_2021",
+      "blog_2021": 46,
+      "status": "published",
+      "started": "2026-11-27",
+      "eligibility": "Checked 2026-11-26 (re-checked 2026-11-27): original English historical novel published in 1850 (London: Henry Colburn, 3 vols., first ed.; TP subtitle 'A Tale of the Troubles in 164—'). Complete 500 ppi UIUC scans on Internet Archive (reginaldhastings01warb: 368 leaves, pp. [i]–viii, [1]–339 + ad; 02warb: 342 leaves, pp. [1]–315 + ad; 03warb: 322 leaves, pp. [1]–300; _jp2.zip present for all 3; 3 Delete duplicate pairs verified continuous). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page (HathiTrust/IA images only). Open Library and web search show only 1850 editions and POD scan reprints, no post-1914 reset print edition or free digital reading text. Eliot Warburton (1810–1852) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-27"
+    },
+    {
+      "slug": "anne-sherwood-aikin-kortright",
+      "title": "Anne Sherwood: Or, The Social Institutions of England",
+      "author": "Fanny Aikin-Kortright",
+      "year": 1857,
+      "volumes": 3,
+      "ia": "annesherwoodorso01aiki",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "annesherwoodorso01aiki"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "annesherwoodorso02aiki"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "annesherwoodorso03aiki"
+        }
+      ],
+      "images": 984,
+      "setting": "Yorkshire (Merton near L—) and London",
+      "period": "1850s (concluding around the Crimean War)",
+      "from": "blog_2021",
+      "blog_2021": 2,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-26: original English novel published in 1857 under pseudonym 'Berkeley Aikin' (London: Richard Bentley, 3 vols., first ed.; dedicated to Harriet Beecher Stowe). Complete UIUC scans on Internet Archive (annesherwoodorso01aiki: 334 images at 300 ppi, leaves 318–319 marked Delete between pp. 303–304 verified continuous prose in _djvu.txt; 02aiki: 344 images at 500 ppi; 03aiki: 306 images at 300 ppi; _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Celebration of Women Writers, VWWP, or Wikisource (Author:Fanny_Aikin-Kortright lists title unlinked); Online Books Page links only to HathiTrust page images. Open Library and web search show no post-1914 print edition or free digital reading text. Fanny Aikin-Kortright (1821–1900) died >70 years ago (Rule 5 met)."
+    },
+    {
+      "slug": "netherton-on-sea-alford",
+      "title": "Netherton-on-Sea: A Story",
+      "author": "Elizabeth Mary Alford",
+      "year": 1869,
+      "volumes": 3,
+      "ia": "nethertononseast01alfo",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "nethertononseast01alfo"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "nethertononseast02alfo"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "nethertononseast03alfo"
+        }
+      ],
+      "images": 668,
+      "setting": "Netherton-on-Sea (English coastal port) and Rome",
+      "period": "Mid-19th century",
+      "from": "blog_2021",
+      "blog_2021": 5,
+      "status": "published",
+      "started": "2026-11-30",
+      "eligibility": "Checked 2026-11-26 (re-checked 2026-11-30): original English novel published in 1869 (London: Tinsley Brothers, 3 vols.; title page undated, BL/IA/Victoria Research Web verify 1869; edited/co-credited in contemporaries to Dean Henry Alford, 1810–1871). Complete UIUC scans on Internet Archive (674 prepared leaves: Vol. I 230 leaves pp. [1]–212, Vol. II 214 leaves pp. [1]–195, Vol. III 230 leaves pp. [1]–212; all 17 contact sheets and 100+ full-size leaves visually verified 2026-11-30 with zero missing or duplicated pages; _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show only 1869–1870 editions and POD scan reprints (British Library Historical Print Editions, Forgotten Books), no post-1914 reset print edition or free digital reading text. Both Elizabeth Mary Alford (1840–1905) and Henry Alford (1810–1871) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "lescar-the-universalist-grant",
+      "title": "Lescar, the Universalist",
+      "author": "Maria M. Grant",
+      "year": 1874,
+      "volumes": 3,
+      "ia": "lescaruniversali01gran",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "lescaruniversali01gran"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "lescaruniversali02gran"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "lescaruniversali03gran"
+        }
+      ],
+      "images": 972,
+      "setting": "Paris / Le Grand St. Marteau, Scotland (Highlands), and Cambridge",
+      "period": "1854–1871 (through the Franco-Prussian War and Paris Commune)",
+      "from": "blog_2021",
+      "blog_2021": 25,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-26: original English novel published in 1874 (London: Chapman and Hall, 3 vols., first ed.; anonymous on title page as 'By the Author of \"Artiste,\" \"Bright Morning,\" etc.'). Complete UIUC scans on Internet Archive (lescaruniversali01gran: 306 images at 500 ppi; 02gran: 324 images at 300 ppi; 03gran: 342 images at 500 ppi; zero scandata gaps, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show no post-1914 print edition or free digital reading text. Maria M. Grant (1841–1928) died >70 years ago (Rule 5 met)."
+    },
+    {
+      "slug": "transgression-of-terence-clancy-vallings",
+      "title": "The Transgression of Terence Clancy",
+      "author": "Harold Vallings",
+      "year": 1893,
+      "volumes": 3,
+      "ia": "transgressionoft02vall",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "transgressionoft02vall"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "transgressionoft01vall"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "transgressionoft03vall"
+        }
+      ],
+      "images": 924,
+      "setting": "Little Chillington, a West Country / Devon moorland market town",
+      "period": "1890s",
+      "from": "blog_2021",
+      "blog_2021": 43,
+      "status": "published",
+      "started": "2026-11-26",
+      "eligibility": "Checked 2026-11-26: original English novel published in 1893 (London: Richard Bentley & Son, 3 vols., first ed.). Complete 500 ppi UIUC scans on Internet Archive (note IA identifier swap: Vol. I = transgressionoft02vall, 332 images; Vol. II = transgressionoft01vall, 288 images; Vol. III = transgressionoft03vall, 304 images; zero scandata gaps, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or VWWP; Online Books Page links only to HathiTrust page images. Open Library and web search show no post-1914 print edition or free digital reading text. Published 1893 (before 1914) -> Rule 5 met (assumed >70 years dead; biographical dates 1857–1940).",
+      "version": 2,
+      "published": "2026-11-27"
+    },
+    {
+      "slug": "summer-at-brighton-young",
+      "title": "A Summer at Brighton: A Modern Novel",
+      "author": "Mary Julia Young",
+      "year": 1807,
+      "volumes": 3,
+      "ia": "summeratbrighton01youn",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "summeratbrighton01youn"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "summeratbrighton02youn"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "summeratbrighton03youn"
+        }
+      ],
+      "images": 812,
+      "setting": "Beacon Priory and Brighton (Sussex) and London",
+      "period": "Early 19th century (Regency Brighton, c. 1805–1807; after Nelson’s death)",
+      "from": "blog_2021",
+      "blog_2021": 50,
+      "status": "published",
+      "started": "2026-11-28",
+      "eligibility": "Checked 2026-11-27 (re-checked 2026-11-28): Qualifies under all four rules. Complete, readable 500 ppi UIUC scans of all 3 volumes on IA with _jp2.zip (274+276+262 = 812 images; 822 prepared leaves incl. 4 duplicate/blurry Delete camera shots p0232–p0233 and p1050–p1051): Vol. I pp. [1]–256 (“END OF THE FIRST VOLUME.”), Ch. I–XIII; Vol. II pp. [1]–257 (“END OF THE SECOND VOLUME.”), Ch. I–VIII (Ch. IV misprinted as III); Vol. III pp. [1]–246 (“THE END.”), Ch. I–IX (verified all 21 contact sheets and 47 full-size leaves on 2026-11-28; zero pagination gaps). English novel published 1807 (London: printed by D. N. Shury for J. F. Hughes; first edition, in 3 vols., before later 4-vol editions added “The Story of the Modern Laïs”; Mary Julia Young, fl. 1775–1810). Not in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, or Google quoted-phrase searches; Online Books Page lists only HathiTrust page images. Open Library (OL32892605W) and web search show only 1807–1808 editions and modern POD scan reprints (HardPress, Forgotten Books).",
+      "version": 1,
+      "published": "2026-11-28"
+    },
+    {
+      "slug": "stanley-thorn-cockton",
+      "title": "Stanley Thorn",
+      "author": "Henry Cockton",
+      "year": 1841,
+      "volumes": 3,
+      "ia": "stanleythorn01cock",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "stanleythorn01cock"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "stanleythorn02cock"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "stanleythorn03cock"
+        }
+      ],
+      "images": 1024,
+      "setting": "London, Eton, Richmond, Epsom, and an English borough election",
+      "period": "1830s",
+      "from": "blog_2021",
+      "blog_2021": 18,
+      "status": "published",
+      "started": "2026-11-29",
+      "eligibility": "Checked 2026-11-27 (re-checked 2026-11-29): Qualifies under all four rules. Complete, readable 500 ppi UIUC scans of all 3 volumes of the 1841 Bentley first edition on IA with _jp2.zip (350+336+344 = 1,030 leaves, all 15 plates by George Cruikshank, John Leech, and Alfred Crowquill present, _scandata.xml shows zero gaps). Binder note: UIUC bound Vol. I and Vol. III bodies swapped after p. 2 — stanleythorn01cock holds Vol. I frontispiece, title page, 15-plate list, and Vol. I pp. 1–2 followed by Vol. III pp. 3–318 (“THE END.”, Ch. I–XVII) with 4 Vol. III plates; stanleythorn02cock is unswapped Vol. II pp. [1]–304 (“END OF VOL. II.”, Ch. I–XVI) with 6 Vol. II plates; stanleythorn03cock holds Vol. III frontispiece, title page, and Vol. III pp. 1–2 followed by Vol. I pp. 3–315 (“END OF VOL. I.”, Ch. I–XVI) with 3 Vol. I plates. Verified all 26 contact sheets and 95+ full-size leaves on 2026-11-29; exact word-for-word continuity across p0014→p2013 and p2012→p0015. English novel published 1841 (London: Richard Bentley; serialized in Bentley’s Miscellany 1840–1841; Henry Cockton, 1807–1853). Not in PG pg_catalog.csv, Standard Ebooks, Wikisource (unlinked on Author:Henry_Cockton), or Faded Page; Online Books Page lists only HathiTrust page images (1841, 1842, 1854, 1860). Open Library (OL7604201W) and web search show only 1840–1860 editions and modern POD scan reprints (Creative Media Partners, Kessinger, Forgotten Books).",
+      "version": 1,
+      "published": "2026-11-29"
+    },
+    {
+      "slug": "loves-old-sweet-song-bingham",
+      "title": "“Love’s Old Sweet Song”: A Novel",
+      "author": "Clifton Bingham",
+      "year": 1912,
+      "volumes": 1,
+      "ia": "lovesoldsweetson00bing",
+      "images": 312,
+      "setting": "London (Hampstead Heath) and Surrey (Redhill Common)",
+      "period": "Early 20th century (c. 1910s)",
+      "status": "published",
+      "eligibility": "Checked 2026-11-27: Qualifies under all four rules. Complete, readable 300 ppi University of Toronto scan on IA (lovesoldsweetson00bing_jp2.zip, 312 images; _scandata.xml shows zero gaps and zero internal Delete leaves), comprising front matter, song lyrics, Ch. I–XLIV, and Epilogue (pp. [7]–302 plus end ads). Original English novel published 1912 (Toronto: Copp, Clark Co. / London: Stanley Paul & Co.; Graham Clifton Bingham, 1859–1913). Not in PG pg_catalog.csv (PG #54148 is an unrelated anthology with the same title), Standard Ebooks, Wikisource (only the 1884 song lyric is on Wikisource), Faded Page, Online Books Page, or Google quoted-phrase searches. Open Library (OL10491223W) and web search show only 1912 editions and modern POD scan reprints (Forgotten Books, LeatherBound).",
+      "started": "2026-11-28",
+      "version": 1,
+      "published": "2026-11-28"
+    },
+    {
+      "slug": "loyal-traitors-bridgman",
+      "title": "Loyal Traitors: A Story of Friendship for the Filipinos",
+      "author": "Raymond L. Bridgman",
+      "year": 1903,
+      "volumes": 1,
+      "ia": "loyaltraitorssto00bridrich",
+      "images": 332,
+      "setting": "Boston, Massachusetts and the Philippines (Manila and Luzon)",
+      "period": "1898–1902 (Philippine–American War)",
+      "status": "published",
+      "eligibility": "Checked 2026-11-27: Qualifies under all four rules. Complete, readable 600 ppi UC Berkeley / CDL scan on IA (loyaltraitorssto00bridrich_jp2.zip, 332 images; _page_numbers.json shows continuous pages 7–309 with zero gaps and zero Delete leaves in scandata.zip), covering title page, dedication, epigraphs, Contents, and Ch. I–XXX (pp. 9–310). Original English novel published 1903 (Boston: James H. West Company; Raymond Landon Bridgman, 1848–1925). Not in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or Google quoted-phrase searches; Online Books Page lists only HathiTrust page images (1903). Open Library (OL1494084W) and web search show only the 1903 edition, NDLI’s IA mirror, and modern POD scan reprints (Creative Media Partners, Gyan/Facsimile Publisher).",
+      "started": "2026-11-28",
+      "version": 1,
+      "published": "2026-11-28"
+    },
+    {
+      "slug": "antipathy-ainslie",
+      "title": "Antipathy: Or, The Confessions of a Cat-hater",
+      "author": "John Ainslie (ed.)",
+      "year": 1836,
+      "volumes": 3,
+      "ia": "antipathyorconfe01ains",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "antipathyorconfe01ains"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "antipathyorconfe02ains"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "antipathyorconfe03ains"
+        }
+      ],
+      "images": 952,
+      "setting": "Scotland (Melrose frame), northern England (Northumberland, York), London, and India (Calcutta and Bengal)",
+      "period": "Late 18th to early 19th century (references post-1799 Seringapatam and Waterloo; framed in 1830s)",
+      "from": "blog_2021",
+      "blog_2021": 3,
+      "status": "in progress",
+      "eligibility": "Checked 2026-11-29: original English novel published in 1836 (London: John Macrone, 3 vols., first ed.; printed by Schulze and Co.; framed as “Edited by John Ainslie, Esq.” and written by Ainslie). Complete 500 ppi UIUC scans on Internet Archive (antipathyorconfe01ains: 324 images, intro pp. vi–xxxii + text pp. [1]–279 “END OF VOL.”; 02ains: 296 images, pp. [1]–279 “END OF VOL. II.”; 03ains: 332 images, pp. [1]–315 “THE END.”; 952 images total; _jp2.zip present for all 3; Vol. I leaf 36–38 transition from roman xxxii intro to Ch. I p. [1] verified continuous in _djvu.xml). Content note: contains one period dialect slur (“niggars”) in _djvu.txt. Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL13848998W) and Google Search show only the 1836 Macrone edition and modern POD replicas (Creative Media Partners, 2023), no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+      "started": "2026-12-01"
+    },
+    {
+      "slug": "in-london-town-jenner",
+      "title": "In London Town: A Novel",
+      "author": "Kitty Lee [Katharine] Jenner",
+      "year": 1884,
+      "volumes": 3,
+      "ia": "inlondontownnove01jenn",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "inlondontownnove01jenn"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "inlondontownnove02jenn"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "inlondontownnove03jenn"
+        }
+      ],
+      "images": 876,
+      "setting": "London (Bloomsbury and the British Museum), Devonshire, and Kent (Chaylesford near Penshurst)",
+      "period": "1880s",
+      "from": "blog_2021",
+      "blog_2021": 28,
+      "status": "published",
+      "started": "2026-11-30",
+      "eligibility": "Checked 2026-11-29: original English novel published in 1884 (London: Richard Bentley and Son, 3 vols., first ed.; published under the author’s pseudonym “Katharine Lee”). Complete 500 ppi UIUC scans on Internet Archive (inlondontownnove01jenn: 304 images, pp. [1]–285 “END OF VOL. I.”; 02jenn: 272 images, pp. [1]–255; 03jenn: 300 images, pp. [1]–282 “THE END.”; 876 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3; note UIUC Vol. III p. 205 holds 176 OCR words of continuous prose while BL Mechanical Curator uploaded an isolated vignette ornament from BL copy p. 205 to Wikimedia Commons). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, or VWWP; A Celebration of Women Writers and Penn Online Books Page link only to HathiTrust/Google page images. Open Library (OL15285006W) and Google Search show only the 1884 Bentley edition and no post-1914 print edition or free digital reading text. Kitty Lee Jenner (1853–1936) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "professions-tayleure",
+      "title": "Professions: A Novel",
+      "author": "Floyd Tayleure",
+      "year": 1852,
+      "volumes": 3,
+      "ia": "professionsnovel01tayl",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "professionsnovel01tayl"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "professionsnovel02tayl"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "professionsnovel03tayl"
+        }
+      ],
+      "images": 1036,
+      "setting": "Rural Herefordshire (Mayfield Cottage, Hereford, Moreton Court, Pemberton Castle), Castle Davenant, Bath, Cheltenham, London, Paris, and Naples",
+      "period": "Mid-19th century (c. 1850s)",
+      "from": "blog_2021",
+      "blog_2021": 40,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-29: original English novel published in 1852 (London: Thomas Cautley Newby, 3 vols., first ed.). Complete 500 ppi UIUC scans on Internet Archive (professionsnovel01tayl: 360 images, pp. [1]–344 “END OF VOL. I.”; 02tayl: 352 images, pp. [1]–336 “END OF VOL. II.”; 03tayl: 324 images, pp. [1]–308 “THE END.”; 1,036 images total; _jp2.zip present for all 3; internal scandata Delete pairs at Vol. I leaves 108–109, 192–193, 230–231, 310–311 and Vol. II leaves 128–129 verified in _djvu.xml and _jp2.zip directory to hold continuous printed pp. 101–102, 185–186, 223–224, 303–304, and 121–122 with no missing text). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL16776582W) and Google Search show only the 1852 Newby edition and no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+    },
+    {
+      "slug": "dailys-of-sodden-fen-venn",
+      "title": "The Dailys of Sodden Fen",
+      "author": "Susannah C. Venn",
+      "year": 1884,
+      "volumes": 3,
+      "ia": "dailysofsoddenfe01venn",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "dailysofsoddenfe01venn"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "dailysofsoddenfe02venn"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "dailysofsoddenfe03venn"
+        }
+      ],
+      "images": 964,
+      "setting": "Lincolnshire fens (Slumsby and Cutthorpe), a pottery/tile factory district, and London",
+      "period": "Mid-to-late 19th century",
+      "from": "blog_2021",
+      "blog_2021": 44,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-29: original English novel published anonymously (“By the author of ‘Four Crotchets to a Bar,’ etc.”) in 1884 (London: Richard Bentley and Son, 3 vols., first ed.; by Susannah Carnegie Venn, 1843–1931). Complete UIUC scans on Internet Archive (dailysofsoddenfe01venn: 324 images at 500 ppi, pp. [1]–303 “END OF VOL. I.”; 02venn: 308 images at 400 ppi, pp. [1]–292 “END OF VOL. II.”; 03venn: 332 images at 400 ppi, pp. [1]–314 “THE END.” plus Bentley ads; 964 images total; _jp2.zip present for all 3; internal scandata Delete pairs at Vol. I leaves 120–121 and 230–231 and Vol. III leaves 296–297 verified in _djvu.xml and _jp2.zip directory to hold continuous printed pp. 109–110, 219–220, and 289–290 with no missing text). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers (author bio only, no book links), VWWP, or Penn Online Books Page. Open Library (OL16743487W / OL18072969W) and Google Search show only the 1884 Bentley edition and POD scan reprints (British Library Historical Print Editions, Forgotten Books), no post-1914 trade/scholarly print edition or free digital reading text. Susannah C. Venn (1843–1931) died >70 years ago (Rule 5 met)."
+    },
+    {
+      "slug": "hermit-minifie",
+      "title": "The Hermit: A Novel",
+      "author": "Margaret Minifie",
+      "year": 1769,
+      "volumes": 2,
+      "ia": "hermitnovel01lond",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "hermitnovel01lond"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "hermitnovel02lond"
+        }
+      ],
+      "images": 416,
+      "setting": "English countryside (Weatly and the Grange) and London",
+      "period": "18th century (c. 1760s)",
+      "status": "published",
+      "eligibility": "Checked 2026-11-29: original English novel published anonymously (“By a Lady”; 1770 Dublin ed. adds “By Miss Minifie, author of Barford-Abbey, The Cottage, &c.”) in 1769 (London: Printed for H. Gardner, J. Walter, and G. Pearch, 2 vols., first ed.). Complete, crisp 500 ppi UIUC scans on Internet Archive (hermitnovel01lond: 212 images, pp. [1]–192 “END of the FIRST VOLUME.”; hermitnovel02lond: 204 images, pp. [1]–184 “FINIS.”; 416 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library (OL10322161W / OL24547276W) and Google Search (incl. quoted-phrase, Garland, Broadview, Chawton, Pickering & Chatto checks) show only 1769–1771 editions and Gale ECCO POD scan replicas (noting that modern scholarly reprints edited another Minifie novel, Barford Abbey, not The Hermit). Margaret Minifie (1734–1803) died >70 years ago (Rule 5 met).",
+      "started": "2026-11-29",
+      "version": 1,
+      "published": "2026-11-29"
+    },
+    {
+      "slug": "history-of-miss-greville-keir",
+      "title": "The History of Miss Greville",
+      "author": "Elizabeth Keir",
+      "year": 1787,
+      "volumes": 3,
+      "ia": "historyofmissgre00keir",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "historyofmissgre00keir"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "historyofmissgre00kei"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "historyofmissgre00ke"
+        }
+      ],
+      "images": 916,
+      "setting": "English country estates (Stanley Farm, the Grove, Harwood), Yorkshire, Bath, and London",
+      "period": "Late 18th century (c. 1780s)",
+      "status": "published",
+      "eligibility": "Checked 2026-11-29: original English epistolary novel published anonymously (“By the Author of Interesting Memoirs”) in 1787 (London: Printed and sold for the Author at Mr. Carruthers’s, and by T. Cadell, 3 vols.; Edinburgh issue also 1787; by Susanna [Elizabeth] Harvey Keir, 1747–1802). Complete 500 ppi Boston Public Library scans on Internet Archive (historyofmissgre00keir: 292 images, pp. [iii]–vii + [1]–270 “END of VOL. I.”; 00kei: 322 images, pp. [1]–308 “End of Volume Second.”; 00ke: 302 images, pp. [1]–283 “FINIS.”; 916 images total; _jp2.zip present for all 3; internal scandata Delete pairs at Vol. II leaves 132–133, 218–219, 244–245 and Vol. III leaves 286–287 verified in _djvu.xml and _jp2.zip directory to hold continuous printed pp. 125–126, 211–212, 237–238, and 279–280). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library (OL16825742W / OL44299499W) and Google Search show only 1787 editions and POD scan reprints (Forgotten Books, Gale ECCO Print Editions), no post-1914 trade/scholarly print edition or free digital reading text. Susanna Harvey Keir (1747–1802) died >70 years ago (Rule 5 met).",
+      "started": "2026-11-30",
+      "version": 1,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "stage-coach-smythies",
+      "title": "The Stage Coach: Containing the Character of Mr. Manly, and the History of His Fellow Travellers",
+      "author": "Susan Smythies",
+      "year": 1791,
+      "volumes": 3,
+      "ia": "stagecoachcontai01bany",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "stagecoachcontai01bany"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "stagecoachcontai02bany"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "stagecoachcontai03bany"
+        }
+      ],
+      "images": 764,
+      "setting": "England (the London–York stagecoach route, London, Yorkshire, Suffolk, and Bath)",
+      "period": "Mid-18th century (first published 1753)",
+      "status": "published",
+      "started": "2026-11-30",
+      "eligibility": "Checked 2026-11-29 (re-checked 2026-11-30): original English novel first published in 1753 (London: T. Osborne, 2 vols.), here in the 1791 London “New Edition, in Three Vols.” (Printed for Thomas Jones, Westminster; published “By a Lady of Colchester” = Susan Smythies, 1720–before 1799; IA metadata creator erroneously lists former owner “Banyon, Eloja” [Eliza Binyon, 1799]). Complete 650 ppi Boston Public Library scans on Internet Archive (stagecoachcontai01bany: 256 images, pp. [1]–240 “END OF THE FIRST VOL.”; 02bany: 260 images, pp. [1]–240 “End of the Second VOL.”; 03bany: 248 images, pp. [1]–234 “FINIS.”; 764 images total; zero scandata gaps, zero Delete leaves, _jp2.zip present for all 3; all 20 contact sheets and 177 full-size leaves visually verified 2026-11-30). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers (lists only the unrelated 19th-century novelist Mrs. Gordon Smythies), VWWP, or Penn Online Books Page. Open Library (OL214595W / OL11386336W) and Google Search (incl. quoted-phrase and reprint checks) show only 18th-century editions (1753, 1754, 1789, 1791) and Forgotten Books POD scan replicas, no post-1914 print edition or free digital reading text. Susan Smythies (1720–before 1799) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "poor-people-friedman",
+      "title": "Poor People: A Novel",
+      "author": "I. K. Friedman",
+      "year": 1900,
+      "volumes": 1,
+      "ia": "poorpeoplenovel00frie",
+      "images": 264,
+      "setting": "An unnamed lakeside American industrial city (tenement neighborhood)",
+      "period": "Late 19th century (c. 1890s)",
+      "status": "published",
+      "started": "2026-11-29",
+      "eligibility": "Checked 2026-11-29 (re-checked 2026-11-29): original English novel published in 1900 (Boston and New York: Houghton, Mifflin and Company / The Riverside Press; by Isaac Kahn Friedman, 1870–1931). Complete 500 ppi Boston Public Library scan on Internet Archive (poorpeoplenovel00frie: 264 images, Proem + Ch. I–XXV + Epilogue pp. [1]–244 followed by Riverside Press colophon; zero scandata gaps, zero Delete leaves, _jp2.zip present; all 7 contact sheets and 12 full-size leaves visually verified 2026-11-29; preferred over UC/CDL alternate poorpeoplenovel00frierich). Verified free of racial slurs in _djvu.txt. Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL6810305W / OL7901452W / OL13175005W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1900 Houghton Mifflin edition and Forgotten Books / Kessinger / Nabu POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+      "version": 1,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "my-enemy-jones-barr",
+      "title": "My Enemy Jones: An Extravaganza",
+      "author": "Robert Barr",
+      "year": 1913,
+      "volumes": 1,
+      "ia": "myenemyjonesextr00barr",
+      "images": 258,
+      "setting": "London (Victoria Station) and Belgium / northern France (Lille, Bruges, Brussels, and Ghent)",
+      "period": "Early 20th century (c. 1910s)",
+      "status": "published",
+      "started": "2026-11-30",
+      "eligibility": "Checked 2026-11-29 (re-checked 2026-11-30): original English novel published in 1913 (London: Eveleigh Nash; note publication date satisfies 1700 <= year <= 1913; Robert Barr, 1849–1912). Complete 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (myenemyjonesextr00barr: 258 images, half-title + title page + Contents + Ch. I–XIX pp. [1]–225 signed “THE AMERICAN.” followed by Morrison & Gibb colophon and 15-page Eveleigh Nash catalog; zero scandata gaps in novel text, zero internal Delete leaves, _jp2.zip present; all 7 contact sheets and 12 full-size leaves visually verified 2026-11-30). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks (hosts only The Triumphs of Eugene Valmont), Wikisource, Faded Page, or Penn Online Books Page (note commercial $1.99 PDF seller kindlebooks.online is not a free digital reading edition). Open Library (OL1796901W) and Google Search show only the 1913 Eveleigh Nash edition and its 1996 CIHM microform catalog record (OL18685253M, Physical Format: Microform), no post-1914 print edition or free digital reading text. Robert Barr (1849–1912) died >70 years ago (Rule 5 met).",
+      "version": 1,
+      "published": "2026-11-30"
+    },
+    {
+      "slug": "john-and-i-betham-edwards",
+      "title": "John and I",
+      "author": "Matilda Betham-Edwards",
+      "year": 1862,
+      "volumes": 3,
+      "ia": "johni01beth",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "johni01beth"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "johni02beth"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "johni03beth"
+        }
+      ],
+      "images": 1018,
+      "setting": "Württemberg (Stuttgart, Cannstatt, and Ludwigsburg) and Hesse (Frankfurt and Homburg)",
+      "period": "Mid-19th century (c. 1840s–1850s)",
+      "from": "blog_2021",
+      "blog_2021": 13,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-30: original English novel published anonymously in 1862 (London: Hurst and Blackett, 3 vols., first ed.; by Matilda Betham-Edwards, 1836–1919; later Chapman and Hall 1876 1-vol. edition listed on Online Books Page). Complete 500 ppi UIUC scans on Internet Archive (johni01beth: 326 images, Ch. I–XIV pp. [1]–310 “END OF VOL. I.”; 02beth: 338 images, Ch. I–XVI pp. [1]–324 “END OF VOL. II.”; 03beth: 354 images, pp. [1]–333 “THE END.” followed by 8-page Hurst and Blackett Standard Library catalog whose unnumbered/restarted leaves are mislabeled 333–340 in _scandata.xml; 1,018 images total; zero scandata gaps in body text, zero internal Delete leaves, _jp2.zip present for all 3; leaf 338 p. 333 visually verified). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org; PG hosts only her French travel works), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers (author bio and later travel/history titles only), VWWP, or Penn Online Books Page (which links only to HathiTrust scans of the 1876 edition). Open Library (OL10468904W / OL8475873W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1862 edition, the 1876 reprint, and Kessinger POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Matilda Betham-Edwards (1836–1919) died >70 years ago (Rule 5 met; also published before 1914)."
+    },
+    {
+      "slug": "marquis-and-merchant-collins",
+      "title": "Marquis and Merchant",
+      "author": "Mortimer Collins",
+      "year": 1871,
+      "volumes": 3,
+      "ia": "marquismerchant01coll",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "marquismerchant01coll"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "marquismerchant02coll"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "marquismerchant03coll"
+        }
+      ],
+      "images": 1014,
+      "setting": "Berkshire (Ashridge Manor, Rothcastle, and Wyvern Grange), London, Cheshire, and Devonshire",
+      "period": "c. 1870",
+      "from": "blog_2021",
+      "blog_2021": 20,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-30: original English novel first published in 1871 (London: Hurst and Blackett, 3 vols.; note data/blog_2021.json erroneously gives 1868, whereas all three UIUC title pages, the January 1871 publisher catalog, Open Library OL7669058W, DNB, and Online Books Page confirm 1871; Mortimer Collins, 1827–1876). Complete 500 ppi UIUC scans on Internet Archive (marquismerchant01coll: 340 images, Ch. I–X pp. [1]–321 “END OF THE FIRST VOLUME.”; 02coll: 328 images, Ch. I–X pp. [1]–312 “END OF THE SECOND VOLUME.”; 03coll: 346 images, Ch. I–XIV pp. [1]–315 “THE END.” followed by 16-page Jan. 1871 Hurst and Blackett catalog; 1,014 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3; uniform UIUC set preferred over UC/CDL Vol. I alternate marquismerchant01collrich which lacks _scandata.xml). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author bibliography page lists title uncreated/red-linked only), Faded Page, or Penn Online Books Page (HathiTrust page images only). Open Library (OL7669058W / OL28544735W) and Google Search (incl. quoted-phrase and reprint checks) show only 1871 London/New York editions and Creative Media Partners / BoD POD scan replicas, no post-1914 print edition or free digital reading text. Mortimer Collins (1827–1876) died >70 years ago (Rule 5 met)."
+    },
+    {
+      "slug": "academician-erroll",
+      "title": "The Academician",
+      "author": "Henry Erroll",
+      "year": 1888,
+      "volumes": 3,
+      "ia": "academician01erro",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "academician01erro"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "academician02erro"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "academician03erro"
+        }
+      ],
+      "images": 892,
+      "setting": "London, an English country estate (Layton Abbey), and Paris",
+      "period": "1880s",
+      "from": "blog_2021",
+      "blog_2021": 23,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-30: original English novel published in 1888 (London: Richard Bentley and Son, 3 vols., first ed.; pseudonym of Henry Charles Zerffi, 1851–1915). Complete UIUC scans on Internet Archive (academician01erro: 300 images at 400 ppi, Contents + Ch. I–XII pp. [1]–277 “END of vol. 1.”; 02erro: 288 images at 400 ppi, Contents + Ch. I–XIII pp. [1]–266 “END OF VOL. II.”; 03erro: 304 images at 500 ppi, Contents + Ch. I–XIII pp. [1]–281 “THE END.”; 892 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page (HathiTrust page images only). Open Library (OL12218194W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1888 Bentley edition and POD scan replicas, no post-1914 print edition or free digital reading text. Henry Charles Zerffi (1851–1915) died >70 years ago (Rule 5 met)."
+    },
+    {
+      "slug": "romance-of-modern-london-yorke",
+      "title": "A Romance of Modern London: A Novel",
+      "author": "Curtis Yorke [Susan Rowley Richmond Lee]",
+      "year": 1892,
+      "volumes": 3,
+      "ia": "romanceofmodernl01york",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "romanceofmodernl01york"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "romanceofmodernl03york"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "romanceofmodernl02york"
+        }
+      ],
+      "images": 826,
+      "setting": "London (Westminster, Portland Place, Bloomsbury, Temple Gardens, Mayfair, and Kensington)",
+      "period": "Late 19th century (c. 1870s–1890s)",
+      "from": "blog_2021",
+      "blog_2021": 31,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-30: original English novel published in 1892 (London: F. V. White & Co., 3 vols., first ed.; pseudonym of Susan Rowley Richmond Lee, née Long, 1854–1930; 1893 Jarrold 1-vol. edition noted on Open Library). Complete UIUC scans on Internet Archive (note IA metadata volume swap between Vols. II and III: Vol. I = romanceofmodernl01york, 280 images at 300 ppi, Contents + Ch. I–IX pp. [1]–255 “END OF VOL. I.”; Vol. II = romanceofmodernl03york [mislabeled volume 3 on IA], 276 images at 500 ppi, TP “VOL. II.” + Contents + Ch. I–VIII pp. [1]–252 “END OF VOL. II.”; Vol. III = romanceofmodernl02york [mislabeled volume 2 on IA], 270 images at 300 ppi, Contents + Ch. I–VII pp. [1]–233 “THE END.” plus 16-page F. V. White catalog; 826 images total; _jp2.zip present for all 3; zero scandata gaps and zero internal Delete leaves; Vol. III lacks its printed title page leaf before Contents [leaves 3–6 blank flyleaves], which single-volume reading editions omit anyway, and full-size sample leaves n80/n150/n9 visually verified crisp and legible at 300 ppi). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author page lists title unlinked with IA scan links only), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL7863994W) and Google Search (incl. quoted-phrase and reprint checks) show only 1892 F. V. White and 1893 Jarrold editions plus British Library Historical Print / Hansebooks POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Susan Rowley Richmond Lee (1854–1930) died >70 years ago (Rule 5 met; also published before 1914)."
+    },
+    {
+      "slug": "dimplethorpe-tabor",
+      "title": "Dimplethorpe",
+      "author": "Eliza Tabor",
+      "year": 1880,
+      "volumes": 3,
+      "ia": "dimplethorpe01tabo",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "dimplethorpe01tabo"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "dimplethorpe02tabo"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "dimplethorpe03tabo"
+        }
+      ],
+      "images": 980,
+      "setting": "Dimplethorpe (a fictional village in East Warrenshire, twenty miles northeast of London), London, and Paris",
+      "period": "1870s (c. 1875)",
+      "from": "blog_2021",
+      "blog_2021": 39,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-30: original English novel published anonymously (“By the Author of ‘St. Olave’s,’ ‘Janita’s Cross,’ ‘Annette,’ ‘Little Miss Primrose,’ &c., &c.”) in 1880 (London: Hurst and Blackett, 3 vols., first ed.; by Eliza Tabor Stephenson, 1835–1914). Complete 500 ppi UIUC scans on Internet Archive (dimplethorpe01tabo: 326 images, Ch. I–XXIII pp. [1]–310 “END OF THE FIRST VOLUME.”; 02tabo: 320 images, Ch. I–XX pp. [1]–304 “END OF THE SECOND VOLUME.”; 03tabo: 334 images, Ch. I–XXIII pp. [1]–302 “THE END.” followed by 16-page Hurst and Blackett catalog; 980 images total; zero scandata gaps in novel text, zero internal Delete leaves, _jp2.zip present for all 3; crisp 500 ppi preferred over Oxford Google scans dimplethorpebya00/01/02stepgoog). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author page lists title unlinked with IA scan links only), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL16745370W / OL10586973W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1880 Hurst and Blackett edition and POD scan replicas (Nabu Press), no post-1914 print edition or free digital reading text. Eliza Tabor Stephenson (1835–1914) died >70 years ago (Rule 5 met)."
+    },
+    {
+      "slug": "stiff-necked-generation-walford",
+      "title": "A Stiff-Necked Generation",
+      "author": "Lucy Bethia Walford",
+      "year": 1889,
+      "volumes": 3,
+      "ia": "stiffneckedgener01walf",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "stiffneckedgener01walf"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "stiffneckedgener02walf"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "stiffneckedgener03walf"
+        }
+      ],
+      "images": 986,
+      "setting": "Rural England (Hartland Abbey and King’s Common near the county town of Longminster) and London",
+      "period": "1880s",
+      "from": "blog_2021",
+      "blog_2021": 45,
+      "status": "queued",
+      "eligibility": "Checked 2026-11-30: original English novel first serialized in Blackwood’s Magazine (1888) and published in 3 volumes in 1889 (Edinburgh and London: William Blackwood and Sons; later 1889 Holt / 1894 Longmans, Green 1-vol. editions; by Lucy Bethia Walford, 1845–1915). Complete 500 ppi UIUC scans on Internet Archive (stiffneckedgener01walf: 334 images, Contents + Ch. I–XIV pp. [1]–292 “END OF THE FIRST VOLUME.” followed by 24-page Dec. 1888 Blackwood catalog; 02walf: 334 images, Contents + Ch. XV–XXVI pp. [1]–315 “END OF THE SECOND VOLUME.”; 03walf: 318 images, Contents + Ch. XXVII–XXXVII pp. [1]–300 “THE END.”; 986 images total; zero scandata gaps in novel text, zero internal Delete leaves [trailing Deletes at leaves 320–321 are after cover/color cards], _jp2.zip present for all 3; preferred over Google scans astiffneckedgen00/01/02walfgoog). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org—PG hosts neither A Stiff-Necked Generation nor Blackwood’s Magazine Vols. 143–145 for 1888–1889), Standard Ebooks, English Wikisource (Blackwood’s Magazine Vols. 143–145 contain none of her chapters), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL1092034W / OL45217561W) and Google Search (incl. quoted-phrase and reprint checks) show only 1889 Blackwood/Holt and 1894 Longmans editions plus Forgotten Books POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Lucy Bethia Walford (1845–1915) died >70 years ago (Rule 5 met)."
     }
-   ],
-   "images": 658,
-   "setting": "Goslingford, an English market town",
-   "period": "Mid-19th century",
-   "from": "blog_2021",
-   "blog_2021": 21,
-   "status": "published",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1863 (London: Hurst and Blackett, 2 vols., first ed.). Complete, crisp 500 ppi UIUC scans on Internet Archive (brownssmithsintw01davi: 326 images, pp. [1]–311; brownssmithsintw02davi: 332 images, pp. [1]–309 plus publisher ads; zero pagination gaps in scandata, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource (Author:Christiana_Jane_Douglas lists it unlinked), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search (incl. title/author and post-1914 reprint publishers) show no post-1914 print edition or free digital reading text. Christiana Jane Davies (née Douglas, 1822–1887) died >70 years ago (Rule 5 met).",
-   "started": "2026-11-26",
-   "version": 4,
-   "published": "2026-11-30"
-  },
-  {
-   "slug": "by-the-cornish-sea-isabell",
-   "title": "By the Cornish Sea",
-   "author": "John Isabell",
-   "year": 1885,
-   "volumes": 2,
-   "ia": "bycornishsea01isab",
-   "ia_items": [
+  ],
+  "rejected": [
     {
-     "label": "vol. 1",
-     "ia_identifier": "bycornishsea01isab"
+      "title": "John Webb’s End: Australian Bush Life",
+      "author": "Francis Adams",
+      "year": 1891,
+      "ia": "johnwebbsendaus00huntgoog",
+      "blog_2021": 1,
+      "why": "Rule 1 (IA scan quality/archive): Only IA item johnwebbsendaus00huntgoog (310 images, NYPL Google scan) has no _jp2.zip or _jp2.tar archive (only bilevel Google PDF/TXT). No non-Google IA scan found via IA advancedsearch."
     },
     {
-     "label": "vol. 2",
-     "ia_identifier": "bycornishsea02isab"
+      "title": "Earlswood: Or, Lights and Shadows of the Anglican Church (A Tale for the Times, and All Time)",
+      "author": "Charlotte Anley",
+      "year": 1853,
+      "ia": "earlswoodatalef00anlegoog",
+      "blog_2021": 6,
+      "why": "Rule 1 (IA scan quality/archive): Both IA items for this novel — blog entry earlswoodatalef00anlegoog (575 images) and alternate US ed. earlswoodorligh00anlegoog (328 images, NYPL) — are Google scans with jp2=[] (no _jp2.zip or _jp2.tar). No library scan found on IA."
+    },
+    {
+      "title": "Uncle Tweazy and His Quizzical Neighbours: A Comi-satiric Novel",
+      "author": "Anonymous",
+      "year": 1816,
+      "ia": "uncletweazyhisqu01obse",
+      "blog_2021": 7,
+      "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #77997 (Vol. I) and PG #77028 (Vol. II, Oct. 2025, pg_catalog.csv) — active Project Gutenberg transcription eliminates eligibility (even though IA UIUC scans uncletweazyhisqu01obse–03obse are complete)."
+    },
+    {
+      "title": "Oakfield: Or, Fellowship in the East",
+      "author": "William Delafield Arnold",
+      "year": 1854,
+      "ia": "oakfieldorfello03arnogoog",
+      "blog_2021": 8,
+      "why": "Rule 4 (republished in print since 1914): Republished in a reset scholarly print edition by Leicester University Press ('The Victorian Library' series, 1973, with introduction by Kenneth Allott, ISBN 9780718550202) and Garland ('Victorian Fiction: Novels of Faith and Doubt' series, 1975). Note also blog_2021 links are Harvard Google scans (though a Harry Ransom Center scan oakfieldorfellow00arno_0/_2 exists on IA)."
+    },
+    {
+      "title": "A Commonplace Girl",
+      "author": "Blanche Atkinson",
+      "year": 1895,
+      "ia": "acommonplacegir00blangoog",
+      "blog_2021": 9,
+      "why": "Rule 1 (IA scan quality/archive): Only IA item acommonplacegir00blangoog (403 images, Google scan, unknown library) has jp2=[] (no _jp2.zip or _jp2.tar). No non-Google IA scan found via IA advancedsearch."
+    },
+    {
+      "title": "Glory: A Wiltshire Story",
+      "author": "Isabella Banks",
+      "year": 1881,
+      "ia": "glory00bankgoog",
+      "blog_2021": 10,
+      "why": "Rule 1 (IA scan quality/archive): Only IA item glory00bankgoog (433 images, Oxford Google scan of 1881 1v reprint of 1877 3v novel) has jp2=[] (no _jp2.zip or _jp2.tar). No non-Google IA scan found on IA."
+    },
+    {
+      "title": "The Metropolis",
+      "author": "Anonymous (misattributed to Eaton Stannard Barrett in blog_2021.json)",
+      "year": 1819,
+      "ia": "metropolisnovelb01barr",
+      "blog_2021": 11,
+      "why": "Authorship & scan/OCR quality warning: Garside, Raven & Schöwerling (The English Novel 1770–1829) catalogs this as anonymous ('By the author of Little Hydrogen, or The Devil on Two Sticks in London'), NOT Eaton Stannard Barrett (only a later 19th-c. attribution), and the UIUC scans produce extremely noisy OCR (92.4 and 85.0 weird chars per 10k) due to dense ornamental/worn 1819 type. Set aside rather than queued in favor of cleaner 1820s–1830s picks (#37 Sherer, #48 Dallas, #33 Moore)."
+    },
+    {
+      "title": "All in a Garden Fair: The Simple Story of Three Boys and a Girl",
+      "author": "Walter Besant",
+      "year": 1892,
+      "ia": "allingardenfairs00besauoft",
+      "blog_2021": 12,
+      "why": "Rule 4 (republished in print since 1914): First published 1883 (3 vols.); Open Library MARC records OL19398503M, OL21410460M, and OL52994028M document a post-1914 Chatto & Windus trade reprint in 1918 (London: Chatto & Windus, 1918, vi, 309 p., new ed.). (Scan allingardenfairs00besauoft has Toronto _jp2.zip, 376 images, plus 00besarich / 00besa / 02besa alternates, but disqualified by 1918 Chatto edition.)"
+    },
+    {
+      "title": "The Pursuit of Camilla",
+      "author": "Clementina Black",
+      "year": 1899,
+      "ia": "pursuitcamillab00blacgoog",
+      "blog_2021": 14,
+      "why": "Rule 1 (IA scan quality/archive): Only IA item pursuitcamillab00blacgoog (297 images, Google scan, unknown library) has jp2=[] (no _jp2.zip or _jp2.tar). No non-Google IA scan found on IA."
+    },
+    {
+      "title": "Love or Lucre",
+      "author": "Robert Black",
+      "year": 1879,
+      "ia": "loveorlucre03blacgoog",
+      "blog_2021": 15,
+      "why": "Rule 1 (IA scan quality/archive): Only Google scans exist on IA — blog link loveorlucre03blacgoog (391 images, 1879 1v Routledge ed.) and the 1878 3v vols. loveorlucre00/01/02blacgoog (321/299/345 images, Oxford Google scans) — all have jp2=[] (no _jp2.zip or _jp2.tar)."
+    },
+    {
+      "title": "The Mistress of Brae Farm",
+      "author": "Rosa Nouchette Carey",
+      "year": 1899,
+      "ia": "mistressofbraefa00care",
+      "blog_2021": 17,
+      "why": "Rule 4 (republished in print since 1914): First published 1896 (Bentley); blog links to 1902 Macmillan reprint (mistressofbraefa00care, UC 450 images; Toronto mistressofbraefa00careuoft also exists). Victorian Fiction Research Guides (Carey bibliography item #107, publisher's archives) documents a post-1914 trade reprint: London: Hodder and Stoughton, [1920], 334p."
+    },
+    {
+      "title": "Kingsworth: Or, The Aim of a Life",
+      "author": "Christabel Rose Coleridge",
+      "year": 1882,
+      "ia": "kingsworthoraim00colegoog",
+      "blog_2021": 19,
+      "why": "Rules 1 & 3: Available as Project Gutenberg eBook #43158 (in pg_catalog.csv and mirrored on IA as kingsworthorthea43158gut), disqualifying under Rule 3; also the only page-image scan kingsworthoraim00colegoog (235 images, Oxford Google) has jp2=[] (fails Rule 1)."
+    },
+    {
+      "title": "The Pilgrims of the Thames, in Search of the National!",
+      "author": "Pierce Egan",
+      "year": 1838,
+      "ia": "pilgrimsofthames00eganrich",
+      "blog_2021": 22,
+      "why": "Rule 1 (incomplete scan / no complete _jp2.zip alternative): UC scan pilgrimsofthames00eganrich (422 images, 500 ppi, _jp2.zip present) is physically incomplete, breaking off at p. 360 mid-dialogue ('not like the dangers to be apprehended on a race course') before UC checkout slip instead of the full iv, 375 p. text (confirmed by OL MARC OL7185885M vs full 375p edition). The only other IA item, Oxford Google scan pilgrimsthames00egangoog (443 images), also terminates early and has jp2=[] (no _jp2.zip)."
+    },
+    {
+      "title": "The Circassian Chief: A Romance of Russia",
+      "author": "William Henry Giles Kingston",
+      "year": 1843,
+      "ia": "circassianchiefr01king",
+      "blog_2021": 30,
+      "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #34485 (verified in pg_catalog.csv)."
+    },
+    {
+      "title": "The Mysterious Wanderer",
+      "author": "Sophia Reeve",
+      "year": 1807,
+      "ia": "mysteriouswander01reev",
+      "blog_2021": 35,
+      "why": "Rule 3 (free digital reading edition exists): All 3 volumes published in Project Gutenberg as PG #33973 (Vol. I), PG #34629 (Vol. II), and PG #39425 (Vol. III) (verified in pg_catalog.csv)."
+    },
+    {
+      "title": "“Corinna”: A Study",
+      "author": "Rita (Eliza Margaret Jane Humphreys)",
+      "year": 1885,
+      "ia": "corinnastudy01rita",
+      "blog_2021": 36,
+      "why": "Excluded on bibliographic verification: blog_2021.json and IA metadata falsely record year 1800 (an IA catalog bug; real publication year is 1885, London: John & Robert Maxwell). Moreover, Vol. III (corinnastudy03rita) contains the conclusion of 'Corinna' only on pp. 1–110 ('THE END.'), followed on pp. 111–255 by an unrelated novella 'Edelweiss' (later issued separately in 1890), making this 3v edition a composite pair rather than a standalone single novel."
+    },
+    {
+      "title": "Modern Flirtations: Or, A Month at Harrowgate",
+      "author": "Catherine Sinclair",
+      "year": 1841,
+      "ia": "modernflirtation01sinc",
+      "blog_2021": 38,
+      "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #43358 (verified in pg_catalog.csv)."
+    },
+    {
+      "title": "Caleb Stukely",
+      "author": "Samuel Phillips",
+      "year": 1844,
+      "ia": "calebstukely01phil",
+      "blog_2021": 34,
+      "why": "Rule 3 (free digital reading edition exists for a substantial portion): Project Gutenberg hosts the complete concluding third of the novel (matching 1844 Vol. III, Parts XI–XIV + Part the Last, ~83,000 words of ~252,000 raw OCR words) in Blackwood’s Edinburgh Magazine Vol. 53: PG #9992 (Jan 1843), PG #13062 (Feb 1843), PG #12761 (Mar 1843), PG #11745 (Apr 1843), and PG #12263 (May 1843). Note: Vols. I–II (serialized in Blackwood’s Vols. 51–52, 1842) are not in PG, and all three 1844 UIUC volumes (calebstukely01phil–03phil, 500 ppi, 994 images, _jp2.zip) are complete and free of post-1914 non-POD print editions."
+    },
+    {
+      "title": "Says She to Her Neighbour, What?",
+      "author": "Barbara Hofland",
+      "year": 1812,
+      "ia": "saysshetoherneig01hofl",
+      "blog_2021": 26,
+      "why": "Rule 1 (incomplete IA scan / no alternative Vol. IV scan): Visual contact-sheet inspection of UIUC Vol. IV (saysshetoherneig04hofl) on 2026-11-29 revealed that printed pp. 204–205 (K6v–K7r) were skipped between leaf 211 (p. 203, ending with note signed “H. B.”) and leaf 212 (p. 206, beginning “Jones examining the note…”), while leaves 224–225 duplicate printed pp. 216–217 (-2 + 2 = 0, masking the omission in _scandata.xml). No other IA scan of Vol. IV exists (saysshetohernei00hoflgoog holds only Vols. 1–2 of the 1815 New York reprint)."
+    },
+    {
+      "title": "The School for Fathers: Or, The Victim of a Curse",
+      "author": "Anonymous",
+      "year": 1788,
+      "ia": "07032531.5562.emory.edu",
+      "why": "Rule 1 (incomplete IA scan / no clean non-Google alternative): Vol. II (07032531.5563.emory.edu, 300 ppi) lacks the leaf containing printed pp. 26–27 (scandata and OCR jump mid-sentence from p. 25 “in the prospect of being soon” on leaf 35 directly to p. 28 “from the wounds he had received” on leaf 36). Only other IA holdings are Oxford Google scans (jp2=[]) or Gale ECCO."
+    },
+    {
+      "title": "Jemima and Louisa: In Which Is Contain’d Several Remarkable Incidents Relating to Two Ladies of Distinguish’d Families and Fortunes",
+      "author": "Anonymous (“By a Lady”)",
+      "year": 1759,
+      "ia": "JemimaAndLouisa",
+      "why": "Rule 1 (incomplete IA scan): Verified in singer-mendenhall_pr3291_a6_l326_1759_djvu.xml that a leaf carrying printed pp. 68–69 (end of Letter XXVI and all/start of Letter XXVII, Miss Wellers to Miss Lewis, listed at p. 68 in Contents) is missing: OCR leaf 81 ends mid-sentence “when I had a point” and leaf 82 resumes at p. 70 “ing, She could secret her”. Metadata imagecount is also missing (None) and no complete alternative library _jp2.zip exists on IA."
+    },
+    {
+      "title": "The Correspondents: An Original Novel, in a Series of Letters",
+      "author": "Anonymous",
+      "year": 1784,
+      "ia": "correspondentsor00unse",
+      "why": "Rules 1 & 4: Republished in a reset scholarly annotated edition by Cambridge University Press in July 2025 (edited by Melvyn New, ISBN 9781839991516), disqualifying under Rule 4; the 1784 Tisch Library IA scan (correspondentsor00unse) is also missing printed pp. 70–71 (fails Rule 1)."
+    },
+    {
+      "title": "The Haunted Priory: Or, The Fortunes of the House of Rayo",
+      "author": "Stephen Cullen",
+      "year": 1796,
+      "ia": "hauntedprioryorf00culluoft",
+      "why": "Rules 1 & 4: First published 1794; republished in a modern critical/scholarly print edition edited by Franz J. Potter by Zittaw Press in November 2005 (and 1994 James W. Bell reprint; Open Library OL7892547W / OL7892546W), disqualifying under Rule 4. Note also IA scan hauntedprioryorf00culluoft uses compressed scandata.zip without _scandata.xml."
+    },
+    {
+      "title": "A Marriage in Burmah: A Novel",
+      "author": "Mabel Cosgrove Chan-Toon",
+      "year": 1909,
+      "ia": "marriageinburmah00cosg",
+      "why": "Rule 3 (free digital PDF available elsewhere) & edition check: Scan is a 1909 Greening Popular Edition reprint of the 1905 novel, and a full-book English PDF (“002_-a-marriage-in-barmah-by-mrs.-m.-chan-toon.pdf”) is hosted free on globalarakannetwork.com (and mirrored via Google Drive links on kzo.home.blog)."
+    },
+    {
+      "title": "The Corner of Harley Street",
+      "author": "H. H. Bashford",
+      "year": 1911,
+      "ia": "cornerofharleyst00bash",
+      "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #39681 (verified in /tmp/pg_catalog_ia.csv)."
+    },
+    {
+      "title": "The Wrong Woman",
+      "author": "Charles D. Stewart",
+      "year": 1912,
+      "ia": "wrongwoman00stew",
+      "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #22140 (verified in /tmp/pg_catalog_ia.csv)."
+    },
+    {
+      "title": "By the Queen’s Grace: A Novel",
+      "author": "Virna Sheard",
+      "year": 1905,
+      "ia": "byqueensgracenov00shea",
+      "why": "Rule 3 (free digital reading edition exists): Published on Faded Page (pid=20260236, verified directly via Faded Page search)."
+    },
+    {
+      "title": "Love in Chief: A Novel",
+      "author": "R. K. Weekes",
+      "year": 1904,
+      "ia": "loveinchiefnovel00week",
+      "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #73491 (April 29, 2024, verified via Google Search)."
+    },
+    {
+      "title": "The Rest Cure: A Novel",
+      "author": "W. B. Maxwell",
+      "year": 1910,
+      "ia": "restcurenovel00maxw",
+      "why": "Rule 4 (republished in print since 1914): Open Library documents a post-1914 Methuen & Co. Ltd. print edition in 1919."
+    },
+    {
+      "title": "Time and the Woman: A Novel",
+      "author": "Richard Pryce",
+      "year": 1913,
+      "ia": "timewomannovel00pryc",
+      "why": "Excluded from 1900–1913 candidates: 1913 R. F. Fenno New York edition is a later reprint of an 1893 2-volume Methuen novel (not an original 1900–1913 novel), and the Library of Congress scan is only 300 ppi."
+    },
+    {
+      "title": "A Lost Cause: A Story of the Last Rebellion in Poland",
+      "author": "W. W. Aldred",
+      "year": 1881,
+      "ia": "lostcausestoryof01aldr",
+      "blog_2021": 4,
+      "why": "Rule 1 (incomplete IA scan): Contact-sheet and full-leaf inspection on 2026-11-30 found 6 printed text pages missing from UIUC Vol. II (lostcausestoryof02aldr): pp. 76–77 (between p1083=p. 75 and p1084=p. 78), pp. 92–93 (between p1097=p. 91 and p1098=p. 94), and pp. 100–101 (between p1103=p. 99 and p1106=p. 102), masked in _scandata.xml by 6 duplicate scans (p1104–p1105 duplicating pp. 96–97; p1120–p1123 duplicating pp. 112–115). No alternate IA scan of Vol. II exists."
     }
-   ],
-   "images": 672,
-   "setting": "St. Enodoc, coastal Cornwall",
-   "period": "1870s–1880s",
-   "from": "blog_2021",
-   "blog_2021": 27,
-   "status": "published",
-   "started": "2026-11-26",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1885 (London: Sampson Low, Marston, Searle, & Rivington, 2 vols., first ed.; note notes/book-json.md uses this title and slug as a schema illustration). Complete 500 ppi UIUC scans on Internet Archive preferred over the single Oxford Google scan bycornishsea00isabgoog (bycornishsea01isab: 316 images, pp. [1]–297; bycornishsea02isab: 356 images, pp. [1]–308 followed by Sampson Low Oct. 1885 32-page catalogue; zero scandata gaps, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or VWWP; Online Books Page links only to HathiTrust page images. Open Library and web search show no post-1914 print edition or free digital reading text. Rev. John Isabell (1851–1921) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-26"
-  },
-  {
-   "slug": "middle-aged-lover-fitzgerald",
-   "title": "The Middle-Aged Lover: A Story",
-   "author": "Percy Fitzgerald",
-   "year": 1873,
-   "volumes": 2,
-   "ia": "middleagedlovers01fitz",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "middleagedlovers01fitz"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "middleagedlovers02fitz"
-    }
-   ],
-   "images": 688,
-   "setting": "Brickford, an English manufacturing town",
-   "period": "1860s–1870s",
-   "from": "blog_2021",
-   "blog_2021": 24,
-   "status": "published",
-   "started": "2026-11-27",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1873 (London: Richard Bentley and Son, 2 vols., first ed.). Complete 500 ppi UIUC scans on Internet Archive preferred over the Oxford Google scans middleagedlover00fitzgoog / 01fitzgoog (middleagedlovers01fitz: 328 images, pp. [1]–311; middleagedlovers02fitz: 360 images, pp. [1]–342; zero scandata gaps, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library and web search show only the 1873 Bentley edition and no post-1914 print edition or free digital reading text. Percy Hetherington Fitzgerald (1834–1925) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-27"
-  },
-  {
-   "slug": "story-of-a-life-sherer",
-   "title": "The Story of a Life",
-   "author": "Joseph Moyle Sherer",
-   "year": 1825,
-   "volumes": 2,
-   "ia": "storyoflife01sher",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "storyoflife01sher"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "storyoflife02sher"
-    }
-   ],
-   "images": 722,
-   "setting": "Southampton / New Forest, Ireland, Portugal, Venice, and the Mediterranean",
-   "period": "Late 18th to early 19th century (frame opens 1790)",
-   "from": "blog_2021",
-   "blog_2021": 37,
-   "status": "published",
-   "started": "2026-11-26",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1825 (London: Longman, Hurst, Rees, Orme, Brown, and Green, 2 vols., first ed.; anonymous on title page as 'By the Author of Scenes and Impressions in Egypt and Italy, Recollections of the Peninsula, &c.'). Complete 500 ppi UIUC scans on Internet Archive (storyoflife01sher: 342 images, pp. v–xii + [1]–316; storyoflife02sher: 380 images, pp. [1]–364; zero scandata gaps, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv lists only Sherer's The Broken Font), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library and web search show only 1825 London/Edinburgh editions and print-on-demand replicas (Palala/Forgotten Books/etc.), no post-1914 trade/scholarly print edition or free digital reading text. Joseph Moyle Sherer (1789–1869) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-26"
-  },
-  {
-   "slug": "vargas-dallas",
-   "title": "Vargas: A Tale of Spain",
-   "author": "Alexander Robert Charles Dallas",
-   "year": 1822,
-   "volumes": 3,
-   "ia": "vargastaleofspai01whit",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "vargastaleofspai01whit"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "vargastaleofspai02whi"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "vargastaleofspai03whi"
-    }
-   ],
-   "images": 1044,
-   "setting": "Spain (Seville, Cadiz, Zufre)",
-   "period": "16th century (Spanish Inquisition under Philip II)",
-   "from": "blog_2021",
-   "blog_2021": 48,
-   "status": "published",
-   "started": "2026-11-30",
-   "eligibility": "Checked 2026-11-26 (re-checked 2026-11-30): original English novel published anonymously in 1822 (London: Printed for Baldwin, Cradock, and Joy, 3 vols.; historically misattributed to Joseph Blanco White in catalogs and blog_2021.json, actually by Alexander Robert Charles Dallas, 1791–1869). Complete UIUC scans on Internet Archive (vargastaleofspai01whit: 334 leaves at 500 ppi, half-title + TP + Preface pp. [v]–xii + text pp. [1]–308; 02whi: 364 leaves at 400 ppi, TP + text pp. [1]–339; 03whi: 352 leaves at 400 ppi, TP + text pp. [1]–327; all 27 contact sheets and 75+ full-size leaves visually verified 2026-11-30 with zero missing or duplicated pages, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library and web search (finding only academic articles/essays, Spanish translations, and POD editions) confirm no post-1914 English reset print edition or free digital reading text. Both A. R. C. Dallas (1791–1869) and Blanco White (1775–1841) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-30"
-  },
-  {
-   "slug": "country-houses-moore",
-   "title": "Country Houses",
-   "author": "Charlotte Trimmer Moore",
-   "year": 1832,
-   "volumes": 3,
-   "ia": "countryhouses01moor",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "countryhouses01moor"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "countryhouses02moor"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "countryhouses03moor"
-    }
-   ],
-   "images": 1114,
-   "setting": "English country houses, industrial districts, and Brighton / London society",
-   "period": "Early 1830s (late Regency / Reform era)",
-   "from": "blog_2021",
-   "blog_2021": 33,
-   "status": "published",
-   "started": "2026-11-27",
-   "eligibility": "Checked 2026-11-26 (re-checked 2026-11-27): original English silver-fork novel published in 1832 (London: Saunders and Otley, 3 vols., anonymous; Vol. I flyleaf provenance note by great-grandson Robert Henry Hobart Cust identifies author as Mrs. Richard Moore, née Charlotte Trimmer, 1763–1836, eldest daughter of Sarah Trimmer). Complete 500 ppi UIUC scans on Internet Archive (countryhouses01moor: 338 leaves, pp. [1]–312; 02moor: 380 leaves, pp. [1]–353; 03moor: 396 leaves, pp. [1]–372; zero scandata gaps, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show only the 1832 London edition and POD scan reprints (2018–2023), no post-1914 trade/scholarly edition or free digital reading text. Charlotte Trimmer Moore (1763–1836) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-27"
-  },
-  {
-   "slug": "reginald-hastings-warburton",
-   "title": "Reginald Hastings: Or, A Tale of the Troubles in 164–",
-   "author": "Eliot Warburton",
-   "year": 1850,
-   "volumes": 3,
-   "ia": "reginaldhastings01warb",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "reginaldhastings01warb"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "reginaldhastings02warb"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "reginaldhastings03warb"
-    }
-   ],
-   "images": 1018,
-   "setting": "England and Holland",
-   "period": "1640s (English Civil War)",
-   "from": "blog_2021",
-   "blog_2021": 46,
-   "status": "published",
-   "started": "2026-11-27",
-   "eligibility": "Checked 2026-11-26 (re-checked 2026-11-27): original English historical novel published in 1850 (London: Henry Colburn, 3 vols., first ed.; TP subtitle 'A Tale of the Troubles in 164—'). Complete 500 ppi UIUC scans on Internet Archive (reginaldhastings01warb: 368 leaves, pp. [i]–viii, [1]–339 + ad; 02warb: 342 leaves, pp. [1]–315 + ad; 03warb: 322 leaves, pp. [1]–300; _jp2.zip present for all 3; 3 Delete duplicate pairs verified continuous). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page (HathiTrust/IA images only). Open Library and web search show only 1850 editions and POD scan reprints, no post-1914 reset print edition or free digital reading text. Eliot Warburton (1810–1852) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-27"
-  },
-  {
-   "slug": "anne-sherwood-aikin-kortright",
-   "title": "Anne Sherwood: Or, The Social Institutions of England",
-   "author": "Fanny Aikin-Kortright",
-   "year": 1857,
-   "volumes": 3,
-   "ia": "annesherwoodorso01aiki",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "annesherwoodorso01aiki"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "annesherwoodorso02aiki"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "annesherwoodorso03aiki"
-    }
-   ],
-   "images": 984,
-   "setting": "Yorkshire (Merton near L—) and London",
-   "period": "1850s (concluding around the Crimean War)",
-   "from": "blog_2021",
-   "blog_2021": 2,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1857 under pseudonym 'Berkeley Aikin' (London: Richard Bentley, 3 vols., first ed.; dedicated to Harriet Beecher Stowe). Complete UIUC scans on Internet Archive (annesherwoodorso01aiki: 334 images at 300 ppi, leaves 318–319 marked Delete between pp. 303–304 verified continuous prose in _djvu.txt; 02aiki: 344 images at 500 ppi; 03aiki: 306 images at 300 ppi; _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Celebration of Women Writers, VWWP, or Wikisource (Author:Fanny_Aikin-Kortright lists title unlinked); Online Books Page links only to HathiTrust page images. Open Library and web search show no post-1914 print edition or free digital reading text. Fanny Aikin-Kortright (1821–1900) died >70 years ago (Rule 5 met)."
-  },
-  {
-   "slug": "netherton-on-sea-alford",
-   "title": "Netherton-on-Sea: A Story",
-   "author": "Elizabeth Mary Alford",
-   "year": 1869,
-   "volumes": 3,
-   "ia": "nethertononseast01alfo",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "nethertononseast01alfo"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "nethertononseast02alfo"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "nethertononseast03alfo"
-    }
-   ],
-   "images": 668,
-   "setting": "Netherton-on-Sea (English coastal port) and Rome",
-   "period": "Mid-19th century",
-   "from": "blog_2021",
-   "blog_2021": 5,
-   "status": "published",
-   "started": "2026-11-30",
-   "eligibility": "Checked 2026-11-26 (re-checked 2026-11-30): original English novel published in 1869 (London: Tinsley Brothers, 3 vols.; title page undated, BL/IA/Victoria Research Web verify 1869; edited/co-credited in contemporaries to Dean Henry Alford, 1810–1871). Complete UIUC scans on Internet Archive (674 prepared leaves: Vol. I 230 leaves pp. [1]–212, Vol. II 214 leaves pp. [1]–195, Vol. III 230 leaves pp. [1]–212; all 17 contact sheets and 100+ full-size leaves visually verified 2026-11-30 with zero missing or duplicated pages; _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show only 1869–1870 editions and POD scan reprints (British Library Historical Print Editions, Forgotten Books), no post-1914 reset print edition or free digital reading text. Both Elizabeth Mary Alford (1840–1905) and Henry Alford (1810–1871) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-30"
-  },
-  {
-   "slug": "lescar-the-universalist-grant",
-   "title": "Lescar, the Universalist",
-   "author": "Maria M. Grant",
-   "year": 1874,
-   "volumes": 3,
-   "ia": "lescaruniversali01gran",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "lescaruniversali01gran"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "lescaruniversali02gran"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "lescaruniversali03gran"
-    }
-   ],
-   "images": 972,
-   "setting": "Paris / Le Grand St. Marteau, Scotland (Highlands), and Cambridge",
-   "period": "1854–1871 (through the Franco-Prussian War and Paris Commune)",
-   "from": "blog_2021",
-   "blog_2021": 25,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1874 (London: Chapman and Hall, 3 vols., first ed.; anonymous on title page as 'By the Author of \"Artiste,\" \"Bright Morning,\" etc.'). Complete UIUC scans on Internet Archive (lescaruniversali01gran: 306 images at 500 ppi; 02gran: 324 images at 300 ppi; 03gran: 342 images at 500 ppi; zero scandata gaps, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show no post-1914 print edition or free digital reading text. Maria M. Grant (1841–1928) died >70 years ago (Rule 5 met)."
-  },
-  {
-   "slug": "transgression-of-terence-clancy-vallings",
-   "title": "The Transgression of Terence Clancy",
-   "author": "Harold Vallings",
-   "year": 1893,
-   "volumes": 3,
-   "ia": "transgressionoft02vall",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "transgressionoft02vall"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "transgressionoft01vall"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "transgressionoft03vall"
-    }
-   ],
-   "images": 924,
-   "setting": "Little Chillington, a West Country / Devon moorland market town",
-   "period": "1890s",
-   "from": "blog_2021",
-   "blog_2021": 43,
-   "status": "published",
-   "started": "2026-11-26",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1893 (London: Richard Bentley & Son, 3 vols., first ed.). Complete 500 ppi UIUC scans on Internet Archive (note IA identifier swap: Vol. I = transgressionoft02vall, 332 images; Vol. II = transgressionoft01vall, 288 images; Vol. III = transgressionoft03vall, 304 images; zero scandata gaps, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, or VWWP; Online Books Page links only to HathiTrust page images. Open Library and web search show no post-1914 print edition or free digital reading text. Published 1893 (before 1914) -> Rule 5 met (assumed >70 years dead; biographical dates 1857–1940).",
-   "version": 2,
-   "published": "2026-11-27"
-  },
-  {
-   "slug": "summer-at-brighton-young",
-   "title": "A Summer at Brighton: A Modern Novel",
-   "author": "Mary Julia Young",
-   "year": 1807,
-   "volumes": 3,
-   "ia": "summeratbrighton01youn",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "summeratbrighton01youn"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "summeratbrighton02youn"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "summeratbrighton03youn"
-    }
-   ],
-   "images": 812,
-   "setting": "Beacon Priory and Brighton (Sussex) and London",
-   "period": "Early 19th century (Regency Brighton, c. 1805–1807; after Nelson’s death)",
-   "from": "blog_2021",
-   "blog_2021": 50,
-   "status": "published",
-   "started": "2026-11-28",
-   "eligibility": "Checked 2026-11-27 (re-checked 2026-11-28): Qualifies under all four rules. Complete, readable 500 ppi UIUC scans of all 3 volumes on IA with _jp2.zip (274+276+262 = 812 images; 822 prepared leaves incl. 4 duplicate/blurry Delete camera shots p0232–p0233 and p1050–p1051): Vol. I pp. [1]–256 (“END OF THE FIRST VOLUME.”), Ch. I–XIII; Vol. II pp. [1]–257 (“END OF THE SECOND VOLUME.”), Ch. I–VIII (Ch. IV misprinted as III); Vol. III pp. [1]–246 (“THE END.”), Ch. I–IX (verified all 21 contact sheets and 47 full-size leaves on 2026-11-28; zero pagination gaps). English novel published 1807 (London: printed by D. N. Shury for J. F. Hughes; first edition, in 3 vols., before later 4-vol editions added “The Story of the Modern Laïs”; Mary Julia Young, fl. 1775–1810). Not in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, or Google quoted-phrase searches; Online Books Page lists only HathiTrust page images. Open Library (OL32892605W) and web search show only 1807–1808 editions and modern POD scan reprints (HardPress, Forgotten Books).",
-   "version": 1,
-   "published": "2026-11-28"
-  },
-  {
-   "slug": "stanley-thorn-cockton",
-   "title": "Stanley Thorn",
-   "author": "Henry Cockton",
-   "year": 1841,
-   "volumes": 3,
-   "ia": "stanleythorn01cock",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "stanleythorn01cock"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "stanleythorn02cock"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "stanleythorn03cock"
-    }
-   ],
-   "images": 1024,
-   "setting": "London, Eton, Richmond, Epsom, and an English borough election",
-   "period": "1830s",
-   "from": "blog_2021",
-   "blog_2021": 18,
-   "status": "published",
-   "started": "2026-11-29",
-   "eligibility": "Checked 2026-11-27 (re-checked 2026-11-29): Qualifies under all four rules. Complete, readable 500 ppi UIUC scans of all 3 volumes of the 1841 Bentley first edition on IA with _jp2.zip (350+336+344 = 1,030 leaves, all 15 plates by George Cruikshank, John Leech, and Alfred Crowquill present, _scandata.xml shows zero gaps). Binder note: UIUC bound Vol. I and Vol. III bodies swapped after p. 2 — stanleythorn01cock holds Vol. I frontispiece, title page, 15-plate list, and Vol. I pp. 1–2 followed by Vol. III pp. 3–318 (“THE END.”, Ch. I–XVII) with 4 Vol. III plates; stanleythorn02cock is unswapped Vol. II pp. [1]–304 (“END OF VOL. II.”, Ch. I–XVI) with 6 Vol. II plates; stanleythorn03cock holds Vol. III frontispiece, title page, and Vol. III pp. 1–2 followed by Vol. I pp. 3–315 (“END OF VOL. I.”, Ch. I–XVI) with 3 Vol. I plates. Verified all 26 contact sheets and 95+ full-size leaves on 2026-11-29; exact word-for-word continuity across p0014→p2013 and p2012→p0015. English novel published 1841 (London: Richard Bentley; serialized in Bentley’s Miscellany 1840–1841; Henry Cockton, 1807–1853). Not in PG pg_catalog.csv, Standard Ebooks, Wikisource (unlinked on Author:Henry_Cockton), or Faded Page; Online Books Page lists only HathiTrust page images (1841, 1842, 1854, 1860). Open Library (OL7604201W) and web search show only 1840–1860 editions and modern POD scan reprints (Creative Media Partners, Kessinger, Forgotten Books).",
-   "version": 1,
-   "published": "2026-11-29"
-  },
-  {
-   "slug": "loves-old-sweet-song-bingham",
-   "title": "“Love’s Old Sweet Song”: A Novel",
-   "author": "Clifton Bingham",
-   "year": 1912,
-   "volumes": 1,
-   "ia": "lovesoldsweetson00bing",
-   "images": 312,
-   "setting": "London (Hampstead Heath) and Surrey (Redhill Common)",
-   "period": "Early 20th century (c. 1910s)",
-   "status": "published",
-   "eligibility": "Checked 2026-11-27: Qualifies under all four rules. Complete, readable 300 ppi University of Toronto scan on IA (lovesoldsweetson00bing_jp2.zip, 312 images; _scandata.xml shows zero gaps and zero internal Delete leaves), comprising front matter, song lyrics, Ch. I–XLIV, and Epilogue (pp. [7]–302 plus end ads). Original English novel published 1912 (Toronto: Copp, Clark Co. / London: Stanley Paul & Co.; Graham Clifton Bingham, 1859–1913). Not in PG pg_catalog.csv (PG #54148 is an unrelated anthology with the same title), Standard Ebooks, Wikisource (only the 1884 song lyric is on Wikisource), Faded Page, Online Books Page, or Google quoted-phrase searches. Open Library (OL10491223W) and web search show only 1912 editions and modern POD scan reprints (Forgotten Books, LeatherBound).",
-   "started": "2026-11-28",
-   "version": 1,
-   "published": "2026-11-28"
-  },
-  {
-   "slug": "loyal-traitors-bridgman",
-   "title": "Loyal Traitors: A Story of Friendship for the Filipinos",
-   "author": "Raymond L. Bridgman",
-   "year": 1903,
-   "volumes": 1,
-   "ia": "loyaltraitorssto00bridrich",
-   "images": 332,
-   "setting": "Boston, Massachusetts and the Philippines (Manila and Luzon)",
-   "period": "1898–1902 (Philippine–American War)",
-   "status": "published",
-   "eligibility": "Checked 2026-11-27: Qualifies under all four rules. Complete, readable 600 ppi UC Berkeley / CDL scan on IA (loyaltraitorssto00bridrich_jp2.zip, 332 images; _page_numbers.json shows continuous pages 7–309 with zero gaps and zero Delete leaves in scandata.zip), covering title page, dedication, epigraphs, Contents, and Ch. I–XXX (pp. 9–310). Original English novel published 1903 (Boston: James H. West Company; Raymond Landon Bridgman, 1848–1925). Not in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or Google quoted-phrase searches; Online Books Page lists only HathiTrust page images (1903). Open Library (OL1494084W) and web search show only the 1903 edition, NDLI’s IA mirror, and modern POD scan reprints (Creative Media Partners, Gyan/Facsimile Publisher).",
-   "started": "2026-11-28",
-   "version": 1,
-   "published": "2026-11-28"
-  },
-  {
-   "slug": "antipathy-ainslie",
-   "title": "Antipathy: Or, The Confessions of a Cat-hater",
-   "author": "John Ainslie (ed.)",
-   "year": 1836,
-   "volumes": 3,
-   "ia": "antipathyorconfe01ains",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "antipathyorconfe01ains"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "antipathyorconfe02ains"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "antipathyorconfe03ains"
-    }
-   ],
-   "images": 952,
-   "setting": "Scotland (Melrose frame), northern England (Northumberland, York), London, and India (Calcutta and Bengal)",
-   "period": "Late 18th to early 19th century (references post-1799 Seringapatam and Waterloo; framed in 1830s)",
-   "from": "blog_2021",
-   "blog_2021": 3,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-29: original English novel published in 1836 (London: John Macrone, 3 vols., first ed.; printed by Schulze and Co.; framed as “Edited by John Ainslie, Esq.” and written by Ainslie). Complete 500 ppi UIUC scans on Internet Archive (antipathyorconfe01ains: 324 images, intro pp. vi–xxxii + text pp. [1]–279 “END OF VOL.”; 02ains: 296 images, pp. [1]–279 “END OF VOL. II.”; 03ains: 332 images, pp. [1]–315 “THE END.”; 952 images total; _jp2.zip present for all 3; Vol. I leaf 36–38 transition from roman xxxii intro to Ch. I p. [1] verified continuous in _djvu.xml). Content note: contains one period dialect slur (“niggars”) in _djvu.txt. Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL13848998W) and Google Search show only the 1836 Macrone edition and modern POD replicas (Creative Media Partners, 2023), no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
-  },
-  {
-   "slug": "in-london-town-jenner",
-   "title": "In London Town: A Novel",
-   "author": "Kitty Lee [Katharine] Jenner",
-   "year": 1884,
-   "volumes": 3,
-   "ia": "inlondontownnove01jenn",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "inlondontownnove01jenn"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "inlondontownnove02jenn"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "inlondontownnove03jenn"
-    }
-   ],
-   "images": 876,
-   "setting": "London (Bloomsbury and the British Museum), Devonshire, and Kent (Chaylesford near Penshurst)",
-   "period": "1880s",
-   "from": "blog_2021",
-   "blog_2021": 28,
-   "status": "published",
-   "started": "2026-11-30",
-   "eligibility": "Checked 2026-11-29: original English novel published in 1884 (London: Richard Bentley and Son, 3 vols., first ed.; published under the author’s pseudonym “Katharine Lee”). Complete 500 ppi UIUC scans on Internet Archive (inlondontownnove01jenn: 304 images, pp. [1]–285 “END OF VOL. I.”; 02jenn: 272 images, pp. [1]–255; 03jenn: 300 images, pp. [1]–282 “THE END.”; 876 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3; note UIUC Vol. III p. 205 holds 176 OCR words of continuous prose while BL Mechanical Curator uploaded an isolated vignette ornament from BL copy p. 205 to Wikimedia Commons). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, or VWWP; A Celebration of Women Writers and Penn Online Books Page link only to HathiTrust/Google page images. Open Library (OL15285006W) and Google Search show only the 1884 Bentley edition and no post-1914 print edition or free digital reading text. Kitty Lee Jenner (1853–1936) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-30"
-  },
-  {
-   "slug": "professions-tayleure",
-   "title": "Professions: A Novel",
-   "author": "Floyd Tayleure",
-   "year": 1852,
-   "volumes": 3,
-   "ia": "professionsnovel01tayl",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "professionsnovel01tayl"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "professionsnovel02tayl"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "professionsnovel03tayl"
-    }
-   ],
-   "images": 1036,
-   "setting": "Rural Herefordshire (Mayfield Cottage, Hereford, Moreton Court, Pemberton Castle), Castle Davenant, Bath, Cheltenham, London, Paris, and Naples",
-   "period": "Mid-19th century (c. 1850s)",
-   "from": "blog_2021",
-   "blog_2021": 40,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-29: original English novel published in 1852 (London: Thomas Cautley Newby, 3 vols., first ed.). Complete 500 ppi UIUC scans on Internet Archive (professionsnovel01tayl: 360 images, pp. [1]–344 “END OF VOL. I.”; 02tayl: 352 images, pp. [1]–336 “END OF VOL. II.”; 03tayl: 324 images, pp. [1]–308 “THE END.”; 1,036 images total; _jp2.zip present for all 3; internal scandata Delete pairs at Vol. I leaves 108–109, 192–193, 230–231, 310–311 and Vol. II leaves 128–129 verified in _djvu.xml and _jp2.zip directory to hold continuous printed pp. 101–102, 185–186, 223–224, 303–304, and 121–122 with no missing text). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL16776582W) and Google Search show only the 1852 Newby edition and no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
-  },
-  {
-   "slug": "dailys-of-sodden-fen-venn",
-   "title": "The Dailys of Sodden Fen",
-   "author": "Susannah C. Venn",
-   "year": 1884,
-   "volumes": 3,
-   "ia": "dailysofsoddenfe01venn",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "dailysofsoddenfe01venn"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "dailysofsoddenfe02venn"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "dailysofsoddenfe03venn"
-    }
-   ],
-   "images": 964,
-   "setting": "Lincolnshire fens (Slumsby and Cutthorpe), a pottery/tile factory district, and London",
-   "period": "Mid-to-late 19th century",
-   "from": "blog_2021",
-   "blog_2021": 44,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-29: original English novel published anonymously (“By the author of ‘Four Crotchets to a Bar,’ etc.”) in 1884 (London: Richard Bentley and Son, 3 vols., first ed.; by Susannah Carnegie Venn, 1843–1931). Complete UIUC scans on Internet Archive (dailysofsoddenfe01venn: 324 images at 500 ppi, pp. [1]–303 “END OF VOL. I.”; 02venn: 308 images at 400 ppi, pp. [1]–292 “END OF VOL. II.”; 03venn: 332 images at 400 ppi, pp. [1]–314 “THE END.” plus Bentley ads; 964 images total; _jp2.zip present for all 3; internal scandata Delete pairs at Vol. I leaves 120–121 and 230–231 and Vol. III leaves 296–297 verified in _djvu.xml and _jp2.zip directory to hold continuous printed pp. 109–110, 219–220, and 289–290 with no missing text). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers (author bio only, no book links), VWWP, or Penn Online Books Page. Open Library (OL16743487W / OL18072969W) and Google Search show only the 1884 Bentley edition and POD scan reprints (British Library Historical Print Editions, Forgotten Books), no post-1914 trade/scholarly print edition or free digital reading text. Susannah C. Venn (1843–1931) died >70 years ago (Rule 5 met)."
-  },
-  {
-   "slug": "hermit-minifie",
-   "title": "The Hermit: A Novel",
-   "author": "Margaret Minifie",
-   "year": 1769,
-   "volumes": 2,
-   "ia": "hermitnovel01lond",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "hermitnovel01lond"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "hermitnovel02lond"
-    }
-   ],
-   "images": 416,
-   "setting": "English countryside (Weatly and the Grange) and London",
-   "period": "18th century (c. 1760s)",
-   "status": "published",
-   "eligibility": "Checked 2026-11-29: original English novel published anonymously (“By a Lady”; 1770 Dublin ed. adds “By Miss Minifie, author of Barford-Abbey, The Cottage, &c.”) in 1769 (London: Printed for H. Gardner, J. Walter, and G. Pearch, 2 vols., first ed.). Complete, crisp 500 ppi UIUC scans on Internet Archive (hermitnovel01lond: 212 images, pp. [1]–192 “END of the FIRST VOLUME.”; hermitnovel02lond: 204 images, pp. [1]–184 “FINIS.”; 416 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library (OL10322161W / OL24547276W) and Google Search (incl. quoted-phrase, Garland, Broadview, Chawton, Pickering & Chatto checks) show only 1769–1771 editions and Gale ECCO POD scan replicas (noting that modern scholarly reprints edited another Minifie novel, Barford Abbey, not The Hermit). Margaret Minifie (1734–1803) died >70 years ago (Rule 5 met).",
-   "started": "2026-11-29",
-   "version": 1,
-   "published": "2026-11-29"
-  },
-  {
-   "slug": "history-of-miss-greville-keir",
-   "title": "The History of Miss Greville",
-   "author": "Elizabeth Keir",
-   "year": 1787,
-   "volumes": 3,
-   "ia": "historyofmissgre00keir",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "historyofmissgre00keir"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "historyofmissgre00kei"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "historyofmissgre00ke"
-    }
-   ],
-   "images": 916,
-   "setting": "English country estates (Stanley Farm, the Grove, Harwood), Yorkshire, Bath, and London",
-   "period": "Late 18th century (c. 1780s)",
-   "status": "published",
-   "eligibility": "Checked 2026-11-29: original English epistolary novel published anonymously (“By the Author of Interesting Memoirs”) in 1787 (London: Printed and sold for the Author at Mr. Carruthers’s, and by T. Cadell, 3 vols.; Edinburgh issue also 1787; by Susanna [Elizabeth] Harvey Keir, 1747–1802). Complete 500 ppi Boston Public Library scans on Internet Archive (historyofmissgre00keir: 292 images, pp. [iii]–vii + [1]–270 “END of VOL. I.”; 00kei: 322 images, pp. [1]–308 “End of Volume Second.”; 00ke: 302 images, pp. [1]–283 “FINIS.”; 916 images total; _jp2.zip present for all 3; internal scandata Delete pairs at Vol. II leaves 132–133, 218–219, 244–245 and Vol. III leaves 286–287 verified in _djvu.xml and _jp2.zip directory to hold continuous printed pp. 125–126, 211–212, 237–238, and 279–280). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library (OL16825742W / OL44299499W) and Google Search show only 1787 editions and POD scan reprints (Forgotten Books, Gale ECCO Print Editions), no post-1914 trade/scholarly print edition or free digital reading text. Susanna Harvey Keir (1747–1802) died >70 years ago (Rule 5 met).",
-   "started": "2026-11-30",
-   "version": 1,
-   "published": "2026-11-30"
-  },
-  {
-   "slug": "stage-coach-smythies",
-   "title": "The Stage Coach: Containing the Character of Mr. Manly, and the History of His Fellow Travellers",
-   "author": "Susan Smythies",
-   "year": 1791,
-   "volumes": 3,
-   "ia": "stagecoachcontai01bany",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "stagecoachcontai01bany"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "stagecoachcontai02bany"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "stagecoachcontai03bany"
-    }
-   ],
-   "images": 764,
-   "setting": "England (the London–York stagecoach route, London, Yorkshire, Suffolk, and Bath)",
-   "period": "Mid-18th century (first published 1753)",
-   "status": "published",
-   "started": "2026-11-30",
-   "eligibility": "Checked 2026-11-29 (re-checked 2026-11-30): original English novel first published in 1753 (London: T. Osborne, 2 vols.), here in the 1791 London “New Edition, in Three Vols.” (Printed for Thomas Jones, Westminster; published “By a Lady of Colchester” = Susan Smythies, 1720–before 1799; IA metadata creator erroneously lists former owner “Banyon, Eloja” [Eliza Binyon, 1799]). Complete 650 ppi Boston Public Library scans on Internet Archive (stagecoachcontai01bany: 256 images, pp. [1]–240 “END OF THE FIRST VOL.”; 02bany: 260 images, pp. [1]–240 “End of the Second VOL.”; 03bany: 248 images, pp. [1]–234 “FINIS.”; 764 images total; zero scandata gaps, zero Delete leaves, _jp2.zip present for all 3; all 20 contact sheets and 177 full-size leaves visually verified 2026-11-30). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers (lists only the unrelated 19th-century novelist Mrs. Gordon Smythies), VWWP, or Penn Online Books Page. Open Library (OL214595W / OL11386336W) and Google Search (incl. quoted-phrase and reprint checks) show only 18th-century editions (1753, 1754, 1789, 1791) and Forgotten Books POD scan replicas, no post-1914 print edition or free digital reading text. Susan Smythies (1720–before 1799) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-30"
-  },
-  {
-   "slug": "poor-people-friedman",
-   "title": "Poor People: A Novel",
-   "author": "I. K. Friedman",
-   "year": 1900,
-   "volumes": 1,
-   "ia": "poorpeoplenovel00frie",
-   "images": 264,
-   "setting": "An unnamed lakeside American industrial city (tenement neighborhood)",
-   "period": "Late 19th century (c. 1890s)",
-   "status": "published",
-   "started": "2026-11-29",
-   "eligibility": "Checked 2026-11-29 (re-checked 2026-11-29): original English novel published in 1900 (Boston and New York: Houghton, Mifflin and Company / The Riverside Press; by Isaac Kahn Friedman, 1870–1931). Complete 500 ppi Boston Public Library scan on Internet Archive (poorpeoplenovel00frie: 264 images, Proem + Ch. I–XXV + Epilogue pp. [1]–244 followed by Riverside Press colophon; zero scandata gaps, zero Delete leaves, _jp2.zip present; all 7 contact sheets and 12 full-size leaves visually verified 2026-11-29; preferred over UC/CDL alternate poorpeoplenovel00frierich). Verified free of racial slurs in _djvu.txt. Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL6810305W / OL7901452W / OL13175005W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1900 Houghton Mifflin edition and Forgotten Books / Kessinger / Nabu POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "version": 1,
-   "published": "2026-11-30"
-  },
-  {
-   "slug": "my-enemy-jones-barr",
-   "title": "My Enemy Jones: An Extravaganza",
-   "author": "Robert Barr",
-   "year": 1913,
-   "volumes": 1,
-   "ia": "myenemyjonesextr00barr",
-   "images": 258,
-   "setting": "London (Victoria Station) and Belgium / northern France (Lille, Bruges, Brussels, and Ghent)",
-   "period": "Early 20th century (c. 1910s)",
-   "status": "published",
-   "started": "2026-11-30",
-   "eligibility": "Checked 2026-11-29 (re-checked 2026-11-30): original English novel published in 1913 (London: Eveleigh Nash; note publication date satisfies 1700 <= year <= 1913; Robert Barr, 1849–1912). Complete 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (myenemyjonesextr00barr: 258 images, half-title + title page + Contents + Ch. I–XIX pp. [1]–225 signed “THE AMERICAN.” followed by Morrison & Gibb colophon and 15-page Eveleigh Nash catalog; zero scandata gaps in novel text, zero internal Delete leaves, _jp2.zip present; all 7 contact sheets and 12 full-size leaves visually verified 2026-11-30). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks (hosts only The Triumphs of Eugene Valmont), Wikisource, Faded Page, or Penn Online Books Page (note commercial $1.99 PDF seller kindlebooks.online is not a free digital reading edition). Open Library (OL1796901W) and Google Search show only the 1913 Eveleigh Nash edition and its 1996 CIHM microform catalog record (OL18685253M, Physical Format: Microform), no post-1914 print edition or free digital reading text. Robert Barr (1849–1912) died >70 years ago (Rule 5 met).",
-   "version": 1,
-   "published": "2026-11-30"
-  },
-  {
-   "slug": "john-and-i-betham-edwards",
-   "title": "John and I",
-   "author": "Matilda Betham-Edwards",
-   "year": 1862,
-   "volumes": 3,
-   "ia": "johni01beth",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "johni01beth"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "johni02beth"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "johni03beth"
-    }
-   ],
-   "images": 1018,
-   "setting": "Württemberg (Stuttgart, Cannstatt, and Ludwigsburg) and Hesse (Frankfurt and Homburg)",
-   "period": "Mid-19th century (c. 1840s–1850s)",
-   "from": "blog_2021",
-   "blog_2021": 13,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-30: original English novel published anonymously in 1862 (London: Hurst and Blackett, 3 vols., first ed.; by Matilda Betham-Edwards, 1836–1919; later Chapman and Hall 1876 1-vol. edition listed on Online Books Page). Complete 500 ppi UIUC scans on Internet Archive (johni01beth: 326 images, Ch. I–XIV pp. [1]–310 “END OF VOL. I.”; 02beth: 338 images, Ch. I–XVI pp. [1]–324 “END OF VOL. II.”; 03beth: 354 images, pp. [1]–333 “THE END.” followed by 8-page Hurst and Blackett Standard Library catalog whose unnumbered/restarted leaves are mislabeled 333–340 in _scandata.xml; 1,018 images total; zero scandata gaps in body text, zero internal Delete leaves, _jp2.zip present for all 3; leaf 338 p. 333 visually verified). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org; PG hosts only her French travel works), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers (author bio and later travel/history titles only), VWWP, or Penn Online Books Page (which links only to HathiTrust scans of the 1876 edition). Open Library (OL10468904W / OL8475873W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1862 edition, the 1876 reprint, and Kessinger POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Matilda Betham-Edwards (1836–1919) died >70 years ago (Rule 5 met; also published before 1914)."
-  },
-  {
-   "slug": "marquis-and-merchant-collins",
-   "title": "Marquis and Merchant",
-   "author": "Mortimer Collins",
-   "year": 1871,
-   "volumes": 3,
-   "ia": "marquismerchant01coll",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "marquismerchant01coll"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "marquismerchant02coll"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "marquismerchant03coll"
-    }
-   ],
-   "images": 1014,
-   "setting": "Berkshire (Ashridge Manor, Rothcastle, and Wyvern Grange), London, Cheshire, and Devonshire",
-   "period": "c. 1870",
-   "from": "blog_2021",
-   "blog_2021": 20,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-30: original English novel first published in 1871 (London: Hurst and Blackett, 3 vols.; note data/blog_2021.json erroneously gives 1868, whereas all three UIUC title pages, the January 1871 publisher catalog, Open Library OL7669058W, DNB, and Online Books Page confirm 1871; Mortimer Collins, 1827–1876). Complete 500 ppi UIUC scans on Internet Archive (marquismerchant01coll: 340 images, Ch. I–X pp. [1]–321 “END OF THE FIRST VOLUME.”; 02coll: 328 images, Ch. I–X pp. [1]–312 “END OF THE SECOND VOLUME.”; 03coll: 346 images, Ch. I–XIV pp. [1]–315 “THE END.” followed by 16-page Jan. 1871 Hurst and Blackett catalog; 1,014 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3; uniform UIUC set preferred over UC/CDL Vol. I alternate marquismerchant01collrich which lacks _scandata.xml). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author bibliography page lists title uncreated/red-linked only), Faded Page, or Penn Online Books Page (HathiTrust page images only). Open Library (OL7669058W / OL28544735W) and Google Search (incl. quoted-phrase and reprint checks) show only 1871 London/New York editions and Creative Media Partners / BoD POD scan replicas, no post-1914 print edition or free digital reading text. Mortimer Collins (1827–1876) died >70 years ago (Rule 5 met)."
-  },
-  {
-   "slug": "academician-erroll",
-   "title": "The Academician",
-   "author": "Henry Erroll",
-   "year": 1888,
-   "volumes": 3,
-   "ia": "academician01erro",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "academician01erro"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "academician02erro"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "academician03erro"
-    }
-   ],
-   "images": 892,
-   "setting": "London, an English country estate (Layton Abbey), and Paris",
-   "period": "1880s",
-   "from": "blog_2021",
-   "blog_2021": 23,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-30: original English novel published in 1888 (London: Richard Bentley and Son, 3 vols., first ed.; pseudonym of Henry Charles Zerffi, 1851–1915). Complete UIUC scans on Internet Archive (academician01erro: 300 images at 400 ppi, Contents + Ch. I–XII pp. [1]–277 “END of vol. 1.”; 02erro: 288 images at 400 ppi, Contents + Ch. I–XIII pp. [1]–266 “END OF VOL. II.”; 03erro: 304 images at 500 ppi, Contents + Ch. I–XIII pp. [1]–281 “THE END.”; 892 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page (HathiTrust page images only). Open Library (OL12218194W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1888 Bentley edition and POD scan replicas, no post-1914 print edition or free digital reading text. Henry Charles Zerffi (1851–1915) died >70 years ago (Rule 5 met)."
-  },
-  {
-   "slug": "romance-of-modern-london-yorke",
-   "title": "A Romance of Modern London: A Novel",
-   "author": "Curtis Yorke [Susan Rowley Richmond Lee]",
-   "year": 1892,
-   "volumes": 3,
-   "ia": "romanceofmodernl01york",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "romanceofmodernl01york"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "romanceofmodernl03york"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "romanceofmodernl02york"
-    }
-   ],
-   "images": 826,
-   "setting": "London (Westminster, Portland Place, Bloomsbury, Temple Gardens, Mayfair, and Kensington)",
-   "period": "Late 19th century (c. 1870s–1890s)",
-   "from": "blog_2021",
-   "blog_2021": 31,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-30: original English novel published in 1892 (London: F. V. White & Co., 3 vols., first ed.; pseudonym of Susan Rowley Richmond Lee, née Long, 1854–1930; 1893 Jarrold 1-vol. edition noted on Open Library). Complete UIUC scans on Internet Archive (note IA metadata volume swap between Vols. II and III: Vol. I = romanceofmodernl01york, 280 images at 300 ppi, Contents + Ch. I–IX pp. [1]–255 “END OF VOL. I.”; Vol. II = romanceofmodernl03york [mislabeled volume 3 on IA], 276 images at 500 ppi, TP “VOL. II.” + Contents + Ch. I–VIII pp. [1]–252 “END OF VOL. II.”; Vol. III = romanceofmodernl02york [mislabeled volume 2 on IA], 270 images at 300 ppi, Contents + Ch. I–VII pp. [1]–233 “THE END.” plus 16-page F. V. White catalog; 826 images total; _jp2.zip present for all 3; zero scandata gaps and zero internal Delete leaves; Vol. III lacks its printed title page leaf before Contents [leaves 3–6 blank flyleaves], which single-volume reading editions omit anyway, and full-size sample leaves n80/n150/n9 visually verified crisp and legible at 300 ppi). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author page lists title unlinked with IA scan links only), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL7863994W) and Google Search (incl. quoted-phrase and reprint checks) show only 1892 F. V. White and 1893 Jarrold editions plus British Library Historical Print / Hansebooks POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Susan Rowley Richmond Lee (1854–1930) died >70 years ago (Rule 5 met; also published before 1914)."
-  },
-  {
-   "slug": "dimplethorpe-tabor",
-   "title": "Dimplethorpe",
-   "author": "Eliza Tabor",
-   "year": 1880,
-   "volumes": 3,
-   "ia": "dimplethorpe01tabo",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "dimplethorpe01tabo"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "dimplethorpe02tabo"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "dimplethorpe03tabo"
-    }
-   ],
-   "images": 980,
-   "setting": "Dimplethorpe (a fictional village in East Warrenshire, twenty miles northeast of London), London, and Paris",
-   "period": "1870s (c. 1875)",
-   "from": "blog_2021",
-   "blog_2021": 39,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-30: original English novel published anonymously (“By the Author of ‘St. Olave’s,’ ‘Janita’s Cross,’ ‘Annette,’ ‘Little Miss Primrose,’ &c., &c.”) in 1880 (London: Hurst and Blackett, 3 vols., first ed.; by Eliza Tabor Stephenson, 1835–1914). Complete 500 ppi UIUC scans on Internet Archive (dimplethorpe01tabo: 326 images, Ch. I–XXIII pp. [1]–310 “END OF THE FIRST VOLUME.”; 02tabo: 320 images, Ch. I–XX pp. [1]–304 “END OF THE SECOND VOLUME.”; 03tabo: 334 images, Ch. I–XXIII pp. [1]–302 “THE END.” followed by 16-page Hurst and Blackett catalog; 980 images total; zero scandata gaps in novel text, zero internal Delete leaves, _jp2.zip present for all 3; crisp 500 ppi preferred over Oxford Google scans dimplethorpebya00/01/02stepgoog). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author page lists title unlinked with IA scan links only), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL16745370W / OL10586973W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1880 Hurst and Blackett edition and POD scan replicas (Nabu Press), no post-1914 print edition or free digital reading text. Eliza Tabor Stephenson (1835–1914) died >70 years ago (Rule 5 met)."
-  },
-  {
-   "slug": "stiff-necked-generation-walford",
-   "title": "A Stiff-Necked Generation",
-   "author": "Lucy Bethia Walford",
-   "year": 1889,
-   "volumes": 3,
-   "ia": "stiffneckedgener01walf",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "stiffneckedgener01walf"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "stiffneckedgener02walf"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "stiffneckedgener03walf"
-    }
-   ],
-   "images": 986,
-   "setting": "Rural England (Hartland Abbey and King’s Common near the county town of Longminster) and London",
-   "period": "1880s",
-   "from": "blog_2021",
-   "blog_2021": 45,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-30: original English novel first serialized in Blackwood’s Magazine (1888) and published in 3 volumes in 1889 (Edinburgh and London: William Blackwood and Sons; later 1889 Holt / 1894 Longmans, Green 1-vol. editions; by Lucy Bethia Walford, 1845–1915). Complete 500 ppi UIUC scans on Internet Archive (stiffneckedgener01walf: 334 images, Contents + Ch. I–XIV pp. [1]–292 “END OF THE FIRST VOLUME.” followed by 24-page Dec. 1888 Blackwood catalog; 02walf: 334 images, Contents + Ch. XV–XXVI pp. [1]–315 “END OF THE SECOND VOLUME.”; 03walf: 318 images, Contents + Ch. XXVII–XXXVII pp. [1]–300 “THE END.”; 986 images total; zero scandata gaps in novel text, zero internal Delete leaves [trailing Deletes at leaves 320–321 are after cover/color cards], _jp2.zip present for all 3; preferred over Google scans astiffneckedgen00/01/02walfgoog). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org—PG hosts neither A Stiff-Necked Generation nor Blackwood’s Magazine Vols. 143–145 for 1888–1889), Standard Ebooks, English Wikisource (Blackwood’s Magazine Vols. 143–145 contain none of her chapters), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL1092034W / OL45217561W) and Google Search (incl. quoted-phrase and reprint checks) show only 1889 Blackwood/Holt and 1894 Longmans editions plus Forgotten Books POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Lucy Bethia Walford (1845–1915) died >70 years ago (Rule 5 met)."
-  }
- ],
- "rejected": [
-  {
-   "title": "John Webb’s End: Australian Bush Life",
-   "author": "Francis Adams",
-   "year": 1891,
-   "ia": "johnwebbsendaus00huntgoog",
-   "blog_2021": 1,
-   "why": "Rule 1 (IA scan quality/archive): Only IA item johnwebbsendaus00huntgoog (310 images, NYPL Google scan) has no _jp2.zip or _jp2.tar archive (only bilevel Google PDF/TXT). No non-Google IA scan found via IA advancedsearch."
-  },
-  {
-   "title": "Earlswood: Or, Lights and Shadows of the Anglican Church (A Tale for the Times, and All Time)",
-   "author": "Charlotte Anley",
-   "year": 1853,
-   "ia": "earlswoodatalef00anlegoog",
-   "blog_2021": 6,
-   "why": "Rule 1 (IA scan quality/archive): Both IA items for this novel — blog entry earlswoodatalef00anlegoog (575 images) and alternate US ed. earlswoodorligh00anlegoog (328 images, NYPL) — are Google scans with jp2=[] (no _jp2.zip or _jp2.tar). No library scan found on IA."
-  },
-  {
-   "title": "Uncle Tweazy and His Quizzical Neighbours: A Comi-satiric Novel",
-   "author": "Anonymous",
-   "year": 1816,
-   "ia": "uncletweazyhisqu01obse",
-   "blog_2021": 7,
-   "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #77997 (Vol. I) and PG #77028 (Vol. II, Oct. 2025, pg_catalog.csv) — active Project Gutenberg transcription eliminates eligibility (even though IA UIUC scans uncletweazyhisqu01obse–03obse are complete)."
-  },
-  {
-   "title": "Oakfield: Or, Fellowship in the East",
-   "author": "William Delafield Arnold",
-   "year": 1854,
-   "ia": "oakfieldorfello03arnogoog",
-   "blog_2021": 8,
-   "why": "Rule 4 (republished in print since 1914): Republished in a reset scholarly print edition by Leicester University Press ('The Victorian Library' series, 1973, with introduction by Kenneth Allott, ISBN 9780718550202) and Garland ('Victorian Fiction: Novels of Faith and Doubt' series, 1975). Note also blog_2021 links are Harvard Google scans (though a Harry Ransom Center scan oakfieldorfellow00arno_0/_2 exists on IA)."
-  },
-  {
-   "title": "A Commonplace Girl",
-   "author": "Blanche Atkinson",
-   "year": 1895,
-   "ia": "acommonplacegir00blangoog",
-   "blog_2021": 9,
-   "why": "Rule 1 (IA scan quality/archive): Only IA item acommonplacegir00blangoog (403 images, Google scan, unknown library) has jp2=[] (no _jp2.zip or _jp2.tar). No non-Google IA scan found via IA advancedsearch."
-  },
-  {
-   "title": "Glory: A Wiltshire Story",
-   "author": "Isabella Banks",
-   "year": 1881,
-   "ia": "glory00bankgoog",
-   "blog_2021": 10,
-   "why": "Rule 1 (IA scan quality/archive): Only IA item glory00bankgoog (433 images, Oxford Google scan of 1881 1v reprint of 1877 3v novel) has jp2=[] (no _jp2.zip or _jp2.tar). No non-Google IA scan found on IA."
-  },
-  {
-   "title": "The Metropolis",
-   "author": "Anonymous (misattributed to Eaton Stannard Barrett in blog_2021.json)",
-   "year": 1819,
-   "ia": "metropolisnovelb01barr",
-   "blog_2021": 11,
-   "why": "Authorship & scan/OCR quality warning: Garside, Raven & Schöwerling (The English Novel 1770–1829) catalogs this as anonymous ('By the author of Little Hydrogen, or The Devil on Two Sticks in London'), NOT Eaton Stannard Barrett (only a later 19th-c. attribution), and the UIUC scans produce extremely noisy OCR (92.4 and 85.0 weird chars per 10k) due to dense ornamental/worn 1819 type. Set aside rather than queued in favor of cleaner 1820s–1830s picks (#37 Sherer, #48 Dallas, #33 Moore)."
-  },
-  {
-   "title": "All in a Garden Fair: The Simple Story of Three Boys and a Girl",
-   "author": "Walter Besant",
-   "year": 1892,
-   "ia": "allingardenfairs00besauoft",
-   "blog_2021": 12,
-   "why": "Rule 4 (republished in print since 1914): First published 1883 (3 vols.); Open Library MARC records OL19398503M, OL21410460M, and OL52994028M document a post-1914 Chatto & Windus trade reprint in 1918 (London: Chatto & Windus, 1918, vi, 309 p., new ed.). (Scan allingardenfairs00besauoft has Toronto _jp2.zip, 376 images, plus 00besarich / 00besa / 02besa alternates, but disqualified by 1918 Chatto edition.)"
-  },
-  {
-   "title": "The Pursuit of Camilla",
-   "author": "Clementina Black",
-   "year": 1899,
-   "ia": "pursuitcamillab00blacgoog",
-   "blog_2021": 14,
-   "why": "Rule 1 (IA scan quality/archive): Only IA item pursuitcamillab00blacgoog (297 images, Google scan, unknown library) has jp2=[] (no _jp2.zip or _jp2.tar). No non-Google IA scan found on IA."
-  },
-  {
-   "title": "Love or Lucre",
-   "author": "Robert Black",
-   "year": 1879,
-   "ia": "loveorlucre03blacgoog",
-   "blog_2021": 15,
-   "why": "Rule 1 (IA scan quality/archive): Only Google scans exist on IA — blog link loveorlucre03blacgoog (391 images, 1879 1v Routledge ed.) and the 1878 3v vols. loveorlucre00/01/02blacgoog (321/299/345 images, Oxford Google scans) — all have jp2=[] (no _jp2.zip or _jp2.tar)."
-  },
-  {
-   "title": "The Mistress of Brae Farm",
-   "author": "Rosa Nouchette Carey",
-   "year": 1899,
-   "ia": "mistressofbraefa00care",
-   "blog_2021": 17,
-   "why": "Rule 4 (republished in print since 1914): First published 1896 (Bentley); blog links to 1902 Macmillan reprint (mistressofbraefa00care, UC 450 images; Toronto mistressofbraefa00careuoft also exists). Victorian Fiction Research Guides (Carey bibliography item #107, publisher's archives) documents a post-1914 trade reprint: London: Hodder and Stoughton, [1920], 334p."
-  },
-  {
-   "title": "Kingsworth: Or, The Aim of a Life",
-   "author": "Christabel Rose Coleridge",
-   "year": 1882,
-   "ia": "kingsworthoraim00colegoog",
-   "blog_2021": 19,
-   "why": "Rules 1 & 3: Available as Project Gutenberg eBook #43158 (in pg_catalog.csv and mirrored on IA as kingsworthorthea43158gut), disqualifying under Rule 3; also the only page-image scan kingsworthoraim00colegoog (235 images, Oxford Google) has jp2=[] (fails Rule 1)."
-  },
-  {
-   "title": "The Pilgrims of the Thames, in Search of the National!",
-   "author": "Pierce Egan",
-   "year": 1838,
-   "ia": "pilgrimsofthames00eganrich",
-   "blog_2021": 22,
-   "why": "Rule 1 (incomplete scan / no complete _jp2.zip alternative): UC scan pilgrimsofthames00eganrich (422 images, 500 ppi, _jp2.zip present) is physically incomplete, breaking off at p. 360 mid-dialogue ('not like the dangers to be apprehended on a race course') before UC checkout slip instead of the full iv, 375 p. text (confirmed by OL MARC OL7185885M vs full 375p edition). The only other IA item, Oxford Google scan pilgrimsthames00egangoog (443 images), also terminates early and has jp2=[] (no _jp2.zip)."
-  },
-  {
-   "title": "The Circassian Chief: A Romance of Russia",
-   "author": "William Henry Giles Kingston",
-   "year": 1843,
-   "ia": "circassianchiefr01king",
-   "blog_2021": 30,
-   "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #34485 (verified in pg_catalog.csv)."
-  },
-  {
-   "title": "The Mysterious Wanderer",
-   "author": "Sophia Reeve",
-   "year": 1807,
-   "ia": "mysteriouswander01reev",
-   "blog_2021": 35,
-   "why": "Rule 3 (free digital reading edition exists): All 3 volumes published in Project Gutenberg as PG #33973 (Vol. I), PG #34629 (Vol. II), and PG #39425 (Vol. III) (verified in pg_catalog.csv)."
-  },
-  {
-   "title": "“Corinna”: A Study",
-   "author": "Rita (Eliza Margaret Jane Humphreys)",
-   "year": 1885,
-   "ia": "corinnastudy01rita",
-   "blog_2021": 36,
-   "why": "Excluded on bibliographic verification: blog_2021.json and IA metadata falsely record year 1800 (an IA catalog bug; real publication year is 1885, London: John & Robert Maxwell). Moreover, Vol. III (corinnastudy03rita) contains the conclusion of 'Corinna' only on pp. 1–110 ('THE END.'), followed on pp. 111–255 by an unrelated novella 'Edelweiss' (later issued separately in 1890), making this 3v edition a composite pair rather than a standalone single novel."
-  },
-  {
-   "title": "Modern Flirtations: Or, A Month at Harrowgate",
-   "author": "Catherine Sinclair",
-   "year": 1841,
-   "ia": "modernflirtation01sinc",
-   "blog_2021": 38,
-   "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #43358 (verified in pg_catalog.csv)."
-  },
-  {
-   "title": "Caleb Stukely",
-   "author": "Samuel Phillips",
-   "year": 1844,
-   "ia": "calebstukely01phil",
-   "blog_2021": 34,
-   "why": "Rule 3 (free digital reading edition exists for a substantial portion): Project Gutenberg hosts the complete concluding third of the novel (matching 1844 Vol. III, Parts XI–XIV + Part the Last, ~83,000 words of ~252,000 raw OCR words) in Blackwood’s Edinburgh Magazine Vol. 53: PG #9992 (Jan 1843), PG #13062 (Feb 1843), PG #12761 (Mar 1843), PG #11745 (Apr 1843), and PG #12263 (May 1843). Note: Vols. I–II (serialized in Blackwood’s Vols. 51–52, 1842) are not in PG, and all three 1844 UIUC volumes (calebstukely01phil–03phil, 500 ppi, 994 images, _jp2.zip) are complete and free of post-1914 non-POD print editions."
-  },
-  {
-   "title": "Says She to Her Neighbour, What?",
-   "author": "Barbara Hofland",
-   "year": 1812,
-   "ia": "saysshetoherneig01hofl",
-   "blog_2021": 26,
-   "why": "Rule 1 (incomplete IA scan / no alternative Vol. IV scan): Visual contact-sheet inspection of UIUC Vol. IV (saysshetoherneig04hofl) on 2026-11-29 revealed that printed pp. 204–205 (K6v–K7r) were skipped between leaf 211 (p. 203, ending with note signed “H. B.”) and leaf 212 (p. 206, beginning “Jones examining the note…”), while leaves 224–225 duplicate printed pp. 216–217 (-2 + 2 = 0, masking the omission in _scandata.xml). No other IA scan of Vol. IV exists (saysshetohernei00hoflgoog holds only Vols. 1–2 of the 1815 New York reprint)."
-  },
-  {
-   "title": "The School for Fathers: Or, The Victim of a Curse",
-   "author": "Anonymous",
-   "year": 1788,
-   "ia": "07032531.5562.emory.edu",
-   "why": "Rule 1 (incomplete IA scan / no clean non-Google alternative): Vol. II (07032531.5563.emory.edu, 300 ppi) lacks the leaf containing printed pp. 26–27 (scandata and OCR jump mid-sentence from p. 25 “in the prospect of being soon” on leaf 35 directly to p. 28 “from the wounds he had received” on leaf 36). Only other IA holdings are Oxford Google scans (jp2=[]) or Gale ECCO."
-  },
-  {
-   "title": "Jemima and Louisa: In Which Is Contain’d Several Remarkable Incidents Relating to Two Ladies of Distinguish’d Families and Fortunes",
-   "author": "Anonymous (“By a Lady”)",
-   "year": 1759,
-   "ia": "JemimaAndLouisa",
-   "why": "Rule 1 (incomplete IA scan): Verified in singer-mendenhall_pr3291_a6_l326_1759_djvu.xml that a leaf carrying printed pp. 68–69 (end of Letter XXVI and all/start of Letter XXVII, Miss Wellers to Miss Lewis, listed at p. 68 in Contents) is missing: OCR leaf 81 ends mid-sentence “when I had a point” and leaf 82 resumes at p. 70 “ing, She could secret her”. Metadata imagecount is also missing (None) and no complete alternative library _jp2.zip exists on IA."
-  },
-  {
-   "title": "The Correspondents: An Original Novel, in a Series of Letters",
-   "author": "Anonymous",
-   "year": 1784,
-   "ia": "correspondentsor00unse",
-   "why": "Rules 1 & 4: Republished in a reset scholarly annotated edition by Cambridge University Press in July 2025 (edited by Melvyn New, ISBN 9781839991516), disqualifying under Rule 4; the 1784 Tisch Library IA scan (correspondentsor00unse) is also missing printed pp. 70–71 (fails Rule 1)."
-  },
-  {
-   "title": "The Haunted Priory: Or, The Fortunes of the House of Rayo",
-   "author": "Stephen Cullen",
-   "year": 1796,
-   "ia": "hauntedprioryorf00culluoft",
-   "why": "Rules 1 & 4: First published 1794; republished in a modern critical/scholarly print edition edited by Franz J. Potter by Zittaw Press in November 2005 (and 1994 James W. Bell reprint; Open Library OL7892547W / OL7892546W), disqualifying under Rule 4. Note also IA scan hauntedprioryorf00culluoft uses compressed scandata.zip without _scandata.xml."
-  },
-  {
-   "title": "A Marriage in Burmah: A Novel",
-   "author": "Mabel Cosgrove Chan-Toon",
-   "year": 1909,
-   "ia": "marriageinburmah00cosg",
-   "why": "Rule 3 (free digital PDF available elsewhere) & edition check: Scan is a 1909 Greening Popular Edition reprint of the 1905 novel, and a full-book English PDF (“002_-a-marriage-in-barmah-by-mrs.-m.-chan-toon.pdf”) is hosted free on globalarakannetwork.com (and mirrored via Google Drive links on kzo.home.blog)."
-  },
-  {
-   "title": "The Corner of Harley Street",
-   "author": "H. H. Bashford",
-   "year": 1911,
-   "ia": "cornerofharleyst00bash",
-   "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #39681 (verified in /tmp/pg_catalog_ia.csv)."
-  },
-  {
-   "title": "The Wrong Woman",
-   "author": "Charles D. Stewart",
-   "year": 1912,
-   "ia": "wrongwoman00stew",
-   "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #22140 (verified in /tmp/pg_catalog_ia.csv)."
-  },
-  {
-   "title": "By the Queen’s Grace: A Novel",
-   "author": "Virna Sheard",
-   "year": 1905,
-   "ia": "byqueensgracenov00shea",
-   "why": "Rule 3 (free digital reading edition exists): Published on Faded Page (pid=20260236, verified directly via Faded Page search)."
-  },
-  {
-   "title": "Love in Chief: A Novel",
-   "author": "R. K. Weekes",
-   "year": 1904,
-   "ia": "loveinchiefnovel00week",
-   "why": "Rule 3 (free digital reading edition exists): Published in Project Gutenberg as PG #73491 (April 29, 2024, verified via Google Search)."
-  },
-  {
-   "title": "The Rest Cure: A Novel",
-   "author": "W. B. Maxwell",
-   "year": 1910,
-   "ia": "restcurenovel00maxw",
-   "why": "Rule 4 (republished in print since 1914): Open Library documents a post-1914 Methuen & Co. Ltd. print edition in 1919."
-  },
-  {
-   "title": "Time and the Woman: A Novel",
-   "author": "Richard Pryce",
-   "year": 1913,
-   "ia": "timewomannovel00pryc",
-   "why": "Excluded from 1900–1913 candidates: 1913 R. F. Fenno New York edition is a later reprint of an 1893 2-volume Methuen novel (not an original 1900–1913 novel), and the Library of Congress scan is only 300 ppi."
-  },
-  {
-   "title": "A Lost Cause: A Story of the Last Rebellion in Poland",
-   "author": "W. W. Aldred",
-   "year": 1881,
-   "ia": "lostcausestoryof01aldr",
-   "blog_2021": 4,
-   "why": "Rule 1 (incomplete IA scan): Contact-sheet and full-leaf inspection on 2026-11-30 found 6 printed text pages missing from UIUC Vol. II (lostcausestoryof02aldr): pp. 76–77 (between p1083=p. 75 and p1084=p. 78), pp. 92–93 (between p1097=p. 91 and p1098=p. 94), and pp. 100–101 (between p1103=p. 99 and p1106=p. 102), masked in _scandata.xml by 6 duplicate scans (p1104–p1105 duplicating pp. 96–97; p1120–p1123 duplicating pp. 112–115). No alternate IA scan of Vol. II exists."
-  }
- ]
+  ]
 }
