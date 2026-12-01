@@ -1,0 +1,10 @@
+judge gemini-pro: 33 spots on 31 pages: {'draft': 7, 'verified': 26}
+p0133 #1 [draft, sure: high] draft 'all “they see, and of the possible futility of all they “do.' | verified 'all they see, and of the possible futility of all they do.' | judge reads 'all “they see, and of the possible futility of all they “do.'
+p0252 #1 [draft, sure: high] draft 'D’A<sc>lembert</sc>' | verified 'D’<sc>alembert</sc>' | judge reads 'D’A<sc>lembert</sc>'
+p1252 #1 [draft, sure: high] draft 'as going on.\n' | verified 'as going on.”\n' | judge reads 'as going on.\n'
+p2011 #1 [draft, sure: high] draft 'f the globe.\n' | verified 'f the globe.”\n' | judge reads 'f the globe.\n'
+p2011 #2 [draft, sure: high] draft ' the <i>Clyte</i> put' | verified ' the <i>Clytie</i> put' | judge reads ' the <i>Clyte</i> put'
+p2087 #1 [draft, sure: high] draft 'ncouragement,” he went on' | verified 'ncouragement.” he went on' | judge reads 'ncouragement,” he went on'
+p2112 #1 [verified, sure: medium] draft 'that scatterbrained Fren' | verified 'that scatter-brained Fren' | judge reads 'that scatter-brained Fren'
+p2128 #1 [verified, sure: medium] draft 'German warsongs,' | verified 'German war-songs,' | judge reads 'German war-songs,'
+p2225 #1 [draft, sure: high] draft '/i> knew it!\n' | verified '/i> knew it!”\n' | judge reads '/i> knew it!\n'

@@ -1,0 +1,361 @@
+{
+ "p0133": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "all “they see, and of the possible futility of all they “do.",
+   "replace": "all they see, and of the possible futility of all they do.",
+   "draft": "all “they see, and of the possible futility of all they “do.",
+   "verified": "all they see, and of the possible futility of all they do.",
+   "context": "127]] ⏎  ⏎ [[cont]]them irresistibly of the ephemeral nature of all “they see, and of the possible futility of all they “do. Life wears for them a pall of dark discouragement, and they"
+  }
+ ],
+ "p0145": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“T have come to the conclusion",
+   "replace": "“I have come to the conclusion",
+   "draft": "“T have come t",
+   "verified": "“I have come t",
+   "context": "our observation, limited as it has been, of life and men?” ⏎  ⏎ “T have come to the conclusion that everything in this country is wrong, at all events,” s"
+  }
+ ],
+ "p0153": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "he was quite engrossed—‘“yes, I shall",
+   "replace": "he was quite engrossed—“yes, I shall",
+   "draft": "e engrossed—‘“yes, I shal",
+   "verified": "e engrossed—“yes, I shal",
+   "context": "ur ideas.” ⏎  ⏎ “Yes,” he answered, a little indifferently, for he was quite engrossed—‘“yes, I shall hear lots of new views of every kind at Cambridge, but I ex"
+  }
+ ],
+ "p0171": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "held. ‘The race is",
+   "replace": "held. “The race is",
+   "draft": "held. ‘The race is",
+   "verified": "held. “The race is",
+   "context": "the levels by the sluggish Cam, where the sports were to be held. ‘The race is not to be at Fenners to-day,” he continued, “not at the ord"
+  }
+ ],
+ "p0182": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“It was wonderful for a",
+   "replace": "“It was: wonderful for a",
+   "draft": "“It was wonderful f",
+   "verified": "“It was: wonderful f",
+   "context": "y bit of running, was it not, that brought down our flag?” ⏎  ⏎ “It was wonderful for a Frenchman. I’ve seen Eldon Rivers run before, but I never e"
+  }
+ ],
+ "p0184": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "‘Liberty,’” said Thessullson",
+   "replace": "‘Liberty,’ said Thessullson",
+   "draft": "‘Liberty,’” said Thessu",
+   "verified": "‘Liberty,’ said Thessu",
+   "context": "I am so glad. What do you take up?” ⏎  ⏎ “I speak that night on ‘Liberty,’” said Thessullson, with a sparkle in his soft eyes. “There are some few thing"
+  }
+ ],
+ "p0252": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "D’A<sc>lembert</sc>.",
+   "replace": "D’<sc>alembert</sc>.",
+   "draft": "D’A<sc>lembert</sc>",
+   "verified": "D’<sc>alembert</sc>",
+   "context": "l distinguish what we thought from what we said.” ⏎ [[right]] D’A<sc>lembert</sc>. ⏎ </blockquote> ⏎  ⏎ T<sc>hus</sc> again and again, through many "
+  }
+ ],
+ "p1006": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] PRINTED BY VIRTUE AND CO.,\n\n[[center]] CITY ROAD.",
+   "replace": "[[center]] P<sc>rinted by</sc> V<sc>irtue and</sc> C<sc>o</sc>.,\n\n[[center]] C<sc>ity</sc> R<sc>oad</sc>.",
+   "draft": "[[center]] PRINTED BY VIRTUE AND CO.,\n\n[[center]] CITY ROAD.",
+   "verified": "[[center]] P<sc>rinted by</sc> V<sc>irtue and</sc> C<sc>o</sc>.,\n\n[[center]] C<sc>ity</sc> R<sc>oad</sc>.",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] LONDON: ⏎  ⏎ [[center]] PRINTED BY VIRTUE AND CO., ⏎  ⏎ [[center]] CITY ROAD. ⏎ "
+  }
+ ],
+ "p1049": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[right]] <i>Love’s Labour’s Lost.</i>\n\n<blockquote>\n“Ce n’est pas un conseil, c’est un Etat.”\n[[right]] B<sc>arillon.</sc>\n</blockquote>",
+   "replace": "[[right]] <i>Love’s Labour’s Lost.</i>\n\n“Ce n’est pas un conseil, c’est un Etat.”—B<sc>arillon</sc>.",
+   "draft": "s Lost.</i>\n\n<blockquote>\n“Ce n’est pas un conseil, c’est un Etat.”\n[[right]] B<sc>arillon.</sc>\n</blockquote>",
+   "verified": "s Lost.</i>\n\n“Ce n’est pas un conseil, c’est un Etat.”—B<sc>arillon</sc>.",
+   "context": ", ⏎ And gives to every power a <i>double</i> power.” ⏎ </verse> ⏎ [[right]] <i>Love’s Labour’s Lost.</i> ⏎  ⏎ <blockquote> ⏎ “Ce n’est pas un conseil, c’est un Etat.” ⏎ [[right]] B<sc>arillon.</sc> ⏎ </blockquote> ⏎  ⏎ T<sc>hey</sc> were a curious assemblage, these adorers of "
+  }
+ ],
+ "p1071": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“And our cause was peace,”",
+   "replace": "[[corr ‘And|“And]] our cause was peace,”",
+   "draft": "“And our cause w",
+   "verified": "[[corr ‘And|“And]] our cause w",
+   "context": " the demand of the nation, and a <i>necessity</i> for us.” ⏎  ⏎ “And our cause was peace,” cried Victor bitterly. ⏎ "
+  }
+ ],
+ "p1072": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "so-called worldwide discussions",
+   "replace": "so-called world-wide discussions",
+   "draft": "called worldwide discuss",
+   "verified": "called world-wide discuss",
+   "context": " without much fortitude of forbearance, these political and so-called worldwide discussions were very prone to narrow into personal channels, and to ri"
+  }
+ ],
+ "p1077": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "longing tenderness—searching vainly",
+   "replace": "longing tenderness searching vainly",
+   "draft": "g tenderness—searching va",
+   "verified": "g tenderness searching va",
+   "context": "moment her glance rested on him, the expression of wistful, longing tenderness—searching vainly for something more, something really responsive to her hear"
+  }
+ ],
+ "p1080": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "before four tomorrow morning",
+   "replace": "before four to-morrow morning",
+   "draft": "fore four tomorrow morni",
+   "verified": "fore four to-morrow morni",
+   "context": "ok in on me to-night—No. 2, Rue Calodien, you know—any time before four tomorrow morning, and we shall settle it without delay. Do not disappoint me"
+  }
+ ],
+ "p1089": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to Bouchet’s to-night, as I tell",
+   "replace": "to Bouchet’s to night, as I tell",
+   "draft": "Bouchet’s to-night, as I ",
+   "verified": "Bouchet’s to night, as I ",
+   "context": "nguinary plots, no conspiracy against the Empire. I will go to Bouchet’s to-night, as I tell you; but if the Universal have no other work for me than yo"
+  }
+ ],
+ "p1099": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "inkbottles, and piles",
+   "replace": "ink-bottles, and piles",
+   "draft": "inkbottles, and",
+   "verified": "ink-bottles, and",
+   "context": "rack for papers, a shelf for a few dirty books, a number of inkbottles, and piles of journal proofs, were its only contents, save that the ma"
+  }
+ ],
+ "p1102": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Bouchet had done his work",
+   "replace": "[[corr “Bouchet|Bouchet]] had done his work",
+   "draft": "Bouchet had done hi",
+   "verified": "[[corr “Bouchet|Bouchet]] had done hi",
+   "context": "reafter identified, the post—that was to cost him so dear! ⏎  ⏎ Bouchet had done his work, and he and his companion, Eugène Fermesch, withdrew to a d"
+  }
+ ],
+ "p1120": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Porte St.—,",
+   "replace": "Porte St.——,",
+   "draft": "Porte St.—,",
+   "verified": "Porte St.——,",
+   "context": " and colour in Faustine’s basket, and they drove off by the Porte St.—, away beyond the Fortifications, away into the cool ⏎ "
+  }
+ ],
+ "p1206": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "at the lefthand corner",
+   "replace": "at the left-hand corner",
+   "draft": "at the lefthand corner",
+   "verified": "at the left-hand corner",
+   "context": "little apartment was on the second floor in a large mansion at the lefthand corner of the Place Vendôme. There was a government office on the "
+  }
+ ],
+ "p1250": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "old garret, there where",
+   "replace": "old garret there where",
+   "draft": "old garret, there where",
+   "verified": "old garret there where",
+   "context": " people preserved and exhibited with classical interest the old garret, there where Johnson discovered Oliver Goldsmith, with three halfpence a"
+  }
+ ],
+ "p1252": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "sermon was going on.\n",
+   "replace": "sermon was going on.”\n",
+   "draft": "as going on.\n",
+   "verified": "as going on.”\n",
+   "context": " we should not be able to see them all on a Sunday—not if a sermon was going on. ⏎  ⏎ “Oh, rubbish, my dear Donna! Thomas shall take you round af"
+  }
+ ],
+ "p1255": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to be a féte about July",
+   "replace": "to be a fête about July",
+   "draft": "to be a féte about Jul",
+   "verified": "to be a fête about Jul",
+   "context": "ower-show, I’ll drive you down to the Palace. There is sure to be a féte about July, and the Prince and Princess and all the world will be ther"
+  }
+ ],
+ "p1310": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "almost feared—He was",
+   "replace": "almost feared——He was",
+   "draft": "most feared—He was",
+   "verified": "most feared——He was",
+   "context": "l at all events to him. And it pleases me to hear it, for I almost feared—He was engaged to your dear mother, my child, when he was with us "
+  }
+ ],
+ "p2011": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "corners of the globe.\n",
+   "replace": "corners of the globe.”\n",
+   "draft": "f the globe.\n",
+   "verified": "f the globe.”\n",
+   "context": " numbers of friends—people, I dare say, you have met in all corners of the globe. ⏎  ⏎ “I see several,” said Victor, laughing. “I can count a man "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "when the <i>Clyte</i> put",
+   "replace": "when the <i>Clytie</i> put",
+   "draft": " the <i>Clyte</i> put",
+   "verified": " the <i>Clytie</i> put",
+   "context": "pton, I see, over there: why, he was British Consul at Aden when the <i>Clyte</i> put in there. Capital!” ⏎  ⏎ “Oh, I knew it would be so; and they a"
+  }
+ ],
+ "p2087": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "need encouragement,” he went on.",
+   "replace": "need encouragement.” he went on.",
+   "draft": "ncouragement,” he went on",
+   "verified": "ncouragement.” he went on",
+   "context": ", are most untranslatable thoughts.” ⏎  ⏎ “I am sure you do not need encouragement,” he went on. “But it is part of my favourite idea of the perfection with"
+  }
+ ],
+ "p2088": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "said Gaie, “but it’",
+   "replace": "said Gaie, “but it",
+   "draft": "aie, “but it’",
+   "verified": "aie, “but it",
+   "context": "maginative spheres of ourselves.” ⏎  ⏎ “That is very pleasant,” said Gaie, “but it’ ⏎ "
+  }
+ ],
+ "p2090": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“to appreciatee and translate",
+   "replace": "“to appreciate and translate",
+   "draft": "to appreciatee and transl",
+   "verified": "to appreciate and transl",
+   "context": "r dreary science and philosophy?” she said, laughing again; “to appreciatee and translate your music; to——” ⏎  ⏎ “Do not laugh,” he said; “it is quite tr"
+  }
+ ],
+ "p2112": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to that scatterbrained Frenchman",
+   "replace": "to that scatter-brained Frenchman",
+   "draft": "that scatterbrained Fren",
+   "verified": "that scatter-brained Fren",
+   "context": " still worse, Gaie, in most reprehensible felicity, singing to that scatterbrained Frenchman, and listening to his songs. It was too tiresome; and John,"
+  }
+ ],
+ "p2128": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "German warsongs,",
+   "replace": "German war-songs,",
+   "draft": "German warsongs,",
+   "verified": "German war-songs,",
+   "context": "here is something very sternly grand and inspiring in those German warsongs,” said Donna. ⏎  ⏎ “Yes, they speak the character of the mighty "
+  }
+ ],
+ "p2142": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“T believe he is,”",
+   "replace": "“I believe he is,”",
+   "draft": "“T believe he ",
+   "verified": "“I believe he ",
+   "context": "[[page 134]] ⏎  ⏎ “T believe he is,” said Donna,[[corr ”|“]] down in the library. Do you want hi"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "“T have found something",
+   "replace": "“I have found something",
+   "draft": "“T have found ",
+   "verified": "“I have found ",
+   "context": " Donna,[[corr ”|“]] down in the library. Do you want him?” ⏎  ⏎ “T have found something I want you to come and see this morning, if you will, and i"
+  }
+ ],
+ "p2225": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "you <i>never</i> knew it!\n",
+   "replace": "you <i>never</i> knew it!”\n",
+   "draft": "/i> knew it!\n",
+   "verified": "/i> knew it!”\n",
+   "context": "nce, you my glory, you the secret of my patriotic love; and—you <i>never</i> knew it! ⏎  ⏎ The words were half thought, half murmured, as she stayed t"
+  }
+ ],
+ "p2231": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Go, Victor!” she exclaimed again. “Go, go! —will you not leave me?”",
+   "replace": "“Go, Victor!” she exclaimed again. Go, go!—will you not leave me?”",
+   "draft": "imed again. “Go, go! —will you no",
+   "verified": "imed again. Go, go!—will you no",
+   "context": " worn out: what is it? Tell me. Look up at me, my sister.” ⏎  ⏎ “Go, Victor!” she exclaimed again. “Go, go! —will you not leave me?” ⏎ "
+  }
+ ]
+}

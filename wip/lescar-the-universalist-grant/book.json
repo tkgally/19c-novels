@@ -18,7 +18,7 @@
  "year": 1874,
  "volumes": 3,
  "edition_statement": "First edition, in three volumes",
- "setting": "France (Paris and Normandy), the Scottish Highlands, London, and Cambridge",
+ "setting": "Paris (including Le Grand St. Marteau), the Scottish Highlands, Cambridge, and London",
  "period": "1854–1871 (through the Franco-Prussian War and Paris Commune)",
  "subjects": [
   "Paris Commune",
@@ -26,7 +26,7 @@
   "Scottish Highlands",
   "political idealism"
  ],
- "summary": "Draft summary — to be written accurately in Stage 4 after full transcription.",
+ "summary": "Published anonymously in three volumes in 1874 by the Scottish novelist Maria Margaret Grant (1841–1928), this novel traces the life of Victor Lescar from 1854 to 1871. Raised in the Parisian suburb of Le Grand St. Marteau in the household of the watch-mender and political radical Auber Dax alongside Faustine, Victor later studies at Cambridge, where he forms a close friendship with Piers Ashton. Through Piers, Victor enters the circle of Sir John Graeme and his daughters, Donna and Gaie, in the Scottish Highlands and London. Drawn back to France by his Universalist convictions and ties to Paris, Victor is caught up in the political upheavals of the Second Empire, the Franco-Prussian War, and the Paris Commune.",
  "source": {
   "ia_identifier": "lescaruniversali01gran",
   "contributor": "University of Illinois Urbana-Champaign",
@@ -82,9 +82,17 @@
    }
   ]
  },
- "omitted_from_reading": "The half-titles and the title pages of Volumes II and III are in the JSON only.",
+ "omitted_from_reading": "The half-titles, the facing epigraph on the verso of Volume I’s half-title, and the title pages of Volumes II and III are in the JSON only.",
  "notes_on_text": [
-  "Published anonymously in three volumes in 1874 (“By the Author of ‘Artiste,’ ‘Bright Morning,’ etc.”) by Maria Margaret Grant (1841–1928); combined here into a single digital volume."
+  "Published anonymously in three volumes in 1874 (“By the Author of ‘Artiste,’ ‘Bright Morning,’ etc.”) by Maria Margaret Grant (1841–1928) and later issued by Tauchnitz (1875) as Victor Lescar; combined here into a single digital volume.",
+  "The author’s Victorian spellings, French and German passages, and punctuation (including the omitted verb in “let you it with you” on p2263 and the unclosed indirect-thought transition on p1248–p1250) are kept as printed. Thirty-nine unmistakable printer’s errors (dropped, turned, or transposed letters and missing or stray quotation marks and full stops) are corrected and marked.",
+  "Because an automated output filter blocked direct transcription of many leaves, 634 of the 941 leaves were drafted via local Tesseract OCR followed by full Gemini Pro JSONL corrections against the scans and independent Gemini Flash second-pass proofreading, and are included in the blind sampled audit."
+ ],
+ "keep_hyphens": [
+  "p0225",
+  "p0295",
+  "p1171",
+  "p2296"
  ],
  "history": [
   {
