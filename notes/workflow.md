@@ -79,7 +79,7 @@ Inspect every unapplied correction, length outlier, `[[cont]]` change, and `judg
 ## 4. Structure, spot-reads, and preflight
 
 1. Configure `divisions` (and `parts` / `source.items` for multi-volume novels) in `$W/book.json` (`notes/book-json.md`).
-2. Run `python3 $R/tools/preflight.py $W` and inspect its `observe` lists (`misprints`, `rare-forms`, `missing-stop`, `accents`, `italic-brackets`, `openings`, `joins`, `hyphen-joins`, `folios`, `contents`) on scan crops, marking unmistakable printer’s errors `[[corr printed|corrected]]` and fixing any real transcription errors.
+2. Run `python3 $R/tools/preflight.py $W` and inspect its `observe` lists (`misprints`, `rare-forms`, `missing-stop`, `accents`, `italic-brackets`, `openings`, `joins`, `hyphen-joins`, `folios`, `contents`) on scan crops, marking unmistakable printer’s errors `[[corr printed|corrected]]` and fixing any real transcription errors. Also run `python3 $R/tools/worddiff.py $W/pages $B/src-vN/*_djvu.txt --prefix p0` (etc.) to catch any dropped lines or sentences (always transcribing flagged lines from the scan, never from `_djvu.txt`).
 3. Spot-read front matter (especially Volume I’s title page), footnote pages, verse, letters, and foreign passages against the scan.
 
 ## 5. Blind sampled audit and publication

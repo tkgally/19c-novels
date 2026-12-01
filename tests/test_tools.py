@@ -503,6 +503,26 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
             info, hidden = prep_pages.scandata(zpath)
             self.assertEqual((info, hidden), ({}, []))
 
+    def test_chapter_levels_is_enforced(self):
+        self.assertEqual(preflight.CHECKS["chapter-levels"][0], "enforce")
+
+    def test_worddiff_catches_dropped_line(self):
+        import worddiff
+        with tempfile.TemporaryDirectory() as td:
+            with open(os.path.join(td, "p0001.txt"), "w") as f:
+                f.write("[[page 1]]\n\nThe coach rattled over the [[corr cobles|cobbles]] in the rain.\n")
+            with open(os.path.join(td, "p0002.txt"), "w") as f:
+                f.write("[[page 2]]\n\nMorning broke clear over the distant hills.\n")
+            djvu = (
+                "The coach rattled over the cobbles in the rain. "
+                "A forgotten sentence at the foot of the page was dropped here. "
+                "Morning broke clear over the distant hills."
+            )
+            pw = worddiff.extract_page_words(td)
+            _, _, hits = worddiff.find_dropped_runs(djvu, pw, min_net=5)
+            self.assertEqual(len(hits), 1)
+            self.assertIn("forgotten sentence", hits[0][3])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -67,7 +67,7 @@ CHECKS = collections.OrderedDict([
     ("lowercase-after-stop", ("observe", "a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?")),
     ("italic-brackets", ("enforce", "parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>")),
     ("catchwords",      ("observe", "word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?")),
-    ("chapter-levels",  ("observe", "## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)")),
+    ("chapter-levels",  ("enforce", "## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)")),
     ("images",          ("enforce", "image files not used by any page")),
     ("source",          ("enforce", "source.json: the Drive cache of the page images is recorded")),
 ])
