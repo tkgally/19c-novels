@@ -290,13 +290,14 @@
      "ia_identifier": "lescaruniversali03gran"
     }
    ],
-   "images": 972,
-   "setting": "Paris / Le Grand St. Marteau, Scotland (Highlands), and Cambridge",
+   "images": 980,
+   "setting": "Paris / Le Grand St. Marteau, Scotland (Highlands), London, and Cambridge",
    "period": "1854–1871 (through the Franco-Prussian War and Paris Commune)",
    "from": "blog_2021",
    "blog_2021": 25,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-26: original English novel published in 1874 (London: Chapman and Hall, 3 vols., first ed.; anonymous on title page as 'By the Author of \"Artiste,\" \"Bright Morning,\" etc.'). Complete UIUC scans on Internet Archive (lescaruniversali01gran: 306 images at 500 ppi; 02gran: 324 images at 300 ppi; 03gran: 342 images at 500 ppi; zero scandata gaps, _jp2.zip present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show no post-1914 print edition or free digital reading text. Maria M. Grant (1841–1928) died >70 years ago (Rule 5 met)."
+   "status": "in progress",
+   "started": "2026-12-01",
+   "eligibility": "Checked 2026-11-26 (re-checked 2026-12-01): original English novel published in 1874 (London: Chapman and Hall, 3 vols., first ed.; anonymous on title page as 'By the Author of \"Artiste,\" \"Bright Morning,\" etc.'; also issued by Tauchnitz in 1875 as Victor Lescar). Complete UIUC scans on Internet Archive (980 prepared leaves: lescaruniversali01gran 308 leaves at 500 ppi, pp. [1]–292 'END OF VOL. I.'; 02gran 326 leaves at 300 ppi, pp. [1]–310 'END OF VOL. II.'; 03gran 346 leaves at 500 ppi, pp. [1]–327 'THE END.', with internal Delete pair p2046–p2047 confirmed as uncropped duplicate retakes of pp. 42–43 before clean pp. 40–43 on p2048–p2051; all 25 contact sheets and 27+ full-size leaves visually verified 2026-12-01 with zero missing pages, _jp2.zip present for all 3). Neither Lescar, the Universalist nor Victor Lescar is in Project Gutenberg (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library and web search show only 1874–1875 editions and Palala/Kessinger POD scan replicas, no post-1914 reset print edition or free digital reading text. Maria Margaret Grant (1841–1928) died >70 years ago (Rule 5 met)."
   },
   {
    "slug": "transgression-of-terence-clancy-vallings",
