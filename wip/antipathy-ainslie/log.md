@@ -2,7 +2,7 @@
 
 ## Status
 
-- **Stage:** Stage 1 complete (contact sheets inspected, Drive cache uploaded, cover extracted, ready for Stage 2 Pro drafting)
+- **Stage:** Stage 2 complete (913/913 leaves drafted directly by Gemini Pro with 0 recitation blocks, normalized, ready for Stage 3 Flash verification)
 - **Started:** 2026-12-01
 - **Transcribed range:** `p0005`–`p0315` (311 leaves), `p1005`–`p1287` (283 leaves), `p2005`–`p2323` (319 leaves) — **913 leaves total** (including 3 blank title-page versos `p0008`, `p1008`, `p2008`).
 
