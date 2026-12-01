@@ -1,0 +1,1254 @@
+{
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "M<sc>adam</sc>,\n\nTO",
+   "replace": "M<sc>adam</sc>,\n\nT<sc>o</sc>",
+   "draft": "dam</sc>,\n\nTO",
+   "verified": "dam</sc>,\n\nT<sc>o</sc>",
+   "context": "nter]] T<sc>he</sc> C<sc>ountess of</sc> G<sc>lasgow</sc>. ⏎  ⏎ M<sc>adam</sc>, ⏎  ⏎ TO obtain the Patronage of the <sc>great</sc>, is a common amb"
+  }
+ ],
+ "p0010": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "happy one.—And to",
+   "replace": "happy one.——And to",
+   "draft": "happy one.—And to",
+   "verified": "happy one.——And to",
+   "context": "ed in early life,—That none but a first attachment can be a happy one.—And to inculcate a truth of the last importance to society,—That h"
+  }
+ ],
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# Letter I.\n\n[[subtitle]] <i>From Mrs Helen Maria Stanley, to Miss Lucy Herbert.</i>",
+   "replace": "[[center]] THE\n\n[[center]] HISTORY\n\n[[center]] OF\n\n[[center]] MISS GREVILLE.\n\n# Letter I.\n\n[[subtitle]] <i>From Mrs Helen Maria Stanley, to Miss Lucy Herbert.</i>",
+   "draft": "# Letter I.\n",
+   "verified": "[[center]] THE\n\n[[center]] HISTORY\n\n[[center]] OF\n\n[[center]] MISS GREVILLE.\n\n# Letter I.\n",
+   "context": "[[page 1]] ⏎  ⏎ # Letter I. ⏎  ⏎ [[subtitle]] <i>From Mrs Helen Maria Stanley, to Miss Lucy Herbert.</i> ⏎  ⏎ [[right]] Stanley Farm. ⏎  ⏎ ‘HEAVENS! I hear my dear girl exc"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "‘HEAVENS! I hear",
+   "replace": "‘H<sc>eavens</sc>! I hear",
+   "draft": "‘HEAVENS! I hear",
+   "verified": "‘H<sc>eavens</sc>! I hear",
+   "context": "tanley, to Miss Lucy Herbert.</i> ⏎  ⏎ [[right]] Stanley Farm. ⏎  ⏎ ‘HEAVENS! I hear my dear girl exclaim as she unfolds this letter, is there t"
+  }
+ ],
+ "p0022": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "IN vain, dearest aunt!",
+   "replace": "I<sc>n</sc> vain, dearest aunt!",
+   "draft": "IN vain, deare",
+   "verified": "I<sc>n</sc> vain, deare",
+   "context": "Herbert to Mrs Helen-Maria Stanley.</i> ⏎  ⏎ [[right]] London. ⏎  ⏎ IN vain, dearest aunt! in vain do you paint the various satisfactions of the maide"
+  }
+ ],
+ "p0031": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "regulated mind,—a contented heart,—and",
+   "replace": "regulated mind,——a contented heart,——and",
+   "draft": "ulated mind,—a contented heart,—and",
+   "verified": "ulated mind,——a contented heart,——and",
+   "context": " fortune, to aspire after the superior advantages of a well regulated mind,—a contented heart,—and, the most beautiful of all ornaments, a meek and quiet spir"
+  }
+ ],
+ "p0046": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "temples.’ And (turning",
+   "replace": "temples.’ ‘And (turning",
+   "draft": "temples.’ And (turning",
+   "verified": "temples.’ ‘And (turning",
+   "context": "r you see he holds a scroll telling of towers, palaces, and temples.’ And (turning to Handel’s) there is his trumpeter too; poor man! his wind"
+  }
+ ],
+ "p0062": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER VIII.",
+   "replace": "# Letter VIII.",
+   "draft": "# LETTER VIII.",
+   "verified": "# Letter VIII.",
+   "context": "[[page 50]] ⏎  ⏎ # LETTER VIII. ⏎  ⏎ [[subtitle]] <i>Mrs Helen-Maria Stanley to Miss Lucy Herbe"
+  }
+ ],
+ "p0066": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER IX.",
+   "replace": "# Letter IX.",
+   "draft": "# LETTER IX.",
+   "verified": "# Letter IX.",
+   "context": "[[page 54]] ⏎  ⏎ # LETTER IX. ⏎  ⏎ [[subtitle]] <i>Miss Lucy Herbert to Mrs Helen-Maria Stanl"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "TO be displeased",
+   "replace": "T<sc>o</sc> be displeased",
+   "draft": "TO be displeas",
+   "verified": "T<sc>o</sc> be displeas",
+   "context": "Herbert to Mrs Helen-Maria Stanley.</i> ⏎  ⏎ [[right]] London. ⏎  ⏎ TO be displeased with one’s self, never fails to render every object around "
+  }
+ ],
+ "p0071": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER X.",
+   "replace": "# Letter X.",
+   "draft": "# LETTER X.",
+   "verified": "# Letter X.",
+   "context": "[[page 59]] ⏎  ⏎ # LETTER X. ⏎  ⏎ [[subtitle]] <i>Mrs Helen-Maria Stanley to Miss Lucy Herbe"
+  }
+ ],
+ "p0077": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XI.",
+   "replace": "# Letter XI.",
+   "draft": "# LETTER XI.",
+   "verified": "# Letter XI.",
+   "context": "[[page 65]] ⏎  ⏎ # LETTER XI. ⏎  ⏎ [[subtitle]] <i>Miss Lucy Herbert to Mrs Helen-Maria Stanl"
+  }
+ ],
+ "p0080": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XII.",
+   "replace": "# Letter XII.",
+   "draft": "# LETTER XII.",
+   "verified": "# Letter XII.",
+   "context": "nd affectionate ⏎  ⏎ [[right]] L<sc>ucy</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XII. ⏎  ⏎ [[subtitle]] <i>Mrs Helen-Maria Stanley to Miss Lucy Herbe"
+  }
+ ],
+ "p0083": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XIII.",
+   "replace": "# Letter XIII.",
+   "draft": "# LETTER XIII.",
+   "verified": "# Letter XIII.",
+   "context": "[[page 71]] ⏎  ⏎ # LETTER XIII. ⏎  ⏎ [[subtitle]] <i>Miss Lucy Herbert to Mrs Helen-Maria Stanl"
+  }
+ ],
+ "p0088": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XIV.",
+   "replace": "# Letter XIV.",
+   "draft": "# LETTER XIV.",
+   "verified": "# Letter XIV.",
+   "context": "ctionate niece, ⏎  ⏎ [[right]] L<sc>ucy</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XIV. ⏎  ⏎ [[subtitle]] <i>Mrs Helen-Maria Stanley to Miss Lucy Herbe"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "BEING absent",
+   "replace": "B<sc>eing</sc> absent",
+   "draft": "BEING absent",
+   "verified": "B<sc>eing</sc> absent",
+   "context": "Stanley to Miss Lucy Herbert.</i> ⏎  ⏎ [[right]] Stanley Farm. ⏎  ⏎ BEING absent two days on a visit, I fear my dear Lucy must have been anx"
+  }
+ ],
+ "p0089": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XV.",
+   "replace": "# Letter XV.",
+   "draft": "# LETTER XV.",
+   "verified": "# Letter XV.",
+   "context": " ⏎ [[right]] H<sc>elen</sc>-M<sc>aria</sc> S<sc>tanley</sc>. ⏎  ⏎ # LETTER XV. ⏎  ⏎ [[subtitle]] <i>Miss Lucy Herbert to Mrs Helen-Maria Stanl"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "I DINED yesterday",
+   "replace": "I <sc>dined</sc> yesterday",
+   "draft": "I DINED yesterday",
+   "verified": "I <sc>dined</sc> yesterday",
+   "context": "Herbert to Mrs Helen-Maria Stanley.</i> ⏎  ⏎ [[right]] London. ⏎  ⏎ I DINED yesterday at Michem, and returned home full of good spirits, and a li"
+  }
+ ],
+ "p0092": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XVI.",
+   "replace": "# Letter XVI.",
+   "draft": "# LETTER XVI.",
+   "verified": "# Letter XVI.",
+   "context": "nd affectionate ⏎  ⏎ [[right]] L<sc>ucy</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XVI. ⏎  ⏎ [[subtitle]] <i>Miss Herbert to Miss Greville.</i> ⏎  ⏎ [[righ"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "I HAVE expected",
+   "replace": "I <sc>have</sc> expected",
+   "draft": "I HAVE expected",
+   "verified": "I <sc>have</sc> expected",
+   "context": "] <i>Miss Herbert to Miss Greville.</i> ⏎  ⏎ [[right]] London. ⏎  ⏎ I HAVE expected a letter from my friend for several weeks, with the most an"
+  }
+ ],
+ "p0095": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XVII.",
+   "replace": "# Letter XVII.",
+   "draft": "# LETTER XVII.",
+   "verified": "# Letter XVII.",
+   "context": "ionate friend, ⏎  ⏎ [[right]] M<sc>aria</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XVII. ⏎  ⏎ [[subtitle]] <i>Miss Lucy Herbert to Mrs Helen-Maria Stanl"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "I AM persuaded",
+   "replace": "I <sc>am</sc> persuaded",
+   "draft": "I AM persuaded",
+   "verified": "I <sc>am</sc> persuaded",
+   "context": "Herbert to Mrs Helen-Maria Stanley.</i> ⏎  ⏎ [[right]] London. ⏎  ⏎ I AM persuaded, my dear aunt! that, in compounding the clay of which Maria"
+  }
+ ],
+ "p0096": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "epitome of\n",
+   "replace": "epitome of the\n",
+   "draft": "epitome of\n",
+   "verified": "epitome of the\n",
+   "context": " Indeed the outside frippery of their heads, seems an exact epitome of ⏎ "
+  }
+ ],
+ "p0099": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "—‘Few English, like you Sir,’",
+   "replace": "—Few ‘English, like you Sir,’",
+   "draft": "—‘Few English, lik",
+   "verified": "—Few ‘English, lik",
+   "context": " been celebrated for literature, and love of the fine arts.’—‘Few English, like you Sir,’ replied I with a low curtsy, ‘are so just as to allow them "
+  }
+ ],
+ "p0100": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "accorded far better with\n",
+   "replace": "accorded far better with the\n",
+   "draft": " better with\n",
+   "verified": " better with the\n",
+   "context": "here he could study mankind: But those of the Sylvan Tweed, accorded far better with ⏎ "
+  }
+ ],
+ "p0102": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XVIII.",
+   "replace": "# Letter XVIII.",
+   "draft": "# LETTER XVIII.",
+   "verified": "# Letter XVIII.",
+   "context": "[[page 90]] ⏎  ⏎ # LETTER XVIII. ⏎  ⏎ [[subtitle]] <i>Mrs Helen-Maria Stanley to Miss Lucy Herbe"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "I CONFESS, my Lucy",
+   "replace": "I <sc>confess</sc>, my Lucy",
+   "draft": "I CONFESS, my Lucy",
+   "verified": "I <sc>confess</sc>, my Lucy",
+   "context": "Stanley to Miss Lucy Herbert.</i> ⏎  ⏎ [[right]] Stanley Farm. ⏎  ⏎ I CONFESS, my Lucy, it gives me peculiar pleasure to learn that reading and mu"
+  }
+ ],
+ "p0107": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XIX.",
+   "replace": "# Letter XIX.",
+   "draft": "# LETTER XIX.",
+   "verified": "# Letter XIX.",
+   "context": " ⏎ [[right]] H<sc>elen</sc>-M<sc>aria</sc> S<sc>tanley</sc>. ⏎  ⏎ # LETTER XIX. ⏎  ⏎ [[subtitle]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "I HAVE practised",
+   "replace": "I <sc>have</sc> practised",
+   "draft": "I HAVE practised",
+   "verified": "I <sc>have</sc> practised",
+   "context": " <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ I HAVE practised no small degree of self-denial, Maria, in so long forbearin"
+  }
+ ],
+ "p0112": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Never—oh! never—may",
+   "replace": "Never——oh! never——may",
+   "draft": "Never—oh! never—may",
+   "verified": "Never——oh! never——may",
+   "context": " for which alone I ought to blush.—Farewell, dearest Maria! Never—oh! never—may anguish like mine destroy the peace of my amiable friend. ⏎  ⏎ "
+  }
+ ],
+ "p0113": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XX.",
+   "replace": "# Letter XX.",
+   "draft": "# LETTER XX.",
+   "verified": "# Letter XX.",
+   "context": "[[page 101]] ⏎  ⏎ # LETTER XX. ⏎  ⏎ [[subtitle]] <i>Miss Herbert to Miss Greville.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p0119": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXI.",
+   "replace": "# Letter XXI.",
+   "draft": "# LETTER XXI.",
+   "verified": "# Letter XXI.",
+   "context": "[[page 107]] ⏎  ⏎ # LETTER XXI. ⏎  ⏎ [[subtitle]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p0129": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "now at leisure to observe",
+   "replace": "now at leasure to observe",
+   "draft": "now at leisure to obse",
+   "verified": "now at leasure to obse",
+   "context": " Mr Rivers, whose fine countenance, and elegant form, I was now at leisure to observe. Indeed they not only drew my attention, but excited my adm"
+  }
+ ],
+ "p0131": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXII.",
+   "replace": "# Letter XXII.",
+   "draft": "# LETTER XXII.",
+   "verified": "# Letter XXII.",
+   "context": ". Adieu! Your ⏎  ⏎ [[right]] J<sc>ulia</sc> G<sc>reville</sc>. ⏎  ⏎ # LETTER XXII. ⏎  ⏎ [[subtitle]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p0143": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXIII.",
+   "replace": "# Letter XXIII.",
+   "draft": "# LETTER XXIII.",
+   "verified": "# Letter XXIII.",
+   "context": "wishes of her ⏎  ⏎ [[right]] J<sc>ulia</sc> G<sc>reville</sc>. ⏎  ⏎ # LETTER XXIII. ⏎  ⏎ [[subtitle]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p0169": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "## LETTER I.",
+   "replace": "## Letter I.",
+   "draft": "## LETTER I.",
+   "verified": "## Letter I.",
+   "context": "sc>. ⏎  ⏎ [[center]] <i>Letters inclosed in the preceding.</i> ⏎  ⏎ ## LETTER I. ⏎  ⏎ [[center]] <i>Mr Rivers to Miss Greville.</i> ⏎  ⏎ I <sc>have<"
+  }
+ ],
+ "p0173": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "## LETTER II.",
+   "replace": "## Letter II.",
+   "draft": "## LETTER II.",
+   "verified": "## Letter II.",
+   "context": ", and admiring ⏎  ⏎ [[right]] G<sc>eorge</sc> R<sc>ivers</sc>. ⏎  ⏎ ## LETTER II. ⏎  ⏎ T<sc>he</sc> slight fever which prevented me from writing "
+  }
+ ],
+ "p0182": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "## LETTER III.",
+   "replace": "## Letter III.",
+   "draft": "## LETTER III.",
+   "verified": "## Letter III.",
+   "context": "holly with me; in short, be my very soul, as I am your’s!’ ⏎  ⏎ ## LETTER III. ⏎  ⏎ I<sc>mmediately</sc> after dispatching my last, I was obli"
+  }
+ ],
+ "p0184": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "accompanied with a prudent œconomy,",
+   "replace": "accompanied with a prudent",
+   "draft": "th a prudent œconomy,",
+   "verified": "th a prudent",
+   "context": "nce supplies, we will feel, that a sincere wish to do good, accompanied with a prudent œconomy, ⏎ "
+  }
+ ],
+ "p0185": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "## LETTER IV.",
+   "replace": "## Letter IV.",
+   "draft": "## LETTER IV.",
+   "verified": "## Letter IV.",
+   "context": "nd, oh! far dearer than all, to my tenderly beloved Julia! ⏎  ⏎ ## LETTER IV. ⏎  ⏎ I<sc>t</sc> is midnight;—silence and sleep reign around me"
+  }
+ ],
+ "p0188": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "## LETTER V.",
+   "replace": "## Letter V.",
+   "draft": "## LETTER V.",
+   "verified": "## Letter V.",
+   "context": "f all friends! ⏎  ⏎ [[right]] G<sc>eorge</sc> R<sc>ivers</sc>. ⏎  ⏎ ## LETTER V. ⏎  ⏎ A<sc>t</sc> length, most beloved of my soul! the object so"
+  }
+ ],
+ "p0192": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXIV.",
+   "replace": "# Letter XXIV.",
+   "draft": "# LETTER XXIV.",
+   "verified": "# Letter XXIV.",
+   "context": "[[page 180]] ⏎  ⏎ # LETTER XXIV. ⏎  ⏎ [[subtitle]] <i>Miss Herbert to Miss Greville.</i> ⏎  ⏎ [[righ"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "regain; and",
+   "replace": "regain; and tremble",
+   "draft": "regain; and",
+   "verified": "regain; and tremble",
+   "context": "may prove destructive of that peace you so ardently wish to regain; and ⏎ "
+  }
+ ],
+ "p0193": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[cont]]tremble alike",
+   "replace": "[[cont]]alike",
+   "draft": "[[cont]]tremble alike",
+   "verified": "[[cont]]alike",
+   "context": "[[page 181]] ⏎  ⏎ [[cont]]tremble alike at the idea of being unjust to Rivers, and unkind to you. ⏎  ⏎ "
+  }
+ ],
+ "p0196": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXV.",
+   "replace": "# Letter XXV.",
+   "draft": "# LETTER XXV.",
+   "verified": "# Letter XXV.",
+   "context": "[[page 184]] ⏎  ⏎ # LETTER XXV. ⏎  ⏎ [[subtitle]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p0201": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXVI.",
+   "replace": "# Letter XXVI.",
+   "draft": "# LETTER XXVI.",
+   "verified": "# Letter XXVI.",
+   "context": "thful friend, ⏎  ⏎ [[right]] J<sc>ulia</sc> G<sc>reville</sc>. ⏎  ⏎ # LETTER XXVI. ⏎  ⏎ [[subtitle]] <i>Miss Herbert to Miss Greville.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p0208": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXVII.",
+   "replace": "# Letter XXVII.",
+   "draft": "# LETTER XXVII.",
+   "verified": "# Letter XXVII.",
+   "context": "friend, adieu. ⏎  ⏎ [[right]] M<sc>aria</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XXVII. ⏎  ⏎ [[subtitle]] <i>Miss Herbert to Mrs Helen-Maria Stanley.</"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "to play in",
+   "replace": "to play in the",
+   "draft": "to play in",
+   "verified": "to play in the",
+   "context": "at S—, I went one morning with a party of young companions, to play in ⏎ "
+  }
+ ],
+ "p0228": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "happiness?’—‘Your’s and mine, my Lord,’ returned I,",
+   "replace": "happiness?’—Your’s and mine, my Lord,” returned I,",
+   "draft": "happiness?’—‘Your’s and mine, my Lord,’ returned I,",
+   "verified": "happiness?’—Your’s and mine, my Lord,” returned I,",
+   "context": "rought to abandon a scheme on which I had built my hopes of happiness?’—‘Your’s and mine, my Lord,’ returned I, ‘are utterly incompatible on this occasion; and if you real"
+  }
+ ],
+ "p0233": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXIX.",
+   "replace": "# Letter XXIX.",
+   "draft": "# LETTER XXIX.",
+   "verified": "# Letter XXIX.",
+   "context": "[[page 221]] ⏎  ⏎ # LETTER XXIX. ⏎  ⏎ [[subtitle]] <i>Miss Herbert to Miss Greville.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p0237": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXX.",
+   "replace": "# Letter XXX.",
+   "draft": "# LETTER XXX.",
+   "verified": "# Letter XXX.",
+   "context": "ateful friend, ⏎  ⏎ [[right]] M<sc>aria</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XXX. ⏎  ⏎ [[subtitle]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p0244": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXXI.",
+   "replace": "# Letter XXXI.",
+   "draft": "# LETTER XXXI.",
+   "verified": "# Letter XXXI.",
+   "context": "[[page 232]] ⏎  ⏎ # LETTER XXXI. ⏎  ⏎ [[subtitle]] <i>Miss Lucy Herbert to Mrs Helen-Maria Stanl"
+  }
+ ],
+ "p0250": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXXII.",
+   "replace": "# Letter XXXII.",
+   "draft": "# LETTER XXXII.",
+   "verified": "# Letter XXXII.",
+   "context": "ctionate Niece, ⏎  ⏎ [[right]] L<sc>ucy</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XXXII. ⏎  ⏎ [[subtitle]] <i>Mrs Helen-Maria Stanley to Miss Lucy Herbe"
+  }
+ ],
+ "p0255": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXXIII.",
+   "replace": "# Letter XXXIII.",
+   "draft": "# LETTER XXXIII.",
+   "verified": "# Letter XXXIII.",
+   "context": "[[page 243]] ⏎  ⏎ # LETTER XXXIII. ⏎  ⏎ [[subtitle]] <i>Colonel Rivers to Captain Stanley.</i> ⏎  ⏎ [["
+  }
+ ],
+ "p0257": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XXXIV.",
+   "replace": "# Letter XXXIV.",
+   "draft": "# LETTER XXXIV.",
+   "verified": "# Letter XXXIV.",
+   "context": "d affection of ⏎  ⏎ [[right]] G<sc>eorge</sc> R<sc>ivers</sc>. ⏎  ⏎ # LETTER XXXIV. ⏎  ⏎ [[subtitle]] <i>Mrs Helen-Maria Stanley to Capt. Stanley.<"
+  }
+ ],
+ "p1050": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "fallacious, and, if trusted",
+   "replace": "fallacious, and, if",
+   "draft": "ous, and, if trusted",
+   "verified": "ous, and, if",
+   "context": "n of your species; but remember, that appearances are often fallacious, and, if trusted ⏎ "
+  }
+ ],
+ "p1051": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[cont]]on every occasion,",
+   "replace": "[[cont]]trusted on every occasion,",
+   "draft": "[[cont]]on every occ",
+   "verified": "[[cont]]trusted on every occ",
+   "context": "[[page 43]] ⏎  ⏎ [[cont]]on every occasion, may betray you into error, and even danger. The children of"
+  }
+ ],
+ "p1063": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XLII.",
+   "replace": "# Letter XLII.",
+   "draft": "# LETTER XLII.",
+   "verified": "# Letter XLII.",
+   "context": "[[page 55]] ⏎  ⏎ # LETTER XLII. ⏎  ⏎ [[subtitle]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p1090": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XLIII.",
+   "replace": "# Letter XLIII.",
+   "draft": "# LETTER XLIII.",
+   "verified": "# Letter XLIII.",
+   "context": "[[page 82]] ⏎  ⏎ # LETTER XLIII. ⏎  ⏎ [[center]] <i>Miss Herbert to Miss Greville.</i> ⏎  ⏎ [[right]"
+  }
+ ],
+ "p1096": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XLIV.",
+   "replace": "# Letter XLIV.",
+   "draft": "# LETTER XLIV.",
+   "verified": "# Letter XLIV.",
+   "context": "r affectionate ⏎  ⏎ [[right]] M<sc>aria</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XLIV. ⏎  ⏎ [[center]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[right]"
+  }
+ ],
+ "p1105": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "The COMPLAINT. An E<sc>legy</sc>.",
+   "replace": "The C<sc>omplaint</sc>. An E<sc>legy</sc>.",
+   "draft": "The COMPLAINT. An E<sc>le",
+   "verified": "The C<sc>omplaint</sc>. An E<sc>le",
+   "context": "u. ⏎  ⏎ [[right]] J<sc>ulia</sc> G<sc>reville</sc>. ⏎  ⏎ [[center]] The COMPLAINT. An E<sc>legy</sc>. ⏎  ⏎ <verse> ⏎ Ah! why has Heaven condemn’d me to sustain ⏎ This gr"
+  }
+ ],
+ "p1108": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XLV.",
+   "replace": "# Letter XLV.",
+   "draft": "# LETTER XLV.",
+   "verified": "# Letter XLV.",
+   "context": "f vice, ⏎ Nor let my wish fulfill’d procure my woe. ⏎ </verse> ⏎  ⏎ # LETTER XLV. ⏎  ⏎ [[center]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[right]"
+  }
+ ],
+ "p1186": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LIX.",
+   "replace": "# Letter LIX.",
+   "draft": "# LETTER LIX.",
+   "verified": "# Letter LIX.",
+   "context": "ed of mankind. ⏎  ⏎ [[right]] G<sc>eorge</sc> R<sc>ivers</sc>. ⏎  ⏎ # LETTER LIX. ⏎  ⏎ [[subtitle]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p1200": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LX.",
+   "replace": "# Letter LX.",
+   "draft": "# LETTER LX.",
+   "verified": "# Letter LX.",
+   "context": "] Yours ever, ⏎  ⏎ [[right]] J<sc>ulia</sc> G<sc>reville</sc>. ⏎  ⏎ # LETTER LX. ⏎  ⏎ [[subtitle]] <i>Miss Herbert to Miss Greville.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p1204": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "beloved, ir degree can",
+   "replace": "beloved, if degree can",
+   "draft": "beloved, ir degree can",
+   "verified": "beloved, if degree can",
+   "context": "ent! When you would derive pleasure from being esteemed and beloved, ir degree can give worth to these affections, think of ⏎  ⏎ [[right]] Your ⏎  ⏎ ["
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "# LETTER LXI.",
+   "replace": "# Letter LXI.",
+   "draft": "# LETTER LXI.",
+   "verified": "# Letter LXI.",
+   "context": "[[right]] Your ⏎  ⏎ [[right]] M<sc>aria</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER LXI. ⏎  ⏎ [[subtitle]] <i>Sir Charles Mortimer to Mr Belford.</i> ⏎  ⏎ ["
+  }
+ ],
+ "p1209": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXII.",
+   "replace": "# Letter LXII.",
+   "draft": "# LETTER LXII.",
+   "verified": "# Letter LXII.",
+   "context": "nd faithful ⏎  ⏎ [[right]] C<sc>harles</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER LXII. ⏎  ⏎ [[subtitle]] <i>Miss Greville to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p1231": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“they will fit so easy",
+   "replace": "“they will sit so easy",
+   "draft": "“they will fit so easy",
+   "verified": "“they will sit so easy",
+   "context": " be able to shake them off.” “I hope, Sir Charles,” said I, “they will fit so easy, that you will never wish to do so.” ⏎  ⏎ In this manner we pas"
+  }
+ ],
+ "p1280": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXX.",
+   "replace": "# Letter LXX.",
+   "draft": "# LETTER LXX.",
+   "verified": "# Letter LXX.",
+   "context": "[[page 266]] ⏎  ⏎ # LETTER LXX. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]"
+  }
+ ],
+ "p1287": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXI.",
+   "replace": "# Letter LXXI.",
+   "draft": "# LETTER LXXI.",
+   "verified": "# Letter LXXI.",
+   "context": "iable friend. ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER LXXI. ⏎  ⏎ [[center]] <i>Sir Charles Mortimer to Mr Belford.</i> ⏎  ⏎ [[r"
+  }
+ ],
+ "p1291": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXII.\n\n[[subtitle]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "replace": "# Letter LXXII.\n\n[[center]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "draft": "# LETTER LXXII.\n\n[[subtitle]] <i>Lady M",
+   "verified": "# Letter LXXII.\n\n[[center]] <i>Lady M",
+   "context": "[[page 277]] ⏎  ⏎ # LETTER LXXII. ⏎  ⏎ [[subtitle]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]] Bristol hot Wells. ⏎  ⏎ I have sent the letter, Mari"
+  }
+ ],
+ "p1304": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "your consolatory letter.",
+   "replace": "your consolotary letter.",
+   "draft": "your consolatory letter.",
+   "verified": "your consolotary letter.",
+   "context": "of tender confiding affection. ⏎  ⏎ I have this moment received your consolatory letter. Forgive me, gentlest, best of friends, forgive me, for invo"
+  }
+ ],
+ "p2022": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXVIII.\n\n[[center]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "replace": "# Letter LXXVIII.\n\n[[subtitle]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "draft": "# LETTER LXXVIII.\n\n[[center]] <i>Lady M",
+   "verified": "# Letter LXXVIII.\n\n[[subtitle]] <i>Lady M",
+   "context": "[[page 14]] ⏎  ⏎ # LETTER LXXVIII. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ I <sc>was</sc> so ill at the conclusio"
+  }
+ ],
+ "p2025": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "for thee?",
+   "replace": "for thee?—",
+   "draft": "for thee?",
+   "verified": "for thee?—",
+   "context": "le, most injured Rivers, what, O what has Heaven in reserve for thee? ⏎  ⏎ Would my trembling hand obey my desponding heart, I would "
+  }
+ ],
+ "p2027": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXIX.",
+   "replace": "# Letter LXXIX.",
+   "draft": "# LETTER LXXIX.",
+   "verified": "# Letter LXXIX.",
+   "context": "[[page 19]] ⏎  ⏎ # LETTER LXXIX. ⏎  ⏎ [[subtitle]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p2040": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXX.",
+   "replace": "# Letter LXXX.",
+   "draft": "# LETTER LXXX.",
+   "verified": "# Letter LXXX.",
+   "context": "[[page 32]] ⏎  ⏎ # LETTER LXXX. ⏎  ⏎ [[subtitle]] <i>Sir Charles Mortimer to Mr Belford.</i> ⏎  ⏎ ["
+  }
+ ],
+ "p2049": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXXI.\n\n[[subtitle]] <i>To Miss Herbert, from Lady Mortimer’s Maid.</i>",
+   "replace": "# Letter LXXXI.\n\n[[subtitle]] <i>To Miss Herbert, from Lady Mortimer’s Maid.</i>",
+   "draft": "# LETTER LXXXI.\n\n[[s",
+   "verified": "# Letter LXXXI.\n\n[[s",
+   "context": " without a moment’s delay. My God! what will become of me? ⏎  ⏎ # LETTER LXXXI. ⏎  ⏎ [[subtitle]] <i>To Miss Herbert, from Lady Mortimer’s Maid.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ Sir Charles bids me inform you, honour"
+  }
+ ],
+ "p2058": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXXII.\n\n[[center]] <i>From the same.</i>",
+   "replace": "# Letter LXXXII.\n\n[[subtitle]] <i>From the same.</i>",
+   "draft": "# LETTER LXXXII.\n\n[[center]] <i>From t",
+   "verified": "# Letter LXXXII.\n\n[[subtitle]] <i>From t",
+   "context": "edient servant, ⏎  ⏎ [[right]] S<sc>ally</sc> D<sc>ormer</sc>. ⏎  ⏎ # LETTER LXXXII. ⏎  ⏎ [[center]] <i>From the same.</i> ⏎  ⏎ M<sc>adam</sc>, ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ I think myself highly"
+  }
+ ],
+ "p2063": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXXIII.\n\n[[center]] <i>Lord Rivers to Captain Stanley.</i>",
+   "replace": "# Letter LXXXIII.\n\n[[subtitle]] <i>Lord Rivers to Captain Stanley.</i>",
+   "draft": "# LETTER LXXXIII.\n\n[[center]] <i>Lord R",
+   "verified": "# Letter LXXXIII.\n\n[[subtitle]] <i>Lord R",
+   "context": "[[page 55]] ⏎  ⏎ # LETTER LXXXIII. ⏎  ⏎ [[center]] <i>Lord Rivers to Captain Stanley.</i> ⏎  ⏎ I confess, Stanley, you have cause to reproach, but far mo"
+  }
+ ],
+ "p2067": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXXIV.\n\n[[center]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "replace": "# Letter LXXXIV.\n\n[[subtitle]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "draft": "# LETTER LXXXIV.\n\n[[center]] <i>Lady M",
+   "verified": "# Letter LXXXIV.\n\n[[subtitle]] <i>Lady M",
+   "context": "[[page 59]] ⏎  ⏎ # LETTER LXXXIV. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ With weak eyes, and a feeble hand, I o"
+  }
+ ],
+ "p2070": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXXV.\n\n[[center]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "replace": "# Letter LXXXV.\n\n[[subtitle]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "draft": "# LETTER LXXXV.\n\n[[center]] <i>Lady M",
+   "verified": "# Letter LXXXV.\n\n[[subtitle]] <i>Lady M",
+   "context": "written. Your ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER LXXXV. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ At length the affecting interview is o"
+  }
+ ],
+ "p2082": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "if he is better to-morrow,",
+   "replace": "if he is better to-",
+   "draft": "s better to-morrow,",
+   "verified": "s better to-",
+   "context": "entle sister would not be absent from him to day, but says, if he is better to-morrow, ⏎ "
+  }
+ ],
+ "p2083": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[cont]]she will come",
+   "replace": "[[cont]]morrow, she will come",
+   "draft": "[[cont]]she will com",
+   "verified": "[[cont]]morrow, she will com",
+   "context": "[[page 75]] ⏎  ⏎ [[cont]]she will come and spend the day with me. Never have I met with more prepo"
+  }
+ ],
+ "p2088": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "strew with flowers.\n\n[[right]] Adieu,\n",
+   "replace": "strew with flowers.\n",
+   "draft": "th flowers.\n\n[[right]] Adieu,\n",
+   "verified": "th flowers.\n",
+   "context": "rive to believe that what remains of my journey Heaven will strew with flowers. ⏎  ⏎ [[right]] Adieu, ⏎ "
+  }
+ ],
+ "p2104": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER LXXXIX.",
+   "replace": "# Letter LXXXIX.",
+   "draft": "# LETTER LXXXIX.",
+   "verified": "# Letter LXXXIX.",
+   "context": "is ever your’s, ⏎  ⏎ [[right]] L<sc>ucy</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER LXXXIX. ⏎  ⏎ [[subtitle]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p2109": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XC.",
+   "replace": "# Letter XC.",
+   "draft": "# LETTER XC.",
+   "verified": "# Letter XC.",
+   "context": "u, prays your ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER XC. ⏎  ⏎ [[subtitle]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p2123": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XCI.",
+   "replace": "# Letter XCI.",
+   "draft": "# LETTER XCI.",
+   "verified": "# Letter XCI.",
+   "context": "[[page 115]] ⏎  ⏎ # LETTER XCI. ⏎  ⏎ [[subtitle]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p2135": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "we pass our time most agreeably.",
+   "replace": "we pass ur time most agreeably.",
+   "draft": "we pass our time most",
+   "verified": "we pass ur time most",
+   "context": "d women in their sober senses.” ⏎  ⏎ In this manner, my friend, we pass our time most agreeably. Never more, I trust, shall disguise or restraint be known b"
+  }
+ ],
+ "p2137": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XCII.\n\n[[center]] <i>Lady Mortimer",
+   "replace": "# Letter XCII.\n\n[[subtitle]] <i>Lady Mortimer",
+   "draft": "# LETTER XCII.\n\n[[center]] <i>Lady M",
+   "verified": "# Letter XCII.\n\n[[subtitle]] <i>Lady M",
+   "context": "-beating Joy. ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER XCII. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ Lady Sophia’s sus"
+  }
+ ],
+ "p2147": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XCIII.\n\n[[center]] <i>Miss Lucy Herbert",
+   "replace": "# Letter XCIII.\n\n[[subtitle]] <i>Miss Lucy Herbert",
+   "draft": "# LETTER XCIII.\n\n[[center]] <i>Miss L",
+   "verified": "# Letter XCIII.\n\n[[subtitle]] <i>Miss L",
+   "context": "ncere friend. ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER XCIII. ⏎  ⏎ [[center]] <i>Miss Lucy Herbert to Mrs Helen Maria Stanley.</i> ⏎  ⏎ [[right]] London. ⏎  ⏎ You are"
+  }
+ ],
+ "p2152": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XCIV.\n\n[[center]] <i>Mrs Helen Maria Stanley to Miss Lucy Herbert.</i>",
+   "replace": "# Letter XCIV.\n\n[[subtitle]] <i>Mrs Helen Maria Stanley to Miss Lucy Herbert.</i>",
+   "draft": "# LETTER XCIV.\n\n[[center]] <i>Mrs He",
+   "verified": "# Letter XCIV.\n\n[[subtitle]] <i>Mrs He",
+   "context": "am your’s ever. ⏎  ⏎ [[right]] L<sc>ucy</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XCIV. ⏎  ⏎ [[center]] <i>Mrs Helen Maria Stanley to Miss Lucy Herbert.</i> ⏎  ⏎ [[right]] Stanley-farm. ⏎  ⏎ The voice of praise, my dear girl"
+  }
+ ],
+ "p2157": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XCV.\n\n[[center]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "replace": "# Letter XCV.\n\n[[subtitle]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "draft": "# LETTER XCV.\n\n[[center]] <i>Lady M",
+   "verified": "# Letter XCV.\n\n[[subtitle]] <i>Lady M",
+   "context": " ⏎ [[right]] H<sc>elen</sc> M<sc>aria</sc> S<sc>tanley</sc>. ⏎  ⏎ # LETTER XCV. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ I confess it is with reason you accuse"
+  }
+ ],
+ "p2165": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XCVI.\n\n[[center]] <i>Miss Lucy Herbert to Mrs Helen Maria Stanley.</i>",
+   "replace": "# Letter XCVI.\n\n[[subtitle]] <i>Miss Lucy Herbert to Mrs Helen Maria Stanley.</i>",
+   "draft": "# LETTER XCVI.\n\n[[center]] <i>Miss L",
+   "verified": "# Letter XCVI.\n\n[[subtitle]] <i>Miss L",
+   "context": "[[page 157]] ⏎  ⏎ # LETTER XCVI. ⏎  ⏎ [[center]] <i>Miss Lucy Herbert to Mrs Helen Maria Stanley.</i> ⏎  ⏎ [[right]] London. ⏎  ⏎ As my dear Aunt, by her kind reception "
+  }
+ ],
+ "p2172": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XCVII.\n\n[[center]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "replace": "# Letter XCVII.\n\n[[subtitle]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "draft": "# LETTER XCVII.\n\n[[center]] <i>Lady M",
+   "verified": "# Letter XCVII.\n\n[[subtitle]] <i>Lady M",
+   "context": " dutiful niece, ⏎  ⏎ [[right]] L<sc>ucy</sc> H<sc>erbert</sc>. ⏎  ⏎ # LETTER XCVII. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ I thank my dear friend for her solicit"
+  }
+ ],
+ "p2182": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XCVIII.",
+   "replace": "# Letter XCVIII.",
+   "draft": "# LETTER XCVIII.",
+   "verified": "# Letter XCVIII.",
+   "context": "Maria, adieu. ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER XCVIII. ⏎  ⏎ [[subtitle]] <i>Miss Lucy Herbert to Mrs Helen Maria Stanl"
+  }
+ ],
+ "p2187": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XCIX.",
+   "replace": "# Letter XCIX.",
+   "draft": "# LETTER XCIX.",
+   "verified": "# Letter XCIX.",
+   "context": "[[page 179]] ⏎  ⏎ # LETTER XCIX. ⏎  ⏎ [[subtitle]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p2191": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER C.",
+   "replace": "# Letter C.",
+   "draft": "# LETTER C.",
+   "verified": "# Letter C.",
+   "context": "ervently your ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER C. ⏎  ⏎ [[subtitle]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p2197": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CI.",
+   "replace": "# Letter CI.",
+   "draft": "# LETTER CI.",
+   "verified": "# Letter CI.",
+   "context": " affectionate ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER CI. ⏎  ⏎ [[subtitle]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[righ"
+  }
+ ],
+ "p2205": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CIII.\n\n[[center]] <i>Sir Charles Mortimer to Miss Herbert.</i>",
+   "replace": "# Letter CIII.\n\n[[subtitle]] <i>Sir Charles Mortimer to Miss Herbert.</i>",
+   "draft": "# LETTER CIII.\n\n[[center]] <i>Sir Ch",
+   "verified": "# Letter CIII.\n\n[[subtitle]] <i>Sir Ch",
+   "context": "[[page 197]] ⏎  ⏎ # LETTER CIII. ⏎  ⏎ [[center]] <i>Sir Charles Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ The inclosed letter, my dear Madam, wi"
+  }
+ ],
+ "p2206": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CIV.\n\n[[center]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "replace": "# Letter CIV.\n\n[[subtitle]] <i>Lady Mortimer to Miss Herbert.</i>",
+   "draft": "# LETTER CIV.\n\n[[center]] <i>Lady M",
+   "verified": "# Letter CIV.\n\n[[subtitle]] <i>Lady M",
+   "context": "le servant, ⏎  ⏎ [[right]] C<sc>harles</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER CIV. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]] Harwood. ⏎  ⏎ Maria! what a dark, what a mysterious "
+  }
+ ],
+ "p2208": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CV.\n\n[[center]] <i>Lady Sophia Rivers to Lady Mortimer.</i>",
+   "replace": "# Letter CV.\n\n[[subtitle]] <i>Lady Sophia Rivers to Lady Mortimer.</i>",
+   "draft": "# LETTER CV.\n\n[[center]] <i>Lady S",
+   "verified": "# Letter CV.\n\n[[subtitle]] <i>Lady S",
+   "context": "he task. Your ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER CV. ⏎  ⏎ [[center]] <i>Lady Sophia Rivers to Lady Mortimer.</i> ⏎  ⏎ The most heavy tidings that ever pierced the heart of an a"
+  }
+ ],
+ "p2221": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "hundred lashes, and ex-",
+   "replace": "hundred lashes, and",
+   "draft": " lashes, and ex-",
+   "verified": " lashes, and",
+   "context": "e, and would not hear me. Had he ordered me to receive some hundred lashes, and ex- ⏎ "
+  }
+ ],
+ "p2226": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "mind—far other dread-",
+   "replace": "mind—far other",
+   "draft": "nd—far other dread-",
+   "verified": "nd—far other",
+   "context": "iar. ⏎  ⏎ —The clock strikes one—Far other thoughts croud on my mind—far other dread- ⏎ "
+  }
+ ],
+ "p2227": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "dreadful scenes!—“I come",
+   "replace": "dreadful scenes!——“I come",
+   "draft": "ful scenes!—“I come",
+   "verified": "ful scenes!——“I come",
+   "context": "[[page 219]] ⏎  ⏎ [[cont]]dreadful scenes!—“I come, my brave companions! May Heaven assist and prosper us!” ⏎  ⏎ F"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "immoderately,—mine",
+   "replace": "immoderately,——mine",
+   "draft": "moderately,—mine",
+   "verified": "moderately,——mine",
+   "context": " know your gentle heart will deeply feel;—but do not grieve immoderately,—mine shall sorrow no more— ⏎  ⏎ Julia! first loved, and latest remem"
+  }
+ ],
+ "p2235": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "an enthusiasm in my",
+   "replace": "an enthusiam in my",
+   "draft": "an enthusiasm in my",
+   "verified": "an enthusiam in my",
+   "context": "[[page 227]] ⏎  ⏎ [[cont]]derness, an enthusiasm in my present sorrow, that sustains and elevates, instead of depr"
+  }
+ ],
+ "p2245": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[cont]]Yes, I will thankfully",
+   "replace": "[[cont]]whelmed? Yes, I will thankfully",
+   "draft": "[[cont]]Yes, I will ",
+   "verified": "[[cont]]whelmed? Yes, I will ",
+   "context": "[[page 237]] ⏎  ⏎ [[cont]]Yes, I will thankfully accept this best privilege of friendship; a friendship whic"
+  }
+ ],
+ "p2248": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CXIII.",
+   "replace": "# Letter CXIII.",
+   "draft": "# LETTER CXIII.",
+   "verified": "# Letter CXIII.",
+   "context": "[[page 240]] ⏎  ⏎ # LETTER CXIII. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]"
+  }
+ ],
+ "p2256": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CXIV.",
+   "replace": "# Letter CXIV.",
+   "draft": "# LETTER CXIV.",
+   "verified": "# Letter CXIV.",
+   "context": "[[page 248]] ⏎  ⏎ # LETTER CXIV. ⏎  ⏎ [[center]] <i>Lady Sophia Rivers to Lady Mortimer.</i> ⏎  ⏎ [["
+  }
+ ],
+ "p2260": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CXV.",
+   "replace": "# Letter CXV.",
+   "draft": "# LETTER CXV.",
+   "verified": "# Letter CXV.",
+   "context": "ateful friend, ⏎  ⏎ [[right]] S<sc>ophia</sc> R<sc>ivers</sc>. ⏎  ⏎ # LETTER CXV. ⏎  ⏎ [[center]] <i>Lady Mortimer to Lady Sophia Rivers.</i> ⏎  ⏎ [["
+  }
+ ],
+ "p2265": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CXVI.",
+   "replace": "# Letter CXVI.",
+   "draft": "# LETTER CXVI.",
+   "verified": "# Letter CXVI.",
+   "context": "[[page 257]] ⏎  ⏎ # LETTER CXVI. ⏎  ⏎ [[center]] <i>Lord Cleveland to Captain Stanley.</i> ⏎  ⏎ [[ri"
+  }
+ ],
+ "p2267": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER XVII.",
+   "replace": "# Letter XVII.",
+   "draft": "# LETTER XVII.",
+   "verified": "# Letter XVII.",
+   "context": "[[page 259]] ⏎  ⏎ # LETTER XVII. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]"
+  }
+ ],
+ "p2273": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CXVIII.",
+   "replace": "# Letter CXVIII.",
+   "draft": "# LETTER CXVIII.",
+   "verified": "# Letter CXVIII.",
+   "context": "ruly grateful ⏎  ⏎ [[right]] J<sc>ulia</sc> M<sc>ortimer</sc>. ⏎  ⏎ # LETTER CXVIII. ⏎  ⏎ [[center]] <i>To Miss Herbert from Sally Dormer.</i> ⏎  ⏎ [[ri"
+  }
+ ],
+ "p2275": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CXIX.",
+   "replace": "# Letter CXIX.",
+   "draft": "# LETTER CXIX.",
+   "verified": "# Letter CXIX.",
+   "context": "[[page 267]] ⏎  ⏎ # LETTER CXIX. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]"
+  }
+ ],
+ "p2278": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CXX.",
+   "replace": "# Letter CXX.",
+   "draft": "# LETTER CXX.",
+   "verified": "# Letter CXX.",
+   "context": "[[page 270]] ⏎  ⏎ # LETTER CXX. ⏎  ⏎ [[center]] <i>Lady Mortimer to Miss Herbert.</i> ⏎  ⏎ [[right]"
+  }
+ ],
+ "p2281": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# LETTER CXXI.",
+   "replace": "# Letter CXXI.",
+   "draft": "# LETTER CXXI.",
+   "verified": "# Letter CXXI.",
+   "context": "[[page 273]] ⏎  ⏎ # LETTER CXXI. ⏎  ⏎ [[center]] <i>Miss Lucy Herbert to Lady Mortimer.</i> ⏎  ⏎ [[r"
+  }
+ ]
+}

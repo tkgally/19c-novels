@@ -26,7 +26,7 @@
   "courtship and marriage",
   "country-house society"
  ],
- "summary": "",
+ "summary": "Written by the Edinburgh novelist and poet Elizabeth Keir (1746–1834) and published anonymously in 1787 as “By the Author of Interesting Memoirs,” The History of Miss Greville is an epistolary novel in three volumes. The letters open between Julia Greville, raised in rural retirement, and her friend Maria Herbert, and soon widen to include Julia’s suitor Sir Charles Mortimer, the soldier Colonel Rivers, Maria’s younger sister Lucy Herbert, and Mrs. Helen Maria Stanley. Moving between country estates, Yorkshire, Bath, and London, the correspondence follows Julia through family financial ruin, an unwanted courtship, an abrupt estrangement from Colonel Rivers, and her eventual marriage to Sir Charles Mortimer, alongside Lucy Herbert’s lively letters on town life and marriage. Transcribed from the 1787 three-volume London edition, combined here into a single volume.",
  "source": {
   "ia_identifier": "historyofmissgre00keir",
   "contributor": "Boston Public Library",
@@ -75,7 +75,13 @@
  "omitted_from_reading": "The title pages of Volumes II and III are in the JSON only.",
  "notes_on_text": [
   "Published anonymously as “By the Author of Interesting Memoirs”; modern scholarship attributes both novels to the Edinburgh writer Elizabeth Rae Keir (1746–1834), though older library catalogues (including pencil notes on the title pages of the Boston Public Library copy) often misattributed them to Susanna Harvey Keir (1747–1802).",
-  "Long s (ſ) is transcribed as modern s; bottom-right catchwords and printer’s signatures are omitted."
+  "Long s (ſ) is transcribed as modern s; bottom-right catchwords and printer’s signatures are omitted.",
+  "The 1787 printer’s letter numbering is kept as printed: Volume I ends with Letter XXXVII and Volume II opens with a second Letter XXXVII; Volume II prints two letters as Letter LXVIII (pp. 246 and 252); Volume III prints Letter XVII for Letter CXVII (p. 259); and Volume I Letter XXIII encloses a nested sequence of Letters I–V (pp. 157–178)."
+ ],
+ "keep_hyphens": [
+  "p2050",
+  "p2083",
+  "p2150"
  ],
  "history": [
   {
