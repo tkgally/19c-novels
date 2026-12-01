@@ -1,5 +1,0 @@
-judge gemini-pro: 12 spots on 12 pages: {'verified': 10, 'draft': 2}
-p0157 #1 [verified, sure: medium] draft 'the hand. “She lives' | verified 'the hand, “She lives' | judge reads 'the hand, “She lives'
-p1093 #1 [verified, sure: medium] draft '“Yes. I was think' | verified '“Yes, I was think' | judge reads '“Yes, I was think'
-p1202 #1 [draft, sure: high] draft 'of the boat-house—the' | verified 'of the boathouse—the' | judge reads 'of the boat-house—the'
-p1211 #1 [draft, sure: high] draft 'away. The “intense reli' | verified 'away. The [[corr ““|“]]intense reli' | judge reads 'away. The “intense reli'

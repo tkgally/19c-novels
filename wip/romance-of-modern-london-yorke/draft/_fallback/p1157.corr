@@ -1,7 +1,0 @@
-{"find": "[[page ?]]\n\nIN WHICH BEE IS IMPRUDENT. 143,\n\nthe old days", "replace": "[[page 143]]\n\n[[cont]]the old days"}
-{"find": "You must know that, Bee,”", "replace": "You <i>must</i> know that, Bee,”"}
-{"find": "quick uneven steps", "replace": "quick uneven [[corr steps|steps.]]"}
-{"find": "“But, Douglas” —remonstrated", "replace": "“But, Douglas”—remonstrated"}
-{"find": "dear old brother —at least", "replace": "dear old brother—at least"}
-{"find": "“That is nonsense,’ he returned, his face pale and very stern. “You know —every one knows—that I am not your brother.”", "replace": "“That is nonsense,” he returned, his face pale and very stern. “You know—every one knows—that I am <i>not</i> your brother.”"}
-{"find": "“‘T see,” she said after a pause. “TI see.\n\n”\n\nPeople might—might wonder. And——", "replace": "“I see,” she said after a pause. “I see. People might—might wonder. And——”"}

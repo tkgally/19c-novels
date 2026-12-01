@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\n142 A ROMANCE OF MODERN LONDON.\n\n", "replace": "[[page 142]]\n\n"}
-{"find": "little note —in her very", "replace": "little note—in her very"}
-{"find": "“R. T.” at acertain number", "replace": "“R. T.” at a certain number"}
-{"find": "received the follow-\n\ning note in reply:", "replace": "received the following note in reply:"}
-{"find": "“Mapam,\n\n“T shall be glad if you will call at above address to-morrow afternoon at any time between four and six which may be convenient to you.\n\nYours truly, “RecinatD M. C. TREHERNE. “To Miss KATHARINE Somers.”", "replace": "<blockquote>\n“M<sc>adam</sc>,\n\n“I shall be glad if you will call at above address to-morrow afternoon at any time between four and six which may be convenient to you.\n\n[[right]] Yours truly,\n\n[[right]] “R<sc>eginald</sc> M. C. T<sc>reherne</sc>.\n\n“T<sc>o</sc> M<sc>iss</sc> K<sc>atharine</sc> S<sc>omers</sc>.”\n</blockquote>"}

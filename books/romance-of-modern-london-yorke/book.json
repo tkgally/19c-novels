@@ -1,0 +1,179 @@
+{
+ "id": "romance-of-modern-london-yorke",
+ "version": 1,
+ "date": "2026-12-01",
+ "title": "A Romance of Modern London: A Novel",
+ "subtitle": "",
+ "short_title": "A Romance of Modern London",
+ "authors": [
+  {
+   "name": "Curtis Yorke",
+   "sort": "Yorke, Curtis",
+   "born": 1854,
+   "died": 1930
+  }
+ ],
+ "place": "London",
+ "publisher": "F. V. White & Co.",
+ "year": 1892,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "London (Westminster, Portland Place, Bloomsbury, Kensington, Camden Town, and Curzon Street), Buckinghamshire, Cornwall, Wales, and Australia",
+ "period": "Late 19th century",
+ "subjects": [
+  "London life",
+  "authorship",
+  "social class",
+  "governesses",
+  "courtship and marriage"
+ ],
+ "summary": "Published in 1892 under the pseudonym “Curtis Yorke” by Susan Rowley Richmond Lee (1854–1930), “A Romance of Modern London” opens in Garth Street, Westminster, during the late nineteenth century. Fifteen-year-old clerk Douglas Conrath and his widowed mother live in poverty while raising Bee, a six-year-old foundling whom his father took in from the snow. After Mrs. Conrath dies, Bee’s wealthy grandparents—Mr. and Mrs. Joseph Chandler—claim her as Katharine Adeane and take her to Portland Place, separating her from Douglas. Years later Bee enters London society alongside Fay Dinwoodie and Fay’s cousin Sir Cyril Northburgh; Douglas becomes a novelist and invests in a Cornish tin mine with Maxwell Fenwicke. Mismatched engagements, financial ruin, and reversals of fortune test their loyalties across London, Buckinghamshire, Cornwall, and Wales. This edition combines the three volumes into one.",
+ "source": {
+  "ia_identifier": "romanceofmodernl01york",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   277
+  ],
+  "items": [
+   {
+    "ia_identifier": "romanceofmodernl01york",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     277
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "romanceofmodernl03york",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     273
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "romanceofmodernl02york",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     267
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the title page of Volume II, the printed tables of contents, the rear printer’s colophons, and the sixteen-page F. V. White & Co. publisher’s catalogue at the end of Volume III are omitted from the reading editions.",
+ "notes_on_text": [
+  "Published in three volumes in 1892 under the pseudonym “Curtis Yorke” by Susan Rowley Richmond Lee (née Long, 1854–1930); combined here into a single digital volume. In the Internet Archive’s metadata, Volumes II and III are swapped (romanceofmodernl03york is Volume II and romanceofmodernl02york is Volume III); the volumes are presented here in their printed order, and the Volume III binding lacks its half-title and title page before Contents.",
+  "The author’s late-Victorian spellings, Cockney and colloquial dialect, French phrases, and punctuation (including the omitted words in “in other arm” on p2220 and “If I tell that she” on p2231, the printed “If miss,” in the Volume II Chapter VIII epigraph on p1234, and the dropped digit in page number “13” for 139 on p2147) are kept as printed. Forty-four unmistakable printer’s errors (dropped, turned, or wrong-fount letters, a repeated word across a line break, and missing or stray quotation marks and full stops, including the missing opening quotation mark on the multi-paragraph speech continuing on p0125) are corrected and marked.",
+  "On p2221 (Volume III, p. 213), a small paper abrasion obscures portions of five lines: four inferable readings (“cannot”, “suppose”, “and”, and “as she sat”) are marked as supplied, and one ambiguous compound prefix (“…mpered”) is marked as a gap.",
+  "Because an automated output filter blocked direct transcription of many leaves, 447 of the 760 leaves were drafted via local Tesseract OCR followed by full Gemini Pro JSONL corrections against the scans and independent Gemini Flash second-pass proofreading, and are included in the blind sampled audit."
+ ],
+ "keep_hyphens": [
+  "p0104",
+  "p0106",
+  "p0156",
+  "p0184",
+  "p0194",
+  "p1132",
+  "p1238",
+  "p2035",
+  "p2062",
+  "p2197",
+  "p2220"
+ ],
+ "ornaments": [
+  "p0037-1",
+  "p0071-1",
+  "p0135-1",
+  "p0162-1",
+  "p0216-1",
+  "p0239-1",
+  "p1045-1",
+  "p1147-1",
+  "p1212-1",
+  "p1233-1",
+  "p2082-1",
+  "p2177-1"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": false,
+   "title": "Fly-title (Volume I)"
+  },
+  {
+   "at": "p0270",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon (Volume I)"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p1011",
+   "kind": "contents"
+  },
+  {
+   "at": "p1013",
+   "kind": "front",
+   "reading": false,
+   "title": "Fly-title (Volume II)"
+  },
+  {
+   "at": "p2007",
+   "kind": "contents"
+  },
+  {
+   "at": "p2242",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0015",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1015",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-01",
+  "pages": 6,
+  "recall": "29/29",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
