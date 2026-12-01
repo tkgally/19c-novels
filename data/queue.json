@@ -662,6 +662,180 @@
    "eligibility": "Checked 2026-11-29 (re-checked 2026-11-30): original English novel published in 1913 (London: Eveleigh Nash; note publication date satisfies 1700 <= year <= 1913; Robert Barr, 1849–1912). Complete 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (myenemyjonesextr00barr: 258 images, half-title + title page + Contents + Ch. I–XIX pp. [1]–225 signed “THE AMERICAN.” followed by Morrison & Gibb colophon and 15-page Eveleigh Nash catalog; zero scandata gaps in novel text, zero internal Delete leaves, _jp2.zip present; all 7 contact sheets and 12 full-size leaves visually verified 2026-11-30). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks (hosts only The Triumphs of Eugene Valmont), Wikisource, Faded Page, or Penn Online Books Page (note commercial $1.99 PDF seller kindlebooks.online is not a free digital reading edition). Open Library (OL1796901W) and Google Search show only the 1913 Eveleigh Nash edition and its 1996 CIHM microform catalog record (OL18685253M, Physical Format: Microform), no post-1914 print edition or free digital reading text. Robert Barr (1849–1912) died >70 years ago (Rule 5 met).",
    "version": 1,
    "published": "2026-11-30"
+  },
+  {
+   "slug": "john-and-i-betham-edwards",
+   "title": "John and I",
+   "author": "Matilda Betham-Edwards",
+   "year": 1862,
+   "volumes": 3,
+   "ia": "johni01beth",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "johni01beth"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "johni02beth"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "johni03beth"
+    }
+   ],
+   "images": 1018,
+   "setting": "Württemberg (Stuttgart, Cannstatt, and Ludwigsburg) and Hesse (Frankfurt and Homburg)",
+   "period": "Mid-19th century (c. 1840s–1850s)",
+   "from": "blog_2021",
+   "blog_2021": 13,
+   "status": "queued",
+   "eligibility": "Checked 2026-11-30: original English novel published anonymously in 1862 (London: Hurst and Blackett, 3 vols., first ed.; by Matilda Betham-Edwards, 1836–1919; later Chapman and Hall 1876 1-vol. edition listed on Online Books Page). Complete 500 ppi UIUC scans on Internet Archive (johni01beth: 326 images, Ch. I–XIV pp. [1]–310 “END OF VOL. I.”; 02beth: 338 images, Ch. I–XVI pp. [1]–324 “END OF VOL. II.”; 03beth: 354 images, pp. [1]–333 “THE END.” followed by 8-page Hurst and Blackett Standard Library catalog whose unnumbered/restarted leaves are mislabeled 333–340 in _scandata.xml; 1,018 images total; zero scandata gaps in body text, zero internal Delete leaves, _jp2.zip present for all 3; leaf 338 p. 333 visually verified). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org; PG hosts only her French travel works), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers (author bio and later travel/history titles only), VWWP, or Penn Online Books Page (which links only to HathiTrust scans of the 1876 edition). Open Library (OL10468904W / OL8475873W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1862 edition, the 1876 reprint, and Kessinger POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Matilda Betham-Edwards (1836–1919) died >70 years ago (Rule 5 met; also published before 1914)."
+  },
+  {
+   "slug": "marquis-and-merchant-collins",
+   "title": "Marquis and Merchant",
+   "author": "Mortimer Collins",
+   "year": 1871,
+   "volumes": 3,
+   "ia": "marquismerchant01coll",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "marquismerchant01coll"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "marquismerchant02coll"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "marquismerchant03coll"
+    }
+   ],
+   "images": 1014,
+   "setting": "Berkshire (Ashridge Manor, Rothcastle, and Wyvern Grange), London, Cheshire, and Devonshire",
+   "period": "c. 1870",
+   "from": "blog_2021",
+   "blog_2021": 20,
+   "status": "queued",
+   "eligibility": "Checked 2026-11-30: original English novel first published in 1871 (London: Hurst and Blackett, 3 vols.; note data/blog_2021.json erroneously gives 1868, whereas all three UIUC title pages, the January 1871 publisher catalog, Open Library OL7669058W, DNB, and Online Books Page confirm 1871; Mortimer Collins, 1827–1876). Complete 500 ppi UIUC scans on Internet Archive (marquismerchant01coll: 340 images, Ch. I–X pp. [1]–321 “END OF THE FIRST VOLUME.”; 02coll: 328 images, Ch. I–X pp. [1]–312 “END OF THE SECOND VOLUME.”; 03coll: 346 images, Ch. I–XIV pp. [1]–315 “THE END.” followed by 16-page Jan. 1871 Hurst and Blackett catalog; 1,014 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3; uniform UIUC set preferred over UC/CDL Vol. I alternate marquismerchant01collrich which lacks _scandata.xml). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author bibliography page lists title uncreated/red-linked only), Faded Page, or Penn Online Books Page (HathiTrust page images only). Open Library (OL7669058W / OL28544735W) and Google Search (incl. quoted-phrase and reprint checks) show only 1871 London/New York editions and Creative Media Partners / BoD POD scan replicas, no post-1914 print edition or free digital reading text. Mortimer Collins (1827–1876) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "academician-erroll",
+   "title": "The Academician",
+   "author": "Henry Erroll",
+   "year": 1888,
+   "volumes": 3,
+   "ia": "academician01erro",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "academician01erro"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "academician02erro"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "academician03erro"
+    }
+   ],
+   "images": 892,
+   "setting": "London, an English country estate (Layton Abbey), and Paris",
+   "period": "1880s",
+   "from": "blog_2021",
+   "blog_2021": 23,
+   "status": "queued",
+   "eligibility": "Checked 2026-11-30: original English novel published in 1888 (London: Richard Bentley and Son, 3 vols., first ed.; pseudonym of Henry Charles Zerffi, 1851–1915). Complete UIUC scans on Internet Archive (academician01erro: 300 images at 400 ppi, Contents + Ch. I–XII pp. [1]–277 “END of vol. 1.”; 02erro: 288 images at 400 ppi, Contents + Ch. I–XIII pp. [1]–266 “END OF VOL. II.”; 03erro: 304 images at 500 ppi, Contents + Ch. I–XIII pp. [1]–281 “THE END.”; 892 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page (HathiTrust page images only). Open Library (OL12218194W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1888 Bentley edition and POD scan replicas, no post-1914 print edition or free digital reading text. Henry Charles Zerffi (1851–1915) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "romance-of-modern-london-yorke",
+   "title": "A Romance of Modern London: A Novel",
+   "author": "Curtis Yorke [Susan Rowley Richmond Lee]",
+   "year": 1892,
+   "volumes": 3,
+   "ia": "romanceofmodernl01york",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "romanceofmodernl01york"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "romanceofmodernl03york"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "romanceofmodernl02york"
+    }
+   ],
+   "images": 826,
+   "setting": "London (Westminster, Portland Place, Bloomsbury, Temple Gardens, Mayfair, and Kensington)",
+   "period": "Late 19th century (c. 1870s–1890s)",
+   "from": "blog_2021",
+   "blog_2021": 31,
+   "status": "queued",
+   "eligibility": "Checked 2026-11-30: original English novel published in 1892 (London: F. V. White & Co., 3 vols., first ed.; pseudonym of Susan Rowley Richmond Lee, née Long, 1854–1930; 1893 Jarrold 1-vol. edition noted on Open Library). Complete UIUC scans on Internet Archive (note IA metadata volume swap between Vols. II and III: Vol. I = romanceofmodernl01york, 280 images at 300 ppi, Contents + Ch. I–IX pp. [1]–255 “END OF VOL. I.”; Vol. II = romanceofmodernl03york [mislabeled volume 3 on IA], 276 images at 500 ppi, TP “VOL. II.” + Contents + Ch. I–VIII pp. [1]–252 “END OF VOL. II.”; Vol. III = romanceofmodernl02york [mislabeled volume 2 on IA], 270 images at 300 ppi, Contents + Ch. I–VII pp. [1]–233 “THE END.” plus 16-page F. V. White catalog; 826 images total; _jp2.zip present for all 3; zero scandata gaps and zero internal Delete leaves; Vol. III lacks its printed title page leaf before Contents [leaves 3–6 blank flyleaves], which single-volume reading editions omit anyway, and full-size sample leaves n80/n150/n9 visually verified crisp and legible at 300 ppi). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author page lists title unlinked with IA scan links only), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL7863994W) and Google Search (incl. quoted-phrase and reprint checks) show only 1892 F. V. White and 1893 Jarrold editions plus British Library Historical Print / Hansebooks POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Susan Rowley Richmond Lee (1854–1930) died >70 years ago (Rule 5 met; also published before 1914)."
+  },
+  {
+   "slug": "dimplethorpe-tabor",
+   "title": "Dimplethorpe",
+   "author": "Eliza Tabor",
+   "year": 1880,
+   "volumes": 3,
+   "ia": "dimplethorpe01tabo",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "dimplethorpe01tabo"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "dimplethorpe02tabo"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "dimplethorpe03tabo"
+    }
+   ],
+   "images": 980,
+   "setting": "Dimplethorpe (a fictional village in East Warrenshire, twenty miles northeast of London), London, and Paris",
+   "period": "1870s (c. 1875)",
+   "from": "blog_2021",
+   "blog_2021": 39,
+   "status": "queued",
+   "eligibility": "Checked 2026-11-30: original English novel published anonymously (“By the Author of ‘St. Olave’s,’ ‘Janita’s Cross,’ ‘Annette,’ ‘Little Miss Primrose,’ &c., &c.”) in 1880 (London: Hurst and Blackett, 3 vols., first ed.; by Eliza Tabor Stephenson, 1835–1914). Complete 500 ppi UIUC scans on Internet Archive (dimplethorpe01tabo: 326 images, Ch. I–XXIII pp. [1]–310 “END OF THE FIRST VOLUME.”; 02tabo: 320 images, Ch. I–XX pp. [1]–304 “END OF THE SECOND VOLUME.”; 03tabo: 334 images, Ch. I–XXIII pp. [1]–302 “THE END.” followed by 16-page Hurst and Blackett catalog; 980 images total; zero scandata gaps in novel text, zero internal Delete leaves, _jp2.zip present for all 3; crisp 500 ppi preferred over Oxford Google scans dimplethorpebya00/01/02stepgoog). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author page lists title unlinked with IA scan links only), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL16745370W / OL10586973W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1880 Hurst and Blackett edition and POD scan replicas (Nabu Press), no post-1914 print edition or free digital reading text. Eliza Tabor Stephenson (1835–1914) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "stiff-necked-generation-walford",
+   "title": "A Stiff-Necked Generation",
+   "author": "Lucy Bethia Walford",
+   "year": 1889,
+   "volumes": 3,
+   "ia": "stiffneckedgener01walf",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "stiffneckedgener01walf"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "stiffneckedgener02walf"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "stiffneckedgener03walf"
+    }
+   ],
+   "images": 986,
+   "setting": "Rural England (Hartland Abbey and King’s Common near the county town of Longminster) and London",
+   "period": "1880s",
+   "from": "blog_2021",
+   "blog_2021": 45,
+   "status": "queued",
+   "eligibility": "Checked 2026-11-30: original English novel first serialized in Blackwood’s Magazine (1888) and published in 3 volumes in 1889 (Edinburgh and London: William Blackwood and Sons; later 1889 Holt / 1894 Longmans, Green 1-vol. editions; by Lucy Bethia Walford, 1845–1915). Complete 500 ppi UIUC scans on Internet Archive (stiffneckedgener01walf: 334 images, Contents + Ch. I–XIV pp. [1]–292 “END OF THE FIRST VOLUME.” followed by 24-page Dec. 1888 Blackwood catalog; 02walf: 334 images, Contents + Ch. XV–XXVI pp. [1]–315 “END OF THE SECOND VOLUME.”; 03walf: 318 images, Contents + Ch. XXVII–XXXVII pp. [1]–300 “THE END.”; 986 images total; zero scandata gaps in novel text, zero internal Delete leaves [trailing Deletes at leaves 320–321 are after cover/color cards], _jp2.zip present for all 3; preferred over Google scans astiffneckedgen00/01/02walfgoog). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org—PG hosts neither A Stiff-Necked Generation nor Blackwood’s Magazine Vols. 143–145 for 1888–1889), Standard Ebooks, English Wikisource (Blackwood’s Magazine Vols. 143–145 contain none of her chapters), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL1092034W / OL45217561W) and Google Search (incl. quoted-phrase and reprint checks) show only 1889 Blackwood/Holt and 1894 Longmans editions plus Forgotten Books POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Lucy Bethia Walford (1845–1915) died >70 years ago (Rule 5 met)."
   }
  ],
  "rejected": [
