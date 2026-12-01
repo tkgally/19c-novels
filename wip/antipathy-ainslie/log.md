@@ -2,7 +2,7 @@
 
 ## Status
 
-- **Stage:** Stage 2 complete (913/913 leaves drafted directly by Gemini Pro with 0 recitation blocks, normalized, ready for Stage 3 Flash verification)
+- **Stage:** Stages 3–4 complete (Flash verify, blind Pro judge, full `_djvu.txt` word-stream check, scan-crop inspections, `preflight.py` 1/1 remaining = `audit`; running Stage 5 blind sampled audit)
 - **Started:** 2026-12-01
 - **Transcribed range:** `p0005`–`p0315` (311 leaves), `p1005`–`p1287` (283 leaves), `p2005`–`p2323` (319 leaves) — **913 leaves total** (including 3 blank title-page versos `p0008`, `p1008`, `p2008`).
 

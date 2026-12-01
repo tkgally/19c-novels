@@ -25,7 +25,7 @@
   "India",
   "Scotland"
  ],
- "summary": "Draft summary — to be completed after transcription.",
+ "summary": "Framed as a manuscript entrusted to the editor near Melrose Abbey by an elderly recluse named Francis Butler, this 1836 comic novel recounts the life of a man whose lifelong terror and hatred of cats repeatedly overturn his fortunes. From his boyhood in Northumberland and his college years at Oxford to an aborted marriage, a voyage to Calcutta and Bengal, an inheritance in London, and a second courtship entangled with eccentric companions and scheming relatives, every turn of Butler’s career is disrupted by feline encounters. Written by John Ainslie (author of Aurungzebe and Ernest Campbell) under the guise of editor, the novel blends picaresque farce, travel sketches, and satirical portraits of early nineteenth-century British and Anglo-Indian society.",
  "source": {
   "ia_identifier": "antipathyorconfe01ains",
   "contributor": "University of Illinois Urbana-Champaign",
@@ -79,9 +79,11 @@
    }
   ]
  },
- "omitted_from_reading": "The Volume I half-title, printer’s imprint leaf, and the half-titles, imprints, and title pages of Volumes II and III are in the JSON only.",
+ "omitted_from_reading": "The Volume I half-title, the printer’s imprint leaf, and the front matter of Volumes II and III are in the JSON only.",
  "notes_on_text": [
-  "Published in three volumes in 1836 (London: John Macrone, Saint James’s Square; printed by Schulze and Co., 13, Poland Street) as “Edited by John Ainslie, Esq.,” and combined here into a single digital volume."
+  "Published in three volumes in 1836 (London: John Macrone, Saint James’s Square; printed by Schulze and Co., 13, Poland Street) as “Edited by John Ainslie, Esq.,” and combined here into a single digital volume.",
+  "The original print’s chapter numbering is kept as printed, including two consecutive chapters numbered XII in Volume I, Chapter II printed for IV in Volume II, and an omitted Chapter VII, two chapters numbered VIII, and Chapter VIII printed after XIII in Volume III.",
+  "The author’s early nineteenth-century spellings, dialect, foreign phrases, and punctuation are kept as printed. Fifty-six unmistakable printer’s errors (dropped or transposed letters, dittography, missing word spaces, wrong-fount accents, and missing or stray quotation marks) are corrected and marked."
  ],
  "history": [
   {
@@ -137,5 +139,8 @@
    "before": "p2009",
    "title": "Volume III"
   }
+ ],
+ "keep_hyphens": [
+  "p0209"
  ]
 }
