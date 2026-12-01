@@ -1,0 +1,119 @@
+{
+ "id": "romance-of-modern-london-yorke",
+ "version": 1,
+ "date": "2026-12-01",
+ "title": "A Romance of Modern London: A Novel",
+ "subtitle": "",
+ "short_title": "A Romance of Modern London",
+ "authors": [
+  {
+   "name": "Curtis Yorke",
+   "sort": "Yorke, Curtis",
+   "born": 1854,
+   "died": 1930
+  }
+ ],
+ "place": "London",
+ "publisher": "F. V. White & Co.",
+ "year": 1892,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "London (Westminster, Bloomsbury, Temple Gardens, Mayfair, and Kensington) and Wales",
+ "period": "Late 19th century (c. 1870s–1890s)",
+ "subjects": [
+  "London",
+  "authorship",
+  "marriage",
+  "Victorian society"
+ ],
+ "summary": "Draft summary — to be completed after reading and verifying the full text.",
+ "source": {
+  "ia_identifier": "romanceofmodernl01york",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 277],
+  "items": [
+   {
+    "ia_identifier": "romanceofmodernl01york",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 277],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "romanceofmodernl03york",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 273],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "romanceofmodernl02york",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 267],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the title page of Volume II, the printed tables of contents, the rear printer’s colophons, and the sixteen-page F. V. White & Co. publisher’s catalogue at the end of Volume III are omitted from the reading editions.",
+ "notes_on_text": [],
+ "ornaments": [
+  "p1233-1"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": false,
+   "title": "Fly-title (Volume I)"
+  },
+  {
+   "at": "p0270",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon (Volume I)"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p2007",
+   "kind": "contents"
+  },
+  {
+   "at": "p2242",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0015",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1015",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}
