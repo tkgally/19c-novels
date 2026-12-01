@@ -1,0 +1,118 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the sampled audit of this version
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0034: …it was ineffec-|tual. At last s… (hyphen removed; check)
+            - hyphen join at p0074: …teachers resem-|bled the specim… (hyphen removed; check)
+            - hyphen join at p0155: …mpathy and com-|miseration, ent… (hyphen removed; check)
+            - hyphen join at p0283: …elieve the doc-|trine, which my… (hyphen removed; check)
+            - hyphen join at p1144: …fectually coun-|teracted every … (hyphen removed; check)
+            - hyphen join at p1286: …hing seems pro-|videntially put… (hyphen removed; check)
+            - hyphen join at p2087: …as not once ad-|verted to; the … (hyphen removed; check)
+            - (and 56 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1008: page 2 after page 312 (p0328)
+            - p2010: page 2 after page 330 (p1336)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (17)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0026: closing ” with no opening “: 'I can say, ‘Here’s a heart for every fate;’ but for you, dar'
+            - p0122: closing ” with no opening “: 'I should have had no charms to cause an angel’s fall, but I '
+            - p0209: unclosed “ (next block does not continue quotation): '“But now, my dearest Annie, I must say good-bye. I was going'
+            - p0209: closing ” with no opening “: 'Your own Ellen.”'
+            - p0258: unclosed “ (next block does not continue quotation): '“Your loving sister,'
+            - p0258: closing ” with no opening “: 'Ellen.”'
+            - p0269: unclosed “ (next block does not continue quotation): '“Farewell, dearest, best of sisters! guide, counsellor, all '
+            - p1090: closing ” with no opening “: 'If the Doctor were here, he would mutter ‘grammars and geogr'
+            - p1093: closing ” with no opening “: 'while her adoring swain was making love!”'
+            - p1264: closing ” with no opening “: 'But how desultory our conversation is becoming! We want Fröb'
+            - p1286: closing ” with no opening “: 'He has such a beautiful idea of emphasis, Annie. What do you'
+            - p1297: closing ” with no opening “: 'Then hasn’t she got her wedding gown to look at? And her vei'
+            - p1329: unclosed “ (next block does not continue quotation): '“How often I have wished for your companionship in my solita'
+            - p1334: unclosed “ (next block does not continue quotation): '“We talk of visiting Athens together—I know every inch of th'
+            - p2028: closing ” with no opening “: 'I forget the rest, Annie.” And Claude smiled yet more fondly'
+            - p2197: closing ” with no opening “: 'The quotation is from the immaculate Lamartine; even you, st'
+            - p2197: closing ” with no opening “: 'The remembrance was suggested by—no matter what! Will you go'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (17)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0015…); à (p0075, p0182, p1019, p1033, p1041, p1229…)
+            - aime: aime (p1250); aimé (p2025)
+            - astarte: astarte (p2025, p2027); astarté (p2026)
+            - brille: brille (p2026); brillé (p1336)
+            - cherche: cherche (p2028); cherché (p2026)
+            - depend: depend (p0085, p1156, p1271, p1318); dépend (p1314)
+            - desert: desert (p0213, p0271, p1024, p1182, p1217, p2016…); désert (p2026)
+            - e: e (p0042, p0043, p0052, p0081, p0130, p0155…); è (p2197)
+            - experience: experience (p0023, p0072, p0073, p0079, p0309, p1013…); expérience (p2155)
+            - extreme: extreme (p0054, p0203, p0253, p2119, p2131, p2196…); extrême (p1313)
+            - menagerie: menagerie (p0231); ménagerie (p0085)
+            - mere: mere (p0039, p0068, p0074, p0087, p0121, p0186…); mère (p1029, p1314, p1315)
+            - nemesis: nemesis (p2140); némésis (p1309)
+            - opera: opera (p1149, p1150, p1229, p2107, p2120, p2151…); opéra (p1238)
+            - ou: ou (p1033, p2155); où (p1235, p1336, p2028)
+            - recherche: recherche (p0066, p2138); recherché (p1307)
+            - reste: reste (p0316, p1200, p1264); resté (p2026)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (21)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0016: “sered” — “served” is common (155; a letter dropped or transposed?)
+            - p0053: “keepin” — “keeping” is common (134; a letter dropped or transposed?)
+            - p0067: “opeless” — “hopeless” is common (118; a letter dropped or transposed?)
+            - p0070: “plying” — “playing” is common (141; a letter dropped or transposed?)
+            - p0089: “cruse” — “curse” is common (56; a letter dropped or transposed?)
+            - p1117: “eaven” — “heaven” is common (285; a letter dropped or transposed?)
+            - p1234: “vents” — “events” is common (205; a letter dropped or transposed?)
+            - p1235: “propre” — “proper” is common (261; a letter dropped or transposed?)
+            - p1264: “reste” — “rested” is common (99; a letter dropped or transposed?)
+            - p1282: “clods” — “clouds” is common (81; a letter dropped or transposed?)
+            - p1313: “repos” — “repose” is common (97; a letter dropped or transposed?)
+            - p1314: “contente” — “contented” is common (91; a letter dropped or transposed?)
+            - p1314: “demande” — “demanded” is common (159; a letter dropped or transposed?)
+            - p1317: “laud” — “land” is common (291)
+            - p1334: “lande” — “landed” is common (50; a letter dropped or transposed?)
+            - p1335: “ont” — “out” is common (4299)
+            - p1336: “avance” — “advance” is common (82; a letter dropped or transposed?)
+            - p1336: “destin” — “destiny” is common (79; a letter dropped or transposed?)
+            - p1336: “bas” — “has” is common (3951)
+            - p2028: “vois” — “vols” is common (100)
+            - p2197: “tendre” — “tender” is common (368; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …e vicar of Merton in Yorkshire, sisters Annie and Ellen Sherwood are l…
+            - book.json summary: … London and country households, including those of the Maberlys and the Curzons. Accompa…
+            - book.json notes_on_text: …s Victorian spellings, dialect, French and Italian passages, it…
+            - book.json notes_on_text: …ng letters, run-together words, and missing or stray quotation mark…
+[ look (3)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0168: “over His” in …of the field, will watch over His children for ever.…
+            - p0175: “before His” in …ay spread out its griefs before His eye, unmarked…
+            - p2255: “than His” in …hat no eye less merciful than His who remembers…
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p1321: “MSS. to” in …sent her parcels of MSS. to the good Docto…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (3)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0109→p0110: …wish, who had | had the honour…
+            - p1070→p1071: …“I mean when——” | “When in private?”…
+            - p2150→p2151: …exactly ‘Oh, odious, | odious trees!’ like…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: anne-sherwood-aikin-kortright v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 2, quote-balance 17, accents 17, rare-forms 21, serial-commas 4, missing-stop 3, lowercase-after-stop 1, catchwords 3 — tools@d3ab2b92 2026-12-01

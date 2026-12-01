@@ -1,7 +1,0 @@
-judge gemini-pro: 10 spots on 8 pages: {'draft': 4, 'verified': 6}
-p0104 #1 [draft, sure: high] draft 'her ladyship was of “no char' | verified 'her ladyship of “no char' | judge reads 'her ladyship was of “no char'
-p0178 #1 [verified, sure: low] draft 'e is no fireplace;' | verified 'e is no fire-place;' | judge reads 'e is no fire-\nplace; (line-end hyphen)'
-p1005 #1 [verified, sure: medium] draft 's personnes!”' | verified 's personnes![[corr ’”|”]]' | judge reads 's personnes!’”'
-p1006 #1 [draft, sure: high] draft '[[center]] LONDON:' | verified '[[center]] L<sc>ondon</sc>:' | judge reads '[[center]] LONDON:'
-p1241 #1 [draft, sure: medium] draft ' ce fut un réve!</i>' | verified ' ce fut un rêve!</i>' | judge reads ' ce fut un réve!</i>'
-p1331 #1 [draft, sure: high] draft 'un bal.’” A' | verified 'un bal.” A' | judge reads 'un bal.’” A'
