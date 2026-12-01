@@ -1,2 +1,0 @@
-{"find": "[[page ?]]\n\n42 LESCAR.", "replace": "[[page 42]]"}
-{"find": "table with café, with glasses of bonbons, with vin ordinaire, and fruit", "replace": "table with <i>café</i>, with glasses of bonbons, with <i>vin ordinaire</i>, and fruit"}

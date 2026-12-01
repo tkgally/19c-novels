@@ -1,0 +1,105 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the sampled audit of this version
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0010: …h odours of Ha-|vannah, with th… (hyphen removed; check)
+            - hyphen join at p1094: …rl of bewilder-|ing new thought… (hyphen removed; check)
+            - hyphen join at p2158: …and aged grand-|parents flying … (hyphen removed; check) — the book hyphenates other “grand-” words: keep_hyphens?
+            - (and 29 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1008: page 2 after page 292 (p0298)
+            - p2008: page 2 after page 310 (p1316)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p1125: closing ” with no opening “: 'The morning dream of our vision o’er!” he repeated softly to'
+            - p1128: closing ” with no opening “: 'Hush!” he added gently, as he ceased. “Let us enjoy this qui'
+            - p1248: unclosed “ (next block does not continue quotation): 'Donna was continuing these reflections now. “In London!” she'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0233: verse continued from p0232: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (25)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0005, p0007, p0008, p0009, p0010, p0011…); à (p0037, p0040, p0284, p1067, p1099, p1108…)
+            - aime: aime (p1028); aimé (p2225)
+            - blessed: blessed (p2149, p2293, p2308); blessèd (p1125)
+            - change: change (p0266, p1008, p1038, p1046, p1139, p1169…); changé (p2334)
+            - defend: defend (p0023, p1143, p2013, p2238); défend (p1071)
+            - distress: distress (p0124, p1304); distrèss (p2028)
+            - e: e (p0032, p0134, p0161, p0269, p0284, p1125…); è (p0161)
+            - ere: ere (p0148, p0213, p0226, p0237, p0255, p0258…); ère (p1092)
+            - every: every (p0009, p0011, p0021, p0028, p0034, p0043…); evéry (p2028)
+            - forces: forces (p0095, p0096, p0134, p0162, p0281, p2238); forcés (p2326)
+            - fraulein: fraülein (p0097); fräulein (p0057, p0058, p0059, p0095, p0097, p0098…)
+            - grace: grace (p0096, p0177, p0185, p0221, p1048, p1073…); grâce (p0040)
+            - hotel: hotel (p1015, p1110, p1174, p1199, p1200, p2066…); hôtel (p1174, p1195, p1226, p2024, p2238, p2240)
+            - marche: marche (p0284); marché (p1120)
+            - mere: mere (p0022, p0201, p0229, p0237, p0251, p0256…); mère (p0246, p2045)
+            - napoleon: napoleon (p0020, p1107, p2128, p2162); napoléon (p1092)
+            - ne: ne (p0193, p0223, p0284, p1227); nè (p0161)
+            - peril: peril (p0102, p1147); péril (p0284)
+            - possessed: possessed (p1147, p1177, p1178, p1181, p1291, p2098); possessèd (p1125)
+            - president: president (p0024, p0188, p0208, p0248, p1084, p1087…); président (p2334)
+            - protegees: protegées (p1277); protégées (p1245, p1265, p2160)
+            - severe: severe (p0285, p1073, p2282); sévère (p1107)
+            - sickness: sickness (p0218, p1060, p1189); sicknèss (p2028)
+            - und: und (p0203); ünd (p0206)
+            - worth: worth (p0016, p0067, p0144, p0146, p0168, p1110…); wörth (p2215, p2276)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (14)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0016: “bated” — “hated” is common (82)
+            - p0036: “religions” — “religious” is common (106)
+            - p0134: “forme” — “former” is common (325; a letter dropped or transposed?)
+            - p0136: “diver” — “driver” is common (48; a letter dropped or transposed?)
+            - p0168: “rater” — “rather” is common (1087; a letter dropped or transposed?)
+            - p0203: “willig” — “willing” is common (115; a letter dropped or transposed?)
+            - p0277: “refection” — “reflection” is common (131; a letter dropped or transposed?)
+            - p0284: “donc” — “done” is common (1136)
+            - p1082: “lowers” — “flowers” is common (251; a letter dropped or transposed?)
+            - p1168: “confuse” — “confused” is common (81; a letter dropped or transposed?)
+            - p1278: “partis” — “parties” is common (188; a letter dropped or transposed?)
+            - p1281: “soie” — “sole” is common (59)
+            - p1302: “sou” — “son” is common (899)
+            - p2035: “tilling” — “filling” is common (43)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …th Piers Ashton. Through Piers, Victor enters the circle of Sir John Graeme and his daughters, Donna…
+            - book.json summary: … John Graeme and his daughters, Donna and Gaie, in the Scottis…
+            - book.json summary: … his daughters, Donna and Gaie, in the Scottish Highlands and London. Drawn back t…
+            - book.json notes_on_text: …e author’s Victorian spellings, French and German passages, and…
+            - book.json notes_on_text: …nter’s errors (dropped, turned, or transposed letters and missing or stray quo…
+            - book.json omitted_from_reading: …verso of Volume I’s half-title, and the title pages of Volumes II and III are in the JSON …
+[ look (6)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0216: “but He” in …no far-sounding war-cry; but He left his  ; —w…
+            - p0217: “said He” in …ch I would speak. I have said He had no war-cr…
+            - p0217: “them He” in …foes: in the war against them He calls his soldi…
+            - p2307: “sleep He” in …at Comforter of men, the sleep He denied only to H…
+            - p2307: “giveth His” in …found so often that—“He giveth His beloved sleep.”…
+            - p2310: “bear His” in …give us all strength to bear His will. God help…
+[ look (2)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p2024: “Vic. and” in …el Barreilles after Vic. and I had left it…
+            - p2125: “Vic. is” in …feel, all the time Vic. is singing, that…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: lescar-the-universalist-grant v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 2, quote-balance 3, verse-joins 1, accents 25, rare-forms 14, serial-commas 6, missing-stop 6, lowercase-after-stop 2 — tools@a464a44b 2026-12-01

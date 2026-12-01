@@ -1,6 +1,0 @@
-{"find": "[[page ?]]\n\n42 LESCAR.\n\nsome, and", "replace": "[[page 42]]\n\n[[cont]]some, and"}
-{"find": "“Then will you have quantities,", "replace": "“Then will <i>you</i> have quantities,"}
-{"find": "at Pollingworth P”’", "replace": "at Pollingworth?”"}
-{"find": "“T do not know,” he said, solemnly.", "replace": "“I do not know,” he said solemnly."}
-{"find": "she prays for him (she always says", "replace": "she prays for <i>him</i> (she always says"}
-{"find": "reached his tenth,\n\nor eleventh, or twelfth year;’\n\nand it is always", "replace": "reached his tenth, or eleventh, or twelfth year;’ and it is always"}

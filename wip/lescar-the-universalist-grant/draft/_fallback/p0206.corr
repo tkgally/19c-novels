@@ -1,6 +1,0 @@
-{"find": "[[page ?]]\n\n200 LESCAR.\n\n", "replace": "[[page 200]]\n\n"}
-{"find": "Bunsen wrote, in memoriam of his friend", "replace": "Bunsen wrote, <i>in memoriam</i> of his friend"}
-{"find": "these loudtalking opinionists", "replace": "these loud-talking opinionists"}
-{"find": "that battle of which he speaks, as", "replace": "that battle of which <i>he</i> speaks, as"}
-{"find": "aspects of truth :—\n\n“Du hast mit uns gekampfet das Glaubens heil’gen Kampf,\n\nFiir alle tief empftinden der bittren Leiden Krampf;\n\nDu sahst der Menschheit nahen, Gericht ind blitgen Streit Klar stand vor deinen Augen der jammer dieser Zeit.”", "replace": "aspects of truth:—\n\n<verse>\n“Du hast mit uns gekämpfet das Glaubens heil’gen Kampf,\nFür alle tief empfünden der bittren Leiden Krampf;\nDu sahst der Menschheit nahen, Gericht ünd blütgen Streit\nKlar stand vor deinen Augen der jammer dieser Zeit.”\n</verse>"}
-{"find": "touching closely to “nothought” in this", "replace": "touching closely to “no-thought” in this"}

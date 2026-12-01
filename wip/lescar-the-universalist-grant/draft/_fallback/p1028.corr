@@ -1,4 +1,0 @@
-{"find": "[[page ?]]\n\n22 LESCAR.\n\nshe plucks", "replace": "[[page 22]]\n\n[[cont]] she plucks"}
-{"find": "“Peut-étre, il m’aime un peu, Il m’aime un peu—beaucoup.\n\nAh! celui que j’aime, il m’aime un peu— Passionément—non, pas de tout.”", "replace": "<verse>\n“Peut-être, il m’aime un peu,\nIl m’aime un peu—beaucoup.\nAh! celui que j’aime, il m’aime un peu—\nPassionément—non, pas de tout.”\n</verse>"}
-{"find": "struggle for selfvictory; a sigh", "replace": "struggle for self-victory; a sigh"}
-{"find": "nothing in her eyes, but the piquant diablerie that commonly", "replace": "nothing in her eyes, but the <i>piquant diablerie</i> that commonly"}

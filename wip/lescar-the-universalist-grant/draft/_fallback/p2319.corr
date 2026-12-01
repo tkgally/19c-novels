@@ -1,4 +1,0 @@
-{"find": "[[page ?]]\n\nLESCAR. 311\n\nsoft twittering", "replace": "[[page 311]]\n\n[[cont]]soft twittering"}
-{"find": "it has come.", "replace": "it <i>has</i> come."}
-{"find": "words, J mean.", "replace": "words, I mean."}
-{"find": "fears :—\n\n“Under the shroud - Of his thunder-cloud, Lie ye still, when His voice is loud, And you will feel His love-notes steal, Like the bird’s song After the thunder-peal.”", "replace": "fears:—\n\n<verse>\n“Under the shroud\nOf his thunder-cloud,\nLie ye still, when His voice is loud,\nAnd you <i>will</i> feel\nHis love-notes steal,\nLike the bird’s song\nAfter the thunder-peal.”\n</verse>"}

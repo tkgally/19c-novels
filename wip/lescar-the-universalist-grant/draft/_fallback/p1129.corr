@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\nLESCAR. 123\n\ntrouble and turmoil", "replace": "[[page 123]]\n\n[[cont]]trouble and turmoil"}
-{"find": "“T wish I could understand all you say,” said’ Piers,", "replace": "“I wish I could understand all you say,” said Piers,"}
-{"find": "she answered. ‘“Who can do", "replace": "she answered. “Who can do"}
-{"find": "effort perfectly,” +said Piers. ‘I feel,", "replace": "effort perfectly,” said Piers. “I feel,"}
-{"find": "“What can you do?” she answered. ‘What", "replace": "“What can <i>you</i> do?” she answered. “What"}

@@ -1,7 +1,0 @@
-{"find": "LESCAR, THE UNIVERSALIST.", "replace": "[[center]] LESCAR,\n\n[[center]] THE UNIVERSALIST."}
-{"find": "BY THE AUTHOR OF “ARTISTE,” “BRIGHT MORNING,” eErc.", "replace": "[[center]] BY THE AUTHOR OF\n\n[[center]] “ARTISTE,” “BRIGHT MORNING,” <sc>etc.</sc>"}
-{"find": "“Enough! to speed a parting friend °Tis vain alike to speak and listen; Yet stay—these feeble accents blend With rays of light from eyes that glisten. Good-bye! once more; and kindly tell, In words of peace, ‘the young world’s story,’ And say, besides, he loved too well His mother’s soil, his father’s glory.”", "replace": "<verse>\n“Enough! to speed a parting friend\n’Tis vain alike to speak and listen;\nYet stay—these feeble accents blend\nWith rays of light from eyes that glisten.\nGood-bye! once more; and kindly tell,\nIn words of peace, ‘the young world’s story,’\nAnd say, besides, he loved <i>too</i> well\nHis mother’s soil, his father’s glory.”\n</verse>"}
-{"find": "OLIVER W. HOLMES.", "replace": "[[right]] O<sc>liver</sc> W. H<sc>olmes.</sc>"}
-{"find": "IN THREE VOLUMES. VOL, III.", "replace": "[[center]] IN THREE VOLUMES.\n\n[[center]] VOL. III."}
-{"find": "LONDON: CHAPMAN AND HALL, 198, PICCADILLY. 1874.", "replace": "[[center]] LONDON:\n\n[[center]] CHAPMAN AND HALL, 193, PICCADILLY.\n\n[[center]] 1874."}
-{"find": "[All rights reserved.]", "replace": "[[center]] [<i>All rights reserved.</i>]"}

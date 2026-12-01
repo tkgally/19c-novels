@@ -1,6 +1,0 @@
-{"find": "[[page ?]]\n\n256 LESCAR.\n\n", "replace": "[[page 256]]\n\n"}
-{"find": "it is well.”:", "replace": "it is well.”"}
-{"find": "Victor, they cannot do it.”", "replace": "Victor, they <i>cannot</i> do it.”"}
-{"find": "I can be strong, you see I can,", "replace": "I <i>can</i> be strong, you see I can,"}
-{"find": "and when I remember —France.”", "replace": "and when I remember—France.”"}
-{"find": "“Messieurs, allons! the time is up.”", "replace": "“<i>Messieurs, allons!</i> the time is up.”"}

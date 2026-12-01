@@ -1,3 +1,0 @@
-{"find": "[[page ?]]\n\n100 LESCAR.\n\n“This is a curious", "replace": "[[page 100]]\n\n“This is a curious"}
-{"find": "and Donna, “‘to the scene", "replace": "and Donna, “to the scene"}
-{"find": "a tiny étage in the Place Vendéme.”", "replace": "a tiny <i>étage</i> in the Place Vendôme.”"}

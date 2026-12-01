@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\n90 LESCAR.\n\nbut only", "replace": "[[page 90]]\n\n[[cont]] but only"}
-{"find": "only for La Cloche. I will", "replace": "only for <i>La Cloche</i>. I will"}
-{"find": "“J do not see", "replace": "“I do not see"}
-{"find": "sighed Victor, ‘wait; we shall", "replace": "sighed Victor, “wait; we shall"}
-{"find": "“montez, messieurs ?—", "replace": "“<i>montez, messieurs</i>”—"}
