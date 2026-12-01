@@ -4,7 +4,7 @@ IA: `annesherwoodorso01aiki`, `annesherwoodorso02aiki`, `annesherwoodorso03aiki`
 Eligibility: re-checked 2026-12-01 — original 1857 English novel (London: Richard Bentley, 3 vols., anonymous on title page, dedication to Mrs. Beecher Stowe signed “Berkeley-Aikin”; Fanny Aikin-Kortright, 1821–1900). Complete UIUC scans with `_jp2.zip` for all 3 volumes; not in Project Gutenberg, Standard Ebooks, Wikisource (unlinked on author page), Faded Page, Celebration of Women Writers, VWWP, or Online Books Page (HathiTrust page images only); Open Library and web search show only 1857 editions and modern POD scan replicas (British Library Historical Print Editions, Forgotten Books, Kessinger).
 
 ## Status
-Stage reached: Stage 1 (IA fetch, page prep, full 25 contact-sheet inspection, Drive caching, cover crop) | Next step: Stage 2 (Gemini Pro drafting).
+Stage reached: Stage 2 complete (944/944 leaves drafted directly by Gemini Pro, 0 recitation blocks, 0 fallback pages; normalized) | Next step: Stage 3 (Gemini Flash second-pass verification + blind Pro judge).
 
 ## Page map
 - **Volume I (`annesherwoodorso01aiki`, `p0000`–`p0337`, 338 leaves, 300 ppi):**
@@ -39,6 +39,7 @@ Scan check: all 25 contact sheets (`sheet-01.jpg`–`sheet-25.jpg`) and 35+ full
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, prep, inspect, Drive, cover) | 2026-12-01 | pro (2 subagents) | 992 leaves / 25 sheets | All 25 contact sheets verified clean; 944 leaves selected (`p0005`–`p0317`, `p0320`–`p0328`, `p1005`–`p1336`, `p2007`–`p2296`) |
+| Stage 2 (draft) | 2026-12-01 | pro (38 subagents) | 944/944 leaves | 0 recitation blocks, 0 fallback pages; `normalize.py` adjusted 134 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
