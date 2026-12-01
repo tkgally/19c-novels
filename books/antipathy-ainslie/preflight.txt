@@ -1,0 +1,87 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the sampled audit of this version
+[look (15)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0117: …ement, have en-|dued me with th… (hyphen removed; check)
+            - hyphen join at p0142: …ins are as sod-|den as your own… (hyphen removed; check)
+            - hyphen join at p0152: …ss to an eccle-|siastic. Is the… (hyphen removed; check)
+            - hyphen join at p0165: …tered main top-|sail, well tarr… (hyphen removed; check)
+            - hyphen join at p0195: …qualled its un-|expectedness, f… (hyphen removed; check)
+            - hyphen join at p1061: …e newest direc-|tory, I in vain… (hyphen removed; check)
+            - hyphen join at p1115: …ave an involun-|tary start; but… (hyphen removed; check)
+            - hyphen join at p1235: …ed “phlegm-cut-|ters,” in order… (hyphen removed; check)
+            - hyphen join at p1236: …of Horace, Ana-|creon, or even … (hyphen removed; check)
+            - hyphen join at p1257: …are found unde-|niably guilty. … (hyphen removed; check)
+            - hyphen join at p2054: …g very magnani-|mous. One day h… (hyphen removed; check)
+            - hyphen join at p2102: …ces part where-|of was purchase… (hyphen removed; check)
+            - hyphen join at p2297: …’s fair corres-|pondent who wri… (hyphen removed; check)
+            - hyphen join at p2302: …dull but diver-|sified window b… (hyphen removed; check)
+            - (and 85 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p1213: no [[cont]] but the page before ends …'tracts his talons close,”' and this one starts 'so did my companion on fi'
+[ look (4)] folios: printed page numbers that break the sequence
+            - p0150: page 141 after page 113 (p0149)
+            - p0151: page 115 after page 141 (p0150)
+            - p1010: page 2 after page 279 (p0315)
+            - p2010: page 2 after page 279 (p1287)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0157: verse continued from p0156: stanzas before [4] | here [5] (a stanza ending at the page foot needs no [[cont]])
+            - p2166: verse continued from p2165: stanzas before [8] | here [6] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0100, p1217, p1220, p1235, p2161, p2175…)
+            - expose: expose (p0303); exposé (p1030)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (13)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0051: “lauded” — “landed” is common (47)
+            - p0053: “wiling” — “willing” is common (111; a letter dropped or transposed?)
+            - p0057: “shuld” — “should” is common (3063; a letter dropped or transposed?)
+            - p0158: “lettres” — “letters” is common (229; a letter dropped or transposed?)
+            - p0206: “barm” — “harm” is common (90)
+            - p0279: “hoy” — “boy” is common (479)
+            - p0298: “chambre” — “chamber” is common (182; a letter dropped or transposed?)
+            - p1044: “bole” — “hole” is common (61)
+            - p1091: “objets” — “objects” is common (95; a letter dropped or transposed?)
+            - p1224: “siste” — “sister” is common (529; a letter dropped or transposed?)
+            - p1285: “regimen” — “regiment” is common (58; a letter dropped or transposed?)
+            - p2099: “situate” — “situated” is common (42; a letter dropped or transposed?)
+            - p2164: “harts” — “hearts” is common (190; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … Oxford to an aborted marriage, a voyage to Calcutta and Bengal, an inheritan…
+            - book.json summary: …ngal, an inheritance in London, and a second courtship entangled with eccentric companions and scheming relatives, …
+            - book.json summary: …aresque farce, travel sketches, and satirical portraits of early nineteenth-century British and Anglo-Indian society…
+            - book.json notes_on_text: …rd spaces, wrong-fount accents, and missing or stray quotation mark…
+            - book.json omitted_from_reading: …le, the printer’s imprint leaf, and the front matter of Volumes II and III are in the JSON …
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (2)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0198: “crim. con” in …e consequences of a crim. con. prosecution.…
+            - p2303: “Esqr. if” in …with Francis Butler Esqr. if so it be, that…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p1163→p1164: …for the morrow: | for the morrow…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: antipathy-ainslie v1 — 0 to fix, 0 waived; to look at: hyphen-joins 15, joins 1, folios 4, verse-joins 2, accents 2, rare-forms 13, serial-commas 5, lowercase-after-stop 2, catchwords 1 — tools@c0f508ed 2026-12-01

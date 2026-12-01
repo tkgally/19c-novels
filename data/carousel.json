@@ -1,5 +1,11 @@
 {
  "books": {
+  "antipathy-ainslie": {
+   "image": "title page",
+   "width": 278,
+   "height": 450,
+   "sha256": "ad6ec888572b616e4f93116dce493326d49ca460b584a41c5a3823edb09b10cb"
+  },
   "browns-and-the-smiths-davies": {
    "image": "title page",
    "width": 270,

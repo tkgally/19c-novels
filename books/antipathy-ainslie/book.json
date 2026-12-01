@@ -1,0 +1,154 @@
+{
+ "id": "antipathy-ainslie",
+ "version": 1,
+ "date": "2026-12-01",
+ "title": "Antipathy",
+ "subtitle": "Or, The Confessions of a Cat-hater",
+ "short_title": "Antipathy",
+ "authors": [
+  {
+   "name": "John Ainslie",
+   "sort": "Ainslie, John"
+  }
+ ],
+ "place": "London",
+ "publisher": "John Macrone",
+ "year": 1836,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Scotland (Melrose frame), northern England (Northumberland, York), London, and India (Calcutta and Bengal)",
+ "period": "Late 18th to early 19th century (framed in the 1830s)",
+ "subjects": [
+  "comic fiction",
+  "autobiographical fiction",
+  "cats",
+  "India",
+  "Scotland"
+ ],
+ "summary": "Framed as a manuscript entrusted to the editor near Melrose Abbey by an elderly recluse named Francis Butler, this 1836 comic novel recounts the life of a man whose lifelong terror and hatred of cats repeatedly overturn his fortunes. From his boyhood in Northumberland and his college years at Oxford to an aborted marriage, a voyage to Calcutta and Bengal, an inheritance in London, and a second courtship entangled with eccentric companions and scheming relatives, every turn of Butler’s career is disrupted by feline encounters. Written by John Ainslie (author of Aurungzebe and Ernest Campbell) under the guise of editor, the novel blends picaresque farce, travel sketches, and satirical portraits of early nineteenth-century British and Anglo-Indian society.",
+ "source": {
+  "ia_identifier": "antipathyorconfe01ains",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   321,
+   322,
+   323,
+   324,
+   325
+  ],
+  "items": [
+   {
+    "ia_identifier": "antipathyorconfe01ains",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     321,
+     322,
+     323,
+     324,
+     325
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "antipathyorconfe02ains",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     293,
+     294,
+     295,
+     296,
+     297
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "antipathyorconfe03ains",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     329,
+     330,
+     331,
+     332,
+     333
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The Volume I half-title, the printer’s imprint leaf, and the front matter of Volumes II and III are in the JSON only.",
+ "notes_on_text": [
+  "Published in three volumes in 1836 (London: John Macrone, Saint James’s Square; printed by Schulze and Co., 13, Poland Street) as “Edited by John Ainslie, Esq.,” and combined here into a single digital volume.",
+  "The original print’s chapter numbering is kept as printed, including two consecutive chapters numbered XII in Volume I, Chapter II printed for IV in Volume II, and an omitted Chapter VII, two chapters numbered VIII, and Chapter VIII printed after XIII in Volume III.",
+  "The author’s early nineteenth-century spellings, dialect, foreign phrases, and punctuation are kept as printed. Fifty-six unmistakable printer’s errors (dropped or transposed letters, dittography, missing word spaces, wrong-fount accents, and missing or stray quotation marks) are corrected and marked."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface",
+   "title": "Editor’s Introduction"
+  },
+  {
+   "at": "p0037",
+   "kind": "preface",
+   "title": "Introduction"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0042",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ],
+ "keep_hyphens": [
+  "p0209"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-01",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
