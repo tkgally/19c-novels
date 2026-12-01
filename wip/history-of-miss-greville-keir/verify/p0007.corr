@@ -1,2 +1,0 @@
-{"find": "[[center]] BY THE AUTHOR OF\n<i>INTERESTING MEMOIRS.</i>", "replace": "[[center]] BY THE AUTHOR OF\n[[center]] <i>INTERESTING MEMOIRS.</i>"}
-{"find": "[[center]] LONDON:\nPRINTED AND SOLD FOR THE AUTHOR\nAT M<sup>r</sup> CARRUTHERS’S, N<sup>o</sup>. 36. CHEAPSIDE,\nAND BY T. CADELL, STRAND,\nMDCCLXXXVII.", "replace": "[[center]] LONDON:\n\n[[center]] PRINTED AND SOLD FOR THE AUTHOR\n\n[[center]] AT M<sup>r</sup> CARRUTHERS’S, N<sup>o</sup>. 36. CHEAPSIDE,\n\n[[center]] AND BY T. CADELL, STRAND,\n\n[[center]] MDCCLXXXVII."}
