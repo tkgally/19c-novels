@@ -2,7 +2,7 @@
 
 ## Status
 
-- **Stage:** 1 complete (scans verified, Drive cache in progress, cover extracted); starting Stage 2 (Pro drafting).
+- **Stage:** 2 complete (867/867 leaves drafted directly by Gemini Pro, 0 recitation blocks, 0 fallback pages, normalized); starting Stage 3 (Flash second-pass verification).
 - **Started:** 2026-11-30
 - **Author:** Elizabeth Keir (née Rae, 1746–1834); published anonymously as “By the Author of Interesting Memoirs” (older catalogues, including pencil notes on the BPL scans, misattributed it to Susanna Harvey Keir, 1747–1802).
 - **Source scans:** Boston Public Library 500 ppi scans on Internet Archive:
