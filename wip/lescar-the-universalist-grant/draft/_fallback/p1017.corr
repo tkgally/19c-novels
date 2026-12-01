@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nLESCAR. 11", "replace": "[[page 11]]"}
+{"find": "face of yours.’’", "replace": "face of yours.”"}
+{"find": "“T feel sometimes", "replace": "“I feel sometimes"}
+{"find": "best thing todo. I feel", "replace": "best thing to do. I feel"}
+{"find": "said Victor. ‘In my own", "replace": "said Victor. “In my own"}
+{"find": "that are to be done”\n\n“Tf,” said Victor, with grave emphasis, “the men to do them", "replace": "that are to be done[[corr ”|.”]]\n\n“If,” said Victor, with grave emphasis, “the men to <i>do</i> them"}
+{"find": "« All great actions", "replace": "“All great actions"}

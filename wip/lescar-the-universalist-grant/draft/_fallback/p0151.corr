@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nLESCAR. 145", "replace": "[[page 145]]"}
+{"find": "“T wonder,”", "replace": "“I wonder,”"}
+{"find": "“if he has read", "replace": "“if he <i>has</i> read"}
+{"find": "of course, yow never", "replace": "of course, <i>you</i> never"}
+{"find": "among men.\n\nVOL. I. L", "replace": "among men."}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nLESCAR. 9", "replace": "[[page 9]]"}
+{"find": "What o'clock is it >—eight?", "replace": "What o’clock is it?—eight?"}
+{"find": "“Do they expect me, do you think?”", "replace": "“Do they expect <i>me</i>, do you think?”"}

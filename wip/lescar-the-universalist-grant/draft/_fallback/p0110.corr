@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n104 LESCAR.\n\n", "replace": "[[page 104]]\n\n"}
+{"find": "“Tam glad I came up for Easter,’ he", "replace": "“I am glad I came up for Easter,” he"}
+{"find": "«Ah! yes", "replace": "“Ah! yes"}
+{"find": "“Yes, 1am, Gaie; but——\n\n“What P”\n\n“TJ do not know—I am just wondering. It is so\n\n”\n\n” long ago, you know.", "replace": "“Yes, I am, Gaie; but——”\n\n“What?”\n\n“I do not know—I am just wondering. It is so long ago, you know.”"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nLESCAR. 9\n\nquickly", "replace": "[[page 9]]\n\n[[cont]] quickly"}
+{"find": "Mrs. Sarcroft’s traveller?”’", "replace": "Mrs. Sarcroft’s traveller?”"}
+{"find": "boy! Are you Mrs.", "replace": "boy! Are <i>you</i> Mrs."}
+{"find": "What she had done ?—the", "replace": "What she had done?—the"}
+{"find": "And Pére Dax", "replace": "And Père Dax"}
+{"find": "as from politieal dream", "replace": "as from political dream"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nLESCAR. 321\n\n", "replace": "[[page 321]]\n\n"}
+{"find": "block of men. 5", "replace": "block of men."}
+{"find": "and the condamnés were hidden.", "replace": "and the <i>condamnés</i> were hidden."}
+{"find": "\n\nVOL. III. SE\n", "replace": "\n"}

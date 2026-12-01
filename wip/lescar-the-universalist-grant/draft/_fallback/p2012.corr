@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n6 LESCAR.\n\namong", "replace": "[[page 6]]\n\n[[cont]] among"}
+{"find": "«Ah, and there", "replace": "“Ah, and there"}
+{"find": "“Why, do you know her?", "replace": "“Why, do <i>you</i> know her?"}
+{"find": "Victor. ‘As for me", "replace": "Victor. “As for me"}
+{"find": "do. Ah, Dieu! I am undone.”", "replace": "do. Ah, <i>Dieu!</i> I am undone.”"}

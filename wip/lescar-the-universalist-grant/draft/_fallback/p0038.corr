@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n32 LESCAR.\n\n", "replace": "[[page 32]]\n\n"}
+{"find": "I know what J would,", "replace": "I know what <i>I</i> would,"}
+{"find": "“You—-what?” said the boy", "replace": "“<i>You</i>—what?” said the boy"}
+{"find": "«T!” she cried with rising colour and glittering eyes—“I would be a eitoyenne of", "replace": "“<i>I!</i>” she cried with rising colour and glittering eyes—“I would be a <i>citoyenne</i> of"}
+{"find": "« And I,” he answered, “‘would be", "replace": "“And I,” he answered, “would be"}
+{"find": "turned from him ;—her teachings", "replace": "turned from him;—her teachings"}

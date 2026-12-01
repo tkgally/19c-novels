@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nLESCAR. 327\n\n", "replace": "[[page 327]]\n\n"}
+{"find": "name of —", "replace": "name of—"}
+{"find": "VICTOR LESCAR.\n\nTHE END.\n\nVIBTUE AND CO., PRINTERS, CITY ROAD, LONDON.", "replace": "[[center]] VICTOR LESCAR.\n\n[[center]] THE END.\n\n[[center]] VIRTUE AND CO., PRINTERS, CITY ROAD, LONDON."}

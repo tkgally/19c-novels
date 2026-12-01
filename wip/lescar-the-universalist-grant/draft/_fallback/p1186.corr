@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\n180 LESCAR.\n\nin evidence", "replace": "[[page 180]]\n\n[[cont]]in evidence"}
+{"find": "what are you doing? “Yours faithfully, dear Ashton, “FREDERICK THESSULLSON.”", "replace": "what are you doing?\n\n[[right]] “Yours faithfully, dear Ashton,\n\n[[right]] “F<sc>rederick</sc> T<sc>hessullson</sc>.”"}

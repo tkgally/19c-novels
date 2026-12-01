@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nLESCAR. 149\n\nwhat I begin", "replace": "[[page 149]]\n\n[[cont]]what I begin"}
+{"find": "“Life aw grand sérieur! as Fraulein", "replace": "“Life <i>au grand sérieux!</i> as Fräulein"}
+{"find": "“Life is serious", "replace": "“Life <i>is</i> serious"}
+{"find": "“T cannot think,”", "replace": "“I cannot think,”"}

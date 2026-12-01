@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n100 LESCAR.\n\nquickly down", "replace": "[[page 100]]\n\n[[cont]]quickly down"}
+{"find": "“Ha! mon ami,” he cried", "replace": "“Ha! <i>mon ami</i>,” he cried"}
+{"find": "laugh. ‘“Whither away so fast, mes chers Damon et Pythias? You show our young Englishman something of Ja vie Parisienne, Lescar?”", "replace": "laugh. “Whither away so fast, <i>mes chers Damon et Pythias?</i> You show our young Englishman something of <i>la vie Parisienne</i>, Lescar?”"}
+{"find": "shoulder. ‘“Not a word of him here.”", "replace": "shoulder. “Not a word of <i>him</i> here.”"}
+{"find": "“T had promised him an article for La Cloche,”", "replace": "“I had promised him an article for <i>La Cloche</i>,”"}
+{"find": "“Peste!”” exclaimed Raoul,", "replace": "“Peste!” exclaimed Raoul,"}
+{"find": "in harness, cher Victor; one cannot", "replace": "in harness, <i>cher</i> Victor; one cannot"}

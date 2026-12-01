@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nLESCAR. 201", "replace": "[[page 271]]"}
+{"find": "there are one or two", "replace": "[[cont]]there are one or two"}
+{"find": "I first saw him, I remember,", "replace": "I first saw <i>him</i>, I remember,"}
+{"find": "meeting in St. Martin’s Halli, Long Acre,", "replace": "meeting in St. Martin’s Hall, Long Acre,"}
+{"find": "after all our sclemnity;", "replace": "after all our solemnity;"}
+{"find": "Some people think him the Czesar of the cause;", "replace": "Some people think him the Cæsar of the cause;"}
+{"find": "in fact, Pére Dax is in trouble,”", "replace": "in fact, Père Dax is in trouble,”"}

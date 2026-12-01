@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n120 LESCAR.\n\nhis whole life", "replace": "[[page 120]]\n\n[[cont]]his whole life"}
+{"find": "the unpractical P”", "replace": "the unpractical?”"}
+{"find": "said Victor; ‘‘some goal,", "replace": "said Victor; “some goal,"}

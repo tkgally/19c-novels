@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n274 LESCAR.\n\nupon it;", "replace": "[[page 274]]\n\n[[cont]] upon it;"}
+{"find": "« Piers, are you grieving for me to-night?”", "replace": "“Piers, are you grieving for <i>me</i> to-night?”"}
+{"find": "you find me sad. because", "replace": "you find me sad because"}
+{"find": "and cannot face, my doom?”", "replace": "and cannot <i>face</i>, my doom?”"}
+{"find": "“« And do you know,”", "replace": "“And do you know,”"}
+{"find": "in justice, Piers", "replace": "in <i>justice</i>, Piers"}

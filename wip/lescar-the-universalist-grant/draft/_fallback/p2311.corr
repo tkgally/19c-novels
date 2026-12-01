@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nLESCAR. 303\n\nshe looked", "replace": "[[page 303]]\n\n[[cont]]she looked"}
+{"find": "words she said.”’", "replace": "words she said.”"}
+{"find": "“You know,’’ she went", "replace": "“You know,” she went"}
+{"find": "old Pére Dax", "replace": "old Père Dax"}
+{"find": "in which religion came", "replace": "in which <i>religion</i> came"}

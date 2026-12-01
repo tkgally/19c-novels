@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n216 LESCAR.\n\n", "replace": "[[page 216]]\n\n"}
+{"find": "“‘T never arrive at understanding", "replace": "“I never arrive at understanding"}
+{"find": "his friend; ‘I never arrive", "replace": "his friend; “I never arrive"}
+{"find": "“Tam afraid you arrive", "replace": "“I am afraid you arrive"}
+{"find": "“JT do not mind it,”", "replace": "“I do not mind it,”"}
+{"find": "way :—\n\n“Listening to celestial lays, Bending thine unclouded gaze On the pure and living Light, Thou art blest, Aslauga’s knight.", "replace": "way:—\n\n<verse>\n“Listening to celestial lays,\nBending thine unclouded gaze\nOn the pure and living Light,\nThou art blest, Aslauga’s knight.\n</verse>"}

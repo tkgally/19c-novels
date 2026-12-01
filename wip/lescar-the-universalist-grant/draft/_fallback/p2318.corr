@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n310 LESCAR.\n\npossibilities", "replace": "[[page 310]]\n\n[[cont]]possibilities"}
+{"find": "what it might bring.", "replace": "what it <i>might</i> bring."}
+{"find": "approached. ;\n", "replace": "approached.\n"}

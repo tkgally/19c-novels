@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nLESCAR. 77\n\n‘J liked it,”", "replace": "[[page 77]]\n\n“I liked it,”"}
+{"find": "“That is music!’’ he said", "replace": "“That <i>is</i> music!” he said"}
+{"find": "followed the song. ‘I am ashamed", "replace": "followed the song. “I am ashamed"}
+{"find": "“TI can quite imagine it,”", "replace": "“I can quite imagine it,”"}
+{"find": "“Tt must be when", "replace": "“It must be when"}

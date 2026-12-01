@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nLESCAR. sly\n\n« Ah! that", "replace": "[[page 117]]\n\n“Ah! that"}
+{"find": "that kind of music has it for me,”", "replace": "<i>that</i> kind of music has it for me,”"}
+{"find": "«What is it he is singing?”’ she asked.", "replace": "“What is it he is singing?” she asked."}
+{"find": "« German—a national song", "replace": "“German—a national song"}
+{"find": "Arndt and Korner “on the Rhine.” He was singing the “Fatherland.” “a", "replace": "Arndt and Körner “on the Rhine.” He was singing the “Fatherland.”"}
+{"find": "“This is the German Fatherland, Where close shall be the clasp of hand; Where truth shall from the bright eyes start, And love live warm within the heart. That shall it be— That valiant German shall it be.\n\n“One mighty nation shall it be. O God in heaven, we look to Thee: Give us the courage, strength, and will To keep it safe from woe and ill. That shall it be— One mighty nation shall it be.”", "replace": "<verse>\n“This is the German Fatherland,\nWhere close shall be the clasp of hand;\nWhere truth shall from the bright eyes start,\nAnd love live warm within the heart.\nThat shall it be—\nThat valiant German shall it be.\n\n“One mighty nation shall it be.\nO God in heaven, we look to Thee:\nGive us the courage, strength, and will\nTo keep it safe from woe and ill.\nThat shall it be—\nOne mighty nation shall it be.”\n</verse>"}
+{"find": "said Piers. ‘“He was educated", "replace": "said Piers. “He was educated"}
+{"find": "all the time Vic. _is singing", "replace": "all the time Vic. <i>is</i> singing"}

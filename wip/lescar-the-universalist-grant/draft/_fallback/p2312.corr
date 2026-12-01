@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n304 LESCAR.\n\ntheir theories", "replace": "[[page 304]]\n\n[[cont]]their theories"}
+{"find": "thinks it will be", "replace": "thinks it <i>will</i> be"}
+{"find": "for which he dies.", "replace": "for which <i>he</i> dies."}
+{"find": "began with Pére Dax", "replace": "began with Père Dax"}
+{"find": "still— still—they", "replace": "still—still—they"}
+{"find": "said Gaie.”\n\nAnd so", "replace": "said Gaie.[[corr ”|]]\n\nAnd so"}

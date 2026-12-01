@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n44 LESCAR.\n\nfire in", "replace": "[[page 44]]\n\n[[cont]]fire in"}
+{"find": "Women‘? We won’t have", "replace": "“Women? We won’t have"}
+{"find": "“T do not know,” he answered at last. “‘What could we do with them?", "replace": "“I do not know,” he answered at last. “What <i>could</i> we do with them?"}

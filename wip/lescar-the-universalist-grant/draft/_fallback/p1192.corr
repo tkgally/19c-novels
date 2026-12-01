@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n186 LESCAR.\n\nto one", "replace": "[[page 186]]\n\n[[cont]]to one"}
+{"find": "picture of my life’s destiny", "replace": "picture of <i>my</i> life’s destiny"}
+{"find": "“IT suppose it is", "replace": "“I suppose it is"}
+{"find": "‘‘This is the spirit,", "replace": "“This is the spirit,"}
+{"find": "It isa soaring,", "replace": "It is a soaring,"}
+{"find": "changed and degraded, I would almost", "replace": "changed and <i>degraded</i>, I would almost"}

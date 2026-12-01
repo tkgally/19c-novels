@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nLESCAR. 133", "replace": "[[page 133]]"}
+{"find": "“Yes, I have,’ replied", "replace": "“Yes, I have,” replied"}
+{"find": "I have enjoyed myself,", "replace": "I <i>have</i> enjoyed myself,"}
+{"find": "« Yes, yes, that’s", "replace": "“Yes, yes, that’s"}
+{"find": "your position, you know,", "replace": "your <i>position</i>, you know,"}

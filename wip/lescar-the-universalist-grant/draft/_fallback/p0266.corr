@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n260 LESCAR.", "replace": "[[page 260]]"}
+{"find": "We badly want", "replace": "[[cont]]We badly want"}
+{"find": "“Tt would do so", "replace": "“It would do so"}
+{"find": "above all, it wi// do so,", "replace": "above all, it <i>will</i> do so,"}
+{"find": "“JT do not say", "replace": "“I do not say"}
+{"find": "world, if we will only remember that it is improvement we still want, and not subversion of the state of things.", "replace": "world, if <i>we</i> will only remember that it <i>is</i> improvement we still want, and not <i>subversion</i> of the state of things."}

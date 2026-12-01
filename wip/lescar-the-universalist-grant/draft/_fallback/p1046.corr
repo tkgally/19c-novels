@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n40 LESCAR,\n\nconcerns.", "replace": "[[page 40]]\n\n[[cont]] concerns."}
+{"find": "and my dream would die. The thought", "replace": "and my dream would <i>die</i>. The thought"}
+{"find": "May such he found among us!", "replace": "May such be found among us!"}
+{"find": "‘“As one such, I venture", "replace": "“As one such, I venture"}
+{"find": "that she seemed displeased,", "replace": "that she seemed displeased."}

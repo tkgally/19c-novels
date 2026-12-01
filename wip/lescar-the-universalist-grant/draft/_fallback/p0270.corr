@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n264 LESCAR.", "replace": "[[page 264]]"}
+{"find": "you did. And please,", "replace": "[[cont]]you did. And please,"}
+{"find": "while you are about it,", "replace": "while you <i>are</i> about it,"}
+{"find": "« And, believe me,", "replace": "“And, believe me,"}
+{"find": "“GracE IsapeL GRAEME, alias ‘GATE.’”", "replace": "[[right]] “G<sc>race</sc> I<sc>sabel</sc> G<sc>raeme</sc>, <i>alias</i> ‘G<sc>aie</sc>.’”"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n248 LESCAR.\n\n“My dear", "replace": "[[page 248]]\n\n“My dear"}
+{"find": "“T know I have,” said Donna. ‘Then there\n\n9\n\nis Temple Bar, where Wat Tyler", "replace": "“I know I have,” said Donna. “Then there is Temple Bar, where Wat Tyler——”"}
+{"find": "exclaimed .Lady Kellam,", "replace": "exclaimed Lady Kellam,"}
+{"find": "do not believe J want", "replace": "do not believe <i>I</i> want"}

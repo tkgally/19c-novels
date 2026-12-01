@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n142 LESCAR.\n\nthe opinions", "replace": "[[page 142]]\n\n[[cont]]the opinions"}
+{"find": "opinions you are so", "replace": "opinions <i>you</i> are so"}
+{"find": "they are better than", "replace": "they are <i>better</i> than"}
+{"find": "they are new. Avoid", "replace": "they are <i>new</i>. Avoid"}
+{"find": "with reverence— think soberly.", "replace": "with reverence—think soberly."}
+{"find": "You must sooner or", "replace": "You <i>must</i> sooner or"}
+{"find": "motives, ‘and feeling sure", "replace": "motives, and feeling sure"}

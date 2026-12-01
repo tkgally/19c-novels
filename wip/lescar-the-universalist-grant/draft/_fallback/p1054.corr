@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n48 LESCAR.\n\na moment the", "replace": "[[page 48]]\n\n[[cont]] a moment the"}
+{"find": "other political creeds. Ht puis?”", "replace": "other political creeds. <i>Et puis?</i>”"}
+{"find": "“Et puis, que voules-vous? The State is", "replace": "“<i>Et puis, que voulez-vous?</i> The State is"}
+{"find": "the nations, or the world as it will be", "replace": "the nations, or <i>the world</i> as it will be"}
+{"find": "children, will be unanimous compliance— compliance spring-", "replace": "children, will be <i>unanimous</i> compliance—compliance spring-"}

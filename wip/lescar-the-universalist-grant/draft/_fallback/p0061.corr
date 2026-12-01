@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nLESCAR. 55\n\nonce seen", "replace": "[[page 55]]\n\n[[cont]]once seen"}
+{"find": "and children knew 1 instinctively.", "replace": "and children knew it instinctively."}
+{"find": "made them over in toto to his care.", "replace": "made them over <i>in toto</i> to his care."}
+{"find": "upon him. “Duties” he called them,", "replace": "upon him. “<i>Duties</i>” he called them,"}

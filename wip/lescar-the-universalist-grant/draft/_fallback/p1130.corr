@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n124 LESCAR.\n\ndo you care about it?", "replace": "[[page 124]]\n\n[[cont]]do <i>you</i> care about it?"}
+{"find": "I cease to understand you. Strange,”", "replace": "I cease to understand <i>you</i>. Strange,”"}
+{"find": "“T wish I could inspire him,” she went on, passionately. ‘There is such", "replace": "“I wish I could inspire him,” she went on, passionately. “There is such"}
+{"find": "“Where ?—how?”’ Piers asked,", "replace": "“Where?—how?” Piers asked,"}
+{"find": "towards her. ‘‘What would you", "replace": "towards her. “What would you"}
+{"find": "what would you have us all, to do?”", "replace": "what would you have us <i>all</i>, to do?”"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n118 LESCAR.", "replace": "[[page 118]]"}
+{"find": "“Ts there a ‘but’?”", "replace": "“Is there a ‘<i>but</i>’?”"}
+{"find": "to her—‘“‘a", "replace": "to her—“a"}
+{"find": "“Piers, what can you mean?”’", "replace": "“Piers, what <i>can</i> you mean?”"}
+{"find": "“cc Do.”", "replace": "“Do.”"}
+{"find": "Of course, P’ve been", "replace": "Of course, I’ve been"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n80 LESCAR.\n\nlectual", "replace": "[[page 80]]\n\n[[cont]] lectual"}
+{"find": "grateful to hin! Goon.", "replace": "grateful to him! Go on."}
+{"find": "file of Fraser’s Magazine at Cambridge", "replace": "file of <i>Fraser’s Magazine</i> at Cambridge"}
+{"find": "spheres of durselves.”", "replace": "spheres of ourselves.”"}

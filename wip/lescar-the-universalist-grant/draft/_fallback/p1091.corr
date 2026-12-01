@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nLESCAR, 85\n\nthem.", "replace": "[[page 85]]\n\n[[cont]] them."}
+{"find": "make it withme. I want", "replace": "make it with me. I want"}
+{"find": "church and the chateau, and", "replace": "church and the château, and"}
+{"find": "Faustine, tomorrow? Let", "replace": "Faustine, to-morrow? Let"}
+{"find": "“Tf you like,", "replace": "“If you like,"}
+{"find": "“Bien! that is charming.", "replace": "“<i>Bien!</i> that is charming."}
+{"find": "garden of the chateau, and", "replace": "garden of the château, and"}
+{"find": "summer-day! Aw revoir, chére, au revoir,”", "replace": "summer-day! <i>Au revoir, chère, au revoir.</i>”"}

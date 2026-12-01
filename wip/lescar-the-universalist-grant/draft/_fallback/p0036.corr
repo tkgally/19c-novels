@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n30 LESCAR.\n\ngossip;", "replace": "[[page 30]]\n\n[[cont]]gossip;"}
+{"find": "happiness and childish glee. The goddess Reason", "replace": "happiness and childish glee.\n\nThe goddess Reason"}
+{"find": "“Come, Victor, come along,’ Lescar’s voice", "replace": "“Come, Victor, come along,” Lescar’s voice"}

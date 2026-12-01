@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n314 LESCAR,\n\nthe river", "replace": "[[page 314]]\n\n[[cont]]the river"}
+{"find": "Point du Jour, that-gate", "replace": "Point du Jour, that gate"}
+{"find": "file of sergents de ville, and", "replace": "file of <i>sergents de ville</i>, and"}

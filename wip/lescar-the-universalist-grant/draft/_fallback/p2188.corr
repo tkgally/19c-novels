@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n180 LESCAR,\n\noff to-night", "replace": "[[page 180]]\n\n[[cont]]off to-night"}
+{"find": "“Tghe? Like a Frenchman", "replace": "“Is he? Like a Frenchman"}
+{"find": "« Ah, exactly. Thereis young Dorringbroke. Ts the little Miss Graeme going to marry him?”’", "replace": "“Ah, exactly. There is young Dorringbroke. Is the little Miss Graeme going to marry him?”"}
+{"find": "«So says everybody.”", "replace": "“So says everybody.”"}
+{"find": "“« And everybody generally knows.”", "replace": "“And everybody generally knows.”"}
+{"find": "“T believe so; looks like it", "replace": "“I believe so; looks like it"}

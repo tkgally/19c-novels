@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n180 LESCAR.", "replace": "[[page 180]]"}
+{"find": "and then—he did not know how, he never", "replace": "and then—he did not know <i>how</i>, he never"}
+{"find": "“JT learnt in Germany,”", "replace": "“I learnt in Germany,”"}
+{"find": "« Ah, a chance thing:", "replace": "“Ah, a chance thing:"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n186 LESCAR.\n\nall these", "replace": "[[page 186]]\n\n[[cont]]all these"}
+{"find": "for you, and T could not stand", "replace": "for you, and I could not stand"}
+{"find": "“What, you feel for me, Piers?”’ she whispered", "replace": "“What, <i>you</i> feel for <i>me</i>, Piers?” she whispered"}
+{"find": "“Yes, you must know I could not", "replace": "“Yes, you <i>must</i> know I could not"}
+{"find": "with Victor, yow marry Sir", "replace": "with Victor, <i>you</i> marry Sir"}
+{"find": "“Piers, Piers!”’ said Donna", "replace": "“Piers, Piers!” said Donna"}
+{"find": "“do you really think that in all my life long I have ever cared for any one but—you?”’", "replace": "“do you <i>really</i> think that in all my life long I have ever cared for any one but—you?”"}
+{"find": "“T am so glad,” he said", "replace": "“I am so glad,” he said"}
+{"find": "“T am so happy,” she whispered", "replace": "“I am so happy,” she whispered"}
+{"find": "with Victor?” -", "replace": "with Victor?”"}

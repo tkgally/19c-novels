@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n70 LESCAR.\n\n", "replace": "[[page 70]]\n\n"}
+{"find": "Dax. ‘The times", "replace": "Dax. “The times"}
+{"find": "in your words.”", "replace": "in <i>your</i> words.”"}
+{"find": "“But truth, Pére Dax:", "replace": "“But truth, Père Dax:"}
+{"find": "Auber, ‘should", "replace": "Auber, “should"}
+{"find": "wrong,’’ said", "replace": "wrong,” said"}

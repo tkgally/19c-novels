@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n64 LESCAR.\n\n", "replace": "[[page 64]]\n\n"}
+{"find": "where we now sce a nation", "replace": "where we now see a nation"}
+{"find": "“Tt goes so slowly,” sionately. “‘We meet, we discuss, we scheme, we see visions of our success; but action is nowhere. Every one of you,” she continued, flashing her eyes upon them with angry scorn, “can talk, and\n\nexclaimed Faustine, pas-\n\nwrite, and speechify; not one of you can do.”", "replace": "“It goes so slowly,” exclaimed Faustine, passionately. “We meet, we discuss, we scheme, we see visions of our success; but action is nowhere. Every one of you,” she continued, flashing her eyes upon them with angry scorn, “can talk, and write, and speechify; not one of you can <i>do</i>.”"}

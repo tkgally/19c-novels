@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nLESCAR. 81\n\nis very difficult.", "replace": "[[page 81]]\n\n[[cont]] is very difficult."}
+{"find": "very difficult. | Bacon—inductive", "replace": "very difficult. Bacon—inductive"}
+{"find": "‘There! I knew I should", "replace": "“There! I knew I should"}
+{"find": "«“And Miss Graeme is quite right.", "replace": "“And Miss Graeme is quite right."}
+{"find": "“TI appreciate the thought", "replace": "“I appreciate the thought"}
+{"find": "in our minds.”\n\nVOL. III. G", "replace": "in our minds.”"}

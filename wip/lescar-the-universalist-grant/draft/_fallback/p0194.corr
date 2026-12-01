@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n188 LESCAR.\n\n", "replace": "[[page 188]]\n\n"}
+{"find": "“Tt seems to me,”", "replace": "[[cont]]“It seems to me,”"}
+{"find": "all of you do,’ continued Piers", "replace": "all of <i>you</i> do,” continued Piers"}
+{"find": "“T am sure", "replace": "“I am sure"}
+{"find": "German reflection at Konigstadt", "replace": "German reflection at Königstadt"}
+{"find": "“Tdeas you follow", "replace": "“Ideas you follow"}
+{"find": "“T can see into them", "replace": "“I can see into them"}
+{"find": "contending thought —a nucleus", "replace": "contending thought—a nucleus"}

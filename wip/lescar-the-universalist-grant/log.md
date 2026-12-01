@@ -4,7 +4,7 @@ IA: `lescaruniversali01gran` (Vol. I, 308 leaves), `lescaruniversali02gran` (Vol
 Eligibility: re-checked 2026-12-01: original English novel by Maria Margaret Grant (1841–1928), published anonymously in 3 vols. by Chapman and Hall (London, 1874) and reissued by Tauchnitz (1875) as *Victor Lescar*; neither title appears in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, or post-1914 reset print editions (only Palala/Kessinger POD scan replicas). Complete UIUC scans with `_jp2.zip` verified visually across all 25 contact sheets.
 
 ## Status
-Stage reached: Stage 1 (scan verification, Drive cache, cover crop) | Next step: Stage 2 (Pro drafting)
+Stage reached: Stage 2 (941/941 drafts normalized: 307 direct Pro + 634 `ocr_fallback.py`, 0 skipped patches) | Next step: Stage 3 (Flash second pass + blind Pro judge)
 
 ## Page map
 - **Volume I (`lescaruniversali01gran`, `p0000`–`p0307`, 308 leaves, `hidden_leaves: [0, 303, 304, 305, 306, 307]`):**
@@ -27,6 +27,8 @@ Stage reached: Stage 1 (scan verification, Drive cache, cover crop) | Next step:
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-01 | Gemini Pro | 307 | 38 batches (`batch-01`–`batch-38`); fast-bail after 2 consecutive recitation blocks |
+| Draft (fallback) | 2026-12-01 | Tesseract + Gemini Pro | 634 | `ocr_fallback.py` across 20 chunks + 4 small remainder chunks; 0 skipped patches after fixing 9 `.corr` mismatches; `check-draft` 941/941 complete, normalized |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

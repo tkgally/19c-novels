@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nLESCAR. 245\n\n“Yes,", "replace": "[[page 245]]\n\n“Yes,"}
+{"find": "really it is difficult", "replace": "really it <i>is</i> difficult"}
+{"find": "towards the fire. .\n", "replace": "towards the fire.\n"}
+{"find": "“Took at me, my dear,", "replace": "“Look at me, my dear,"}
+{"find": "what with Kensingtion and Bayswater,", "replace": "what with Kensington and Bayswater,"}

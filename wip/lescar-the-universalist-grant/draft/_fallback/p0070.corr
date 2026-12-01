@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n64 LESCAR.\n\nnimble", "replace": "[[page 64]]\n\n[[cont]]nimble"}
+{"find": "have seen. before.", "replace": "have seen before."}
+{"find": "went out ‘in that year 54", "replace": "went out in that year ’54"}
+{"find": "but, ‘‘Dieu sait,” as he cften ejaculated", "replace": "but, “Dieu sait,” as he often ejaculated"}
+{"find": "—but so it", "replace": "—but <i>so</i> it"}

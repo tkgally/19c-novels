@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n250 LESCAR.\n\ndrew the girl", "replace": "[[page 250]]\n\n[[cont]]drew the girl"}
+{"find": "those rosy lips of yours —you must", "replace": "those rosy lips of yours—you must"}
+{"find": "you will do ma mie—you will", "replace": "you will do <i>ma mie</i>—you will"}
+{"find": "I must have time to go", "replace": "I <i>must</i> have time to go"}
+{"find": "“Tyndal !—Huxley!", "replace": "“Tyndal!—Huxley!"}

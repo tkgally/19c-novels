@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n134 LESCAR.\n\n", "replace": "[[page 134]]\n\n"}
+{"find": "said Donna,” down in", "replace": "said Donna,[[corr ”|“]] down in"}
+{"find": "long way Ol,”", "replace": "long way off.”"}
+{"find": "“Where P” said Gaie.", "replace": "“Where?” said Gaie."}
+{"find": "«An old picture?”", "replace": "“An old picture?”"}
+{"find": "do you not know P— the fellows", "replace": "do you not know?—the fellows"}
+{"find": "‘Mors janua vite.’", "replace": "‘Mors janua vitæ.’"}
+{"find": "Ihad nothing else", "replace": "I had nothing else"}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nLESCAR. 75\n\n“Thank you", "replace": "[[page 75]]\n\n“Thank you"}
+{"find": "No, please do not come", "replace": "No, please <i>do</i> not come"}
+{"find": "“T like the words,”", "replace": "“I like the words,”"}
+{"find": "“T know what you mean,”", "replace": "“I know what you mean,”"}
+{"find": "“Tt is the pretty poem", "replace": "“It is the pretty poem"}
+{"find": "“Iam so fond", "replace": "“I am so fond"}
+{"find": "“T never heard", "replace": "“I never heard"}
+{"find": "music before,”’ said Gaie.", "replace": "music before,” said Gaie."}
+{"find": "“T dare say not,”", "replace": "“I dare say not,”"}

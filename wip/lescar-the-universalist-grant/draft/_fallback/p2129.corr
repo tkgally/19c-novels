@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nLESCAR. 12t\n\nsanctity", "replace": "[[page 121]]\n\n[[cont]]sanctity"}
+{"find": "words of Arndt, Korner, Uhland", "replace": "words of Arndt, Körner, Uhland"}
+{"find": "“Ah, France!” he replied, with a ring of tender pathos in his tone. ‘“France—is", "replace": "“Ah, France!” he replied, with a ring of tender pathos in his tone. “France—is"}
+{"find": "“And I would die for France:", "replace": "“And I would <i>die</i> for France:"}
+{"find": "the question unspoken.”", "replace": "the question [[corr unspoken.”|unspoken.]]"}

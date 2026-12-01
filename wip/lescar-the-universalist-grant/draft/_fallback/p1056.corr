@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n50 LESCAR,\n\neyes that", "replace": "[[page 50]]\n\n[[cont]] eyes that"}
+{"find": "“Mon ami,” said Bouchet", "replace": "“<i>Mon ami</i>,” said Bouchet"}
+{"find": "majestically on. On she must come", "replace": "majestically on. <i>On</i> she must come"}
+{"find": "fault ifmen rashly", "replace": "fault if men rashly"}
+{"find": "said Victor, ‘even if", "replace": "said Victor, “even if"}
+{"find": "Goddess of my land.”:", "replace": "Goddess of my land.”"}
+{"find": "“Fear not,’’ said Bouchet, loftily; “we reverence liberty as you do.” j", "replace": "“Fear not,” said Bouchet, loftily; “we <i>reverence</i> liberty as you do.”"}
+{"find": "the great inter-\n\nnational tongue.” « Abolished in many old", "replace": "the great international tongue.”\n\n“Abolished in many old"}

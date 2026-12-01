@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nLESCAR, 135\n\nunspoken, scarce", "replace": "[[page 135]]\n\n[[cont]]unspoken, scarce"}
+{"find": "entered the little salon, to find", "replace": "entered the little <i>salon</i>, to find"}
+{"find": "Societies of the ouvriers, where", "replace": "Societies of the <i>ouvriers</i>, where"}
+{"find": "other scenes —-scenes that", "replace": "other scenes—scenes that"}
+{"find": "comparison with the réunion at", "replace": "comparison with the <i>réunion</i> at"}
+{"find": "“T cannot approve, Faustine,”", "replace": "“I cannot approve, Faustine,”"}

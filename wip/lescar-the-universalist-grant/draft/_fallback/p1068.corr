@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n62 LESCAR.\n\nbut true to", "replace": "[[page 62]]\n\n[[cont]] but true to"}
+{"find": "to journalwriting and", "replace": "to journal-writing and"}
+{"find": "there is Eugéne de Valéry", "replace": "there is Eugène de Valéry"}
+{"find": "young officer. ‘Poor boy!", "replace": "young officer. “Poor boy!"}
+{"find": "Ah, Henri, mon cher!””", "replace": "Ah, Henri, <i>mon cher!</i>”"}
+{"find": "« Ah, Henri!”", "replace": "“Ah, Henri!”"}
+{"find": "prodigal!” eried Henri", "replace": "prodigal!” cried Henri"}
+{"find": "“Victor, mon ami, I thought", "replace": "“Victor, <i>mon ami</i>, I thought"}
