@@ -1,0 +1,108 @@
+{
+ "id": "john-and-i-betham-edwards",
+ "version": 1,
+ "date": "2026-12-01",
+ "title": "John and I",
+ "subtitle": "",
+ "short_title": "John and I",
+ "authors": [
+  {
+   "name": "Matilda Betham-Edwards",
+   "sort": "Betham-Edwards, Matilda",
+   "born": 1836,
+   "died": 1919
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1862,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Württemberg (Stuttgart, Cannstatt, and Ludwigsburg) and Hesse (Frankfurt and Homburg)",
+ "period": "Mid-19th century",
+ "subjects": [
+  "Germany",
+  "Stuttgart",
+  "Frankfurt",
+  "courtship and marriage"
+ ],
+ "summary": "Draft summary — to be completed after reading and verifying the full text.",
+ "source": {
+  "ia_identifier": "johni01beth",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   323
+  ],
+  "items": [
+   {
+    "ia_identifier": "johni01beth",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     323
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "johni02beth",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     335
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "johni03beth",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     351
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "Volume I’s half-title, the title pages and printer versos of Volumes II and III, and the publisher’s advertisements at the end of Volume III are omitted from the reading editions.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1007",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2007",
+   "title": "Volume III"
+  }
+ ]
+}

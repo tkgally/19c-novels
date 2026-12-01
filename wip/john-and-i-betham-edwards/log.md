@@ -1,0 +1,42 @@
+# John and I — Matilda Betham-Edwards (1862)
+
+IA: `johni01beth`, `johni02beth`, `johni03beth` (University of Illinois Urbana-Champaign; 328 + 340 + 356 = 1,024 prepared leaves; 975 leaves in transcription range incl. 1 blank verso `p0006`).
+Eligibility: re-checked 2026-12-01 — original 1862 English novel published anonymously in three volumes (London: Hurst and Blackett; by Matilda Betham-Edwards, 1836–1919). Complete 500 ppi UIUC scans with `_jp2.zip` for all 3 volumes; not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, VWWP, or Online Books Page (HathiTrust page images only); Open Library and web search show only 1862/1876 editions and Kessinger POD scan replicas.
+
+## Status
+Stage reached: Stage 1 (fetch, prep, full 26-sheet inspection, Drive cache, cover crop) | Next step: Stage 2 (Pro draft)
+
+## Page map
+- **Volume I (`johni01beth`, `p0000`–`p0327`, 328 leaves, 500 ppi):**
+  - `p0000` scanner frame · `p0001` blind-stamped cloth cover (untitled) · `p0002` UIUC bookplate · `p0003`–`p0004` blank front endpaper
+  - `p0005`–`p0006` half-title (`JOHN AND I.`) + blank verso
+  - `p0007`–`p0008` title page (`VOL. I.`, 4-line epigraph, Hurst and Blackett, 1862) + R. Born printer verso
+  - `p0009`–`p0318` body pp. `[1]`–`310` (Ch. I–XIV, ends `END OF VOL. I.` + R. Born colophon; footnotes on `p0026` and `p0048`)
+  - `p0319`–`p0327` blank rear endpapers, barcode back cover, color targets, end frames (no ads)
+- **Volume II (`johni02beth`, `p1000`–`p1339`, 340 leaves, 500 ppi):**
+  - `p1000`–`p1004` scanner frame, untitled blind-stamped cover, UIUC bookplate, blank front endpaper (no half-title)
+  - `p1005`–`p1006` Vol. II title page (`VOL. II.`) + R. Born printer verso
+  - `p1007`–`p1330` body pp. `[1]`–`324` (Ch. I–XVI, ends `END OF VOL. II.` + R. Born colophon)
+  - `p1331`–`p1339` blank rear leaves, barcode back cover, color targets, reference frames (no ads)
+- **Volume III (`johni03beth`, `p2000`–`p2355`, 356 leaves, 500 ppi):**
+  - `p2000`–`p2004` scanner frame, untitled blind-stamped cover, UIUC bookplate, blank front endpaper (no half-title)
+  - `p2005`–`p2006` Vol. III title page (`VOL. III.`) + R. Born printer verso
+  - `p2007`–`p2339` body pp. `[1]`–`333` (Ch. I–XX with printed duplicate `CHAPTER VI.` on `p2098` and `p2108`, plus `CONCLUSION.`, ends `THE END.` + R. Born colophon)
+  - `p2340` blank verso · `p2341`–`p2346` 6-page Hurst & Blackett Standard Library / Lodge’s Peerage advertisements (excluded) · `p2347`–`p2355` blank flyleaf, Scadding’s Library pastedown, barcode back cover, color targets, reference frames
+
+Scan check: all 26 contact sheets (`sheet-01.jpg`–`sheet-26.jpg`) and 40+ full-size leaves visually verified 2026-12-01; zero missing, duplicated, clipped, blurry, folded, or abraded text pages; zero internal `Delete` leaves; zero illustrations, vignettes, or ornaments.
+
+## Decisions
+- Cover image: Volume I’s title page (`p0007`, full-colour extraction) because the blind-stamped cloth cover (`p0001`) has no printed title.
+- Chapter openings use full cap + small caps (no drop caps), with centered printed page numbers at top (except unnumbered p. `[1]` of each volume). Omit the drop-head title `JOHN AND I.` and short rule above `CHAPTER I.` on `p0009`, `p1007`, and `p2007`.
+- Volume III’s printed duplicate `CHAPTER VI.` (`p2098` and `p2108`) is preserved as printed and noted in `notes_on_text`.
+- 6-page bound-in publisher advertisements at the end of Volume III (`p2341`–`p2346`) excluded from transcription (noted in `omitted_from_reading`).
+
+## Runs
+| Stage | Date | Model | Pages | Notes |
+|---|---|---|---|---|
+| Stage 1 (fetch, prep, inspect, Drive, cover) | 2026-12-01 | pro (2 subagents) | 1,024 leaves / 26 sheets | All 26 contact sheets verified spotless; 975 leaves selected (`p0005`–`p0318`, `p1005`–`p1330`, `p2005`–`p2339`) |
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
