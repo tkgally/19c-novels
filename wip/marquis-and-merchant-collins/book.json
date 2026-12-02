@@ -1,0 +1,79 @@
+{
+ "id": "marquis-and-merchant-collins",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "Marquis and Merchant",
+ "subtitle": "",
+ "short_title": "Marquis and Merchant",
+ "authors": [
+  {
+   "name": "Mortimer Collins",
+   "sort": "Collins, Mortimer",
+   "born": 1827,
+   "died": 1876
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1871,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Berkshire (Ashridge Manor, Rothcastle, and Wyvern Grange), London, Cheshire, and Devonshire",
+ "period": "c. 1870",
+ "subjects": [
+  "English country houses",
+  "aristocracy and commerce",
+  "courtship",
+  "chess",
+  "London society"
+ ],
+ "summary": "Draft summary — to be completed after transcription and reading of the novel.",
+ "source": {
+  "ia_identifier": "marquismerchant01coll",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 337, 338, 339, 340, 341],
+  "items": [
+   {
+    "ia_identifier": "marquismerchant01coll",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 337, 338, 339, 340, 341],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "marquismerchant02coll",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 325, 326, 327, 328, 329],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "marquismerchant03coll",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 343, 344, 345, 346, 347],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles and the title pages and printer’s colophons of Volumes II and III are in the JSON only; the sixteen-page January 1871 Hurst and Blackett catalogue at the end of Volume III is omitted.",
+ "notes_on_text": [
+  "First published in three volumes in 1871; combined here into a single digital volume."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "front", "reading": false, "title": "Half-Title"},
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0009", "kind": "dedication", "title": "Dedication"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+  {"at": "p2005", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"}
+ ],
+ "parts": [
+  {"before": "p0011", "title": "Volume I"},
+  {"before": "p1009", "title": "Volume II"},
+  {"before": "p2007", "title": "Volume III"}
+ ]
+}
