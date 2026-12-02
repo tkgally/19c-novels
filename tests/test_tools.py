@@ -523,6 +523,21 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
             self.assertEqual(len(hits), 1)
             self.assertIn("forgotten sentence", hits[0][3])
 
+    def test_norm_page_inserts_blank_line_after_page_marker(self):
+        import normalize
+        self.assertEqual(
+            normalize.norm_page("[[page 42]]\nFirst paragraph.\n"),
+            "[[page 42]]\n\nFirst paragraph.\n",
+        )
+        self.assertEqual(
+            normalize.norm_page("[[page ?]]\n[[blank]]\n"),
+            "[[page ?]]\n\n[[blank]]\n",
+        )
+        self.assertEqual(
+            normalize.norm_page("[[page 42]]\n\nAlready spaced.\n"),
+            "[[page 42]]\n\nAlready spaced.\n",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

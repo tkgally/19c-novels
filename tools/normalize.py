@@ -50,6 +50,7 @@ def norm_page(t):
         ln = ln.replace("[[cont]] ", "[[cont]]") if ln.startswith("[[cont]] ") else ln
         out.append(ln)
     t = "\n".join(out)
+    t = re.sub(r"^(\[\[page [^\]]*\]\])\n(?!\n)", r"\1\n\n", t)
     t = re.sub(r"\n{3,}", "\n\n", t)
     return t.strip() + "\n"
 
