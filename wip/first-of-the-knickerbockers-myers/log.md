@@ -1,0 +1,27 @@
+# The First of the Knickerbockers: A Tale of 1673 — P. Hamilton Myers (1849)
+
+IA: `firstofknickerbo00myerrich` (University of California Libraries / CDL; 252 prepared leaves, 500 ppi).
+Eligibility: checked 2026-12-02: original English historical novel published in 1848–1849 (New-York: George P. Putnam; London: Putnam’s American Agency, J. Chapman, 1849, Second Edition; copyright 1848; by Peter Hamilton Myers, 1812–1878); complete 500 ppi UC Berkeley scan with `_jp2.zip`; no free digital reading edition elsewhere; no post-1914 non-POD print edition.
+
+## Status
+Stage reached: Stage 1 (scan inspection, Drive cache, cover) | Next step: Stage 2 draft (`Model: "pro"`)
+
+## Page map
+- `p0000` scanner platen (`Delete`/`false`) · `p0001` plain blind-stamped cloth cover with UC barcode (untitled) · `p0002` UC bookplate · `p0003`–`p0012` blank front flyleaves.
+- `p0013` title page (`cover.jpg`; includes 6-line Dutch epigraph from E. Nieuwenhof’s Ode) · `p0014` copyright (1848) & Edward O. Jenkins printer verso · `p0015` dedication (“To Washington Irving, Esq.”) · `p0016` blank verso (`[[blank]]`) · `p0017`–`p0018` Preface (`[v]`–`vi`, dated New York, October, 1848) · `p0019`–`p0232` novel text, printed pp. `[9]`–`222` (Ch. I–XXI, ending “THE END.”; note pp. `[7]`–`[8]` omitted in 2nd-edition prelims when 1848 body plates starting at `[9]` were reissued without a half-title).
+- `p0233`–`p0241` blank verso & back flyleaves · `p0242`–`p0243` operator hands (`Delete`/`false`) · `p0244`–`p0246` circulation slip, pocket, back cover · `p0247`–`p0251` platen & calibration cards.
+- Transcribed range: `p0013-p0232` (`220` leaves incl. `1` blank verso `p0016`).
+- Scan check: all 7 contact sheets (`sheet-01`–`sheet-07`) and 35+ full-size leaves visually verified 2026-12-02; problems: none (zero missing, duplicated, clipped, or obscured leaves).
+
+## Decisions
+- Front cover `p0001` is plain blind-stamped cloth with no printed title; title page `p0013` used as `images/cover.jpg`.
+- No illustrations or pictorial ornaments (plain/wavy typographic rules only).
+- Chapter openings use an initial capital followed by small caps (`T<sc>he</sc>`), confirmed on `p0019.jpg`.
+
+## Runs
+| Stage | Date | Model | Pages | Notes |
+|---|---|---|---|---|
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|

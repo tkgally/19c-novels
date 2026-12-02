@@ -1,0 +1,60 @@
+{
+ "id": "first-of-the-knickerbockers-myers",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "The First of the Knickerbockers",
+ "subtitle": "A Tale of 1673",
+ "short_title": "The First of the Knickerbockers",
+ "authors": [
+  {
+   "name": "P. Hamilton Myers",
+   "sort": "Myers, P. Hamilton",
+   "born": 1812,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "George P. Putnam",
+ "year": 1849,
+ "volumes": 1,
+ "edition_statement": "Second edition (first published 1848)",
+ "setting": "New York (New Amsterdam) and the Hudson River valley",
+ "period": "1673 (Dutch recapture of New York)",
+ "subjects": [
+  "colonial New York",
+  "Dutch Americans",
+  "historical romance",
+  "1673"
+ ],
+ "summary": "Draft summary to be completed in Stage 4.",
+ "source": {
+  "ia_identifier": "firstofknickerbo00myerrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [0]
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0013",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface",
+   "title": "Preface"
+  }
+ ]
+}
