@@ -4,7 +4,7 @@ IA: `firstofknickerbo00myerrich` (University of California Libraries / CDL; 252 
 Eligibility: checked 2026-12-02: original English historical novel published in 1848–1849 (New-York: George P. Putnam; London: Putnam’s American Agency, J. Chapman, 1849, Second Edition; copyright 1848; by Peter Hamilton Myers, 1812–1878); complete 500 ppi UC Berkeley scan with `_jp2.zip`; no free digital reading edition elsewhere; no post-1914 non-POD print edition.
 
 ## Status
-Stage reached: Stage 1 (scan inspection, Drive cache, cover) | Next step: Stage 2 draft (`Model: "pro"`)
+Stage reached: Stage 2 draft complete (220/220 Pro direct, 0 blocks, 0 fallback) | Next step: Stage 3 second-pass verification (`Model: "flash"`)
 
 ## Page map
 - `p0000` scanner platen (`Delete`/`false`) · `p0001` plain blind-stamped cloth cover with UC barcode (untitled) · `p0002` UC bookplate · `p0003`–`p0012` blank front flyleaves.
@@ -21,6 +21,7 @@ Stage reached: Stage 1 (scan inspection, Drive cache, cover) | Next step: Stage 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-02 | Gemini Pro | 220 direct (0 fallback) | 9 parallel Pro drafters (`batch-01`–`batch-09`), `0` recitation blocks, `check-draft` `220/220` complete, normalized |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
