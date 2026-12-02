@@ -7,7 +7,8 @@
 
 ## Status
 
-- **Stage 1 (Get, Inspect, Cache):** complete (2026-12-02). All 27 contact sheets and 80 full-size leaves visually verified. Starting Stage 2 (Pro draft).
+- **Stage 1 (Get, Inspect, Cache):** complete (2026-12-02). All 27 contact sheets and 80 full-size leaves visually verified. 22 zip parts cached in Drive subfolder `professions-tayleure` (`1W6C6lVWPC4YwOCHFuJsoswyWUnqU0s-w`).
+- **Stage 2 (Draft):** complete (2026-12-02). 994/994 leaves drafted directly by Gemini Pro (`0` recitation blocks, `0` fallback pages) and normalized. Starting Stage 3 (independent Gemini Flash second pass).
 
 ## Leaf / page map
 
