@@ -1,0 +1,5 @@
+judge gemini-pro: 10 spots on 10 pages: {'verified': 7, 'draft': 3}
+p0121 #1 [verified, sure: low] draft ' the parlourmaid for bri' | verified ' the parlour-maid for bri' | judge reads ' the parlour-maid for bri'
+p0288 #1 [draft, sure: high] draft 'elaire’s colossal Venus' | verified 'elaire’s collossal Venus' | judge reads 'elaire’s colossal Venus'
+p0289 #1 [draft, sure: high] draft 'sc>rinted by</sc> W<sc>illiam</sc> C<sc>lowes and</sc> S<sc>ons</sc>, L<sc>imited</sc>, L<sc>ondon and</sc> B<sc>eccles</sc>.' | verified 'sc>rinted by william clowes and sons, limited, london and beccles</sc>.' | judge reads 'sc>rinted by</sc> W<sc>illiam</sc> C<sc>lowes and</sc> S<sc>ons</sc>, L<sc>imited</sc>, L<sc>ondon and</sc> B<sc>eccles</sc>.'
+p1135 #1 [draft, sure: medium] draft 'e’s terrible angry.”' | verified 'e’s terrible, angry.”' | judge reads 'e’s terrible angry.”'
