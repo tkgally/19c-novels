@@ -1,0 +1,124 @@
+{
+ "id": "dimplethorpe-tabor",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "Dimplethorpe",
+ "subtitle": "",
+ "short_title": "Dimplethorpe",
+ "authors": [
+  {
+   "name": "Eliza Tabor",
+   "sort": "Tabor, Eliza",
+   "born": 1835,
+   "died": 1914
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1880,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Dimplethorpe (a fictional village in East Warrenshire, twenty miles northeast of London), London, and Paris",
+ "period": "1870s (c. 1875)",
+ "subjects": [
+  "English village life",
+  "artists and portraiture",
+  "class and marriage",
+  "London and Paris"
+ ],
+ "summary": "Published anonymously in three volumes in 1880 by Eliza Tabor Stephenson (1835–1914), Dimplethorpe is set in a small fictional village in East Warrenshire twenty miles northeast of London, with later scenes in London and Paris, in the mid-1870s. Philip Hathaway, the artistically gifted son of a village basket-maker, grows up alongside Audrey Ferguson, daughter of the local Nonconformist minister, and studies painting with the help of the kindly retired soldier General Burnaby and his sister. As Philip gains recognition in London and Paris, his friendship with the worldly Mrs. Haythorne and her circle tests his loyalty to Audrey and to his village roots.",
+ "source": {
+  "ia_identifier": "dimplethorpe01tabo",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0],
+  "items": [
+   {
+    "ia_identifier": "dimplethorpe01tabo",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "dimplethorpe02tabo",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "dimplethorpe03tabo",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the title pages and printer’s imprints of Volumes II and III, and the trailing sixteen-page publisher’s catalogue are excluded from the reading editions.",
+ "notes_on_text": [
+  "Seven hundred and ninety-eight pages across Volumes I–III (recorded in fallback.json, chiefly Vol. I pp. 21–70, 77, 84–146, 152–296, and 305–310; Vol. II pp. [1]–57, 69–282, 290, and 293–304; and Vol. III pp. [1]–49, 51–199, and 231–274) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py) after an automated recitation filter blocked direct drafting; all pages went through the same independent Gemini Flash second pass and audit pipeline.",
+  "The blank half-title versos of Volumes I–III (p0006, p1006, and p2006) carry only the Internet Archive’s 2010 digitization notice and are transcribed as blank pages; the sixteen-page Hurst and Blackett catalogue at the end of Volume III (p2311–p2326) is excluded.",
+  "Volume I Chapter XIX (p. 240, leaf p0248) is misnumbered “CHAPTER IX.” in the original print; the printed heading is preserved.",
+  "Unmistakable printer’s errors (turned or wrong letters, stray or omitted quotation marks, and a spurious mid-sentence period) are corrected and recorded in the JSON with [[corr]] markup."
+ ],
+ "keep_hyphens": [
+  "p0132",
+  "p1085",
+  "p1164",
+  "p2097",
+  "p2181",
+  "p2200",
+  "p2201"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-02",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}

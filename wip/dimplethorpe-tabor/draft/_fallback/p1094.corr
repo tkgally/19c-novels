@@ -1,7 +1,0 @@
-{"find": "[[page ?]]\n\n86 DIMPLETHORPE.\n\nand a chat", "replace": "[[page 86]]\n\n[[cont]]and a chat"}
-{"find": "Of course it is", "replace": "Of <i>course</i> it is"}
-{"find": "““Well, yes,”", "replace": "“Well, yes,”"}
-{"find": "sauciness. ‘As Miss", "replace": "sauciness. “As Miss"}
-{"find": "“‘T daresay", "replace": "“I daresay"}
-{"find": "teach you a", "replace": "teach <i>you</i> a"}
-{"find": "For one thing, I\n\nmean to teach youto draw", "replace": "For one thing, I mean to teach you to draw"}
