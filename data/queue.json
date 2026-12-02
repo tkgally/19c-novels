@@ -1066,8 +1066,9 @@
    "period": "1860s to early 1870s",
    "from": "blog_2021",
    "blog_2021": 49,
-   "status": "queued",
-   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (400/500/400 ppi; 292+316+328=936 images; Chapman and Hall 1872; Vol. I–III title pages verified in order, ending cleanly at pp. 272, 298, and 311 with “END OF BOOK THE FIRST.”, “END OF BOOK THE SECOND.”, and “THE END.”; Vol. III leaves 16–17 are marked Delete in _scandata.xml but verified present in _jp2.zip and continuous in _djvu.xml as printed pp. 9–10). Rule 2: English novel, 1872. Rule 3: not in PG (pg_catalog.csv lists 24 Yates titles, excluding Castaway), Standard Ebooks, Wikisource, Faded Page, CWW, OBP reading editions (OBP hits are juvenile novels by Webster & Emerson), Dickens Journals Online (All the Year Round index stops at NS Vol. IV, 1870), or quoted-phrase Google searches. Rule 4: Open Library, VFRG, and Google show only 1871–82 editions (All the Year Round serial, Chapman & Hall 1872, Tauchnitz 1872, Chatto 1882) and Creative Media Partners 2021 POD; no post-1914 non-POD print edition found. Rule 5: Edmund Hodgson Yates (1831–1894) died over 70 years ago."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (400/500/400 ppi; 292+316+328=936 images; Chapman and Hall 1872; Vol. I–III title pages verified in order, ending cleanly at pp. 272, 298, and 311 with “END OF BOOK THE FIRST.”, “END OF BOOK THE SECOND.”, and “THE END.”; Vol. III leaves 16–17 are marked Delete in _scandata.xml but verified present in _jp2.zip and continuous in _djvu.xml as printed pp. 9–10). Rule 2: English novel, 1872. Rule 3: not in PG (pg_catalog.csv lists 24 Yates titles, excluding Castaway), Standard Ebooks, Wikisource, Faded Page, CWW, OBP reading editions (OBP hits are juvenile novels by Webster & Emerson), Dickens Journals Online (All the Year Round index stops at NS Vol. IV, 1870), or quoted-phrase Google searches. Rule 4: Open Library, VFRG, and Google show only 1871–82 editions (All the Year Round serial, Chapman & Hall 1872, Tauchnitz 1872, Chatto 1882) and Creative Media Partners 2021 POD; no post-1914 non-POD print edition found. Rule 5: Edmund Hodgson Yates (1831–1894) died over 70 years ago.",
+   "started": "2026-12-02"
   }
  ],
  "rejected": [
