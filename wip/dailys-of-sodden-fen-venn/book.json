@@ -1,0 +1,81 @@
+{
+ "id": "dailys-of-sodden-fen-venn",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "The Dailys of Sodden Fen",
+ "subtitle": "",
+ "short_title": "The Dailys of Sodden Fen",
+ "authors": [
+  {
+   "name": "Susannah C. Venn",
+   "sort": "Venn, Susannah C.",
+   "born": 1843,
+   "died": 1931
+  }
+ ],
+ "place": "London",
+ "publisher": "Richard Bentley and Son",
+ "year": 1884,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Lincolnshire fens (Slumsby and Cutthorpe), a pottery and tile factory district, and London",
+ "period": "Mid-to-late 19th century",
+ "subjects": [
+  "Lincolnshire fens",
+  "rural life",
+  "family inheritance",
+  "land drainage",
+  "Victorian society"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "dailysofsoddenfe01venn",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 120, 121, 230, 231, 325, 326, 327, 328, 329],
+  "items": [
+   {
+    "ia_identifier": "dailysofsoddenfe01venn",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 120, 121, 230, 231, 325, 326, 327, 328, 329],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "dailysofsoddenfe02venn",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 305, 306, 307, 308, 309],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "dailysofsoddenfe03venn",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 296, 297, 331, 332, 333, 334, 335],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The printed tables of contents, the title pages of Volumes II and III, the owner’s pasted-in newspaper clippings and manuscript notes in the copy scanned, and the one-page publisher’s advertisement at the end of Volume III are omitted from the reading editions (the printed contents and Volume II and III title pages remain in the JSON).",
+ "notes_on_text": [
+  "First published anonymously (“By the author of ‘Four Crotchets to a Bar,’ etc.”) in three volumes in 1884; combined here into a single digital volume.",
+  "Transcribed from the University of Illinois Urbana-Champaign copy at the Internet Archive (dailysofsoddenfe01venn, dailysofsoddenfe02venn, and dailysofsoddenfe03venn). Six defective or uncropped duplicate scan leaves marked Delete in the archive metadata (Volume I p0120–p0121 duplicating pp. 106–107, p0230–p0231 duplicating pp. 214–215, and Volume III p2296–p2297 duplicating pp. 286–287) are omitted in favour of the clean scans."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0009", "kind": "titlepage"},
+  {"at": "p0011", "kind": "contents", "reading": false, "title": "Contents of Vol. I"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+  {"at": "p1007", "kind": "contents", "reading": false, "title": "Contents of Vol. II"},
+  {"at": "p2005", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"},
+  {"at": "p2007", "kind": "contents", "reading": false, "title": "Contents of Vol. III"}
+ ],
+ "parts": [
+  {"before": "p0013", "title": "Volume I"},
+  {"before": "p1009", "title": "Volume II"},
+  {"before": "p2009", "title": "Volume III"}
+ ]
+}
