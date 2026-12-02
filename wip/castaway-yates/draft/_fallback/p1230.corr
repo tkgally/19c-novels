@@ -1,4 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 220]]"}
-{"find": "220 CASTAWAY.\n\nI go on?", "replace": "[[cont]]I go on?"}
-{"find": "‘As you will, said Mrs.", "replace": "‘As you will,’ said Mrs."}
-{"find": "\n\n* =", "replace": ""}

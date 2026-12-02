@@ -1,4 +1,0 @@
-{"find": "[[page ?]]\n\n10 CASTAWAY.\n\nsame way", "replace": "[[page 10]]\n\n[[cont]]same way"}
-{"find": "‘Who is that 7”", "replace": "‘Who is that?’"}
-{"find": "billiard-room, you recollect?", "replace": "billiard-room, you recollect?’"}
-{"find": "‘T recollect!", "replace": "‘I recollect!"}

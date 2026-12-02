@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 123]]"}
-{"find": "SCENE: A STREET IN LYONS. 123 a boy’s", "replace": "[[cont]]a boy’s"}
-{"find": "since I addressed? you six", "replace": "since I addressed you six"}
-{"find": "Your affectionate son, Groree Herior.", "replace": "[[right]] Your affectionate son,\n\n[[right]] <sc>George Heriot.</sc>"}
-{"find": "and the scene- painter, Gerald", "replace": "and the scene-painter, Gerald"}

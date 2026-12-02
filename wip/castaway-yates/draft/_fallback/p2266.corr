@@ -1,4 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 256]]"}
-{"find": "256 CASTAWAY.\n\n", "replace": ""}
-{"find": "‘Sir’ cried", "replace": "‘Sir,’ cried"}
-{"find": "‘Cela nempéche pas, muttered", "replace": "‘<i>Cela n’empêche pas</i>,’ muttered"}
