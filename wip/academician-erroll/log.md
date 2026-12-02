@@ -4,7 +4,7 @@ IA: `academician01erro`, `academician02erro`, `academician03erro` (University of
 Eligibility: re-checked 2026-12-01: original English novel published in 1888 (London: Richard Bentley and Son, 3 vols., first ed.; pseudonym of Henry Charles Zerffi, 1851–1915). Complete UIUC scans with `_jp2.zip` for all 3 volumes; zero pagination gaps and zero internal `Delete` leaves. Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page; no post-1914 non-POD print edition (only BL Historical Print / Creative Media Partners POD scan replicas). Author died 1915 (>70 years ago).
 
 ## Status
-Stage reached: Stage 1 (fetched, all 23 contact sheets + 127 full leaves verified, Drive cache uploaded, cover extracted) | Next step: Stage 2 (Pro draft)
+Stage reached: Stage 2 (836/836 draft normalized: 512 Pro direct + 324 `ocr_fallback.py` with 0 skipped patches; 70 ornaments cropped & visually verified) | Next step: Stage 3 (Flash second pass + blind Pro judge)
 
 ## Page map
 - **Volume I (`academician01erro`, `p0000`–`p0301`, 302 leaves; transcribe `p0009`–`p0289` = 281 leaves):**
