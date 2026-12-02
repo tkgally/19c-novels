@@ -1078,6 +1078,161 @@
    "started": "2026-12-02",
    "version": 1,
    "published": "2026-12-02"
+  },
+  {
+   "slug": "vale-of-glendor-cartwright",
+   "title": "The Vale of Glendor; or, Memoirs of Emily Westbrook",
+   "author": "Mrs. H. Cartwright",
+   "year": 1785,
+   "volumes": 2,
+   "ia": "valeofglendororm01west",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "valeofglendororm01west"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "valeofglendororm02west"
+    }
+   ],
+   "images": 490,
+   "setting": "Scotland (the Vale of Glendor in North Britain) and Britain",
+   "period": "Late 18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-02: Rule 1: UIUC 400 ppi scans on IA with _jp2.zip for both volumes (252 + 238 = 490 images; Vol. 1 pp. [1]-236 'End of the First Volume.' + Errata, internal Delete leaves 226-227 verified continuous in _djvu.xml as printed pp. 219-220; Vol. 2 pp. [1]-219 'FINIS.' + F. Noble ad, zero internal deletes; zero arabic_gaps in either volume; printed with long s). Rule 2: Original English novel (published anonymously under the fictional heroine/narrator Emily Westbrook, attributed to Mrs. H. Cartwright, fl. 1776-1787; London: F. Noble, 1785). Rule 3: Not in PG (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, CWW, Chawton House, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library (OL15365126W) and Google show only 1785 F. Noble and modern POD replicas (Palala/Creative Media Partners). Rule 5: 1785 <= 1913."
+  },
+  {
+   "slug": "corasmin-murray",
+   "title": "Corasmin; or, The Minister: A Romance",
+   "author": "Hugh Murray",
+   "year": 1814,
+   "volumes": 3,
+   "ia": "corasminorminist01murr",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "corasminorminist01murr"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "corasminorminist02murr"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "corasminorminist03murr"
+    }
+   ],
+   "images": 854,
+   "setting": "Fictionalized Kashmir (northern Asia)",
+   "period": "Unspecified historical (pre-Mughal)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-02: Rule 1: UIUC 500 ppi scans on IA with _jp2.zip for all 3 volumes (294 + 264 + 296 = 854 images; Vol. 1 pp. [1]-269 'END OF VOLUME FIRST.', zero internal deletes; Vol. 2 pp. [1]-243 'END OF VOLUME SECOND.', internal Delete leaves 192-193 verified continuous in _djvu.xml as printed pp. 183-184; Vol. 3 pp. [1]-275 'FINIS.', zero internal deletes; zero arabic_gaps across all 3 volumes; modern round s). Rule 2: Original English epistolary romance (published anonymously 'By the Author of \"The Swiss Emigrants\"', attributed to Hugh Murray, 1779-1846; London: Longman, Hurst, Rees, Orme, and Brown, 1814). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, Chawton House, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1814 Longman and modern POD replicas (Palala Press / Creative Media Partners / Gale NCCO Print Editions). Rule 5: 1814 <= 1913."
+  },
+  {
+   "slug": "mr-warrenne-wallace",
+   "title": "Mr. Warrenne, the Medical Practitioner",
+   "author": "Ellen Wallace",
+   "year": 1848,
+   "volumes": 3,
+   "ia": "mrwarrennemedica01wall",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "mrwarrennemedica01wall"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "mrwarrennemedica02wall"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "mrwarrennemedica03wall"
+    }
+   ],
+   "images": 968,
+   "setting": "Rural southern England (Erlsmede, about forty miles from London)",
+   "period": "Early to mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-02: Rule 1: UIUC 500 ppi scans on IA with _jp2.zip for all 3 volumes (316 + 326 + 326 = 968 images; Vol. 1 pp. [1]-295 'END OF VOL I.', zero internal deletes; Vol. 2 pp. [1]-305 'END OF VOL. II,', internal Delete leaves 184-185 verified continuous in _djvu.xml as printed pp. 175-176; Vol. 3 pp. [1]-305 'THE END.', internal Delete leaves 108-109 and 116-117 verified continuous in _djvu.xml as printed pp. 99-100 and 107-108; zero arabic_gaps). Rule 2: Original English novel (published anonymously 'By the Author of \"Constance D’Oyley,\" \"Margaret Capel,\" &c.', attributed to Ellen Wallace; London: Richard Bentley, 1848; serialized uncredited in The Argosy in 1893). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, CWW, Chawton House, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1848 Bentley and Forgotten Books Classic Reprint POD. Rule 5: 1848 <= 1913."
+  },
+  {
+   "slug": "first-of-the-knickerbockers-myers",
+   "title": "The First of the Knickerbockers: A Tale of 1673",
+   "author": "P. Hamilton Myers",
+   "year": 1849,
+   "volumes": 1,
+   "ia": "firstofknickerbo00myerrich",
+   "images": 248,
+   "setting": "New Amsterdam / New York",
+   "period": "1673 (Dutch-English colonial transition)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-02: Rule 1: UC Berkeley (CDL) 500 ppi scan on IA with _jp2.zip (248 images; 2nd edition, New York: George P. Putnam, 1849, c. 1848; pp. [9]-222 'THE END.'; zero arabic_gaps; internal Delete leaves 242-243 verified in _djvu.xml as rear library circulation slip after 'THE END.'; 1st ed. 1848 also on IA as firstofknickerbock00myeriala without scandata). Rule 2: Original American historical novel in English by Peter Hamilton Myers (1812-1878). Rule 3: Not in PG, Standard Ebooks, English Wikisource (redlink Index only, 0 pages), Faded Page, Penn Online Books Page, or Wright American Fiction; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1848-1867 editions and modern POD replicas (Kessinger, Nabu, Hansebooks, Sabin Americana). Rule 5: 1849 <= 1913."
+  },
+  {
+   "slug": "bush-girls-romance-nisbet",
+   "title": "A Bush Girl’s Romance: A Novel",
+   "author": "Hume Nisbet",
+   "year": 1895,
+   "volumes": 1,
+   "ia": "bushgirlsromance00nisb",
+   "images": 330,
+   "setting": "Western Australia (outback desert, Turro-side and Crocodile stations)",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-02: Rule 1: University of Toronto (Fisher) 360 ppi scan on IA with _jp2.zip (330 images; 2nd edition, London: F. V. White & Co., 1895, Preface dated 1894; pp. [1]-312 'THE END' plus rear ads; zero internal deletes, zero arabic_gaps; note decorative title-page lettering has noisy raw OCR while body text is crisp). Rule 2: Original English-language novel set in Western Australia by James Hume Nisbet (1849-1923). Rule 3: Not in PG, PG Australia, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, AustLit/SETIS, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1894/1895 F. V. White and British Library Historical Print Editions POD. Rule 5: 1895 <= 1913."
+  },
+  {
+   "slug": "black-curtain-loughead",
+   "title": "The Black Curtain",
+   "author": "Flora Haines Loughead",
+   "year": 1898,
+   "volumes": 1,
+   "ia": "blackcurtain00loug",
+   "images": 386,
+   "setting": "California Coast Range (the Vernal Hills) and city concert hall",
+   "period": "Late 19th century (1890s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-02: Rule 1: Boston Public Library 360 ppi scan on IA with _jp2.zip (386 images; zero internal deletes, zero arabic_gaps; prose verified complete in _djvu.xml/txt pp. [1]-369 ending cleanly above Houghton Mifflin / Riverside Press colophon). Rule 2: Original American novel in English by Flora Haines Loughead (1855-1943; Boston & New York: Houghton, Mifflin and Company, 1898). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, CWW, or UMich/Indiana digital text repositories; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1898 Houghton Mifflin and modern POD reprints (Kessinger, Forgotten Books, Creative Media Partners). Rule 5: 1898 <= 1913."
+  },
+  {
+   "slug": "claybornes-sage",
+   "title": "The Claybornes: A Romance of the Civil War",
+   "author": "William Sage",
+   "year": 1902,
+   "volumes": 1,
+   "ia": "claybornesromanc00sage",
+   "images": 430,
+   "setting": "Virginia and the American South",
+   "period": "American Civil War (1861-1865) and 1890s epilogue",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-02: Rule 1: Boston Public Library 360 ppi scan on IA with _jp2.zip (430 images; internal Delete leaves 11-12 verified in _djvu.xml as copyright and dedication pages; single scandata arabic_gap 361->360 at leaves 379-380 verified continuous in _djvu.xml across pp. 360-363; prose complete through p. 411 above Riverside Press colophon; illustrated). Rule 2: Original American historical novel in English by William Sage (b. 1864; Boston & New York: Houghton, Mifflin and Company, 1902). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or DocSouth; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1902 Houghton Mifflin and POD replicas (Wentworth Press / Noon / Books-A-Million). Rule 5: 1902 <= 1913."
+  },
+  {
+   "slug": "mr-salt-payne",
+   "title": "Mr. Salt: A Novel",
+   "author": "Will Payne",
+   "year": 1903,
+   "volumes": 1,
+   "ia": "mrsaltnovel00payn",
+   "images": 362,
+   "setting": "Chicago and southern Illinois (Coal Valley)",
+   "period": "1890s (1893 World’s Columbian Exposition and Panic of 1893)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-02: Rule 1: Boston Public Library 360 ppi scan on IA with _jp2.zip (362 images; internal Delete leaves 13-14 verified in _djvu.xml as copyright and illustration-list pages; 3 scandata arabic_gaps at leaves 58-59, 200-201, and 324-325 verified continuous in _djvu.xml across pp. 39-42, 179-182, and 301-304; prose complete pp. [1]-330 above Riverside Press colophon; 4 illustrations by Charles H. White). Rule 2: Original American novel in English by Will Payne (1865-1954; Boston & New York: Houghton, Mifflin and Company, October 1903). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or UMich/Indiana repositories; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1903/1904 Houghton Mifflin and Kessinger POD. Rule 5: 1903 <= 1913."
+  },
+  {
+   "slug": "white-passion-teetgen",
+   "title": "A White Passion",
+   "author": "Ada B. Teetgen",
+   "year": 1912,
+   "volumes": 1,
+   "ia": "whitepassion00teet",
+   "images": 356,
+   "setting": "Rural Alberta, Canada (‘Finlay’ / Islay prairie settlement)",
+   "period": "Early 20th century (c. 1910s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-02: Rule 1: University of Toronto (Fisher) 500 ppi scan on IA with _jp2.zip (356 images; zero internal deletes, zero arabic_gaps; pp. xv + [1]-329 ending 'THE END' and Wells Gardner, Darton & Co. imprint; strictly prefer whitepassion00teet over microform IA scan P003818). Rule 2: Original English-language Canadian prairie hospital novel by Ada Bessie Teetgen (Toronto: Bell & Cockburn, Dec. 1912). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (only HathiTrust US-access page images), or CWW; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library OL7641933W shows only 1912 Bell & Cockburn and 1997 CIHM/ICMH Microfiche series no. 84791 (Microform, not print); Google shows only Legare Street Press microform POD. Rule 5: 1912 <= 1913."
   }
  ],
  "rejected": [
@@ -1317,6 +1472,69 @@
    "ia": "lostcausestoryof01aldr",
    "blog_2021": 4,
    "why": "Rule 1 (incomplete IA scan): Contact-sheet and full-leaf inspection on 2026-11-30 found 6 printed text pages missing from UIUC Vol. II (lostcausestoryof02aldr): pp. 76–77 (between p1083=p. 75 and p1084=p. 78), pp. 92–93 (between p1097=p. 91 and p1098=p. 94), and pp. 100–101 (between p1103=p. 99 and p1106=p. 102), masked in _scandata.xml by 6 duplicate scans (p1104–p1105 duplicating pp. 96–97; p1120–p1123 duplicating pp. 112–115). No alternate IA scan of Vol. II exists."
+  },
+  {
+   "title": "The History of Tom Fool",
+   "author": "George Alexander Stevens",
+   "year": 1760,
+   "ia": "historyoftomfool01stev",
+   "why": "Rule 3 (free digital reading edition exists): CC BY-NC-SA digital reading edition hosted on Oxford Great Writers Inspire / Literary and Linguistic Data Service (from ECCO-TCP)."
+  },
+  {
+   "title": "The Woman of Honor",
+   "author": "John Cleland",
+   "year": 1768,
+   "ia": "womanofhonor01clel",
+   "why": "Rule 3 caution (active Wikisource transcription project): English Wikisource hosts Index pages for Vols. I-III (Index:Cleland - Woman of Honour Volume I-III (1768).djvu) with pages partially proofread in Vols. II and III through April 2026."
+  },
+  {
+   "title": "From Oxford to Rome: And How It Fared with Some Who Lately Made the Journey",
+   "author": "Elizabeth Furlong Shipton Harris",
+   "year": 1847,
+   "ia": "a586822000harruoft",
+   "why": "Rule 4 (post-1914 non-POD print edition): 1975 Garland Publishing reprint ('From Oxford to Rome: Rest in the Church', ISBN 9780824015299)."
+  },
+  {
+   "title": "Trevethlan: A Cornish Story",
+   "author": "William Davy Watson",
+   "year": 1848,
+   "ia": "trevethlancornis01wat",
+   "why": "Rule 3 (free digital reading edition exists): Project Gutenberg #32981 (Vol. 1), #36107 (Vol. 2), and #36108 (Vol. 3)."
+  },
+  {
+   "title": "The Emu’s Head: A Chronicle of Dead Man’s Flat",
+   "author": "Carlton Dawe",
+   "year": 1893,
+   "ia": "emusheadchronicl01dawe",
+   "why": "Rule 3 (free digital reading edition exists): Project Gutenberg of Australia free HTML ebook (1900191h.html)."
+  },
+  {
+   "title": "Doty Dontcare: A Story of the Garden of the Antilles",
+   "author": "Mary Farrington Foster",
+   "year": 1895,
+   "ia": "dotydontcarestor00fost",
+   "why": "Rule 4 caution (post-1914 non-POD print edition): 1972 hardcover reprint in Books for Libraries Press 'Black Heritage Library Collection' and 1977 Ayer Co. reprint (Open Library OL6810340W / OL8609182W)."
+  },
+  {
+   "title": "A Soulless Singer",
+   "author": "Mary Catherine Lee",
+   "year": 1895,
+   "ia": "soullesssinger00leem",
+   "why": "Not an original 1900-1913 work (1900 BPL scan is a later impression of an 1895 Houghton, Mifflin novel); not vetted further for 1890s once stronger first editions were found."
+  },
+  {
+   "title": "Trixy",
+   "author": "Elizabeth Stuart Phelps",
+   "year": 1904,
+   "ia": "trixy00phel",
+   "why": "Rule 4 (post-1914 non-POD print edition): 2019 scholarly edition published by Northwestern University Press (ed. Emily E. VanDette, ISBN 9780810140448)."
+  },
+  {
+   "title": "Love in Manitoba",
+   "author": "Edward Antony Wharton Gill",
+   "year": 1911,
+   "ia": "P003587",
+   "why": "Rule 3 (free digital reading edition exists): Faded Page ebook (pid=20250804)."
   }
  ]
 }
