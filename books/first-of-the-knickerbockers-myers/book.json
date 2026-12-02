@@ -1,0 +1,71 @@
+{
+ "id": "first-of-the-knickerbockers-myers",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "The First of the Knickerbockers",
+ "subtitle": "A Tale of 1673",
+ "short_title": "The First of the Knickerbockers",
+ "authors": [
+  {
+   "name": "P. Hamilton Myers",
+   "sort": "Myers, P. Hamilton",
+   "born": 1812,
+   "died": 1878
+  }
+ ],
+ "place": "New York",
+ "publisher": "George P. Putnam",
+ "year": 1849,
+ "volumes": 1,
+ "edition_statement": "Second edition (first published 1848)",
+ "setting": "New York (New Amsterdam) and the Hudson River valley",
+ "period": "1673 (Dutch recapture of New York)",
+ "subjects": [
+  "colonial New York",
+  "Dutch Americans",
+  "historical romance",
+  "1673"
+ ],
+ "summary": "Set in New York in 1673 during the administration of the English governor Francis Lovelace, P. Hamilton Myers’s historical romance centers on Evert Knickerbocker, a prosperous Dutch colonist whose land patent goes missing. When the attorney Hiram Sharp discovers the loss and arranges with Lovelace to claim a share of the forfeited estate, the former Dutch governor Peter Stuyvesant intervenes to protect his countryman. Meanwhile, Evert’s daughter Effie is courted by Rudolph Groesbeck, the bookish younger brother of the spendthrift heir Egbert Groesbeck, whose entanglement with the English authorities and the scheming Captain Sinclair places Rudolph’s life in danger. Dedicated to Washington Irving, the novel follows the plot through to the arrival of the Dutch fleet under Admirals Evertsen and Benckes and the brief return of Dutch rule.",
+ "source": {
+  "ia_identifier": "firstofknickerbo00myerrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [0]
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [
+  "Transcribed from the second edition (New York: George P. Putnam; London: Putnam’s American Agency, J. Chapman, 1849; copyright 1848). In this reissue the preliminaries end on p. vi (Preface) and the body plates begin on p. [9] (Chapter I) without an intervening half-title leaf.",
+  "Original 1849 spellings, Dutch and dialect forms, punctuation, and hyphenation have been kept as printed (for example, “vieing,” “slily,” “bucaneers,” “despatch,” and “Himmaleh”). Printer’s errors—including a missing word space in the Dutch title-page epigraph, a turned letter (“bnsiness”), and omitted quotation marks or misplaced stops—are corrected inline and recorded with their printed readings in the JSON edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-02",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {
+   "at": "p0013",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface",
+   "title": "Preface"
+  }
+ ]
+}

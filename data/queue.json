@@ -1171,9 +1171,11 @@
    "images": 248,
    "setting": "New Amsterdam / New York",
    "period": "1673 (Dutch-English colonial transition)",
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-02",
-   "eligibility": "Checked 2026-12-02: Rule 1: UC Berkeley (CDL) 500 ppi scan on IA with _jp2.zip (252 prepared leaves; 2nd edition, New York: George P. Putnam, 1849, c. 1848; pp. [9]-222 'THE END.'; zero arabic_gaps; all 7 contact sheets and 35+ full-size leaves visually verified 2026-12-02 with zero missing, duplicated, clipped, or obscured pages; internal Delete leaves 242-243 confirmed as rear operator hands/circulation slip after 'THE END.'). Rule 2: Original American historical novel in English by Peter Hamilton Myers (1812-1878). Rule 3: Not in PG, Standard Ebooks, English Wikisource (redlink Index only, 0 pages), Faded Page, Penn Online Books Page, or Wright American Fiction; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1848-1867 editions and modern POD replicas (Kessinger, Nabu, Hansebooks, Sabin Americana). Rule 5: 1849 <= 1913."
+   "eligibility": "Checked 2026-12-02: Rule 1: UC Berkeley (CDL) 500 ppi scan on IA with _jp2.zip (252 prepared leaves; 2nd edition, New York: George P. Putnam, 1849, c. 1848; pp. [9]-222 'THE END.'; zero arabic_gaps; all 7 contact sheets and 35+ full-size leaves visually verified 2026-12-02 with zero missing, duplicated, clipped, or obscured pages; internal Delete leaves 242-243 confirmed as rear operator hands/circulation slip after 'THE END.'). Rule 2: Original American historical novel in English by Peter Hamilton Myers (1812-1878). Rule 3: Not in PG, Standard Ebooks, English Wikisource (redlink Index only, 0 pages), Faded Page, Penn Online Books Page, or Wright American Fiction; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1848-1867 editions and modern POD replicas (Kessinger, Nabu, Hansebooks, Sabin Americana). Rule 5: 1849 <= 1913.",
+   "version": 1,
+   "published": "2026-12-02"
   },
   {
    "slug": "bush-girls-romance-nisbet",
