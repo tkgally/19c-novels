@@ -730,9 +730,11 @@
    "period": "c. 1870",
    "from": "blog_2021",
    "blog_2021": 20,
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-11-30 (re-checked 2026-12-02): original English novel first published in 1871 (London: Hurst and Blackett, 3 vols.; note data/blog_2021.json erroneously gives 1868, whereas all three UIUC title pages, the January 1871 publisher catalog, Open Library OL7669058W, DNB, and Online Books Page confirm 1871; Mortimer Collins, 1827–1876). Complete 500 ppi UIUC scans on Internet Archive (1,020 prepared leaves: marquismerchant01coll 342 leaves, half-title + TP + Dedication + Ch. I–X pp. [1]–321 “END OF THE FIRST VOLUME.”; 02coll 330 leaves, half-title + TP + Ch. I–X pp. [1]–312 “END OF THE SECOND VOLUME.” [p1150 misprints folio 106 for p. 142, text continuous]; 03coll 348 leaves, TP + Ch. I–XIV pp. [1]–315 “THE END.” followed by 16-page Jan. 1871 Hurst and Blackett catalog [Vol. III half-title recto skipped in scanning, omitted from reading editions]; zero scandata gaps in body text, zero internal Delete leaves, _jp2.zip present for all 3; all 26 contact sheets and 86 full-size leaves visually verified 2026-12-02). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (author bibliography page lists title unlinked), Faded Page, or Penn Online Books Page (HathiTrust page images only). Open Library (OL7669058W / OL28544735W) and Google Search show only 1871 London/New York editions and Forgotten Books / BoD / Antigonos / Creative Media Partners POD scan replicas, no post-1914 print edition or free digital reading text. Mortimer Collins (1827–1876) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-02"
+   "started": "2026-12-02",
+   "version": 1,
+   "published": "2026-12-02"
   },
   {
    "slug": "academician-erroll",

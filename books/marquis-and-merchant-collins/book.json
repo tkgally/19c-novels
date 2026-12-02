@@ -1,0 +1,91 @@
+{
+ "id": "marquis-and-merchant-collins",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "Marquis and Merchant",
+ "subtitle": "",
+ "short_title": "Marquis and Merchant",
+ "authors": [
+  {
+   "name": "Mortimer Collins",
+   "sort": "Collins, Mortimer",
+   "born": 1827,
+   "died": 1876
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett",
+ "year": 1871,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Berkshire (Ashridge Manor, Rothcastle, and Wyvern Grange), London, Cheshire, and Devonshire",
+ "period": "c. 1870",
+ "subjects": [
+  "English country houses",
+  "aristocracy and commerce",
+  "courtship",
+  "chess",
+  "London society"
+ ],
+ "summary": "At Ashridge in Berkshire, the easygoing Marquis of Wraysbury and his son, Adrian Lord Waynflete, find a rival neighbour when Edward Mowbray, a wealthy Manchester merchant with a fierce dislike of the aristocracy, buys an adjoining estate, builds a stone mansion, encloses Ashridge Common, and contests the local parliamentary seat. Mowbray’s household includes his headstrong young daughter, Ethel Evelyn, her governess, Amy Gray, and his imposing housekeeper, Miss Angelina Pinnock. As the dispute between the two houses widens—drawing in gipsy encampments, a Bohemian barrister named Terrell, an eccentric hermit called Métivier, and Miss Griffin of Wyvern Grange—both Lord Waynflete and Mowbray seek Amy Gray’s hand, while Adrian’s cousin Olive returns from Spain.",
+ "source": {
+  "ia_identifier": "marquismerchant01coll",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 337, 338, 339, 340, 341],
+  "items": [
+   {
+    "ia_identifier": "marquismerchant01coll",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 337, 338, 339, 340, 341],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "marquismerchant02coll",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 325, 326, 327, 328, 329],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "marquismerchant03coll",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 343, 344, 345, 346, 347],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles and the title pages and printer’s colophons of Volumes II and III are in the JSON only; the sixteen-page January 1871 Hurst and Blackett catalogue at the end of Volume III is omitted.",
+ "notes_on_text": [
+  "First published in three volumes in 1871; combined here into a single digital volume.",
+  "Transcribed from the University of Illinois Urbana-Champaign copy at the Internet Archive (marquismerchant01coll, marquismerchant02coll, and marquismerchant03coll). In the Volume III scan, the half-title recto was skipped during imaging; it is omitted from the reading editions.",
+  "Because an automated recitation filter blocked direct model drafting on 415 of the 960 transcribed leaves (p0025–p0029, p0036–p0079, p0096–p0104, p0160, p0176, p0180, p0185, p0193, p0195, p0198, p0201, p0236–p0255, p0262, p0276, p0300, p0316, p0321–p0329, p1008, p1016, p1019–p1052, p1084, p1086, p1088, p1090–p1103, p1105–p1127, p1133–p1152, p1163–p1177, p1218, p1220, p1223, p1227, p1253–p1277, p2012–p2037, p2041–p2061, p2072, p2075–p2086, p2112–p2137, p2142–p2161, p2217–p2261, and p2287–p2311), those pages were drafted with local Tesseract OCR corrected against the scans by Gemini Pro before undergoing the same independent Gemini Flash second pass and blind sampled audit as the rest of the book.",
+  "Thirty-one unmistakable printer’s errors are corrected in the reading text and recorded in the JSON (including turned letters, dropped stops, wrong-fount punctuation, and duplicated words). In addition, the misprinted page number 106 on Volume II, page 142 (p1150) is preserved in the page marker, and an omitted end-of-line hyphen at the foot of Volume III, page 209 (disagree / able) is supplied so the word joins cleanly across the page break.",
+  "The displayed catenary equation on Volume II, page 258 (p1266) is set inline with superscripts and subscripts, and the two-column chess score on Volume III, page 122 (p2128) is formatted as a table. Period spellings and variable accents (aërial and aerial, Perigord and Périgord, Ekaergos and Ekaërgos, chesnut, reflexions, and trowsers) are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-02",
+  "pages": 6,
+  "recall": "28/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {"at": "p0005", "kind": "front", "reading": false, "title": "Half-Title"},
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0009", "kind": "dedication", "title": "Dedication"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+  {"at": "p2005", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"}
+ ],
+ "parts": [
+  {"before": "p0011", "title": "Volume I"},
+  {"before": "p1009", "title": "Volume II"},
+  {"before": "p2007", "title": "Volume III"}
+ ]
+}

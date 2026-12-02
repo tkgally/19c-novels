@@ -1,6 +1,0 @@
-judge gemini-pro: 16 spots on 16 pages: {'verified': 11, 'draft': 4, 'neither': 1}
-p1008 #1 [draft, sure: high] draft 'P<sc>rinted by</sc>' | verified 'P<sc>rinted</sc> B<sc>y</sc>' | judge reads 'P<sc>rinted by</sc>'
-p1200 #1 [draft, sure: high] draft 'of Champagne: they twain' | verified 'of Champagne; they twain' | judge reads 'of Champagne: they twain'
-p1222 #1 [draft, sure: high] draft 'These are times ' | verified 'There are times ' | judge reads 'These are times '
-p1320 #1 [draft, sure: high] draft '[[center]] <sc>london</sc>: P<sc>rinte' | verified '[[center]] LONDON: P<sc>rinte' | judge reads '[[center]] <sc>london</sc>: P<sc>rinte'
-p2006 #1 [neither, sure: high] draft '[[center]] LONDON:' | verified '[[center]] L<sc>ondon</sc>:' | judge reads '[[center]] <sc>london</sc>:'
