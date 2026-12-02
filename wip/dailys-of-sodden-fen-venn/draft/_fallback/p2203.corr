@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nOUTWARD BOUND. 195\n\nas I succeed", "replace": "[[page 195]]\n\n[[cont]]as I succeed"}
+{"find": "so soon as [return, I will", "replace": "so soon as I return, I will"}
+{"find": "\n\n51—2", "replace": ""}

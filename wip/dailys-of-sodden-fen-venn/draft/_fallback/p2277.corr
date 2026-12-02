@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nQUITE A GENTLEMAN. 269\n\n", "replace": "[[page 269]]\n\n"}
+{"find": "the house. Really it would be quite bearable to live there now that it’s all Jessies own.", "replace": "[[cont]]the house. Really it would be quite bearable to live there now that it’s all Jessie’s own."}
+{"find": "‘“From the dark Fen the oxen’s low came to her without\n\nhope of change.”", "replace": "<verse>\n‘“From the dark Fen the oxen’s low came to her without hope of change.”\n</verse>"}
+{"find": "at that touching period? asked her husband", "replace": "at that touching period?’ asked her husband"}
+{"find": "was sighing for; that\n\nwas just the dulness of it,", "replace": "was sighing for; that was just the dulness of it,"}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n42 INTRODUCTORY.", "replace": "[[page 42]]"}
+{"find": "\n\ncontinued to rise", "replace": "\n\n[[cont]]continued to rise"}
+{"find": "neither can the\n\nfloods drown it.’", "replace": "neither can the floods drown it.’"}

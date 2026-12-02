@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nIN THE MOOD FOR ACTION. 179\n\n", "replace": "[[page 179]]\n\n"}
+{"find": "about your father, then?”", "replace": "about your father, then?’"}
+{"find": "‘T know it.", "replace": "‘I know it."}
+{"find": "‘I will let it be so, then, said Adam.", "replace": "‘I will let it be so, [[corr then,|then,’]] said Adam."}
+{"find": "very glad, for my\n\n50—2", "replace": "very glad, for my"}

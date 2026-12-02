@@ -7,7 +7,8 @@
 
 ## Status
 
-- **Stage 1 (Get, Inspect, Cache):** complete (2026-12-02). All 25 contact sheets and 90+ full-size leaves visually verified. Starting Stage 2 (Pro draft).
+- **Stage 1 (Get, Inspect, Cache):** complete (2026-12-02). All 25 contact sheets and 90+ full-size leaves visually verified. 21 zip parts cached in Drive subfolder `dailys-of-sodden-fen-venn` (`1CQWEXP6HoJzBe3dt_cuBWQc1yWD8OKRM`).
+- **Stage 2 (Draft):** complete (2026-12-02). 921/921 leaves drafted and normalized (`172` Gemini Pro direct + `749` via `ocr_fallback.py` with `0` skipped patches). Starting Stage 3 (independent Gemini Flash second pass).
 
 ## Leaf / page map
 

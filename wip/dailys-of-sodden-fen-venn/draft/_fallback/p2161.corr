@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nGOLDEN PROMISES. 153\n\n", "replace": "[[page 153]]\n\n"}
+{"find": "* Adam’ll not come,’", "replace": "‘Adam’ll not come,’"}
+{"find": "‘No, he'll not do it.’ Then, after a pause: * Nor I wouldn’t.’", "replace": "‘No, he’ll not do it.’ Then, after a pause: ‘Nor I wouldn’t.’"}

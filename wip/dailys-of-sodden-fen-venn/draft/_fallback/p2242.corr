@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 234]]"}
+{"find": "\n\n234 THE DAILYS OF SODDEN FEN.", "replace": ""}
+{"find": "goes wrong, how can", "replace": "[[cont]]goes wrong, how can"}
+{"find": "‘«“Timid,” yes; and you'd be timid if, instead of two-and-twenty years 0’ widowhood in the House, you’d been two-andtwenty years the wife o’ such a hard man as your own son. “Timid,” yes; and well I may be. Where have I got to turn to? Who is there to take my part when his own mother sides against me?”", "replace": "‘“Timid,” yes; and you’d be timid if, instead of two-and-twenty years o’ widowhood in the House, you’d been two-and-twenty years the wife o’ such a hard man as your own son. “Timid,” yes; and well I may be. Where have I got to turn to? Who is there to take my part when his own mother sides against me?’"}
+{"find": "skin-deep? ‘Because you", "replace": "skin-deep? “Because you"}
+{"find": "children when\n\nthey string ’°em up", "replace": "children when they string ’em up"}

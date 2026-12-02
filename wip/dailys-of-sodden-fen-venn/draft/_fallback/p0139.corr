@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nTHE VICAR'S SISTER. 125\n\ntrouble", "replace": "[[page 125]]\n\n[[cont]]trouble"}
+{"find": "know chow to", "replace": "know how to"}
+{"find": "‘I'd liefer have sumthen to eat: I’m\n\n’ hungry.", "replace": "‘I’d liefer have sumthen to eat: I’m hungry.’"}

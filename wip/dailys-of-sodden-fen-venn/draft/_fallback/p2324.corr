@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\n314 THE DAILYS OF SODDEN FEN.\n\nhas become", "replace": "[[page 314]]\n\n[[cont]]has become"}
+{"find": "THE END.\n\nBILLING AND SONS, PRINTERS, GUILDFORD AND LONDON. G., G. & Co.", "replace": "[[center]] THE END.\n\n[[center]] BILLING AND SONS, PRINTERS, GUILDFORD AND LONDON.\n\n[[right]] <i>G., C. & Co.</i>"}

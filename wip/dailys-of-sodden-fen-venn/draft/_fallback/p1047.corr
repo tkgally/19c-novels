@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nA PERSONAL EXPLANATION. 39\n\napplicable", "replace": "[[page 39]]\n\n[[cont]]applicable"}
+{"find": "that he had\n\n‘closed the gate", "replace": "that he had closed the gate"}
+{"find": "‘T did it for her sake. Tl go to school", "replace": "‘I did it for <i>her</i> sake. I’ll go to school"}
+{"find": "It'll be", "replace": "It’ll be"}
+{"find": "Kidderminster,\n\nnow it", "replace": "Kidderminster, now it"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 221]]"}
+{"find": "\n\nSHE WAS RIGHT. 221", "replace": ""}
+{"find": "the walls of his own cottage", "replace": "[[cont]]the walls of his own cottage"}
+{"find": "the fellow. speedily becomes", "replace": "the fellow speedily becomes"}
+{"find": "desired as in\n\nthe thatcher’s cottage.", "replace": "desired as in the thatcher’s cottage."}
