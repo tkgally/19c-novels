@@ -1,5 +1,11 @@
 {
  "books": {
+  "academician-erroll": {
+   "image": "title page",
+   "width": 258,
+   "height": 450,
+   "sha256": "4284160093c96b53fc2b0adf22d8741be705da5802d08d382e63c0617fe7fdf0"
+  },
   "anne-sherwood-aikin-kortright": {
    "image": "title page",
    "width": 263,
