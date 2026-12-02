@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n194 DIMPLETHORPE.\n\nthe last few", "replace": "[[page 194]]\n\n[[cont]]the last few"}
+{"find": "“T am sure", "replace": "“I am sure"}
+{"find": "“OF course.", "replace": "“Of course."}
+{"find": "that I had left", "replace": "that I <i>had</i> left"}
+{"find": "whilst you are\n\nbusy with Victor", "replace": "whilst you are busy with Victor"}

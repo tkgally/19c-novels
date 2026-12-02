@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n60 DIMPLETHORPE.\n\nThis was", "replace": "[[page 60]]\n\nThis was"}
+{"find": "* Yes, nothing to do", "replace": "“Yes, nothing to do"}
+{"find": "but I do say it is", "replace": "but I <i>do</i> say it is"}
+{"find": "the ancient\n\nGreeks on the", "replace": "the ancient Greeks on the"}

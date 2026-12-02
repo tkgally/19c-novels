@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n34 DIMPLETHORPE.", "replace": "[[page 34]]"}
+{"find": "Jane, you've lived", "replace": "Jane, you’ve lived"}
+{"find": "“‘T know this,", "replace": "“I know this,"}
+{"find": "« And I know", "replace": "“And I know"}
+{"find": "* But, Jack, it’s wicked.”", "replace": "“But, Jack, it’s <i>wicked</i>.”"}
+{"find": "**T don’t know", "replace": "“I don’t know"}
+{"find": "isn’t content\n\nwith that.", "replace": "isn’t content with that."}

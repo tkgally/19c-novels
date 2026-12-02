@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPE. 263\n\nmust stop", "replace": "[[page 263]]\n\n[[cont]]must stop"}
+{"find": "whom comme il faut is", "replace": "whom <i>comme il faut</i> is"}
+{"find": "** Not a bit", "replace": "“Not a bit"}
+{"find": "that he was\n\nmarried", "replace": "that he was married"}

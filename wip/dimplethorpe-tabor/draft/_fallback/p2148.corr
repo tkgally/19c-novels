@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n140 DIMPLETHORPE.", "replace": "[[page 140]]"}
+{"find": "ing, they do make", "replace": "[[cont]]ing, they do make"}
+{"find": "“No, I do not mean the ladies.", "replace": "“No, I do <i>not</i> mean the ladies."}
+{"find": "“Tt is easy to see, then,” said Phil, “that you have not spent", "replace": "“It is easy to see, then,” said Phil, “that <i>you</i> have not spent"}
+{"find": "“T believe you are", "replace": "“I believe you are"}
+{"find": "really be a\n\nsuccess?”", "replace": "really be a success?”"}

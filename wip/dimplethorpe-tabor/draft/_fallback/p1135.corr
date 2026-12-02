@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPE. 7\n\n", "replace": "[[page 127]]\n\n"}
+{"find": "“Tt will suit me", "replace": "“It will suit me"}
+{"find": "“T do not think she is quite perfect,”", "replace": "“I do not think she is <i>quite</i> perfect,”"}
+{"find": "upon the Major,\n\n“but I do think", "replace": "upon the Major, “but I do think"}

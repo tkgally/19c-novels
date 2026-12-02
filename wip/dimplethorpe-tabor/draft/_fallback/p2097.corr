@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPE. 89\n\ndinner", "replace": "[[page 89]]\n\n[[cont]]dinner"}
+{"find": "“*And whatever else you do, Audrey, child, you'll take care of yourhealth. And don’t sit in wet feet, for you've", "replace": "“And whatever else you do, Audrey, child, you’ll take care of your health. And don’t sit in wet feet, for you’ve"}
+{"find": "time,\n\nfor there", "replace": "time, for there"}

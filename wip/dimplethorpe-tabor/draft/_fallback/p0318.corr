@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n310 DIMPLETHORPE.\n\nBurnaby’s eyes", "replace": "[[page 310]]\n\n[[cont]]Burnaby’s eyes"}
+{"find": "letter from\n\nPhil, my dear.”", "replace": "letter from Phil, my dear.”"}
+{"find": "END OF THE FIRST VOLUME.\n\nLONDON: PRINTED BY DUNCAN MACDONALD, BLENHEIM HOUSE,", "replace": "[[center]] END OF THE FIRST VOLUME.\n\n[[center]] LONDON: PRINTED BY DUNCAN MACDONALD, BLENHEIM HOUSE."}

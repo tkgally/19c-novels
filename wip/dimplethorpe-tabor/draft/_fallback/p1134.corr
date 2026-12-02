@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n126 DIMPLETHORPE\n\nvery much better", "replace": "[[page 126]]\n\n[[cont]]very much better"}
+{"find": "another day next week P”", "replace": "another day next week?”"}
+{"find": "“Tam sure I will", "replace": "“I am sure I will"}
+{"find": "a little more gaucherie and shyness", "replace": "a little more <i>gaucherie</i> and shyness"}
+{"find": "what was\n\ncharming in them.", "replace": "what was charming in them."}

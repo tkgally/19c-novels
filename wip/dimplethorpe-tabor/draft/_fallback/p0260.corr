@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n252 DIMPLETHORPE.\n\ngoing to", "replace": "[[page 252]]\n\n[[cont]]going to"}
+{"find": "‘Well, perhaps I was a little", "replace": "“Well, perhaps I <i>was</i> a little"}
+{"find": "did worry me in that way.", "replace": "did worry <i>me</i> in that way."}
+{"find": "“‘T don’t believe", "replace": "“I don’t believe"}
+{"find": "hearing about\n\nCharlie afterwards.", "replace": "hearing about Charlie afterwards."}

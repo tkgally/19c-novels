@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n124 DIMPLETHORPE.\n\nstrings,", "replace": "[[page 124]]\n\n[[cont]]strings,"}
+{"find": "But there are limits", "replace": "But there <i>are</i> limits"}
+{"find": "I have been’ going over", "replace": "I have been going over"}
+{"find": "could confirm that statement,", "replace": "could confirm <i>that</i> statement,"}
+{"find": "for fear of giv-\n\n?\n\ning further offence. Priscilla’s “thoughts’", "replace": "for fear of giving further offence. Priscilla’s “thoughts”"}

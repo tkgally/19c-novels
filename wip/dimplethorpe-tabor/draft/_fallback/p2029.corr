@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPE. Pil\n\nsaid to her.", "replace": "[[page 21]]\n\n[[cont]]said to her."}
+{"find": "friendly advice. ‘I quite", "replace": "friendly advice. “I quite"}
+{"find": "“‘T can quite imagine that,”", "replace": "“I can quite imagine <i>that</i>,”"}
+{"find": "Miss Burnaby. ‘It only", "replace": "Miss Burnaby. “It only"}
+{"find": "so unsatisfactorily,\n\ntoo.”", "replace": "so unsatisfactorily, too.”"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPE. 63\n\nit is nothing", "replace": "[[page 63]]\n\n[[cont]] it is nothing"}
+{"find": "““T am bound", "replace": "“I am bound"}
+{"find": "‘“‘Of course", "replace": "“Of course"}
+{"find": "children by doingso.", "replace": "children by doing so."}
+{"find": "“T neither have", "replace": "“I neither have"}
+{"find": "his wife; ‘‘and if you", "replace": "his wife; “and if you"}
+{"find": "But when it\n\ncomes to", "replace": "But when it comes to"}

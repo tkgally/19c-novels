@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n110", "replace": "[[page 110]]"}
+{"find": "CHAPTER X.", "replace": "# Chapter X."}
+{"find": "HE summer wore", "replace": "THE summer wore"}

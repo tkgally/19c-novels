@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n24 DIMPLETHORPE.\n\na very", "replace": "[[page 24]]\n\n[[cont]]a very"}
+{"find": "“JT am sure", "replace": "“I am sure"}
+{"find": "Haythorne. I © am very", "replace": "Haythorne. I am very"}
+{"find": "that she had been acting in a very", "replace": "that she <i>had</i> been acting in a very"}
+{"find": "decidedly uncom-\n\nfortable stage,", "replace": "decidedly uncomfortable stage,"}

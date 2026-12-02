@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPE. 15\n\nexpect.", "replace": "[[page 15]]\n\n[[cont]]expect."}
+{"find": "time, Iam very", "replace": "time, I am very"}
+{"find": "“Oh! I think I do,”", "replace": "“Oh! I <i>think</i> I do,”"}
+{"find": "find it failme. You know", "replace": "find it fail me. You know"}
+{"find": "Tn that moment", "replace": "In that moment"}
+{"find": "subject might. be a little", "replace": "subject might be a little"}
+{"find": "they were;\n\nbut she would", "replace": "they were; but she would"}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n40 DIMPLETHORPE.\n\nindustriously", "replace": "[[page 40]]\n\n[[cont]] industriously"}
+{"find": "that case it was an accident", "replace": "that case it <i>was</i> an accident"}
+{"find": "Mr. Ferguson\n\nadmitted, he", "replace": "Mr. Ferguson admitted, he"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n76 DIMPLETHORPE.\n\nyou saw", "replace": "[[page 76]]\n\n[[cont]]you saw"}
+{"find": "‘Yes, I did,", "replace": "“Yes, I did,"}
+{"find": "If I could be", "replace": "If I <i>could</i> be"}
+{"find": "«She says", "replace": "“She says"}
+{"find": "go over with\n\nyou some", "replace": "go over with you some"}

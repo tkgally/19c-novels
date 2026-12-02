@@ -1,0 +1,4 @@
+{"find": "DIMPLETHORPE\n\nBY THE AUTHOR OF", "replace": "[[center]] DIMPLETHORPE\n\n[[center]] BY\n\n[[center]] THE AUTHOR OF"}
+{"find": "“ST. OLAVE’S,” “JANITA’S CROSS,” “ANNETTE,” “LITTLE MISS PRIMROSE,” &e., Se:", "replace": "[[center]] “ST. OLAVE’S,” “JANITA’S CROSS,” “ANNETTE,” “LITTLE MISS PRIMROSE,” &c., &c."}
+{"find": "IN THREE VOLUMES,\n\nVOL. Il.", "replace": "[[center]] IN THREE VOLUMES.\n\n[[center]] VOL. II."}
+{"find": "LONDON:\n\nHURST AND BLACKETT, PUBLISHERS, 13, GREAT MARLBOROUGH STREET.\n\n1880.\n\nAll rights reserved.", "replace": "[[center]] LONDON:\n\n[[center]] HURST AND BLACKETT, PUBLISHERS,\n\n[[center]] 13, GREAT MARLBOROUGH STREET.\n\n[[center]] 1880.\n\n[[center]] <i>All rights reserved.</i>"}

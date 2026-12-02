@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPE. 245\n\n", "replace": "[[page 245]]\n\n"}
+{"find": "“T would not say", "replace": "“I would not say"}
+{"find": "It was a tumble-down", "replace": "It <i>was</i> a tumble-down"}
+{"find": "wanted to\n\n‘keep up any", "replace": "wanted to keep up any"}
+{"find": "from Mrs.\n\nHaythorne. In", "replace": "from Mrs. Haythorne. In"}

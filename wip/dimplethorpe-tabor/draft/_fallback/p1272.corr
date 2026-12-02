@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n264 DIMPLETHORPE.\n\n“T suppose", "replace": "[[page 264]]\n\n“I suppose"}
+{"find": "Yes./", "replace": "“Yes.”"}
+{"find": "say that I don't think", "replace": "say that I don’t think"}
+{"find": "“T see. Come along", "replace": "“I see. Come along"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPE. 243\n\n", "replace": "[[page 243]]\n\n"}
+{"find": "‘I was going", "replace": "“I was going"}
+{"find": "I could not shape it out", "replace": "I could <i>not</i> shape it out"}
+{"find": "\n\nRez\n", "replace": "\n"}

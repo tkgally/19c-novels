@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n240 DIMPLETHORPE.\n\nBut of course", "replace": "[[page 240]]\n\nBut of course"}
+{"find": "“Not in just the same", "replace": "“Not in <i>just</i> the same"}
+{"find": "\n\nPINS\n\n", "replace": "\n\n“No.”\n\n"}
+{"find": "“‘] daresay,” she continued, ‘‘it was very", "replace": "“I daresay,” she continued, “it was very"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPE. 139", "replace": "[[page 139]]"}
+{"find": "I don’t mean to", "replace": "[[cont]]I don’t mean to"}
+{"find": "“Tam quite sure", "replace": "“I am quite sure"}
+{"find": "little more foclish.", "replace": "little more [[corr foclish|foolish]]."}
+{"find": "men in India >”", "replace": "men in India?”"}
+{"find": "If ladies\n\nhave the least", "replace": "If ladies have the least"}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n80 DIMPLETHORPE,", "replace": "[[page 80]]"}
+{"find": "‘“‘What sort of peopleare", "replace": "“What sort of people are"}
+{"find": "this\n\nseason.”", "replace": "this season.”"}

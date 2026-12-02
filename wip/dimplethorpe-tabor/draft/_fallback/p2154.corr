@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n146 DIMPLETHORPE.\n\n", "replace": "[[page 146]]\n\n"}
+{"find": "“Ab, yes!", "replace": "“Ah, yes!"}
+{"find": "Mr. Hathaway, do come", "replace": "Mr. Hathaway, <i>do</i> come"}
+{"find": "Lord Lowbrooke. J do not know", "replace": "Lord Lowbrooke. I do not know"}
+{"find": "\n\n‘Mrs. Haythorne has been", "replace": "\n\n“Mrs. Haythorne has been"}
+{"find": "on the easel.\n\n“And a capital likeness.", "replace": "on the easel. “And a capital likeness."}

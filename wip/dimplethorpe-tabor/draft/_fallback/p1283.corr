@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nDIMPLETHORPR. 275\n\nand any information", "replace": "[[page 275]]\n\n[[cont]]and any information"}
+{"find": "‘“No, Mamma,", "replace": "“No, Mamma,"}
+{"find": "wasn’t Ia good boy?”", "replace": "wasn’t I a good boy?”"}
+{"find": "‘““Very indeed. And had Miss Ferguson taken off her bonnet >”", "replace": "“Very indeed. And had Miss Ferguson taken off her bonnet?”"}
+{"find": "anything atall. And please", "replace": "anything at all. And please"}
+{"find": "so she must be very tired,", "replace": "so she <i>must</i> be very tired,"}
+{"find": "unless I am, oh! so tremendously", "replace": "unless I am, <i>oh!</i> so tremendously"}
