@@ -1,0 +1,24 @@
+# Second-Pass Verification Batch 10 (15 pages)
+
+1. Read `/home/antigravity/tkgally/19c-novels/prompts/verify.md` carefully.
+2. For each page below, view the scan image (`view_file`) AND view the draft `.txt` file (`view_file`), comparing every word, letter, punctuation mark, italic/small-caps tag, heading, paragraph join (`[[cont]]`), and footnote against the scan.
+3. Write ONLY the corrections output to the `.corr` file: either the single word `NONE` if the draft matches the scan under the rules, or one JSON object per line: `{"find": "exact unique substring from draft", "replace": "corrected text"}`.
+4. Never modernize old spellings (`shew`, `connexion`, `to-day`), and never pull roman brackets/parentheses inside `<i>…</i>`.
+
+## Pages in this batch
+
+- `p1292`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1292.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1292.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1292.corr`
+- `p1293`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1293.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1293.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1293.corr`
+- `p1294`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1294.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1294.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1294.corr`
+- `p1295`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1295.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1295.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1295.corr`
+- `p1296`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1296.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1296.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1296.corr`
+- `p1297`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1297.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1297.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1297.corr`
+- `p1298`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1298.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1298.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1298.corr`
+- `p1299`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1299.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1299.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1299.corr`
+- `p1300`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1300.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1300.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1300.corr`
+- `p1301`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1301.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1301.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1301.corr`
+- `p1302`: image `/tmp/novels/marquis-and-merchant-collins/pages/p1302.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p1302.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p1302.corr`
+- `p2007`: image `/tmp/novels/marquis-and-merchant-collins/pages/p2007.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p2007.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p2007.corr`
+- `p2008`: image `/tmp/novels/marquis-and-merchant-collins/pages/p2008.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p2008.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p2008.corr`
+- `p2009`: image `/tmp/novels/marquis-and-merchant-collins/pages/p2009.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p2009.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p2009.corr`
+- `p2010`: image `/tmp/novels/marquis-and-merchant-collins/pages/p2010.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/draft/p2010.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/marquis-and-merchant-collins/verify/p2010.corr`
