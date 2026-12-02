@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nClara’s Suspicions aroused. 129\n\nwas very", "replace": "[[page 129]]\n\n[[cont]]was very"}
+{"find": "said Aley, showing", "replace": "said Algy, showing"}
+{"find": "“A what?” cried", "replace": "“A <i>what</i>?” cried"}
+{"find": "“JT have watched him", "replace": "“I have watched him"}
+{"find": "“What are you driving at Clara?", "replace": "“What <i>are</i> you driving at Clara?"}
+{"find": "“T mean that your", "replace": "“I mean that your"}
+{"find": "\n\nVOL. I. BK", "replace": ""}

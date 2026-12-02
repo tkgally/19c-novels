@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nEffect of the Epistle at Becklands. 109\n\nlady, “he can’t deny that.", "replace": "[[page 109]]\n\n[[cont]]lady, “he can’t deny <i>that</i>."}
+{"find": "circumstances were reversed.”", "replace": "circumstances were reversed."}
+{"find": "“Tm sure I don’t care", "replace": "“I’m sure I don’t care"}
+{"find": "* * * *", "replace": "[[break]]"}

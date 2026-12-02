@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nVisitors to Rose Cottage. 123\n\nassertion,", "replace": "[[page 123]]\n\n[[cont]]assertion,"}
+{"find": "“TI know some people", "replace": "“I know some people"}
+{"find": "mortals we are, mia Zia?", "replace": "mortals we are, <i>mia Zia</i>?"}
+{"find": "moth has\n\n”\n\nno business", "replace": "moth has no business"}

@@ -4,7 +4,7 @@ IA: `farnorth01kenn`, `farnorth02kenn`, `farnorth03kenn` (University of Illinois
 Eligibility: checked 2026-12-01, re-checked 2026-12-02: original English novel (London: Chapman and Hall, 1866, 3 vols., by Theo. [Theodora] Kennedy, later Colquhoun, 1826–1894); complete 500 ppi UIUC scans with `_jp2.zip` for all 3 volumes; no free digital reading edition elsewhere; no post-1914 non-POD print edition.
 
 ## Status
-Stage reached: Stage 1 (scan inspection, Drive cache, cover) | Next step: Stage 2 draft (`Model: "pro"`)
+Stage reached: Stage 2 draft complete (899 Pro direct + 59 `ocr_fallback.py`, 0 skipped patches) | Next step: Stage 3 second-pass verification (`Model: "flash"`)
 
 ## Page map
 - **Volume I (`farnorth01kenn`, `p0000`–`p0345`, 346 leaves):** `p0000` platen (`Delete`/`false`) · `p0001` blind-stamped dark cloth cover (untitled) · `p0002` UIUC bookplate · `p0003`–`p0004` blank flyleaves · `p0005` title page (`cover.jpg`) · `p0006` verso Clowes imprint · `p0007` dedication (“Dedicated to Myles Kennedy, With the Affectionate Regards of the Writer.”) · `p0008` blank verso · `p0009`–`p0336` text pp. `[1]`–`328` (Ch. I–XXI, ending “END OF VOL. I.” + Clowes imprint) · `p0337`–`p0340` blank endpapers & back cover · `p0341`–`p0345` platen & color/white cards.
@@ -21,6 +21,7 @@ Stage reached: Stage 1 (scan inspection, Drive cache, cover) | Next step: Stage 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-02 | Gemini Pro | 899 direct + 59 `ocr_fallback.py` | 13 parallel Pro drafters; Drafter 04-06 fast-bailed at `p0096`–`p0097` (2 consecutive recitation blocks), routing `p0096`–`p0154` (59 pp.) to `ocr_fallback.py` (4 parallel Pro JSONL subagents, `0` skipped patches after fixing `p0102` and `p0148`); `check-draft` `958/958` complete, normalized |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n90 Farnorth.\n\nmuch. It was a dreadful thing for them, you\n\n”\n\nknow. She was scarcely any older", "replace": "[[page 90]]\n\n[[cont]]much. It was a dreadful thing for them, you know. She was scarcely any older——”"}
+{"find": "« And very handsome, I suppose,” said Zoé,", "replace": "“And very handsome, I suppose,” said Zoé."}
+{"find": "you know. J remember her second", "replace": "you know. <i>I</i> remember her second"}
+{"find": "perfection. I hate that man.”", "replace": "perfection. I <i>hate</i> that man.”"}
