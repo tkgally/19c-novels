@@ -1,0 +1,96 @@
+{
+ "id": "academician-erroll",
+ "version": 1,
+ "date": "2026-12-01",
+ "title": "The Academician",
+ "subtitle": "",
+ "short_title": "The Academician",
+ "authors": [
+  {
+   "name": "Henry Erroll",
+   "sort": "Erroll, Henry",
+   "born": 1851,
+   "died": 1915
+  }
+ ],
+ "place": "London",
+ "publisher": "Richard Bentley and Son",
+ "year": 1888,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "London, Layton Abbey, and Paris",
+ "period": "1880s",
+ "subjects": [
+  "Royal Academy",
+  "artists",
+  "marriage",
+  "London",
+  "Paris"
+ ],
+ "summary": "Draft summary — to be completed after transcription and reading of the novel.",
+ "source": {
+  "ia_identifier": "academician01erro",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 297, 298, 299, 300, 301],
+  "items": [
+   {
+    "ia_identifier": "academician01erro",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 297, 298, 299, 300, 301],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "academician02erro",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 285, 286, 287, 288, 289],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "academician03erro",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 301, 302, 303, 304, 305],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages of Volumes II and III and the printed tables of contents of all three volumes are in the JSON only.",
+ "notes_on_text": [
+  "Published under the pseudonym “Henry Erroll” (Henry Charles Zerffi, 1851–1915) in three volumes; combined here into a single digital volume."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0009", "kind": "titlepage"},
+  {"at": "p0011", "kind": "contents"},
+  {"at": "p1007", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+  {"at": "p1009", "kind": "contents"},
+  {"at": "p2007", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"},
+  {"at": "p2009", "kind": "contents"}
+ ],
+ "parts": [
+  {"before": "p0013", "title": "Volume I"},
+  {"before": "p1011", "title": "Volume II"},
+  {"before": "p2011", "title": "Volume III"}
+ ],
+ "ornaments": [
+  "p0009-1",
+  "p0013-1", "p0052-1", "p0053-1", "p0082-1", "p0083-1", "p0098-1", "p0099-1",
+  "p0121-1", "p0122-1", "p0139-1", "p0140-1", "p0157-1", "p0158-1", "p0175-1",
+  "p0176-1", "p0189-1", "p0190-1", "p0204-1", "p0205-1", "p0232-1", "p0233-1",
+  "p0272-1", "p0273-1",
+  "p1007-1",
+  "p1011-1", "p1029-1", "p1030-1", "p1048-1", "p1069-1", "p1070-1", "p1083-1",
+  "p1084-1", "p1106-1", "p1107-1", "p1126-1", "p1127-1", "p1145-1", "p1175-1",
+  "p1176-1", "p1192-1", "p1211-1", "p1243-1", "p1244-1", "p1259-1",
+  "p2007-1",
+  "p2011-1", "p2032-1", "p2033-1", "p2054-1", "p2055-1", "p2076-1", "p2077-1",
+  "p2097-1", "p2098-1", "p2118-1", "p2119-1", "p2144-1", "p2165-1", "p2166-1",
+  "p2188-1", "p2189-1", "p2208-1", "p2209-1", "p2236-1", "p2237-1", "p2251-1",
+  "p2252-1", "p2274-1", "p2275-1"
+ ]
+}

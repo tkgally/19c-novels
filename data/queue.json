@@ -759,8 +759,9 @@
    "period": "1880s",
    "from": "blog_2021",
    "blog_2021": 23,
-   "status": "queued",
-   "eligibility": "Checked 2026-11-30: original English novel published in 1888 (London: Richard Bentley and Son, 3 vols., first ed.; pseudonym of Henry Charles Zerffi, 1851–1915). Complete UIUC scans on Internet Archive (academician01erro: 300 images at 400 ppi, Contents + Ch. I–XII pp. [1]–277 “END of vol. 1.”; 02erro: 288 images at 400 ppi, Contents + Ch. I–XIII pp. [1]–266 “END OF VOL. II.”; 03erro: 304 images at 500 ppi, Contents + Ch. I–XIII pp. [1]–281 “THE END.”; 892 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page (HathiTrust page images only). Open Library (OL12218194W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1888 Bentley edition and POD scan replicas, no post-1914 print edition or free digital reading text. Henry Charles Zerffi (1851–1915) died >70 years ago (Rule 5 met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-11-30 (re-checked 2026-12-01): original English novel published in 1888 (London: Richard Bentley and Son, 3 vols., first ed.; pseudonym of Henry Charles Zerffi, 1851–1915). Complete UIUC scans on Internet Archive (898 prepared leaves: academician01erro 302 leaves at 400 ppi, TP + Contents + Ch. I–XII pp. [1]–277 “END OF VOL. I.”; 02erro 290 leaves at 400 ppi, TP + Contents + Ch. I–XIII pp. [1]–266 “END OF VOL. II.”; 03erro 306 leaves at 500 ppi, TP + Contents + Ch. I–XIII pp. [1]–281 “THE END.”; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for all 3; all 23 contact sheets and 127 full-size leaves visually verified 2026-12-01). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page (HathiTrust page images only). Open Library (OL12218194W) and Google Search show only the 1888 Bentley edition and British Library Historical Print / Creative Media Partners POD scan replicas, no post-1914 print edition or free digital reading text. Henry Charles Zerffi (1851–1915) died >70 years ago (Rule 5 met).",
+   "started": "2026-12-01"
   },
   {
    "slug": "romance-of-modern-london-yorke",
@@ -851,6 +852,217 @@
    "blog_2021": 45,
    "status": "queued",
    "eligibility": "Checked 2026-11-30: original English novel first serialized in Blackwood’s Magazine (1888) and published in 3 volumes in 1889 (Edinburgh and London: William Blackwood and Sons; later 1889 Holt / 1894 Longmans, Green 1-vol. editions; by Lucy Bethia Walford, 1845–1915). Complete 500 ppi UIUC scans on Internet Archive (stiffneckedgener01walf: 334 images, Contents + Ch. I–XIV pp. [1]–292 “END OF THE FIRST VOLUME.” followed by 24-page Dec. 1888 Blackwood catalog; 02walf: 334 images, Contents + Ch. XV–XXVI pp. [1]–315 “END OF THE SECOND VOLUME.”; 03walf: 318 images, Contents + Ch. XXVII–XXXVII pp. [1]–300 “THE END.”; 986 images total; zero scandata gaps in novel text, zero internal Delete leaves [trailing Deletes at leaves 320–321 are after cover/color cards], _jp2.zip present for all 3; preferred over Google scans astiffneckedgen00/01/02walfgoog). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org—PG hosts neither A Stiff-Necked Generation nor Blackwood’s Magazine Vols. 143–145 for 1888–1889), Standard Ebooks, English Wikisource (Blackwood’s Magazine Vols. 143–145 contain none of her chapters), Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page (HathiTrust page images only). Open Library (OL1092034W / OL45217561W) and Google Search (incl. quoted-phrase and reprint checks) show only 1889 Blackwood/Holt and 1894 Longmans editions plus Forgotten Books POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Lucy Bethia Walford (1845–1915) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "silver-cord-brooks",
+   "title": "The Silver Cord",
+   "author": "Shirley Brooks",
+   "year": 1861,
+   "volumes": 3,
+   "ia": "silvercordstory01broo",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "silvercordstory01broo"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "silvercordstory02broo"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "silvercordstory03broo"
+    }
+   ],
+   "images": 1108,
+   "setting": "London (Brompton, the Strand), Surrey (Lipthwaite), and France (Paris, Boulogne)",
+   "period": "1850s",
+   "from": "blog_2021",
+   "blog_2021": 16,
+   "status": "queued",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (400 ppi; 372+358+378=1108 images; Bradbury & Evans 1861; Vol. I–III numbered continuously through pp. 348, 340, and 359 ending “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.” with zero internal Delete leaves or pagination anomalies). Rule 2: English novel, 1861. Rule 3: not in Project Gutenberg (pg_catalog.csv & web search), Standard Ebooks, Faded Page, CWW, OBP reading editions, or quoted-phrase Google searches. English Wikisource has an {{incomplete}} hub page (“The silver cord”) indexing the Once a Week serialization (Nov 1860–Aug 1861, 43 parts), of which 83 of 297 Page: files (all of Parts 22–27 and 29–33, plus 6 of 7 pages in Part 28) are missing/empty and most of Parts 1–7 and 13–21 remain unproofread level-1 OCR, so no complete free digital reading edition exists. Rule 4: Open Library & Google show only 1861–62 editions (Bradbury & Evans, Harper, Tauchnitz) and POD scan/OCR reprints (Kessinger, British Library Historical Print Editions, Forgotten Books, Palala, BoD, and General Books LLC ISBN 9781458935762 mislabeled as Cambridge Scholars Publishing on Google Books). Rule 5: Charles William Shirley Brooks (1816–1874) died over 70 years ago."
+  },
+  {
+   "slug": "farnorth-kennedy",
+   "title": "Farnorth",
+   "author": "Theo Kennedy",
+   "year": 1866,
+   "volumes": 3,
+   "ia": "farnorth01kenn",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "farnorth01kenn"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "farnorth02kenn"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "farnorth03kenn"
+    }
+   ],
+   "images": 996,
+   "setting": "Rural northern England (fictional mining town of Farnorth in Blankshire), London, and North Devon",
+   "period": "Late 1840s to 1860s",
+   "from": "blog_2021",
+   "blog_2021": 29,
+   "status": "queued",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (500 ppi; 344+330+322=996 images; Chapman and Hall 1866; Vol. I–III title pages verified in order, ending cleanly at pp. 328, 315, and 307 with “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.”; Vol. III leaves 54–55 are marked Delete in _scandata.xml but _djvu.xml and _jp2.zip confirm they contain printed pp. 49–50 in full continuity). Rule 2: English novel, 1866. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google searches. Rule 4: Open Library & Google show only the 1866 Chapman & Hall edition and modern POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Theo. Kennedy (Theodora Kennedy, later Colquhoun, 1826–1894, per ATCL) died over 70 years ago."
+  },
+  {
+   "slug": "microcosm-lewis",
+   "title": "The Microcosm",
+   "author": "Alethea Lewis",
+   "year": 1801,
+   "volumes": 5,
+   "ia": "microcosm01acto",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "microcosm01acto"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "microcosm02acto"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "microcosm03acto"
+    },
+    {
+     "label": "vol. 4",
+     "ia_identifier": "microcosm04acto"
+    },
+    {
+     "label": "vol. 5",
+     "ia_identifier": "microcosm05acto"
+    }
+   ],
+   "images": 1352,
+   "setting": "English country estate (Beverly / Spencer Aviary), London, Cambridge, and Jamaica",
+   "period": "Late eighteenth century",
+   "from": "blog_2021",
+   "blog_2021": 32,
+   "status": "queued",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 5-volume UIUC scans (500 ppi; 292+280+288+268+224=1352 images; printed for J. Mawman, 1801, as “By the Author of Vicissitudes in Genteel Life”; uses long s; Vol. I–V title pages and endings verified through pp. 248, 255, 264, 243, and 204 ending “FINIS.”; Vol. I leaf 35 resets from front matter p. 28 to body p. 1, and Vol. III leaves 166–167 are marked Delete in _scandata.xml but verified present in _djvu.xml as printed pp. 153–154). Rule 2: English novel, 1801. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, Chawton House Novels Online (which holds only her Vicissitudes in Genteel Life), or quoted-phrase Google searches (unrelated 1787 Eton periodical by Gregory Griffin and 1966 novel by Maureen Duffy excluded). Rule 4: Open Library & Google show only the 1801 edition and POD scan reprints (Forgotten Books, etc.). Rule 5: Alethea Lewis (1749–1827; also wrote as Eugenia de Acton) died over 70 years ago."
+  },
+  {
+   "slug": "constance-thomson",
+   "title": "Constance",
+   "author": "Katherine Thomson",
+   "year": 1833,
+   "volumes": 3,
+   "ia": "constancenovel01thom",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "constancenovel01thom"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "constancenovel02thom"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "constancenovel03thom"
+    }
+   ],
+   "images": 1074,
+   "setting": "English provincial borough of Newberry (based on Warwick), Bath, Malvern, and London",
+   "period": "Late eighteenth to early nineteenth century",
+   "from": "blog_2021",
+   "blog_2021": 41,
+   "status": "queued",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (500 ppi; 358+366+350=1074 images; Richard Bentley 1833; Vol. I–III title pages verified in order, ending cleanly at pp. 338, 348, and 330 with “END OF VOL. I.”, “END OF VOLUME II.”, and “THE END.” followed by publisher advertisements; internal leaves marked Delete in _scandata.xml—Vol. I 12–13, 154–155, 308–309, 322–323; Vol. II 60–61, 346–347; Vol. III 40–41, 256–257, 310–311—were all verified present and continuous in _djvu.xml). Rule 2: English novel, 1833. Rule 3: not in PG (only Thomson nonfiction there), Standard Ebooks, Wikisource, Faded Page, OBP, or quoted-phrase Google searches (CWW links only Vol. 1 page images at HathiTrust). Rule 4: Open Library & Google show only the 1833 Bentley edition and Forgotten Books POD reprints. Rule 5: Katherine Byerley Thomson (1797–1862) died over 70 years ago."
+  },
+  {
+   "slug": "mrs-greville-ursula",
+   "title": "Mrs. Greville: The Story of a Woman’s Life",
+   "author": "Ursula",
+   "year": 1874,
+   "volumes": 3,
+   "ia": "mrsgrevillestory01ursu",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "mrsgrevillestory01ursu"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "mrsgrevillestory02ursu"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "mrsgrevillestory03ursu"
+    }
+   ],
+   "images": 990,
+   "setting": "English country estates, Wales (Llanfenydd), London, continental Europe (Paris, Rome), and India",
+   "period": "Mid-to-late nineteenth century",
+   "from": "blog_2021",
+   "blog_2021": 42,
+   "status": "queued",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (500 ppi; 324+328+338=990 images; Chapman and Hall 1874, “Told by Ursula, A Somewhile Sister of Mercy”; Vol. I–III numbered continuously through pp. 305, 310, and 321 ending “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.” with zero internal Delete leaves or pagination anomalies). Rule 2: English novel, 1874. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google searches. Rule 4: Open Library & Google show only the 1874 Chapman and Hall edition and POD scan reprints (Forgotten Books, Clear Prints). Rule 5: published 1874 (< 1914); author assumed died over 70 years ago."
+  },
+  {
+   "slug": "tremaine-ward",
+   "title": "Tremaine: Or, The Man of Refinement",
+   "author": "Robert Plumer Ward",
+   "year": 1825,
+   "volumes": 3,
+   "ia": "tremaineormanofr01war",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "tremaineormanofr01war"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "tremaineormanofr02ward"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "tremaineormanofr03ward"
+    }
+   ],
+   "images": 1176,
+   "setting": "London, Yorkshire (Woodington and Evelyn Hall), and France",
+   "period": "Early 1810s Regency era",
+   "from": "blog_2021",
+   "blog_2021": 47,
+   "status": "queued",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans of the 1825 Second Edition (500 ppi; 374+402+400=1176 images; Henry Colburn 1825; Vol. I–III verified in order, ending cleanly at pp. 344, 383, and 380 plus author’s postscript Note, with “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.”; internal leaves marked Delete in _scandata.xml—Vol. I 4–5 [library slip/blank], 100–101, 122–123, 316–317, 344–347, 362–363 [including final pp. 343–344]; Vol. II 134–135, 146–147—are all confirmed present in _jp2.zip and continuous in _djvu.xml). Rule 2: English novel, 1825. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google searches. Rule 4: Open Library & Google show only 1825–1836 editions (Colburn, Littell) and modern POD scan reprints (Kessinger, Forgotten Books, Franklin Classics, HardPress, Creative Media Partners, Gale NCCO Print Editions); no post-1914 non-POD print edition found. Rule 5: Robert Plumer Ward (1765–1846) died over 70 years ago."
+  },
+  {
+   "slug": "castaway-yates",
+   "title": "Castaway",
+   "author": "Edmund Yates",
+   "year": 1872,
+   "volumes": 3,
+   "ia": "castawaynovel01yate",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "castawaynovel01yate"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "castawaynovel02yate"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "castawaynovel03yate"
+    }
+   ],
+   "images": 936,
+   "setting": "English provincial towns (Wexeter, Springside), London theatrical and financial circles, Dover, and Lyons, France",
+   "period": "1860s to early 1870s",
+   "from": "blog_2021",
+   "blog_2021": 49,
+   "status": "queued",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (400/500/400 ppi; 292+316+328=936 images; Chapman and Hall 1872; Vol. I–III title pages verified in order, ending cleanly at pp. 272, 298, and 311 with “END OF BOOK THE FIRST.”, “END OF BOOK THE SECOND.”, and “THE END.”; Vol. III leaves 16–17 are marked Delete in _scandata.xml but verified present in _jp2.zip and continuous in _djvu.xml as printed pp. 9–10). Rule 2: English novel, 1872. Rule 3: not in PG (pg_catalog.csv lists 24 Yates titles, excluding Castaway), Standard Ebooks, Wikisource, Faded Page, CWW, OBP reading editions (OBP hits are juvenile novels by Webster & Emerson), Dickens Journals Online (All the Year Round index stops at NS Vol. IV, 1870), or quoted-phrase Google searches. Rule 4: Open Library, VFRG, and Google show only 1871–82 editions (All the Year Round serial, Chapman & Hall 1872, Tauchnitz 1872, Chatto 1882) and Creative Media Partners 2021 POD; no post-1914 non-POD print edition found. Rule 5: Edmund Hodgson Yates (1831–1894) died over 70 years ago."
   }
  ],
  "rejected": [
