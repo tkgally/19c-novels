@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nDOUBT. 245\n\n", "replace": "[[page 245]]\n\n"}
+{"find": "‘T care nothing", "replace": "‘I care nothing"}
+{"find": "can you be sure?”", "replace": "can you be sure?’"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n244 CASTAWAY.\n\nher funny old", "replace": "[[page 244]]\n\n[[cont]]her funny old"}
+{"find": "as an invalid, &e.", "replace": "as an invalid, &c."}
+{"find": "Your loving Rose.", "replace": "[[right]] Your loving\n\n[[right]] R<sc>ose</sc>."}
+{"find": "P.S. [had almost forgotten", "replace": "P.S. I had almost forgotten"}

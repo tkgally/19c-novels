@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 77]]"}
+{"find": "BEFORE THE STORM. 77 its door-step", "replace": "[[cont]]its door-step"}
+{"find": "proximity tothe theatre", "replace": "proximity to the theatre"}
+{"find": "Past the newlybuilt almshouses", "replace": "Past the newly-built almshouses"}

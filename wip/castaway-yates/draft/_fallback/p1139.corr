@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 129]]"}
+{"find": "THE WOMAN OF THE WORLD. 129 who wearied", "replace": "[[cont]]who wearied"}
+{"find": "the sofa still les at the window", "replace": "the sofa still lies at the window"}
+{"find": "‘You there, Willis”\n\nVOL. I. K", "replace": "‘You there, Willis?’"}

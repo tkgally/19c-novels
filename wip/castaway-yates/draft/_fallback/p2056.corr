@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 46]]"}
+{"find": "46 CASTAWAY. ; papers,", "replace": "[[cont]]papers,"}
+{"find": "‘And it is—?\n", "replace": "‘And it is—?’\n"}
+{"find": "‘T should not attempt", "replace": "‘I should not attempt"}

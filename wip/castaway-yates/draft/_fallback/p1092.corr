@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n82 CASTAWAY.\n\n", "replace": "[[page 82]]\n\n"}
+{"find": "position?\n", "replace": "position?’\n"}
+{"find": "intended?\n", "replace": "intended?’\n"}
+{"find": "‘T did.’", "replace": "‘I did.’"}
+{"find": "proofs?\n", "replace": "proofs?’\n"}
+{"find": "hand. ‘Nothing\n\nelse?", "replace": "hand. ‘Nothing else?’"}
+{"find": "taking his noteease from", "replace": "taking his note-case from"}
+{"find": "‘Ah! said", "replace": "‘Ah!’ said"}
+{"find": "commit herself?”\n\n|", "replace": "commit herself?[[corr ”|’]]"}

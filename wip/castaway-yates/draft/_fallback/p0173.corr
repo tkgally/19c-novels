@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 161]]"}
+{"find": "A MEETING BY DAYLIGHT. 161 romantic,", "replace": "[[cont]]romantic,"}
+{"find": "walks, | finally", "replace": "walks, finally"}
+{"find": "floating, across her. brain", "replace": "floating across her brain"}
+{"find": "\n\nVOL. I. M", "replace": ""}

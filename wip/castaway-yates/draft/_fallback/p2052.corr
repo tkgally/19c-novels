@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "42 CASTAWAY.\n\n", "replace": ""}
+{"find": "outside, I shall be", "replace": "[[cont]]outside, I shall be"}
+{"find": "I will— Hallo, who's this", "replace": "I will—Hallo, who’s this"}

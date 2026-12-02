@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 235]]"}
+{"find": "THE LONDON LAWYER. 235 on earth,’", "replace": "[[cont]]on earth,’"}
+{"find": "learn that? she whispered.", "replace": "learn that?’ she whispered."}
+{"find": "early the next day.\n\nDuring the various", "replace": "early the next day.\n\n[[break]]\n\nDuring the various"}

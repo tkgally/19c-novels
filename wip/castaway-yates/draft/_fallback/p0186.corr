@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n174 CASTAWAY.\n\nyou were", "replace": "[[page 174]]\n\n[[cont]]you were"}
+{"find": "she erew hot", "replace": "she grew hot"}
+{"find": "‘Brava, brava!’ he cried, clapping his\n\nj hands softly", "replace": "‘<i>Brava, brava!</i>’ he cried, clapping his hands softly"}
+{"find": "wonderfully;\n\n{", "replace": "wonderfully;"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 106]]"}
+{"find": "106 CASTAWAY.\n\n", "replace": ""}
+{"find": "am I? said", "replace": "am I?’ said"}
+{"find": "‘what do. you mean?’", "replace": "‘what do you mean?’"}
+{"find": "interrupted Gerald. -", "replace": "interrupted Gerald."}
+{"find": "‘Ido not mind", "replace": "‘I do not mind"}

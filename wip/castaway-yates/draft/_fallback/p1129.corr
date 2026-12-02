@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 119]]"}
+{"find": "SCENE: A STREET IN LYONS. 119 set", "replace": "[[cont]]set"}
+{"find": "Had Sir Geoftry been", "replace": "Had Sir Geoffry been"}
+{"find": "knew of. <A boy,", "replace": "knew of. A boy,"}
+{"find": "with Sir Geoftry, Mrs.", "replace": "with Sir Geoffry, Mrs."}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 170]]"}
+{"find": "170 CASTAWAY.\n\nWheatcroft", "replace": "[[cont]]Wheatcroft"}
+{"find": "* Halloo, you sir!", "replace": "‘Halloo, you sir!"}
+{"find": "‘What's the matter, Sir Geoffry? said", "replace": "‘What’s the matter, Sir Geoffry?’ said"}

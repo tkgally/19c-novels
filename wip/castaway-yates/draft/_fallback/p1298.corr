@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n288 CASTAWAY,\n\n", "replace": "[[page 288]]\n\n"}
+{"find": "beauty is selfevident, your", "replace": "beauty is self-evident, your"}
+{"find": "‘Tam sure you", "replace": "‘I am sure you"}
+{"find": "\n\n_ ‘When you have", "replace": "\n\n‘When you have"}
+{"find": "have known hin, I will", "replace": "have known him, I will"}

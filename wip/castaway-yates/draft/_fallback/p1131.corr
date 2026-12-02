@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 121]]"}
+{"find": "SCENE: A STREET IN LYONS. 121 gether", "replace": "[[cont]]gether"}
+{"find": "memo- | randa", "replace": "memoranda"}
+{"find": "Sir Geoftry’s decision", "replace": "Sir Geoffry’s decision"}
+{"find": "watercolour sketch", "replace": "water-colour sketch"}

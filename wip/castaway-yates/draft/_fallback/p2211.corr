@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 201]]"}
+{"find": "QUO FATA DUCUNT. 201 Springside,", "replace": "[[cont]]Springside,"}
+{"find": "at haying struck", "replace": "at having struck"}
+{"find": "set me free.’ ‘Call in the aid", "replace": "set me free.’\n\n‘Call in the aid"}
+{"find": "Irving's business,", "replace": "Irving’s business,"}
+{"find": "learn that? ~ Asprey’s orders", "replace": "learn that? Asprey’s orders"}

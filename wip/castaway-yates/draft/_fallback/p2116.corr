@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 106]]"}
+{"find": "106 CASTAWAY.\n\na very little", "replace": "[[cont]]a very little"}
+{"find": "readings might be resumed\n\nAccordingly", "replace": "readings might be [[corr resumed|resumed.]]\n\nAccordingly"}
+{"find": "found Sir Geoftry ready", "replace": "found Sir Geoffry ready"}
+{"find": "‘Ts there anything", "replace": "‘Is there anything"}

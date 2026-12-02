@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 212]]"}
+{"find": "212 CASTAWAY.\n\ncould not hear", "replace": "[[cont]]could not hear"}
+{"find": "filled a wine-glass\n\nfrom a decanter of brandy on the sideboard\n\nand swallowed its contents, then he crossed\n\nthe hall and paused at the outside door.", "replace": "filled a wine-glass from a decanter of brandy on the sideboard and swallowed its contents, then he crossed the hall and paused at the outside door."}
+{"find": "‘Who's there?’", "replace": "‘Who’s there?’"}
+{"find": "‘T,’ replied the well-known", "replace": "‘I,’ replied the well-known"}
+{"find": "‘Heard of what? said Vane,", "replace": "‘Heard of what?’ said Vane,"}

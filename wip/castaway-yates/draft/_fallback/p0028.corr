@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n16 CASTAWAY. you the riding-master", "replace": "[[page 16]]\n\n[[cont]]you the riding-master"}
+{"find": "‘may be tis right in the military fashion to hold your\n\n‘heels down", "replace": "‘may be ’tis right in the military fashion to hold your heels down"}
+{"find": "wouldn’t do for crosscountry work,", "replace": "wouldn’t do for cross-country work,"}
+{"find": "‘No offence, sir, said Martin.", "replace": "‘No offence, sir,’ said Martin."}

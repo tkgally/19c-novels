@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 111]]"}
+{"find": "SCENE: A STREET IN LYONS. 111 and", "replace": "[[cont]]and"}
+{"find": "to the, purchase", "replace": "to the purchase"}
+{"find": "Springside society\n\n__was concerned", "replace": "Springside society was concerned"}

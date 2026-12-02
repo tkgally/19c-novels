@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 229]]"}
+{"find": "THE LONDON LAWYER. 229 powerless, and", "replace": "[[cont]]powerless, and"}
+{"find": "not George Heriot?\n", "replace": "not George Heriot?’\n"}
+{"find": "‘Thank God \"’ said the Rector,", "replace": "‘Thank God!’ said the Rector,"}
+{"find": "at once set free?”", "replace": "at once set free?’"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 209]]"}
+{"find": "QUO FATA DUCUNT. 209 house, Philip", "replace": "[[cont]]house, Philip"}
+{"find": "out of the cabwindow at them,", "replace": "out of the cab-window at them,"}
+{"find": "of the gateporter, but to", "replace": "of the gate-porter, but to"}
+{"find": "\n\nVOL. IIL. P", "replace": ""}

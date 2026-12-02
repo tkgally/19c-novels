@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 34]]"}
+{"find": "34 CASTAWAY.\n\n", "replace": ""}
+{"find": "his study, turned the key", "replace": "[[cont]]his study, turned the key"}
+{"find": "Mrs. Pickering, he said,", "replace": "Mrs. Pickering,’ he said,"}
+{"find": "confidently that. the investment", "replace": "confidently that the investment"}

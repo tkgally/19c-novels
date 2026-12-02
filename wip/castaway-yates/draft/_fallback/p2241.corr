@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 231]]"}
+{"find": "THE LONDON LAWYER. 231 officers of", "replace": "[[cont]]officers of"}
+{"find": "‘I eould not do it.’", "replace": "‘I could not do it.’"}
+{"find": "hear you aright?\n", "replace": "hear you aright?’\n"}

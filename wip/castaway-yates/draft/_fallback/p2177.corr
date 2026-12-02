@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 167]]"}
+{"find": "A CRISIS. 167 is all-important", "replace": "[[cont]]is all-important"}
+{"find": "stop this?”", "replace": "stop this?’"}
+{"find": "like to know—", "replace": "like to know—’"}
+{"find": "cantered off.\n\n‘No, sir,", "replace": "cantered off.\n\n[[break]]\n\n‘No, sir,"}
+{"find": "to Wheatcrotft.’", "replace": "to Wheatcroft.’"}
+{"find": "‘Wheatcroft, eh? said", "replace": "‘Wheatcroft, eh?’ said"}
+{"find": "place, isn’t it?”", "replace": "place, isn’t it?’"}

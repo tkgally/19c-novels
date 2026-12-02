@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 44]]"}
+{"find": "44 CASTAWAY.\n\n", "replace": ""}
+{"find": "resuming his seat, ‘though I cannot imagine\n\nhow you knew it, unless you read it off my\n\nportmanteau, when you were dodging about; the", "replace": "[[cont]]resuming his seat, ‘though I cannot imagine how you knew it, unless you read it off my portmanteau, when you were dodging about the"}
+{"find": "‘The deuce you do! said Philip", "replace": "‘The deuce you do!’ said Philip"}
+{"find": "forget your name?”", "replace": "forget your name?’"}
+{"find": "‘Drage— Drage,’", "replace": "‘Drage—Drage,’"}
+{"find": "Mr. Drage, Tam delighted to make your acquaintance. And he", "replace": "Mr. Drage, I am delighted to make your acquaintance.’ And he"}

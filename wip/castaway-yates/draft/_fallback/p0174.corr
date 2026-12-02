@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 162]]"}
+{"find": "162 CASTAWAY, old happy", "replace": "[[cont]]old happy"}
+{"find": "during the whole\n\n’ + of the morning", "replace": "during the whole of the morning"}
+{"find": "household, invariably\n\n|", "replace": "household, invariably"}

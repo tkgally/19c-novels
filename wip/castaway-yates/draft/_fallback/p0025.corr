@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nIN THE BILLIARD-ROOM. 13 reference to", "replace": "[[page 13]]\n\n[[cont]]reference to"}
+{"find": "question the billiardroom was even", "replace": "question the billiard-room was even"}
+{"find": "*Goole’s not here", "replace": "‘Goole’s not here"}

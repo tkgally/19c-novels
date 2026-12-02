@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nDOUBT, 243 sighing", "replace": "[[page 243]]\n\n[[cont]]sighing"}
+{"find": "‘What more? said Mr. Hayward", "replace": "‘What more?’ said Mr. Hayward"}
+{"find": "savagely. ‘T would have", "replace": "savagely. ‘I would have"}
+{"find": "the table, said,\n\n| with a low", "replace": "the table, said, with a low"}
+{"find": "parade ’em in public —O, no!’", "replace": "parade ’em in public—O, no!’"}

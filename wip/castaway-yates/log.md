@@ -7,7 +7,8 @@
 
 ## Status
 
-- **Stage 1 (Get, Inspect, Cache):** complete (2026-12-02). All 24 contact sheets and 81 full-size leaves visually verified. Starting Stage 2 (Pro draft).
+- **Stage 1 (Get, Inspect, Cache):** complete (2026-12-02). All 24 contact sheets and 81 full-size leaves visually verified. 17 zip parts cached in Drive subfolder `castaway-yates`.
+- **Stage 2 (Draft):** complete (2026-12-02). 899/899 leaves drafted and normalized (`275` Gemini Pro direct + `624` via `ocr_fallback.py` with `0` skipped patches). Starting Stage 3 (independent Gemini Flash second pass).
 
 ## Leaf / page map
 

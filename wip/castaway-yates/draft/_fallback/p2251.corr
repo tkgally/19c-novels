@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 241]]"}
+{"find": "THE LONDON LAWYER. 241 from his chair", "replace": "[[cont]]from his chair"}
+{"find": "Mr. Heriot? exclaimed", "replace": "Mr. Heriot?’ exclaimed"}
+{"find": "were you retained?”", "replace": "were you retained?’"}
+{"find": "\n\nVOL. III. R", "replace": ""}

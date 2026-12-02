@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 35]]"}
+{"find": "VISITORS. 35 qualifications.", "replace": "[[cont]]qualifications."}
+{"find": "if you wish it, said Sir Geofiry.", "replace": "if you wish it,’ said Sir Geoffry."}
+{"find": "rather proud of you, and—\n", "replace": "rather proud of you, and—’\n"}
+{"find": "‘Tam a little", "replace": "‘I am a little"}
+{"find": "break down. [_—’", "replace": "break down. I—’"}

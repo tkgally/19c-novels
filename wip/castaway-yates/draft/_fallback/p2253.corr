@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 243]]"}
+{"find": "THE LONDON LAWYER. 243 the news", "replace": "[[cont]]the news"}
+{"find": "kind of ami de la maison at Mrs.", "replace": "kind of <i>ami de la maison</i> at Mrs."}

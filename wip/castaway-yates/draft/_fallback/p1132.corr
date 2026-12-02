@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 122]]"}
+{"find": "122 CASTAWAY. every detail", "replace": "[[cont]]every detail"}
+{"find": "play was the Lady of Lyons, and", "replace": "play was the <i>Lady of Lyons</i>, and"}
+{"find": "said, such of! them as", "replace": "said, such of them as"}
+{"find": "It was written in:", "replace": "It was written in"}

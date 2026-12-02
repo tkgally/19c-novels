@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\nDOUBT. 231 self", "replace": "[[page 231]]\n\n[[cont]]self"}
+{"find": "Tt was lucky", "replace": "It was lucky"}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 112]]"}
+{"find": "112 CASTAWAY.\n\ning compelled", "replace": "[[cont]]ing compelled"}
+{"find": "he ‘‘trusts me,”", "replace": "he “trusts me,”"}

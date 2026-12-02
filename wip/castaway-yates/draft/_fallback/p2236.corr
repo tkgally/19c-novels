@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 226]]"}
+{"find": "226 CASTAWAY.\n\nagain to be", "replace": "[[cont]]again to be"}
+{"find": "did commit it?\n", "replace": "did commit it?’\n"}
+{"find": "can hardly he stronger.", "replace": "can hardly be stronger."}

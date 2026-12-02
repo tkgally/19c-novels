@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 131]]"}
+{"find": "THE WOMAN OF THE WORLD. 131 so she", "replace": "[[cont]]so she"}
+{"find": "‘Tt was, indeed, madam,’", "replace": "‘It was, indeed, madam,’"}
+{"find": "‘a very bad one.’ i", "replace": "‘a very bad one.’"}
+{"find": "dying, Willis? said the lady", "replace": "dying, Willis?’ said the lady"}
+{"find": "when we were in Greece?”", "replace": "when we were in Greece?’"}

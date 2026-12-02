@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n54 CASTAWAY.\n\ncould hear", "replace": "[[page 54]]\n\n[[cont]]could hear"}
+{"find": ", ‘Deliberation", "replace": "‘Deliberation"}
+{"find": "gentry,”", "replace": "gentry,’"}
+{"find": "business.”", "replace": "business.’"}
+{"find": "‘T think", "replace": "‘I think"}

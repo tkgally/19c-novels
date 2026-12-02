@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 250]]"}
+{"find": "250 CASTAWAY.\n\nhis attorney", "replace": "[[cont]]his attorney"}
+{"find": "this conviction?", "replace": "this conviction?’"}
+{"find": "Now you hayen’t seen", "replace": "Now you haven’t seen"}
+{"find": "‘T have not.’", "replace": "‘I have not.’"}
+{"find": "see her last?”", "replace": "see her last?’"}

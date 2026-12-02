@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nIN THE BUNGALOW. 7 and", "replace": "[[page 7]]\n\n[[cont]]and"}
+{"find": "‘Yes, sir, said the man;", "replace": "‘Yes, sir,’ said the man;"}
+{"find": "full dress to- | night, sir,", "replace": "full dress to-night, sir,"}
+{"find": "; ‘Full dress?’", "replace": "‘Full dress?’"}
+{"find": "put on his shootingjacket and slippers, or whatever he feels most\n\ncomfortable in.’", "replace": "put on his shooting-jacket and slippers, or whatever he feels most comfortable in.’"}
+{"find": "‘Jack will be glad of that, thinks", "replace": "‘Jack will be glad of that,’ thinks"}
+{"find": "What-an enormous size", "replace": "What an enormous size"}

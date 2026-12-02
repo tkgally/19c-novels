@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 175]]"}
+{"find": "A MEETING BY DAYLIGHT. 175 and I am", "replace": "[[cont]]and I am"}
+{"find": "for Wuft’s sake,", "replace": "for Wuff’s sake,"}
+{"find": "prove that I am your husband,", "replace": "prove that I <i>am</i> your husband,"}
+{"find": "‘TI don’t believe it.’", "replace": "‘I don’t believe it.’"}
+{"find": "you wouldn't; and,", "replace": "you wouldn’t; and,"}
