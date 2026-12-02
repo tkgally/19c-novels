@@ -1,4 +1,0 @@
-{"find": "[[page ?]]\n\nAN UNEXPECTED INVITATION. 303\n\n", "replace": "[[page 303]]\n\n"}
-{"find": "depart\n\naccordingly.", "replace": "depart accordingly."}
-{"find": "END OF VOL. I.", "replace": "[[center]] END OF VOL. I."}
-{"find": "BILLING AND SONS, PRINTERS, GULLDFORD AND LONDON. G., C. & Co.", "replace": "[[center]] BILLING AND SONS, PRINTERS, GUILDFORD AND LONDON.\n\n[[right]] <i>G., C. & Co.</i>"}

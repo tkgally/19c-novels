@@ -1,0 +1,99 @@
+{
+ "id": "dailys-of-sodden-fen-venn",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "The Dailys of Sodden Fen",
+ "subtitle": "",
+ "short_title": "The Dailys of Sodden Fen",
+ "authors": [
+  {
+   "name": "Susannah C. Venn",
+   "sort": "Venn, Susannah C.",
+   "born": 1843,
+   "died": 1931
+  }
+ ],
+ "place": "London",
+ "publisher": "Richard Bentley and Son",
+ "year": 1884,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Lincolnshire fens (Slumsby and Cutthorpe), a pottery and tile factory district, and London",
+ "period": "Mid-to-late 19th century",
+ "subjects": [
+  "Lincolnshire fens",
+  "rural life",
+  "family inheritance",
+  "land drainage",
+  "Victorian society"
+ ],
+ "summary": "In the Lincolnshire fens at Slumsby, the young thatcher’s son Adam January Daily grows up under the shadow of an old family claim to Sodden Fen, land originally won from the marshes by his seventeenth-century ancestor Diggory Dailie. When the new vicar, George Apers, and his sister, Jessie, arrive in the parish, Jessie befriends Adam and teaches him, while George’s devotion to the ambitious Aurea Chapel collides with the wealth and influence of Sir Crowsby Weyland. Through disputes over the fen, a crisis at the Cutthorpe brickyards, and the return of missing relatives, the Dailys and their neighbours face the consequences of pride, loyalty, and inheritance.",
+ "source": {
+  "ia_identifier": "dailysofsoddenfe01venn",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 120, 121, 230, 231, 325, 326, 327, 328, 329],
+  "items": [
+   {
+    "ia_identifier": "dailysofsoddenfe01venn",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 120, 121, 230, 231, 325, 326, 327, 328, 329],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "dailysofsoddenfe02venn",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 305, 306, 307, 308, 309],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "dailysofsoddenfe03venn",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 296, 297, 331, 332, 333, 334, 335],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The printed tables of contents and the Volume II and III title pages are in the JSON only. The owner’s pasted-in newspaper clippings, manuscript annotations in the scanned copy, stock decorative headpieces, and the one-page publisher’s advertisement at the end of Volume III are omitted.",
+ "notes_on_text": [
+  "First published anonymously (“By the author of ‘Four Crotchets to a Bar,’ etc.”) in three volumes in 1884; combined here into a single digital volume.",
+  "Transcribed from the University of Illinois Urbana-Champaign copy at the Internet Archive (dailysofsoddenfe01venn, dailysofsoddenfe02venn, and dailysofsoddenfe03venn). Six defective or uncropped duplicate scan leaves marked Delete in the archive metadata (Volume I p0120–p0121 duplicating pp. 106–107, p0230–p0231 duplicating pp. 214–215, and Volume III p2296–p2297 duplicating pp. 286–287) are omitted in favour of the clean scans.",
+  "Because an automated recitation filter blocked direct model drafting on 749 of the 921 transcribed leaves (p0019–p0033, p0039–p0058, p0065, p0067, p0069–p0119, p0122–p0135, p0137, p0139–p0185, p0201–p0229, p0232–p0262, p0283–p0287, p0295–p0319, p1011–p1022, p1024, p1031–p1072, p1078–p1123, p1125–p1197, p1199–p1222, p1225–p1247, p1253–p1297, p2027, p2029–p2051, p2092–p2126, p2132–p2295, p2298–p2303, and p2311–p2324), those pages were drafted with local Tesseract OCR corrected against the scans by Gemini Pro before undergoing the same independent Gemini Flash second pass and blind sampled audit as the rest of the book.",
+  "Fifteen unmistakable printer’s errors are corrected in the reading text and recorded in the JSON, including turned or doubled letters, duplicated words, missing word spaces, dropped or mismatched quotation marks, and a wrong stop. Dialect spellings and period forms (such as “partizans,” “insistance,” and “plethiosaurus”) are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-02",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "keep_hyphens": [
+  "p0038",
+  "p0063",
+  "p0068",
+  "p0135",
+  "p0222",
+  "p2256"
+ ],
+ "divisions": [
+  {"at": "p0009", "kind": "titlepage"},
+  {"at": "p0011", "kind": "contents", "reading": false, "title": "Contents of Vol. I"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+  {"at": "p1007", "kind": "contents", "reading": false, "title": "Contents of Vol. II"},
+  {"at": "p2005", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"},
+  {"at": "p2007", "kind": "contents", "reading": false, "title": "Contents of Vol. III"}
+ ],
+ "parts": [
+  {"before": "p0013", "title": "Volume I"},
+  {"before": "p1009", "title": "Volume II"},
+  {"before": "p2009", "title": "Volume III"}
+ ]
+}

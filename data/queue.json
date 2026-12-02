@@ -551,9 +551,11 @@
    "period": "Mid-to-late 19th century",
    "from": "blog_2021",
    "blog_2021": 44,
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-11-29: original English novel published anonymously (“By the author of ‘Four Crotchets to a Bar,’ etc.”) in 1884 (London: Richard Bentley and Son, 3 vols., first ed.; by Susannah Carnegie Venn, 1843–1931). Complete UIUC scans on Internet Archive (dailysofsoddenfe01venn: 324 images at 500 ppi, pp. [1]–303 “END OF VOL. I.”; 02venn: 308 images at 400 ppi, pp. [1]–292 “END OF VOL. II.”; 03venn: 332 images at 400 ppi, pp. [1]–314 “THE END.” plus Bentley ads; 964 images total; _jp2.zip present for all 3; internal scandata Delete pairs at Vol. I leaves 120–121 and 230–231 and Vol. III leaves 296–297 verified in _djvu.xml and _jp2.zip directory to hold continuous printed pp. 109–110, 219–220, and 289–290 with no missing text). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers (author bio only, no book links), VWWP, or Penn Online Books Page. Open Library (OL16743487W / OL18072969W) and Google Search show only the 1884 Bentley edition and POD scan reprints (British Library Historical Print Editions, Forgotten Books), no post-1914 trade/scholarly print edition or free digital reading text. Susannah C. Venn (1843–1931) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-02"
+   "started": "2026-12-02",
+   "version": 1,
+   "published": "2026-12-02"
   },
   {
    "slug": "hermit-minifie",
