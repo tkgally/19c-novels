@@ -1,0 +1,79 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] audit: book.json records the sampled audit of this version
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0075: …tes an idle an-|cestry, for so … (hyphen removed; check)
+            - hyphen join at p0167: …f Sancta Magda-|lena, whose abb… (hyphen removed; check)
+            - hyphen join at p1021: …munificent Pea-|bodys and convi… (hyphen removed; check)
+            - hyphen join at p1299: …rred as supple-|menting the fun… (hyphen removed; check)
+            - (and 41 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (3)] folios: printed page numbers that break the sequence
+            - p1008: page 2 after page 328 (p0336)
+            - p1160: page 151 after page 153 (p1159)
+            - p2008: page 2 after page 315 (p1321)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (16)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0010, p0011, p0012, p0013, p0014…); à (p0055, p0058, p0081, p0143, p0241, p1067…)
+            - aerial: aerial (p2173, p2188); aërial (p2168)
+            - beaute: beaute (p0236); beauté (p0183)
+            - fade: fade (p0188, p0228, p1083, p2014); fâde (p0210, p0242, p1277)
+            - gate: gate (p0041, p0050, p0125, p0175, p0176, p0316…); gâte (p0319)
+            - grace: grace (p0042, p0144, p0147, p0154, p0199, p0202…); grâce (p1122)
+            - la: la (p0010, p0011, p0055, p0056, p0058, p0075…); là (p1067); lä (p0242)
+            - mere: mere (p0057, p0127, p0149, p0196, p0219, p0286…); mère (p0266, p0270, p1033)
+            - miserable: miserable (p0009, p0066, p0071, p0078, p0089, p0148…); misérable (p1067)
+            - present: present (p0011, p0014, p0015, p0026, p0030, p0043…); présent (p0081)
+            - resume: resume (p0074, p2145, p2211); resumé (p0321, p1142)
+            - sa: sa (p0039, p2227, p2228); sä (p0039, p0040, p0273, p0274, p0275, p1137…)
+            - scene: scene (p0074, p0238, p1058, p1137, p2021, p2167…); scène (p0025, p1140)
+            - wa: wa (p1168, p1169); wä (p0273, p0274)
+            - war: war (p0030, p0032, p0083, p0100, p0102, p0193…); wär (p2225)
+            - zoe: zoe (p2051); zoé (p0031, p0041, p0042, p0043, p0044, p0046…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
+            - p0037: “yoursel” — “yourself” is common (880; a letter dropped or transposed?)
+            - p0038: “tit” — “fit” is common (395)
+            - p0041: “conduced” — “conducted” is common (99; a letter dropped or transposed?)
+            - p0205: “prating” — “parting” is common (168; a letter dropped or transposed?)
+            - p2052: “cites” — “cities” is common (46; a letter dropped or transposed?)
+            - p2208: “littering” — “glittering” is common (77; a letter dropped or transposed?)
+            - p2226: “woking” — “working” is common (223; a letter dropped or transposed?)
+            - p2247: “teed” — “feed” is common (54)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …iron-mining town in Blankshire, with later scenes in London and a North Devon coasta…
+            - book.json summary: …ound their inheritance dispute, the novel follows the maiden sisters Alathea and Mary Snowe, their so…
+            - book.json notes_on_text: …eated words across line breaks, and stray or omitted quotation ma…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (2)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0023→p0024: …than Horace Snowe.” | “Horace Snowe, or…
+            - p2145→p2146: …all as handsome | as handsome, and…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: farnorth-kennedy v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, folios 3, accents 16, rare-forms 8, serial-commas 3, catchwords 2 — tools@1d6b5e4b 2026-12-02

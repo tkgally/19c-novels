@@ -1,0 +1,127 @@
+{
+ "id": "farnorth-kennedy",
+ "version": 1,
+ "date": "2026-12-02",
+ "title": "Farnorth",
+ "subtitle": "",
+ "short_title": "Farnorth",
+ "authors": [
+  {
+   "name": "Theo Kennedy",
+   "sort": "Kennedy, Theo",
+   "born": 1826,
+   "died": 1894
+  }
+ ],
+ "place": "London",
+ "publisher": "Chapman and Hall",
+ "year": 1866,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Northern England (fictional mining town of Farnorth in Blankshire), London, and North Devon",
+ "period": "Late 1840s to 1860s",
+ "subjects": [
+  "English mining towns",
+  "family inheritance",
+  "provincial society",
+  "Devonshire"
+ ],
+ "summary": "Published in three volumes in 1866 by Theo Kennedy (Theodora Kennedy, later Colquhoun, 1826–1894), Farnorth is set chiefly in a fictional northern English iron-mining town in Blankshire, with later scenes in London and a North Devon coastal village, across the late 1840s to the 1860s. When wealthy mine-owner Theodore Harding dies under dark circumstances, his Peruvian-born daughter Zoé is left at odds with her scheming uncle Algernon Silvester and cousin Clara over the Becklands estate. Around their inheritance dispute, the novel follows the maiden sisters Alathea and Mary Snowe, their soldier nephew Horace, the lawyer Edward Sparkles, and the miner John Dalton’s family. Original dialect and period spellings are preserved.",
+ "source": {
+  "ia_identifier": "farnorth01kenn",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0],
+  "items": [
+   {
+    "ia_identifier": "farnorth01kenn",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "farnorth02kenn",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "farnorth03kenn",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 54, 55],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages and printer’s imprints of Volumes II and III are preserved in the JSON only.",
+ "notes_on_text": [
+  "Fifty-nine pages in Volume I (pp. 88–146, leaves p0096–p0154) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py) after an automated recitation filter blocked direct drafting on leaves p0096–p0097; all fifty-nine pages went through the same independent Gemini Flash second pass and audit pipeline.",
+  "In the Internet Archive scan of Volume III (farnorth03kenn), leaves 54–55 (p2054–p2055) are uncropped duplicate retakes of printed pp. 46–47 (cleanly scanned on leaves 52–53, p2052–p2053) and are omitted.",
+  "Volume II p. 154 (leaf p1160) is misnumbered “151” in the original print; the page number is transcribed as printed.",
+  "Two page-break word splits printed without a hyphen (Volume I pp. 96–97 “pro / phesied” and pp. 264–265 “Far / north”) are joined across the page break as “prophesied” and “Farnorth”.",
+  "Unmistakable printer’s errors (dropped or transposed letters, repeated words across line breaks, and stray or omitted quotation marks and periods) are corrected and recorded in the JSON with [[corr]] markup; an unclosed square bracket on Volume I p. 46 (p0054) and an omitted reporting verb after “he” on Volume III p. 237 (p2245) are left as printed."
+ ],
+ "keep_hyphens": [
+  "p0082",
+  "p0131",
+  "p0132",
+  "p0196",
+  "p0222",
+  "p0234",
+  "p0330",
+  "p1156",
+  "p1166",
+  "p1221"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-02",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-02",
+  "pages": 7,
+  "recall": "35/35",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1007",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2007",
+   "title": "Volume III"
+  }
+ ]
+}

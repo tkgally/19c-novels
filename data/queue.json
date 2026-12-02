@@ -919,9 +919,11 @@
    "period": "Late 1840s to 1860s",
    "from": "blog_2021",
    "blog_2021": 29,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-02",
-   "eligibility": "Checked 2026-12-01 (re-checked 2026-12-02): Rule 1: complete 3-volume UIUC scans (500 ppi; 1,004 prepared leaves: 346+332+326; Chapman and Hall 1866; Vol. I–III title pages verified in order, ending cleanly at pp. 328, 315, and 307 with “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.”; all 26 contact sheets and 50+ full-size leaves visually verified 2026-12-02 with zero missing pages; Vol. III Delete pair p2054–p2055 confirmed as uncropped duplicate retakes of clean pp. 46–47 at p2052–p2053, omitted). Rule 2: English novel, 1866. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google searches. Rule 4: Open Library & Google show only the 1866 Chapman & Hall edition and modern POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Theo. Kennedy (Theodora Kennedy, later Colquhoun, 1826–1894, per ATCL) died over 70 years ago."
+   "eligibility": "Checked 2026-12-01 (re-checked 2026-12-02): Rule 1: complete 3-volume UIUC scans (500 ppi; 1,004 prepared leaves: 346+332+326; Chapman and Hall 1866; Vol. I–III title pages verified in order, ending cleanly at pp. 328, 315, and 307 with “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.”; all 26 contact sheets and 50+ full-size leaves visually verified 2026-12-02 with zero missing pages; Vol. III Delete pair p2054–p2055 confirmed as uncropped duplicate retakes of clean pp. 46–47 at p2052–p2053, omitted). Rule 2: English novel, 1866. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google searches. Rule 4: Open Library & Google show only the 1866 Chapman & Hall edition and modern POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Theo. Kennedy (Theodora Kennedy, later Colquhoun, 1826–1894, per ATCL) died over 70 years ago.",
+   "version": 1,
+   "published": "2026-12-02"
   },
   {
    "slug": "microcosm-lewis",
