@@ -1347,8 +1347,9 @@
    "images": 382,
    "setting": "Drogheda, Ireland",
    "period": "Ireland, 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-03: complete 300 ppi Library of Congress scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By Mrs. J. Sadlier' and body text visually verified). English novel (1865; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Legare Street/Hansebooks/Forgotten Books PODs."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-03: complete 300 ppi Library of Congress scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By Mrs. J. Sadlier' and body text visually verified). English novel (1865; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Legare Street/Hansebooks/Forgotten Books PODs.",
+   "started": "2026-12-03"
   },
   {
    "slug": "brave-hearts-raymond",
