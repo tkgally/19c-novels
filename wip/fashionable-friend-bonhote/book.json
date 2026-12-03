@@ -1,0 +1,73 @@
+{
+ "id": "fashionable-friend-bonhote",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "The Fashionable Friend: A Novel",
+ "subtitle": "",
+ "short_title": "The Fashionable Friend",
+ "authors": [
+  {
+   "name": "Elizabeth Bonhote",
+   "sort": "Bonhote, Elizabeth",
+   "born": 1744,
+   "died": 1818
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Becket and P. A. De Hondt",
+ "year": 1773,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes (published anonymously)",
+ "setting": "Rural England and London",
+ "period": "1770s",
+ "subjects": [
+  "epistolary novel",
+  "English society",
+  "friendship and marriage"
+ ],
+ "summary": "Placeholder summary to be written after reading the completed text.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-fashionable-friend-_bonhote-mrs-elizabeth_1773_1",
+  "contributor": "British Library",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-fashionable-friend-_bonhote-mrs-elizabeth_1773_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-fashionable-friend-_bonhote-mrs-elizabeth_1773_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The printed tables of contents, the title page of Volume II, and the publisher’s advertisements at the end of both volumes are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) has been normalized to modern s, and bottom-of-page catchwords and printer’s signatures have been omitted."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0000", "kind": "titlepage"},
+  {"at": "p0002", "kind": "contents"},
+  {"at": "p0008", "kind": "body"},
+  {"at": "p0190", "kind": "advertisements", "title": "Advertisements (Volume I)"},
+  {"at": "p1000", "kind": "front", "reading": false, "title": "Front matter (Volume II)"},
+  {"at": "p1002", "kind": "contents", "title": "Contents (Volume II)"},
+  {"at": "p1008", "kind": "body"},
+  {"at": "p1186", "kind": "advertisements", "title": "Advertisements (Volume II)"}
+ ],
+ "parts": [
+  {"before": "p0008", "title": "Volume I"},
+  {"before": "p1008", "title": "Volume II"}
+ ]
+}
