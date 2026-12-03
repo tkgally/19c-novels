@@ -1,0 +1,66 @@
+{
+ "id": "old-house-by-the-boyne-sadlier",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "The Old House by the Boyne",
+ "subtitle": "Or, Recollections of an Irish Borough",
+ "short_title": "The Old House by the Boyne",
+ "authors": [
+  {
+   "name": "Mary Anne Sadlier",
+   "sort": "Sadlier, Mary Anne",
+   "born": 1820,
+   "died": 1903
+  }
+ ],
+ "place": "New York and Montreal",
+ "publisher": "D. & J. Sadlier & Co.",
+ "year": 1865,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Drogheda, County Louth, Ireland (the Boyne valley) and Italy",
+ "period": "1840s (with historical recollections of the Boyne)",
+ "subjects": [
+  "Ireland",
+  "Drogheda",
+  "Irish society and history",
+  "family and courtship",
+  "19th-century Irish fiction"
+ ],
+ "summary": "Set mainly in Drogheda in the 1840s, this novel by Irish-born writer Mary Anne Sadlier (1820–1903) follows George Ackland, his daughter Lydia, his granddaughter Rose, and their servant Nancy in an old house overlooking the River Boyne. After a Leghorn merchant vessel wrecks near Clogher Head, the household nurses a young Italian survivor, Giacomo Malvili, back to health. During his recovery and subsequent visits, Giacomo tours Drogheda and the Boyne valley, learns local folklore and Catholic history, and forms an attachment to Rose, while Lydia opens a small school after her father’s death. Meanwhile, the arrival of Major Guy Melville—whose brother, Captain Ralph Melville, was long believed lost at sea—and of Giacomo’s sister Maddalena leads to a discovery linking Leghorn and the Boyne.",
+ "source": {
+  "ia_identifier": "oldhousebyboyne00sadl",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [0, 381]
+ },
+ "frontispiece": "p0004-1",
+ "ornaments": ["p0044-1", "p0064-1", "p0083-1", "p0102-1", "p0120-1", "p0157-1", "p0174-1", "p0192-1", "p0208-1", "p0227-1", "p0246-1", "p0267-1", "p0286-1", "p0304-1", "p0323-1", "p0349-1", "p0377-1"],
+ "keep_hyphens": ["p0346"],
+ "omitted_from_reading": "The engraved vignette title page is in the JSON only (also used for the edition cover).",
+ "notes_on_text": [
+  "Transcribed from the Library of Congress copy at the Internet Archive (oldhousebyboyne00sadl), published in 1865 by D. & J. Sadlier & Co. of New York and Montreal.",
+  "Of the 374 transcribed leaves, 7 front-matter leaves (p0004–p0010) were drafted directly from the scans by Gemini Pro; 367 body leaves blocked by an automated recitation filter (p0011–p0377) were transcribed via local Tesseract OCR corrected against the scans by Gemini Pro. All 374 leaves were proofread independently by Gemini Flash.",
+  "Hiberno-English dialect, nineteenth-century spellings, and authorial proper-name variants (such as “Tiernan” on p. 351 alongside “Ternan” on p. 375) are kept as printed; leaf p0062 (printed page 60) retains its original misprinted folio “50” in page metadata.",
+  "On leaf p0225 (printed p. 223), two lines of type transposed by the 1865 compositor are restored to their intended reading order (“anything so preposterous, but if I ever had entertained such an idea, be assured there is little danger of my now lapsing into such folly.”). Unmistakable printer’s errors (including “Hunting’s” for “Bunting’s” on p0108, “Signoia!” for “Signora!” on p0225, “fiiled” on p0333, “Giacoma” on p0348 and p0366, “countenence.” on p0356, and wrong or missing quotation marks and stops) are corrected and recorded in the JSON. The Hanlon wood-engraved frontispiece of St. Bernard’s Chapel, Mellifont Abbey, and 17 chapter-end tail-piece ornaments are reproduced from the scan."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0004", "kind": "front", "reading": false, "title": "Frontispiece and Engraved Title"},
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0009", "kind": "dedication"}
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
