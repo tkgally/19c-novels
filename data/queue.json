@@ -1104,9 +1104,11 @@
    "images": 490,
    "setting": "Scotland (the Vale of Glendor in North Britain) and Britain",
    "period": "Late 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: UIUC 400 ppi scans on IA with _jp2.zip for both volumes (252 + 238 = 490 images; Vol. 1 pp. [1]-236 'End of the First Volume.' + Errata, internal Delete leaves 226-227 verified continuous in _djvu.xml as printed pp. 219-220; Vol. 2 pp. [1]-219 'FINIS.' + F. Noble ad, zero internal deletes; zero arabic_gaps in either volume; printed with long s). Rule 2: Original English novel (published anonymously under the fictional heroine/narrator Emily Westbrook, attributed to Mrs. H. Cartwright, fl. 1776-1787; London: F. Noble, 1785). Rule 3: Not in PG (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, CWW, Chawton House, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library (OL15365126W) and Google show only 1785 F. Noble and modern POD replicas (Palala/Creative Media Partners). Rule 5: 1785 <= 1913.",
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "slug": "corasmin-murray",
