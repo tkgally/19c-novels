@@ -72,6 +72,12 @@
    "height": 450,
    "sha256": "8cfef131c65c37b947bbe93fdc7fea56b50313e5e24e57bf092d2ee900404362"
   },
+  "contrast-gooch": {
+   "image": "title page",
+   "width": 244,
+   "height": 450,
+   "sha256": "805072cc086d87a3d88a5ea8a983d9060db85ddcf4f397d4fc881250fecca896"
+  },
   "corasmin-murray": {
    "image": "title page",
    "width": 258,
@@ -203,6 +209,12 @@
    "width": 274,
    "height": 450,
    "sha256": "88b0a5b1fc9855061c2ad7541aaa96f83251f0d67d5b45abb19a81fb75e8cd5b"
+  },
+  "onslow-oliver": {
+   "image": "title page",
+   "width": 261,
+   "height": 450,
+   "sha256": "2fdfb4fc77c660ff5f3c2909b053bfc8509fc83aa5e2213a7288d6e54ea3e591"
   },
   "poor-people-friedman": {
    "image": "cover",

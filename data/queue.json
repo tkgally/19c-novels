@@ -1328,9 +1328,11 @@
    "images": 440,
    "setting": "Cornwall and London",
    "period": "England, 1790s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scans of both volumes of the 1795 London edition on IA (_jp2.zip; 0 scandata gaps, 0 deletes; title page and endings 'END OF THE FIRST VOLUME.' p. 209 and 'THE END.' p. 217 verified). English novel (1795; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Kessinger/Hansebooks PODs.",
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "slug": "onslow-oliver",
@@ -1342,9 +1344,11 @@
    "images": 234,
    "setting": "Southern United States",
    "period": "United States, 1770s-1780s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-03: complete 300 ppi Library of Congress scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By a Gentleman of Alabama' and body text visually verified). English novel (1844; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, or Online Books Page; Open Library and Google Search quoted phrase/edition checks found no free reading edition or post-1914 print edition.",
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "slug": "old-house-by-the-boyne-sadlier",
