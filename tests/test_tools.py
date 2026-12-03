@@ -554,6 +554,9 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
         self.assertEqual(len(hits), 1)
         self.assertIn("p0010", hits[0])
 
+    def test_contents_reading_is_enforced(self):
+        self.assertEqual(preflight.CHECKS["contents-reading"][0], "enforce")
+
     def test_draft_stubs_treated_as_missing(self):
         import ocr_batch, ocr_fallback
         with tempfile.TemporaryDirectory() as td:

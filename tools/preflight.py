@@ -62,7 +62,7 @@ CHECKS = collections.OrderedDict([
     ("misprints",       ("observe", "common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan")),
     ("rare-forms",      ("observe", "words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan")),
     ("title-page",      ("enforce", "the reading editions do not begin with the book's title page (divisions: kind \"titlepage\")")),
-    ("contents-reading", ("observe", "a reading division titled Contents or Table of Contents (printed contents belong in JSON only)")),
+    ("contents-reading", ("enforce", "a reading division titled Contents or Table of Contents (printed contents belong in JSON only)")),
     ("serial-commas",   ("observe", "book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("lowercase-after-stop", ("observe", "a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?")),
