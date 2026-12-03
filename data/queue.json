@@ -1187,8 +1187,9 @@
    "images": 330,
    "setting": "Western Australia (outback desert, Turro-side and Crocodile stations)",
    "period": "Late 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-02: Rule 1: University of Toronto (Fisher) 360 ppi scan on IA with _jp2.zip (330 images; 2nd edition, London: F. V. White & Co., 1895, Preface dated 1894; pp. [1]-312 'THE END' plus rear ads; zero internal deletes, zero arabic_gaps; note decorative title-page lettering has noisy raw OCR while body text is crisp). Rule 2: Original English-language novel set in Western Australia by James Hume Nisbet (1849-1923). Rule 3: Not in PG, PG Australia, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, AustLit/SETIS, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1894/1895 F. V. White and British Library Historical Print Editions POD. Rule 5: 1895 <= 1913."
+   "status": "in progress",
+   "started": "2026-12-03",
+   "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: University of Toronto (Fisher) 360 ppi scan on IA with _jp2.zip (330 images; 2nd edition, London: F. V. White & Co., 1895, Preface dated 1894; pp. [1]-312 'THE END' plus rear ads; zero internal deletes, zero arabic_gaps; all 9 contact sheets, 28 full-size leaves, and all 312 header/footer strips visually verified 2026-12-03). Rule 2: Original English-language novel set in Western Australia by James Hume Nisbet (1849-1923). Rule 3: Not in PG, PG Australia, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, AustLit/SETIS, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1894/1895 F. V. White and British Library Historical Print Editions POD. Rule 5: 1895 <= 1913."
   },
   {
    "slug": "black-curtain-loughead",
@@ -1239,8 +1240,9 @@
    "images": 356,
    "setting": "Rural Alberta, Canada (‘Finlay’ / Islay prairie settlement)",
    "period": "Early 20th century (c. 1910s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-02: Rule 1: University of Toronto (Fisher) 500 ppi scan on IA with _jp2.zip (356 images; zero internal deletes, zero arabic_gaps; pp. xv + [1]-329 ending 'THE END' and Wells Gardner, Darton & Co. imprint; strictly prefer whitepassion00teet over microform IA scan P003818). Rule 2: Original English-language Canadian prairie hospital novel by Ada Bessie Teetgen (Toronto: Bell & Cockburn, Dec. 1912). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (only HathiTrust US-access page images), or CWW; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library OL7641933W shows only 1912 Bell & Cockburn and 1997 CIHM/ICMH Microfiche series no. 84791 (Microform, not print); Google shows only Legare Street Press microform POD. Rule 5: 1912 <= 1913."
+   "status": "in progress",
+   "started": "2026-12-03",
+   "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: University of Toronto (Fisher) 500 ppi scan on IA with _jp2.zip (356 images; zero internal deletes, zero arabic_gaps; pp. xv + [1]-329 ending 'THE END' and Wells Gardner, Darton & Co. imprint; all 9 contact sheets and 45 full-size leaves visually verified 2026-12-03; strictly prefer whitepassion00teet over microform IA scan P003818). Rule 2: Original English-language Canadian prairie hospital novel by Ada Bessie Teetgen (Toronto: Bell & Cockburn, Dec. 1912). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (only HathiTrust US-access page images), or CWW; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library OL7641933W shows only 1912 Bell & Cockburn and 1997 CIHM/ICMH Microfiche series no. 84791 (Microform, not print); Google shows only Legare Street Press microform POD. Rule 5: 1912 <= 1913."
   }
  ],
  "rejected": [

@@ -1,0 +1,77 @@
+{
+ "id": "white-passion-teetgen",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "A White Passion",
+ "subtitle": "",
+ "short_title": "A White Passion",
+ "authors": [
+  {
+   "name": "Ada B. Teetgen",
+   "sort": "Teetgen, Ada B."
+  }
+ ],
+ "place": "Toronto",
+ "publisher": "Bell & Cockburn",
+ "year": 1912,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Rural Alberta, Canada (“Finlay” prairie settlement)",
+ "period": "Early 20th century (c. 1910s)",
+ "subjects": [
+  "Alberta",
+  "Canadian prairies",
+  "rural medicine",
+  "pioneer hospitals"
+ ],
+ "summary": "Draft summary to be completed after reading the full transcribed text of Ada B. Teetgen’s Canadian prairie novel A White Passion (Toronto: Bell & Cockburn, 1912), set in the Alberta settlement of Finlay.",
+ "source": {
+  "ia_identifier": "whitepassion00teet",
+  "contributor": "Fisher - University of Toronto",
+  "hidden_leaves": [
+   0,
+   355
+  ]
+ },
+ "omitted_from_reading": "The half-title and the printed table of contents are preserved in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": true,
+   "title": "Epigraph"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface",
+   "title": "To the Reader—Canadian and English"
+  }
+ ]
+}
