@@ -18,6 +18,12 @@
    "height": 450,
    "sha256": "ad6ec888572b616e4f93116dce493326d49ca460b584a41c5a3823edb09b10cb"
   },
+  "black-curtain-loughead": {
+   "image": "title page",
+   "width": 267,
+   "height": 450,
+   "sha256": "c54a26c4d282c07533b241c78e450014088228e524681642f37ed7b229b8f087"
+  },
   "browns-and-the-smiths-davies": {
    "image": "title page",
    "width": 270,
@@ -131,6 +137,12 @@
    "width": 284,
    "height": 450,
    "sha256": "9e69895f0a63109275a5969ffff682cb8eb3cc69ebfb9fe48be94bed5878a362"
+  },
+  "mr-salt-payne": {
+   "image": "cover",
+   "width": 270,
+   "height": 450,
+   "sha256": "803f2eb79ed016ba8af9997b5fe8addd025aa8373b3657ed0b857877f042d84b"
   },
   "my-enemy-jones-barr": {
    "image": "cover",
