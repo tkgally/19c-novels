@@ -1289,9 +1289,11 @@
    "images": 383,
    "setting": "Rural England and London",
    "period": "England, 1770s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scans of both volumes on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; pp. [1]-182 and [1]-178 ending 'FINIS.'). English epistolary novel (1773; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or A Celebration of Women Writers; 0 matches on Open Library and Google Search quoted phrase checks; no post-1914 non-POD print edition.",
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "slug": "daughter-cooper",

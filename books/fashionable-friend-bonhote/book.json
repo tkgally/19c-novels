@@ -25,7 +25,7 @@
   "English society",
   "friendship and marriage"
  ],
- "summary": "Placeholder summary to be written after reading the completed text.",
+ "summary": "Published anonymously in 1773 by the Suffolk writer Elizabeth Bonhote (1744–1818), this two-volume epistolary novel traces the domestic trials of Henrietta Melville, who lives in country retirement with her young daughter Jessa while her husband, Colonel Beaufort, serves abroad. Through letters exchanged among Henrietta, her correspondent Caroline Tylney, Beaufort, and Sir Henry Courtney, the story follows Courtney’s pursuit of Henrietta under the guise of fashionable friendship, her flight from home, and the misunderstandings that separate the couple before their reconciliation.",
  "source": {
   "ia_identifier": "bim_eighteenth-century_the-fashionable-friend-_bonhote-mrs-elizabeth_1773_1",
   "contributor": "British Library",
@@ -47,7 +47,7 @@
  },
  "omitted_from_reading": "The printed tables of contents, the title page of Volume II, and the publisher’s advertisements at the end of both volumes are in the JSON only.",
  "notes_on_text": [
-  "Long s (ſ) has been normalized to modern s, and bottom-of-page catchwords and printer’s signatures have been omitted."
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, press figures, and printer’s signatures have been omitted."
  ],
  "history": [
   {
@@ -56,14 +56,22 @@
    "note": "First publication."
   }
  ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "28/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
  "divisions": [
   {"at": "p0000", "kind": "titlepage"},
   {"at": "p0002", "kind": "contents"},
-  {"at": "p0008", "kind": "body"},
   {"at": "p0190", "kind": "advertisements", "title": "Advertisements (Volume I)"},
   {"at": "p1000", "kind": "front", "reading": false, "title": "Front matter (Volume II)"},
   {"at": "p1002", "kind": "contents", "title": "Contents (Volume II)"},
-  {"at": "p1008", "kind": "body"},
+  {"at": "p1072", "kind": "chapter", "title": "Letter XXXIX. Colonel Beaufort to Sir Henry Courtney"},
+  {"at": "p1073", "kind": "chapter", "title": "Letter XL. Colonel Beaufort to Mrs. Melville"},
   {"at": "p1186", "kind": "advertisements", "title": "Advertisements (Volume II)"}
  ],
  "parts": [
