@@ -1325,29 +1325,6 @@
    "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scans of both volumes of the 1795 London edition on IA (_jp2.zip; 0 scandata gaps, 0 deletes; title page and endings 'END OF THE FIRST VOLUME.' p. 209 and 'THE END.' p. 217 verified). English novel (1795; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Kessinger/Hansebooks PODs."
   },
   {
-   "slug": "house-of-lancaster-anonymous",
-   "title": "The House of Lancaster; or, The Story of Ap Thomas",
-   "author": "Anonymous",
-   "year": 1810,
-   "volumes": 2,
-   "ia": "houseoflancaster01lond",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "houseoflancaster01lond"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "houseoflancaster02lond"
-    }
-   ],
-   "images": 454,
-   "setting": "Wales and England",
-   "period": "England and Wales, 1480s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-03: complete 500 ppi UIUC scans of both volumes on IA (_jp2.zip; vol. 1 pp. [1]-220 'END OF THE FIRST VOLUME.', vol. 2 pp. [1]-204 'THE END.'; vol. 1 leaves 118-119 tagged Delete in scandata verified present in _jp2.zip and readable as pp. 110-111). English historical novel (1810; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or Open Library; Google Search found only Forgotten Books PODs."
-  },
-  {
    "slug": "onslow-oliver",
    "title": "Onslow, or the Protégé of an Enthusiast",
    "author": "Samuel Clark Oliver",
@@ -1770,6 +1747,13 @@
    "year": 1891,
    "ia": "prairiebush00dund",
    "why": "Rule 2: autobiographical frontier sketches comparing life in the United States and Australia rather than a novel."
+  },
+  {
+   "title": "The House of Lancaster; or, The Story of Ap Thomas",
+   "author": "Anonymous",
+   "year": 1810,
+   "ia": "houseoflancaster01lond",
+   "why": "Excluded on Stage 1 visual contact-sheet inspection (2026-12-03): Vol. II ends The House of Lancaster at p. 136 (p1142, END OF THE HOUSE OF LANCASTER.), followed on pp. 137-204 (p1143-p1210) by a separate unrelated tale titled PIEDMONTESE. A TALE., making the 2-volume set a composite volume rather than a standalone single novel."
   }
  ]
 }
