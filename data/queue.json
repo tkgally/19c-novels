@@ -1233,8 +1233,9 @@
    "images": 362,
    "setting": "Chicago and southern Illinois (Coal Valley)",
    "period": "1890s (1893 World’s Columbian Exposition and Panic of 1893)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-02: Rule 1: Boston Public Library 360 ppi scan on IA with _jp2.zip (362 images; internal Delete leaves 13-14 verified in _djvu.xml as copyright and illustration-list pages; 3 scandata arabic_gaps at leaves 58-59, 200-201, and 324-325 verified continuous in _djvu.xml across pp. 39-42, 179-182, and 301-304; prose complete pp. [1]-330 above Riverside Press colophon; 4 illustrations by Charles H. White). Rule 2: Original American novel in English by Will Payne (1865-1954; Boston & New York: Houghton, Mifflin and Company, October 1903). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or UMich/Indiana repositories; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1903/1904 Houghton Mifflin and Kessinger POD. Rule 5: 1903 <= 1913."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: Boston Public Library 360 ppi scan on IA with _jp2.zip (362 images; internal Delete leaves 13-14 verified in _djvu.xml as copyright and illustration-list pages; 3 scandata arabic_gaps at leaves 58-59, 200-201, and 324-325 verified continuous in _djvu.xml across pp. 39-42, 179-182, and 301-304; prose complete pp. [1]-330 above Riverside Press colophon; 4 illustrations by Charles H. White). Rule 2: Original American novel in English by Will Payne (1865-1954; Boston & New York: Houghton, Mifflin and Company, October 1903). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or UMich/Indiana repositories; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1903/1904 Houghton Mifflin and Kessinger POD. Rule 5: 1903 <= 1913.",
+   "started": "2026-12-03"
   },
   {
    "slug": "white-passion-teetgen",

@@ -1,0 +1,81 @@
+{
+ "id": "mr-salt-payne",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "Mr. Salt",
+ "subtitle": "A Novel",
+ "short_title": "Mr. Salt",
+ "authors": [
+  {
+   "name": "Will Payne",
+   "sort": "Payne, Will",
+   "born": 1865,
+   "died": 1954
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1903,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Chicago and southern Illinois (Coal Valley)",
+ "period": "1890s (1893 World’s Columbian Exposition and Panic of 1893)",
+ "subjects": [
+  "Chicago",
+  "business and finance",
+  "Panic of 1893",
+  "World’s Columbian Exposition",
+  "illustrated novels"
+ ],
+ "summary": "Draft summary — to be completed after verification.",
+ "source": {
+  "ia_identifier": "mrsaltnovel00payn",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [0, 361]
+ },
+ "omitted_from_reading": "The half-title, the list of illustrations, the blank plate versos, and the printer’s colophon are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0012",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0015",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0017",
+   "kind": "illustrations",
+   "reading": false,
+   "title": "List of Illustrations"
+  },
+  {
+   "at": "p0355",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  }
+ ],
+ "frontispiece": [
+  "p0012-1"
+ ],
+ "ornaments": [
+  "p0015-1"
+ ]
+}
