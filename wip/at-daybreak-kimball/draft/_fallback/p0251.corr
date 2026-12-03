@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nHERN’S POND. 245\n\nwhat you read", "replace": "[[page 245]]\n\n[[cont]]what you read"}
+{"find": "Don’t inuch wonder at her, myself!", "replace": "Don’t much wonder <i>at</i> her, myself!"}
+{"find": "“T shall be gone", "replace": "“I shall be gone"}
+{"find": "breakfast-room. ‘‘Good by.", "replace": "breakfast-room. “Good by."}

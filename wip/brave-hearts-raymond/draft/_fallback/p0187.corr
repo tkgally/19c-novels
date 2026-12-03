@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\nAN ADVENTURE. 169\n\n", "replace": "[[page 169]]\n\n"}
+{"find": "to old man", "replace": "[[cont]]to old man"}
+{"find": "I hedn't more", "replace": "I hedn’t more"}
+{"find": "Pickering, — had to do that, if I cale’lated", "replace": "Pickering,—had to do <i>that</i>, if I calc’lated"}
+{"find": "know, Cap, —an’ I was", "replace": "know, Cap,—an’ I was"}
+{"find": "recognize em, — and down", "replace": "recognize ’em,—and down"}
+{"find": "that *s the last o’ them mules.", "replace": "that’s the last o’ <i>them</i> mules."}
+{"find": "beforehand, Ill lead", "replace": "beforehand, I’ll lead"}
+{"find": "the paystreak already.", "replace": "the pay-streak already."}
+{"find": "without a mask,”", "replace": "<i>without a mask</i>.”"}
+{"find": "in a tone of profound admiration,\n\n“You are a sharp one, Cap, — you are,” 8", "replace": "in a tone of profound admiration, “You are a sharp one, Cap,—you are.”"}

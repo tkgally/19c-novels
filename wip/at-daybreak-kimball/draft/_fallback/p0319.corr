@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nDAYBREAK! 403\n\n_ hours.", "replace": "[[page 313]]\n\n[[cont]]hours."}
+{"find": "drowsy rollcall, another", "replace": "drowsy roll-call, another"}
+{"find": "what brings you out so", "replace": "what brings <i>you</i> out so"}
+{"find": "come out so soon, You", "replace": "come out so soon. You"}
+{"find": "wet lilacblooms upon", "replace": "wet lilac-blooms upon"}
+{"find": "“Ves, I am awake, at last,’ he", "replace": "“Yes, I <i>am</i> awake, at last,” he"}
+{"find": "came for —away", "replace": "came for—away"}

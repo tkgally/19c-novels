@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nTWO CONVERSATIONS. 99\n\nthese skeary", "replace": "[[page 99]]\n\n[[cont]]these skeary"}
+{"find": "it ain't for me", "replace": "it ain’t for me"}
+{"find": "to the driver's seat,", "replace": "to the driver’s seat,"}
+{"find": "these arms,’ muttered Mr. Howe, sarcastically repeating a line from the manufacturer’s advertisement, “is that, being made by machinery, the parts fit perfectly, and any part can be replaced at any time.”", "replace": "these arms,” muttered Mr. Howe, sarcastically repeating a line from the manufacturer’s advertisement, “is that, <i>being made by machinery, the parts fit perfectly, and any part can be replaced at any time</i>.”"}

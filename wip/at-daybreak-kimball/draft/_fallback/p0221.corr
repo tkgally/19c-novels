@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nEXPLANATIONS. 215\n\nthe staircase,", "replace": "[[page 215]]\n\n[[cont]]the staircase,"}
+{"find": "try to soften its\n", "replace": "try to soften it.\n"}
+{"find": "““T don’t see your flowers,", "replace": "“I don’t see your flowers,"}
+{"find": "“TI suppose,” Betty", "replace": "“I suppose,” Betty"}
+{"find": "rather astonished. ‘Very mild sort,", "replace": "rather astonished. “Very mild sort,"}

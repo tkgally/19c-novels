@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n284 BRAVE HEARTS.\n\nslowly.", "replace": "[[page 284]]\n\n[[cont]]slowly."}
+{"find": "risked your life forme. I remember", "replace": "risked your life for me. I remember"}
+{"find": "stay with you!”\n\nHalf an hour after,", "replace": "stay with you!”\n\n[[break]]\n\nHalf an hour after,"}
+{"find": "your blessing, partner,’ quoth", "replace": "your blessing, partner,” quoth"}
+{"find": "“What!” he said, “you two? WHERE’s KaATE!!”", "replace": "“<i>What!</i>” he said, “<i>you two?</i> W<sc>here’s</sc> K<sc>ate</sc>!!”"}
+{"find": "THE END.\n\nCambridge: Electrotyped and Printed by Welch, Bigelow, & Co.", "replace": "[[center]] THE END.\n\n[[center]] Cambridge: Electrotyped and Printed by Welch, Bigelow, & Co."}

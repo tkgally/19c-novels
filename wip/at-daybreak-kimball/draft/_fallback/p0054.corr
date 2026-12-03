@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n48 AT DAYBREAK.\n\n", "replace": "[[page 48]]\n\n"}
+{"find": "“His beaux yeux ?—‘les beaux yeux de sa cassette, ’ — Christina said,", "replace": "“His <i>beaux yeux</i>?—‘<i>les beaux yeux de sa cassette,</i>’”—Christina said,"}
+{"find": "don’t know Molitre yet,", "replace": "don’t know Molière yet,"}
+{"find": "of course —neither do I.", "replace": "of course—neither do I."}
+{"find": "tremendous eyes you have got,", "replace": "tremendous eyes <i>you</i> have got,"}
+{"find": "the quotation.”:", "replace": "the quotation.”"}
+{"find": "“La-la-la-a-a!”’ chirruped", "replace": "“La-la-la-a-a!” chirruped"}
+{"find": "quite melancholy. ‘She is kind,", "replace": "quite melancholy. “She is kind,"}
+{"find": "very much for anybody, — not even for", "replace": "very much for anybody,—not even for"}

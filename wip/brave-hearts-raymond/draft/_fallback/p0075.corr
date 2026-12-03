@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nTWO LETTERS. 63\n\nnear an", "replace": "[[page 63]]\n\n<blockquote>\n[[cont]]near an"}
+{"find": "this time. J am really", "replace": "this time. I am really"}
+{"find": "and one of\n\nus missed you, with all her heart. ALICE,", "replace": "and one of us missed <i>you</i>, with all her heart.\n\n[[right]] A<sc>lice</sc>.\n</blockquote>"}
+{"find": "nor crisserossed like", "replace": "nor criss-crossed like"}
+{"find": "save her. correspondents", "replace": "save her correspondents"}
+{"find": "Here it is: —\n\n, San Francisco, October, 186-.", "replace": "Here it is:—\n\n<blockquote>\n[[right]] S<sc>an</sc> F<sc>rancisco</sc>, October, 186—."}
+{"find": "Dear Atice:—It is almost", "replace": "D<sc>ear</sc> A<sc>lice</sc>:—It is almost"}
+{"find": "letters as the one I\n", "replace": "letters as the one I\n</blockquote>\n"}

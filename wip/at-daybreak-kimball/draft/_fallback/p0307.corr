@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nSETORN IOP THE PRINCE. 301\n\nhe gave", "replace": "[[page 301]]\n\n[[cont]]he gave"}
+{"find": "thought of me if he", "replace": "thought of <i>me</i> if he"}
+{"find": "“But I was sorry", "replace": "“But I <i>was</i> sorry"}
+{"find": "Water Gap.”:", "replace": "Water Gap.”"}
+{"find": "“TI heard of his", "replace": "“I heard of his"}

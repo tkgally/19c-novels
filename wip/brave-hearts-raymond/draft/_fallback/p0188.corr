@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n170 BRAVE HEARTS.\n\n", "replace": "[[page 170]]\n\n"}
+{"find": "the other. -Mr. Johnson,", "replace": "the other. Mr. Johnson,"}
+{"find": "mules, he knows;", "replace": "mules, <i>he</i> knows;"}
+{"find": "near as J could tell from a look at Aim,", "replace": "near as <i>I</i> could tell from a look at <i>him</i>,"}
+{"find": "Home Station. - I can’t", "replace": "Home Station. I can’t"}

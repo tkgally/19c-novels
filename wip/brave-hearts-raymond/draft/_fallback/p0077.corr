@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nTWO LETTERS. 65\n\nagain. I have", "replace": "[[page 65]]\n\n<blockquote>\n[[cont]]again. I have"}
+{"find": "Why didn’t you have more", "replace": "Why didn’t <i>you</i> have more"}
+{"find": "outbursts, you ll carry", "replace": "outbursts, you’ll carry"}
+{"find": "talk about it, —really hold", "replace": "talk about it,—really hold"}
+{"find": "can’t help myself. ‘For my impressions", "replace": "can’t help myself.\n\nFor my impressions"}
+{"find": "some limit to\n\nthe kind of progress known as “rise in real estate”; and E\n", "replace": "some limit to the kind of progress known as “rise in real estate”; and\n</blockquote>\n"}

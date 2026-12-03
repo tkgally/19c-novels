@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n172 AT DAYBREAK.\n\n", "replace": "[[page 172]]\n\n"}
+{"find": "standing still. ‘“Do you suppose", "replace": "standing still. “Do you suppose"}
+{"find": "“No, I do oz, sir,”", "replace": "“No, I do <i>not</i>, sir,”"}
+{"find": "“JT hope you ‘ll excuse me.", "replace": "“I hope you’ll excuse me."}
+{"find": "“T do, though,”", "replace": "“I do, though,”"}
+{"find": "you don’t; but Ido.", "replace": "you don’t; but I do."}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n234 BRAVE HEARTS.\n\n", "replace": "[[page 234]]\n\n"}
+{"find": "“Tn town, while", "replace": "“In town, while"}
+{"find": "went for tosee Johnson.", "replace": "went for to see Johnson."}
+{"find": "the boys hurt them.’”", "replace": "the boys hurt <i>them</i>.’”"}
+{"find": "it back. “Tf Andy is", "replace": "it back. “If Andy is"}

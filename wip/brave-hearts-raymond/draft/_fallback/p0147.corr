@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nCOURAGE, AND OTHER MATTERS, 129\n\nthe colonel", "replace": "[[page 129]]\n\n[[cont]]the colonel"}
+{"find": "criminal, —to judge", "replace": "criminal,—to judge"}
+{"find": "“Oh, I hope Mr. Campbell", "replace": "“Oh, I <i>hope</i> Mr. Campbell"}
+{"find": "“You wouldn't make him out guilty because he wasn't suspected, — would you?”", "replace": "“You wouldn’t make him out guilty because he wasn’t suspected,—would you?”"}
+{"find": "to the satis-\n\nfaction of others? If that is the case, it seems natural 6* I", "replace": "to the satisfaction of others? If that is the case, it seems natural"}

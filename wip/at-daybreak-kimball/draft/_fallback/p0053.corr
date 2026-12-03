@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nCOUNTESS-ELECT. 47\n\n“T liked him", "replace": "[[page 47]]\n\n“I liked him"}
+{"find": "I wonder’ —dandling", "replace": "I wonder”—dandling"}
+{"find": "wings flutter — “whether", "replace": "wings flutter—“whether"}
+{"find": "I am so fond of butterflies", "replace": "I am <i>so</i> fond of butterflies"}
+{"find": "“Yes, he zs that, isn’t he?”", "replace": "“Yes, he <i>is</i> that, isn’t he?”"}
+{"find": "Christina?”\n\n.", "replace": "Christina?”"}

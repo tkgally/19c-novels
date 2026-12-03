@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n74 AT DAYBREAK,\n\nin appearance;", "replace": "[[page 74]]\n\n[[cont]]in appearance;"}
+{"find": "proceeding ‘‘tandem”", "replace": "proceeding “tandem”"}
+{"find": "fourleaved clover", "replace": "four-leaved clover"}
+{"find": "walked; ‘but not", "replace": "walked; “but not"}
+{"find": "think 0’ Minister", "replace": "think o’ Minister"}
+{"find": "startled. |", "replace": "startled."}
+{"find": "he ’Il do", "replace": "he’ll do"}
+{"find": "It zs a fact", "replace": "It <i>is</i> a fact"}

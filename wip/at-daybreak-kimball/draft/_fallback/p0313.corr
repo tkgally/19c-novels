@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nRETURN OF THE PRINCE. 307\n\n", "replace": "[[page 307]]\n\n"}
+{"find": "“T am happy", "replace": "“I am happy"}
+{"find": "‘“You ave at home", "replace": "“You <i>are</i> at home"}
+{"find": "“‘Yes, it is", "replace": "“Yes, it is"}
+{"find": "behind the urn,", "replace": "behind the urn."}
