@@ -580,6 +580,18 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
                     lf.write(json.dumps({"page": st, "error": "recitation"}) + "\n")
             self.assertEqual(ocr_fallback.refused_pages(td), ["p0001", "p0002", "p0003"])
 
+    def test_drop_head_title_check(self):
+        pages = [
+            ("p0009", "[[page ?]]\n\n[[center]] ONSLOW,\n\n[[center]] A TALE OF THE SOUTH.\n\n# Introductory Chapter.\n\nText.\n"),
+            ("p0010", "[[page 6]]\n\nEnding of prior chapter.\n\n[[center]] * * *\n\n# Chapter II.\n\nText.\n"),
+            ("p0011", "[[page 7]]\n\n# Chapter III.\n\nText.\n"),
+        ]
+        hits = preflight.check_drop_head_title(pages)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("p0009", hits[0])
+        self.assertIn("ONSLOW,", hits[0])
+        self.assertEqual(preflight.CHECKS["drop-head-title"][0], "observe")
+
 
 if __name__ == "__main__":
     unittest.main()

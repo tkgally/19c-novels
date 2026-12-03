@@ -55,6 +55,7 @@ CHECKS = collections.OrderedDict([
     ("note-tail",       ("observe", "text after a page's notes that is not a note (a table or paragraph of a note set as body text)")),
     ("caption-tail",    ("observe", "a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?")),
     ("image-before-heading", ("observe", "a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?")),
+    ("drop-head-title", ("observe", "centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title")),
     ("openings",        ("observe", "chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan")),
     ("verse-joins",     ("observe", "verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan")),
     ("cover",           ("enforce", "images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page")),
@@ -585,6 +586,30 @@ def check_image_before_heading(pages, ornaments=()):
     return out
 
 
+def check_drop_head_title(pages):
+    """Centered lines standing above a `# ` heading at the top of a page (usually a repeated book drop-head title):
+    the compiler puts them at the end of the division before (e.g. a Preface), not at the head of the chapter
+    (caught during HTML inspection on *Onslow* p0009 and *The History of Miss Greville* p0013)."""
+    out = []
+    for leaf, text in pages:
+        lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+        if lines and lines[0].startswith("[[page"):
+            lines = lines[1:]
+        i = 0
+        centered = []
+        while i < len(lines) and (
+            lines[i].startswith("[[center]]")
+            or lines[i].startswith("[[image:")
+            or lines[i].startswith("[[caption]]")
+        ):
+            if lines[i].startswith("[[center]]"):
+                centered.append(lines[i][len("[[center]]"):].strip())
+            i += 1
+        if centered and i < len(lines) and lines[i].startswith("# "):
+            out.append(f"{leaf}: centered text {centered[0][:40]!r} above {lines[i][:40]!r}")
+    return out
+
+
 def _opening_style(par):
     """'sc' for `T<sc>he</sc>` or `I <sc>had</sc>`, 'caps' for `THE` or `A VISIT`, None otherwise."""
     if re.match(r"^[“‘\"']?[A-Z]{0,2}\s?<sc>", par):
@@ -1073,6 +1098,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["openings"] = check_openings(pages)
         res["caption-tail"] = check_caption_tail(pages)
         res["image-before-heading"] = check_image_before_heading(pages, set(cfg.get("ornaments") or []))
+        res["drop-head-title"] = check_drop_head_title(pages)
         # conservation
         pc, jc = [], []          # image captions apart: the compiler moves some images (see page_streams)
         ps, js = [], []          # side-notes: in the JSON, not in the reading editions
