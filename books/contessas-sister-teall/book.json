@@ -1,0 +1,63 @@
+{
+ "id": "contessas-sister-teall",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "The Contessa’s Sister",
+ "subtitle": "A Novel",
+ "short_title": "The Contessa’s Sister",
+ "authors": [
+  {
+   "name": "Gardner Teall",
+   "sort": "Teall, Gardner"
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton Mifflin Company",
+ "year": 1911,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Capri, Italy",
+ "period": "Early 20th century (c. 1910)",
+ "subjects": [
+  "Capri, Italy",
+  "expatriate life",
+  "courtship and art",
+  "Edwardian fiction"
+ ],
+ "summary": "Set on the island of Capri during an early twentieth-century summer, this 1911 novel by Gardner Teall is narrated by Mr. Allen, a young American who receives an unexpected legacy and settles at Villa Giacinto with his Caprese servants, Vincenzo and Luisa. After returning the straying boy Conte Giacinto to his widowed mother, the Contessa Roderini, and entering the small expatriate circle of Mrs. Delmar and Miss Winterspoon, Allen falls in love with the Contessa’s sister, Francesca. Her uncle and guardian, Don Enrico, favors a match with the German Baron von Wulff until Francesca rejects the arrangement and accepts Allen.",
+ "source": {
+  "ia_identifier": "contessassistern00teal",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [0, 265]
+ },
+ "ornaments": ["p0007-1"],
+ "keep_hyphens": ["p0059", "p0113"],
+ "omitted_from_reading": "The half-title and the Riverside Press colophon are in the JSON only; the publisher’s advertisements at the end of the volume are omitted.",
+ "notes_on_text": [
+  "Transcribed from the Boston Public Library copy at the Internet Archive (contessassistern00teal), first published in March 1911 by Houghton Mifflin Company.",
+  "Of the 254 transcribed leaves, 208 were drafted directly from the scans by Gemini Pro; 46 leaves blocked by an automated recitation filter (p0017, p0113–p0154, p0186, p0214, and p0226) were transcribed via local Tesseract OCR corrected against the scans by Gemini Pro. All 254 leaves were proofread independently by Gemini Flash.",
+  "American spellings, Italian phrases and anglicized forms, and period usage are preserved as printed; five unmistakable printer’s errors (p0024 “anywav.”, p0047 “delusion. and”, p0053 missing period after “Inferior”, p0101 missing closing quotation mark, and p0185 “Comparaative”) are corrected and recorded in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "front", "reading": false, "title": "Half-Title"},
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0009", "kind": "dedication"},
+  {"at": "p0011", "kind": "front", "reading": true, "title": "Epigraph"},
+  {"at": "p0258", "kind": "back", "reading": false, "title": "Colophon"}
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "29/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
