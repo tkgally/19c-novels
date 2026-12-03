@@ -1131,8 +1131,9 @@
    "images": 854,
    "setting": "Fictionalized Kashmir (northern Asia)",
    "period": "Unspecified historical (pre-Mughal)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-02: Rule 1: UIUC 500 ppi scans on IA with _jp2.zip for all 3 volumes (294 + 264 + 296 = 854 images; Vol. 1 pp. [1]-269 'END OF VOLUME FIRST.', zero internal deletes; Vol. 2 pp. [1]-243 'END OF VOLUME SECOND.', internal Delete leaves 192-193 verified continuous in _djvu.xml as printed pp. 183-184; Vol. 3 pp. [1]-275 'FINIS.', zero internal deletes; zero arabic_gaps across all 3 volumes; modern round s). Rule 2: Original English epistolary romance (published anonymously 'By the Author of \"The Swiss Emigrants\"', attributed to Hugh Murray, 1779-1846; London: Longman, Hurst, Rees, Orme, and Brown, 1814). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, Chawton House, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1814 Longman and modern POD replicas (Palala Press / Creative Media Partners / Gale NCCO Print Editions). Rule 5: 1814 <= 1913."
+   "status": "in progress",
+   "started": "2026-12-03",
+   "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: UIUC 500 ppi scans on IA with _jp2.zip for all 3 volumes (296 + 268 + 298 = 862 prepared leaves; Vol. 1 pp. [1]-269 'END OF VOLUME FIRST.', zero internal deletes; Vol. 2 pp. [1]-243 'END OF VOLUME SECOND.', internal Delete leaves p1192-p1193 visually verified 2026-12-03 as rejected hand-obscured duplicate scans of clean pp. 180-181 on p1190-p1191, omitted; Vol. 3 pp. [1]-275 'FINIS.', zero internal deletes; all 22 contact sheets and 49 full-size leaves visually verified 2026-12-03; modern round s). Rule 2: Original English epistolary romance (published anonymously 'By the Author of \"The Swiss Emigrants\"', attributed to Hugh Murray, 1779-1846; London: Longman, Hurst, Rees, Orme, and Brown, 1814). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, Chawton House, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1814 Longman and modern POD replicas (Palala Press / Creative Media Partners / Gale NCCO Print Editions). Rule 5: 1814 <= 1913."
   },
   {
    "slug": "mr-warrenne-wallace",

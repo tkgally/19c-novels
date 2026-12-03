@@ -1,0 +1,137 @@
+{
+ "id": "corasmin-murray",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "Corasmin; or, The Minister",
+ "subtitle": "A Romance",
+ "short_title": "Corasmin",
+ "authors": [
+  {
+   "name": "Hugh Murray",
+   "sort": "Murray, Hugh",
+   "born": 1779,
+   "died": 1846
+  }
+ ],
+ "place": "London",
+ "publisher": "Longman, Hurst, Rees, Orme, and Brown",
+ "year": 1814,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Fictionalized Kashmir (northern Asia)",
+ "period": "Unspecified historical (pre-Mughal)",
+ "subjects": [
+  "epistolary novel",
+  "Kashmir",
+  "court intrigue",
+  "political romance"
+ ],
+ "summary": "Draft summary to be completed after reading the full transcribed text of Hugh Murray’s three-volume epistolary romance Corasmin; or, The Minister (London: Longman, Hurst, Rees, Orme, and Brown, 1814), set in fictionalized Kashmir.",
+ "source": {
+  "ia_identifier": "corasminorminist01murr",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   291,
+   292,
+   293,
+   294,
+   295
+  ],
+  "items": [
+   {
+    "ia_identifier": "corasminorminist01murr",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     291,
+     292,
+     293,
+     294,
+     295
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "corasminorminist02murr",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     192,
+     193,
+     263,
+     264,
+     265,
+     266,
+     267
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "corasminorminist03murr",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     293,
+     294,
+     295,
+     296,
+     297
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles and the title pages and printer’s imprints of Volumes II and III are preserved in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Advertisement"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0015",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2011",
+   "title": "Volume III"
+  }
+ ]
+}
