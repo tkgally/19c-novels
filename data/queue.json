@@ -1188,9 +1188,11 @@
    "images": 330,
    "setting": "Western Australia (outback desert, Turro-side and Crocodile stations)",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-03",
-   "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: University of Toronto (Fisher) 360 ppi scan on IA with _jp2.zip (330 images; 2nd edition, London: F. V. White & Co., 1895, Preface dated 1894; pp. [1]-312 'THE END' plus rear ads; zero internal deletes, zero arabic_gaps; all 9 contact sheets, 28 full-size leaves, and all 312 header/footer strips visually verified 2026-12-03). Rule 2: Original English-language novel set in Western Australia by James Hume Nisbet (1849-1923). Rule 3: Not in PG, PG Australia, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, AustLit/SETIS, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1894/1895 F. V. White and British Library Historical Print Editions POD. Rule 5: 1895 <= 1913."
+   "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: University of Toronto (Fisher) 360 ppi scan on IA with _jp2.zip (330 images; 2nd edition, London: F. V. White & Co., 1895, Preface dated 1894; pp. [1]-312 'THE END' plus rear ads; zero internal deletes, zero arabic_gaps; all 9 contact sheets, 28 full-size leaves, and all 312 header/footer strips visually verified 2026-12-03). Rule 2: Original English-language novel set in Western Australia by James Hume Nisbet (1849-1923). Rule 3: Not in PG, PG Australia, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, AustLit/SETIS, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1894/1895 F. V. White and British Library Historical Print Editions POD. Rule 5: 1895 <= 1913.",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "slug": "black-curtain-loughead",

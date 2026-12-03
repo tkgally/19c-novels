@@ -1,3 +1,0 @@
-{"find": "[[page ?]]\n\nA SUCCESSFUL COLONIST, 21\n\n", "replace": "[[page 21]]\n\n"}
-{"find": "“T thought I heard ‘James!’”", "replace": "“I thought I heard ‘<i>James!</i>’”"}
-{"find": "CHAPTER III. A SUCCESSFUL COLONIST.\n\nTURRO-SIDE STATION,", "replace": "# Chapter III.\n[[subtitle]] A Successful Colonist.\n\nT<sc>urro-side</sc> S<sc>tation</sc>,"}

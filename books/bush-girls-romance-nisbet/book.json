@@ -1,0 +1,85 @@
+{
+ "id": "bush-girls-romance-nisbet",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "A Bush Girl’s Romance",
+ "subtitle": "A Novel",
+ "short_title": "A Bush Girl’s Romance",
+ "authors": [
+  {
+   "name": "Hume Nisbet",
+   "sort": "Nisbet, Hume",
+   "born": 1849,
+   "died": 1923
+  }
+ ],
+ "place": "London",
+ "publisher": "F. V. White & Co.",
+ "year": 1895,
+ "volumes": 1,
+ "edition_statement": "Second edition (first published 1894)",
+ "setting": "Western Australia (outback desert, Turro-side and Crocodile stations)",
+ "period": "Late 19th century",
+ "subjects": [
+  "Western Australia",
+  "Australian outback",
+  "pastoral stations",
+  "bushrangers"
+ ],
+ "summary": "Scottish-born artist and novelist Hume Nisbet (1849–1923), who travelled in Australia before settling in Britain, set A Bush Girl’s Romance (1894; this text from the 1895 second edition) in late nineteenth-century Western Australia. Escaped convict James Danton, transported for a forgery committed by the Honourable Percy Shafton, is rescued in the desert by the bushranger Derrick Wild, who poses as police inspector “Captain Wildrake” and convinces Danton to impersonate Shafton at squatter Richard Craven’s Turro-side Station. Danton falls in love with Craven’s daughter Helen while Wildrake pursues French gastronomy, station raids, bank robbery, and attacks on Aboriginal tribes. Helen and Aboriginal leader Worrogonga eventually help defeat Wildrake and clear Danton’s name.",
+ "source": {
+  "ia_identifier": "bushgirlsromance00nisb",
+  "contributor": "Fisher - University of Toronto",
+  "hidden_leaves": [
+   0,
+   329
+  ]
+ },
+ "omitted_from_reading": "The printed table of contents is preserved in the JSON only; commercial endpaper and wrapper advertisements are omitted.",
+ "notes_on_text": [
+  "Transcribed from the second edition (London: F. V. White & Co., 1895; first published 1894, Preface dated 1894). The pictorial yellowback front cover is used for the cover image; third-party commercial advertisements on the endpapers and outer wrappers are omitted.",
+  "Two hundred and eighty-five pages (leaves p0012–p0054, p0070–p0079, p0085–p0104, p0106–p0229, p0235–p0255, p0257–p0304, and p0306–p0324) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py) after an automated recitation filter blocked direct drafting; all 320 transcribed leaves went through the same independent Gemini Flash second pass, blind Gemini Pro judging, magnified scan-crop checks, and blind sampled audit.",
+  "Original 1895 spellings, dialect, diacritics on Aboriginal words (for example, “dalbăda-mammarap,” “Yulung-áras,” “Wardagadâk,” “Nagăl,” and “Belăk”), and punctuation have been kept as printed. Unmistakable printer’s errors (turned or dropped letters, transposed words, and missing or wrong-style quotation marks and stops) are corrected inline and recorded with their printed readings in the JSON edition; the printed table of contents misprints “GASTROMONY” for Chapter VII’s “GASTRONOMY.”"
+ ],
+ "keep_hyphens": [
+  "p0102",
+  "p0240",
+  "p0243",
+  "p0244"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "28/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0008",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ]
+}
