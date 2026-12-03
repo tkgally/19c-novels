@@ -1264,6 +1264,166 @@
    "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: University of Toronto (Fisher) 500 ppi scan on IA with _jp2.zip (356 images; zero internal deletes, zero arabic_gaps; pp. xv + [1]-329 ending 'THE END' and Wells Gardner, Darton & Co. imprint; all 9 contact sheets and 45 full-size leaves visually verified 2026-12-03; strictly prefer whitepassion00teet over microform IA scan P003818). Rule 2: Original English-language Canadian prairie hospital novel by Ada Bessie Teetgen (Toronto: Bell & Cockburn, Dec. 1912). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (only HathiTrust US-access page images), or CWW; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library OL7641933W shows only 1912 Bell & Cockburn and 1997 CIHM/ICMH Microfiche series no. 84791 (Microform, not print); Google shows only Legare Street Press microform POD. Rule 5: 1912 <= 1913.",
    "version": 1,
    "published": "2026-12-03"
+  },
+  {
+   "slug": "fashionable-friend-bonhote",
+   "title": "The Fashionable Friend: A Novel",
+   "author": "Elizabeth Bonhote",
+   "year": 1773,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-fashionable-friend-_bonhote-mrs-elizabeth_1773_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-fashionable-friend-_bonhote-mrs-elizabeth_1773_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-fashionable-friend-_bonhote-mrs-elizabeth_1773_2"
+    }
+   ],
+   "images": 383,
+   "setting": "Rural England and London",
+   "period": "England, 1770s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scans of both volumes on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; pp. [1]-182 and [1]-178 ending 'FINIS.'). English epistolary novel (1773; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or A Celebration of Women Writers; 0 matches on Open Library and Google Search quoted phrase checks; no post-1914 non-POD print edition."
+  },
+  {
+   "slug": "daughter-cooper",
+   "title": "The Daughter: Or, The History of Miss Emilia Royston, and Miss Harriet Ayres",
+   "author": "Maria Susanna Cooper",
+   "year": 1775,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_the-daughter-or-the-his_cooper-maria-susanna_1775",
+   "images": 289,
+   "setting": "London and an English country estate",
+   "period": "England, 1770s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page visually verified; pp. [1]-280 ending 'FINIS.'). English epistolary novel (1775; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free digital reading edition and only Gale ECCO Print Editions POD."
+  },
+  {
+   "slug": "contrast-gooch",
+   "title": "The Contrast: A Novel",
+   "author": "Elizabeth Sarah Villa-Real Gooch",
+   "year": 1795,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-contrast-a-novel-i_gooch-elizabeth-sarah-v_1795_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-contrast-a-novel-i_gooch-elizabeth-sarah-v_1795_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-contrast-a-novel-i_gooch-elizabeth-sarah-v_1795_2"
+    }
+   ],
+   "images": 440,
+   "setting": "Cornwall and London",
+   "period": "England, 1790s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scans of both volumes of the 1795 London edition on IA (_jp2.zip; 0 scandata gaps, 0 deletes; title page and endings 'END OF THE FIRST VOLUME.' p. 209 and 'THE END.' p. 217 verified). English novel (1795; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Kessinger/Hansebooks PODs."
+  },
+  {
+   "slug": "house-of-lancaster-anonymous",
+   "title": "The House of Lancaster; or, The Story of Ap Thomas",
+   "author": "Anonymous",
+   "year": 1810,
+   "volumes": 2,
+   "ia": "houseoflancaster01lond",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "houseoflancaster01lond"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "houseoflancaster02lond"
+    }
+   ],
+   "images": 454,
+   "setting": "Wales and England",
+   "period": "England and Wales, 1480s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 500 ppi UIUC scans of both volumes on IA (_jp2.zip; vol. 1 pp. [1]-220 'END OF THE FIRST VOLUME.', vol. 2 pp. [1]-204 'THE END.'; vol. 1 leaves 118-119 tagged Delete in scandata verified present in _jp2.zip and readable as pp. 110-111). English historical novel (1810; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or Open Library; Google Search found only Forgotten Books PODs."
+  },
+  {
+   "slug": "onslow-oliver",
+   "title": "Onslow, or the Protégé of an Enthusiast",
+   "author": "Samuel Clark Oliver",
+   "year": 1844,
+   "volumes": 1,
+   "ia": "onsloworprotegeo00gent",
+   "images": 234,
+   "setting": "Southern United States",
+   "period": "United States, 1770s-1780s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 300 ppi Library of Congress scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By a Gentleman of Alabama' and body text visually verified). English novel (1844; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, or Online Books Page; Open Library and Google Search quoted phrase/edition checks found no free reading edition or post-1914 print edition."
+  },
+  {
+   "slug": "old-house-by-the-boyne-sadlier",
+   "title": "The Old House by the Boyne; or, Recollections of an Irish Borough",
+   "author": "Mary Anne Sadlier",
+   "year": 1865,
+   "volumes": 1,
+   "ia": "oldhousebyboyne00sadl",
+   "images": 382,
+   "setting": "Drogheda, Ireland",
+   "period": "Ireland, 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 300 ppi Library of Congress scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By Mrs. J. Sadlier' and body text visually verified). English novel (1865; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Legare Street/Hansebooks/Forgotten Books PODs."
+  },
+  {
+   "slug": "brave-hearts-raymond",
+   "title": "Brave Hearts: An American Novel",
+   "author": "Rossiter W. Raymond",
+   "year": 1873,
+   "volumes": 1,
+   "ia": "braveheartsnovel00raym",
+   "images": 326,
+   "setting": "Sierra Nevada gold camps, California",
+   "period": "California, 1860s-1870s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 650 ppi UIUC scan on IA (_jp2.zip; 0 internal deletes; pp. 1-284 ending 'THE END.'; title page 'By Robertson Gray' with illustrations by Darley, Beard, Stephens, and Kendrick visually verified). English novel (1873; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or Open Library; Google Search found no free reading edition and only General Books POD."
+  },
+  {
+   "slug": "at-daybreak-kimball",
+   "title": "At Daybreak: A Novel",
+   "author": "Annie Lydia McPhail Kimball",
+   "year": 1884,
+   "volumes": 1,
+   "ia": "atdaybreaknovel00kimb_0",
+   "images": 328,
+   "setting": "New England and Copenhagen",
+   "period": "United States and Denmark, 1880s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 360 ppi Boston Public Library scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By A. Stirling' and body text visually verified). English novel (1884; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Hansebooks POD."
+  },
+  {
+   "slug": "crowned-at-elim-asling",
+   "title": "Crowned at Elim",
+   "author": "Stella Eugenie Asling",
+   "year": 1903,
+   "volumes": 1,
+   "ia": "crownedatelim00asli",
+   "images": 282,
+   "setting": "Ontario, Canada, and Europe",
+   "period": "Canada and Europe, late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 500 ppi Boston Public Library scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page and body text visually verified). English novel (1903; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page (hit is 1904 bibliography PDF only), Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition or post-1914 print edition."
+  },
+  {
+   "slug": "contessas-sister-teall",
+   "title": "The Contessa’s Sister: A Novel",
+   "author": "Gardner Teall",
+   "year": 1911,
+   "volumes": 1,
+   "ia": "contessassistern00teal",
+   "images": 264,
+   "setting": "Capri, Italy",
+   "period": "Italy, 1900s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-03: complete 360 ppi Boston Public Library scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page and body text visually verified). English novel (1911; pre-1914 PD, author died 1956). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, or Online Books Page; Google Search quoted phrase and edition checks found no free reading edition and only Clear Prints/Kessinger PODs."
   }
  ],
  "rejected": [
@@ -1566,6 +1726,48 @@
    "year": 1911,
    "ia": "P003587",
    "why": "Rule 3 (free digital reading edition exists): Faded Page ebook (pid=20250804)."
+  },
+  {
+   "title": "The Contemplative Man; or, The History of Christopher Crab, Esq. of North Wales",
+   "author": "Herbert Lawrence",
+   "year": 1771,
+   "ia": "bim_eighteenth-century_the-contemplative-man-o_1771_1",
+   "why": "Rule 4: post-1914 non-POD print edition exists (1974 Garland Publishing print reprint in The Flowering of the Novel series, OL2397404W)."
+  },
+  {
+   "title": "The Double Disappointment; or, The History of Charles Marlow",
+   "author": "Charles Marlow",
+   "year": 1774,
+   "ia": "bim_eighteenth-century_the-double-disappointmen_1774_1",
+   "why": "Rule 1: scan incomplete or damaged in Volume 1 (begins mid-word at leaf 4 and ends mid-sentence on leaf 216 without an end-of-volume marker)."
+  },
+  {
+   "title": "The Locket; or, The History of Mr. Singleton",
+   "author": "Anonymous",
+   "year": 1774,
+   "ia": "bim_eighteenth-century_the-locket-or-the-hist_author-of-emily_1774_1",
+   "why": "Rule 1: Volume 2 scan has missing pages in scandata gaps (pp. 197-198 missing across leaf jump 200->201 and 203->209)."
+  },
+  {
+   "title": "Learning at a Loss, or the Amours of Mr. Pedant and Miss Hartley",
+   "author": "Gregory Lewis Way",
+   "year": 1778,
+   "ia": "bim_eighteenth-century_learning-at-a-loss-or-t_way-g-l-gregory-lewi_1778_1",
+   "why": "Rule 3: free CC BY-NC-SA digital reading edition hosted by Oxford Great Writers Inspire / Literary London Digital Sources."
+  },
+  {
+   "title": "The Victim of Intolerance; or, The Hermit of Killarney",
+   "author": "Robert Torrens",
+   "year": 1814,
+   "ia": "victimofintolera01torr",
+   "why": "Rule 1: incomplete on Internet Archive; both the UIUC three-volume set and Oxford scan (victimintoleran00torrgoog) stop at 'END OF VOL. III.', while Volume IV is absent from IA (confirmed by Gale NCCO 4-volume record)."
+  },
+  {
+   "title": "Prairie and Bush",
+   "author": "George Dunderdale",
+   "year": 1891,
+   "ia": "prairiebush00dund",
+   "why": "Rule 2: autobiographical frontier sketches comparing life in the United States and Australia rather than a novel."
   }
  ]
 }
