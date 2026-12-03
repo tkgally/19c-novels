@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\nAN ADVENTURE. 165\n\n", "replace": "[[page 165]]\n\n"}
-{"find": "to give place", "replace": "[[cont]]to give place"}
-{"find": "out here ean do", "replace": "out here can do"}
-{"find": "pull a jerky,* if", "replace": "pull a jerky,[[fnref *]] if"}
-{"find": "\n\n* A small covered wagon, used when the roads will not permit the hauling of heavy ‘‘mud-wagons” or coaches.", "replace": "\n\n[[fn *]] A small covered wagon, used when the roads will not permit the hauling of heavy “mud-wagons” or coaches."}

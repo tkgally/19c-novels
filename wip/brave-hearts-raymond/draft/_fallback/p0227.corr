@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\nAUNT MARGARET. 207\n\npiano, among the sheet-music.", "replace": "[[page 207]]\n\n[[cont]]piano, among the sheet-music."}
-{"find": "all) études on the piano, this poem,in Alice’s hand;", "replace": "all) <i>études</i> on the piano, this poem, in Alice’s hand;"}
-{"find": "it did not “sound like Alice” Of this", "replace": "it did not “sound like Alice.” Of this"}
-{"find": "Here are the verses :—", "replace": "Here are the verses:—"}
-{"find": "MOCKED.\n\nT look upon the fairest scene; My fancy only makes it fair; I know not if it really bear Such greenness, — neither, what 7s green.\n\nI hear (at least, methinks I hear) The tones of some melodious strain, — Obscure conditions of the brain, Excited, haply, through the ear!", "replace": "[[center]] MOCKED.\n\n<verse>\nI look upon the fairest scene;\nMy fancy only makes it fair;\nI know not if it really bear\nSuch greenness,—neither, what <i>is</i> green.\n\nI hear (at least, methinks I hear)\nThe tones of some melodious strain,—\nObscure conditions of the brain,\nExcited, haply, through the ear!\n</verse>"}

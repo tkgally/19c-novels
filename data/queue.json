@@ -1372,9 +1372,11 @@
    "images": 326,
    "setting": "Sierra Nevada gold camps, California",
    "period": "California, 1860s-1870s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-03: complete 650 ppi UIUC scan on IA (_jp2.zip; 0 internal deletes; pp. 1-284 ending 'THE END.'; title page 'By Robertson Gray' with illustrations by Darley, Beard, Stephens, and Kendrick visually verified). English novel (1873; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or Open Library; Google Search found no free reading edition and only General Books POD.",
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "slug": "at-daybreak-kimball",
@@ -1386,9 +1388,11 @@
    "images": 328,
    "setting": "New England and Copenhagen",
    "period": "United States and Denmark, 1880s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-03: complete 360 ppi Boston Public Library scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By A. Stirling' and body text visually verified). English novel (1884; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Hansebooks POD.",
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "slug": "crowned-at-elim-asling",
