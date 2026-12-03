@@ -1,0 +1,104 @@
+{
+ "id": "claybornes-sage",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "The Claybornes",
+ "subtitle": "A Romance of the Civil War",
+ "short_title": "The Claybornes",
+ "authors": [
+  {
+   "name": "William Sage",
+   "sort": "Sage, William",
+   "born": 1864
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1902,
+ "edition_statement": "First edition",
+ "setting": "Virginia, Missouri, Tennessee, Mississippi (Vicksburg), and Washington, D.C.",
+ "period": "1861–1865 (with a closing chapter thirty-three years later)",
+ "subjects": [
+  "American Civil War",
+  "divided families",
+  "Vicksburg campaign",
+  "espionage",
+  "historical romance"
+ ],
+ "summary": "Set during the American Civil War, The Claybornes follows a Virginia family split by secession when Major Gordon Clayborne joins the Union army while his father, Judge Clayborne, and younger brother Clifford serve the Confederacy. Moving between Virginia, Grant’s western campaigns around Vicksburg, and Washington, D.C., the novel traces the brothers’ opposing loyalties alongside Gordon’s courtship of the Union loyalist Marjorie Ware and his encounters with the Confederate agent Regina Bowie, closing thirty-three years after the war.",
+ "source": {
+  "ia_identifier": "claybornesromanc00sage",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   11,
+   12,
+   433
+  ]
+ },
+ "omitted_from_reading": "The copyright page, printed table of contents, and printer’s colophon are in the JSON only.",
+ "frontispiece": [
+  "p0010-1"
+ ],
+ "ornaments": [
+  "p0013-1.jpg"
+ ],
+ "notes_on_text": [
+  "First published in April 1902 by Houghton, Mifflin and Company (The Riverside Press, Cambridge). The Boston Public Library copy digitized here contains two full-page plates: the frontispiece signed by Charles Copeland (p0010) and a plate signed by Thulstrup facing p. 358 (p0377), together with the Riverside Press title-page emblem (p0013).",
+  "Original 1902 American spellings, dialect, and punctuation are preserved as printed; eight unmistakable printer’s errors are marked in the JSON and corrected in the reading editions.",
+  "Three hundred and ninety-six pages that triggered an automated recitation filter during primary drafting (p0019–p0212, p0214–p0286, p0293, p0295–p0376, and p0379–p0424) were drafted via local Tesseract OCR followed by page-by-page Gemini Pro corrections against the scan, verified independently by Gemini Flash, and included in the blind sampled audit."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0014",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0015",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents"
+  },
+  {
+   "at": "p0426",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  }
+ ],
+ "keep_hyphens": [
+  "p0114"
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "29/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}

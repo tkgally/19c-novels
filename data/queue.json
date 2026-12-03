@@ -1225,9 +1225,11 @@
    "images": 430,
    "setting": "Virginia and the American South",
    "period": "American Civil War (1861-1865) and 1890s epilogue",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: Boston Public Library 360 ppi scan on IA with _jp2.zip (430 images; internal Delete leaves 11-12 verified in _djvu.xml as copyright and dedication pages; single scandata arabic_gap 361->360 at leaves 379-380 verified continuous in _djvu.xml across pp. 360-363; prose complete through p. 411 above Riverside Press colophon; illustrated). Rule 2: Original American historical novel in English by William Sage (b. 1864; Boston & New York: Houghton, Mifflin and Company, 1902). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or DocSouth; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1902 Houghton Mifflin and POD replicas (Wentworth Press / Noon / Books-A-Million). Rule 5: 1902 <= 1913.",
-   "started": "2026-12-03"
+   "started": "2026-12-03",
+   "version": 1,
+   "published": "2026-12-03"
   },
   {
    "slug": "mr-salt-payne",
