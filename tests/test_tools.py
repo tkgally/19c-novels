@@ -538,6 +538,45 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
             "[[page 42]]\n\nAlready spaced.\n",
         )
 
+    def test_title_page_is_enforced(self):
+        self.assertEqual(preflight.CHECKS["title-page"][0], "enforce")
+
+    def test_contents_reading_flags_leaked_contents(self):
+        fake_book = {
+            "divisions": [
+                {"id": "d01", "kind": "titlepage", "reading": True, "title": "Title Page", "first_leaf": "p0005"},
+                {"id": "d02", "kind": "contents", "reading": False, "title": "Contents", "first_leaf": "p0009"},
+                {"id": "d03", "kind": "chapter", "reading": True, "title": "Contents", "first_leaf": "p0010"},
+                {"id": "d04", "kind": "chapter", "reading": True, "title": "Chapter I", "first_leaf": "p0011"},
+            ]
+        }
+        hits = preflight.check_contents_reading(fake_book)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("p0010", hits[0])
+
+    def test_draft_stubs_treated_as_missing(self):
+        import ocr_batch, ocr_fallback
+        with tempfile.TemporaryDirectory() as td:
+            p_empty = os.path.join(td, "p0001.txt")
+            p_ws = os.path.join(td, "p0002.txt")
+            p_hdr = os.path.join(td, "p0003.txt")
+            p_ok = os.path.join(td, "p0004.txt")
+            p_blank = os.path.join(td, "p0005.txt")
+            open(p_empty, "w").close()
+            open(p_ws, "w").write("   \n\n")
+            open(p_hdr, "w").write("[[page 3]]\n")
+            open(p_ok, "w").write("[[page 4]]\n\nSome text.\n")
+            open(p_blank, "w").write("[[page ?]]\n\n[[blank]]\n")
+            self.assertFalse(ocr_batch.is_complete_draft(p_empty))
+            self.assertFalse(ocr_batch.is_complete_draft(p_ws))
+            self.assertFalse(ocr_batch.is_complete_draft(p_hdr))
+            self.assertTrue(ocr_batch.is_complete_draft(p_ok))
+            self.assertTrue(ocr_batch.is_complete_draft(p_blank))
+            with open(os.path.join(td, "log.jsonl"), "w") as lf:
+                for st in ("p0001", "p0002", "p0003", "p0004"):
+                    lf.write(json.dumps({"page": st, "error": "recitation"}) + "\n")
+            self.assertEqual(ocr_fallback.refused_pages(td), ["p0001", "p0002", "p0003"])
+
 
 if __name__ == "__main__":
     unittest.main()

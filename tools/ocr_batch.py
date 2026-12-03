@@ -40,6 +40,18 @@ def chunked(seq, size):
     return [seq[i:i + size] for i in range(0, len(seq), size)]
 
 
+def is_complete_draft(path):
+    """True only if path exists and has non-empty body content beyond a bare [[page ...]] header."""
+    if not os.path.exists(path) or os.path.getsize(path) == 0:
+        return False
+    lines = [ln.strip() for ln in open(path, encoding="utf-8").read().splitlines() if ln.strip()]
+    if not lines:
+        return False
+    if len(lines) == 1 and re.fullmatch(r"\[\[page\s+[^\]]+\]\]", lines[0]):
+        return False
+    return True
+
+
 def cmd_prepare_draft(a):
     os.makedirs(os.path.join(a.out, "batches"), exist_ok=True)
     prompt_abs = os.path.abspath(a.prompt)
@@ -48,7 +60,7 @@ def cmd_prepare_draft(a):
     for f in imgs:
         stem = os.path.splitext(f)[0]
         out_txt = os.path.join(a.out, stem + ".txt")
-        if not (os.path.exists(out_txt) and os.path.getsize(out_txt) > 0):
+        if not is_complete_draft(out_txt):
             todo.append((stem, os.path.abspath(os.path.join(a.images, f)), os.path.abspath(out_txt)))
     batches = chunked(todo, a.batch_size)
     manifest = []
@@ -80,7 +92,7 @@ def cmd_check_draft(a):
     for f in imgs:
         stem = os.path.splitext(f)[0]
         p = os.path.join(a.out, stem + ".txt")
-        if os.path.exists(p) and os.path.getsize(p) > 0:
+        if is_complete_draft(p):
             done.append(stem)
         else:
             missing.append(stem)

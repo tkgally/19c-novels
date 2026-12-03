@@ -15,7 +15,7 @@ from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-import corrections, normalize  # noqa: E402
+import corrections, normalize, ocr_batch  # noqa: E402
 
 
 def raw_to_markup(raw):
@@ -53,7 +53,7 @@ def refused_pages(draft_dir):
     for ln in open(log_p, encoding="utf-8"):
         if ln.strip():
             d = json.loads(ln)
-            if d.get("error") and not os.path.exists(os.path.join(draft_dir, d["page"] + ".txt")):
+            if d.get("error") and not ocr_batch.is_complete_draft(os.path.join(draft_dir, d["page"] + ".txt")):
                 out.append(d["page"])
     return sorted(set(out))
 

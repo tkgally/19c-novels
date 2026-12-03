@@ -61,7 +61,8 @@ CHECKS = collections.OrderedDict([
     ("accents",         ("observe", "words the book spells with different accents (or with and without): look at each group on the scan")),
     ("misprints",       ("observe", "common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan")),
     ("rare-forms",      ("observe", "words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan")),
-    ("title-page",      ("observe", "the reading editions do not begin with the book's title page (divisions: kind \"titlepage\")")),
+    ("title-page",      ("enforce", "the reading editions do not begin with the book's title page (divisions: kind \"titlepage\")")),
+    ("contents-reading", ("observe", "a reading division titled Contents or Table of Contents (printed contents belong in JSON only)")),
     ("serial-commas",   ("observe", "book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("lowercase-after-stop", ("observe", "a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?")),
@@ -971,6 +972,15 @@ def check_title_page(book):
     return []
 
 
+def check_contents_reading(book):
+    """Flag any reading division titled Contents or Table of Contents (e.g., from a multi-page printed contents running head)."""
+    out = []
+    for d in book["divisions"]:
+        if d.get("reading") and re.fullmatch(r"(?:table of )?contents\.?", (d.get("title") or "").strip(), flags=re.I):
+            out.append(f"{d['id']} ({d['first_leaf']}): reading division titled {d['title']!r} (printed contents belong in JSON only)")
+    return out
+
+
 def check_meta(cfg, bookdir):
     items = []
     need = ("id", "version", "date", "title", "authors", "place", "publisher", "year", "setting", "period", "summary", "source", "history")
@@ -1106,6 +1116,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["image-splits"] = check_image_splits(book)
         res["contents"] = check_contents(book)
         res["title-page"] = check_title_page(book)
+        res["contents-reading"] = check_contents_reading(book)
         res["links"] = check_links(tmp, slug, epub_path)
         res["wellformed"] = check_wellformed(tmp, slug, epub_path, odt_path)
         rd = rh.reading_divisions(book)
