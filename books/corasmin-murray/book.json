@@ -1,0 +1,150 @@
+{
+ "id": "corasmin-murray",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "Corasmin; or, The Minister",
+ "subtitle": "A Romance",
+ "short_title": "Corasmin",
+ "authors": [
+  {
+   "name": "Hugh Murray",
+   "sort": "Murray, Hugh",
+   "born": 1779,
+   "died": 1846
+  }
+ ],
+ "place": "London",
+ "publisher": "Longman, Hurst, Rees, Orme, and Brown",
+ "year": 1814,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Fictionalized Kashmir (northern Asia)",
+ "period": "Unspecified historical (pre-Mughal)",
+ "subjects": [
+  "epistolary novel",
+  "Kashmir",
+  "court intrigue",
+  "political romance"
+ ],
+ "summary": "Published anonymously in three volumes in 1814 by the Scottish geographer and writer Hugh Murray (1779–1846), Corasmin; or, The Minister is an epistolary romance set in an imagined pre-Mughal Kashmir. Encouraged by his mentor Altuno and his worldly uncle Cabuli, the young officer Corasmin advances through military and administrative posts alongside his friends Zingani and Actemad before King Vizignan appoints him first minister. While Corasmin courts Selmida, reforms the state’s laws and finances, and convenes a national council against foreign invasion, the ambitious courtiers Bostanga and Kavidi conspire to turn the king against him. Framed for treason and driven into exile, Corasmin returns after Bostanga’s coup and Vizignan’s death to defeat the usurpers, restore the nation’s assemblies, and reunite with Selmida.",
+ "source": {
+  "ia_identifier": "corasminorminist01murr",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   291,
+   292,
+   293,
+   294,
+   295
+  ],
+  "items": [
+   {
+    "ia_identifier": "corasminorminist01murr",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     291,
+     292,
+     293,
+     294,
+     295
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "corasminorminist02murr",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     192,
+     193,
+     263,
+     264,
+     265,
+     266,
+     267
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "corasminorminist03murr",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     293,
+     294,
+     295,
+     296,
+     297
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles and the title pages and printer’s imprints of Volumes II and III are preserved in the JSON only.",
+ "notes_on_text": [
+  "Published originally in three volumes (London: Printed for Longman, Hurst, Rees, Orme, and Brown, 1814; Walker and Greig, Printers, Edinburgh), combined here into a single digital volume with each volume presented as a Part.",
+  "Thirty-eight leaves (Volume I leaves p0011–p0036 and Volume III leaves p2011–p2022) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py) after an automated recitation filter blocked direct drafting on leaves p0011–p0012 and p2011–p2012; all 803 transcribed leaves went through the same independent Gemini Flash second pass, blind Gemini Pro judging, magnified scan-crop checks, and blind sampled audit.",
+  "In the Internet Archive scan of Volume II (corasminorminist02murr), leaves 192–193 (p1192–p1193) are rejected hand-obscured duplicate retakes of printed pp. 180–181 (cleanly scanned on leaves 190–191, p1190–p1191) and are omitted.",
+  "Original 1814 spellings (such as “shew,” “chuse,” “recal,” “controul,” “enured,” “Cashmire,” “every thing,” and “any thing”), punctuation, and correspondent headings are kept as printed. Eight unmistakable printer’s errors—including a page-break dittography (“which / which” on Volume III pp. 47–48), a stray closing quotation mark (Volume II p. 234), a doubled period, a missing letter, a stray hyphen, and three trailing commas—are corrected inline and recorded with their printed readings in the JSON edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 8,
+  "recall": "37/38",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Advertisement"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0015",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2011",
+   "title": "Volume III"
+  }
+ ]
+}
