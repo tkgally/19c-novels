@@ -1,0 +1,87 @@
+{
+ "id": "mr-warrenne-wallace",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "Mr. Warrenne, the Medical Practitioner",
+ "subtitle": "A Novel",
+ "short_title": "Mr. Warrenne",
+ "authors": [
+  {
+   "name": "Ellen Wallace",
+   "sort": "Wallace, Ellen"
+  }
+ ],
+ "place": "London",
+ "publisher": "Richard Bentley",
+ "year": 1848,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Rural southern England (Erlsmede, about forty miles from London)",
+ "period": "Early to mid-19th century",
+ "subjects": [
+  "rural medical practice",
+  "English village life",
+  "courtship and marriage",
+  "social class",
+  "mid-19th-century domestic fiction"
+ ],
+ "summary": "In the country village of Erlsmede, about forty miles from London, the widowed medical practitioner Mr. Warrenne raises his son Leonard and daughters Maud and Alice while quietly enduring the social condescension of local gentry and the suspicions of his rival neighbours. Their household is drawn into the circle of the nearby Ferns, home to the sharp-tongued Mrs. Creswick, her nephew Mr. Courtenay, and the wealthy Reynolds family, alongside the young heir Sir Frederic Manning and the local clergyman Mr. Ranger. Over three volumes of village visits, musical evenings, and London stays, Leonard’s pursuit of a legal career and the sisters’ courtships unfold against class prejudice, financial intrigue, and competing ambitions until Mr. Warrenne’s integrity is vindicated and he retires from practice.",
+ "source": {
+  "ia_identifier": "mrwarrennemedica01wall",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 313, 314, 315, 316, 317],
+  "items": [
+   {
+    "ia_identifier": "mrwarrennemedica01wall",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 313, 314, 315, 316, 317],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "mrwarrennemedica02wall",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 184, 185, 325, 326, 327, 328, 329],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "mrwarrennemedica03wall",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 108, 109, 116, 117, 327, 328, 329, 330, 331],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "keep_hyphens": ["p1036", "p1105", "p1308", "p2030"],
+ "omitted_from_reading": "The half-titles and the title pages of Volumes II and III are in the JSON only.",
+ "notes_on_text": [
+  "First published anonymously in three volumes in 1848 (“By the Author of ‘Constance D’Oyley,’ ‘Margaret Capel,’ &c.”); combined here into a single digital volume.",
+  "Transcribed from the University of Illinois Urbana-Champaign copy at the Internet Archive (mrwarrennemedica01wall, mrwarrennemedica02wall, and mrwarrennemedica03wall). Six defective or uncropped duplicate scan leaves marked Delete in the archive metadata (Volume II p1184–p1185 and Volume III p2108–p2109 and p2116–p2117) are omitted in favour of the clean rescans.",
+  "All 917 leaves were drafted directly from the scans by Gemini Pro and proofread independently by Gemini Flash. Period spellings and variants (such as “shew,” “drest,” “drily,” “teazing,” “curtsey,” “enquire,” “dependant,” “recompence,” “to-day,” and “to day”) are preserved as printed; unmistakable printer’s errors (including turned or dropped letters, doubled words, and missing or misplaced quotation marks) are corrected and recorded in the JSON. In Volume I, a compositor omission across the page break between pp. 192 and 193 (“Mr. Courte-” / “the vacant seat”) is restored as “Courtenay, taking.” In Volume III, chapter numbering skips Chapter IX and prints “Chapter X.” twice, and on p. 212 (p2226) a printer-transposed bottom line (“thought with some satisfaction as she buttoned”) mistakenly set at the top of the page has been restored to its place at the foot of the page."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0007", "kind": "front", "reading": false, "title": "Half-Title (Volume I)"},
+  {"at": "p0009", "kind": "titlepage"},
+  {"at": "p1007", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+  {"at": "p2007", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"}
+ ],
+ "parts": [
+  {"before": "p0011", "title": "Volume I"},
+  {"before": "p1011", "title": "Volume II"},
+  {"before": "p2011", "title": "Volume III"}
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "29/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
