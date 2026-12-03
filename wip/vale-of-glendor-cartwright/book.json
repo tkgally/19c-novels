@@ -1,0 +1,99 @@
+{
+ "id": "vale-of-glendor-cartwright",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "The Vale of Glendor; or, Memoirs of Emily Westbrook",
+ "subtitle": "",
+ "short_title": "The Vale of Glendor",
+ "authors": [
+  {
+   "name": "Mrs. H. Cartwright",
+   "sort": "Cartwright, H., Mrs."
+  }
+ ],
+ "place": "London",
+ "publisher": "F. Noble",
+ "year": 1785,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "Scotland (the Vale of Glendor in North Britain) and Britain",
+ "period": "Late 18th century",
+ "subjects": [
+  "Scotland",
+  "eighteenth-century fiction",
+  "sentimental novel",
+  "family and courtship"
+ ],
+ "summary": "Draft summary — to be completed after verification.",
+ "source": {
+  "ia_identifier": "valeofglendororm01west",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 226, 227, 251, 252, 253, 254, 255],
+  "items": [
+   {
+    "ia_identifier": "valeofglendororm01west",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 226, 227, 251, 252, 253, 254, 255],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "valeofglendororm02west",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 235, 236, 237, 238, 239],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-title of Volume I, the title page of Volume II, the printed errata list at the end of Volume I (applied inline), and the publisher’s advertisement leaf at the end of Volume II are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  },
+  {
+   "at": "p1007",
+   "kind": "preface",
+   "title": "To the Reader"
+  },
+  {
+   "at": "p1230",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s advertisement"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  }
+ ],
+ "ornaments": [
+  "p0009-1",
+  "p1011-1"
+ ]
+}
