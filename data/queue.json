@@ -1423,8 +1423,9 @@
    "images": 264,
    "setting": "Capri, Italy",
    "period": "Italy, 1900s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-03: complete 360 ppi Boston Public Library scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page and body text visually verified). English novel (1911; pre-1914 PD, author died 1956). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, or Online Books Page; Google Search quoted phrase and edition checks found no free reading edition and only Clear Prints/Kessinger PODs."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-03: complete 360 ppi Boston Public Library scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page and body text visually verified). English novel (1911; pre-1914 PD, author died 1956). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, or Online Books Page; Google Search quoted phrase and edition checks found no free reading edition and only Clear Prints/Kessinger PODs.",
+   "started": "2026-12-03"
   }
  ],
  "rejected": [
