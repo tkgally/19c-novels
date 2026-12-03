@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 3]]"}
+{"find": "MR. SALT\n\nper cent.", "replace": "[[cont]]per cent."}
+{"find": "dollar against dollar\n\n3", "replace": "dollar against dollar"}

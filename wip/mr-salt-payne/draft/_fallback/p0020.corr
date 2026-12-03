@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 2]]"}
+{"find": "MR. SALT\n\nSalle Street", "replace": "[[cont]]Salle Street"}
+{"find": "was shouting: —", "replace": "was shouting:—"}
+{"find": "at Milwaukee!”;", "replace": "at Milwaukee!”"}
+{"find": "deep ina fight", "replace": "deep in a fight"}
+{"find": "sold them to the\n\nCoal and Iron Company at a profit of one hundred 2", "replace": "sold them to the Coal and Iron Company at a profit of one hundred"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nXXXT\n\nIn Chicago", "replace": "[[page 312]]\n\n# XXXI\n\nI<sc>n</sc> Chicago"}
+{"find": "_ It was not Wagner", "replace": "It was not Wagner"}
+{"find": "Auditorium, — only Offenbach", "replace": "Auditorium,—only Offenbach"}
+{"find": "in a painful way —as though", "replace": "in a painful way—as though"}
+{"find": "beyond the light, where\n\n312\n", "replace": "beyond the light, where\n"}

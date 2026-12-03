@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nMRS AT\n\nword; a", "replace": "[[page 80]]\n\n[[cont]]word; a"}
+{"find": "\n\n«What’s that?”", "replace": "\n\n“What’s that?”"}
+{"find": "stocking, bury\n\n80\n", "replace": "stocking, bury\n"}

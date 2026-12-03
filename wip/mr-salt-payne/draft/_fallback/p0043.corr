@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 25]]"}
+{"find": "MR. SALT\n\nmy will", "replace": "[[cont]]my will"}
+{"find": "he said. ‘She looked", "replace": "he said. “She looked"}
+{"find": "pursed his lips. It would be", "replace": "pursed his lips. “It would be"}
+{"find": "“« How would", "replace": "“How would"}
+{"find": "said Lyon.\n\n25", "replace": "said Lyon."}

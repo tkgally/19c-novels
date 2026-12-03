@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 20]]"}
+{"find": "MR. SALT\n\nangrily. ‘He has n’ta free", "replace": "[[cont]]angrily. “He hasn’t a free"}
+{"find": "the safe side.\n\n20", "replace": "the safe side."}

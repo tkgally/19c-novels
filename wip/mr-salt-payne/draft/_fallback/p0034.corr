@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 16]]"}
+{"find": "MR. SALT\n\nPresident Garfield", "replace": "[[cont]]President Garfield"}
+{"find": "conviction. ‘And Leman", "replace": "conviction. “And Leman"}
+{"find": "They ll both", "replace": "They’ll both"}
+{"find": "feebly, try-\n\n16", "replace": "feebly, try-"}

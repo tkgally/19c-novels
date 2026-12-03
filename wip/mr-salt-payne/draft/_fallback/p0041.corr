@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "MR. SALT\n\nhis holdings", "replace": "[[cont]]his holdings"}
+{"find": "It was Salt— Salt had", "replace": "It was Salt—Salt had"}
+{"find": "was nowhere.\n\n23", "replace": "was nowhere."}

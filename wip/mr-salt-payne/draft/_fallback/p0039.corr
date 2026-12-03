@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "\nIll\n\nCoa AND Ion", "replace": "\n# III\n\nC<sc>oal and</sc> I<sc>ron</sc>"}
+{"find": "said, — “only", "replace": "said,—“only"}
+{"find": "““We’re getting", "replace": "“We’re getting"}
+{"find": "to sell.” '", "replace": "to sell.”"}
+{"find": "mills. A little\n\n21", "replace": "mills. A little"}

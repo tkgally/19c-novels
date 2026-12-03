@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 32]]"}
+{"find": "MR. SALT\n\nmands", "replace": "[[cont]]mands"}
+{"find": "He coulddo anything. Hecommanded", "replace": "He could do anything. He commanded"}
+{"find": "Won't youhelpus?”", "replace": "Won’t you help us?”"}
+{"find": "only speak to 32", "replace": "only speak to"}

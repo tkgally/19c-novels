@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 1]]"}
+{"find": "MR. SALT\n\nI\n\nMr. Saxt’s", "replace": "# I\n\nM<sc>r</sc>. S<sc>alt’s</sc>"}
+{"find": "Company. ‘The forty offices", "replace": "Company. The forty offices"}
+{"find": "rose the.steel skeleton", "replace": "rose the steel skeleton"}
+{"find": "view of La 1", "replace": "view of La"}

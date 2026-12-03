@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 24]]"}
+{"find": "MR. SALT\n\nThe street", "replace": "The street"}
+{"find": "hazardous manceuvre", "replace": "hazardous manœuvre"}
+{"find": "“We'll see", "replace": "“We’ll see"}
+{"find": "“1’ll promise", "replace": "“I’ll promise"}
+{"find": "leave money by\n\n24", "replace": "leave money by"}
