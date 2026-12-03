@@ -4,7 +4,7 @@ IA: `corasminorminist01murr`, `corasminorminist02murr`, `corasminorminist03murr`
 Eligibility: re-checked 2026-12-03: original English epistolary romance published anonymously (“By the Author of The Swiss Emigrants”), attributed to Hugh Murray (1779–1846); complete 500 ppi UIUC scans of all 3 volumes with `_jp2.zip`; not in PG, Standard Ebooks, Wikisource, Faded Page, OBP, Chawton House, or Roy Glashan; Open Library and web search show only 1814 Longman and modern POD replicas.
 
 ## Status
-Stage reached: Stage 1 complete (all 22 contact sheets + 49 full-size leaves verified, cached to Drive subfolder `1_3RSIDV0DSHa0NLArlIDe-sqU-CpdJyO`, cover cropped from Vol. I title page `p0009`) | Next step: run Stage 2 Pro drafting batches (`803` leaves across 27 batches).
+Stage reached: Stage 2 complete (`803/803` drafted: `765` Pro direct + `38` `ocr_fallback.py` [`p0011`–`p0036`, `p2011`–`p2022`] with `0` skipped patches, normalized) | Next step: Stage 3 Flash second-pass verification (`21` batches) and blind Pro judge.
 
 ## Page map
 - **Vol. I (`corasminorminist01murr`, `p0000`–`p0295`):** `p0000` black (`Delete`) · `p0001` untitled marbled board · `p0002`–`p0006` bookplates & blank flyleaves · `p0007`–`p0008` half-title + blank verso · `p0009`–`p0010` Vol. I title page (`images/cover.jpg`) + verso printer imprint · `p0011`–`p0014` `ADVERTISEMENT.` pp. `[i]`–`iii` + blank verso · `p0015`–`p0283` body pp. `[1]`–`269` (`END OF VOLUME FIRST.`) · `p0284`–`p0295` blanks & cards.
@@ -15,13 +15,14 @@ Scan check: all 22 contact sheets (`sheet-01.jpg`–`sheet-22.jpg`), 49 full-siz
 ## Decisions
 - Untitled marbled boards -> Vol. I title page `p0009` used for `images/cover.jpg`.
 - Transcribe `p0007`–`p0283`, `p1007`–`p1191`, `p1194`–`p1255`, `p2007`–`p2285` (`803` leaves incl. 4 blank front-matter versos).
-- Epistolary structure: unnumbered letters headed `# Corasmin <i>to</i> Altuno.` / `# From the Same <i>to</i> the Same.` (typed in title case, omitting the drop-head `CORASMIN, OR THE MINISTER.` on `p0015`/`p1011`/`p2011` and omitting short plain horizontal rules between letters).
+- Epistolary structure: unnumbered letters headed `# Corasmin <i>to</i> Altuno.` / `# <i>From the Same to the Same.</i>` (all-italic where printed wholly italic; typed in title case, omitting the drop-head `CORASMIN, OR THE MINISTER.` on `p0015`/`p1011`/`p2011` and omitting short plain horizontal rules between letters).
 - Modern round `s`, no catchwords, no footnotes, no illustrations or ornaments.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Scan check | 2026-12-03 | Gemini Pro | 862 leaves (22 sheets + 49 full) | All 3 vols verified in order; `p1192`–`p1193` duplicate retakes omitted; `803` leaves to transcribe |
+| Draft | 2026-12-03 | Gemini Pro | 765 direct + 38 `ocr_fallback.py` (`p0011`–`p0036`, `p2011`–`p2022`) | 0 skipped fallback patches; normalized clean (`803/803`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n8\n\nhere.", "replace": "[[page 8]]\n\n[[cont]]here."}
+{"find": "———— a\n\nFrom the Same to the Same.", "replace": "# <i>From the Same to the Same.</i>"}
+{"find": "My uncle has received", "replace": "M<sc>y</sc> uncle has received"}
