@@ -4,7 +4,7 @@ IA: `mrwarrennemedica01wall`, `mrwarrennemedica02wall`, `mrwarrennemedica03wall`
 Eligibility: re-checked 2026-12-03: original English novel (London: Richard Bentley, 1848, 3 vols., published anonymously as “By the Author of ‘Constance D’Oyley,’ ‘Margaret Capel,’ &c.”); complete 500 ppi UIUC scans on IA (`_jp2.zip` for all 3 vols.); not in PG, Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, Chawton House, or Roy Glashan; no post-1914 non-POD print edition (only Forgotten Books POD).
 
 ## Status
-Stage reached: Stage 1 (scan inspection, Drive cache, cover crop) | Next step: Stage 2 (Pro drafting)
+Stage reached: Stage 2 complete (917/917 Pro direct, 0 blocks, normalized) | Next step: Stage 3 (Flash verification & blind Pro judge)
 
 ## Page map
 - **Vol. I (`p0000`–`p0317`, 318 leaves):**

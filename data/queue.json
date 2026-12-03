@@ -1402,15 +1402,16 @@
   {
    "slug": "crowned-at-elim-asling",
    "title": "Crowned at Elim",
-   "author": "Stella Eugenie Asling",
+   "author": "Stella Eugénie Asling",
    "year": 1903,
    "volumes": 1,
    "ia": "crownedatelim00asli",
    "images": 282,
    "setting": "Ontario, Canada, and Europe",
    "period": "Canada and Europe, late 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-03: complete 500 ppi Boston Public Library scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page and body text visually verified). English novel (1903; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page (hit is 1904 bibliography PDF only), Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition or post-1914 print edition."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-03: complete 500 ppi Boston Public Library scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page and body text visually verified). English novel (1903; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page (hit is 1904 bibliography PDF only), Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition or post-1914 print edition.",
+   "started": "2026-12-03"
   },
   {
    "slug": "contessas-sister-teall",
