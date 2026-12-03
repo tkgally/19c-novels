@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n240 THE BLACK CURTAIN\n\nin this valley", "replace": "[[page 240]]\n\n[[cont]]in this valley"}
+{"find": "examined the eard, which", "replace": "examined the card, which"}
+{"find": "MR. ARTHUR BLODGETT,\n\nMANAGER, EDITOR, AND SOLE PROPRIETOR OF\n\nThe Daily and Weekly Comet.", "replace": "<blockquote>\n[[center]] MR. ARTHUR BLODGETT,\n[[center]] <i>MANAGER, EDITOR, AND SOLE PROPRIETOR</i>\n[[center]] OF\n[[center]] The Daily and Weekly Comet.\n</blockquote>"}
+{"find": "“Ah! You’rea newspaper", "replace": "“Ah! You’re a newspaper"}
+{"find": "journalist-at-large!”” Mr. Paul", "replace": "journalist-at-large!” Mr. Paul"}
+{"find": "“Tf you please", "replace": "“If you please"}
+{"find": "your paper, — the ‘Daily Comet ’?”", "replace": "your paper,—the ‘Daily Comet’?”"}

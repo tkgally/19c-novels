@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n210 THE BLACK CURTAIN\n\nP. S$. I don’t know whether you will care to learn that your confession has relieved an innocent man from suspicion.", "replace": "[[page 210]]\n\n<blockquote>\n[[cont]]P. S. I don’t know whether you will care to learn that your confession has relieved an innocent man from suspicion.\n</blockquote>"}
+{"find": "We must do it,”", "replace": "We <i>must</i> do it,”"}
+{"find": "poor fellow! —a prodigious", "replace": "poor fellow!—a prodigious"}
+{"find": "“JT don’t think", "replace": "“I don’t think"}
