@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nUNCLE TIMOTHY SEES SOME STRANGE THINGS, 223\n\ninvalid", "replace": "[[page 223]]\n\n[[cont]]invalid"}
+{"find": "nor such curiouslycoloured specimens.", "replace": "nor such curiously-coloured specimens."}
+{"find": "“JT must speak", "replace": "“I must speak"}

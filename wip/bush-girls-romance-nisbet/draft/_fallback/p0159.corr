@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN THE BUSH. 147\n\nhe turned", "replace": "[[page 147]]\n\n[[cont]]he turned"}
+{"find": "as it\n\nflows round", "replace": "as it flows round"}
+{"find": "CHAPTER XVI. IN THE BUSH.\n\nJAMES DANTON", "replace": "# Chapter XVI.\n[[subtitle]] In the Bush.\n\nJ<sc>ames</sc> D<sc>anton</sc>"}
+{"find": "this would bea desert", "replace": "this would be a desert"}
+{"find": "who had {been with him", "replace": "who had been with him"}
+{"find": "wander through the heavenly\n\n10* ss", "replace": "wander through the heavenly"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nHELEN DISCOVERS SOMETHING, 73\n\n\\ I daresay", "replace": "[[page 73]]\n\n[[cont]]I daresay"}
+{"find": "“Tis man has gone with him?”", "replace": "“His man has gone with him?”"}
+{"find": "even if they get back alive.”", "replace": "even if they <i>get back alive</i>.”"}
+{"find": "“Tt seems like it,", "replace": "“It seems like it,"}
+{"find": "your friend, so I'll not keep", "replace": "your friend, so I’ll not keep"}
+{"find": "still by the gate,", "replace": "still by the gate."}

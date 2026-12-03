@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nDISCOURSE ON THE SCIENCE OF GASTRONOMY, 59\n\n", "replace": "[[page 59]]\n\n"}
+{"find": "even you, can you not", "replace": "even <i>you</i>, can you not"}
+{"find": "CHAPTER VII.\n\nCAPTAIN WILDRAKE DISCOURSES ON THE SCIENCE OF GASTRONOMY.\n\nTHE master", "replace": "# Chapter VII.\n[[subtitle]] Captain Wildrake Discourses on the Science of Gastronomy.\n\nT<sc>he</sc> master"}

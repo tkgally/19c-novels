@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nTHE HONOURABLE PERCY SIHAFTON, 19\n\nthe rules", "replace": "[[page 19]]\n\n[[cont]]the rules"}
+{"find": "tried his best: to get", "replace": "tried his best to get"}
+{"find": "“T know, Mr. Shafton,", "replace": "“I know, Mr. Shafton,"}
+{"find": "lying, some\n\none passed and stole his gold and. left him to die.” 2*", "replace": "lying, some one passed and stole his gold and left him to die.”"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nTHE BANK ROBBERY, 255\n\n", "replace": "[[page 255]]\n\n"}
+{"find": "You'll have theship moored", "replace": "You’ll have the ship moored"}
+{"find": "“They'll be dosed", "replace": "“They’ll be dosed"}
+{"find": "sharks will dothe rest.", "replace": "sharks will do the rest."}
+{"find": "on board The Maria, although", "replace": "on board <i>The Maria</i>, although"}
