@@ -1,0 +1,92 @@
+{
+ "id": "stiff-necked-generation-walford",
+ "version": 1,
+ "date": "2026-12-03",
+ "title": "A Stiff-Necked Generation",
+ "subtitle": "",
+ "short_title": "A Stiff-Necked Generation",
+ "authors": [
+  {
+   "name": "Lucy Bethia Walford",
+   "sort": "Walford, Lucy Bethia",
+   "born": 1845,
+   "died": 1915
+  }
+ ],
+ "place": "Edinburgh and London",
+ "publisher": "William Blackwood and Sons",
+ "year": 1889,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Rural England (Hartland Abbey and King’s Common near the county town of Longminster) and London",
+ "period": "1880s",
+ "subjects": [
+  "English country houses",
+  "aristocratic family conflict",
+  "courtship and marriage",
+  "late Victorian society"
+ ],
+ "summary": "Published in three volumes in 1889 after serialization in Blackwood’s Magazine, this novel by Lucy Bethia Walford (1845–1915) is set in rural England at King’s Common and Hartland Abbey. When a young former officer inherits the earldom of Hartland without an income to maintain the estate, the late peer’s daughter Lady Julia and her domineering sister Lady Caroline plan for him to marry Caroline’s headstrong daughter, Rosamund Liscard. Defying her mother, Rosamund instead accepts Major Frederick Gilbert, a suitor opposed by her family. After Lady Caroline’s sudden death, Rosamund’s disillusionment with Gilbert and his sisters leads to illness, a broken engagement, and Gilbert’s departure abroad, before she and Hartland are united. The three volumes are combined here into one digital edition.",
+ "source": {
+  "ia_identifier": "stiffneckedgener01walf",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 331, 332, 333, 334, 335],
+  "items": [
+   {
+    "ia_identifier": "stiffneckedgener01walf",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 331, 332, 333, 334, 335],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "stiffneckedgener02walf",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 331, 332, 333, 334, 335],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "stiffneckedgener03walf",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 315, 316, 317, 318, 319, 320, 321],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "keep_hyphens": ["p1012", "p1214", "p2030", "p2188", "p2307"],
+ "omitted_from_reading": "The half-titles, the title pages of Volumes II and III, and the printed tables of contents are in the JSON only; the 24-page publisher’s catalogue bound at the end of Volume I is omitted.",
+ "notes_on_text": [
+  "Originally serialized in Blackwood’s Magazine and published in three volumes in 1889 by William Blackwood and Sons; combined here into a single digital volume.",
+  "Transcribed from the University of Illinois Urbana-Champaign copy at the Internet Archive (stiffneckedgener01walf, stiffneckedgener02walf, and stiffneckedgener03walf).",
+  "Of the 926 transcribed leaves, 12 (p0005–p0011 and p0105–p0109) were drafted directly from the scans by Gemini Pro; 914 leaves blocked by an automated recitation filter (p0012–p0104, p0110–p0302, p1005–p1326, and p2005–p2310) were transcribed via local Tesseract OCR corrected against the scans by Gemini Pro. All 926 leaves were proofread independently by Gemini Flash.",
+  "Blackwood’s house style (such as “Mr,” “Mrs,” and “Dr” without full stops, “to-day,” “to-morrow,” “down-stairs,” and British spellings) is preserved as printed; unmistakable printer’s errors (including “be be” on p0060, “with at sigh” on p1157, “succeedng” on p1294, “in-quires” for “inquiries” on p2261, and a missing closing quotation mark on p0052) are corrected and recorded in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-03",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "front", "reading": false, "title": "Half-Title (Volume I)"},
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0009", "kind": "contents"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+  {"at": "p1009", "kind": "contents"},
+  {"at": "p2005", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"},
+  {"at": "p2009", "kind": "contents"}
+ ],
+ "parts": [
+  {"before": "p0011", "title": "Volume I"},
+  {"before": "p1011", "title": "Volume II"},
+  {"before": "p2011", "title": "Volume III"}
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-03",
+  "pages": 6,
+  "recall": "29/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
