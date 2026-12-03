@@ -1206,8 +1206,9 @@
    "images": 386,
    "setting": "California Coast Range (the Vernal Hills) and city concert hall",
    "period": "Late 19th century (1890s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-02: Rule 1: Boston Public Library 360 ppi scan on IA with _jp2.zip (386 images; zero internal deletes, zero arabic_gaps; prose verified complete in _djvu.xml/txt pp. [1]-369 ending cleanly above Houghton Mifflin / Riverside Press colophon). Rule 2: Original American novel in English by Flora Haines Loughead (1855-1943; Boston & New York: Houghton, Mifflin and Company, 1898). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, CWW, or UMich/Indiana digital text repositories; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1898 Houghton Mifflin and modern POD reprints (Kessinger, Forgotten Books, Creative Media Partners). Rule 5: 1898 <= 1913."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: Boston Public Library 360 ppi scan on IA with _jp2.zip (386 images; zero internal deletes, zero arabic_gaps; prose verified complete in _djvu.xml/txt pp. [1]-369 ending cleanly above Houghton Mifflin / Riverside Press colophon). Rule 2: Original American novel in English by Flora Haines Loughead (1855-1943; Boston & New York: Houghton, Mifflin and Company, 1898). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, CWW, or UMich/Indiana digital text repositories; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1898 Houghton Mifflin and modern POD reprints (Kessinger, Forgotten Books, Creative Media Partners). Rule 5: 1898 <= 1913.",
+   "started": "2026-12-03"
   },
   {
    "slug": "claybornes-sage",
