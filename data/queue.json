@@ -994,8 +994,9 @@
    "period": "Late eighteenth to early nineteenth century",
    "from": "blog_2021",
    "blog_2021": 41,
-   "status": "queued",
-   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (500 ppi; 358+366+350=1074 images; Richard Bentley 1833; Vol. I–III title pages verified in order, ending cleanly at pp. 338, 348, and 330 with “END OF VOL. I.”, “END OF VOLUME II.”, and “THE END.” followed by publisher advertisements; internal leaves marked Delete in _scandata.xml—Vol. I 12–13, 154–155, 308–309, 322–323; Vol. II 60–61, 346–347; Vol. III 40–41, 256–257, 310–311—were all verified present and continuous in _djvu.xml). Rule 2: English novel, 1833. Rule 3: not in PG (only Thomson nonfiction there), Standard Ebooks, Wikisource, Faded Page, OBP, or quoted-phrase Google searches (CWW links only Vol. 1 page images at HathiTrust). Rule 4: Open Library & Google show only the 1833 Bentley edition and Forgotten Books POD reprints. Rule 5: Katherine Byerley Thomson (1797–1862) died over 70 years ago."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (500 ppi; 358+366+350=1074 images; Richard Bentley 1833; Vol. I–III title pages verified in order, ending cleanly at pp. 338, 348, and 330 with “END OF VOL. I.”, “END OF VOLUME II.”, and “THE END.” followed by publisher advertisements; internal leaves marked Delete in _scandata.xml—Vol. I 12–13, 154–155, 308–309, 322–323; Vol. II 60–61, 346–347; Vol. III 40–41, 256–257, 310–311—were all verified present and continuous in _djvu.xml). Rule 2: English novel, 1833. Rule 3: not in PG (only Thomson nonfiction there), Standard Ebooks, Wikisource, Faded Page, OBP, or quoted-phrase Google searches (CWW links only Vol. 1 page images at HathiTrust). Rule 4: Open Library & Google show only the 1833 Bentley edition and Forgotten Books POD reprints. Rule 5: Katherine Byerley Thomson (1797–1862) died over 70 years ago.",
+   "started": "2026-12-04"
   },
   {
    "slug": "mrs-greville-ursula",
@@ -1305,8 +1306,9 @@
    "images": 289,
    "setting": "London and an English country estate",
    "period": "England, 1770s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page visually verified; pp. [1]-280 ending 'FINIS.'). English epistolary novel (1775; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free digital reading edition and only Gale ECCO Print Editions POD."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page visually verified; pp. [1]-280 ending 'FINIS.'). English epistolary novel (1775; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free digital reading edition and only Gale ECCO Print Editions POD.",
+   "started": "2026-12-04"
   },
   {
    "slug": "contrast-gooch",
@@ -1532,8 +1534,9 @@
    "images": 374,
    "setting": "Rural England and a coastal port",
    "period": "England, 17th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-04: complete 650 ppi UIUC scan on IA with _jp2.zip (374 images, pp. 2-342 followed by 16-page June 1853 Smith, Elder catalog; scandata internal Deletes 96-97 verified in _djvu.xml with pp. 88-91 contiguous and zero missing pages; ends p. 342 'THE END.'); original 1853 English novel by Josepha Heath Gulston under the pen name Talbot Gwynne. Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library lists only the 1853 edition; Google Search (plus middle quote 'put on his high-crowned hat, and taking up his cane' = 0 hits) found no digital reading edition or post-1914 print edition."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-04: complete 650 ppi UIUC scan on IA with _jp2.zip (374 images, pp. 2-342 followed by 16-page June 1853 Smith, Elder catalog; scandata internal Deletes 96-97 verified in _djvu.xml with pp. 88-91 contiguous and zero missing pages; ends p. 342 'THE END.'); original 1853 English novel by Josepha Heath Gulston under the pen name Talbot Gwynne. Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library lists only the 1853 edition; Google Search (plus middle quote 'put on his high-crowned hat, and taking up his cane' = 0 hits) found no digital reading edition or post-1914 print edition.",
+   "started": "2026-12-04"
   },
   {
    "slug": "nelly-armstrong-whitehead",
@@ -1594,8 +1597,9 @@
    "images": 284,
    "setting": "Scotland (Fastcastle near Eyemouth, Edinburgh, Ruthven, Stirling, and Falkland)",
    "period": "1585 (reign of King James VI of Scotland)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume University of California Libraries scan on IA (_jp2.zip; 400 ppi; 284 images; Harper & Brothers, New York, 1896); Arabic pagination continuous pp. 1–262 ending cleanly with “THE END” on p. 262 before Harper publisher advertisements, with zero pagination gaps and zero internal Delete leaves (Delete leaves only cover-edge leaf 0 and rear blank leaf 281). Rule 2: original English historical novel, 1896 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1896 Harper & Brothers / William Blackwood editions and 2017 Hansebooks POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Frederick Charles Moncreiff (1847–1929) died more than 70 years ago (< 1914)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume University of California Libraries scan on IA (_jp2.zip; 400 ppi; 284 images; Harper & Brothers, New York, 1896); Arabic pagination continuous pp. 1–262 ending cleanly with “THE END” on p. 262 before Harper publisher advertisements, with zero pagination gaps and zero internal Delete leaves (Delete leaves only cover-edge leaf 0 and rear blank leaf 281). Rule 2: original English historical novel, 1896 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1896 Harper & Brothers / William Blackwood editions and 2017 Hansebooks POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Frederick Charles Moncreiff (1847–1929) died more than 70 years ago (< 1914).",
+   "started": "2026-12-04"
   },
   {
    "slug": "tarragal-hooley",
@@ -1633,8 +1637,9 @@
    "images": 324,
    "setting": "British Burma (Pegu, Prome, Rangoon, and Mandalay)",
    "period": "Early 20th century (colonial Burma)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume University of California Libraries scan on IA (_jp2.zip; 400 ppi; 324 images; Duckworth & Co., London, 1913); Arabic pagination runs continuously pp. 3–286 (Parts I–II), ending cleanly with “THE END” and Billing & Sons printer colophon on p. 286 before Duckworth’s catalog, with zero gaps or Delete leaves. Rule 2: original English novel, 1913 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only the 1913 Duckworth edition and POD scan reprints (Books-a-Million / Palala Press); no post-1914 non-POD print edition found. Rule 5: Sir James George Scott (“Shway Dinga,” 1851–1935) died more than 70 years ago (< 1914)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume University of California Libraries scan on IA (_jp2.zip; 400 ppi; 324 images; Duckworth & Co., London, 1913); Arabic pagination runs continuously pp. 3–286 (Parts I–II), ending cleanly with “THE END” and Billing & Sons printer colophon on p. 286 before Duckworth’s catalog, with zero gaps or Delete leaves. Rule 2: original English novel, 1913 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only the 1913 Duckworth edition and POD scan reprints (Books-a-Million / Palala Press); no post-1914 non-POD print edition found. Rule 5: Sir James George Scott (“Shway Dinga,” 1851–1935) died more than 70 years ago (< 1914).",
+   "started": "2026-12-04"
   }
  ],
  "rejected": [

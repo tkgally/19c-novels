@@ -1,0 +1,60 @@
+{
+ "id": "daughter-cooper",
+ "version": 1,
+ "date": "2026-12-04",
+ "title": "The Daughter: Or, The History of Miss Emilia Royston, and Miss Harriet Ayres",
+ "subtitle": "In a Series of Letters",
+ "short_title": "The Daughter",
+ "authors": [
+  {
+   "name": "Maria Susanna Cooper",
+   "sort": "Cooper, Maria Susanna",
+   "born": 1737,
+   "died": 1807
+  }
+ ],
+ "place": "London",
+ "publisher": "J. Dodsley",
+ "year": 1775,
+ "volumes": 1,
+ "edition_statement": "First edition under this title (revised from Letters between Emilia and Harriet, 1762)",
+ "setting": "London and English country houses",
+ "period": "1770s",
+ "subjects": [
+  "epistolary fiction",
+  "female friendship",
+  "filial duty",
+  "courtship"
+ ],
+ "summary": "Placeholder summary — to be completed in Stage 4.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-daughter-or-the-his_cooper-maria-susanna_1775",
+  "contributor": "British Library",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The blank verso of the title page is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-04",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "front",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0006",
+   "kind": "preface",
+   "title": "The Preface"
+  }
+ ]
+}
