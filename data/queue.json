@@ -1526,8 +1526,9 @@
    "images": 406,
    "setting": "Scotland and London",
    "period": "Scotland and Britain, early 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-04: complete 500 ppi UIUC scans on IA with _jp2.zip in both volumes (vol. 1: 210 images, pp. 6-197 constant offset, 0 gaps, 0 internal Deletes, ends 'END OF VOL. FIRST.'; vol. 2: 196 images, pp. 4-175, internal scandata Deletes (4,5),(118,119),(150,151) verified in _djvu.xml as duplicate/retake artifacts with pp. 111-115 and 143-147 continuous, ends p. 175 'FINIS.' before publisher catalog); 1813 title page prints 'Strathmay: or, Scenes in the North' (reissued 1814 as 'The Castle of Strathmay'). Original English novel. Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library 2023 record and web listings are Legare Street / Anatiposi POD scan reprints; Google Search (plus middle quote 'perhaps thirty of the gay multitude knew the family whose invitation' = 0 hits) found no digital reading edition or post-1914 non-POD edition."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-04: complete 500 ppi UIUC scans on IA with _jp2.zip in both volumes (vol. 1: 210 images, pp. 6-197 constant offset, 0 gaps, 0 internal Deletes, ends 'END OF VOL. FIRST.'; vol. 2: 196 images, pp. 4-175, internal scandata Deletes (4,5),(118,119),(150,151) verified in _djvu.xml as duplicate/retake artifacts with pp. 111-115 and 143-147 continuous, ends p. 175 'FINIS.' before publisher catalog); 1813 title page prints 'Strathmay: or, Scenes in the North' (reissued 1814 as 'The Castle of Strathmay'). Original English novel. Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library 2023 record and web listings are Legare Street / Anatiposi POD scan reprints; Google Search (plus middle quote 'perhaps thirty of the gay multitude knew the family whose invitation' = 0 hits) found no digital reading edition or post-1914 non-POD edition.",
+   "started": "2026-12-04"
   },
   {
    "slug": "silas-barnstarke-gwynne",
