@@ -1456,8 +1456,9 @@
    "images": 463,
    "setting": "London and English countryside (with episodes in Paris)",
    "period": "England, 1750s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-04: complete 800 ppi BL microfilm scans on IA with _jp2.zip in both volumes (vol. 1: 228 leaves, pp. 1-224 continuous, ends 'END of the Second Book'; vol. 2: 235 leaves, pp. 1-232 continuous, ends 'The END of the Fourth and Last Book', leaf 113 is blank verso between Books III and IV); 0 scandata Deletes; original 1755 English novel (London: R. and J. Dodsley; later catalogued as tentatively attributed to John Collet). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Not in Open Library or Garland reprints; Google Search ('Chit-Chat' 'Natural Characters' 1755, plus middle quote 'coquetted with all the English gentlemen at Paris' = 0 hits) found only a 2010 Kessinger POD facsimile (ISBN 9781165913855)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-04: complete 800 ppi BL microfilm scans on IA with _jp2.zip in both volumes (vol. 1: 228 leaves, pp. 1-224 continuous, ends 'END of the Second Book'; vol. 2: 235 leaves, pp. 1-232 continuous, ends 'The END of the Fourth and Last Book', leaf 113 is blank verso between Books III and IV); 0 scandata Deletes; original 1755 English novel (London: R. and J. Dodsley; later catalogued as tentatively attributed to John Collet). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Not in Open Library or Garland reprints; Google Search ('Chit-Chat' 'Natural Characters' 1755, plus middle quote 'coquetted with all the English gentlemen at Paris' = 0 hits) found only a 2010 Kessinger POD facsimile (ISBN 9781165913855).",
+   "started": "2026-12-04"
   },
   {
    "slug": "northern-memoirs-woodfin",
