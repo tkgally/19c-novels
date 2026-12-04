@@ -1,0 +1,97 @@
+{
+ "id": "chit-chat-collet",
+ "version": 1,
+ "date": "2026-12-04",
+ "title": "Chit-Chat: or, Natural Characters; and the Manners of Real Life",
+ "subtitle": "Represented in a Series of interesting Adventures",
+ "short_title": "Chit-Chat",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "R. and J. Dodsley",
+ "year": 1755,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "London and the English countryside (with episodes in Paris)",
+ "period": "1750s",
+ "subjects": [
+  "eighteenth-century fiction",
+  "English society",
+  "courtship and marriage",
+  "social satire"
+ ],
+ "summary": "Published anonymously in 1755 by R. and J. Dodsley in two volumes (and later tentatively attributed in library catalogues to John Collet), this four-book novel follows Charlotte Byersley, the young daughter of a London gentleman, through a series of courtships, misunderstandings, and social encounters in London, the English countryside, and Paris. Alongside Charlotte’s attachment to Welford and the schemes of her acquaintance Arabella Seward (later Lady Tiers) and Sir George Ayres, the narrative introduces a circle of companions, rivals, and country neighbours—including Mrs. Bootle, Mr. Frankly, Lydia, and Miss Aston—whose domestic histories and conversations depict mid-eighteenth-century manners.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_chit-chat-or-natural-c_1755_1",
+  "contributor": "British Library",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_chit-chat-or-natural-c_1755_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_chit-chat-or-natural-c_1755_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-title of Volume I, the title page of Volume II, and the blank versos are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, press figures, printer’s signatures, and the repeated drop-head titles (“CHIT CHAT, &c.”) at the opening of each Book have been omitted.",
+  "Running opening quotation marks repeated down the left margin of quoted passages have been omitted in accordance with modern convention.",
+  "Volume I contains three printed page-number errors preserved verbatim in the page metadata: p. 114 is misnumbered 214, p. 156 is misnumbered 159, and pp. 206–207 are transposed (printed 207 then 206, while the text runs in reading order).",
+  "Of the 462 transcribed leaves, 20 (p0000–p0013 and p0016–p0021) were drafted directly from the scans by Gemini Pro; 442 leaves blocked by an automated recitation filter (p0014–p0015, p0022–p0227, and p1000–p1233) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py). All 462 leaves went through the same independent Gemini Flash second pass, blind Gemini Pro judging, magnified scan-crop checks, and blind sampled audit."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-04",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-04",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0004",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ]
+}
