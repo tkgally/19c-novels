@@ -1429,6 +1429,212 @@
    "started": "2026-12-03",
    "version": 1,
    "published": "2026-12-03"
+  },
+  {
+   "slug": "chit-chat-collet",
+   "title": "Chit-Chat: or, Natural Characters; and the Manners of Real Life",
+   "author": "Anonymous",
+   "year": 1755,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_chit-chat-or-natural-c_1755_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_chit-chat-or-natural-c_1755_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_chit-chat-or-natural-c_1755_2"
+    }
+   ],
+   "images": 463,
+   "setting": "London and English countryside (with episodes in Paris)",
+   "period": "England, 1750s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: complete 800 ppi BL microfilm scans on IA with _jp2.zip in both volumes (vol. 1: 228 leaves, pp. 1-224 continuous, ends 'END of the Second Book'; vol. 2: 235 leaves, pp. 1-232 continuous, ends 'The END of the Fourth and Last Book', leaf 113 is blank verso between Books III and IV); 0 scandata Deletes; original 1755 English novel (London: R. and J. Dodsley; later catalogued as tentatively attributed to John Collet). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Not in Open Library or Garland reprints; Google Search ('Chit-Chat' 'Natural Characters' 1755, plus middle quote 'coquetted with all the English gentlemen at Paris' = 0 hits) found only a 2010 Kessinger POD facsimile (ISBN 9781165913855)."
+  },
+  {
+   "slug": "northern-memoirs-woodfin",
+   "title": "Northern Memoirs: or, The History of a Scotch Family",
+   "author": "Mrs. A. Woodfin",
+   "year": 1756,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_northern-memoirs-or-th_woodfin-mrs_1756_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_northern-memoirs-or-th_woodfin-mrs_1756_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_northern-memoirs-or-th_woodfin-mrs_1756_2"
+    }
+   ],
+   "images": 436,
+   "setting": "Scotland and London",
+   "period": "Scotland and England, early to mid-18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: complete 800 ppi BL microfilm scans on IA with _jp2.zip in both volumes (vol. 1: 224 leaves, pp. 1-218 continuous, ends 'End of the FIRST VOLUME.' before Noble publisher ads; vol. 2: 212 leaves, pp. 1-207 continuous, ends on p. 207 before F. Noble ad leaf); 0 scandata Deletes; original 1756 English novel by Mrs. A. Woodfin (London: F. and J. Noble). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library returned 0 works; Google Search ('Northern Memoirs' 'Woodfin', plus middle quote 'charged her Servant to receive no Letter from him' = 0 hits) found no digital reading edition or post-1914 print reprint."
+  },
+  {
+   "slug": "barouche-driver-sedley",
+   "title": "The Barouche Driver and His Wife: A Tale for Haut Ton",
+   "author": "Charles Sedley [John Battersby Elrington]",
+   "year": 1807,
+   "volumes": 2,
+   "ia": "barouchedriverhi01sedl",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "barouchedriverhi01sedl"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "barouchedriverhi02sedl"
+    }
+   ],
+   "images": 406,
+   "setting": "London",
+   "period": "England, 1800s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: complete 500 ppi UIUC scans on IA with _jp2.zip in both volumes (vol. 1: 202 images, pp. 2-176 constant offset, 0 gaps, 0 internal Deletes, ends 'END OF VOL. I.'; vol. 2: 204 images, pp. 2-189 constant offset, 0 gaps, 0 internal Deletes, ends p. 189 'THE END.' followed by Postscript dated 22 July 1807); original 1807 English satirical novel by John Battersby Elrington writing as 'Charles Sedley, Esq.' (note IA/HathiTrust misattribute to Sir Charles Sedley 1639?-1701). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library lists only the 1807 edition; Google Search (plus middle quote 'In reading this anecdote, intelligent reader, I wish you' = 0 hits) found only Forgotten Books (ISBN 9781331095927), Clear Prints, and Creative Media Partners POD facsimiles."
+  },
+  {
+   "slug": "strathmay-scott",
+   "title": "Strathmay; or, Scenes in the North",
+   "author": "Honoria Scott",
+   "year": 1813,
+   "volumes": 2,
+   "ia": "castleofstrathma01scot",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "castleofstrathma01scot"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "castleofstrathma02sco"
+    }
+   ],
+   "images": 406,
+   "setting": "Scotland and London",
+   "period": "Scotland and Britain, early 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: complete 500 ppi UIUC scans on IA with _jp2.zip in both volumes (vol. 1: 210 images, pp. 6-197 constant offset, 0 gaps, 0 internal Deletes, ends 'END OF VOL. FIRST.'; vol. 2: 196 images, pp. 4-175, internal scandata Deletes (4,5),(118,119),(150,151) verified in _djvu.xml as duplicate/retake artifacts with pp. 111-115 and 143-147 continuous, ends p. 175 'FINIS.' before publisher catalog); 1813 title page prints 'Strathmay: or, Scenes in the North' (reissued 1814 as 'The Castle of Strathmay'). Original English novel. Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library 2023 record and web listings are Legare Street / Anatiposi POD scan reprints; Google Search (plus middle quote 'perhaps thirty of the gay multitude knew the family whose invitation' = 0 hits) found no digital reading edition or post-1914 non-POD edition."
+  },
+  {
+   "slug": "silas-barnstarke-gwynne",
+   "title": "The Life and Death of Silas Barnstarke: A Story of the Seventeenth Century",
+   "author": "Talbot Gwynne [Josepha Heath Gulston]",
+   "year": 1853,
+   "volumes": 1,
+   "ia": "lifedeathofsilas00gwyn",
+   "images": 374,
+   "setting": "Rural England and a coastal port",
+   "period": "England, 17th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: complete 650 ppi UIUC scan on IA with _jp2.zip (374 images, pp. 2-342 followed by 16-page June 1853 Smith, Elder catalog; scandata internal Deletes 96-97 verified in _djvu.xml with pp. 88-91 contiguous and zero missing pages; ends p. 342 'THE END.'); original 1853 English novel by Josepha Heath Gulston under the pen name Talbot Gwynne. Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library lists only the 1853 edition; Google Search (plus middle quote 'put on his high-crowned hat, and taking up his cane' = 0 hits) found no digital reading edition or post-1914 print edition."
+  },
+  {
+   "slug": "nelly-armstrong-whitehead",
+   "title": "Nelly Armstrong: A Story of the Day",
+   "author": "Sarah R. Whitehead",
+   "year": 1853,
+   "volumes": 2,
+   "ia": "nellyarmstrongst01whit",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "nellyarmstrongst01whit"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "nellyarmstrongst02whit"
+    }
+   ],
+   "images": 596,
+   "setting": "Edinburgh and rural Scotland",
+   "period": "Scotland, 1850s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: complete 500 ppi UIUC scans on IA with _jp2.zip in both volumes (vol. 1: 308 images, pp. 2-291 constant offset, 0 gaps, 0 internal Deletes, ends 'END OF VOL. I.'; vol. 2: 288 images, pp. 2-271 constant offset, 0 gaps, 0 internal Deletes, ends 'THE END.'); original 1853 English novel by Sarah R. Whitehead (London: Richard Bentley). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library lists only 1853 and 2007 POD; Google Search (plus middle quote 'Mrs. Elliot had little opportunity of observing Nelly's conduct' = 0 hits) found only British Library Historical Print Editions (ISBN 9781241181345/9781241176204) and Palala Press (ISBN 9781355578710) POD reprints."
+  },
+  {
+   "slug": "singleton-fontenoy-hannay",
+   "title": "Singleton Fontenoy: A Naval Novel",
+   "author": "James Hannay",
+   "year": 1854,
+   "volumes": 1,
+   "ia": "singletonfonteno00hann",
+   "images": 362,
+   "setting": "Northern England (Heatherby), Oxford, London, and the Mediterranean (Malta, Rhodes, and Alexandria)",
+   "period": "1830s–1840s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume UIUC scan on IA (_jp2.zip; 650 ppi; 362 images) of George Routledge & Co.’s 1854 “New Edition, Revised” (first published in 3 vols. by H. Colburn in 1850); Arabic pagination runs continuously pp. [1]–350 (Books I–IV), ending cleanly with “THE END.” and printer colophon on p. 350 with zero gaps or Delete leaves. Rule 2: original English novel, 1854 revised 1-vol. edition (1850 first edition; 1700–1913). Rule 3: not in PG (pg_catalog.csv), Standard Ebooks, Wikisource (only Hannay biographical articles), Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1850–1888 print editions and POD scan reprints; no post-1914 non-POD print edition found. Rule 5: James Hannay (1827–1873) died more than 70 years ago (< 1914)."
+  },
+  {
+   "slug": "ernest-carroll-greenough",
+   "title": "Ernest Carroll: Or, Artist-Life in Italy",
+   "author": "Henry Greenough",
+   "year": 1858,
+   "volumes": 1,
+   "ia": "ernestcarrollora00gree",
+   "images": 366,
+   "setting": "Italy (Venice and Florence) and Austria (Vienna and Gräfenberg)",
+   "period": "1847–1848",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume LOC scan on IA (_jp2.zip; 300 ppi; 366 images; Ticknor and Fields, Boston, MDCCCLVIII “Author’s Edition”; IA date metadata lists 1859 due to a rear MDCCCLIX title leaf bound before the Ticknor & Fields catalog); text and concluding Note run continuously through pp. 9–345 (“Our little drama is ended” on p. 342; Note ending p. 345) with zero pagination gaps or Delete leaves. Rule 2: original English-language novel, 1858 (1700–1913). Rule 3: not in PG (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Online Books Page, Wright American Fiction (dlib.indiana.edu), CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1858–1859 Ticknor & Fields printings and 2020 HardPress/Palala POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Henry Greenough (1807–1883) died more than 70 years ago (< 1914)."
+  },
+  {
+   "slug": "x-jewel-moncreiff",
+   "title": "The X Jewel: A Scottish Romance of the Days of James VI",
+   "author": "Frederick Charles Moncreiff",
+   "year": 1896,
+   "volumes": 1,
+   "ia": "xjewelscottishro00monc",
+   "images": 284,
+   "setting": "Scotland (Fastcastle near Eyemouth, Edinburgh, Ruthven, Stirling, and Falkland)",
+   "period": "1585 (reign of King James VI of Scotland)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume University of California Libraries scan on IA (_jp2.zip; 400 ppi; 284 images; Harper & Brothers, New York, 1896); Arabic pagination continuous pp. 1–262 ending cleanly with “THE END” on p. 262 before Harper publisher advertisements, with zero pagination gaps and zero internal Delete leaves (Delete leaves only cover-edge leaf 0 and rear blank leaf 281). Rule 2: original English historical novel, 1896 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1896 Harper & Brothers / William Blackwood editions and 2017 Hansebooks POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Frederick Charles Moncreiff (1847–1929) died more than 70 years ago (< 1914)."
+  },
+  {
+   "slug": "tarragal-hooley",
+   "title": "Tarragal: Or, Bush Life in Australia",
+   "author": "E. T. Hooley",
+   "year": 1897,
+   "volumes": 1,
+   "ia": "tarragalorbushli00hooluoft",
+   "images": 290,
+   "setting": "Southern coastal Victoria (Tarragal station and Melbourne) and New South Wales, Australia",
+   "period": "1850s (early Victorian gold-rush era)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume Robarts (University of Toronto) scan on IA (_jp2.zip; 500 ppi; 290 images; Gay and Bird, London, 1897); Arabic pagination runs continuously pp. 1–226 (Chapters I–XVI), ending cleanly with “THE END.” and printer colophon on p. 226 before Gay & Bird’s catalog, with zero pagination gaps or Delete leaves. Rule 2: original English novel (fiction based on Australian pioneer life, per Preface), 1897 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Project Gutenberg Australia, SETIS, Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only the 1897 Gay and Bird edition and POD scan reprints (Hansebooks 2017, Creative Media Partners / Legare Street 2023, which sometimes misattribute E. T. Hooley to Ernest Terah Hooley); no post-1914 non-POD print edition found. Rule 5: Australian explorer Edward Timothy Hooley (1842–1903) died more than 70 years ago (< 1914)."
+  },
+  {
+   "slug": "master-word-hammond",
+   "title": "The Master-Word: A Story of the South To-day",
+   "author": "Lily Hardy Hammond",
+   "year": 1905,
+   "volumes": 1,
+   "ia": "masterwordstoryo00hamm",
+   "images": 358,
+   "setting": "Rural Tennessee (phosphate-mining country) and Nashville",
+   "period": "Early 20th century (c. 1900s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume LOC scan on IA (_jp2.zip; 300 ppi; 358 images; The Macmillan Company, New York & London, Feb. 1905); Arabic pagination runs continuously pp. 1–334 (Chapters I–XXIV), ending cleanly on p. 334 before Macmillan advertisements, with zero pagination gaps or Delete leaves. Rule 2: original English novel, 1905 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, DocSouth (docsouth.unc.edu), CWW, or quoted-phrase Google searches. Rule 4: Open Library and 2013 Journal of Southern Religion confirm only the 1905 Macmillan edition (never reprinted in print). Rule 5: Lily Hardy Hammond (1859–1925) died more than 70 years ago (< 1914)."
+  },
+  {
+   "slug": "repentance-of-destiny-dinga",
+   "title": "The Repentance of Destiny: A Romance of Anglo-Burman Life",
+   "author": "Shway Dinga [Sir James George Scott]",
+   "year": 1913,
+   "volumes": 1,
+   "ia": "repentanceofdest00dingiala",
+   "images": 324,
+   "setting": "British Burma (Pegu, Prome, Rangoon, and Mandalay)",
+   "period": "Early 20th century (colonial Burma)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume University of California Libraries scan on IA (_jp2.zip; 400 ppi; 324 images; Duckworth & Co., London, 1913); Arabic pagination runs continuously pp. 3–286 (Parts I–II), ending cleanly with “THE END” and Billing & Sons printer colophon on p. 286 before Duckworth’s catalog, with zero gaps or Delete leaves. Rule 2: original English novel, 1913 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only the 1913 Duckworth edition and POD scan reprints (Books-a-Million / Palala Press); no post-1914 non-POD print edition found. Rule 5: Sir James George Scott (“Shway Dinga,” 1851–1935) died more than 70 years ago (< 1914)."
   }
  ],
  "rejected": [
@@ -1780,6 +1986,111 @@
    "year": 1810,
    "ia": "houseoflancaster01lond",
    "why": "Excluded on Stage 1 visual contact-sheet inspection (2026-12-03): Vol. II ends The House of Lancaster at p. 136 (p1142, END OF THE HOUSE OF LANCASTER.), followed on pp. 137-204 (p1143-p1210) by a separate unrelated tale titled PIEDMONTESE. A TALE., making the 2-volume set a composite volume rather than a standalone single novel."
+  },
+  {
+   "title": "Ethel's Love-Life: A Novel",
+   "author": "Margaret J. M. Sweat",
+   "year": 1859,
+   "ia": "ethelslovelifeno00swea",
+   "why": "Rule 4 (post-1914 non-POD print edition): 2020 scholarly edition '\"Ethel's Love-Life\" and Other Writings' published by University of Pennsylvania Press (Q19 series, ISBN 9780812252491)."
+  },
+  {
+   "title": "Heloise; or, The Unrevealed Secret. A Tale",
+   "author": "Talvj [Therese Albertine Luise Robinson]",
+   "year": 1850,
+   "ia": "heloiseorunrevea00talv_0",
+   "why": "Rule 2 (translation, not originally written in English): originally written in German by Therese Albertine Luise von Jakob Robinson (Talvj) and translated into English by her daughter (New York: D. Appleton, 1850)."
+  },
+  {
+   "title": "The Unknown of the Pyrenees: A Tale",
+   "author": "Anonymous",
+   "year": 1818,
+   "ia": "unknownofpyrenee00unknuoft",
+   "why": "Rule 2 (not a novel): narrative verse poem (author's dedication explicitly calls it 'the following Poem')."
+  },
+  {
+   "title": "Bernard Lile: An Historical Romance, Embracing the Periods of the Texas Revolution, and the Mexican War",
+   "author": "Jeremiah Clemens",
+   "year": 1856,
+   "ia": "bernardlileanhis00clemiala",
+   "why": "Rule 1 and Rule 3 (checked 2026-12-04): UC Libraries scan lacks four pages (scandata skips from p. 220 on leaf 218 directly to p. 225 on leaf 219; only other IA copies are Michigan/NYPL Google scans), and University of Alabama’s This Goodly Land bibliography reports a free online edition in Wright American Fiction, 1851–1875."
+  },
+  {
+   "title": "Kiana: A Tradition of Hawaii",
+   "author": "James Jackson Jarves",
+   "year": 1857,
+   "ia": "kianatraditionof00jarv",
+   "why": "Rule 3 (checked 2026-12-04): free digital reading edition on Project Gutenberg (#60066)."
+  },
+  {
+   "title": "The Laird of Norlaw: A Scottish Story",
+   "author": "Margaret Oliphant",
+   "year": 1859,
+   "ia": "lairdofnorlawscott00oliprich",
+   "why": "Rule 3 (checked 2026-12-04): free digital reading edition on Project Gutenberg (#54053)."
+  },
+  {
+   "title": "The Shadow of Hilton Fernbrook: A Romance of Maoriland",
+   "author": "Atha Westbury",
+   "year": 1896,
+   "ia": "shadowofhiltonfe00west",
+   "why": "Rule 1 (checked 2026-12-04): incomplete LOC scan; body text breaks off at p. 299 (“he cleft the fainting sinner to the chops.”) before the final pages (pp. 300–301 in the 301-page New Amsterdam / Chatto & Windus edition), followed in leaves 307–315 by stray blank pages and a duplicate title page."
+  },
+  {
+   "title": "Diane of Ville Marie: A Romance of French Canada",
+   "author": "Blanche Lucille Macdonell",
+   "year": 1898,
+   "ia": "dianeofvillemari00macduoft",
+   "why": "Rule 3 (checked 2026-12-04): free digital reading edition on Project Gutenberg (#48726)."
+  },
+  {
+   "title": "The Wire Cutters",
+   "author": "Mollie Evelyn Moore Davis",
+   "year": 1899,
+   "ia": "wirecuttersanove00davi",
+   "why": "Rule 4 (checked 2026-12-04): reset trade paperback print edition published by Texas A&M University Press (1997, foreword by Lou Halsell Rodenberger, ISBN 9780890967966)."
+  },
+  {
+   "title": "Alton of Somasco: A Romance of the Great Northwest",
+   "author": "Harold Bindloss",
+   "year": 1906,
+   "ia": "altonofsomascoro00bind_0",
+   "why": "Rule 3 (checked 2026-12-04): free digital reading edition on Project Gutenberg (#14261)."
+  },
+  {
+   "title": "Admiral’s Light",
+   "author": "Henry Milner Rideout",
+   "year": 1907,
+   "ia": "admiralslight00ride",
+   "why": "Rule 3 (checked 2026-12-04): free digital reading edition on Project Gutenberg (#57577)."
+  },
+  {
+   "title": "Bud: A Novel",
+   "author": "Neil Munro",
+   "year": 1907,
+   "ia": "cu31924013528876",
+   "why": "Rule 3 (checked 2026-12-04): free digital reading edition on Project Gutenberg (#43731)."
+  },
+  {
+   "title": "The Night-Riders: A Romance of Western Canada",
+   "author": "Ridgwell Cullum",
+   "year": 1907,
+   "ia": "nightridersroman00cull_0",
+   "why": "Rule 3 (checked 2026-12-04): free digital reading edition on Project Gutenberg (#29479, titled The Night Riders: A Romance of Early Montana)."
+  },
+  {
+   "title": "The Widow’s Necklace: A Novel",
+   "author": "Ernest Davies",
+   "year": 1913,
+   "ia": "widowsnecklaceno00daviiala",
+   "why": "Rule 4 (checked 2026-12-04): post-1914 2nd print edition published by Duckworth & Co. in 1915."
+  },
+  {
+   "title": "The Day of Wrath: A Romance of the Great War",
+   "author": "Louis Tracy",
+   "year": 1916,
+   "ia": "dayofwrathromanc00trac",
+   "why": "Rule 2 and Rule 3 (checked 2026-12-04): World War I novel actually published in 1916 (Edward J. Clode / Musson, outside the 1700–1913 cutoff despite IA “[191-?]” metadata) and also available on Project Gutenberg (#33622 as The Day of Wrath: A Story of 1914)."
   }
  ]
 }
