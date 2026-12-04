@@ -1599,9 +1599,11 @@
    "images": 284,
    "setting": "Scotland (Fastcastle near Eyemouth, Edinburgh, Ruthven, Stirling, and Falkland)",
    "period": "1585 (reign of King James VI of Scotland)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume University of California Libraries scan on IA (_jp2.zip; 400 ppi; 284 images; Harper & Brothers, New York, 1896); Arabic pagination continuous pp. 1–262 ending cleanly with “THE END” on p. 262 before Harper publisher advertisements, with zero pagination gaps and zero internal Delete leaves (Delete leaves only cover-edge leaf 0 and rear blank leaf 281). Rule 2: original English historical novel, 1896 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1896 Harper & Brothers / William Blackwood editions and 2017 Hansebooks POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Frederick Charles Moncreiff (1847–1929) died more than 70 years ago (< 1914).",
-   "started": "2026-12-04"
+   "started": "2026-12-04",
+   "version": 1,
+   "published": "2026-12-04"
   },
   {
    "slug": "tarragal-hooley",

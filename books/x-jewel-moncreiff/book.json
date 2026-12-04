@@ -1,0 +1,78 @@
+{
+ "id": "x-jewel-moncreiff",
+ "version": 1,
+ "date": "2026-12-04",
+ "title": "The X Jewel: A Scottish Romance of the Days of James VI",
+ "subtitle": "",
+ "short_title": "The X Jewel",
+ "authors": [
+  {
+   "name": "Frederick Charles Moncreiff",
+   "sort": "Moncreiff, Frederick Charles",
+   "born": 1847,
+   "died": 1929
+  }
+ ],
+ "place": "New York",
+ "publisher": "Harper & Brothers",
+ "year": 1896,
+ "volumes": 1,
+ "edition_statement": "First American edition",
+ "setting": "Scotland (Edinburgh, Ruthven Castle, Glendevon, Roxburghshire, and Stirling)",
+ "period": "1585 (reign of James VI)",
+ "subjects": [
+  "historical romance",
+  "Scotland",
+  "court intrigue",
+  "sixteenth century"
+ ],
+ "summary": "Published in 1896 by Scottish-born barrister and judge Frederick Charles Moncreiff (1847–1929), The X Jewel is set in Scotland in 1585 during the reign of King James VI. Returning from service in the Low Countries, Captain Andrew Eviot is sent to Ruthven Castle under the Earl of Arran, the King’s Chancellor. There he meets Jean Uchiltrie, an heiress in Arran’s wardship, and becomes drawn into the search for the “X Jewel,” a sapphire cross pledged to the King whose Spanish-linked emblem threatens court diplomacy and Kirk factions. Amid forged letters, witchcraft charges, a castle fire, and Border intrigue culminating at Stirling, Eviot seeks both the jewel and Jean’s safety. Dialogue includes Scots, and quoted letters retain period spellings.",
+ "source": {
+  "ia_identifier": "xjewelscottishro00monc",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   281,
+   282,
+   283,
+   284,
+   285
+  ]
+ },
+ "ornaments": [
+  "p0007-1"
+ ],
+ "omitted_from_reading": "The six pages of Harper & Brothers publisher’s advertisements at the end of the volume are in the JSON only.",
+ "notes_on_text": [
+  "Leaves p0008–p0256 and p0262–p0276 (264 pages) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, then proofread independently by Gemini Flash and verified by sampled audit.",
+  "One unmistakable printer’s error (a missing closing quotation mark on p. 19, “Highness’s Council.”) is corrected in the reading editions and recorded with the original reading in the JSON.",
+  "Scots dialogue, archaic sixteenth-century spellings in quoted letters (such as “freind,” “greate,” “affectionat,” “despached,” and “himselff”), and American edition spellings are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-04",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0271",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisements"
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-04",
+  "pages": 6,
+  "recall": "29/29",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
