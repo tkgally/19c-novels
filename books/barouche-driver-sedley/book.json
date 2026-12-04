@@ -1,0 +1,81 @@
+{
+ "id": "barouche-driver-sedley",
+ "version": 1,
+ "date": "2026-12-04",
+ "title": "The Barouche Driver and His Wife",
+ "subtitle": "A Tale for Haut Ton. Containing a Curious Biography of Living Characters, with Notes Explanatory.",
+ "short_title": "The Barouche Driver and His Wife",
+ "authors": [
+  {
+   "name": "Charles Sedley",
+   "sort": "Sedley, Charles"
+  }
+ ],
+ "place": "London",
+ "publisher": "J. F. Hughes",
+ "year": 1807,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "London, Killarney, and Brighton",
+ "period": "Early 19th century (c. 1800–1807)",
+ "subjects": [
+  "Regency society",
+  "fashionable life",
+  "satire",
+  "London",
+  "marriage"
+ ],
+ "summary": "Published in two volumes in 1807 under the pseudonym “Charles Sedley, Esq.” by John Battersby Elrington (not the seventeenth-century poet Sir Charles Sedley, to whom library catalogues sometimes misattribute it), The Barouche Driver and His Wife satirizes Regency London’s fashionable world. After an allegorical prologue (“An Apologue: The Trial of Pleasure before Judge Philosophy”), the novel follows Edward Ormsby, an orphaned young Irishman who inherits his grandfather’s fortune, moves to London, rescues Mrs. Grunter and her daughters from highwaymen on Highgate Hill, and marries the vain Maria Grunter. Through Edward’s career as a fashionable four-in-hand driver and Maria’s extravagant entertainments—accompanied by gossipy sketches and explanatory footnotes on contemporary figures—their fortune collapses into debt, scandal, and a reckoning in the King’s Bench prison. This digital edition combines both volumes into one.",
+ "source": {
+  "ia_identifier": "barouchedriverhi01sedl",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 199, 200, 201, 202, 203],
+  "items": [
+   {
+    "ia_identifier": "barouchedriverhi01sedl",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 199, 200, 201, 202, 203],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "barouchedriverhi02sedl",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 201, 202, 203, 204, 205],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The publisher’s advertisement leaf after the Preface in Volume I and the title page of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Published in two volumes in 1807 under the pseudonym “Charles Sedley, Esq.” by John Battersby Elrington (distinct from the seventeenth-century poet Sir Charles Sedley, to whom the Internet Archive catalogue record misattributes it); combined here into a single digital volume.",
+  "Running left-margin quotation marks repeated down the side of multi-line quotations are omitted in accordance with project convention.",
+  "In Volume I, p. [1] (An Apologue), the footnote reference asterisk was omitted in print and is placed after Pleasure."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-04",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-04",
+  "pages": 6,
+  "recall": "27/27",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {"at": "p0005", "kind": "titlepage"},
+  {"at": "p0007", "kind": "dedication"},
+  {"at": "p0009", "kind": "preface"},
+  {"at": "p0018", "kind": "advertisements"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Title page (Volume II)"},
+  {"at": "p1196", "kind": "appendix", "title": "Postscript"}
+ ],
+ "parts": [
+  {"before": "p0019", "title": "Volume I"},
+  {"before": "p1007", "title": "Volume II"}
+ ]
+}

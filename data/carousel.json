@@ -24,6 +24,12 @@
    "height": 430,
    "sha256": "d454e2e08756df9886b88942545980e3518082ac233531d36aa22ff4099b39b3"
   },
+  "barouche-driver-sedley": {
+   "image": "title page",
+   "width": 300,
+   "height": 450,
+   "sha256": "8383d38c4801201e25cd702fe975379fd12569c539b643a8c195f3d9466b38f0"
+  },
   "black-curtain-loughead": {
    "image": "title page",
    "width": 267,
@@ -287,6 +293,12 @@
    "width": 271,
    "height": 450,
    "sha256": "5dc3d356e6e0da63eabe6534679163ab5736857d08414f1e37b54df1755fa669"
+  },
+  "strathmay-scott": {
+   "image": "title page",
+   "width": 234,
+   "height": 450,
+   "sha256": "ba0b120f4ae70d3bc94571e56fb5df57b8e7e5cdc42084b300ef3455b5038876"
   },
   "summer-at-brighton-young": {
    "image": "title page",
