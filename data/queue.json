@@ -1637,9 +1637,11 @@
    "images": 324,
    "setting": "British Burma (Pegu, Prome, Rangoon, and Mandalay)",
    "period": "Early 20th century (colonial Burma)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume University of California Libraries scan on IA (_jp2.zip; 400 ppi; 324 images; Duckworth & Co., London, 1913); Arabic pagination runs continuously pp. 3–286 (Parts I–II), ending cleanly with “THE END” and Billing & Sons printer colophon on p. 286 before Duckworth’s catalog, with zero gaps or Delete leaves. Rule 2: original English novel, 1913 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only the 1913 Duckworth edition and POD scan reprints (Books-a-Million / Palala Press); no post-1914 non-POD print edition found. Rule 5: Sir James George Scott (“Shway Dinga,” 1851–1935) died more than 70 years ago (< 1914).",
-   "started": "2026-12-04"
+   "started": "2026-12-04",
+   "version": 1,
+   "published": "2026-12-04"
   }
  ],
  "rejected": [
