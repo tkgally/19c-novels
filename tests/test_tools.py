@@ -592,6 +592,22 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
         self.assertIn("ONSLOW,", hits[0])
         self.assertEqual(preflight.CHECKS["drop-head-title"][0], "observe")
 
+    def test_hidden_front_reading_check(self):
+        book = {
+            "divisions": [
+                {"id": "d001", "first_leaf": "p0005", "kind": "front", "reading": False, "title": "Half-Title"},
+                {"id": "d002", "first_leaf": "p0007", "kind": "titlepage", "reading": True, "title": "Title Page"},
+                {"id": "d003", "first_leaf": "p0009", "kind": "front", "reading": False, "title": "Dedication"},
+                {"id": "d004", "first_leaf": "p0011", "kind": "dedication", "reading": True, "title": "Dedication"},
+                {"id": "d005", "first_leaf": "p0013", "kind": "front", "reading": True, "title": "Epigraph"},
+            ]
+        }
+        hits = preflight.check_hidden_front_reading(book)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("p0009", hits[0])
+        self.assertIn("Dedication", hits[0])
+        self.assertEqual(preflight.CHECKS["hidden-front-reading"][0], "observe")
+
 
 if __name__ == "__main__":
     unittest.main()

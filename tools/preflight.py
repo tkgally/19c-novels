@@ -64,6 +64,7 @@ CHECKS = collections.OrderedDict([
     ("rare-forms",      ("observe", "words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan")),
     ("title-page",      ("enforce", "the reading editions do not begin with the book's title page (divisions: kind \"titlepage\")")),
     ("contents-reading", ("enforce", "a reading division titled Contents or Table of Contents (printed contents belong in JSON only)")),
+    ("hidden-front-reading", ("observe", "a non-reading kind=\"front\" division titled Dedication, Preface, etc. (silently omitted from reading editions)")),
     ("serial-commas",   ("observe", "book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)")),
     ("missing-stop",    ("observe", "a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan")),
     ("lowercase-after-stop", ("observe", "a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?")),
@@ -1006,6 +1007,20 @@ def check_contents_reading(book):
     return out
 
 
+def check_hidden_front_reading(book):
+    """Flag a non-reading kind='front' division whose title looks like reading front matter (e.g. Dedication or Preface),
+    which silently drops it from HTML/EPUB/ODT unless given kind='dedication'/'preface' or reading=true
+    (caught on *The Life and Death of Silas Barnstarke* and *The Daughter*, 2026-12-04)."""
+    out = []
+    rx = re.compile(r"\b(?:dedication|preface|introduction|advertisement|prologue|foreword|epigraph)\b", re.I)
+    for d in book["divisions"]:
+        if d.get("kind") == "front" and not d.get("reading"):
+            title = (d.get("title") or "").strip()
+            if rx.search(title):
+                out.append(f"{d['id']} ({d['first_leaf']}): kind='front' hides {title!r} from reading editions (use kind='dedication'/'preface' or reading=true)")
+    return out
+
+
 def check_meta(cfg, bookdir):
     items = []
     need = ("id", "version", "date", "title", "authors", "place", "publisher", "year", "setting", "period", "summary", "source", "history")
@@ -1143,6 +1158,7 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
         res["contents"] = check_contents(book)
         res["title-page"] = check_title_page(book)
         res["contents-reading"] = check_contents_reading(book)
+        res["hidden-front-reading"] = check_hidden_front_reading(book)
         res["links"] = check_links(tmp, slug, epub_path)
         res["wellformed"] = check_wellformed(tmp, slug, epub_path, odt_path)
         rd = rh.reading_divisions(book)
