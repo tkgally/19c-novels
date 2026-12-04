@@ -1584,9 +1584,11 @@
    "images": 362,
    "setting": "Northern England (Heatherby), Oxford, London, and the Mediterranean (Malta, Rhodes, and Alexandria)",
    "period": "1830s–1840s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume UIUC scan on IA (_jp2.zip; 650 ppi; 362 images) of George Routledge & Co.’s 1854 “New Edition, Revised” (first published in 3 vols. by H. Colburn in 1850); Arabic pagination runs continuously pp. [1]–350 (Books I–IV), ending cleanly with “THE END.” and printer colophon on p. 350 with zero gaps or Delete leaves. Rule 2: original English novel, 1854 revised 1-vol. edition (1850 first edition; 1700–1913). Rule 3: not in PG (pg_catalog.csv), Standard Ebooks, Wikisource (only Hannay biographical articles), Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1850–1888 print editions and POD scan reprints; no post-1914 non-POD print edition found. Rule 5: James Hannay (1827–1873) died more than 70 years ago (< 1914).",
-   "started": "2026-12-04"
+   "started": "2026-12-04",
+   "version": 1,
+   "published": "2026-12-04"
   },
   {
    "slug": "ernest-carroll-greenough",

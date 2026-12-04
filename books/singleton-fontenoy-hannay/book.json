@@ -1,0 +1,97 @@
+{
+ "id": "singleton-fontenoy-hannay",
+ "version": 1,
+ "date": "2026-12-04",
+ "title": "Singleton Fontenoy: A Naval Novel",
+ "subtitle": "",
+ "short_title": "Singleton Fontenoy",
+ "authors": [
+  {
+   "name": "James Hannay",
+   "sort": "Hannay, James",
+   "born": 1827,
+   "died": 1873
+  }
+ ],
+ "place": "London",
+ "publisher": "George Routledge and Co.",
+ "year": 1854,
+ "volumes": 1,
+ "edition_statement": "A New Edition, Revised (first published in three volumes, 1850)",
+ "setting": "Northern England, London, Malta, and the eastern Mediterranean",
+ "period": "Late 1830s and 1840s",
+ "subjects": [
+  "naval fiction",
+  "Royal Navy",
+  "Mediterranean",
+  "coming of age"
+ ],
+ "summary": "James Hannay (1827–1873), a Scottish journalist and former Royal Navy midshipman, first published “Singleton Fontenoy” in three volumes in 1850; this digital edition follows the revised one-volume edition issued by George Routledge and Co. in 1854. Set in northern England, London, Malta, and the eastern Mediterranean in the late 1830s and 1840s, the novel follows Singleton Fontenoy, a bookish country gentleman’s son who enters the Royal Navy aboard H.M.S. “Patagonian” and later serves on the brig “Viper” during the Syrian campaign of 1840 and at Malta. Alongside naval sketches and commentary on mid-nineteenth-century politics, the story traces Singleton’s friendship with Lieutenant Alfred Welwyn, his rivalry with the ambitious Frederick Lepel, and the family secret connecting Singleton to Welwyn and his sister Ivy.",
+ "source": {
+  "ia_identifier": "singletonfonteno00hann",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   361
+  ]
+ },
+ "omitted_from_reading": "The blank verso of the title page is omitted from the reading editions.",
+ "keep_hyphens": [
+  "p0213",
+  "p0347"
+ ],
+ "notes_on_text": [
+  "Transcribed from the revised one-volume edition published by George Routledge and Co. in 1854 (first published in three volumes in 1850). The five Books appear as parts keeping each Book’s chapter numbering underneath."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-04",
+   "note": "First publication."
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-04",
+  "pages": 6,
+  "recall": "30/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "n": 1,
+   "kind": "part",
+   "title": "Book I. The Dreamer"
+  },
+  {
+   "at": "p0092",
+   "n": 1,
+   "kind": "part",
+   "title": "Book II. The Seeker"
+  },
+  {
+   "at": "p0175",
+   "n": 1,
+   "kind": "part",
+   "title": "Book III. The Pupil"
+  },
+  {
+   "at": "p0255",
+   "n": 1,
+   "kind": "part",
+   "title": "Book IV. Home"
+  },
+  {
+   "at": "p0310",
+   "n": 1,
+   "kind": "part",
+   "title": "Book the Last. Rest"
+  }
+ ]
+}
