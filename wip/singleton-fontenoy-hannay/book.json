@@ -1,0 +1,85 @@
+{
+ "id": "singleton-fontenoy-hannay",
+ "version": 1,
+ "date": "2026-12-04",
+ "title": "Singleton Fontenoy: A Naval Novel",
+ "subtitle": "",
+ "short_title": "Singleton Fontenoy",
+ "authors": [
+  {
+   "name": "James Hannay",
+   "sort": "Hannay, James",
+   "born": 1827,
+   "died": 1873
+  }
+ ],
+ "place": "London",
+ "publisher": "George Routledge and Co.",
+ "year": 1854,
+ "volumes": 1,
+ "edition_statement": "A New Edition, Revised (first published in three volumes, 1850)",
+ "setting": "Northern England, London, Malta, and the eastern Mediterranean",
+ "period": "Late 1830s and 1840s",
+ "subjects": [
+  "naval fiction",
+  "Royal Navy",
+  "Mediterranean",
+  "coming of age"
+ ],
+ "summary": "Draft summary to be finalized in Stage 4 after full text review.",
+ "source": {
+  "ia_identifier": "singletonfonteno00hann",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   361
+  ]
+ },
+ "omitted_from_reading": "The blank verso of the title page is omitted from the reading editions.",
+ "notes_on_text": [
+  "Transcribed from the revised one-volume edition published by George Routledge and Co. in 1854 (first published in three volumes in 1850)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-04",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "n": 1,
+   "kind": "part",
+   "title": "Book I. The Dreamer"
+  },
+  {
+   "at": "p0092",
+   "n": 1,
+   "kind": "part",
+   "title": "Book II. The Seeker"
+  },
+  {
+   "at": "p0175",
+   "n": 1,
+   "kind": "part",
+   "title": "Book III. The Pupil"
+  },
+  {
+   "at": "p0255",
+   "n": 1,
+   "kind": "part",
+   "title": "Book IV. Home"
+  },
+  {
+   "at": "p0310",
+   "n": 1,
+   "kind": "part",
+   "title": "Book the Last. Rest"
+  }
+ ]
+}
