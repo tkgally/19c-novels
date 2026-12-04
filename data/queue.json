@@ -1640,9 +1640,11 @@
    "images": 358,
    "setting": "Rural Tennessee (phosphate-mining country) and Nashville",
    "period": "Early 20th century (c. 1900s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume LOC scan on IA (_jp2.zip; 300 ppi; 358 images; The Macmillan Company, New York & London, Feb. 1905); Arabic pagination runs continuously pp. 1–334 (Chapters I–XXIV), ending cleanly on p. 334 before Macmillan advertisements, with zero pagination gaps or Delete leaves. Rule 2: original English novel, 1905 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, DocSouth (docsouth.unc.edu), CWW, or quoted-phrase Google searches. Rule 4: Open Library and 2013 Journal of Southern Religion confirm only the 1905 Macmillan edition (never reprinted in print). Rule 5: Lily Hardy Hammond (1859–1925) died more than 70 years ago (< 1914).",
-   "started": "2026-12-04"
+   "started": "2026-12-04",
+   "version": 1,
+   "published": "2026-12-04"
   },
   {
    "slug": "repentance-of-destiny-dinga",
