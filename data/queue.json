@@ -1502,8 +1502,9 @@
    "images": 406,
    "setting": "London",
    "period": "England, 1800s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-04: complete 500 ppi UIUC scans on IA with _jp2.zip in both volumes (vol. 1: 202 images, pp. 2-176 constant offset, 0 gaps, 0 internal Deletes, ends 'END OF VOL. I.'; vol. 2: 204 images, pp. 2-189 constant offset, 0 gaps, 0 internal Deletes, ends p. 189 'THE END.' followed by Postscript dated 22 July 1807); original 1807 English satirical novel by John Battersby Elrington writing as 'Charles Sedley, Esq.' (note IA/HathiTrust misattribute to Sir Charles Sedley 1639?-1701). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library lists only the 1807 edition; Google Search (plus middle quote 'In reading this anecdote, intelligent reader, I wish you' = 0 hits) found only Forgotten Books (ISBN 9781331095927), Clear Prints, and Creative Media Partners POD facsimiles."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-04: complete 500 ppi UIUC scans on IA with _jp2.zip in both volumes (vol. 1: 202 images, pp. 2-176 constant offset, 0 gaps, 0 internal Deletes, ends 'END OF VOL. I.'; vol. 2: 204 images, pp. 2-189 constant offset, 0 gaps, 0 internal Deletes, ends p. 189 'THE END.' followed by Postscript dated 22 July 1807); original 1807 English satirical novel by John Battersby Elrington writing as 'Charles Sedley, Esq.' (note IA/HathiTrust misattribute to Sir Charles Sedley 1639?-1701). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library lists only the 1807 edition; Google Search (plus middle quote 'In reading this anecdote, intelligent reader, I wish you' = 0 hits) found only Forgotten Books (ISBN 9781331095927), Clear Prints, and Creative Media Partners POD facsimiles.",
+   "started": "2026-12-04"
   },
   {
    "slug": "strathmay-scott",
