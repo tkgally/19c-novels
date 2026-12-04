@@ -1308,9 +1308,11 @@
    "images": 289,
    "setting": "London and an English country estate",
    "period": "England, 1770s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page visually verified; pp. [1]-280 ending 'FINIS.'). English epistolary novel (1775; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free digital reading edition and only Gale ECCO Print Editions POD.",
-   "started": "2026-12-04"
+   "started": "2026-12-04",
+   "version": 1,
+   "published": "2026-12-04"
   },
   {
    "slug": "contrast-gooch",
