@@ -994,9 +994,11 @@
    "period": "Late eighteenth to early nineteenth century",
    "from": "blog_2021",
    "blog_2021": 41,
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (500 ppi; 358+366+350=1074 images; Richard Bentley 1833; Vol. I–III title pages verified in order, ending cleanly at pp. 338, 348, and 330 with “END OF VOL. I.”, “END OF VOLUME II.”, and “THE END.” followed by publisher advertisements; internal leaves marked Delete in _scandata.xml—Vol. I 12–13, 154–155, 308–309, 322–323; Vol. II 60–61, 346–347; Vol. III 40–41, 256–257, 310–311—were all verified present and continuous in _djvu.xml). Rule 2: English novel, 1833. Rule 3: not in PG (only Thomson nonfiction there), Standard Ebooks, Wikisource, Faded Page, OBP, or quoted-phrase Google searches (CWW links only Vol. 1 page images at HathiTrust). Rule 4: Open Library & Google show only the 1833 Bentley edition and Forgotten Books POD reprints. Rule 5: Katherine Byerley Thomson (1797–1862) died over 70 years ago.",
-   "started": "2026-12-04"
+   "started": "2026-12-04",
+   "version": 1,
+   "published": "2026-12-04"
   },
   {
    "slug": "mrs-greville-ursula",
