@@ -1,0 +1,78 @@
+{
+ "id": "silas-barnstarke-gwynne",
+ "version": 1,
+ "date": "2026-12-04",
+ "title": "The Life and Death of Silas Barnstarke: A Story of the Seventeenth Century",
+ "subtitle": "",
+ "short_title": "Silas Barnstarke",
+ "authors": [
+  {
+   "name": "Talbot Gwynne [Josepha Heath Gulston]",
+   "sort": "Gulston, Josepha Heath",
+   "born": 1811,
+   "died": 1859
+  }
+ ],
+ "place": "London",
+ "publisher": "Smith, Elder, & Co.",
+ "year": 1853,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Rural England and London",
+ "period": "1610–1665 (seventeenth century)",
+ "subjects": [
+  "historical fiction",
+  "English countryside",
+  "avarice",
+  "family"
+ ],
+ "summary": "Set in seventeenth-century rural England and London, this novel by Josepha Heath Gulston, writing as Talbot Gwynne, follows orphaned brothers Silas and Walter Barnstarke from 1610 through the Civil War, Restoration, and 1665 plague. Raised by their uncle Sir John Lovell, calculating Silas becomes a London merchant’s clerk and partner to reclaim his family’s lost estates, while gentle Walter becomes a village vicar. Silas uses a Puritan soldier to acquire Sir Peter Markeham’s sequestered lands and later murders his cousin Sir Francis Lovell to inherit the Lovell estate, letting an innocent man hang. Tormented by guilt, Silas contracts the plague, dies in terror after confessing to Walter, and Walter soon dies beside his grave.",
+ "source": {
+  "ia_identifier": "lifedeathofsilas00gwyn",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   96,
+   97,
+   375
+  ]
+ },
+ "omitted_from_reading": "The blank verso of the dedication, the two-page publisher’s advertisement at the end of gathering Z, and the separate 16-page June 1853 Smith, Elder, & Co. catalogue are omitted from the reading editions.",
+ "notes_on_text": [
+  "The 1853 edition is printed in an antique Caslon revival with long s (ſ), rendered here as modern s, and runs as one continuous undivided narrative without chapter breaks.",
+  "Three unmistakable printer’s errors (p. 36 “home..”, p. 44 “Silas heart”, and p. 185 “p utunder”) are corrected in the reading editions and recorded with original readings in the JSON.",
+  "Period and intentionally archaic spellings (such as “antient,” “accompt,” “burthen,” “waggon,” “musquet,” and “100l.”) and the closing acute accent in “ét” (p. 342) are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-04",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0353",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisements"
+  }
+ ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-04",
+  "pages": 6,
+  "recall": "29/30",
+  "real_errors": 0,
+  "fixed": 0
+ }
+}
