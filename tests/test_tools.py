@@ -606,7 +606,7 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
         self.assertEqual(len(hits), 1)
         self.assertIn("p0009", hits[0])
         self.assertIn("Dedication", hits[0])
-        self.assertEqual(preflight.CHECKS["hidden-front-reading"][0], "observe")
+        self.assertEqual(preflight.CHECKS["hidden-front-reading"][0], "enforce")
 
 
 if __name__ == "__main__":
