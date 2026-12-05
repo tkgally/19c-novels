@@ -79,6 +79,14 @@
    "note": "First publication."
   }
  ],
+ "audit": {
+  "version": 1,
+  "date": "2026-12-05",
+  "pages": 6,
+  "recall": "29/30",
+  "real_errors": 0,
+  "fixed": 0
+ },
  "divisions": [
   {
    "at": "p0005",
@@ -106,5 +114,8 @@
    "before": "p1009",
    "title": "Volume II"
   }
+ ],
+ "keep_hyphens": [
+  "p0184"
  ]
 }

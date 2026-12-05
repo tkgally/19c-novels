@@ -4,7 +4,7 @@ IA: `nellyarmstrongst01whit` (Vol. I, 310 leaves, 500 ppi) and `nellyarmstrongst
 Eligibility: re-checked 2026-12-05: original English novel published anonymously (“By the Author of ‘Rose Douglas’”) in 1853 (London: Richard Bentley, 2 vols., first ed.; printed by Schulze and Co., 13, Poland Street). Complete 500 ppi UIUC scans on IA with `_jp2.zip` in both volumes; zero pagination gaps and zero internal `Delete` leaves in `_scandata.xml` and verified visually across all 15 contact sheets. Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Online Books Page, or A Celebration of Women Writers. Web search and Open Library show only the 1853 edition and modern POD scan reprints (British Library Historical Print Editions, Palala Press / Creative Media Partners), no post-1914 trade/scholarly print edition or free digital reading text. Sarah Robertson Whitehead (1817–1875) died >70 years ago (Rule 5 met).
 
 ## Status
-Stage reached: Stage 2 complete (570/570 leaves drafted by Gemini Pro with 0 recitation blocks, `check-draft` clean, `normalize.py` run, early `worddiff.py` shows 0 dropped lines across both volumes; 23 Stage 3 verify batches prepared) | Next step: Stage 3 Flash second-pass verification via `@coordinator`.
+Stage reached: Stage 5 complete (570/570 leaves drafted by Pro, verified by Flash, judged by blind Pro, preflight `PASS` `tools@a6ddb548 2026-12-05`, blind Pro audit `29/30` = `97%` with `0` real errors, HTML preview inspected and clean) | Next step: Ready to publish (`publish.py nelly-armstrong-whitehead` + `carousel.py add nelly-armstrong-whitehead --kind title`).
 
 ## Page map
 ### Volume I (`nellyarmstrongst01whit`, offset 0, `p0000`–`p0309`, 310 leaves)
@@ -66,7 +66,12 @@ Scan check: all 15 contact sheets (`sheet-01.jpg`–`sheet-15.jpg`) and 18 full-
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft | 2026-12-05 | Gemini Pro (23 batches) | 570 (`p0005`–`p0299`, `p1005`–`p1279`) | 0 recitation blocks; `check-draft` 570/570; `normalize.py` changed 191 files; early `worddiff.py` 0 dropped lines across both vols. |
+| Verify | 2026-12-05 | Gemini Flash (23 batches) | 570 (`p0005`–`p0299`, `p1005`–`p1279`) | 5 changes (`0` skipped): `p0068` (`[[cont]]` added), `p0149` (paragraph break), `p1107` (`yourself`→`yoursell`), `p1163` (`[[cont]]` removal overturned on scan), `p1203` (`[[cont]]` removed). |
+| Judge | 2026-12-05 | Gemini Pro (blind A/B) | 1 spot on 1 page (`p1107`) | `0` draft / `1` verified (`p1107` Scots `yoursell`). |
+| Stage 4 | 2026-12-05 | Scan crops + preflight + HTML preview | 570 | Final `worddiff.py` across 78,563 words (`43,659` Vol. I + `34,904` Vol. II) confirmed `0` dropped lines; `15` `[[corr]]` marks across 13 pages (incl. incidental `p0206` `[[corr garder|garden]]` verified on 4× scan crop); `1` `keep_hyphens` (`p0184`); all preflight `look` lists verified (framed Ch. X quotes `p0205`/`p0252`, Scots `rare-forms`, reverential `He`/`His`, rhetorical `p1187`→`p1188` `lang, lang`, `p0093` `à`); built HTML preview inspected (title page, Vol. I & II parts/TOC, chapter openings, verse stanzas, footnote, display controls). |
+| Audit | 2026-12-05 | Gemini Pro (blind `audit_sample.py`) | 6 (`p0043`, `p0172`, `p0239`, `p1010`, `p1038`, `p1077`) | `29/30` (`97%`) recall (capital `4/4`, dropped word `6/6`, letter `6/6`, modernized `2/2`, punctuation `6/6`, real word `5/6`); `0` candidates / `0` real errors. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-05 | `preflight PASS: nelly-armstrong-whitehead v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 1, quote-balance 2, accents 1, rare-forms 8, serial-commas 1, missing-stop 9, catchwords 1 — tools@a6ddb548 2026-12-05` | 6 pp (`p0043`, `p0172`, `p0239`, `p1010`, `p1038`, `p1077`), `29/30` (`97%`), `0` real errors, `0` fixed | First publication; 570 transcribed leaves (incl. 2 blank half-title versos), 25 reading divisions (27 total), 15 `[[corr]]`, 0 `[[supplied]]`, 0 `[[gap]]`, 0 `〓`, 0 fallback pages; cover cropped from Vol. I title page (`--kind title`). |
