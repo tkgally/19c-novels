@@ -1573,8 +1573,9 @@
       "images": 596,
       "setting": "Edinburgh and rural Scotland",
       "period": "Scotland, 1850s",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-04: complete 500 ppi UIUC scans on IA with _jp2.zip in both volumes (vol. 1: 308 images, pp. 2-291 constant offset, 0 gaps, 0 internal Deletes, ends 'END OF VOL. I.'; vol. 2: 288 images, pp. 2-271 constant offset, 0 gaps, 0 internal Deletes, ends 'THE END.'); original 1853 English novel by Sarah R. Whitehead (London: Richard Bentley). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library lists only 1853 and 2007 POD; Google Search (plus middle quote 'Mrs. Elliot had little opportunity of observing Nelly's conduct' = 0 hits) found only British Library Historical Print Editions (ISBN 9781241181345/9781241176204) and Palala Press (ISBN 9781355578710) POD reprints."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-04: complete 500 ppi UIUC scans on IA with _jp2.zip in both volumes (vol. 1: 308 images, pp. 2-291 constant offset, 0 gaps, 0 internal Deletes, ends 'END OF VOL. I.'; vol. 2: 288 images, pp. 2-271 constant offset, 0 gaps, 0 internal Deletes, ends 'THE END.'); original 1853 English novel by Sarah R. Whitehead (London: Richard Bentley). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library lists only 1853 and 2007 POD; Google Search (plus middle quote 'Mrs. Elliot had little opportunity of observing Nelly's conduct' = 0 hits) found only British Library Historical Print Editions (ISBN 9781241181345/9781241176204) and Palala Press (ISBN 9781355578710) POD reprints.",
+      "started": "2026-12-05"
     },
     {
       "slug": "singleton-fontenoy-hannay",
