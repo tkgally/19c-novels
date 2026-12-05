@@ -4,7 +4,7 @@ IA: `curiouscareerofr00mciluoft` (Robarts - University of Toronto; 322 leaves in
 Eligibility: re-checked 2026-12-05 (`data/queue.json` and IA metadata confirmed: complete single-volume 1901 Houghton, Mifflin and Company / The Riverside Press edition; original English historical novel by Canadian author Jean Newton McIlwraith, 1858–1938, illustrated by Frank E. Schoonover, 1877–1972; no free digital reading edition elsewhere; no post-1914 non-POD print edition).
 
 ## Status
-Stage reached: Stage 1 (scan checked, Drive cached, crops verified, draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`wip/roderick-campbell-mcilwraith/draft/batches/batch-01.md`–`batch-13.md`).
+Stage reached: Stage 2 complete (301/301 drafted and normalized: 78 Pro direct + 223 Tesseract+Pro fallback, 0 skipped patches; 13 Stage 3 verify batches prepared) | Next step: Stage 3 Gemini Flash second pass (`wip/roderick-campbell-mcilwraith/verify/batches/batch-01.md`–`batch-13.md`).
 
 ## Page map
 - `p0000`: blank/delete (hidden in `scandata.xml`)
@@ -43,6 +43,7 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`) and 19 full-s
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-05 | — | 322 leaves (301 transcribed) | IA fetch, contact sheets + 19 full-size leaves checked, Drive cached (9 parts), 6 crops verified, 13 draft batches prepared |
+| Stage 2 draft | 2026-12-05 | Gemini Pro (+ Tesseract fallback) | 301/301 (78 direct + 223 fallback) | Wave 1 Pro direct drafted 78 pp and fast-bailed on recitation blocks; remaining 223 pp routed through `ocr_fallback.py` (parallel `OMP_THREAD_LIMIT=1 tesseract` + 9 Pro JSONL chunks, 1 spacing mismatch on `p0274` fixed -> 0 skipped patches); `normalize.py` changed 3 files; 13 Stage 3 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
