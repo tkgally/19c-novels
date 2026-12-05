@@ -47,10 +47,15 @@
   "p0008-1"
  ],
  "ornaments": [
-  "p0011-1.jpg"
+  "p0011-1"
+ ],
+ "keep_hyphens": [
+  "p0236"
  ],
  "notes_on_text": [
-  "First published in 1901 by Houghton, Mifflin and Company (The Riverside Press, Cambridge). The University of Toronto (Robarts Library) copy digitized here contains all four full-page illustrations drawn by Frank E. Schoonover (frontispiece p0008 and plates facing pp. 46, 224, and 274 at p0063, p0243, and p0295) together with the Riverside Press title-page device (p0011)."
+  "First published in 1901 by Houghton, Mifflin and Company (The Riverside Press, Cambridge). The University of Toronto (Robarts Library) copy digitized here contains all four full-page illustrations drawn by Frank E. Schoonover (frontispiece p0008 and plates facing pp. 46, 224, and 274 at p0063, p0243, and p0295) together with the Riverside Press title-page device (p0011).",
+  "One word obscured by an ink blot on p. 36 (p0052) is supplied from context (“frae”), and one printer’s error on p. 57 (p0075, “than” for “that”) is marked as a correction.",
+  "Because direct drafting triggered automated recitation filters on some leaves, 223 of the 301 transcribed leaves (p0019–p0034, p0060, p0062, p0071, p0073, p0076, p0078, p0091–p0109, p0115, p0117, p0119, p0127–p0134, p0139–p0160, and p0162–p0310) were drafted via local Tesseract OCR corrected against the scans by Gemini Pro, then proofread independently by Gemini Flash along with the rest of the book and included in the blind sampled audit."
  ],
  "history": [
   {

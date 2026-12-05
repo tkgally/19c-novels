@@ -4,7 +4,7 @@ IA: `curiouscareerofr00mciluoft` (Robarts - University of Toronto; 322 leaves in
 Eligibility: re-checked 2026-12-05 (`data/queue.json` and IA metadata confirmed: complete single-volume 1901 Houghton, Mifflin and Company / The Riverside Press edition; original English historical novel by Canadian author Jean Newton McIlwraith, 1858–1938, illustrated by Frank E. Schoonover, 1877–1972; no free digital reading edition elsewhere; no post-1914 non-POD print edition).
 
 ## Status
-Stage reached: Stage 2 complete (301/301 drafted and normalized: 78 Pro direct + 223 Tesseract+Pro fallback, 0 skipped patches; 13 Stage 3 verify batches prepared) | Next step: Stage 3 Gemini Flash second pass (`wip/roderick-campbell-mcilwraith/verify/batches/batch-01.md`–`batch-13.md`).
+Stage reached: Stage 4 complete & Stage 5 audit prepared (all preflight checks PASS except pending `audit`; 6 blind audit pages prepared in `audit/blind/INSTRUCTIONS.md`) | Next step: Stage 5 blind Gemini Pro sampled audit (`audit/blind/INSTRUCTIONS.md`), score, inspect candidates, and publish.
 
 ## Page map
 - `p0000`: blank/delete (hidden in `scandata.xml`)
@@ -38,12 +38,17 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`) and 19 full-s
 - Illustrations & ornaments: 4 Schoonover plates (`p0008-1.jpg`, `p0063-1.jpg`, `p0243-1.jpg`, `p0295-1.jpg`, each 1000 px tall, colour, caption excluded) + Riverside Press title-page device (`p0011-1.jpg`, 339×600 px, greyscale). All 6 crops visually verified.
 - Chapter openings use small capitals (`I<sc>t</sc>`, `I <sc>thought</sc>`, `’T <sc>was</sc>`) rather than drop caps + full caps.
 - Google Drive cache: 9 parts (`pages-001.zip`–`pages-009.zip`) uploaded to subfolder `roderick-campbell-mcilwraith` (`1RSMZmfV2SQBkHa4vky_wBjVX2byJOshG`).
+- OCR fallback pages (223/301): `p0019`–`p0034`, `p0060`, `p0062`, `p0071`, `p0073`, `p0076`, `p0078`, `p0091`–`p0109`, `p0115`, `p0117`, `p0119`, `p0127`–`p0134`, `p0139`–`p0160`, `p0162`–`p0310` (recorded in `draft/fallback.json` and `book.json` `notes_on_text`; 5 of the 6 blind audit pages are fallback pages).
+- Spaced `’t` contractions (`’T is`, `’T was`, `’T were`, `’t will`): kept spaced as printed across the book per `tools/normalize.py` (reverted 4 unjudged Flash B03 closings on `p0069`, `p0074`, `p0080`, `p0084` after checking scans).
+- Textual marks verified on magnified scan crops: `[[supplied frae]]` on `p0052` (p. 36, ink blot obscuring word after `Lochaber axe`), `[[corr than|that]]` on `p0075` (p. 57, unmistakable compositor typo), and `keep_hyphens: ["p0236"]` (`high-flown`).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-05 | — | 322 leaves (301 transcribed) | IA fetch, contact sheets + 19 full-size leaves checked, Drive cached (9 parts), 6 crops verified, 13 draft batches prepared |
 | Stage 2 draft | 2026-12-05 | Gemini Pro (+ Tesseract fallback) | 301/301 (78 direct + 223 fallback) | Wave 1 Pro direct drafted 78 pp and fast-bailed on recitation blocks; remaining 223 pp routed through `ocr_fallback.py` (parallel `OMP_THREAD_LIMIT=1 tesseract` + 9 Pro JSONL chunks, 1 spacing mismatch on `p0274` fixed -> 0 skipped patches); `normalize.py` changed 3 files; 13 Stage 3 verify batches prepared |
+| Stage 3 verify & judge | 2026-12-05 | Gemini Flash + Gemini Pro (blind judge) | 301/301 verified; 1 spot judged (`p0251`) | Flash applied 5 edits (0 skipped, 296 `NONE`); blind Pro judge confirmed printed `impression, of him and` on `p0251`; 4 unjudged `'markup'` spaced-contraction closings (`p0069`, `p0074`, `p0080`, `p0084`) reverted to printed `’T were`/`’T is`/`’t is`/`’t will` per scans & `normalize.py` |
+| Stage 4 check & audit prep | 2026-12-05 | — | 301/301 | `worddiff.py` vs `_djvu.txt`: 0 dropped lines/words (all 52 flags running heads/frontispiece/pocket/djvu OCR typos); all 8 `rare-forms`, `p0052` ink blot, `p0075` `than`/`that`, front matter, plates, colophon, Donald MacLean’s letter (`p0053`–`p0055`), and all 9 verse pages verified on scans (fixed `p0011` curly apostrophe, `p0060` verse stanza break, `book.json` `ornaments` stem `p0011-1` & `keep_hyphens: ["p0236"]`); HTML preview & `preflight.py` green except `audit` (epubcheck 0/0/0, ODT OK); 6 blind audit pages prepared (`p0095`, `p0121`, `p0198`, `p0212`, `p0233`, `p0247`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
