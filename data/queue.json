@@ -1602,8 +1602,9 @@
       "images": 366,
       "setting": "Italy (Venice and Florence) and Austria (Vienna and Gräfenberg)",
       "period": "1847–1848",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume LOC scan on IA (_jp2.zip; 300 ppi; 366 images; Ticknor and Fields, Boston, MDCCCLVIII “Author’s Edition”; IA date metadata lists 1859 due to a rear MDCCCLIX title leaf bound before the Ticknor & Fields catalog); text and concluding Note run continuously through pp. 9–345 (“Our little drama is ended” on p. 342; Note ending p. 345) with zero pagination gaps or Delete leaves. Rule 2: original English-language novel, 1858 (1700–1913). Rule 3: not in PG (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Online Books Page, Wright American Fiction (dlib.indiana.edu), CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1858–1859 Ticknor & Fields printings and 2020 HardPress/Palala POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Henry Greenough (1807–1883) died more than 70 years ago (< 1914)."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume LOC scan on IA (_jp2.zip; 300 ppi; 366 images; Ticknor and Fields, Boston, MDCCCLVIII “Author’s Edition”; IA date metadata lists 1859 due to a rear MDCCCLIX title leaf bound before the Ticknor & Fields catalog); text and concluding Note run continuously through pp. 9–345 (“Our little drama is ended” on p. 342; Note ending p. 345) with zero pagination gaps or Delete leaves. Rule 2: original English-language novel, 1858 (1700–1913). Rule 3: not in PG (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Online Books Page, Wright American Fiction (dlib.indiana.edu), CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1858–1859 Ticknor & Fields printings and 2020 HardPress/Palala POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Henry Greenough (1807–1883) died more than 70 years ago (< 1914).",
+      "started": "2026-12-05"
     },
     {
       "slug": "x-jewel-moncreiff",
