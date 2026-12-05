@@ -1637,9 +1637,11 @@
    "images": 290,
    "setting": "Southern coastal Victoria (Tarragal station and Melbourne) and New South Wales, Australia",
    "period": "1850s (early Victorian gold-rush era)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume Robarts (University of Toronto) scan on IA (_jp2.zip; 500 ppi; 290 images; Gay and Bird, London, 1897); Arabic pagination runs continuously pp. 1–226 (Chapters I–XVI), ending cleanly with “THE END.” and printer colophon on p. 226 before Gay & Bird’s catalog, with zero pagination gaps or Delete leaves. Rule 2: original English novel (fiction based on Australian pioneer life, per Preface), 1897 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Project Gutenberg Australia, SETIS, Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only the 1897 Gay and Bird edition and POD scan reprints (Hansebooks 2017, Creative Media Partners / Legare Street 2023, which sometimes misattribute E. T. Hooley to Ernest Terah Hooley); no post-1914 non-POD print edition found. Rule 5: Australian explorer Edward Timothy Hooley (1842–1903) died more than 70 years ago (< 1914).",
-   "started": "2026-12-05"
+   "started": "2026-12-05",
+   "version": 1,
+   "published": "2026-12-05"
   },
   {
    "slug": "master-word-hammond",

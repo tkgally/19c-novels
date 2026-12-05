@@ -9,7 +9,7 @@ Eligibility: re-checked 2026-12-05:
 5. Published before 1914 (Edward Timothy Hooley, 1842–1903, died >70 years ago).
 
 ## Status
-Stage reached: Stage 2 complete | Next step: Stage 3 (Flash second-pass verification of 250 leaves, `batch-01.md`–`batch-10.md`)
+Stage reached: Stage 5 complete (preflight PASS, blind audit 30/30, 0 real errors) | Next step: Publish (`tools/publish.py tarragal-hooley`, `tools/carousel.py add tarragal-hooley --kind cover`)
 
 ## Page map
 - `p0001`: front cover (brown pictorial cloth, silver/white `TARRAGAL` + horseman; used for `images/cover.jpg`)
@@ -57,15 +57,21 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`) and 21 full-s
 - Cover: `images/cover.jpg` cropped from front cover `p0001` (pictorial brown cloth with clear stamped `TARRAGAL` title and bushman illustration). Recommended carousel `--kind cover`.
 - All 8 plates (`p0004-1`, `p0023-1`, `p0030-1`, `p0064-1`, `p0114-1`, `p0198-1`, `p0209-1`, `p0216-1`) cropped in `--gray` (`--max 1000`); title-page Gay & Bird publisher’s device (`p0005-1`) cropped in `--gray` (`--max 600`) and listed in `ornaments`.
 - Drive cache uploaded to subfolder `tarragal-hooley` (`16DdcGJiWxBLqHFCu_PCiekZbAjvP8zEh`), 10 parts, 76.7 MB.
-- Chapter openings use full capital initial + small capitals for the opening word(s) (e.g. `T<sc>arragal</sc>`, `M<sc>r.</sc> F<sc>orrester</sc>`, `U<sc>pon</sc>`), and single curly quotation marks are printed throughout. Drop-head title `TARRAGAL` above Chapter I on `p0013` omitted.
+- Chapter openings use full capital initial + small capitals for the opening word(s) (e.g. `T<sc>arragal</sc>`, `M<sc>r.</sc> F<sc>orrester</sc>`, `U<sc>pon</sc>`), except Chapter VI (`p0096`), which is printed in ordinary roman `Two` on the scan. Single curly quotation marks are printed throughout. Drop-head title `TARRAGAL` above Chapter I on `p0013` omitted.
 - Recitation filter triggered on direct drafting of `p0013` and `p0014`; all 226 text pages (`p0013`–`p0252` minus 7 interior plates and 7 blank plate faces) drafted via `tools/ocr_fallback.py` (local `tesseract` + 9 parallel Gemini Pro JSONL correction chunks, 0 skipped patches, 0 blocks).
+- Stage 3 & 4 scan-crop checks: all 4 judge spots (`p0077`, `p0184`, `p0202`, `p0252`), unjudged markup edits (`p0080`, `p0228`, `p0236`), `preflight.py` observe lists (`hyphen-joins` `p0099`/`p0105`/`p0153`, `accents` `p0182` `<i>tête-à-tête</i>`, `serial-commas`), `keep_hyphens` (`p0017` `twelve-feet`, `p0101` `high-spirited`, `p0242` `hoop-iron`), all front matter (`p0003`–`p0011`), all 8 plate scans and crops, all 3 letters (`p0080`–`p0081`, `p0174`–`p0175`, `p0228`), and single-word `_djvu.txt` diff spots (`p0096` `improvements`, `p0103` `clumpers`, `p0166` `would—— But`, `p0176` `Leichardt`, `p0193` `<i>terra-aurifera</i>`, `p0224` `<b>M AWK</b>`, `p0235` roman `cooee`, `p0244` roman `‘Mohawk,’`, `p0250` `[[break]]`) verified on scans; fixed `185-.` → `185—.` on `p0174`. Zero printed compositor misprints requiring `[[corr]]` were found in the body text.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft (front/plates/blanks) | 2026-12-05 | Gemini Pro | 24 | `p0003`–`p0012`, 7 plates, 7 blank plate faces |
 | Draft (`ocr_fallback.py`) | 2026-12-05 | Tesseract + Gemini Pro | 226 | 9 chunks (`chunk-01.md`–`chunk-09.md`), 0 skipped patches, `check-draft` 250/250, `normalize.py` 0 changes |
+| Second pass (`verify`) | 2026-12-05 | Gemini Flash | 250 | 10 batches (`batch-01`–`batch-10`), 5 `.corr` files (`p0077`, `p0184`, `p0202`, `p0236`, `p0252`), 0 skipped |
+| Blind judge (`judge.py`) | 2026-12-05 | Gemini Pro | 4 | 4 spots on 4 pages: 2 `draft` (`p0077`, `p0202`), 2 `verified` (`p0184`, `p0252`); all verified on crops |
+| Stage 4 checks | 2026-12-05 | Main + crops | 250 | `worddiff.py` + single-word `_djvu.txt` diff (40,399 words, 0 dropped lines); all observe lists, letters, front matter, and plates checked; fixed `p0174` `185—.` |
+| Blind audit (`audit_sample.py`) | 2026-12-05 | Gemini Pro | 6 | `p0018`, `p0062`, `p0112`, `p0121`, `p0147`, `p0170`; 30/30 (100% recall), 0 candidates, 0 real errors |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-05 | `preflight PASS: tarragal-hooley v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, accents 1, serial-commas 5 — tools@b58a31f0 2026-12-05` | 6 pp, 30/30 (100%), 0 real errors, 0 fixed | `epubcheck` 0/0/0, ODT OK; HTML preview verified; ready to publish |
