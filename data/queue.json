@@ -1670,6 +1670,199 @@
       "started": "2026-12-04",
       "version": 1,
       "published": "2026-12-04"
+    },
+    {
+      "slug": "constant-lovers-costeker",
+      "title": "The Constant Lovers: Being an Entertaining History of the Amours and Adventures of Solenus and Perrigonia, Alexis and Sylvia",
+      "author": "John Littleton Costeker",
+      "year": 1731,
+      "volumes": 1,
+      "ia": "bim_eighteenth-century_the-constant-lovers-bei_costeker-john-littleton_1731",
+      "images": 257,
+      "setting": "England (London and the countryside)",
+      "period": "Early 18th century",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume 800 ppi BL microfilm scan on IA (_jp2.zip; 257 images; Printed for T. Green, Charing-Cross, London, 1731); Arabic pagination runs continuously pp. [1]–248 ending with “FINIS.”, with zero scandata gaps, zero Delete leaves, and zero unreadable OCR chunks across all 224 text blocks. Rule 2: original English novel, 1731 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource (only listed in The Gentleman’s Magazine April 1731 book notice), Faded Page, Online Books Page, or quoted-phrase Google Search (“in these and such like endearments did they pass the evening” = 0 hits). Rule 4: Open Library (OL10315647W / OL27045908W) and Google show only the 1731 T. Green first edition and 2018 Gale ECCO POD scan reprints; no post-1914 non-POD print edition found. Rule 5: published 1731 (< 1914; author died more than 70 years ago)."
+    },
+    {
+      "slug": "sentimental-spy-anon",
+      "title": "The Sentimental Spy: A Novel",
+      "author": "Anonymous",
+      "year": 1773,
+      "volumes": 2,
+      "ia": "bim_eighteenth-century_the-sentimental-spy-a-n_1773_1",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "bim_eighteenth-century_the-sentimental-spy-a-n_1773_1"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "bim_eighteenth-century_the-sentimental-spy-a-n_1773_2"
+        }
+      ],
+      "images": 506,
+      "setting": "London and provincial England",
+      "period": "Mid-18th century (c. 1770s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; Printed for T. Lowndes, Fleet-Street, London, 1773; running title “The Adventures of a Footman”; vol. 1: 243 images, pp. [1]–238 continuous ending “END OF THE FIRST VOLUME.” with one duplicate retake spread at leaves 21–22 repeating pp. 18–19; vol. 2: 263 images, pp. [1]–256 continuous ending “FINIS.” before T. Lowndes play catalogue, with one duplicate retake spread at leaves 225–226 repeating pp. 222–223); zero Delete leaves and zero unreadable OCR chunks. Rule 2: original English novel, 1773 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“young people mightily plume themselves with carving out a scheme of life” = 0 hits). Rule 4: Open Library (OL16890957M; distinct from Alice Chetwynd Ley’s 1977 Regency romance of the same title) and Google show only the 1773 T. Lowndes edition and Gale ECCO POD scan reprints; no post-1914 non-POD print edition found. Rule 5: published 1773 (< 1914)."
+    },
+    {
+      "slug": "valentine-anon",
+      "title": "Valentine: A Novel",
+      "author": "Anonymous",
+      "year": 1790,
+      "volumes": 2,
+      "ia": "bim_eighteenth-century_valentine-a-novel-in-t_1790_1",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "bim_eighteenth-century_valentine-a-novel-in-t_1790_1"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "bim_eighteenth-century_valentine-a-novel-in-t_1790_2"
+        }
+      ],
+      "images": 341,
+      "setting": "Continental Europe (Berlin and Germany)",
+      "period": "Late 18th century",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; Printed for W. Lane, Leadenhall-Street, London, 1790; vol. 1: 166 images, pp. [1]–160 continuous ending “END OF THE FIRST VOLUME.”; vol. 2: 175 images, pp. [1]–172 continuous ending cleanly on p. 172 with “FINIS.”); zero scandata gaps, zero Delete leaves, and zero unreadable OCR chunks. Rule 2: original English novel, 1790 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“although so unhappily fatal to his dearest friends” “Valentine” = 0 hits). Rule 4: Open Library and Google show only the 1790 Minerva Press (W. Lane) edition and 2018 Gale ECCO POD scan reprints; no post-1914 non-POD print edition found. Rule 5: published 1790 (< 1914)."
+    },
+    {
+      "slug": "times-anon",
+      "title": "The Times: A Novel",
+      "author": "Anonymous",
+      "year": 1811,
+      "volumes": 2,
+      "ia": "timesnovel01lond",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "timesnovel01lond"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "timesnovel02lond"
+        }
+      ],
+      "images": 396,
+      "setting": "England (London, Guildford, and country estates)",
+      "period": "Early 19th century (Regency England)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (_jp2.zip in both volumes; Printed for Henry Colburn, London, 1811; vol. 1: 208 images, preface pp. [iii]–viii + body pp. [1]–186 continuous ending “END OF THE FIRST VOLUME.” before Colburn ads, with internal scandata Delete retake pair at leaves 126–127 sitting cleanly between continuous pp. 113 and 114; vol. 2: 188 images, pp. [1]–172 continuous ending “THE END.” with zero gaps or internal Deletes); zero page_numbers.json gaps in either volume. Rule 2: original English epistolary/domestic novel, 1811 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“in what relates to my beloved pupils” “Sir William Leslie” = 0 hits). Rule 4: Google Search and bibliographic databases show only the 1811 Henry Colburn edition; no post-1914 non-POD print edition found. Rule 5: published 1811 (< 1914)."
+    },
+    {
+      "slug": "davenels-anon",
+      "title": "The Davenels; or, A Campaign of Fashion in Dublin",
+      "author": "Anonymous",
+      "year": 1829,
+      "volumes": 2,
+      "ia": "davenelsorcampai01lond",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "davenelsorcampai01lond"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "davenelsorcampai02lond"
+        }
+      ],
+      "images": 628,
+      "setting": "Dublin, Ireland (with a sea voyage aboard HMS Woden)",
+      "period": "1820s",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (_jp2.zip in both volumes; Henry Colburn, London, 1829; vol. 1: 342 images, pp. [1]–320 continuous ending “END OF THE FIRST VOLUME.”, zero gaps or internal Deletes; vol. 2: 286 images, pp. [1]–271 continuous ending “THE END.”, with three internal scandata Delete retake pairs at leaves 146–147, 214–215, and 248–249 verified to sit cleanly between continuous printed pp. 139–140, 205–206, and 237–238); zero page_numbers.json gaps in either volume. Rule 2: original English novel, 1829 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google Search (“an utter stranger in Dublin, and seated with a handsome and agreeable family” = 0 hits). Rule 4: Open Library (OL16743729W / OL24406397W) and Google show only the 1829 H. Colburn edition and 2018 Franklin Classics POD scan reprint; no post-1914 non-POD print edition found. Rule 5: published 1829 (< 1914)."
+    },
+    {
+      "slug": "repealers-blessington",
+      "title": "The Repealers: A Novel",
+      "author": "Marguerite, Countess of Blessington",
+      "year": 1833,
+      "volumes": 1,
+      "ia": "repealersnovel00bles",
+      "images": 422,
+      "setting": "Ireland (County Waterford / Cologan) and London",
+      "period": "Early 1830s (Irish Repeal agitation)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete single-scan Library of Congress copy on IA (_jp2.zip; 300 ppi; 422 images; Carey, Lea & Blanchard, Philadelphia, 1833; first American edition binding both volumes in one: Vol. I pp. [1]–206 ending “END OF VOL. I.”, Vol. II pp. [1]–211 ending “THE END.”; also published in London as Grace Cassidy; or, The Repealers, R. Bentley, 1833–1834); zero internal pagination gaps and zero Delete leaves. Rule 2: original English novel, 1833 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google Search (“quickness of perception of Lady Oriel had led her to detect” = 0 hits). Rule 4: Open Library (OL17705349W / OL6633137W) and Google show only 1833–1834 printings and POD scan reprints (Kessinger 2010, CreateSpace 2016, Creative Media Partners 2018, HardPress 2019); no post-1914 non-POD print edition found. Rule 5: Marguerite Gardiner, Countess of Blessington (1789–1849) died more than 70 years ago (< 1914)."
+    },
+    {
+      "slug": "paul-redding-read",
+      "title": "Paul Redding: A Tale of the Brandywine",
+      "author": "Thomas Buchanan Read",
+      "year": 1845,
+      "volumes": 1,
+      "ia": "paulreddingtaleo00read",
+      "images": 160,
+      "setting": "Pennsylvania (Brandywine valley and Philadelphia)",
+      "period": "Early 19th century (post-1815 Pennsylvania)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume Library of Congress scan on IA (_jp2.zip; 300 ppi; 160 images; E. Ferrett & Co., New York & Philadelphia, 1845, Second Edition); Arabic pagination runs continuously pp. [9]–136 ending cleanly with a closing verse quotation (“And so to all a fair good-night!”) before Abel Tompkins publisher advertisements (pp. 137–149), with zero pagination gaps and zero Delete leaves. Rule 2: original English novel, 1845 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“sallied forth to seek his fortune” “Nathaniel Munson” = 0 hits). Rule 4: Open Library (OL1116101W / OL1116111W) and Google show only 1845 printings, a 1970 Wright American Fiction microform (no. 2102, not a print edition), and POD scan reprints (Kessinger 2007, Outlook Verlag 2024); no post-1914 non-POD print edition found. Rule 5: Thomas Buchanan Read (1822–1872) died more than 70 years ago (< 1914)."
+    },
+    {
+      "slug": "privateer-anon",
+      "title": "The Privateer: A Tale of the Sea",
+      "author": "Anonymous",
+      "year": 1848,
+      "volumes": 2,
+      "ia": "privateertaleofs01lond",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "privateertaleofs01lond"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "privateertaleofs02lond"
+        }
+      ],
+      "images": 464,
+      "setting": "The Scottish Highlands and coastal seas",
+      "period": "Mid-18th century (Seven Years’ War era)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (_jp2.zip in both volumes; Andrews, New Bond Street, London, 1848, reissue of the 1821 sheets with 1848 cancel title pages; vol. 1: 226 images, pp. [1]–212 continuous ending “END OF VOL. I.”, zero gaps or internal Deletes; vol. 2: 238 images, pp. [1]–219 continuous ending “FINIS.” before Andrews circulating-library regulations, with two internal scandata Delete retake pairs at leaves 154–155 and 212–213 verified to sit cleanly between continuous printed pp. 147–148 and 203–204); zero page_numbers.json gaps in either volume. Rule 2: original English novel, 1821/1848 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“as her rapid course, however, under the influence of royals and skysails” = 0 hits). Rule 4: bibliographic records and Google show only the 1821 first edition and this 1848 Andrews reissue; no post-1914 non-POD print edition found. Rule 5: published 1821/1848 (< 1914)."
+    },
+    {
+      "slug": "roderick-campbell-mcilwraith",
+      "title": "The Curious Career of Roderick Campbell",
+      "author": "Jean N. McIlwraith",
+      "year": 1901,
+      "volumes": 1,
+      "ia": "curiouscareerofr00mciluoft",
+      "images": 320,
+      "setting": "Scotland (Edinburgh and the Highlands), Albany (New York), and French Canada (Montreal and Quebec)",
+      "period": "1745–1785 (Jacobite Rising and Seven Years’ War in North America)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume Robarts (University of Toronto) scan on IA (_jp2.zip; 400 ppi; 320 images; Houghton, Mifflin & Co., Boston & New York, 1901; illustrated by Frank E. Schoonover); Arabic pagination runs continuously pp. 1–288 (plus 4 inserted plates causing unnumbered leaf offsets in page_numbers.json), ending cleanly on p. 288 with the H. O. Houghton colophon; zero scandata gaps and zero internal Deletes. Rule 2: original English historical novel, 1901 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page / PG Canada (which holds only her 1899 Canada history volume), Online Books Page, CWW, or quoted-phrase Google Search (“no more like the Caughnawagas than a Highland stot” = 0 hits). Rule 4: Open Library (OL1129499W / OL17985640W) and Google show only 1901 editions (Houghton Mifflin, Constable, Macmillan of Canada), a 1995 CIHM microfiche (no. 74132, not a print edition), and 2019 Wentworth Press POD scan reprint; no post-1914 non-POD print edition found. Rule 5: Jean Newton McIlwraith (1858–1938) and illustrator Frank E. Schoonover (1877–1972; pre-1914 publication rule applies per Tom 2026-11-26) qualify (< 1914)."
+    },
+    {
+      "slug": "bluegrass-and-wattle-bayne",
+      "title": "Bluegrass and Wattle; or, The Man from Australia",
+      "author": "Mary Addams Bayne",
+      "year": 1909,
+      "volumes": 1,
+      "ia": "bluegrasswattleo00bayn",
+      "images": 338,
+      "setting": "Kentucky (Bluegrass country) and Australia",
+      "period": "Early 20th century (c. 1900s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume Library of Congress scan on IA (_jp2.zip; 300 ppi; 338 images; The Standard Publishing Company, Cincinnati, 1909; illustrated by O. A. Stemler); Arabic pagination runs continuously pp. 1–305 ending cleanly with “THE END.” on p. 305, with zero page_numbers.json gaps and zero Delete leaves (the three scandata leaf-offset shifts correspond to inserted illustration plates). Rule 2: original English novel, 1909 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Project Gutenberg Australia, Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google Search (“got out of the buggy, under the porte cochere, and Ralph drove on into Durritt” = 0 hits). Rule 4: Open Library (OL7860946W) and Google show only the 1909 Standard Publishing Co. edition; no post-1914 non-POD print edition found. Rule 5: published 1909 (< 1914)."
+    },
+    {
+      "slug": "canadian-jack-mackie",
+      "title": "Canadian Jack",
+      "author": "John Mackie",
+      "year": 1913,
+      "volumes": 1,
+      "ia": "canadianjack00mack",
+      "images": 338,
+      "setting": "Western Canada (Saskatchewan and the Pembina Valley, Manitoba)",
+      "period": "1885 (North-West Rebellion)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume Fisher Rare Book Library (University of Toronto) scan on IA (_jp2.zip; 360 ppi; 338 images; James Nisbet & Co., London, 1913; illustrated by Arthur Twidle); Arabic pagination runs continuously pp. [1]–280 ending cleanly on p. 280 (“Ah, that horse! that prodigal horse!”) with Morrison & Gibb colophon before Nisbet’s publisher catalogue, with zero page_numbers.json gaps and zero Delete leaves (three scandata leaf-offset shifts correspond to inserted illustration plates). Rule 2: original English novel, 1913 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page / PG Canada, Online Books Page, or quoted-phrase Google Search (“Saskatchewan would have been well rid of two such chuckle-heads” = 0 hits). Rule 4: Open Library (OL39412828W / OL7859098W) and Google show only the 1913 James Nisbet / Bell & Cockburn first edition; no post-1914 non-POD print edition found. Rule 5: John Mackie (1862–1939) and illustrator Arthur Twidle (1865–1936) died more than 70 years ago (< 1914)."
     }
   ],
   "rejected": [
@@ -2126,6 +2319,118 @@
       "year": 1916,
       "ia": "dayofwrathromanc00trac",
       "why": "Rule 2 and Rule 3 (checked 2026-12-04): World War I novel actually published in 1916 (Edward J. Clode / Musson, outside the 1700–1913 cutoff despite IA “[191-?]” metadata) and also available on Project Gutenberg (#33622 as The Day of Wrath: A Story of 1914)."
+    },
+    {
+      "title": "The False Friend; or, The Treacherous Portugueze: A Novel",
+      "author": "Mary Davys",
+      "year": 1732,
+      "ia": "case_y_1565_f2",
+      "why": "Rule 4 (checked 2026-12-05): 1732 separate printing of Davys’s The Cousins from The Works of Mrs. Davys (1725), which was reprinted by Kraus (ed. Robert A. Day, 1955/1967)."
+    },
+    {
+      "title": "The Adventures of Emmera; or, The Fair American",
+      "author": "Arthur Young",
+      "year": 1767,
+      "ia": "adventuresofemme00youn",
+      "why": "Rule 4 (checked 2026-12-05): post-1914 print edition published by Garland Publishing in 1974 (OL19467745W)."
+    },
+    {
+      "title": "The Life and Adventures of Sir Bartholomew Sapskull, Baronet",
+      "author": "William Donaldson",
+      "year": 1768,
+      "ia": "lifeadventuresof00dona",
+      "why": "Rule 4 (checked 2026-12-05): post-1914 print edition published by Garland Publishing in 1975 (OL7014151W)."
+    },
+    {
+      "title": "The Delicate Embarrassments: A Novel",
+      "author": "Anonymous",
+      "year": 1769,
+      "ia": "bim_eighteenth-century_the-delicate-embarrassme_1769_1",
+      "why": "Rule 1 (checked 2026-12-05): incomplete British Library microfilm scan on IA — pp. 165–168 (four pages) are genuinely missing between p. 164 and p. 169 in Vol. 1 with a broken sentence across the gap."
+    },
+    {
+      "title": "Fortune’s Foot-Ball: or, The Adventures of Mercutio",
+      "author": "James Butler",
+      "year": 1797,
+      "ia": "fortunesfootball01butl",
+      "why": "Rule 4 (checked 2026-12-05): post-1914 scholarly reset print edition published by Early American Reprints with an introduction by Helen Hunt."
+    },
+    {
+      "title": "The Aristocrat: A Novel",
+      "author": "Henry James Pye",
+      "year": 1799,
+      "ia": "bim_eighteenth-century_the-aristocrat-a-novel_pye-henry-james_1799_1",
+      "why": "Rule 4 (checked 2026-12-05): reprinted in full with annotations in Pickering & Chatto / Routledge’s Anti-Jacobin Novels, Part I, Vol. 1 (ed. Claudia L. Johnson, 2005)."
+    },
+    {
+      "title": "Mad Man of the Mountain: A Tale",
+      "author": "Henry Summersett",
+      "year": 1799,
+      "ia": "bim_eighteenth-century_mad-man-of-the-mountain_summersett-henry_1799_1",
+      "why": "Rule 4 (checked 2026-12-05): post-1914 reset print edition published by Valancourt Books."
+    },
+    {
+      "title": "The Buccaneer: A Tale",
+      "author": "Mrs. S. C. Hall",
+      "year": 1840,
+      "ia": "buccaneertale00hall",
+      "why": "Rule 3 (checked 2026-12-05): free digital reading edition available on Project Gutenberg (#28074)."
+    },
+    {
+      "title": "Montlivet",
+      "author": "Alice Prescott Smith",
+      "year": 1906,
+      "ia": "montlivet00smit",
+      "why": "Rule 3 (checked 2026-12-05): free digital reading edition available on Project Gutenberg (#16733)."
+    },
+    {
+      "title": "The Northern Iron",
+      "author": "George A. Birmingham",
+      "year": 1907,
+      "ia": "northerniron00birm_0",
+      "why": "Rule 3 (checked 2026-12-05): free digital reading edition available on Project Gutenberg (#24140)."
+    },
+    {
+      "title": "Hindupore: A Peep Behind the Indian Unrest: An Anglo-Indian Romance",
+      "author": "Siddha Mohana Mitra",
+      "year": 1909,
+      "ia": "hinduporepeepbeh00mitrrich",
+      "why": "Rule 3 (checked 2026-12-05): free full-text digital reading edition available on Lehigh University Scalar (Literature of Colonial South Asia)."
+    },
+    {
+      "title": "An American Girl in India: A Novel",
+      "author": "Shelland Bradley [Francis Bradley Bradley-Birt]",
+      "year": 1911,
+      "ia": "americangirlinin00bradiala",
+      "why": "Rule 3 (checked 2026-12-05): free digital reading edition available on English Wikisource."
+    },
+    {
+      "title": "Love Besieged: A Romance of the Defense of Lucknow",
+      "author": "Charles E. Pearce",
+      "year": 1911,
+      "ia": "lovebesiegedroma00peariala",
+      "why": "Rule 3 and Rule 4 (checked 2026-12-05): free HTML reading edition at charlespearce.org and post-1914 Oxford University Press edition (2002, ed. Ralph Crane)."
+    },
+    {
+      "title": "The Exploits of Kesho Naik, Dacoit",
+      "author": "Sir Edmund Charles Cox",
+      "year": 1912,
+      "ia": "exploitsofkeshon00coxe",
+      "why": "Rule 2 and Rule 4 (checked 2026-12-05): collection of linked detective short stories rather than a novel, and newly typeset in Leonaur’s 2-volume Police Tales from British India."
+    },
+    {
+      "title": "Siri Ram, Revolutionist: A Transcript from Life, 1907–1910",
+      "author": "Edmund Candler",
+      "year": 1912,
+      "ia": "siriramrevolutio00candiala",
+      "why": "Rule 4 (checked 2026-12-05): post-1914 print edition published by Constable & Co., Ltd. in 1922 (OL2607364W)."
+    },
+    {
+      "title": "The Outlaw",
+      "author": "John David Hennessey",
+      "year": 1913,
+      "ia": "outlaw00henn",
+      "why": "Rule 3 (checked 2026-12-05): free digital reading edition available on Project Gutenberg Australia (eBook #1100511) and Project Gutenberg Canada."
     }
   ]
 }
