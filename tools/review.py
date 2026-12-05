@@ -46,11 +46,21 @@ def cont_change(draft, verified):
     return None if a == b else ("removed" if b < a else "added")
 
 
+INLINE_TAG_RE = re.compile(r"</?(?:i|b|sc)>")
+
+
+def inline_markup_changed(a, b):
+    """True when an applied markup-only edit alters <i>, <b>, or <sc> tags (applied unjudged, so list for scan check)."""
+    return bool(INLINE_TAG_RE.findall(a) or INLINE_TAG_RE.findall(b)) and INLINE_TAG_RE.findall(a) != INLINE_TAG_RE.findall(b) or (
+        bool(INLINE_TAG_RE.search(a) or INLINE_TAG_RE.search(b)) and re.sub(r"\s+", " ", a) != re.sub(r"\s+", " ", b)
+    )
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("draft"); ap.add_argument("verified"); ap.add_argument("--out")
     a = ap.parse_args()
-    kinds, skipped, spots, outliers, missing, conts = {}, [], {}, [], [], []
+    kinds, skipped, spots, outliers, missing, conts, markups = {}, [], {}, [], [], [], []
     for f in sorted(os.listdir(a.draft)):
         if not re.fullmatch(r"p\d+[a-z]?\.txt", f):
             continue
@@ -80,6 +90,8 @@ def main():
                 spots.setdefault(pg, []).append({"n": len(spots.get(pg, [])) + 1, "kind": k, "find": fnd, "replace": rep,
                                                  "draft": fnd[max(0, i1 - 12):i2 + 12], "verified": rep[max(0, j1 - 12):j2 + 12],
                                                  "context": ctx})
+            elif inline_markup_changed(fnd, rep):
+                markups.append(f"{pg}: {fnd[:60]!r} -> {rep[:60]!r}")
             cur = cur.replace(fnd, rep)
         vtext = open(vf, encoding="utf-8").read()
         cc = cont_change(draft, vtext)
@@ -97,6 +109,9 @@ def main():
     print(f"[[cont]] added or removed by the verifier, applied unjudged: look at the indent on the scan ({len(conts)}):")
     for c in conts:
         print("  ", c)
+    print(f"inline markup (<i>/<sc>/<b>) changed by the verifier, applied unjudged: check on the scan ({len(markups)}):")
+    for m in markups:
+        print("  ", m)
     print("length outliers (page, draft chars, verified chars):", outliers)
     print("pages without a verified text:", missing)
     print("pages with an error in log.jsonl (re-run them):", errs)

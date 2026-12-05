@@ -608,6 +608,25 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
         self.assertIn("Dedication", hits[0])
         self.assertEqual(preflight.CHECKS["hidden-front-reading"][0], "enforce")
 
+    def test_review_lists_inline_markup_changes(self):
+        self.assertTrue(review.inline_markup_changed("Lady <i>Monro</i>’s", "Lady <i>Monro’s</i>"))
+        self.assertTrue(review.inline_markup_changed("the word", "the <i>word</i>"))
+        self.assertFalse(review.inline_markup_changed("[[cont]]The word", "The word"))
+        with tempfile.TemporaryDirectory() as td:
+            d, v = os.path.join(td, "draft"), os.path.join(td, "verify")
+            os.makedirs(d); os.makedirs(v)
+            open(os.path.join(d, "p0001.txt"), "w").write("[[page 1]]\n\nLady <i>Monro</i>’s cloak.\n")
+            open(os.path.join(v, "p0001.txt"), "w").write("[[page 1]]\n\nLady <i>Monro’s</i> cloak.\n")
+            open(os.path.join(v, "p0001.corr"), "w").write(
+                json.dumps({"find": "Lady <i>Monro</i>’s", "replace": "Lady <i>Monro’s</i>"}) + "\n"
+            )
+            res = subprocess.run(
+                [sys.executable, os.path.join(REPO, "tools", "review.py"), d, v],
+                capture_output=True, text=True, check=True,
+            )
+            self.assertIn("inline markup (<i>/<sc>/<b>) changed by the verifier, applied unjudged: check on the scan (1):", res.stdout)
+            self.assertIn("p0001:", res.stdout)
+
 
 if __name__ == "__main__":
     unittest.main()
