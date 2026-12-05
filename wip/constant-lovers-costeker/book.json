@@ -1,0 +1,89 @@
+{
+ "id": "constant-lovers-costeker",
+ "version": 1,
+ "date": "2026-12-05",
+ "title": "The Constant Lovers: Being an Entertaining History of the Amours and Adventures of Solenus and Perrigonia, Alexis and Sylvia",
+ "subtitle": "Containing a Variety of Surprizing Incidents, Diverting Intrigues, and Elegant Conversations on the Tender Passion",
+ "short_title": "The Constant Lovers",
+ "authors": [
+  {
+   "name": "John Littleton Costeker",
+   "sort": "Costeker, John Littleton"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Green",
+ "year": 1731,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Ancient Greece; Kent and London, England",
+ "period": "Antiquity and early 18th century",
+ "subjects": [
+  "courtship",
+  "romances",
+  "epistolary fiction",
+  "constancy"
+ ],
+ "summary": "First published in 1731 by John Littleton Costeker, The Constant Lovers comprises two prose romances dedicated to Princess Amelia. The first, set in ancient Greece, relates the adventures of Solenus and Perrigonia amid encounters with robbers and mythic perils. The second, set in Kent and London, follows the courtship of Alexis and Sylvia through intercepted letters, disguises, rivals, and parental opposition. (Draft summary; to be refined after full transcription.)",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-constant-lovers-bei_costeker-john-littleton_1731",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "ornaments": [
+  "p0002-1",
+  "p0010-1",
+  "p0104-1"
+ ],
+ "omitted_from_reading": "The publisher’s advertisement leaf (Books printed for T. Green) and the two section half-titles are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1731 first edition printed in London for T. Green, against Sir John Falstaff’s-Head, Charing-Cross (British Library microfilm scan via the Internet Archive).",
+  "The printer’s long s (ſ) is modernized to s, and catchwords, running titles, printer’s signatures, and British Museum library stamps are omitted. Eighteenth-century spellings, capitalization, and punctuation are preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-05",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0007",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Books Printed for T. Green"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-Title (Solenus and Perrigonia)"
+  },
+  {
+   "at": "p0010",
+   "kind": "chapter",
+   "title": "The Amours and Adventures of Solenus and Perrigonia"
+  },
+  {
+   "at": "p0102",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-Title (Alexis and Sylvia)"
+  },
+  {
+   "at": "p0104",
+   "kind": "chapter",
+   "title": "The Amours and Adventures of Alexis and Sylvia"
+  }
+ ]
+}
