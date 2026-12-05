@@ -4,7 +4,7 @@ IA: `davenelsorcampai01lond` (Vol. I; University of Illinois Urbana-Champaign; 3
 Eligibility: re-checked 2026-12-05 (see `data/queue.json`): 1829 English 2-volume novel (Henry Colburn, London), complete readable UIUC `_jp2.zip` scans for both volumes, no free digital reading edition elsewhere, no non-POD print edition after 1914.
 
 ## Status
-Stage reached: Stage 1 complete (scan check, Drive cache upload, cover crop, `book.json`, draft batches prepared) | Next step: Stage 2 Pro drafting (`batch-01.md`–`batch-25.md`).
+Stage reached: Stage 2 complete (601/601 Pro direct drafts normalized; 25 Stage 3 Flash verify batches prepared) | Next step: Stage 3 Gemini Flash second-pass verification (`verify/batches/batch-01.md`–`batch-25.md`).
 
 ## Page map
 
@@ -89,6 +89,7 @@ Scan check: all 16 contact sheets (`sheet-01.jpg`–`sheet-16.jpg`) and 38 full-
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | 1. Setup & scan check | 2026-12-05 | — | 601 (`p0007`–`p0334`, `p1005`–`p1283` excl. 6 dups) | 16 contact sheets + 38 full leaves inspected; Drive cache 15 parts; cover cropped; 25 draft batches prepared |
+| 2. Draft | 2026-12-05 | Gemini Pro | 601/601 direct (0 fallback) | `check-draft` 601/601 complete (`missing=[]`, `refused=[]`); `normalize.py` changed 209 files; 0 `〓`/`[[gap]]`; 25 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
