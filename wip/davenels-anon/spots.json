@@ -1,0 +1,35 @@
+{
+ "p0078": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>désævré</i>",
+   "replace": "<i>désœvré</i>",
+   "draft": "<i>désævré</i>",
+   "verified": "<i>désœvré</i>",
+   "context": " sphere. He could not be suffered however, to remain wholly <i>désævré</i>, and after he had spoken or bowed to all the finest people "
+  }
+ ],
+ "p1098": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "having m. 1770, Mary",
+   "replace": "having m. 1770. Mary",
+   "draft": "ving m. 1770, Mary",
+   "verified": "ving m. 1770. Mary",
+   "context": "1790. ⏎ [[center]] Issue: ⏎ <i>James-John</i>, b. 1741, † 1799, having m. 1770, Mary Anderlechtia, 10th dau. of George Graham, Esq. ⏎ </blockquote"
+  }
+ ],
+ "p1266": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "he was míghty fond",
+   "replace": "he was mighty fond",
+   "draft": "he was míghty fond",
+   "verified": "he was mighty fond",
+   "context": " gentleman—Sir Charles Manvers, that you may remember, sir; he was míghty fond entirely of Miss Frederica, and my master got letters to-da"
+  }
+ ]
+}

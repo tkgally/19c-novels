@@ -4,7 +4,7 @@ IA: `davenelsorcampai01lond` (Vol. I; University of Illinois Urbana-Champaign; 3
 Eligibility: re-checked 2026-12-05 (see `data/queue.json`): 1829 English 2-volume novel (Henry Colburn, London), complete readable UIUC `_jp2.zip` scans for both volumes, no free digital reading edition elsewhere, no non-POD print edition after 1914.
 
 ## Status
-Stage reached: Stage 2 complete (601/601 Pro direct drafts normalized; 25 Stage 3 Flash verify batches prepared) | Next step: Stage 3 Gemini Flash second-pass verification (`verify/batches/batch-01.md`–`batch-25.md`).
+Stage reached: Stage 4 complete (judge applied, all scan crops & 15 printed errata + 30 compositor typos verified, HTML preview verified, preflight all-OK except pending `audit`, Stage 5 blind audit prepared) | Next step: Stage 5 blind Pro audit (`audit/blind/INSTRUCTIONS.md`).
 
 ## Page map
 
@@ -90,6 +90,8 @@ Scan check: all 16 contact sheets (`sheet-01.jpg`–`sheet-16.jpg`) and 38 full-
 |---|---|---|---|---|
 | 1. Setup & scan check | 2026-12-05 | — | 601 (`p0007`–`p0334`, `p1005`–`p1283` excl. 6 dups) | 16 contact sheets + 38 full leaves inspected; Drive cache 15 parts; cover cropped; 25 draft batches prepared |
 | 2. Draft | 2026-12-05 | Gemini Pro | 601/601 direct (0 fallback) | `check-draft` 601/601 complete (`missing=[]`, `refused=[]`); `normalize.py` changed 209 files; 0 `〓`/`[[gap]]`; 25 Flash verify batches prepared |
+| 3. Verify & Judge | 2026-12-05 | Gemini Flash / Pro | 601 / 3 spots | Flash: 9 applied, 1 skipped (`p1155` dash already closed); Pro judge: 3 spots on 3 pages (`p0078` `<i>désœvré</i>`, `p1098` `1770.`, `p1266` `míghty` → `[[corr míghty|mighty]]`); 2 bogus Flash italic edits reverted (`p1095`, `p1261`), 3 kept (`p0166`, `p1031`, `p0106`) |
+| 4. Spot-reads & Preflight | 2026-12-05 | — | 601 | `worddiff.py` 0 dropped lines/words across both vols; 45 `[[corr]]` applied (all 15 `p0014` printed errata + 30 compositor typos) & 1 `[[supplied that]]` (`p0332`), all verified on magnified crops; Peerage (`p1096`–`p1099`), `p1007` drop-head, `p1237` post-verse `[[cont]]` fixed; HTML preview verified; preflight all-OK except pending `audit` (`epubcheck 0/0/0`, `odt OK`, 2 `leaves` waived `p1246`/`p1247`); 6-page blind audit prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

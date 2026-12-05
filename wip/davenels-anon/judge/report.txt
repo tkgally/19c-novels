@@ -1,0 +1,3 @@
+judge gemini-pro: 3 spots on 3 pages: {'verified': 2, 'draft': 1}
+p0078 #1 [verified, sure: medium] draft '<i>désævré</i>' | verified '<i>désœvré</i>' | judge reads '<i>désœvré</i>'
+p1266 #1 [draft, sure: high] draft 'he was míghty fond' | verified 'he was mighty fond' | judge reads 'he was míghty fond'
