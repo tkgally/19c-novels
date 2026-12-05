@@ -4,7 +4,7 @@ IA: `nellyarmstrongst01whit` (Vol. I, 310 leaves, 500 ppi) and `nellyarmstrongst
 Eligibility: re-checked 2026-12-05: original English novel published anonymously (“By the Author of ‘Rose Douglas’”) in 1853 (London: Richard Bentley, 2 vols., first ed.; printed by Schulze and Co., 13, Poland Street). Complete 500 ppi UIUC scans on IA with `_jp2.zip` in both volumes; zero pagination gaps and zero internal `Delete` leaves in `_scandata.xml` and verified visually across all 15 contact sheets. Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Online Books Page, or A Celebration of Women Writers. Web search and Open Library show only the 1853 edition and modern POD scan reprints (British Library Historical Print Editions, Palala Press / Creative Media Partners), no post-1914 trade/scholarly print edition or free digital reading text. Sarah Robertson Whitehead (1817–1875) died >70 years ago (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (IA fetched & prepared, all 15 contact sheets + 18 full leaves inspected, Drive cache uploaded to subfolder `nelly-armstrong-whitehead`, `images/cover.jpg` cropped & verified, initial `book.json` written, 23 draft batches prepared) | Next step: Stage 2 Pro drafting via `@coordinator`.
+Stage reached: Stage 2 complete (570/570 leaves drafted by Gemini Pro with 0 recitation blocks, `check-draft` clean, `normalize.py` run, early `worddiff.py` shows 0 dropped lines across both volumes; 23 Stage 3 verify batches prepared) | Next step: Stage 3 Flash second-pass verification via `@coordinator`.
 
 ## Page map
 ### Volume I (`nellyarmstrongst01whit`, offset 0, `p0000`–`p0309`, 310 leaves)
@@ -65,6 +65,7 @@ Scan check: all 15 contact sheets (`sheet-01.jpg`–`sheet-15.jpg`) and 18 full-
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-05 | Gemini Pro (23 batches) | 570 (`p0005`–`p0299`, `p1005`–`p1279`) | 0 recitation blocks; `check-draft` 570/570; `normalize.py` changed 191 files; early `worddiff.py` 0 dropped lines across both vols. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
