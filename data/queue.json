@@ -1691,9 +1691,11 @@
    "images": 257,
    "setting": "England (London and the countryside)",
    "period": "Early 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume 800 ppi BL microfilm scan on IA (_jp2.zip; 257 images; Printed for T. Green, Charing-Cross, London, 1731); Arabic pagination runs continuously pp. [1]–248 ending with “FINIS.”, with zero scandata gaps, zero Delete leaves, and zero unreadable OCR chunks across all 224 text blocks. Rule 2: original English novel, 1731 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource (only listed in The Gentleman’s Magazine April 1731 book notice), Faded Page, Online Books Page, or quoted-phrase Google Search (“in these and such like endearments did they pass the evening” = 0 hits). Rule 4: Open Library (OL10315647W / OL27045908W) and Google show only the 1731 T. Green first edition and 2018 Gale ECCO POD scan reprints; no post-1914 non-POD print edition found. Rule 5: published 1731 (< 1914; author died more than 70 years ago).",
-   "started": "2026-12-05"
+   "started": "2026-12-05",
+   "version": 1,
+   "published": "2026-12-05"
   },
   {
    "slug": "sentimental-spy-anon",
