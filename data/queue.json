@@ -1786,9 +1786,11 @@
    "images": 628,
    "setting": "Dublin, Ireland (with a sea voyage aboard HMS Woden)",
    "period": "1820s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (_jp2.zip in both volumes; Henry Colburn, London, 1829; vol. 1: 342 images, pp. [1]–320 continuous ending “END OF THE FIRST VOLUME.”, zero gaps or internal Deletes; vol. 2: 286 images, pp. [1]–271 continuous ending “THE END.”, with three internal scandata Delete retake pairs at leaves 146–147, 214–215, and 248–249 verified to sit cleanly between continuous printed pp. 139–140, 205–206, and 237–238); zero page_numbers.json gaps in either volume. Rule 2: original English novel, 1829 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google Search (“an utter stranger in Dublin, and seated with a handsome and agreeable family” = 0 hits). Rule 4: Open Library (OL16743729W / OL24406397W) and Google show only the 1829 H. Colburn edition and 2018 Franklin Classics POD scan reprint; no post-1914 non-POD print edition found. Rule 5: published 1829 (< 1914).",
-   "started": "2026-12-05"
+   "started": "2026-12-05",
+   "version": 1,
+   "published": "2026-12-05"
   },
   {
    "slug": "repealers-blessington",
