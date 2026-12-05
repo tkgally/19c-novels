@@ -9,7 +9,7 @@ Eligibility: re-checked 2026-12-05:
 5. Published before 1914 (Edward Timothy Hooley, 1842–1903, died >70 years ago).
 
 ## Status
-Stage reached: Stage 1 complete | Next step: Stage 2 (Pro drafting of `p0003`–`p0252`, 250 leaves)
+Stage reached: Stage 2 complete | Next step: Stage 3 (Flash second-pass verification of 250 leaves, `batch-01.md`–`batch-10.md`)
 
 ## Page map
 - `p0001`: front cover (brown pictorial cloth, silver/white `TARRAGAL` + horseman; used for `images/cover.jpg`)
@@ -58,10 +58,13 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`) and 21 full-s
 - All 8 plates (`p0004-1`, `p0023-1`, `p0030-1`, `p0064-1`, `p0114-1`, `p0198-1`, `p0209-1`, `p0216-1`) cropped in `--gray` (`--max 1000`); title-page Gay & Bird publisher’s device (`p0005-1`) cropped in `--gray` (`--max 600`) and listed in `ornaments`.
 - Drive cache uploaded to subfolder `tarragal-hooley` (`16DdcGJiWxBLqHFCu_PCiekZbAjvP8zEh`), 10 parts, 76.7 MB.
 - Chapter openings use full capital initial + small capitals for the opening word(s) (e.g. `T<sc>arragal</sc>`, `M<sc>r.</sc> F<sc>orrester</sc>`, `U<sc>pon</sc>`), and single curly quotation marks are printed throughout. Drop-head title `TARRAGAL` above Chapter I on `p0013` omitted.
+- Recitation filter triggered on direct drafting of `p0013` and `p0014`; all 226 text pages (`p0013`–`p0252` minus 7 interior plates and 7 blank plate faces) drafted via `tools/ocr_fallback.py` (local `tesseract` + 9 parallel Gemini Pro JSONL correction chunks, 0 skipped patches, 0 blocks).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (front/plates/blanks) | 2026-12-05 | Gemini Pro | 24 | `p0003`–`p0012`, 7 plates, 7 blank plate faces |
+| Draft (`ocr_fallback.py`) | 2026-12-05 | Tesseract + Gemini Pro | 226 | 9 chunks (`chunk-01.md`–`chunk-09.md`), 0 skipped patches, `check-draft` 250/250, `normalize.py` 0 changes |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
