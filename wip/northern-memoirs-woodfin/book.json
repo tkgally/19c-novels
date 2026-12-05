@@ -1,0 +1,102 @@
+{
+ "id": "northern-memoirs-woodfin",
+ "version": 1,
+ "date": "2026-12-05",
+ "title": "Northern Memoirs: or, The History of a Scotch Family",
+ "subtitle": "",
+ "short_title": "Northern Memoirs",
+ "authors": [
+  {
+   "name": "Mrs. A. Woodfin",
+   "sort": "Woodfin, Mrs. A."
+  }
+ ],
+ "place": "London",
+ "publisher": "F. and J. Noble",
+ "year": 1756,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "Scotland and London",
+ "period": "Early to mid-eighteenth century",
+ "subjects": [
+  "eighteenth-century fiction",
+  "Scottish family",
+  "courtship and marriage",
+  "London society",
+  "domestic fiction"
+ ],
+ "summary": "Draft placeholder — to be replaced with a plain, factual 60–150 word summary after full transcription.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_northern-memoirs-or-th_woodfin-mrs_1756_1",
+  "contributor": "Harvard College Library",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_northern-memoirs-or-th_woodfin-mrs_1756_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_northern-memoirs-or-th_woodfin-mrs_1756_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0004-1.jpg",
+  "p1004-1.jpg"
+ ],
+ "omitted_from_reading": "The printed tables of contents, the title page of Volume II, the blank title-page versos, and the publisher’s advertisements at the end of both volumes are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, printer’s signatures, press figures, and the drop-head titles (“MEMOIRS OF A CERTAIN SCOTCH FAMILY.”) at the opening of each volume have been omitted.",
+  "Running opening quotation marks repeated down the left margin of quoted passages have been omitted in accordance with modern convention."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-05",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "contents"
+  },
+  {
+   "at": "p0222",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  },
+  {
+   "at": "p1002",
+   "kind": "contents"
+  },
+  {
+   "at": "p1211",
+   "kind": "advertisements"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0004",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1004",
+   "title": "Volume II"
+  }
+ ]
+}

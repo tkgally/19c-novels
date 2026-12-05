@@ -1483,8 +1483,9 @@
       "images": 436,
       "setting": "Scotland and London",
       "period": "Scotland and England, early to mid-18th century",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-04: complete 800 ppi BL microfilm scans on IA with _jp2.zip in both volumes (vol. 1: 224 leaves, pp. 1-218 continuous, ends 'End of the FIRST VOLUME.' before Noble publisher ads; vol. 2: 212 leaves, pp. 1-207 continuous, ends on p. 207 before F. Noble ad leaf); 0 scandata Deletes; original 1756 English novel by Mrs. A. Woodfin (London: F. and J. Noble). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library returned 0 works; Google Search ('Northern Memoirs' 'Woodfin', plus middle quote 'charged her Servant to receive no Letter from him' = 0 hits) found no digital reading edition or post-1914 print reprint."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-04: complete 800 ppi BL microfilm scans on IA with _jp2.zip in both volumes (vol. 1: 224 leaves, pp. 1-218 continuous, ends 'End of the FIRST VOLUME.' before Noble publisher ads; vol. 2: 212 leaves, pp. 1-207 continuous, ends on p. 207 before F. Noble ad leaf); 0 scandata Deletes; original 1756 English novel by Mrs. A. Woodfin (London: F. and J. Noble). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Open Library returned 0 works; Google Search ('Northern Memoirs' 'Woodfin', plus middle quote 'charged her Servant to receive no Letter from him' = 0 hits) found no digital reading edition or post-1914 print reprint.",
+      "started": "2026-12-05"
     },
     {
       "slug": "barouche-driver-sedley",
