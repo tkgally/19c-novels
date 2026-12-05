@@ -9,7 +9,7 @@ Eligibility: re-checked 2026-12-05:
 - Rule 5: Henry Greenough (1807–1883), published before 1914.
 
 ## Status
-Stage reached: Stage 1 complete (IA fetched, all 10 contact sheets and 16 full leaves inspected, Drive cache uploaded to subfolder `ernest-carroll-greenough`, `images/cover.jpg` cropped and visually verified, initial `book.json` written, Stage 2 draft batches prepared) | Next step: Stage 2 Pro drafting (`p0007`–`p0354`, 348 leaves).
+Stage reached: Stage 2 complete (348/348 Pro drafts complete, 0 recitation blocks, normalized with `normalize.py` [159 files changed], early `worddiff.py` clean with 0 dropped lines, 14 Flash verify batches prepared in `wip/ernest-carroll-greenough/verify/batches/batch-01.md`–`batch-14.md`) | Next step: Stage 3 Flash verification (`batch-01.md`–`batch-14.md`).
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -71,6 +71,7 @@ Scan check: all 10 contact sheets (`sheet-01.jpg`–`sheet-10.jpg`) and 16 full-
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-05 | Gemini Pro | 348 (`p0007`–`p0354`) | 348/348 complete, 0 recitation blocks, 0 `〓`; `normalize.py` updated 159 files; early `worddiff.py` clean (21 flagged runs all noise/running heads/drop-head/Waverley OCR; 0 dropped lines). |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
