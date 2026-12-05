@@ -132,6 +132,12 @@
    "height": 450,
    "sha256": "16aa0e52a55dbe1c85e411267c36e4b68f6a499d8b1f022154bf4a7b1d67c68e"
   },
+  "ernest-carroll-greenough": {
+   "image": "cover",
+   "width": 253,
+   "height": 450,
+   "sha256": "26632190d9bc1d79c0e9b0ed80f31d547c7f46d22aea88831d6d40d0547b7c4b"
+  },
   "farnorth-kennedy": {
    "image": "title page",
    "width": 272,
@@ -239,6 +245,12 @@
    "width": 267,
    "height": 450,
    "sha256": "fd12bd740edcd83b0a1e2da82d96c760fb1ea2faba8f6bdec96d6feeaf30d794"
+  },
+  "northern-memoirs-woodfin": {
+   "image": "title page",
+   "width": 243,
+   "height": 450,
+   "sha256": "edda8a869eb0e7651b248f77a95dfa5de28342a4a07c59a678502f951766ab73"
   },
   "old-house-by-the-boyne-sadlier": {
    "image": "cover",
