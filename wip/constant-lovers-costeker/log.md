@@ -5,7 +5,7 @@ Drive cache: folder `constant-lovers-costeker` (`1ZU1K55LnVCGuzrNiZi5f9zuejA8-mD
 Eligibility: re-checked 2026-12-05 — 1731 English novel, complete 800 ppi scan with `_jp2.zip`, no free digital reading edition, no post-1914 non-POD print edition.
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cache uploaded, crops verified, draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`batch-01.md`–`batch-11.md`).
+Stage reached: Stage 2 complete (256/256 drafts normalized: 234 Pro direct + 22 Tesseract+Pro fallback, 0 skipped; 11 Stage 3 verify batches prepared) | Next step: Stage 3 Gemini Flash second-pass proofreading (`verify/batches/batch-01.md`–`batch-11.md`).
 
 ## Page map
 - `p0000` title page (*THE CONSTANT LOVERS: Being an Entertaining HISTORY OF THE Amours and Adventures OF SOLENUS and PERRIGONIA, ALEXIS and SYLVIA*, London: Printed for T. Green, M.DCC.XXXI.)
@@ -35,6 +35,8 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`) and 25 full-s
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-05 | Gemini Pro | 234/256 | 11 batches (`batch-01`–`batch-11`); 22 pages hit recitation filter/fast-bail (`p0142`–`p0149`, `p0179`, `p0181`, `p0214`–`p0225`) |
+| Draft (fallback) | 2026-12-05 | Tesseract + Gemini Pro | 22/256 | `p0142`–`p0149`, `p0179`, `p0181`, `p0214`–`p0225`; fixed 14 initial skipped `.corr` find-string typos -> 0 skipped patches; `normalize.py` changed 67 files; `256/256 complete` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
