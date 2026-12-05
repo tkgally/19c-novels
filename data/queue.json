@@ -1847,9 +1847,11 @@
    "images": 320,
    "setting": "Scotland (Edinburgh and the Highlands), Albany (New York), and French Canada (Montreal and Quebec)",
    "period": "1745–1785 (Jacobite Rising and Seven Years’ War in North America)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume Robarts (University of Toronto) scan on IA (_jp2.zip; 400 ppi; 320 images; Houghton, Mifflin & Co., Boston & New York, 1901; illustrated by Frank E. Schoonover); Arabic pagination runs continuously pp. 1–288 (plus 4 inserted plates causing unnumbered leaf offsets in page_numbers.json), ending cleanly on p. 288 with the H. O. Houghton colophon; zero scandata gaps and zero internal Deletes. Rule 2: original English historical novel, 1901 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page / PG Canada (which holds only her 1899 Canada history volume), Online Books Page, CWW, or quoted-phrase Google Search (“no more like the Caughnawagas than a Highland stot” = 0 hits). Rule 4: Open Library (OL1129499W / OL17985640W) and Google show only 1901 editions (Houghton Mifflin, Constable, Macmillan of Canada), a 1995 CIHM microfiche (no. 74132, not a print edition), and 2019 Wentworth Press POD scan reprint; no post-1914 non-POD print edition found. Rule 5: Jean Newton McIlwraith (1858–1938) and illustrator Frank E. Schoonover (1877–1972; pre-1914 publication rule applies per Tom 2026-11-26) qualify (< 1914).",
-   "started": "2026-12-05"
+   "started": "2026-12-05",
+   "version": 1,
+   "published": "2026-12-05"
   },
   {
    "slug": "bluegrass-and-wattle-bayne",
