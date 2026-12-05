@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_northern-memoirs-or-th_woodfin-mrs_1756_1` (Harvard 
 Eligibility: re-checked 2026-12-05 (confirming `data/queue.json` check of 2026-12-04): complete 800 ppi microfilm scans on IA with `_jp2.zip` in both volumes (0 `Delete` flags in `_scandata.xml`); original 1756 English novel by Mrs. A. Woodfin (fl. 1756–64), published anonymously ("Written by a LADY") in London by F. and J. Noble (advertised Dec. 1756); no free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Online Books Page, or A Celebration of Women Writers (only subscription ECCO); no post-1914 non-POD print edition; pre-1914 public domain.
 
 ## Status
-Stage reached: Stage 1 complete, Stage 2 draft batches prepared (`batch-01.md`–`batch-18.md`) | Next step: Pro drafting (`batch-01.md`–`batch-18.md`)
+Stage reached: Stage 2 draft complete (436/436, normalized; `p0222` via OCR fallback), Stage 3 verify batches prepared (`batch-01.md`–`batch-18.md`) | Next step: Flash verification (`batch-01.md`–`batch-18.md`)
 
 ## Page map
 - **Volume I (`p0000`–`p0223`, 224 leaves; 0 hidden leaves):**
@@ -47,10 +47,14 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`) and 29 full-
 - Two matching floral printer’s headpieces cropped from full-resolution `p0004` (`images/p0004-1.jpg`, 600×90) and `p1004` (`images/p1004-1.jpg`, 600×96) and listed in `book.json` `ornaments`.
 - Drive cache uploaded to subfolder `northern-memoirs-woodfin` (`1KThz9WFoklY31yTwC8rQhw6kVGjin1sl`, 18 parts, 134.8 MB).
 - Special 1756 typography: long `ſ` → `s`; omit catchwords, signatures, press figures, running heads, drop-head titles, and repeated left-margin quotation marks; keep drop-cap + full-cap chapter openers in full caps; note original misnumbered chapter headings (`p0169` `CHAP. VII.` for X, `p0194` `CHAP. X.` for XI, and Vol. II `p1105`–`p1166` jumping from V to VII–X) to settle with `[[corr]]` in Stage 4.
+- Redacted-name dashes (`G---`, `M---`, `D---`, `S---`, `L---`, `N----`, `Lady ----`) standardized to em-dashes (`<i>G—</i>`, `<i>M—</i>`, `<i>D—</i>`, `<i>S—</i>`, `<i>L—</i>`, `<i>Katty N—</i>`, `Lady —`) with upright roman `’s` outside `<i>…</i>` (`<i>D—</i>’s`), matching `normalize.py` and the 1755–1807 published editions; `p0088` solid 2-em dash kept as `<i>B——</i>`.
+- Recitation-filter OCR fallback: 1 advertisement leaf (`p0222`, F. & J. Noble’s *The History of Miss Katty N----.* with Nicholas Rowe verse epigraph) hit the recitation filter during Pro drafting and was drafted via `tools/ocr_fallback.py` (Tesseract + Pro JSONL corrections, 0 skipped patches); will be noted in `notes_on_text`.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-05 | Gemini Pro (`pro`) | 435/436 | 18 batches (`p0000`–`p0223`, `p1000`–`p1211`); 1 recitation block (`p0222`) |
+| Draft fallback | 2026-12-05 | Tesseract + Gemini Pro | 1 (`p0222`) | `ocr_fallback.py` JSONL patch (0 skipped); 436/436 complete; `normalize.py` (149 changed) + 17 redacted-name dash stragglers cleaned |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
