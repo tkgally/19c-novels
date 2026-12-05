@@ -5,7 +5,7 @@ Drive cache: folder `constant-lovers-costeker` (`1ZU1K55LnVCGuzrNiZi5f9zuejA8-mD
 Eligibility: re-checked 2026-12-05 — 1731 English novel, complete 800 ppi scan with `_jp2.zip`, no free digital reading edition, no post-1914 non-POD print edition.
 
 ## Status
-Stage reached: Stage 2 complete (256/256 drafts normalized: 234 Pro direct + 22 Tesseract+Pro fallback, 0 skipped; 11 Stage 3 verify batches prepared) | Next step: Stage 3 Gemini Flash second-pass proofreading (`verify/batches/batch-01.md`–`batch-11.md`).
+Stage reached: Stage 4 complete & Stage 5 blind audit prepared (`p0058`, `p0066`, `p0136`, `p0147`, `p0168`, `p0179` — includes 2 fallback pages `p0147`, `p0179`; preflight: all checks PASS except pending `audit`, `epubcheck: 0/0/0`, `odt: OK`) | Next step: Stage 5 blind Gemini Pro audit on `audit/blind/INSTRUCTIONS.md`.
 
 ## Page map
 - `p0000` title page (*THE CONSTANT LOVERS: Being an Entertaining HISTORY OF THE Amours and Adventures OF SOLENUS and PERRIGONIA, ALEXIS and SYLVIA*, London: Printed for T. Green, M.DCC.XXXI.)
@@ -31,12 +31,17 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`) and 25 full-s
   - `images/p0104-1.jpg` (600×215, 29 KB) — coastal landscape with tower, sailboat, angler, and rising sun headpiece opening *Alexis and Sylvia*.
 - Typographic fleuron bands on `p0008` half-title are treated as printer’s rules rather than separate image crops; `p0008`–`p0009` and `p0102`–`p0103` half-titles and `p0007` publisher’s advertisement are transcribed in full and marked `"reading": false` (JSON only).
 - Transcribed range: `p0000`–`p0255` (256 leaves; trailing blank rear flyleaf `p0256` omitted).
+- Twelve unmistakable printer’s errors verified on scans and marked `[[corr printed|corrected]]`: `p0049` (`may.|may`), `p0063` (`Iooked|looked`), `p0078` (`condemnning|condemning`), `p0094` (`yon|you`), `p0097` (`my|in my`, restoring `in` printed as catchword on `p0096`), `p0098` (`live,|live.`), `p0106` (`Sylvia|Sylvia.`), `p0108` (`Sequel,|Sequel.`), `p0134` (`opprtunity|opportunity`), `p0179` (`hs|his`), `p0198` (`Sylvia.|Sylvia`), `p0251` (`Bracehus|Bracchus`).
+- Magnified crops verified `Clôthes` (`p0026`) is a genuinely cast circumflex sort (kept as printed) and `To SYLVIA.` (`p0230`) uses the standard 1731 italic swash `Y` (fixed misread `STLVIA.` -> `SYLVIA.`). Kept catchword `you` removed at end of `p0015`.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft (direct) | 2026-12-05 | Gemini Pro | 234/256 | 11 batches (`batch-01`–`batch-11`); 22 pages hit recitation filter/fast-bail (`p0142`–`p0149`, `p0179`, `p0181`, `p0214`–`p0225`) |
 | Draft (fallback) | 2026-12-05 | Tesseract + Gemini Pro | 22/256 | `p0142`–`p0149`, `p0179`, `p0181`, `p0214`–`p0225`; fixed 14 initial skipped `.corr` find-string typos -> 0 skipped patches; `normalize.py` changed 67 files; `256/256 complete` |
+| Verify | 2026-12-05 | Gemini Flash | 256/256 | 11 batches; 20 corrections applied, 0 skipped; 14 spots on 12 pages queued for blind judge; 4 unjudged inline markup edits + `p0032` `myself` verified on scans (all 5 confirmed) |
+| Blind judge | 2026-12-05 | Gemini Pro | 12 (14 spots) | 11 verified / 3 draft, all high-confidence; key spots (`p0022`, `p0078`, `p0098`, `p0130`, `p0194`, `p0221`, `p0237`) verified on scans |
+| Stage 4 checks | 2026-12-05 | Main worker | 256/256 | `f↔s` + 60-book corpus OOV sweep, `worddiff.py` (0 dropped lines/words), magnified crop checks, 12 `[[corr]]` marked, HTML preview inspected, preflight PASS except pending `audit`, blind audit prepared (6 pages incl. 2 fallback) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
