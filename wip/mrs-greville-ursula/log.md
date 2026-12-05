@@ -9,7 +9,7 @@ Eligibility: re-checked 2026-12-05:
 - Rule 5: published 1874 (< 1914); author assumed died more than 70 years ago.
 
 ## Status
-Stage reached: Stage 1 complete | Next step: Stage 2 Pro drafting (942 leaves in 38 batches).
+Stage reached: Stage 2 complete (942/942 drafted & normalized) | Next step: Stage 3 independent Flash verification (38 batches prepared in `wip/mrs-greville-ursula/verify/batches/batch-01.md`–`batch-38.md`).
 
 ## Page map
 - **Volume I (`mrsgrevillestory01ursu`, offset 0, 326 leaves `p0000`–`p0325`):**
@@ -36,10 +36,14 @@ Stage reached: Stage 1 complete | Next step: Stage 2 Pro drafting (942 leaves in
 - Drop-head running title `MRS. GREVILLE.` above `CHAPTER I.` on `p0009`, `p1009`, and `p2007` is omitted per repo convention; Volume I/II/III are grouped via `parts` in `book.json`.
 - Chapter openings use a full capital followed by small capitals (`T<sc>he</sc>`, `I<sc>t</sc>`, `A<sc>s</sc>`).
 - Volume II and III title pages (`p1007`, `p2005`) and their blank versos (`p1008`, `p2006`) are transcribed and marked `reading: false` in `divisions` so they remain in JSON only.
+- Recitation filter during Stage 2 direct Pro drafting routed 934 of 942 leaves through `tools/ocr_fallback.py` (local `tesseract` + Gemini Pro JSONL corrections against the scan across 32 chunks); only 5 direct Pro pages (`p0007`, `p0082`, `p0133`, `p0283`, `p0284`) and 3 blank versos (`p0008`, `p1008`, `p2006`) did not use fallback. All 934 fallback pages will be independently verified by Flash in Stage 3 and included in the blind Pro audit in Stage 5, and noted in `book.json` `notes_on_text`.
+- Note for Stage 4 folio check: `p0138` (between printed pp. 129 and 131) appears to print `120` as a misprinted folio on the scan; confirm on magnified crop during Stage 4.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| 1. Setup & scan check | 2026-12-05 | — | 996 scanned / 942 transcribed | 3 vols. UIUC 500 ppi cached in Drive; `images/cover.jpg` from Vol. I title page (`p0007`). |
+| 2. Draft | 2026-12-05 | Gemini Pro (+ Tesseract fallback) | 942/942 | 5 direct Pro (`p0007`, `p0082`, `p0133`, `p0283`, `p0284`), 3 blanks (`p0008`, `p1008`, `p2006`), 934 OCR fallback (`chunk-01`–`chunk-32`). Fixed 12 skipped `.corr` patches (`p0038`, `p0060`, `p0138`, `p0252`, `p1025`, `p1184`, `p2016`, `p2149`, `p2175`, `p2251`, `p2255`, `p2259`) -> 0 skipped patches; `check-draft` 942/942 complete; `normalize.py` complete. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
