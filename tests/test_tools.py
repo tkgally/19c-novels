@@ -627,6 +627,21 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
             self.assertIn("inline markup (<i>/<sc>/<b>) changed by the verifier, applied unjudged: check on the scan (1):", res.stdout)
             self.assertIn("p0001:", res.stdout)
 
+    def test_blockquote_cont_aligned_first_line(self):
+        book, warnings = comp([
+            "[[page 1]]\n\n# Chapter I.\n\n<blockquote>\nFirst line of a quoted letter.\n</blockquote>\n",
+            "[[page 2]]\n\n<blockquote>\n[[cont]][[center]] Postscript.\n[[right]] Jane Doe.\n</blockquote>\n",
+        ])
+        self.assertEqual(warnings, [])
+        q = [b for b in book["divisions"][0]["blocks"] if b["type"] == "quote"]
+        self.assertEqual(len(q), 1)
+        paras = q[0]["paragraphs"]
+        self.assertEqual(len(paras), 3)
+        self.assertEqual(paras[1].get("align"), "center")
+        self.assertEqual(paras[2].get("align"), "right")
+        self.assertEqual(paras[1]["text"], '<pb n="2" leaf="p0002"/>Postscript.')
+        self.assertEqual(paras[2]["text"], "Jane Doe.")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -407,10 +407,9 @@ def _compile_pages(cfg, pages, images=None):
             elif t == "quote":
                 paras = []
                 for x in b["lines"]:
-                    if x.startswith("[[right]]"):
-                        paras.append({"text": conv(x[9:].strip(), b["leaf"]), "align": "right"})
-                    elif x.startswith("[[center]]"):
-                        paras.append({"text": conv(x[10:].strip(), b["leaf"]), "align": "center"})
+                    m = re.match(r"^((?:⟦pb:[^⟧]*⟧)*)\[\[(right|center)\]\]\s*", x)
+                    if m:
+                        paras.append({"text": conv(m.group(1) + x[m.end():], b["leaf"]), "align": m.group(2)})
                     else:
                         paras.append({"text": conv(x, b["leaf"])})
                 nb.update(type="quote", paragraphs=paras)
