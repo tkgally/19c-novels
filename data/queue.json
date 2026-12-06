@@ -1964,8 +1964,9 @@
    "images": 804,
    "setting": "Scottish coast (Edinmouth)",
    "period": "early 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-06: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (_jp2.zip in all 3 volumes; Edinburgh: Printed for John Dick, 1820; vol. 1: 262 images, pp. [1]–243 ending “END OF VOLUME FIRST.”; vol. 2: 258 images, pp. [1]–245 ending “END OF VOLUME SECOND.”; vol. 3: 284 images, pp. [1]–267 ending “FINIS.”; zero internal Delete leaves and zero pagination gaps across all 3 volumes). Rule 2: original English/Scots novel, 1820. Rule 3: not in Project Gutenberg (pg_catalog.csv & web search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google search (“thorough-bred theological sportsmen, their amusement consisted”). Rule 4: Open Library and Google show only the 1820 Edinburgh edition and Forgotten Books POD scan reprints. Rule 5: published before 1914."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-06: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (_jp2.zip in all 3 volumes; Edinburgh: Printed for John Dick, 1820; vol. 1: 262 images, pp. [1]–243 ending “END OF VOLUME FIRST.”; vol. 2: 258 images, pp. [1]–245 ending “END OF VOLUME SECOND.”; vol. 3: 284 images, pp. [1]–267 ending “FINIS.”; zero internal Delete leaves and zero pagination gaps across all 3 volumes). Rule 2: original English/Scots novel, 1820. Rule 3: not in Project Gutenberg (pg_catalog.csv & web search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google search (“thorough-bred theological sportsmen, their amusement consisted”). Rule 4: Open Library and Google show only the 1820 Edinburgh edition and Forgotten Books POD scan reprints. Rule 5: published before 1914.",
+   "started": "2026-12-06"
   },
   {
    "slug": "much-to-blame-opie",
