@@ -4,7 +4,7 @@ IA: `heartofusnovel00sull` (Boston Public Library; 366 leaves total in `_jp2.zip
 Eligibility: re-checked 2026-12-06: complete single-volume 1912 Boston Public Library scan on IA (`_jp2.zip` 164.2 MB, `scandata.xml`, `_djvu.txt`); original English novel by Thomas Russell Sullivan (1849–1916); no free digital reading edition elsewhere; no post-1914 print edition.
 
 ## Status
-Stage reached: Stage 1 complete (fetched, prepared, scan-checked, cached in Google Drive, cover/ornament cropped, Pro draft batches prepared) | Next step: Stage 2 Pro drafting (`wip/heart-of-us-sullivan/draft/batches/batch-01.md`–`batch-15.md`).
+Stage reached: Stage 2 complete (351/351 drafted and normalized: 33 direct Pro + 318 Tesseract/Pro OCR fallback, 0 skipped patches); Stage 3 Flash verification batches prepared | Next step: Stage 3 Flash verification (`wip/heart-of-us-sullivan/verify/batches/batch-01.md`–`batch-15.md`).
 
 ## Page map
 - `p0000` colour card (hidden)
@@ -52,6 +52,8 @@ Scan check: all 10 contact sheets (`sheet-01.jpg`–`sheet-10.jpg`), automated p
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (prep + scan check + Drive cache + crops + draft prep) | 2026-12-06 | — | p0008–p0358 (351) | 366 leaves packed into 11 zips in Drive folder `10GpUqiv5Ds1h31k_XNDzlPon6JmiViTC`; 15 draft batches prepared (`batch-01.md`–`batch-15.md`) |
+| Stage 2a (direct Pro draft) | 2026-12-06 | pro | 33 pages (`p0008`–`p0027`, `p0059`, `p0084`, `p0108`–`p0117`, `p0119`) | Direct Pro drafting hit widespread recitation blocks across body prose; routed remaining 318 leaves to `ocr_fallback.py` |
+| Stage 2b (OCR fallback + normalize + verify prep) | 2026-12-06 | pro (Tesseract + JSONL) | 318 pages (all remaining in `p0008`–`p0358`; recorded in `draft/fallback.json`) | 12 chunks applied cleanly (`0 skipped`); `check-draft` 351/351 complete; `normalize.py` 0 files changed; `prepare-verify` generated 15 batches (`batch-01.md`–`batch-15.md`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
