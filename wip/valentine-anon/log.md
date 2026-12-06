@@ -8,7 +8,7 @@ Eligibility: re-checked 2026-12-06:
 - No real print edition after 1914 (only Gale ECCO / Kessinger scan reprints).
 
 ## Status
-Stage reached: Stage 1 complete (fetched, inspected, cached to Google Drive, cropped, draft batches prepared) | Next step: Stage 2 Pro drafting of 14 batches (`wip/valentine-anon/draft/batches/batch-01.md`–`batch-14.md`).
+Stage reached: Stage 2 complete (340/340 Pro direct drafts checked & normalized, 14 Flash verify batches prepared) | Next step: Stage 3 Flash verification (`wip/valentine-anon/verify/batches/batch-01.md`–`batch-14.md`).
 
 ## Page map
 - Volume I (`bim_eighteenth-century_valentine-a-novel-in-t_1790_1`, `p0000`–`p0165`, 166 leaves):
@@ -34,11 +34,13 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`) and 20 full-s
   - Opening words with a two-line drop initial followed by full capitals (`THESE`, `AND`, `THAT`, `THE`, `OH`, `IN`, `O PARDON`) stay in full capitals, not `<sc>`.
   - Preface (`p0002`–`p0005`) is printed entirely in italic (transcribe with `<i>…</i>` as printed; `render_html` will render long italic passages in roman automatically in reading editions while preserving italics in JSON).
   - Include `[[image: Decorative floral garland tailpiece]]` at the bottom of `p0005`.
+- Stage 4 harmonization checklist: harmonize `# ` letter/section heading italic wrapping across batches (`b04`, `b11`–`b13` wrapped `# ` headings in `<i>…</i>` while others omitted `<i>`), and run `f↔s` proper-name / rare-word sweep + `_djvu.txt` worddiff.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-06 | — | 341 fetched / 340 queued | Cached to Drive, 2 crops verified, 14 draft batches prepared |
+| Stage 2 draft | 2026-12-06 | Gemini Pro | 340/340 | All 14 batches direct, 0 recitation blocks; `normalize.py` changed 0 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
