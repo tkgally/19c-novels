@@ -2054,8 +2054,9 @@
    "images": 602,
    "setting": "Sedgeborough (English provincial town) and London",
    "period": "1870s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-06: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (_jp2.zip in both volumes; London: Samuel Tinsley, 1872; vol. 1: 294 images, pp. [1]–269 continuous ending “END OF VOL I.” before Tinsley ads, zero internal Deletes or gaps; vol. 2: 308 images, pp. [1]–293 continuous ending “THE END.”, zero internal Deletes; scandata mis-OCRed p. 214 on leaf 222 as 216, verified continuous pp. 212–216 in _djvu.txt). Rule 2: original English novel, 1872. Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google search (“his turtle and oysters, his champagne and maraschino”). Rule 4: Open Library and Google show only the 1872 Samuel Tinsley edition and Hansebooks POD scan reprints. Rule 5: published before 1914."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-06: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (_jp2.zip in both volumes; London: Samuel Tinsley, 1872; vol. 1: 294 images, pp. [1]–269 continuous ending “END OF VOL I.” before Tinsley ads, zero internal Deletes or gaps; vol. 2: 308 images, pp. [1]–293 continuous ending “THE END.”, zero internal Deletes; scandata mis-OCRed p. 214 on leaf 222 as 216, verified continuous pp. 212–216 in _djvu.txt). Rule 2: original English novel, 1872. Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google search (“his turtle and oysters, his champagne and maraschino”). Rule 4: Open Library and Google show only the 1872 Samuel Tinsley edition and Hansebooks POD scan reprints. Rule 5: published before 1914.",
+   "started": "2026-12-06"
   },
   {
    "slug": "rachel-armstrong-woolley",
