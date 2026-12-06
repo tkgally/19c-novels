@@ -2083,9 +2083,11 @@
    "images": 296,
    "setting": "Boston and New England",
    "period": "1880s–1890s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-06: Rule 1: complete single-volume 500 ppi Boston Public Library scan on IA (_jp2.zip; Boston & New York: Houghton, Mifflin and Company, 1899 reprint of the 1890 Roberts Brothers first edition; 296 images; zero internal Deletes, zero pagination gaps; prose runs continuously through p. 283 ending “THE END.”). Rule 2: original English novel, 1899 (first published 1890). Rule 3: not in Project Gutenberg (pg_catalog.csv & site search; PG has only 3 children’s books by White), Standard Ebooks, English Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google search (“flies were not so much to be pitied when spiders took so agreeable a shape”). Rule 4: Open Library (OL7540261W) and Google show only 1890/1899 editions, 1970s Wright American Fiction microfilm/microfiche, and POD scan reprints. Rule 5: Eliza Orne White (1856–1947) died over 70 years ago.",
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-06"
   },
   {
    "slug": "heart-of-the-doctor-foster",
