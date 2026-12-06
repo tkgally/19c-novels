@@ -4,7 +4,7 @@ Run: tools/run_tests.sh
 Rules (GEMINI.md): run at the start of every working session and after any edit under tools/;
 every tool bug fixed gets a test here in the same commit; never loosen a test to get a novel published.
 """
-import copy, io, json, os, re, shutil, subprocess, sys, tempfile, unittest, zipfile
+import collections, copy, io, json, os, re, shutil, subprocess, sys, tempfile, unittest, zipfile
 from PIL import Image
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -641,6 +641,16 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
         self.assertEqual(paras[2].get("align"), "right")
         self.assertEqual(paras[1]["text"], '<pb n="2" leaf="p0002"/>Postscript.')
         self.assertEqual(paras[2]["text"], "Jane Doe.")
+
+    def test_rare_forms_long_s_and_li_h(self):
+        corpus = collections.Counter({"might": 80, "passion": 60, "defined": 50, "house": 100})
+        pages = [("p0001", "[[page 1]]\n\nHe miglit feel pasfion when desined at the house.\n")]
+        hits = preflight.check_rare_forms(pages, corpus)
+        joined = "\n".join(hits)
+        self.assertIn("“miglit” — “might”", joined)
+        self.assertIn("“pasfion” — “passion”", joined)
+        self.assertIn("“desined” — “defined”", joined)
+        self.assertNotIn("house", joined)
 
 
 if __name__ == "__main__":

@@ -61,7 +61,7 @@ CHECKS = collections.OrderedDict([
     ("cover",           ("enforce", "images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page")),
     ("accents",         ("observe", "words the book spells with different accents (or with and without): look at each group on the scan")),
     ("misprints",       ("observe", "common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan")),
-    ("rare-forms",      ("observe", "words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan")),
+    ("rare-forms",      ("observe", "words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan")),
     ("title-page",      ("enforce", "the reading editions do not begin with the book's title page (divisions: kind \"titlepage\")")),
     ("contents-reading", ("enforce", "a reading division titled Contents or Table of Contents (printed contents belong in JSON only)")),
     ("hidden-front-reading", ("enforce", "a non-reading kind=\"front\" division titled Dedication, Preface, etc. (silently omitted from reading editions)")),
@@ -437,7 +437,7 @@ def check_missing_stop(pages):
     return out
 
 
-CONFUSABLE = [("n", "u"), ("u", "n"), ("h", "b"), ("b", "h"), ("e", "c"), ("c", "e"), ("i", "l"), ("t", "f")]
+CONFUSABLE = [("n", "u"), ("u", "n"), ("h", "b"), ("b", "h"), ("e", "c"), ("c", "e"), ("i", "l"), ("t", "f"), ("f", "s"), ("s", "f"), ("li", "h")]
 
 
 def _plain_words(pages):
