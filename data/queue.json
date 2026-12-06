@@ -1740,8 +1740,9 @@
    "images": 341,
    "setting": "Continental Europe (Berlin and Germany)",
    "period": "Late 18th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; Printed for W. Lane, Leadenhall-Street, London, 1790; vol. 1: 166 images, pp. [1]–160 continuous ending “END OF THE FIRST VOLUME.”; vol. 2: 175 images, pp. [1]–172 continuous ending cleanly on p. 172 with “FINIS.”); zero scandata gaps, zero Delete leaves, and zero unreadable OCR chunks. Rule 2: original English novel, 1790 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“although so unhappily fatal to his dearest friends” “Valentine” = 0 hits). Rule 4: Open Library and Google show only the 1790 Minerva Press (W. Lane) edition and 2018 Gale ECCO POD scan reprints; no post-1914 non-POD print edition found. Rule 5: published 1790 (< 1914)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; Printed for W. Lane, Leadenhall-Street, London, 1790; vol. 1: 166 images, pp. [1]–160 continuous ending “END OF THE FIRST VOLUME.”; vol. 2: 175 images, pp. [1]–172 continuous ending cleanly on p. 172 with “FINIS.”); zero scandata gaps, zero Delete leaves, and zero unreadable OCR chunks. Rule 2: original English novel, 1790 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“although so unhappily fatal to his dearest friends” “Valentine” = 0 hits). Rule 4: Open Library and Google show only the 1790 Minerva Press (W. Lane) edition and 2018 Gale ECCO POD scan reprints; no post-1914 non-POD print edition found. Rule 5: published 1790 (< 1914).",
+   "started": "2026-12-06"
   },
   {
    "slug": "times-anon",
