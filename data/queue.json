@@ -896,9 +896,11 @@
    "period": "1850s",
    "from": "blog_2021",
    "blog_2021": 16,
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (400 ppi; 372+358+378=1108 images; Bradbury & Evans 1861; Vol. I–III numbered continuously through pp. 348, 340, and 359 ending “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.” with zero internal Delete leaves or pagination anomalies). Rule 2: English novel, 1861. Rule 3: not in Project Gutenberg (pg_catalog.csv & web search), Standard Ebooks, Faded Page, CWW, OBP reading editions, or quoted-phrase Google searches. English Wikisource has an {{incomplete}} hub page (“The silver cord”) indexing the Once a Week serialization (Nov 1860–Aug 1861, 43 parts), of which 83 of 297 Page: files (all of Parts 22–27 and 29–33, plus 6 of 7 pages in Part 28) are missing/empty and most of Parts 1–7 and 13–21 remain unproofread level-1 OCR, so no complete free digital reading edition exists. Rule 4: Open Library & Google show only 1861–62 editions (Bradbury & Evans, Harper, Tauchnitz) and POD scan/OCR reprints (Kessinger, British Library Historical Print Editions, Forgotten Books, Palala, BoD, and General Books LLC ISBN 9781458935762 mislabeled as Cambridge Scholars Publishing on Google Books). Rule 5: Charles William Shirley Brooks (1816–1874) died over 70 years ago.",
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-06"
   },
   {
    "slug": "farnorth-kennedy",
