@@ -1,0 +1,117 @@
+{
+ "id": "sentimental-spy-anon",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "The Sentimental Spy: A Novel",
+ "subtitle": "",
+ "short_title": "The Sentimental Spy",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Lowndes",
+ "year": 1773,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "Provincial England, Oxford, and London",
+ "period": "Mid-18th century (c. 1770s)",
+ "subjects": [
+  "servants",
+  "social satire",
+  "picaresque fiction"
+ ],
+ "summary": "Published anonymously in London in 1773 by T. Lowndes under the running title “The Adventures of a Footman,” this two-volume comic novel follows a country-born footman named William who enters domestic service and observes the households of provincial England, Oxford, and London from below stairs. Passing in turn from a country parson, a dissenting schoolmaster, an apothecary, and an antiquarian maiden lady to an Oxford undergraduate, a college fellow, London merchants, a Scottish fortune-hunter, a pawnbroker, a lawyer, and a fashionable courtier, William records the follies, rivalries, and intrigues of his employers before returning to the country and marrying his former mistress’s niece.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-sentimental-spy-a-n_1773_1",
+  "contributor": "British Library",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-sentimental-spy-a-n_1773_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-sentimental-spy-a-n_1773_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0000-1",
+  "p1000-1"
+ ],
+ "keep_hyphens": [
+  "p0015",
+  "p0176"
+ ],
+ "omitted_from_reading": "The title page of Volume II and the publisher’s play catalogue at the end of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, running titles (“The Adventures of a Footman”), drop-head titles, press figures, and printer’s signatures have been omitted.",
+  "Modern quotation-mark convention has been applied to the multi-paragraph speech continuing on Volume II, p. 83.",
+  "In Volume II, the original printer numbered three consecutive chapters “Chap. XIV.” (pp. 73, 109, and 184, between Chap. XII. and Chap. XVI.); the printed chapter numbers are retained.",
+  "Two duplicate microfilm retake spreads in the Internet Archive scans (Volume I leaves 21–22 repeating pp. 18–19, and Volume II leaves 225–226 repeating pp. 222–223) have been omitted."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  },
+  {
+   "at": "p1261",
+   "kind": "advertisements",
+   "title": "Plays lately printed"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0002",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0021: no page file",
+   "why": "Duplicate microfilm retake of Volume I p. 18 (already transcribed at p0019)."
+  },
+  {
+   "check": "leaves",
+   "match": "p0022: no page file",
+   "why": "Duplicate microfilm retake of Volume I p. 19 (already transcribed at p0020)."
+  },
+  {
+   "check": "leaves",
+   "match": "p1225: no page file",
+   "why": "Duplicate microfilm retake of Volume II p. 222 (already transcribed at p1223)."
+  },
+  {
+   "check": "leaves",
+   "match": "p1226: no page file",
+   "why": "Duplicate microfilm retake of Volume II p. 223 (already transcribed at p1224)."
+  }
+ ]
+}

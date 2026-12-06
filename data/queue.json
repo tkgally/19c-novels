@@ -1720,9 +1720,11 @@
    "images": 506,
    "setting": "London and provincial England",
    "period": "Mid-18th century (c. 1770s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; Printed for T. Lowndes, Fleet-Street, London, 1773; running title “The Adventures of a Footman”; vol. 1: 243 images, pp. [1]–238 continuous ending “END OF THE FIRST VOLUME.” with one duplicate retake spread at leaves 21–22 repeating pp. 18–19; vol. 2: 263 images, pp. [1]–256 continuous ending “FINIS.” before T. Lowndes play catalogue, with one duplicate retake spread at leaves 225–226 repeating pp. 222–223); zero Delete leaves and zero unreadable OCR chunks. Rule 2: original English novel, 1773 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“young people mightily plume themselves with carving out a scheme of life” = 0 hits). Rule 4: Open Library (OL16890957M; distinct from Alice Chetwynd Ley’s 1977 Regency romance of the same title) and Google show only the 1773 T. Lowndes edition and Gale ECCO POD scan reprints; no post-1914 non-POD print edition found. Rule 5: published 1773 (< 1914).",
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-06"
   },
   {
    "slug": "valentine-anon",
