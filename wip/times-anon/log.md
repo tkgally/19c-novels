@@ -4,7 +4,7 @@ IA: `timesnovel01lond` (Vol. I; University of Illinois Urbana-Champaign; 212 lea
 Eligibility: re-checked 2026-12-06: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (`_jp2.zip` in both volumes; London: Printed for Henry Colburn, 1811; Vol. I dedication + preface pp. [iii]–viii, body pp. [1]–186 continuous ending “END OF THE FIRST VOLUME.” + 2 pp. Colburn ads; Vol. II pp. [1]–172 continuous ending “THE END.”). Rule 2: original English domestic/epistolary novel, 1811 (`1700 <= year <= 1913`). Rule 3: no free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase web search (`"in what relates to my beloved pupils" "Sir William Leslie"` = 0 hits). Rule 4: no post-1914 non-POD print edition found. Rule 5: published 1811 (< 1914).
 
 ## Status
-Stage reached: Stage 1 (scan check, Drive cache, cover crop, draft batches prepared) | Next step: Gemini Pro draft transcription (15 batches, 371 leaves).
+Stage reached: Stage 2 (Pro draft 371/371 complete, 0 recitation blocks, normalized; Flash verify 15 batches prepared) | Next step: Gemini Flash second-pass verification (15 batches, 371 leaves).
 
 ## Page map
 Volume I (`timesnovel01lond`, offset 0, 212 leaves `p0000`–`p0211`):
@@ -35,6 +35,7 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`), automated p
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-06 | Gemini Pro | 371 (`p0005`–`p0125`, `p0128`–`p0202`, `p1005`–`p1007`, `p1009`–`p1180`) | 15 batches (`--batch-size 25`), 0 recitation blocks; `check-draft` 371/371 OK; `normalize.py` changed 135 files. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
