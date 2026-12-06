@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_the-sentimental-spy-a-n_1773_1` (Vol. I, 243 leaves)
 Eligibility: re-checked 2026-12-06: Rule 1 complete 2-vol 800 ppi BL microfilm scans on IA (`_jp2.zip` in both vols., zero missing/torn/clipped leaves); Rule 2 original English novel, 1773 (1700–1913); Rule 3 no free digital reading edition on PG, Standard Ebooks, Wikisource, Faded Page, Online Books Page, or Google Search (only subscription ECCO); Rule 4 no post-1914 non-POD print edition (only 1773 T. Lowndes and Gale ECCO POD scan reprints; distinct from Alice Chetwynd Ley’s 1977 Regency romance); Rule 5 published 1773 (< 1914).
 
 ## Status
-Stage reached: Stage 1 complete (scans inspected, cached to Drive, cover/ornaments cropped, Pro draft batches prepared) | Next step: Gemini Pro draft (`batch-01`–`batch-20`).
+Stage reached: Stage 2 draft complete (500/500 pages drafted by Gemini Pro, 0 recitation blocks, normalized; 20 Flash verify batches prepared) | Next step: Gemini Flash second-pass verification (`batch-01`–`batch-20`).
 
 ## Page map
 - **Volume I (`p0000`–`p0242`, 243 leaves):**
@@ -31,6 +31,7 @@ Scan check: all 13 contact sheets, PIL pixel-extent height/aspect scan across al
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-06 | Gemini Pro (`pro`) | 500 | 20 batches of 25 (`p0000`–`p0020`, `p0023`–`p0241`, `p1000`–`p1224`, `p1227`–`p1261`); 0 recitation blocks; `check-draft` 500/500; `normalize.py` changed 45 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
