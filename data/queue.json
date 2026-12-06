@@ -2106,8 +2106,9 @@
    "images": 364,
    "setting": "Boston (Beacon Hill and theatrical circles)",
    "period": "1870s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-06: Rule 1: complete single-volume 360 ppi Boston Public Library scan on IA (_jp2.zip; Boston & New York: Houghton Mifflin Company, 1912; 364 images; zero internal Deletes, zero pagination gaps; prose runs continuously through Epilogue ending cleanly on p. 333 “THE END” before publisher ads). Rule 2: original English novel, 1912. Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google search (“Think of me as waiting there, always in the dark, always unchanged”). Rule 4: Open Library (OL7721552W, OL12201195W) and Google show only the 1912 Houghton Mifflin edition, a 1995 Musson microform record, and Forgotten Books/Kessinger POD scan reprints. Rule 5: Thomas Russell Sullivan (1849–1916) died over 70 years ago."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-06: Rule 1: complete single-volume 360 ppi Boston Public Library scan on IA (_jp2.zip; Boston & New York: Houghton Mifflin Company, 1912; 364 images; zero internal Deletes, zero pagination gaps; prose runs continuously through Epilogue ending cleanly on p. 333 “THE END” before publisher ads). Rule 2: original English novel, 1912. Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google search (“Think of me as waiting there, always in the dark, always unchanged”). Rule 4: Open Library (OL7721552W, OL12201195W) and Google show only the 1912 Houghton Mifflin edition, a 1995 Musson microform record, and Forgotten Books/Kessinger POD scan reprints. Rule 5: Thomas Russell Sullivan (1849–1916) died over 70 years ago.",
+   "started": "2026-12-06"
   }
  ],
  "rejected": [

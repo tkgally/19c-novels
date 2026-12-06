@@ -1,0 +1,86 @@
+{
+ "id": "heart-of-us-sullivan",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "The Heart of Us: A Novel",
+ "subtitle": "",
+ "short_title": "The Heart of Us",
+ "authors": [
+  {
+   "name": "T. R. Sullivan",
+   "sort": "Sullivan, T. R.",
+   "born": 1849,
+   "died": 1916
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton Mifflin Company",
+ "year": 1912,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Boston (Beacon Hill and theatrical circles)",
+ "period": "1870s",
+ "subjects": [
+  "Boston",
+  "Beacon Hill",
+  "theatre",
+  "courtship",
+  "social life and customs"
+ ],
+ "summary": "A novel by Boston writer and dramatist Thomas Russell Sullivan (1849–1916), set in Boston’s Beacon Hill society and theatrical circles during the 1870s. Staunton Ives, a young clerk in John Ashley’s mercantile firm with ambitions for the stage, translates a French one-act play for manager Barnicoat Bradish of the Temple Theatre. Drawn between the theatre world of veteran actor Adam Jarvis and the domestic circle of Beacon Hill—including Ashley’s niece Dorothy, the detached clubman Humphrey Kelton, and society figure Alice Orbitt—Ives faces professional and romantic choices as his playwriting ventures test his standing in both worlds.",
+ "source": {
+  "ia_identifier": "heartofusnovel00sull",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   365
+  ]
+ },
+ "ornaments": [
+  "p0011-1"
+ ],
+ "omitted_from_reading": "The list of works by the author, the half-title, the printed table of contents, the Riverside Press printer’s colophon, and the six pages of Houghton Mifflin publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the first edition (Boston and New York: Houghton Mifflin Company, The Riverside Press, Cambridge, February 1912)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Works by T. R. Sullivan and Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0351",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  },
+  {
+   "at": "p0353",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisements"
+  }
+ ]
+}
