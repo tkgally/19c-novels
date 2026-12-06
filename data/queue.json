@@ -1869,9 +1869,11 @@
    "images": 338,
    "setting": "Western Canada (Saskatchewan and the Pembina Valley, Manitoba)",
    "period": "1885 (North-West Rebellion)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume Fisher Rare Book Library (University of Toronto) scan on IA (_jp2.zip; 360 ppi; 338 images; James Nisbet & Co., London, 1913; illustrated by Arthur Twidle); Arabic pagination runs continuously pp. [1]–280 ending cleanly on p. 280 (“Ah, that horse! that prodigal horse!”) with Morrison & Gibb colophon before Nisbet’s publisher catalogue, with zero page_numbers.json gaps and zero Delete leaves (three scandata leaf-offset shifts correspond to inserted illustration plates). Rule 2: original English novel, 1913 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page / PG Canada, Online Books Page, or quoted-phrase Google Search (“Saskatchewan would have been well rid of two such chuckle-heads” = 0 hits). Rule 4: Open Library (OL39412828W / OL7859098W) and Google show only the 1913 James Nisbet / Bell & Cockburn first edition; no post-1914 non-POD print edition found. Rule 5: John Mackie (1862–1939) and illustrator Arthur Twidle (1865–1936) died more than 70 years ago (< 1914).",
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-06"
   }
  ],
  "rejected": [
