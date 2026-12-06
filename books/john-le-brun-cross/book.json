@@ -1,0 +1,115 @@
+{
+ "id": "john-le-brun-cross",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "The Adventures of John Le-Brun",
+ "subtitle": "Containing a Surprising Series of Entertaining Accidents in His Own Life",
+ "short_title": "The Adventures of John Le-Brun",
+ "authors": [
+  {
+   "name": "Richard Cross",
+   "sort": "Cross, Richard",
+   "died": 1760
+  }
+ ],
+ "place": "London",
+ "publisher": "G. Hawkins and T. Cooper",
+ "year": 1740,
+ "volumes": 2,
+ "edition_statement": "1740 reissue (first published 1739), in two volumes",
+ "setting": "London, Bath, Chester, and Dublin",
+ "period": "1730s",
+ "subjects": [
+  "picaresque fiction",
+  "London society",
+  "gambling",
+  "servants and masters",
+  "inset histories"
+ ],
+ "summary": "Published in two volumes in London by Richard Cross (d. 1760), prompter at the Theatre Royal, Drury Lane, “The Adventures of John Le-Brun” is a first-person picaresque novel set chiefly in London, Bath, Chester, and Dublin during the 1730s. Orphaned at twelve, John Le-Brun enters domestic service, moves through coffee-houses, polite company, and gaming tables, and travels to Bath and Ireland after losing his patron and his winnings. Alongside his shifting fortunes, schemes, and eventual marriage, the narrative incorporates inset histories told by fellow travellers and acquaintances in England, Spain, France, and Algiers.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-adventures-of-john-l_cross-richard_1740_1",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-adventures-of-john-l_cross-richard_1740_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-adventures-of-john-l_cross-richard_1740_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0008-1",
+  "p0018-1",
+  "p1006-1"
+ ],
+ "keep_hyphens": [],
+ "omitted_from_reading": "The title page of Volume II and the printed tables of contents of both volumes are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the two-volume 1740 London reissue (Printed for G. Hawkins and T. Cooper; microfilm scan via the Internet Archive of the American Antiquarian Society copy), combined into a single digital volume with Volume I and Volume II as parts.",
+  "The printer’s long s (ſ) is modernized to s. Bottom-right catchwords, printer’s signatures, drop-head titles above Chapter I of each volume, library stamps, and shelfmarks are omitted. Left-margin running opening quotation marks in extended speeches are replaced by modern opening and closing quotation marks.",
+  "Three decorative woodcut headpieces (at the Preface and Chapter I of each volume) are cropped from the scans and included; the heavily stamped Dedication headpiece and the ornaments on the JSON-only Contents pages are omitted.",
+  "Eighteenth-century spellings, capitalization, and punctuation are preserved as printed, as are Volume I’s original chapter numbering (jumping directly from Chap. II to Chap. IV in both the body text and printed Contents) and the original mispaginations (Volume I p. 97 printed as “9”; Volume II pp. 102–103, 106–107, 110–111, 114–115, and 118–119 printed as 202–203, 206–207, 210–211, 214–215, and 218–219; p. 142 printed after p. 143; and p. 200 printed on two consecutive leaves).",
+  "On Volume II p. 179 (p1184), three initial letters clipped at the inner gutter (“t,” “t,” and “a” in “the,” “to,” and “and”) are supplied from context and marked in the JSON.",
+  "Ninety-two unmistakable printer’s errors (dropped, doubled, transposed, turned, or wrong-fount letters, run-together words, repeated words, and stray periods) are corrected in the reading editions and recorded in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0008",
+   "kind": "preface",
+   "title": "The Preface"
+  },
+  {
+   "at": "p0014",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents of the First Volume"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p1002",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents of the Second Volume"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0018",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1006",
+   "title": "Volume II"
+  }
+ ]
+}
