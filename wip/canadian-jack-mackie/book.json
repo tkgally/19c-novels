@@ -29,15 +29,17 @@
   "frontier adventure",
   "illustrated novels"
  ],
- "summary": "John Mackie (1862–1939) served in the North-West Mounted Police in Western Canada before writing adventure novels drawn from his frontier experience. Set in Manitoba and Saskatchewan during the North-West Rebellion of 1885, “Canadian Jack” follows young settler John “Jack” Irwin from the Pembina Valley as he volunteers alongside Sergeant Pollock of the Mounted Police and Irish recruit Terence O’Donohue to carry urgent dispatches by dog-team across hostile territory to Battleford and Fort Pitt. Along the way they face an attack on a snowbound outpost, enlist the help of the eccentric dwarf Pepin Quesnelle and his tame bear, slip through rebel lines, and escort settlers down the thawing Saskatchewan River. This edition includes all four original illustrations by Arthur Twidle.",
+ "summary": "John Mackie (1862–1939) served in the North-West Mounted Police in Western Canada before writing adventure novels drawn from his frontier experience. Set in Manitoba and Saskatchewan during the North-West Rebellion of 1885, “Canadian Jack” follows young settler John “Jack” Irwin from the Pembina Valley as he volunteers alongside Sergeant Pollock of the Mounted Police and Irish recruit Terence O’Donohue to carry urgent dispatches by dog-team across hostile territory to Battleford and Fort Pitt. Along the way they face an attack on a snowbound outpost, enlist the help of the eccentric dwarf Pepin Quesnelle with his tame bear, slip through rebel lines, and escort settlers down the thawing Saskatchewan River. This edition includes all four original illustrations by Arthur Twidle.",
  "source": {
   "ia_identifier": "canadianjack00mack",
   "contributor": "Fisher - University of Toronto",
   "hidden_leaves": [0, 337]
  },
- "omitted_from_reading": "The half-title, the blank versos and blank plate faces, the printed table of contents, the list of illustrations, and the forty pages of separately paginated James Nisbet & Co. publisher’s catalogues at the end of the volume are omitted from the reading editions.",
+ "omitted_from_reading": "The half-title, the blank versos, the blank plate faces, the printed table of contents, the list of illustrations, and the forty pages of separately paginated James Nisbet & Co. publisher’s catalogues at the end of the volume are omitted from the reading editions.",
  "notes_on_text": [
   "Transcribed from the 1913 James Nisbet & Co., Limited first edition (London, printed by Morrison & Gibb Limited, Edinburgh), including all four original plates by Arthur Twidle (two in colour and two in monochrome sepia).",
+  "The drop-head book title (“CANADIAN JACK”) printed above Chapter I on p. 9 is omitted so that the reading editions open with the title page.",
+  "Four unmistakable printer’s errors are corrected and marked inline: “IJI.” for “III.” in the printed Contents (p. 7), a stray opening quotation mark before “That’s” (p. 40), “acplishments” for “accomplishments” (p. 61), and a missing closing quotation mark after “provisions.” (p. 65).",
   "Ten pages that triggered an automated output filter during direct drafting (leaves p0195–p0204, printed pp. 185–194) were drafted via local Tesseract OCR corrected against the scans by Gemini Pro, independently verified letter-by-letter by Gemini Flash, and included in the blind sampled audit."
  ],
  "history": [
@@ -82,5 +84,8 @@
  ],
  "frontispiece": [
   "p0008-1"
+ ],
+ "keep_hyphens": [
+  "p0249"
  ]
 }

@@ -4,7 +4,7 @@ IA: `canadianjack00mack` (Fisher - University of Toronto; 338 leaves; 360 ppi; J
 Eligibility: re-checked 2026-12-06 — complete 338-leaf scan, continuous printed pagination pp. [1]–280 (`p0005`–`p0292`) with zero missing, duplicated, clipped, or illegible leaves; all four Arthur Twidle illustration plates listed in the List of Illustrations (`p0014`) are present; original English novel published 1913; no free digital reading edition and no post-1914 non-POD print edition; author (1862–1939) and illustrator (1865–1936) satisfy the pre-1914 rule.
 
 ## Status
-Stage reached: Stage 2 complete (288/288 drafted & normalized; 12 Flash verify batches prepared) | Next step: Stage 3 Gemini Flash second-pass verification (`wip/canadian-jack-mackie/verify/batches/`).
+Stage reached: Stage 4 complete (preflight clean: 0 failures except pending audit; `worddiff` 0 dropped words; blind audit prepared for 6 pages including fallback `p0196`) | Next step: Stage 5a blind Gemini Pro audit (`wip/canadian-jack-mackie/audit/blind/INSTRUCTIONS.md`).
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -72,6 +72,8 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`) and 20 full-s
 | Fetch & prep | 2026-12-06 | — | 338 leaves | IA `canadianjack00mack` fetched, 9 contact sheets & 20 full-size leaves inspected, cached in Drive (`1pus_drFQx-wkQ7QbHG2xGoqCAL7sn48Z`), 5 images cropped & verified. |
 | Draft | 2026-12-06 | Gemini Pro | 278 leaves | Direct drafting across 12 batches (`p0005`–`p0292`, excluding `p0195`–`p0204` after 2 recitation blocks on `p0195`–`p0196` in batch-08). |
 | Draft fallback | 2026-12-06 | Tesseract + Gemini Pro | 10 leaves (`p0195`–`p0204`) | `ocr_fallback.py` JSONL corrections against scans (0 skipped patches); `check-draft` 288/288 complete; `normalize.py` changed 72 files. |
+| Verify (2nd pass) | 2026-12-06 | Gemini Flash | 288 leaves | 12 batches complete; `apply-verify` applied 9 corrections (0 skipped); `review.py` flagged 6 unjudged edits (`p0120` `[[cont]]` + 5 italic `!`/`?` on `p0164`, `p0171`, `p0178`, all 6 confirmed on magnified crops) and 3 spots on 3 pages prepared for blind Pro judge. |
+| Blind judge & Stage 4 | 2026-12-06 | Gemini Pro | 3 spots + full book | Judge resolved 3 spots (`draft: 1, verified: 2`); crop-checked all 3 (restored hyphenated `horse-flesh` on `p0208` matching 3 mid-line occurrences; kept comma on `p0220`; restored single em-dash `—` on `p0240`). `worddiff.py`: 0 dropped body words/lines across 57,066 words. Marked 4 printer’s errors (`p0013` `IJI.`, `p0048` stray `“`, `p0069` `acplishments`, `p0073` missing `”`), fixed `MAN’S` (`p0009`), italic `!` (`p0158`, `p0185`), added `keep_hyphens: ["p0249"]`. `preflight.py`: all enforced checks pass (0 fatals/errors/warnings in `epubcheck`, LibreOffice ODT OK; only `audit` pending). Blind audit prepared on 6 random pages (`p0019`, `p0038`, `p0131`, `p0135`, `p0196`, `p0218` — includes fallback page `p0196`). |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

@@ -1,0 +1,35 @@
+{
+ "p0208": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "And their horseflesh is done",
+   "replace": "And their horse-flesh is done",
+   "draft": " their horseflesh is don",
+   "verified": " their horse-flesh is don",
+   "context": " couldn’t raise a sound team of dogs now if they wanted to. And their horseflesh is done for.” ⏎  ⏎ “Bedad, and I’m thinkin’ some av them fellers will n"
+  }
+ ],
+ "p0220": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Glory to goodness! there’s",
+   "replace": "Glory to goodness, there’s",
+   "draft": " to goodness! there’s",
+   "verified": " to goodness, there’s",
+   "context": " you awake. You’ll feel better when once you’ve started.” ⏎  ⏎ “Glory to goodness! there’s some moonlight!” observed Terence O’Donohue. “D’ye hear the"
+  }
+ ],
+ "p0240": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Garrison—Fort",
+   "replace": "Garrison——Fort",
+   "draft": "Garrison—Fort",
+   "verified": "Garrison——Fort",
+   "context": "[[page 228]] ⏎  ⏎ # Chapter XIV ⏎  ⏎ [[subtitle]] A Brave Little Garrison—Fort Pitt ⏎  ⏎ W<sc>hen</sc> Jack saw the little garrison of Fort Pi"
+  }
+ ]
+}
