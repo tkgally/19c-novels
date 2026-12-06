@@ -4,7 +4,7 @@ IA: `paulreddingtaleo00read` (The Library of Congress; 160 leaves; Second Editio
 Eligibility: re-checked 2026-12-06 (and 2026-12-05 in queue): Rule 1: complete 300 ppi `_jp2.zip` scan with zero missing, duplicated, torn, clipped, or illegible text leaves; Rule 2: original English novel published 1845 (`1700 <= year <= 1913`); Rule 3: no free digital reading edition elsewhere; Rule 4: no post-1914 non-POD print edition; Rule 5: published before 1914 (author 1822–1872).
 
 ## Status
-Stage reached: Stage 2 complete (145/145 Pro direct draft normalized; 6 Flash verify batches prepared) | Next step: Second-pass verification (`Model: "flash"`).
+Stage reached: Stage 4 complete (preflight 0 enforced errors except awaiting `audit`; blind audit prepared) | Next step: Blind sampled audit (`Model: "pro"`).
 
 ## Page map
 - `p0000` colour card (`hidden_leaves`)
@@ -44,6 +44,9 @@ Scan check: all 4 contact sheets (`sheet-01.jpg`–`sheet-04.jpg`) and 16 full-s
 |---|---|---|---|---|
 | Fetch & cache | 2026-12-06 | — | 160 leaves | Cached in Drive subfolder `paul-redding-read` (`1UHnd3CwrOZtOPJyfljy9OXzjWfVxsgcI`, 4 parts, 24.7 MB) |
 | Draft | 2026-12-06 | Gemini Pro | 145 (`p0007`–`p0151`) | 6 batches; 145/145 drafted directly, 0 recitation blocks; `normalize.py` updated 19 files |
+| Verify | 2026-12-06 | Gemini Flash | 145 (`p0007`–`p0151`) | 6 batches; 3 corrections applied, 0 skipped, 0 unjudged `[[cont]]`/inline-markup changes |
+| Judge | 2026-12-06 | Gemini Pro | 3 spots (3 pages) | 2 verified (`p0115`/`p0125` `[[page ?]]`), 1 draft (`p0139` `countenence`); 2× crop showed `p0139` actually prints `countenance.`, fixed directly |
+| Stage 4 QA | 2026-12-06 | — | 145 | `worddiff.py` 0 dropped words/lines; fixed uniform-cap `<sc>` on `p0007`/`p0011`; marked 6 crop-verified printer errors (`p0008`, `p0027`, `p0039`, `p0069`, `p0103`, `p0132`); added `keep_hyphens: ["p0055"]`; all enforced preflight checks pass (awaiting `audit`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

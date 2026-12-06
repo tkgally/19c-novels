@@ -27,14 +27,17 @@
     "young artist",
     "mystery"
   ],
-  "summary": "Thomas Buchanan Read (1822–1872) was an American poet, portrait painter, and novelist born in Chester County, Pennsylvania. Set along the Brandywine Creek and in Philadelphia in the early nineteenth century, Paul Redding follows a young orphan raised in the country who travels to the city to pursue painting after a mysterious, haunted stranger visits the Half-Way House tavern. In Philadelphia, Paul encounters eccentric artists and satirists, befriends the Quaker Nathaniel Munson and his ward Edith, and gradually uncovers the hidden crime connecting his own parentage to Munson and the troubled wanderer Fitful.",
+  "summary": "Thomas Buchanan Read (1822–1872) was an American poet, portrait painter, and novelist born in Chester County, Pennsylvania. Set along the Brandywine Creek and in Philadelphia in the early nineteenth century, Paul Redding follows a young orphan raised in the country who travels to the city to pursue painting after a haunted stranger visits the Half-Way House tavern. In Philadelphia, Paul meets eccentric artists, lodges with the Quaker Nathaniel Munson, befriends Munson’s ward Edith, and gradually uncovers the hidden crime connecting his own parentage to Munson and the troubled wanderer Fitful.",
   "source": {
     "ia_identifier": "paulreddingtaleo00read",
     "contributor": "The Library of Congress",
     "hidden_leaves": [0, 159]
   },
   "omitted_from_reading": "The bound-in 1845 paper wrapper and music advertisement, the half-title, and the seven pages of Abel Tompkins advertisements at the end are in the JSON only.",
-  "notes_on_text": [],
+  "notes_on_text": [
+    "Original 1845 American spellings, dialect (including Pennsylvania German and rustic speech), period forms (such as “agoing,” “pityfully,” “acmé,” and “hav’nt”), and punctuation have been kept as printed. Six unmistakable printer’s errors (turned, dropped, or added letters in “Speckuncront,” “contined,” “solicituous,” “your’re,” and “aud,” and a comma for a period in “J. C, Morgan” on the wrapper advertisement) are corrected inline and recorded with their printed readings in the JSON edition."
+  ],
+  "keep_hyphens": ["p0055"],
   "history": [
     {
       "version": 1,
