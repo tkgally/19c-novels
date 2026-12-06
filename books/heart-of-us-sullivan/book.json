@@ -27,7 +27,7 @@
   "courtship",
   "social life and customs"
  ],
- "summary": "A novel by Boston writer and dramatist Thomas Russell Sullivan (1849–1916), set in Boston’s Beacon Hill society and theatrical circles during the 1870s. Staunton Ives, a young clerk in John Ashley’s mercantile firm with ambitions for the stage, translates a French one-act play for manager Barnicoat Bradish of the Temple Theatre. Drawn between the theatre world of veteran actor Adam Jarvis and the domestic circle of Beacon Hill—including Ashley’s niece Dorothy, the detached clubman Humphrey Kelton, and society figure Alice Orbitt—Ives faces professional and romantic choices as his playwriting ventures test his standing in both worlds.",
+ "summary": "Published in 1912 by Boston writer and dramatist Thomas Russell Sullivan (1849–1916), The Heart of Us is set in 1870s Boston among Beacon Hill society and theatrical circles. Staunton Ives, a young clerk in banker John Ashley’s firm who writes plays after business hours, translates a one-act piece for manager Barnicoat Bradish of the Temple Theatre. Drawn between the stage circle of veteran actor Adam Jarvis and the household of Beacon Hill—including Ashley’s niece Dorothy, the older clubman Humphrey Kelton, and society figure Alice Orbitt—Ives faces competing loyalties when his theatrical work collides with a promised business partnership and an undeclared courtship.",
  "source": {
   "ia_identifier": "heartofusnovel00sull",
   "contributor": "Boston Public Library",
@@ -41,7 +41,9 @@
  ],
  "omitted_from_reading": "The list of works by the author, the half-title, the printed table of contents, the Riverside Press printer’s colophon, and the six pages of Houghton Mifflin publisher’s advertisements are in the JSON only.",
  "notes_on_text": [
-  "Transcribed from the first edition (Boston and New York: Houghton Mifflin Company, The Riverside Press, Cambridge, February 1912)."
+  "Transcribed from the first edition (Boston and New York: Houghton Mifflin Company, The Riverside Press, Cambridge, February 1912).",
+  "Leaves p0028–p0058, p0060–p0083, p0085–p0107, p0118, and p0120–p0358 (318 pages) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py); all 351 transcribed leaves went through independent Gemini Flash second-pass proofreading, blind Gemini Pro judging, and magnified scan-crop verification.",
+  "Original 1912 American spellings, diaereses, and period forms (such as “Gingko,” “mediæval,” “reëstablish,” “reëchoed,” “canceled,” and “theatre”) are kept as printed."
  ],
  "history": [
   {
@@ -71,7 +73,7 @@
    "kind": "contents"
   },
   {
-   "at": "p0351",
+   "at": "p0352",
    "kind": "back",
    "reading": false,
    "title": "Colophon"
