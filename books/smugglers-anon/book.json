@@ -1,0 +1,135 @@
+{
+ "id": "smugglers-anon",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "The Smugglers",
+ "subtitle": "A Tale, Descriptive of the Sea-Coast Manners of Scotland",
+ "short_title": "The Smugglers",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "Edinburgh",
+ "publisher": "J. Dick",
+ "year": 1820,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Scottish east coast (Edinmouth) and Edinburgh",
+ "period": "Early nineteenth century",
+ "subjects": [
+  "Scotland",
+  "smuggling",
+  "coastal villages",
+  "Scots dialect",
+  "manners"
+ ],
+ "summary": "Published anonymously in three volumes in Edinburgh in 1820, The Smugglers is a tale of life along the eastern coast of Scotland, centring on the fictional seaport village of Edinmouth and its surrounding estates. Its cast includes local smugglers and townspeople—among them the Jacobite innkeeper Eneas M‘Bain, the merchant Duncan M‘Groul, and the seaman Captain Thomson—alongside the cavalry officer Captain Bruce, the young medical student Henry Martin, and the orphaned Miss Mary Stewart. Moving between coastal smuggling expeditions, village assemblies, theological and political debates, and family inheritance disputes in Edinburgh and France, the novel portrays early nineteenth-century Scottish provincial manners in both standard English and Scots dialogue.",
+ "source": {
+  "ia_identifier": "smugglerstaledes01edin",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   259,
+   260,
+   261,
+   262,
+   263
+  ],
+  "items": [
+   {
+    "ia_identifier": "smugglerstaledes01edin",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     259,
+     260,
+     261,
+     262,
+     263
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "smugglerstaledes02edin",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     255,
+     256,
+     257,
+     258,
+     259
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "smugglerstaledes03edin",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     281,
+     282,
+     283,
+     284,
+     285
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The Volume I half-title and the half-title, title pages, and printer’s imprint leaves of Volumes II and III are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously in three volumes in 1820 (Edinburgh: Printed for J. Dick, High-Street; printed by W. Aitchison), and combined here into a single digital volume with Volumes I, II, and III as Parts preserving each volume’s own chapter numbering.",
+  "Original chapter and section numbering quirks are retained as printed: Volume I prints two headings numbered “Chapter XVI.” (pp. 198 and 236); Volume II begins body pagination at unnumbered p. [5] (counting the front matter as pp. [1]–[4]), skips from “Chapter V.” to “Chapter VII.” (p. 81), and prints “Chapter XVI.” after “Chapter XVII.” (p. 236); Volume III switches chapter headings from “Chapter” to “Chap.” from Chapter IV onward (p. 48) and skips from “No. 6.” to “No 8.” (p. 72) in the numbered letters of Chapter IV.",
+  "Two misprinted page numbers in the source scans are recorded as printed in the page markers: p. 179 for 197 in Volume I (p0205) and p. 552 for 252 in Volume III (p2258).",
+  "On Volume II, p. 143 (p1147), the original printing leaves an uninked blank space between “on board the” and “the day she sailed” where a vessel’s name was omitted; the printed wording is preserved.",
+  "Original 1820 Scottish printing conventions are retained, including Scots dialect, period spellings (such as “shew,” “expence,” “Scotish,” “connexion,” and “guager”), titles without full stops (“Mr,” “Mrs,” “Dr,” and “St”), and turned apostrophes in Scottish names (“M‘Bain,” “M‘Groul,” and “M‘Naughton”). Unmistakable printer’s errors—turned or dropped letters, doubled words, and missing or stray punctuation and quotation marks—are corrected in the reading editions and recorded with their printed forms in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2007",
+   "title": "Volume III"
+  }
+ ]
+}
