@@ -25,7 +25,7 @@
   "Second Silesian War",
   "Prussia"
  ],
- "summary": "Published anonymously in two volumes in London in 1790 by William Lane, Valentine is an original English novel combining third-person narrative sections and correspondence, set in Berlin, Magdeburg, Staudenz, and Prussian military camps during the Second Silesian War of 1745. Opening on the field after the Battle of Sorr, where the young Prussian officer Valentine rescues the wounded Ensign Woolstan, the novel follows Valentine’s secret attachment to Isabella—the ward betrothed to his elder brother Orlando—alongside the fortunes of the widowed Baroness Woolstan, her ward Eleanor, Baron Schwerin, and Bertha through the campaigns culminating at the Battle of Kesselsdorf. The two original volumes are combined here into a single digital edition.",
+ "summary": "Published anonymously in two volumes in London in 1790 by William Lane, Valentine is an English novel combining third-person narrative sections and correspondence, set in Berlin, Magdeburg, Staudenz, and Prussian military camps during the Second Silesian War of 1745. Opening on the field after the Battle of Sorr, where the young Prussian officer Valentine rescues the wounded Ensign Woolstan, the story follows Valentine’s secret attachment to Isabella—the ward betrothed to his elder brother Orlando—alongside the fortunes of the widowed Baroness Woolstan, her ward Eleanor, Baron Schwerin, and Bertha through the campaigns culminating at the Battle of Kesselsdorf. The two original volumes are combined here into a single digital edition.",
  "source": {
   "ia_identifier": "bim_eighteenth-century_valentine-a-novel-in-t_1790_1",
   "contributor": "Internet Archive",
@@ -49,7 +49,12 @@
   "p0005-1"
  ],
  "omitted_from_reading": "The blank title-page versos and the title page of Volume II are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Published anonymously in two volumes in London in 1790 by William Lane; combined here into a single digital volume with Volumes I and II as parts.",
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, running heads, drop-head titles (“VALENTINE, A NOVEL.”) at the opening of each volume, printer’s signatures, press figures, and British Museum acquisition stamps (“4 DE 58”) have been omitted.",
+  "A decorative floral garland tailpiece at the close of the Preface (p. iv / p0005) has been cropped from the scan and included.",
+  "Eighteenth-century spellings, proper-name variants (such as Waesneri/Wasneri and Buckendoff/Buckendorff), and unclosed opening quotation marks in reported or direct speech are preserved as printed. On Volume I p. 13 (p0018), the leading “1” of the page number failed to ink and reads “3” in the scan. Eighteen unmistakable printer’s errors are marked in the JSON and corrected in the reading editions."
+ ],
  "history": [
   {
    "version": 1,

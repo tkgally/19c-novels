@@ -8,7 +8,7 @@ Eligibility: re-checked 2026-12-06:
 - No real print edition after 1914 (only Gale ECCO / Kessinger scan reprints).
 
 ## Status
-Stage reached: Stage 2 complete (340/340 Pro direct drafts checked & normalized, 14 Flash verify batches prepared) | Next step: Stage 3 Flash verification (`wip/valentine-anon/verify/batches/batch-01.md`–`batch-14.md`).
+Stage reached: Stage 4 complete (preflight 0 to fix except waiting on `audit`), Stage 5a blind audit prepared (`p0137`, `p0155`, `p1025`, `p1039`, `p1095`, `p1144`) | Next step: fresh blind Pro auditor on `wip/valentine-anon/audit/blind/INSTRUCTIONS.md`.
 
 ## Page map
 - Volume I (`bim_eighteenth-century_valentine-a-novel-in-t_1790_1`, `p0000`–`p0165`, 166 leaves):
@@ -28,19 +28,21 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`) and 20 full-s
 - Drive cache: 341 leaves packed into 12 zip parts and uploaded to Drive subfolder `1xAVArJUMJWYsBLg-aoH7_HstdKPXQXK8` (`valentine-anon`).
 - Images cropped and visually verified: `images/cover.jpg` (585×1000, Vol. I title page `p0000`, no outer cover in microfilm scan) and `images/p0005-1.jpg` (600×275, floral garland tailpiece at end of Preface `p0005`).
 - Transcription leaf range: `p0000-p0165,p1000-p1173` (340 leaves; trailing blank `p1174` omitted).
-- Typography notes for drafters:
-  - Long `ſ` throughout → modern `s` (watch proper names such as `Waesneri`/`Wasneri`, `Woolstan`, `Isabella`, `Kesselsdorf`, `Staudents`/`Staudenz`).
-  - Omit bottom-right catchwords, running heads (`VALENTINE.`, `PREFACE.`), drop-head titles (`VALENTINE, / A NOVEL.` on `p0006` and `p1002`), printer’s signatures (`a`, `VOL. I. B`, `C 2`, `VOL. II. B`, etc.), press figures (`17`), and British Museum date stamps (`4 DE 58`).
-  - Opening words with a two-line drop initial followed by full capitals (`THESE`, `AND`, `THAT`, `THE`, `OH`, `IN`, `O PARDON`) stay in full capitals, not `<sc>`.
-  - Preface (`p0002`–`p0005`) is printed entirely in italic (transcribe with `<i>…</i>` as printed; `render_html` will render long italic passages in roman automatically in reading editions while preserving italics in JSON).
-  - Include `[[image: Decorative floral garland tailpiece]]` at the bottom of `p0005`.
-- Stage 4 harmonization checklist: harmonize `# ` letter/section heading italic wrapping across batches (`b04`, `b11`–`b13` wrapped `# ` headings in `<i>…</i>` while others omitted `<i>`), and run `f↔s` proper-name / rare-word sweep + `_djvu.txt` worddiff.
+- Stage 4 harmonization & scan-crop verification:
+  - Harmonized all 23 italic-wrapped `# ` letter headings to plain title case across both volumes; moved parentheses outside `<i>…</i>` on `p0076` `(<i>Inclosed in the foregoing Letter</i>)`; changed uniform-height capitals `S<sc>ir</sc>,` to `SIR,` on `p1003` and `p1004`.
+  - `worddiff.py` across Vol. I (`p0`) and Vol. II (`p1`) confirmed 0 dropped lines or words.
+  - Corpus-backed `f↔s` and OOV proper-name sweep + magnified crops caught 2 real transcription errors (`p0017` `Nackbod`→`Nackhod`, `p1172` `miglit`→`might`), confirmed 18th-c variants (`Buckendoff` on `p0074`/`p0075`/`p0143`, `Inhalt` on `p1063`, `Neisso` on `p1107`, `Rivchanaw` on `p0072`, `archieves`, `exceded`, `proceded`, `alloted`), and identified 15 additional unmistakable 1790 printer’s errors (total 18 `[[corr]]` across the novel, all crop-verified).
+  - Checked all preflight observe lists on crops: `hyphen-joins` (all 12 ordinary words, 0 hyphens to keep), `folios` (`p0018` prints `3` for `13`; `p1003` Vol. II start), `quote-balance` (10 18th-c unclosed quotes preserved as printed; `p0091` missing closing quote + comma marked `[[corr be,|be.”]]`), `catchwords` (`p0003`→`p0004` genuine authorial repetition `No, never; never will`).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-06 | — | 341 fetched / 340 queued | Cached to Drive, 2 crops verified, 14 draft batches prepared |
 | Stage 2 draft | 2026-12-06 | Gemini Pro | 340/340 | All 14 batches direct, 0 recitation blocks; `normalize.py` changed 0 files |
+| Stage 3 verify | 2026-12-06 | Gemini Flash | 340/340 | 13 corrections applied, 0 skipped, 0 length outliers; 2 unjudged checked on scans |
+| Stage 3 judge | 2026-12-06 | Gemini Pro (blind) | 11 spots / 11 pages | 9 verified, 2 draft; 4 report items crop-checked (`p0027` marked `[[corr fought|sought]]`) |
+| Stage 4 preflight & sweeps | 2026-12-06 | — | 340 | Heading harmonization, `worddiff.py`, `f↔s`/OOV sweep, 2 transcription fixes, 18 total `[[corr]]`; preflight 0 to fix except `audit` |
+| Stage 5a audit prep | 2026-12-06 | — | 6 pages | `--min-chars 450`: `p0137`, `p0155`, `p1025`, `p1039`, `p1095`, `p1144` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
