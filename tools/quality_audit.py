@@ -126,6 +126,13 @@ def canonicalize(text, is_published=False):
     if cur:
         paras.append("\n".join(cur))
     joined = " ⏎ ".join(paras)
+    # Normalize markup equivalences that compile/render identically:
+    # 1. X<sc>xxx</sc> vs <sc>Xxxx</sc>, adjacent <sc> runs, and trailing punctuation inside vs outside </sc>
+    joined = re.sub(r"\b([A-Z])<sc>([a-z][^<]*)</sc>", r"<sc>\1\2</sc>", joined)
+    joined = re.sub(r"</sc>(\s+)<sc>", r"\1", joined)
+    joined = re.sub(r"([.,;:!?])</sc>", r"</sc>\1", joined)
+    # 2. Optional blank line between </verse> and [[right]] attribution
+    joined = re.sub(r"</verse>\s*⏎\s*\[\[right\]\]", "</verse> [[right]]", joined)
     # Normalize quote curliness (straight vs curly is mechanical normalization, not a reading error)
     joined = joined.replace("“", '"').replace("”", '"').replace("‘", "'").replace("’", "'")
     joined = re.sub(r"[ \t]+", " ", joined).strip()

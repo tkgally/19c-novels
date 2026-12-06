@@ -1090,8 +1090,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (400/500/400 ppi; 292+316+328=936 images; Chapman and Hall 1872; Vol. I–III title pages verified in order, ending cleanly at pp. 272, 298, and 311 with “END OF BOOK THE FIRST.”, “END OF BOOK THE SECOND.”, and “THE END.”; Vol. III leaves 16–17 are marked Delete in _scandata.xml but verified present in _jp2.zip and continuous in _djvu.xml as printed pp. 9–10). Rule 2: English novel, 1872. Rule 3: not in PG (pg_catalog.csv lists 24 Yates titles, excluding Castaway), Standard Ebooks, Wikisource, Faded Page, CWW, OBP reading editions (OBP hits are juvenile novels by Webster & Emerson), Dickens Journals Online (All the Year Round index stops at NS Vol. IV, 1870), or quoted-phrase Google searches. Rule 4: Open Library, VFRG, and Google show only 1871–82 editions (All the Year Round serial, Chapman & Hall 1872, Tauchnitz 1872, Chatto 1882) and Creative Media Partners 2021 POD; no post-1914 non-POD print edition found. Rule 5: Edmund Hodgson Yates (1831–1894) died over 70 years ago.",
    "started": "2026-12-02",
-   "version": 1,
-   "published": "2026-12-02"
+   "version": 2,
+   "published": "2026-12-06"
   },
   {
    "slug": "vale-of-glendor-cartwright",
@@ -1116,8 +1116,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: UIUC 400 ppi scans on IA with _jp2.zip for both volumes (252 + 238 = 490 images; Vol. 1 pp. [1]-236 'End of the First Volume.' + Errata, internal Delete leaves 226-227 verified continuous in _djvu.xml as printed pp. 219-220; Vol. 2 pp. [1]-219 'FINIS.' + F. Noble ad, zero internal deletes; zero arabic_gaps in either volume; printed with long s). Rule 2: Original English novel (published anonymously under the fictional heroine/narrator Emily Westbrook, attributed to Mrs. H. Cartwright, fl. 1776-1787; London: F. Noble, 1785). Rule 3: Not in PG (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, CWW, Chawton House, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library (OL15365126W) and Google show only 1785 F. Noble and modern POD replicas (Palala/Creative Media Partners). Rule 5: 1785 <= 1913.",
    "started": "2026-12-03",
-   "version": 1,
-   "published": "2026-12-03"
+   "version": 2,
+   "published": "2026-12-06"
   },
   {
    "slug": "corasmin-murray",
@@ -1356,8 +1356,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-03: complete 300 ppi Library of Congress scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By a Gentleman of Alabama' and body text visually verified). English novel (1844; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, or Online Books Page; Open Library and Google Search quoted phrase/edition checks found no free reading edition or post-1914 print edition.",
    "started": "2026-12-03",
-   "version": 1,
-   "published": "2026-12-03"
+   "version": 2,
+   "published": "2026-12-06"
   },
   {
    "slug": "old-house-by-the-boyne-sadlier",
@@ -1462,8 +1462,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-04: complete 800 ppi BL microfilm scans on IA with _jp2.zip in both volumes (vol. 1: 228 leaves, pp. 1-224 continuous, ends 'END of the Second Book'; vol. 2: 235 leaves, pp. 1-232 continuous, ends 'The END of the Fourth and Last Book', leaf 113 is blank verso between Books III and IV); 0 scandata Deletes; original 1755 English novel (London: R. and J. Dodsley; later catalogued as tentatively attributed to John Collet). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Not in Open Library or Garland reprints; Google Search ('Chit-Chat' 'Natural Characters' 1755, plus middle quote 'coquetted with all the English gentlemen at Paris' = 0 hits) found only a 2010 Kessinger POD facsimile (ISBN 9781165913855).",
    "started": "2026-12-04",
-   "version": 1,
-   "published": "2026-12-04"
+   "version": 2,
+   "published": "2026-12-06"
   },
   {
    "slug": "northern-memoirs-woodfin",

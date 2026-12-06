@@ -338,6 +338,11 @@ class SubagentPipelineTools(unittest.TestCase):
         self.assertIn("hyphenation", cats)
         self.assertIn("dropped-word", cats)
 
+        # Equivalent <sc> and </verse> [[right]] encodings produce zero diffs
+        eq_a = "[[page 5]]\n\n<verse>\nA line of verse.\n</verse>\n\n[[right]] B<sc>yron.</sc>\n"
+        eq_b = "[[page 5]]\n\n<verse>\nA line of verse.\n</verse>\n[[right]] <sc>Byron</sc>.\n"
+        self.assertEqual(quality_audit.diff_page(eq_a, eq_b), [])
+
         # 2. Poisson + cluster bootstrap CI sanity
         lo0, hi0 = quality_audit.poisson_ci(0, 10000)
         self.assertEqual(lo0, 0.0)

@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0013: … that her accu-|sation was just… (hyphen removed; check)
             - hyphen join at p0089: … home, and dis-|liking the exce… (hyphen removed; check)
@@ -90,30 +89,23 @@
             - a: a (p0000, p0002, p0004, p0005, p0006, p0007…); à (p1225)
             - tete: tete (p0016); tête (p1225)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (23)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0051: “requir” — “require” is common (251; a letter dropped or transposed?)
-            - p0094: “carelesly” — “carelessly” is common (147; a letter dropped or transposed?)
-            - p0152: “compar” — “compare” is common (71; a letter dropped or transposed?)
-            - p0179: “silenc” — “silence” is common (1092; a letter dropped or transposed?)
-            - p0223: “injures” — “injuries” is common (40; a letter dropped or transposed?)
-            - p1019: “fatigu” — “fatigue” is common (167; a letter dropped or transposed?)
-            - p1028: “acquir” — “acquire” is common (62; a letter dropped or transposed?)
-            - p1034: “releas” — “release” is common (104; a letter dropped or transposed?)
-            - p1037: “remov” — “remove” is common (176; a letter dropped or transposed?)
-            - p1039: “lett” — “left” is common (3916)
-            - p1048: “reviv” — “revive” is common (52; a letter dropped or transposed?)
-            - p1087: “depriv” — “deprive” is common (63; a letter dropped or transposed?)
-            - p1089: “conceiv” — “conceive” is common (144; a letter dropped or transposed?)
-            - p1106: “advis” — “advise” is common (159; a letter dropped or transposed?)
-            - p1117: “experienc” — “experience” is common (536; a letter dropped or transposed?)
-            - p1123: “dispos” — “dispose” is common (61; a letter dropped or transposed?)
-            - p1131: “reliev” — “relieve” is common (145; a letter dropped or transposed?)
-            - p1132: “secur” — “secure” is common (375; a letter dropped or transposed?)
-            - p1133: “ventur” — “venture” is common (262; a letter dropped or transposed?)
-            - p1203: “commenc” — “commence” is common (59; a letter dropped or transposed?)
-            - p1204: “impos” — “impose” is common (45; a letter dropped or transposed?)
-            - p1204: “endur” — “endure” is common (198; a letter dropped or transposed?)
-            - p1209: “procur” — “procure” is common (132; a letter dropped or transposed?)
+[look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0179: “silenc” — “silence” is common (1175; a letter dropped or transposed?)
+            - p0223: “injures” — “injuries” is common (41; a letter dropped or transposed?)
+            - p1019: “fatigu” — “fatigue” is common (190; a letter dropped or transposed?)
+            - p1028: “acquir” — “acquire” is common (69; a letter dropped or transposed?)
+            - p1034: “releas” — “release” is common (117; a letter dropped or transposed?)
+            - p1037: “remov” — “remove” is common (193; a letter dropped or transposed?)
+            - p1039: “lett” — “left” is common (4489)
+            - p1048: “reviv” — “revive” is common (59; a letter dropped or transposed?)
+            - p1089: “conceiv” — “conceive” is common (154; a letter dropped or transposed?)
+            - p1106: “advis” — “advise” is common (180; a letter dropped or transposed?)
+            - p1117: “experienc” — “experience” is common (579; a letter dropped or transposed?)
+            - p1123: “dispos” — “dispose” is common (75; a letter dropped or transposed?)
+            - p1131: “reliev” — “relieve” is common (168; a letter dropped or transposed?)
+            - p1132: “secur” — “secure” is common (410; a letter dropped or transposed?)
+            - p1203: “commenc” — “commence” is common (70; a letter dropped or transposed?)
+            - p1204: “endur” — “endure” is common (230; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -127,4 +119,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: chit-chat-collet v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 5, quote-balance 48, openings 1, accents 2, rare-forms 23, lowercase-after-stop 1, catchwords 1 — tools@59538715 2026-12-04
+preflight PASS: chit-chat-collet v2 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 5, quote-balance 48, openings 1, accents 2, rare-forms 16, lowercase-after-stop 1, catchwords 1 — tools@91d8c5d5 2026-12-06

@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0110: …to join her Ma-|jesty’s land fo… (hyphen removed; check)
             - hyphen join at p0226: …ly she recipro-|cated all he ha… (hyphen removed; check)
@@ -37,17 +36,21 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0007, p0009, p0011, p0013, p0014, p0015…); à (p0128)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p1135: “tanks” — “thanks” is common (175; a letter dropped or transposed?)
-            - p1307: “sender” — “slender” is common (70; a letter dropped or transposed?)
-            - p2256: “pieced” — “pierced” is common (43; a letter dropped or transposed?)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p1109: “wifely” — “wisely” is common (110)
+            - p1245: “fides” — “sides” is common (294)
+            - p1307: “sender” — “slender” is common (168; a letter dropped or transposed?)
+            - p2131: “roans” — “groans” is common (41; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …ne abandons his wife, Margaret, who supports herself and her younger sister, …
             - book.json summary: …Madge Pierrepoint. Years later, while Madge rises in the theatre and draws the devotion o…
@@ -67,4 +70,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: castaway-yates v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, accents 1, rare-forms 3, serial-commas 5, catchwords 6 — tools@8e512c42 2026-12-02
+preflight PASS: castaway-yates v2 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, accents 1, rare-forms 4, serial-commas 5, catchwords 6 — tools@91d8c5d5 2026-12-06

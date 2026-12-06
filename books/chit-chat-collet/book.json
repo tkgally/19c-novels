@@ -1,7 +1,7 @@
 {
  "id": "chit-chat-collet",
- "version": 1,
- "date": "2026-12-04",
+ "version": 2,
+ "date": "2026-12-06",
  "title": "Chit-Chat: or, Natural Characters; and the Manners of Real Life",
  "subtitle": "Represented in a Series of interesting Adventures",
  "short_title": "Chit-Chat",
@@ -56,6 +56,11 @@
    "version": 1,
    "date": "2026-12-04",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-06",
+   "note": "Quality audit #1 fix: recorded the original wrong-sort acute accent “wantéd” as a marked printer’s correction on Volume I, p. 145 (p0148)."
   }
  ],
  "audit": {

@@ -43,3 +43,8 @@
   - `p2322`–`p2331`: blank rear flyleaves, back cover, calibration cards
 
 - **Transcribed leaf range (899 leaves):** `p0005`–`p0284` (280), `p1005`–`p1308` (304), `p2005`–`p2015` (11), `p2018`–`p2321` (304).
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
+| 2 | 2026-12-06 | `preflight PASS: castaway-yates v2 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, accents 1, rare-forms 4, serial-commas 5, catchwords 6 — tools@91d8c5d5 2026-12-06` | Quality audit #1 (`data/audits.json`) | Quality audit #1 (`audit-001`): removed spurious `[[corr ”|’]]` on `p2152` (scan prints single quote `’`). |

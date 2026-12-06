@@ -1,7 +1,7 @@
 {
  "id": "vale-of-glendor-cartwright",
- "version": 1,
- "date": "2026-12-03",
+ "version": 2,
+ "date": "2026-12-06",
  "title": "The Vale of Glendor; or, Memoirs of Emily Westbrook",
  "subtitle": "",
  "short_title": "The Vale of Glendor",
@@ -331,6 +331,11 @@
    "version": 1,
    "date": "2026-12-03",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-06",
+   "note": "Quality audit #1 fix: recorded the original wrong-sort “fake!” (for “sake!”) as a marked printer’s correction on Volume I, p. 76 (p0084)."
   }
  ],
  "divisions": [

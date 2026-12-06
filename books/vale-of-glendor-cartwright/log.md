@@ -29,3 +29,4 @@ Scan check: all 13 contact sheets (`sheet-01.jpg`–`sheet-13.jpg`) and 39 full-
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-03 | `preflight PASS: vale-of-glendor-cartwright v1 — 0 to fix, 0 waived; to look at: hyphen-joins 15, folios 1, quote-balance 3, accents 1, rare-forms 5, serial-commas 2 — tools@18db1c84 2026-12-03` | 6 pages (`p0023`, `p0074`, `p0085`, `p0212`, `p1083`, `p1144`), recall `29/29` (`100%`), `0` real errors | First publication (38th published novel; 1785 2-volume novel combined; misbound Vol. I preface restored via `leaf_order`) |
+| 2 | 2026-12-06 | `preflight PASS: vale-of-glendor-cartwright v2 — 0 to fix, 0 waived; to look at: hyphen-joins 15, folios 1, quote-balance 3, accents 1, rare-forms 2, serial-commas 2 — tools@91d8c5d5 2026-12-06` | Quality audit #1 (`data/audits.json`) | Quality audit #1 (`audit-001`): marked printed wrong-sort `[[corr fake|sake]]!` on `p0084`. |

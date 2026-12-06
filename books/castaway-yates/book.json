@@ -1,7 +1,7 @@
 {
  "id": "castaway-yates",
- "version": 1,
- "date": "2026-12-02",
+ "version": 2,
+ "date": "2026-12-06",
  "title": "Castaway",
  "subtitle": "A Novel",
  "short_title": "Castaway",
@@ -58,13 +58,18 @@
   "First published in three volumes in 1872; combined here into a single digital volume.",
   "Transcribed from the University of Illinois Urbana-Champaign copy at the Internet Archive (castawaynovel01yate, castawaynovel02yate, and castawaynovel03yate). In Volume III, two blurry duplicate scan leaves of pages 8–9 (p2016–p2017, marked Delete in the archive metadata) are omitted in favour of the clean re-scans on p2018–p2019.",
   "Because an automated recitation filter blocked direct model drafting on 624 of the 899 transcribed leaves (p0017–p0029, p0035, p0039, p0047, p0055, p0065–p0080, p0089–p0105, p0107, p0109–p0155, p0159, p0168–p0284, p1011–p1025, p1029–p1050, p1053, p1056–p1074, p1085–p1099, p1120–p1149, p1175–p1224, p1230–p1250, p1252, p1254, p1262, p1283, p1286–p1299, p2014–p2015, p2018–p2022, p2029–p2073, p2079, p2084, p2095, p2099–p2122, p2128, p2134, p2136, p2139–p2147, p2160–p2222, p2234–p2273, p2281–p2297, p2309, p2314–p2317, and p2319), those pages were drafted with local Tesseract OCR corrected against the scans by Gemini Pro before undergoing the same independent Gemini Flash second pass and blind sampled audit as the rest of the book.",
-  "Twenty-four unmistakable printer’s errors are corrected in the reading text and recorded in the JSON, including turned or wrong-fount letters, omitted quotation marks, mismatched closing double quotation marks on single-quoted dialogue, an omitted word, and a dropped full stop."
+  "Twenty-three unmistakable printer’s errors are corrected in the reading text and recorded in the JSON, including turned or wrong-fount letters, omitted quotation marks, mismatched closing double quotation marks on single-quoted dialogue, an omitted word, and a dropped full stop."
  ],
  "history": [
   {
    "version": 1,
    "date": "2026-12-02",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-06",
+   "note": "Quality audit #1 fix: removed a spurious correction mark on Volume III, p. 142 (p2152), where the scan prints a single closing quotation mark (’)."
   }
  ],
  "audit": {

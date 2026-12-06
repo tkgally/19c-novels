@@ -1,0 +1,2200 @@
+{
+ "audits": [
+  {
+   "id": "audit-001",
+   "date": "2026-12-06",
+   "seed": "audit-001-2026-12-06",
+   "corpus_books": 70,
+   "summary": {
+    "books": 12,
+    "pages": 96,
+    "words": 22320,
+    "published_errors": 5,
+    "ambiguous": 8,
+    "retrans_errors": 17,
+    "rate_per_1000": 0.224,
+    "ci95_low": 0.054,
+    "ci95_high": 0.523,
+    "poisson_ci95": [
+     0.073,
+     0.523
+    ],
+    "bootstrap_ci95": [
+     0.054,
+     0.381
+    ],
+    "by_category": {
+     "misread-letter": 2,
+     "wrong-word": 1,
+     "punctuation": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 16,
+      "words": 2281,
+      "errors": 2,
+      "rate_per_1000": 0.877,
+      "ci95": [
+       0.106,
+       3.167
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 16,
+      "words": 7842,
+      "errors": 2,
+      "rate_per_1000": 0.255,
+      "ci95": [
+       0.031,
+       0.921
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 16,
+      "words": 3948,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       0.934
+      ]
+     },
+     "older:early": {
+      "pages": 16,
+      "words": 2453,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.504
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 16,
+      "words": 3135,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.177
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 16,
+      "words": 2661,
+      "errors": 1,
+      "rate_per_1000": 0.376,
+      "ci95": [
+       0.01,
+       2.094
+      ]
+     }
+    }
+   },
+   "model_comparison": {
+    "paired_pages": 48,
+    "paired_words": 11157,
+    "pub_err_both": 2,
+    "pub_err_pro_only": 1,
+    "pub_err_flash_only": 0,
+    "retrans_err_pro": 4,
+    "retrans_err_flash": 7,
+    "retrans_err_both": 2,
+    "ambiguous_paired": 4
+   },
+   "by_book": [
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "year": 1769,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 8,
+     "words": 952,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.875
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "year": 1825,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 8,
+     "words": 1501,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.458
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "year": 1857,
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 8,
+     "words": 1457,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.532
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "year": 1849,
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 8,
+     "words": 1678,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.198
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 1,
+     "year": 1872,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "pages": 8,
+     "words": 1365,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.733,
+     "ci95_low": 0.019,
+     "ci95_high": 4.082
+    },
+    {
+     "slug": "romance-of-modern-london-yorke",
+     "version": 1,
+     "year": 1892,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 8,
+     "words": 1296,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.846
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 1,
+     "year": 1785,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 8,
+     "words": 921,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.086,
+     "ci95_low": 0.027,
+     "ci95_high": 6.05
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 1,
+     "year": 1755,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 8,
+     "words": 1360,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 5,
+     "rate_per_1000": 0.735,
+     "ci95_low": 0.019,
+     "ci95_high": 4.097
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "year": 1858,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "pages": 8,
+     "words": 1517,
+     "published_errors": 0,
+     "ambiguous": 2,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.432
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 1,
+     "year": 1844,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "pages": 8,
+     "words": 6325,
+     "published_errors": 2,
+     "ambiguous": 2,
+     "retrans_errors": 5,
+     "rate_per_1000": 0.316,
+     "ci95_low": 0.038,
+     "ci95_high": 1.142
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "year": 1901,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 8,
+     "words": 1993,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 1.851
+    },
+    {
+     "slug": "brave-hearts-raymond",
+     "version": 1,
+     "year": 1873,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 8,
+     "words": 1955,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 1.887
+    }
+   ],
+   "errors": [
+    {
+     "slug": "chit-chat-collet",
+     "page": "p0148",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "wanted",
+     "print": "wantéd",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Line 3 clearly begins with 'éd' bearing a crisp acute accent above the 'e' after 'want-' on the preceding line.",
+     "fixed_in_version": 2
+    },
+    {
+     "slug": "castaway-yates",
+     "page": "p2152",
+     "stratum": "older:modern_fallback",
+     "category": "punctuation",
+     "published": "\"",
+     "print": "'",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Scan prints a single closing quotation mark '’' after 'it is!', matching the opening single quote '‘' at the start of the paragraph.",
+     "fixed_in_version": 2
+    },
+    {
+     "slug": "onslow-oliver",
+     "page": "p0064",
+     "stratum": "newer:modern_direct",
+     "category": "wrong-word",
+     "published": "wrestling",
+     "print": "wresting",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "3x crop confirms 'wresting' (no 'l'); real-word error in published text.",
+     "fixed_in_version": 2
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "page": "p0084",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "sake",
+     "print": "fake",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed with a clear \"f\" (\"fake!\") having a full right-side crossbar matching \"f\" in \"for\" and \"favourite\", unlike long-s \"ſ\" in \"maſter\" and \"miſtreſs\" on the same line.",
+     "fixed_in_version": 2
+    },
+    {
+     "slug": "onslow-oliver",
+     "page": "p0093",
+     "stratum": "newer:modern_direct",
+     "category": "punctuation",
+     "published": ".",
+     "print": "",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "No period is printed after \"king\" at the end of line 3 (clean blank paper to the right margin, though \"The laws\" begins a new sentence and line 2 has a spurious period after \"had.\").",
+     "fixed_in_version": 2
+    }
+   ],
+   "sample": [
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0193",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 235,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p0030",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 111,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 1,
+     "page": "p0148",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 181,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brave-hearts-raymond",
+     "version": 1,
+     "page": "p0248",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 266,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 1,
+     "page": "p0239",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 115,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0308",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 239,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brave-hearts-raymond",
+     "version": 1,
+     "page": "p0093",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 278,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0068",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 256,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0230",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 206,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 1,
+     "page": "p0188",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 167,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p2168",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 184,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-modern-london-yorke",
+     "version": 1,
+     "page": "p2122",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 167,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1330",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0119",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 182,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p1012",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 128,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p1126",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 202,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 1,
+     "page": "p0038",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 124,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p1130",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 100,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1236",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 193,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0113",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 188,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 1,
+     "page": "p0133",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 175,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0162",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 267,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0117",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0097",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 129,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 1,
+     "page": "p1071",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 177,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 1,
+     "page": "p0117",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 799,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 1,
+     "page": "p2114",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 176,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-modern-london-yorke",
+     "version": 1,
+     "page": "p0111",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 167,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-modern-london-yorke",
+     "version": 1,
+     "page": "p0025",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 179,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0241",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p0016",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 141,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brave-hearts-raymond",
+     "version": 1,
+     "page": "p0202",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 41,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-modern-london-yorke",
+     "version": 1,
+     "page": "p0256",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 174,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p1170",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 166,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 1,
+     "page": "p0213",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 166,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 1
+    },
+    {
+     "slug": "romance-of-modern-london-yorke",
+     "version": 1,
+     "page": "p2199",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 99,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0031",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 210,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0122",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 191,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0139",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 183,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "romance-of-modern-london-yorke",
+     "version": 1,
+     "page": "p0118",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 169,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 1,
+     "page": "p1077",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 121,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brave-hearts-raymond",
+     "version": 1,
+     "page": "p0029",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 261,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 1,
+     "page": "p1154",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 177,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brave-hearts-raymond",
+     "version": 1,
+     "page": "p0054",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 275,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0149",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 1,
+     "page": "p2152",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 171,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0317",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 1,
+     "page": "p1297",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 1,
+     "page": "p0137",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 111,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 1,
+     "page": "p1147",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 108,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0149",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 188,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 1,
+     "page": "p2084",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 157,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p1068",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 199,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0169",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 217,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0217",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 250,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0208",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 219,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 1,
+     "page": "p0009",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 620,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 1,
+     "page": "p1129",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 115,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brave-hearts-raymond",
+     "version": 1,
+     "page": "p0242",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 283,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-modern-london-yorke",
+     "version": 1,
+     "page": "p0102",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 183,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 1,
+     "page": "p0188",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 112,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p2181",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 177,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0224",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 1,
+     "page": "p2051",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 177,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 1,
+     "page": "p0132",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 786,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-modern-london-yorke",
+     "version": 1,
+     "page": "p2136",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 158,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0112",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 269,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 1,
+     "page": "p1012",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 176,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p2069",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 188,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1120",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "ocr_fallback"
+     },
+     "words": 189,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0186",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 252,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brave-hearts-raymond",
+     "version": 1,
+     "page": "p0156",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 269,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p2091",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 167,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0235",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 276,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 1,
+     "page": "p0084",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 887,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p1290",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 174,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 1,
+     "page": "p0064",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 869,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p1127",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 109,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0068",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 218,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 1,
+     "page": "p0177",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 803,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 1,
+     "page": "p0191",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 802,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1104",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 177,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0058",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 225,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 1,
+     "page": "p1049",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0047",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 198,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0272",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 243,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 1,
+     "page": "p2242",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 170,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 1,
+     "page": "p0122",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 137,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 1,
+     "page": "p1078",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 181,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p0037",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 108,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0178",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 185,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p1186",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 127,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 1,
+     "page": "p0084",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 115,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p1171",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 128,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 1,
+     "page": "p0093",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 759,
+     "diffs": 5,
+     "published_errors": 1,
+     "retrans_errors": 4,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brave-hearts-raymond",
+     "version": 1,
+     "page": "p0292",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 282,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ],
+   "timing": {
+    "drive_fetch_sec": 61,
+    "pro_96pp_wall_min": 14.5,
+    "pro_direct_pages": 84,
+    "pro_fallback_pages": 12,
+    "flash_48pp_wall_min": 4.5,
+    "flash_direct_pages": 47,
+    "flash_fallback_pages": 1,
+    "adjudication_wall_min": 12.0
+   },
+   "notes": "Baseline Audit #1 (96 pages = 12 books x 8 pages across all 6 strata, 22,320 words; 48 paired Flash pages). Of 5 confirmed published errors (0.22/1,000 words, 95% CI 0.05-0.52), only 1 was a reader-visible text error in the reading editions (onslow-oliver p0064 'wrestling' for printed 'wresting', 0.045/1,000 words); 1 was a spurious [[corr]] mark (castaway-yates p2152); and 3 were original printer's typos silently normalized without [[corr]] (onslow-oliver p0093, chit-chat-collet p0148, vale-of-glendor-cartwright p0084). All 5 (plus 1 adjacent compositor period spotted on the onslow-oliver p0093 crop) were fixed and republished as v2."
+  }
+ ]
+}
