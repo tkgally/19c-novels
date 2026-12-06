@@ -1,0 +1,131 @@
+{
+ "id": "sedgeborough-world-farebrother",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "The Sedgeborough World: A Novel",
+ "subtitle": "",
+ "short_title": "The Sedgeborough World",
+ "authors": [
+  {
+   "name": "A. Farebrother",
+   "sort": "Farebrother, A."
+  }
+ ],
+ "place": "London",
+ "publisher": "Samuel Tinsley",
+ "year": 1872,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "Sedgeborough (an English provincial town) and London",
+ "period": "1870s",
+ "subjects": [
+  "provincial society",
+  "Victorian England",
+  "courtship",
+  "religious doubt",
+  "family life"
+ ],
+ "summary": "Published in two volumes by Samuel Tinsley in 1872, The Sedgeborough World by A. Farebrother is set in the English provincial town of Sedgeborough and in London. Across three books, the novel follows two parallel courtships: Florence Aylmer, a studious young woman regarded by her neighbours as bookish and unorthodox, and Ernest Stuart, a strict young curate whose religious principles collide with his attachment to her; and Beatrice Cadogan, a poorer relative of the local gentry, courted by the wealthy Mr. Carrick and by Florence’s cousin, Major Maurice Aylmer. After separating from Florence over questions of faith, Ernest takes a London curacy, encounters an evangelical circle, and undergoes a crisis of belief before reconsidering his views abroad. The two original volumes are combined here into a single digital edition.",
+ "source": {
+  "ia_identifier": "sedgeboroughworl01fare",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   291,
+   292,
+   293,
+   294,
+   295
+  ],
+  "items": [
+   {
+    "ia_identifier": "sedgeboroughworl01fare",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     291,
+     292,
+     293,
+     294,
+     295
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "sedgeboroughworl02fare",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     307
+    ],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0009-1",
+  "p1007-1"
+ ],
+ "omitted_from_reading": "The half-titles of both volumes, the title page of Volume II, and the publisher’s advertisements at the end of Volume I are in the JSON only.",
+ "notes_on_text": [
+  "Published in two volumes in London in 1872 by Samuel Tinsley; combined here into a single digital volume, preserving both the two-volume division and the novel’s three-book structure (Book First, Book Second spanning Volumes I and II, and Book Third).",
+  "During drafting, 543 of the 575 transcribed leaves (p0032–p0057, p0059–p0217, p0219–p0281, p0283–p0284, p1005, p1007, p1009–p1161, p1163, and p1165–p1301) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py) after an automated recitation filter blocked direct drafting; all 575 leaves then underwent an independent Gemini Flash second pass, blind Gemini Pro judging, magnified scan-crop checks, and full-volume completeness checks against Internet Archive DjVu text.",
+  "Nineteenth-century spellings, Scots and comic dialogue spellings (such as “fariety,” “coverin’,” and “no mines”), German and French quotations as printed (including “Händeln” on Vol. I p. 56, which is discussed on the following page, and “Yüngling,” “de,” “quilt,” and “Göthe” in the German epigraph to Book Third, Chapter IV), and the closing line “END OF VOL I.” (printed without a period after “VOL” on Vol. I p. 269) are kept as printed.",
+  "Nineteen unmistakable printer’s errors—including Book First, Chapter V misnumbered “CHAPTER IV.” on Vol. I p. 85 (p0097), transposed or pied type on Vol. I p. 186 (p0198, “tars.” for “Mrs.,” “Mlks” for “talks,” and “tre” for “tire”), dropped or repeated words, misplaced stops, fused or split words, and a missing and a stray quotation mark—are corrected in the reading editions and recorded with their printed readings in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0217",
+   "kind": "part",
+   "title": "Book Second"
+  },
+  {
+   "at": "p0283",
+   "kind": "advertisements",
+   "title": "Publisher’s advertisements (Volume I)"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1163",
+   "kind": "part",
+   "title": "Book Third"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0013",
+   "title": "Volume I: Book First"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II: Book Second (continued)"
+  }
+ ]
+}
