@@ -1914,8 +1914,9 @@
    "images": 491,
    "setting": "London, Chester, and Ireland",
    "period": "1730s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-06: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; London: Printed for G. Hawkins & T. Cooper, 1740 reissue of 1739 sheets; vol. 1: 240 images, pp. (1)–(222) continuous ending “End of the First Volume.”, zero Deletes or gaps; vol. 2: 251 images, pp. (1)–(245) continuous ending with closing moral paragraph, zero Deletes or gaps; uses long s). Rule 2: original English picaresque novel, 1740 (first issued 1739). Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google searches (“not to depend upon those capricious Devils, the Dice”; “I took a Place in the Chester Coach, and left my Friends”). Rule 4: Open Library and Google show only 1739/1740 London editions and Gale ECCO POD scan replicas. Rule 5: published before 1914 (Richard Cross, Drury Lane prompter, d. 1760)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-06: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; London: Printed for G. Hawkins & T. Cooper, 1740 reissue of 1739 sheets; vol. 1: 240 images, pp. (1)–(222) continuous ending “End of the First Volume.”, zero Deletes or gaps; vol. 2: 251 images, pp. (1)–(245) continuous ending with closing moral paragraph, zero Deletes or gaps; uses long s). Rule 2: original English picaresque novel, 1740 (first issued 1739). Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google searches (“not to depend upon those capricious Devils, the Dice”; “I took a Place in the Chester Coach, and left my Friends”). Rule 4: Open Library and Google show only 1739/1740 London editions and Gale ECCO POD scan replicas. Rule 5: published before 1914 (Richard Cross, Drury Lane prompter, d. 1760).",
+   "started": "2026-12-06"
   },
   {
    "slug": "masquerade-anon",
