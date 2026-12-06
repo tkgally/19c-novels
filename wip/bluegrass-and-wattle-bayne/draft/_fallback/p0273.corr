@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nSTRICTLY CONFIDENTIAL 251\n\nCHAPTER XXX, STRICTLY CONFIDENTIAL.", "replace": "[[page 251]]\n\n# Chapter XXX.\n\n[[subtitle]] Strictly Confidential."}
+{"find": "for the Jupiter office", "replace": "for the <i>Jupiter</i> office"}
+{"find": "move?”; :", "replace": "move?”"}
+{"find": "passes me. . Anybody", "replace": "passes me. Anybody"}
+{"find": "“Tt’s easy", "replace": "“It’s easy"}
+{"find": "what I endured, I was", "replace": "what I endured. I was"}
+{"find": "Moreover, I.was touched", "replace": "Moreover, I was touched"}

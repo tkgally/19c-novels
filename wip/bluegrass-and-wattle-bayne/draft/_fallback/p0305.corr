@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n“WHERE THOU GOEST” 281\n\nthere; and my", "replace": "[[page 281]]\n\n[[cont]]there; and my"}
+{"find": "““Whither thou goest", "replace": "“‘Whither thou goest"}
+{"find": "and the “worse, life in", "replace": "and the ‘worse,’ life in"}
+{"find": "nay, the best, means", "replace": "nay, the <i>best</i>, means"}
+{"find": "mischievous smile, “T’ve a great", "replace": "mischievous smile, “I’ve a great"}
+{"find": "if you won't let me go with you, I'll go alone", "replace": "if you won’t let me go with you, I’ll go alone"}
+{"find": "alone in the world —with no close", "replace": "alone in the world—with no close"}

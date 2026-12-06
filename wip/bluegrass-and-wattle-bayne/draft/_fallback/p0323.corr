@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\nCONCLUSION 299\n\nCHAPTER XXXVI. CONCLUSION.", "replace": "[[page 299]]\n\n# Chapter XXXVI.\n\n[[subtitle]] Conclusion."}
+{"find": "HENSON & BRIGHT, Manufacturers of\n\nRoLier Process FLour, MgAl, Erc., AND DEALERS IN COAL,\n\nGinseng, Kentucky.", "replace": "<blockquote>\n[[center]] HENSON & BRIGHT,\n[[center]] Manufacturers of\n[[center]] R<sc>oller</sc> P<sc>rocess</sc> F<sc>lour</sc>, M<sc>eal</sc>, E<sc>tc</sc>.,\n[[center]] <sc>and</sc> D<sc>ealers</sc> <sc>in</sc> C<sc>oal</sc>,\n[[center]] Ginseng, Kentucky.\n</blockquote>"}

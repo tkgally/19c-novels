@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n“ARE YOU MR: BRIGHT?” 55\n\nthe horse", "replace": "[[page 55]]\n\n[[cont]]the horse"}
+{"find": "“You've been in", "replace": "“You’ve been in"}
+{"find": "a teacher is ‘in service.’”", "replace": "a teacher <i>is</i> ‘in service.’”"}
+{"find": ".She made no reply,", "replace": "She made no reply,"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n258 THE MAN FROM AUSTRALIA\n\n", "replace": "[[page 258]]\n\n"}
+{"find": "from him ;. nor", "replace": "from him; nor"}
+{"find": "“T can’t understand it, but I’m sure there’s a big mistake: somewhere,”", "replace": "“I can’t understand it, but I’m sure there’s a big mistake somewhere,”"}
+{"find": "Dr. Moreland. was", "replace": "Dr. Moreland was"}
+{"find": "can’t,’ answered", "replace": "can’t,” answered"}

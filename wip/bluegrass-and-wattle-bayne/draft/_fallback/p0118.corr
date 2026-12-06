@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n100 THE MAN FROM AUSTRALIA\n\na reply.", "replace": "[[page 100]]\n\n[[cont]]a reply."}
+{"find": "‘Mr. Foster says", "replace": "“Mr. Foster says"}
+{"find": "what I'd be glad", "replace": "what I’d be glad"}
+{"find": "“Tt’s my belief,”", "replace": "“It’s my belief,”"}

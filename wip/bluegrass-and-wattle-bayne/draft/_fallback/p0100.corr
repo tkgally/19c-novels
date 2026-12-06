@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n82 FHE MAN FROM AUSTRALIA\n\nhood: “is this", "replace": "[[page 82]]\n\n[[cont]]hood: “Is this"}
+{"find": "my first visit.”;", "replace": "my first visit.”"}
+{"find": "prospective ‘“Write-up”", "replace": "prospective “Write-up”"}
+{"find": "with the Jupiter, half", "replace": "with the <i>Jupiter</i>, half"}
+{"find": "next Thursday’s Jupiter.”", "replace": "next Thursday’s <i>Jupiter</i>.”"}
+{"find": "weekly, the Filson County Jupiter, Miss", "replace": "weekly, the <i>Filson County Jupiter</i>, Miss"}
+{"find": "the bluegrass counties.", "replace": "the blue-grass counties."}
+{"find": "“My- dear Miss Marshall,”", "replace": "“My dear Miss Marshall,”"}
+{"find": "“Ts it, indeed!”", "replace": "“Is it, indeed!”"}

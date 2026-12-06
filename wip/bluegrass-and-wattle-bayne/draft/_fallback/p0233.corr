@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\nTHE LIGHT THA CRAILED 211\n\ntheological", "replace": "[[page 211]]\n\n[[cont]]theological"}
+{"find": "““Christ also hath once suffered for sins, the just for the unjust, that he might bring us to God.’ (a)", "replace": "“‘Christ also hath once suffered for sins, the just for the unjust, that he might bring us to God.’[[fnref (a)]]"}
+{"find": "“Christ hath redeemed us from the curse of the law, being made a curse for us.’ (b)", "replace": "“‘Christ hath redeemed us from the curse of the law, being made a curse for us.’[[fnref (b)]]"}
+{"find": "““Christ died for our sins according to the scriptures.’ (c)", "replace": "“‘Christ died for our sins according to the scriptures.’[[fnref (c)]]"}
+{"find": "““But we see Jesus, who for a little while was made lower than the angels for the suffering of death, crowned with glory and honor; that he by the grace of God should taste death for every man.’ (d)", "replace": "“‘But we see Jesus, who for a little while was made lower than the angels for the suffering of death, crowned with glory and honor; that he by the grace of God should taste death for every man.’[[fnref (d)]]"}
+{"find": "“Being justified freely by his grace", "replace": "“‘Being justified freely by his grace"}
+{"find": "forbearance of God.’ (e)", "replace": "forbearance of God.’[[fnref (e)]]"}
+{"find": "“Fe is the propitiation", "replace": "“‘He is the propitiation"}
+{"find": "whole world.’ (£)", "replace": "whole world.’[[fnref (f)]]"}
+{"find": "“Who his own self", "replace": "“‘Who his own self"}
+{"find": "(a) Pet. 3:18; (b) Gal. 3:13; (c) 1 Cor. 15:3; (d) Heb. 2:19; (e) Rom. 3:24, 25; (f) 1 John 2:2.", "replace": "[[fn (a)]] Pet. 3: 18;\n\n[[fn (b)]] Gal. 3: 13;\n\n[[fn (c)]] 1 Cor. 15: 3;\n\n[[fn (d)]] Heb. 2: 19;\n\n[[fn (e)]] Rom. 3: 24, 25;\n\n[[fn (f)]] 1 John 2: 2."}

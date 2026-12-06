@@ -4,7 +4,7 @@ IA: `bluegrasswattleo00bayn` (The Library of Congress; 338 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-06: Rule 1: complete single-volume Library of Congress scan on IA (`_jp2.zip`; 338 leaves; The Standard Publishing Company, Cincinnati, O., 1909; illustrated by O. A. Stemler); continuous pagination pp. 1–305 ending cleanly with “THE END.” on p. 305, all 4 plates present, 0 missing/torn/clipped pages. Rule 2: original English novel, published 1909 (`1700 <= 1909 <= 1913`). Rule 3: no free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or web search. Rule 4: no post-1914 non-POD print edition found. Rule 5: published 1909 (< 1914).
 
 ## Status
-Stage reached: Stage 1 (scan verification, Drive cache, crops, draft batches prepared) | Next step: Gemini Pro draft batches (`p0008`–`p0329`).
+Stage reached: Stage 2 (Pro draft + Tesseract/Pro fallback complete & normalized; 13 Flash verify batches prepared) | Next step: Gemini Flash second-pass verify (`batch-01.md`–`batch-13.md`).
 
 ## Page map
 - `p0000` colour card (hidden, `addToAccessFormats: false`)
@@ -40,6 +40,8 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`), automated PI
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-06 | Gemini Pro | 26 (`p0008`–`p0025`, `p0027`–`p0029`, `p0033`–`p0037`) | Direct visual drafting; recitation filter hit on `p0026`, `p0030`–`p0032`, `p0038`+ |
+| Draft (fallback) | 2026-12-06 | Tesseract + Gemini Pro | 293 (+ 3 confirmed blank versos `p0134`, `p0232`, `p0300`) | 6 Pro JSONL correction chunks (`ocr_fallback.py`), 0 skipped patches; 322/322 complete & normalized |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nTHE MOUNT OF VISION 241\n\nhave even", "replace": "[[page 241]]\n\n[[cont]]have even"}
+{"find": "*‘Earth’s crammed with heaven, And every common bush afire with God.”", "replace": "<verse>\n“Earth’s crammed with heaven,\nAnd every common bush afire with God.”\n</verse>"}
+{"find": "heart ‘unconsecrated", "replace": "heart unconsecrated"}
+{"find": "by the ignis fatuus of", "replace": "by the <i>ignis fatuus</i> of"}
+{"find": "soul, Icoking “past", "replace": "soul, looking “past"}

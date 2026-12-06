@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n234 THE MAN FROM AUSTRALIA\n\n", "replace": "[[page 234]]\n\n"}
+{"find": "But*the long", "replace": "But the long"}
+{"find": "nine o'clock", "replace": "nine o’clock"}
+{"find": "racking.every", "replace": "racking every"}
+{"find": "It had ‘no perceptible", "replace": "It had no perceptible"}
