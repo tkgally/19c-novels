@@ -4,7 +4,7 @@ IA: `privateertaleofs01lond` (Vol. I; University of Illinois Urbana-Champaign; 2
 Eligibility: re-checked 2026-12-06: complete 500 ppi UIUC scans on IA (`_jp2.zip` in both volumes); English novel originally printed 1821 (William Clowes, Northumberland-court) and reissued 1848 by Andrews, New Bond Street, London with cancel title pages (1700–1913); no free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Online Books Page, or web search; no post-1914 non-POD print edition found (OCLC/COPAC record only the Illinois copy of this reissue); published pre-1914 (public domain).
 
 ## Status
-Stage reached: Stage 1 complete (Drive cache `1af25stPoC7rXkHqthsDFjhjFnXYOnevL`, 11 parts; `images/cover.jpg` cropped & verified; 18 draft batches / 438 pages prepared) | Next step: Gemini Pro draft pass via coordinator
+Stage reached: Stage 2 complete (Pro draft 438/438 complete, 0 recitation blocks, normalized; 18 Flash verify batches prepared) | Next step: Gemini Flash second-pass verify via coordinator
 
 ## Page map
 - **Volume I (`privateertaleofs01lond`, `p0000`–`p0227`, 228 leaves):**
@@ -32,6 +32,7 @@ Stage reached: Stage 1 complete (Drive cache `1af25stPoC7rXkHqthsDFjhjFnXYOnevL`
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-06 | Gemini Pro | 438 | 18 batches (`p0005`, `p0007`–`p0218`, `p1005`, `p1007`–`p1153`, `p1156`–`p1211`, `p1214`–`p1234`), 0 recitation blocks; `normalize.py` changed 209 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
