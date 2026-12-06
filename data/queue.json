@@ -1805,9 +1805,11 @@
    "images": 160,
    "setting": "Pennsylvania (Brandywine valley and Philadelphia)",
    "period": "Early 19th century (post-1815 Pennsylvania)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume Library of Congress scan on IA (_jp2.zip; 300 ppi; 160 images; E. Ferrett & Co., New York & Philadelphia, 1845, Second Edition); Arabic pagination runs continuously pp. [9]–136 ending cleanly with a closing verse quotation (“And so to all a fair good-night!”) before Abel Tompkins publisher advertisements (pp. 137–149), with zero pagination gaps and zero Delete leaves. Rule 2: original English novel, 1845 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“sallied forth to seek his fortune” “Nathaniel Munson” = 0 hits). Rule 4: Open Library (OL1116101W / OL1116111W) and Google show only 1845 printings, a 1970 Wright American Fiction microform (no. 2102, not a print edition), and POD scan reprints (Kessinger 2007, Outlook Verlag 2024); no post-1914 non-POD print edition found. Rule 5: Thomas Buchanan Read (1822–1872) died more than 70 years ago (< 1914).",
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-06"
   },
   {
    "slug": "privateer-anon",
