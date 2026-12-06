@@ -10,7 +10,7 @@ Eligibility: re-checked 2026-12-06:
 - Rule 5: published before 1914 (Charles William Shirley Brooks, 1816–1874).
 
 ## Status
-Stage reached: Stage 1 (prepared, inspected, Drive-cached, cover cropped, draft batches ready) | Next step: Stage 2 (Gemini Pro draft).
+Stage reached: Stage 2 (Pro draft + p1042 fallback complete, normalized; 43 Flash verify batches ready) | Next step: Stage 3 (Flash second-pass verification).
 
 ## Page map
 - **Volume I (`silvercordstory01broo`, offset 0, `p0000`–`p0373`):**
@@ -43,6 +43,8 @@ Scan check: all 28 contact sheets (`sheet-01.jpg`–`sheet-28.jpg`), PIL pixel-e
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-06 | Gemini Pro | 1,058 / 1,059 | 43 batches (`batch-01`–`batch-43`); 1 recitation block (`p1042` in B16) |
+| Fallback draft | 2026-12-06 | Tesseract + Gemini Pro | 1 (`p1042`) | `ocr_fallback.py` (5 JSONL patches, 0 skipped); `check-draft` 1,059/1,059 complete; `normalize.py` changed 177 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
