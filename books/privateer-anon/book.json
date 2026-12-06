@@ -1,0 +1,116 @@
+{
+ "id": "privateer-anon",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "The Privateer",
+ "subtitle": "A Tale of the Sea",
+ "short_title": "The Privateer",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "Andrews, New Bond Street",
+ "year": 1848,
+ "volumes": 2,
+ "edition_statement": "1848 reissue (by Andrews, New Bond Street) of the 1821 two-volume first edition printed by William Clowes",
+ "setting": "Aberdeenshire, Deeside, and the Scottish coast",
+ "period": "Late 18th century",
+ "subjects": [
+  "Scotland",
+  "Aberdeenshire",
+  "privateering",
+  "maritime adventure",
+  "Scottish Highlands"
+ ],
+ "summary": "Published anonymously in two volumes in London in 1821 and reissued with 1848 cancel title pages by Andrews of New Bond Street, The Privateer is set in late eighteenth-century Aberdeenshire and along the Scottish coast during wartime with France. Henry Ardourly travels north with his friend Captain Raleigh, the eccentric naturalist Mr. M‘Kay of Brachenshaw, M‘Kay’s new wife, and her niece Emily Grey to become heir to the Laird of Invercraig, Mr. Ayrton. There he meets Jessie Colraith, daughter of the banished outlaw Colraith of Gleneldie, who now raids British shipping in a French-crewed privateer to avenge his exile by Ardourly’s father. Amid Highland intrigues, a naval engagement off Aberdeen, a trial, and a night rescue, Ardourly and Jessie confront the feud dividing their families. The two original volumes are combined here into a single digital edition.",
+ "source": {
+  "ia_identifier": "privateertaleofs01lond",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   223,
+   224,
+   225,
+   226,
+   227
+  ],
+  "items": [
+   {
+    "ia_identifier": "privateertaleofs01lond",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     223,
+     224,
+     225,
+     226,
+     227
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "privateertaleofs02lond",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     154,
+     155,
+     212,
+     213,
+     239,
+     240,
+     241,
+     242,
+     243
+    ],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title page of Volume II and the four pages of J. Andrews’s circulating-library notice, book list, subscription terms, and regulations at the end of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "This edition is transcribed from the University of Illinois Urbana-Champaign copy of the 1848 Andrews reissue, which consists of the original 1821 sheets printed by William Clowes with cancel title pages dated 1848.",
+  "In Volume II, the printed chapter numbering jumps directly from Chapter III (p. 45) to Chapter V (p. 61) with continuous pagination and no missing text, and p. 143 is misnumbered “141” in print; both are kept as printed.",
+  "On Volume II, p. 10 (leaf p1016), one word lost to paper abrasion at the top-right corner (“the” in “but by the events”) is supplied from context.",
+  "Two multi-paragraph quotations lacking opening quotation marks on continuing paragraphs (Volume II, pp. 159 and 192) have been brought into modern quotation-mark convention via marked corrections.",
+  "The two original volumes are combined here into a single digital edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Title Page (Volume II)"
+  },
+  {
+   "at": "p1231",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Andrews’s Circulating Library"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0007",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1007",
+   "title": "Volume II"
+  }
+ ]
+}

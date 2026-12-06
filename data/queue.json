@@ -1836,9 +1836,11 @@
    "images": 464,
    "setting": "The Scottish Highlands and coastal seas",
    "period": "Mid-18th century (Seven Years’ War era)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (_jp2.zip in both volumes; Andrews, New Bond Street, London, 1848, reissue of the 1821 sheets with 1848 cancel title pages; vol. 1: 226 images, pp. [1]–212 continuous ending “END OF VOL. I.”, zero gaps or internal Deletes; vol. 2: 238 images, pp. [1]–219 continuous ending “FINIS.” before Andrews circulating-library regulations, with two internal scandata Delete retake pairs at leaves 154–155 and 212–213 verified to sit cleanly between continuous printed pp. 147–148 and 203–204); zero page_numbers.json gaps in either volume. Rule 2: original English novel, 1821/1848 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“as her rapid course, however, under the influence of royals and skysails” = 0 hits). Rule 4: bibliographic records and Google show only the 1821 first edition and this 1848 Andrews reissue; no post-1914 non-POD print edition found. Rule 5: published 1821/1848 (< 1914).",
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-06"
   },
   {
    "slug": "roderick-campbell-mcilwraith",
