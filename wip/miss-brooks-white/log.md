@@ -4,7 +4,7 @@ IA: `missbrooksstory00whit` (Boston Public Library; Houghton Mifflin Reference L
 Eligibility: re-checked 2026-12-06 (vetted 2026-12-06; `ia.py meta` verified intact: 296 images, `_jp2.zip` 113.9 MB, `_djvu.txt`, `_scandata.xml`; original English novel first published 1890, 1899 Houghton, Mifflin & Co. reprint; no free digital reading edition elsewhere; no real post-1914 print edition; Eliza Orne White 1856–1947).
 
 ## Status
-Stage reached: Stage 1 complete, draft batches prepared | Next step: Gemini Pro drafting (`wip/miss-brooks-white/draft/batches/batch-*.md`)
+Stage reached: Stage 2 complete (284/284 drafted & normalized), Stage 3 verify batches prepared | Next step: Gemini Flash second-pass verification (`wip/miss-brooks-white/verify/batches/batch-01.md`–`batch-12.md`)
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -35,11 +35,13 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`), full-volume 
 - `images/cover.jpg` cropped from front cover (`p0001`, clearly readable title & author); `images/p0007-1.jpg` cropped from Riverside Press device on `p0007` (greyscale, 378×500). Both visually verified.
 - Chapter openings use a drop initial followed by FULL CAPITALS (e.g., `ONE`, `GRAHAM’S`, `JOHN`, `THERE`, `IT`), not small capitals — verify consistently across all 25 chapters.
 - Drive cache uploaded to folder `miss-brooks-white` (`1v2KWT7GTGUCA3hR81LUFuUTNKZG--3LU`), 7 zip parts (54.4 MB).
+- Body pages `p0011`–`p0289` (279 pages) triggered the automated recitation filter during direct Pro drafting and were drafted via `tools/ocr_fallback.py` (local Tesseract OCR + Gemini Pro visual JSONL corrections); `p0010` visually verified blank verso; `p0006`–`p0009` drafted directly by Gemini Pro.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, prep, scan check, Drive cache, crops, draft batches) | 2026-12-06 | — | `p0006`–`p0289` (284) | Complete, clean copy; 7 parts uploaded to Drive; 12 draft batches prepared |
+| Stage 2 (Pro direct + OCR fallback draft) | 2026-12-06 | Gemini Pro (+ Tesseract fallback) | `p0006`–`p0289` (284) | `p0006`–`p0009` direct Pro; `p0010` blank verso; `p0011`–`p0289` (279 pp.) via `ocr_fallback.py` (11 chunks, 0 skipped patches); `check-draft` 284/284 complete; `normalize.py` 0 changed; 12 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
