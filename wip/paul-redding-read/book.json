@@ -1,0 +1,51 @@
+{
+  "id": "paul-redding-read",
+  "version": 1,
+  "date": "2026-12-06",
+  "title": "Paul Redding",
+  "subtitle": "A Tale of the Brandywine",
+  "short_title": "Paul Redding",
+  "authors": [
+    {
+      "name": "Thomas Buchanan Read",
+      "sort": "Read, Thomas Buchanan",
+      "born": 1822,
+      "died": 1872
+    }
+  ],
+  "place": "New York and Philadelphia",
+  "publisher": "E. Ferrett & Co.",
+  "year": 1845,
+  "volumes": 1,
+  "edition_statement": "Second edition",
+  "setting": "Pennsylvania (Brandywine valley and Philadelphia)",
+  "period": "Early 19th century",
+  "subjects": [
+    "Pennsylvania",
+    "Brandywine",
+    "Philadelphia",
+    "young artist",
+    "mystery"
+  ],
+  "summary": "Thomas Buchanan Read (1822–1872) was an American poet, portrait painter, and novelist born in Chester County, Pennsylvania. Set along the Brandywine Creek and in Philadelphia in the early nineteenth century, Paul Redding follows a young orphan raised in the country who travels to the city to pursue painting after a mysterious, haunted stranger visits the Half-Way House tavern. In Philadelphia, Paul encounters eccentric artists and satirists, befriends the Quaker Nathaniel Munson and his ward Edith, and gradually uncovers the hidden crime connecting his own parentage to Munson and the troubled wanderer Fitful.",
+  "source": {
+    "ia_identifier": "paulreddingtaleo00read",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 159]
+  },
+  "omitted_from_reading": "The bound-in 1845 paper wrapper and music advertisement, the half-title, and the seven pages of Abel Tompkins advertisements at the end are in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-06",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0011", "kind": "titlepage"},
+    {"at": "p0013", "kind": "dedication"},
+    {"at": "p0015", "kind": "preface"},
+    {"at": "p0145", "kind": "advertisements", "title": "Publisher’s advertisements"}
+  ]
+}
