@@ -4,7 +4,7 @@ IA: `paulreddingtaleo00read` (The Library of Congress; 160 leaves; Second Editio
 Eligibility: re-checked 2026-12-06 (and 2026-12-05 in queue): Rule 1: complete 300 ppi `_jp2.zip` scan with zero missing, duplicated, torn, clipped, or illegible text leaves; Rule 2: original English novel published 1845 (`1700 <= year <= 1913`); Rule 3: no free digital reading edition elsewhere; Rule 4: no post-1914 non-POD print edition; Rule 5: published before 1914 (author 1822–1872).
 
 ## Status
-Stage reached: Stage 1 complete (fetched, inspected, programmatically checked, cached to Google Drive, cover cropped, initial `book.json`/`log.md` written, draft batches prepared) | Next step: Draft transcription (`Model: "pro"`).
+Stage reached: Stage 2 complete (145/145 Pro direct draft normalized; 6 Flash verify batches prepared) | Next step: Second-pass verification (`Model: "flash"`).
 
 ## Page map
 - `p0000` colour card (`hidden_leaves`)
@@ -43,6 +43,7 @@ Scan check: all 4 contact sheets (`sheet-01.jpg`–`sheet-04.jpg`) and 16 full-s
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Fetch & cache | 2026-12-06 | — | 160 leaves | Cached in Drive subfolder `paul-redding-read` (`1UHnd3CwrOZtOPJyfljy9OXzjWfVxsgcI`, 4 parts, 24.7 MB) |
+| Draft | 2026-12-06 | Gemini Pro | 145 (`p0007`–`p0151`) | 6 batches; 145/145 drafted directly, 0 recitation blocks; `normalize.py` updated 19 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
