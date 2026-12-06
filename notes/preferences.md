@@ -21,6 +21,18 @@
   - **2026-11-28 (Tom, session with Claude as main model):** this session’s main agent is Claude Opus (Tom’s first Antigravity session with a non-Gemini main model), so `inherit` subagents are not Gemini and are not used for text roles. Because Gemini Pro drafts of *Loyal Traitors* kept hitting the recitation filter, Tom asked for a test of drafting one batch with the **Flash** tier; if Flash passes, it may draft the remaining pages, and then **Pro does the second pass on those pages** (never the same model as writer and sole checker). If Flash is also blocked, proceed with `ocr_fallback.py` and finish the novel at the project’s usual accuracy. (Flash passed the 7-page test with no blocks, so per Tom’s instruction to “run the other batches through” the passing model, the pages Pro had refused were also drafted by Flash, a different model, before any fallback; pages Flash also refuses go to `ocr_fallback.py`.)
 - **Continuous evaluation and live deployment:** continuously monitor and evaluate transcription accuracy and pipeline performance, keep repository documentation (`RESUME.md`, `notes/`) current with the latest findings, and merge and deploy to `main` once all preflight checks and audits pass.
 
+## 2026-12-06 (sampled re-transcription quality audits)
+
+- **Replace planted-error audit with sampled re-transcription:** retire the per-book planted-error check (`audit_sample.py`) as the main quality measure and mandatory pre-publication gate. Instead, measure real residual error rates in already-published books via periodic stratified sampled re-transcription:
+  1. Draw a reproducible (seeded) random sample of already-published pages across books, stratified by pipeline age (older vs. newer published books), print era/typography, OCR-fallback vs. direct drafting, and scan quality.
+  2. Re-transcribe each sampled page independently from the page image, blind to the published text (routing any recitation-blocked page through `ocr_fallback.py` rather than dropping it).
+  3. Compare the re-transcription against the published text word-by-word and markup-by-markup; inspect every discrepancy on the page image (magnified crops, blind A/B adjudication) to classify it as a confirmed published error, a re-transcription error, or genuinely ambiguous.
+  4. Report confirmed published errors per 1,000 words, overall and per book, with 95% confidence intervals, classified by error type (misread letters, wrong words, modernized spellings, dropped/doubled words, punctuation, line-break hyphenation, italics/small capitals, structure/markup).
+  5. Fix all confirmed errors in the published books (bumping versions and republishing) and feed recurring patterns back into transcription/proofreading prompts, lessons, or preflight checks.
+  6. Maintain a running audit log in the repository (`data/audits.json`, `notes/audits.md`) and display the latest error rate, trend, and a short plain explanation of the method on the public About page (`site/about.md` / `tools/build_site.py`).
+- **Sample size and cadence:** **96 pages (12 books × 8 pages)** for Audit #1 (baseline) and **60 pages (12 books × 5 pages)** every 10 newly published novels thereafter (subject to adjustment after Audit #1’s findings, balancing accurate transcriptions and adding more books equally).
+- **Multi-model comparison to probe correlated blind spots:** in Audit #1 and once every five audit runs thereafter (and whenever Google releases relevant new models), re-transcribe using both **Gemini Pro** and a second model/tier (**Gemini Flash**) to compare speed, cost, and accuracy and check for model-specific correlated errors, deciding which model or models to use going forward based on the evidence.
+
 ## Questions for Tom
 
 *(None at present.)*
