@@ -1794,20 +1794,6 @@
    "published": "2026-12-05"
   },
   {
-   "slug": "repealers-blessington",
-   "title": "The Repealers: A Novel",
-   "author": "Marguerite, Countess of Blessington",
-   "year": 1833,
-   "volumes": 2,
-   "ia": "repealersnovel00bles",
-   "images": 422,
-   "setting": "Ireland (County Waterford / Cologan) and London",
-   "period": "Early 1830s (Irish Repeal agitation)",
-   "status": "in progress",
-   "eligibility": "Checked 2026-12-05: Rule 1: complete single-scan Library of Congress copy on IA (_jp2.zip; 300 ppi; 422 images; Carey, Lea & Blanchard, Philadelphia, 1833; first American edition binding both volumes in one: Vol. I pp. [1]–206 ending “END OF VOL. I.”, Vol. II pp. [1]–211 ending “THE END.”; also published in London as Grace Cassidy; or, The Repealers, R. Bentley, 1833–1834); zero internal pagination gaps and zero Delete leaves. Rule 2: original English novel, 1833 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google Search (“quickness of perception of Lady Oriel had led her to detect” = 0 hits). Rule 4: Open Library (OL17705349W / OL6633137W) and Google show only 1833–1834 printings and POD scan reprints (Kessinger 2010, CreateSpace 2016, Creative Media Partners 2018, HardPress 2019); no post-1914 non-POD print edition found. Rule 5: Marguerite Gardiner, Countess of Blessington (1789–1849) died more than 70 years ago (< 1914).",
-   "started": "2026-12-06"
-  },
-  {
    "slug": "paul-redding-read",
    "title": "Paul Redding: A Tale of the Brandywine",
    "author": "Thomas Buchanan Read",
@@ -2453,6 +2439,13 @@
    "year": 1913,
    "ia": "outlaw00henn",
    "why": "Rule 3 (checked 2026-12-05): free digital reading edition available on Project Gutenberg Australia (eBook #1100511) and Project Gutenberg Canada."
+  },
+  {
+   "title": "The Repealers: A Novel",
+   "author": "Marguerite, Countess of Blessington",
+   "year": 1833,
+   "ia": "repealersnovel00bles",
+   "why": "Defective scan (2026-12-06): Library of Congress copy (Carey, Lea & Blanchard, Philadelphia, 1833) has a physically torn bottom outer corner on Vol. I pp. 83–84 (p0087–p0088) clipping 6 lines and removing ~16–18 full lines (~210 words) with no alternate IA/Google/HathiTrust scan of the Philadelphia edition. Note: the 3-volume 1833 London Bentley first edition (Grace Cassidy; or, The Repealers, UIUC 500 ppi: gracecassidyorre01bles / 02 / 03) is on IA for future vetting."
   }
  ]
 }
