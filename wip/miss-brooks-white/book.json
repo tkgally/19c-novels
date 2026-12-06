@@ -1,0 +1,66 @@
+{
+ "id": "miss-brooks-white",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "Miss Brooks: A Story",
+ "subtitle": "",
+ "short_title": "Miss Brooks",
+ "authors": [
+  {
+   "name": "Eliza Orne White",
+   "sort": "White, Eliza Orne",
+   "born": 1856,
+   "died": 1947
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1899,
+ "volumes": 1,
+ "edition_statement": "1899 reprint of the 1890 first edition",
+ "setting": "Boston, Kingshaven, the Adirondacks, and rural New Hampshire",
+ "period": "1880s",
+ "subjects": [
+  "Boston",
+  "courtship",
+  "sisters",
+  "New England"
+ ],
+ "summary": "First published in 1890 and reissued by Houghton, Mifflin and Company in 1899, Miss Brooks is a novel by American writer Eliza Orne White (1856–1947) set in Boston, the nearby town of Kingshaven, the Adirondacks, and rural New Hampshire during the 1880s. Returning east after years in Galveston, Texas, John Graham enters Boston society and becomes engaged to Mary Brooks, a poised woman deeply attached to Boston life. As the engagement progresses, Graham finds a quieter sympathy in Mary’s sister Janet, who shares his regard for simpler country living. When financial losses require Graham to return to Texas, the sisters’ differing temperaments bring the engagement to a crisis.",
+ "source": {
+  "ia_identifier": "missbrooksstory00whit",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   295
+  ]
+ },
+ "ornaments": [
+  "p0007-1"
+ ],
+ "omitted_from_reading": "The publisher’s list “Books by Eliza Orne White” facing the title page is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Books by Eliza Orne White"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  }
+ ]
+}
