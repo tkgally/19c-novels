@@ -1,0 +1,103 @@
+{
+ "id": "bluegrass-and-wattle-bayne",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "Bluegrass and Wattle; or, The Man from Australia",
+ "subtitle": "",
+ "short_title": "Bluegrass and Wattle",
+ "authors": [
+  {
+   "name": "Mary Addams Bayne",
+   "sort": "Bayne, Mary Addams"
+  }
+ ],
+ "place": "Cincinnati, O.",
+ "publisher": "The Standard Publishing Company",
+ "year": 1909,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "South Australia (near Adelaide), Colombo, Kentucky (the fictional Bluegrass village of Ginseng in Filson County), and Colorado",
+ "period": "Early 20th century (c. 1900s)",
+ "subjects": [
+  "Kentucky",
+  "Bluegrass region",
+  "Australia",
+  "ministers",
+  "rural village life",
+  "courtship",
+  "illustrated novels"
+ ],
+ "summary": "Mary Addams Bayne of Shelbyville, Kentucky, author of Crestlands, published Bluegrass and Wattle in 1909 after it first ran as a serial under the title “The Man from Australia.” The story opens near Adelaide in South Australia. Recovering from an illness, young Philip Bryce sails with two friends by way of Colombo to study for the ministry at Transylvania University in Lexington, Kentucky. After graduation, Philip takes his first pulpit in the Kentucky Bluegrass village of Ginseng, where he boards at Willow Brook Farm, meets schoolteacher Katharine Marshall, and faces village gossip, disputes over “New Theology,” a private struggle with morphine taken for neuralgia, and a series of lost letters before he and Katharine are reunited. This edition includes all four original illustrations by O. A. Stemler.",
+ "source": {
+  "ia_identifier": "bluegrasswattleo00bayn",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   337
+  ]
+ },
+ "frontispiece": [
+  "p0008-1"
+ ],
+ "ornaments": [
+  "p0009-1",
+  "p0011-1",
+  "p0015-1"
+ ],
+ "keep_hyphens": [
+  "p0038"
+ ],
+ "omitted_from_reading": "The printed table of contents, the list of illustrations, and the blank plate versos are in the JSON only; the frontispiece is displayed after the title page in the reading editions.",
+ "notes_on_text": [
+  "Transcribed from the 1909 Standard Publishing Company edition (Cincinnati, O.), including all four original illustrations by O. A. Stemler (with the three landscape plates rotated upright), the inline hymn score on p. 47, the cancelled-letter love-oracle graphic on p. 173, and the front-matter ornaments.",
+  "Due to automated recitation-filter refusals during direct drafting, 293 of the 322 leaves (p0026, p0030–p0032, p0038–p0133, p0135–p0231, p0233–p0299, p0301–p0329) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py); all 322 leaves went through the same independent Gemini Flash second pass, blind Gemini Pro judging, magnified scan-crop checks, and full-volume word-stream verification.",
+  "The drop-head book title (“BLUEGRASS AND WATTLE, OR THE MAN FROM AUSTRALIA”) printed above Chapter I on p. 1 is omitted so that the reading editions open with the title page.",
+  "At the end of Chapter XXIV (p. 216), the printed sentence breaks off at “with unready hands and an unprepared” with no final noun or stop; it is left as printed.",
+  "Original 1909 American spellings, unaccented loanwords (such as “naivete,” “blase,” and “porte cochere”), rural Kentucky dialect, African American dialect, and original Scripture footnote citations are kept as printed. Sixteen unmistakable printer’s errors (dropped or transposed letters, wrong sorts, missing stops, and mismatched or missing quotation marks on pp. 15, 19, 21, 23, 42, 52, 53, 98, 100, 109–110, 137, 146, 186, 235, 240, and 266) are corrected inline and recorded with their printed readings in the JSON edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0012",
+   "kind": "contents"
+  },
+  {
+   "at": "p0014",
+   "kind": "illustrations",
+   "reading": false,
+   "title": "List of Illustrations"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "reading": true,
+   "title": "Epigraph"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface",
+   "title": "Explanation of the Title"
+  }
+ ]
+}

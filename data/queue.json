@@ -1866,9 +1866,11 @@
    "images": 338,
    "setting": "Kentucky (Bluegrass country) and Australia",
    "period": "Early 20th century (c. 1900s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete single-volume Library of Congress scan on IA (_jp2.zip; 300 ppi; 338 images; The Standard Publishing Company, Cincinnati, 1909; illustrated by O. A. Stemler); Arabic pagination runs continuously pp. 1–305 ending cleanly with “THE END.” on p. 305, with zero page_numbers.json gaps and zero Delete leaves (the three scandata leaf-offset shifts correspond to inserted illustration plates). Rule 2: original English novel, 1909 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Project Gutenberg Australia, Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google Search (“got out of the buggy, under the porte cochere, and Ralph drove on into Durritt” = 0 hits). Rule 4: Open Library (OL7860946W) and Google show only the 1909 Standard Publishing Co. edition; no post-1914 non-POD print edition found. Rule 5: published 1909 (< 1914).",
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-06"
   },
   {
    "slug": "canadian-jack-mackie",
