@@ -4,7 +4,7 @@ IA: `canadianjack00mack` (Fisher - University of Toronto; 338 leaves; 360 ppi; J
 Eligibility: re-checked 2026-12-06 — complete 338-leaf scan, continuous printed pagination pp. [1]–280 (`p0005`–`p0292`) with zero missing, duplicated, clipped, or illegible leaves; all four Arthur Twidle illustration plates listed in the List of Illustrations (`p0014`) are present; original English novel published 1913; no free digital reading edition and no post-1914 non-POD print edition; author (1862–1939) and illustrator (1865–1936) satisfy the pre-1914 rule.
 
 ## Status
-Stage reached: Stage 1 complete (fetched, inspected, cached in Drive, images cropped, draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`wip/canadian-jack-mackie/draft/batches/`).
+Stage reached: Stage 2 complete (288/288 drafted & normalized; 12 Flash verify batches prepared) | Next step: Stage 3 Gemini Flash second-pass verification (`wip/canadian-jack-mackie/verify/batches/`).
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -70,6 +70,8 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`) and 20 full-s
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Fetch & prep | 2026-12-06 | — | 338 leaves | IA `canadianjack00mack` fetched, 9 contact sheets & 20 full-size leaves inspected, cached in Drive (`1pus_drFQx-wkQ7QbHG2xGoqCAL7sn48Z`), 5 images cropped & verified. |
+| Draft | 2026-12-06 | Gemini Pro | 278 leaves | Direct drafting across 12 batches (`p0005`–`p0292`, excluding `p0195`–`p0204` after 2 recitation blocks on `p0195`–`p0196` in batch-08). |
+| Draft fallback | 2026-12-06 | Tesseract + Gemini Pro | 10 leaves (`p0195`–`p0204`) | `ocr_fallback.py` JSONL corrections against scans (0 skipped patches); `check-draft` 288/288 complete; `normalize.py` changed 72 files. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
