@@ -15,11 +15,12 @@ You are starting a fresh session in the `19c-novels` (**Forgotten Novels**) repo
 Re-evaluate this list after each completed piece of work:
 
 1. **A novel `in progress`** (`wip/<slug>/`): resume from the `Status` section of its `log.md`. Ready-to-publish comes first, then the furthest along.
-2. **Open errata** (`notes/errata.md`) that can be settled from the scan without asking Tom: fix in `books/<slug>/pages/`, bump `version`/`date`/`history`, run preflight and audit check, republish, and close out in `errata.md`.
+2. **Open errata** (`notes/errata.md`) that can be settled from the scan without asking Tom: fix in `books/<slug>/pages/`, bump `version`/`date`/`history`, run preflight, republish, and close out in `errata.md`.
 3. **A `waiting` novel** whose question Tom has answered in `notes/preferences.md`.
 4. **A new novel** from `data/queue.json` (skill `digitize-novel`). Choose with an eye to **variety across what is already published** — authors, decades (1700–1914), settings, themes, and single- vs multi-volume works — without preferring any demographic group. Re-check eligibility quickly (`notes/selection.md` §“Before starting”) before downloading or running subagents.
 5. **Fewer than six novels `queued`** (`ledger.py` warns): find and vet more candidates (skill `select-novel`), starting from unvetted entries in `data/blog_2021.json` and expanding across 1700–1914 IA holdings.
 6. **Every fifth published novel, or when `notes/metrics.md` shows a recurring fault**: run a method & site review (`notes/improvement.md`).
+7. **Every tenth newly published novel** (or on the cadence recorded in `notes/preferences.md`): run a stratified sampled re-transcription quality audit across published books (`tools/quality_audit.py`, 60 pages = 12 books × 5 pages; include a paired second-model comparison every fifth audit run and when relevant new models are released), fix confirmed errors, and update `data/audits.json` and `notes/audits.md`.
 
 ## 3. Session length and context discipline
 
@@ -33,13 +34,13 @@ Run `python3 tools/session_meter.py` after every finished stage or novel:
 | no transcript meter found | at most two ordinary single-volume novels or one multi-volume novel completed, then close |
 
 To spare main-session context:
-- Delegate all page drafting (`Model: "pro"`), second-pass verification (`Model: "flash"`), blind judging (`Model: "pro"`), batch crop inspection (`Model: "pro"`), blind auditing (`Model: "pro"`), and candidate vetting (`Model: "pro"`) to subagents via `invoke_subagent`. Judge and audit subagents must use `view_file` and `write_to_file` only (`NEVER call run_command`).
+- Delegate all page drafting (`Model: "pro"`), second-pass verification (`Model: "flash"`), blind judging (`Model: "pro"`), batch crop inspection (`Model: "pro"`), sampled re-transcription audits (`tools/quality_audit.py`), and candidate vetting (`Model: "pro"`) to subagents via `invoke_subagent`. Judge and audit subagents must use `view_file` and `write_to_file` only (`NEVER call run_command`).
 - Never print whole page files or long logs into the main conversation; redirect command output to scratch files when long and inspect summaries.
 
 ## 4. Checkpoints and quality discipline
 
 - **Claiming a novel:** once eligibility is re-checked and the scan passes completeness inspection, mark the queue row `in progress` with `started`, create `wip/<slug>/log.md`, and push.
-- **After every stage** (draft, verify+judge, structure+crops, preflight+audit): commit and push `wip/<slug>/` with `log.md` `Status` up to date.
+- **After every stage** (draft, verify+judge, structure+crops, preflight+worddiff): commit and push `wip/<slug>/` with `log.md` `Status` up to date.
 - **Recitation filter:** never retry or type a refused page by hand; run `tools/ocr_fallback.py`.
 - **Checks rule:** never edit `preflight.py` or `tests/` to make a failing novel pass and publish it in the same session.
 

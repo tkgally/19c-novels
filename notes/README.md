@@ -10,7 +10,8 @@ Index of the project’s working documentation:
 - `book-json.md` — `book.json`, `source.json`, and `log.md` format
 - `site.md` — how the website is organized and grows
 - `lessons.md` — standing lessons organized by trigger (pruned once enforced by a tool)
-- `metrics.md` — version-by-version record of audits, judge spots, corrections, and preflight checks
+- `metrics.md` — version-by-version record of verification passes, judge spots, corrections, and preflight checks
+- `audits.md` — running log of periodic sampled re-transcription quality audits across published books (`data/audits.json`)
 - `sessions.md` — session log (start/end time, context meter, work completed)
 - `errata.md` — errors reported by Tom or readers and their follow-through
 - `improvement.md` — continuous evaluation and periodic review procedure

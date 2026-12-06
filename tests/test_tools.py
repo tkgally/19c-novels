@@ -9,7 +9,7 @@ from PIL import Image
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, "tools"))
-import audit_sample, build_site, carousel, compile_book, corrections, crop_image, drive_cache, inline, judge, ledger, normalize, ocr_batch, ocr_fallback, preflight, prep_pages, publish, refusal, releases, render_epub, render_html as rh, render_odt, review, running_quotes, session_meter  # noqa: E402
+import build_site, carousel, compile_book, corrections, crop_image, drive_cache, inline, judge, ledger, normalize, ocr_batch, ocr_fallback, preflight, prep_pages, publish, quality_audit, refusal, releases, render_epub, render_html as rh, render_odt, review, running_quotes, session_meter  # noqa: E402
 
 SAMPLE = os.path.join(REPO, "tests", "sample")
 CFG = {
@@ -318,29 +318,112 @@ class SubagentPipelineTools(unittest.TestCase):
                            check=True, capture_output=True)
             self.assertIn("quietly through", open(os.path.join(judge_dir, "p0001.txt"), encoding="utf-8").read())
 
-            # Blind audit prepare + score (seeds stored under _secret/, tasks under blind/)
-            subprocess.run([sys.executable, os.path.join(REPO, "tools", "audit_sample.py"),
-                            "--pages-dir", judge_dir, "--images", img_dir, "--out", audit_dir,
-                            "--rules", os.path.join(REPO, "prompts", "transcribe.md"), "--min-chars", "200", "--prepare"],
+    def test_quality_audit_diff_scoring_and_about_rendering(self):
+        # 1. Diff handles [[corr]], italics, hyphenation, and dropped words cleanly
+        pub = (
+            "[[page 10]]\n\n"
+            "He walked [[corr slowely|slowly]] through the <i>dark</i> wood to-day and saw a house.\n\n"
+            "Second paragraph here.\n"
+        )
+        # Re-transcription agrees on printed 'slowely' (no false diff), catches missed italic + dropped word + hyphen
+        ret = (
+            "[[page 10]]\n\n"
+            "He walked slowely through the dark wood today and saw a fine house.\n\n"
+            "Second paragraph here.\n"
+        )
+        spots = quality_audit.diff_page(pub, ret)
+        self.assertEqual(len(spots), 3)
+        cats = [s["suggested_category"] for s in spots]
+        self.assertIn("italics-or-sc", cats)
+        self.assertIn("hyphenation", cats)
+        self.assertIn("dropped-word", cats)
+
+        # 2. Poisson + cluster bootstrap CI sanity
+        lo0, hi0 = quality_audit.poisson_ci(0, 10000)
+        self.assertEqual(lo0, 0.0)
+        self.assertAlmostEqual(hi0, 0.369, places=2)
+        lo, hi, pci, bci = quality_audit.headline_ci(10, 10000, [(5, 5000), (5, 5000)], seed="test")
+        self.assertLess(lo, 1.0)
+        self.assertGreater(hi, 1.0)
+
+        # 3. Full sample -> prepare -> diff -> prepare-adjudicate -> score -> record roundtrip on synthetic mini-repo
+        with tempfile.TemporaryDirectory() as tmp:
+            fake_repo = os.path.join(tmp, "repo")
+            out_dir = os.path.join(tmp, "audit_run")
+            os.makedirs(os.path.join(fake_repo, "data"))
+            pub_times = {}
+            for idx, (slug, yr, fb) in enumerate([
+                ("early-old", 1790, False),
+                ("direct-old", 1850, False),
+                ("fb-old", 1880, True),
+                ("early-new", 1810, False),
+                ("direct-new", 1860, False),
+                ("fb-new", 1900, True),
+            ], 1):
+                bdir = os.path.join(fake_repo, "books", slug)
+                os.makedirs(os.path.join(bdir, "pages"))
+                pub_times[slug] = f"2026-11-{20 + idx:02d}T00:00:00Z"
+                cfg = dict(CFG, id=slug, year=yr, notes_on_text=["10 pages via Tesseract OCR fallback."] if fb else [])
+                json.dump(cfg, open(os.path.join(bdir, "book.json"), "w", encoding="utf-8"))
+                json.dump({"parts": [{"name": "pages-001.zip", "bytes": 100000, "files": ["p0001.jpg", "p0002.jpg"], "drive_id": "fake"}]},
+                          open(os.path.join(bdir, "source.json"), "w", encoding="utf-8"))
+                for p in (1, 2):
+                    body = " ".join(f"word{p}_{j}" for j in range(40))
+                    open(os.path.join(bdir, "pages", f"p{p:04d}.txt"), "w", encoding="utf-8").write(
+                        f"[[page {p}]]\n\n# Chapter {p}.\n\n{body}.\n"
+                    )
+            json.dump(pub_times, open(os.path.join(fake_repo, "data", "published.json"), "w", encoding="utf-8"))
+
+            subprocess.run([
+                sys.executable, os.path.join(REPO, "tools", "quality_audit.py"), "sample",
+                "--repo", fake_repo, "--out", out_dir, "--id", "audit-test", "--seed", "s1",
+                "--date", "2026-12-06", "--books-per-stratum", "1", "--pages-per-book", "2",
+                "--flash-pages-per-book", "1", "--min-words", "20", "--exclude-audits", "",
+            ], check=True, capture_output=True)
+            manifest = json.load(open(os.path.join(out_dir, "_secret", "manifest.json"), encoding="utf-8"))
+            self.assertEqual(len(manifest["books"]), 6)
+            self.assertEqual(len(manifest["sample"]), 12)
+            self.assertEqual(sum(1 for x in manifest["sample"] if "flash" in x["models"]), 6)
+
+            # Populate anonymized images & blind re-transcriptions (introduce 1 published error caught by flash only, 1 by pro)
+            bimg = os.path.join(out_dir, "blind", "images")
+            os.makedirs(bimg)
+            os.makedirs(os.path.join(out_dir, "retrans_pro"))
+            os.makedirs(os.path.join(out_dir, "retrans_flash"))
+            first_paired = next(x for x in manifest["sample"] if "flash" in x["models"])
+            for item in manifest["sample"]:
+                Image.new("L", (200, 300), 240).save(os.path.join(bimg, item["aid"] + ".jpg"))
+                pub_txt = open(os.path.join(fake_repo, "books", item["slug"], "pages", item["page"] + ".txt"), encoding="utf-8").read()
+                open(os.path.join(out_dir, "retrans_pro", item["aid"] + ".txt"), "w", encoding="utf-8").write(pub_txt)
+                if "flash" in item["models"]:
+                    ftxt = pub_txt.replace("word1_5", "actualword") if item["aid"] == first_paired["aid"] else pub_txt
+                    open(os.path.join(out_dir, "retrans_flash", item["aid"] + ".txt"), "w", encoding="utf-8").write(ftxt)
+
+            subprocess.run([sys.executable, os.path.join(REPO, "tools", "quality_audit.py"), "diff",
+                            "--repo", fake_repo, "--out", out_dir, "--models", "pro,flash"], check=True, capture_output=True)
+            subprocess.run([sys.executable, os.path.join(REPO, "tools", "quality_audit.py"), "prepare-adjudicate",
+                            "--out", out_dir, "--no-crops"], check=True, capture_output=True)
+            key = json.load(open(os.path.join(out_dir, "_secret", "adjudicate_key.json"), encoding="utf-8"))
+            sid = next(iter(key))
+            flash_lab = next(lab for lab, who in key[sid]["sources"].items() if "flash" in who)
+            open(os.path.join(out_dir, "adjudicate", "raw", "batch-01.jsonl"), "w", encoding="utf-8").write(
+                json.dumps({"spot_id": sid, "verdict": flash_lab, "print": "actualword", "category": "wrong-word", "sure": "high", "note": "scan"}) + "\n"
+            )
+            subprocess.run([sys.executable, os.path.join(REPO, "tools", "quality_audit.py"), "score", "--out", out_dir],
                            check=True, capture_output=True)
-            self.assertTrue(os.path.exists(os.path.join(audit_dir, "_secret", "seeds.json")))
-            self.assertFalse(os.path.exists(os.path.join(audit_dir, "blind", "seeds.json")))
-            seeds = json.load(open(os.path.join(audit_dir, "_secret", "seeds.json"), encoding="utf-8"))["p0001"]
-            self.assertGreaterEqual(len(seeds), 3)
-            given = open(os.path.join(audit_dir, "blind", "p0001.given.txt"), encoding="utf-8").read()
-            findings = []
-            for s in seeds:
-                lo = max(0, s["at"] - 10)
-                hi = min(len(given), s["at"] + len(s["now"]) + 10)
-                # Snap to whole words around the planted error
-                words_around = given[lo:hi].strip()
-                findings.append(json.dumps({"given": words_around, "print": s["was"], "sure": "high"}))
-            open(os.path.join(audit_dir, "whole", "p0001.txt"), "w", encoding="utf-8").write("\n".join(findings) + "\n")
-            res = subprocess.run([sys.executable, os.path.join(REPO, "tools", "audit_sample.py"),
-                                  "--pages-dir", judge_dir, "--images", img_dir, "--out", audit_dir,
-                                  "--rules", os.path.join(REPO, "prompts", "transcribe.md"), "--min-chars", "200", "--score"],
-                                 check=True, capture_output=True, text=True)
-            self.assertIn(f"found {len(seeds)} of {len(seeds)} planted errors (100%)", res.stdout)
+            res = json.load(open(os.path.join(out_dir, "audit_result.json"), encoding="utf-8"))
+            self.assertEqual(res["summary"]["published_errors"], 1)
+            self.assertEqual(res["model_comparison"]["pub_err_flash_only"], 1)
+
+            # 4. Record and verify About-page HTML rendering
+            audits_f = os.path.join(tmp, "audits.json")
+            subprocess.run([sys.executable, os.path.join(REPO, "tools", "quality_audit.py"), "record",
+                            "--result", os.path.join(out_dir, "audit_result.json"), "--audits-file", audits_f],
+                           check=True, capture_output=True)
+            html_snip = build_site.audit_summary_html(build_site.load_audits(audits_f))
+            self.assertIn("1 confirmed transcription error", html_snip)
+            self.assertIn("wrong words (1)", html_snip)
+            self.assertIn("2026-12-06", html_snip)
 
 
 class PrepAndDriveCache(unittest.TestCase):

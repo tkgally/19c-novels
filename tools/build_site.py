@@ -233,9 +233,89 @@ def build_lists(out, books):
               [(f"a-{ident(k) or 'x'}", k, bs) for k, bs in sorted(by_letter.items())])
 
 
-def md_page(out, name, title, src):
+AUDIT_CATEGORY_LABELS = {
+    "misread-letter": "Misread letters",
+    "wrong-word": "Wrong words",
+    "modernized-spelling": "Modernized spellings",
+    "dropped-word": "Dropped words",
+    "added-or-doubled-word": "Added or doubled words",
+    "punctuation": "Punctuation",
+    "hyphenation": "Line-break hyphenation",
+    "italics-or-sc": "Italics or small capitals",
+    "structure-or-markup": "Paragraph breaks or markup",
+}
+
+
+def load_audits(path=None):
+    f = path or os.path.join(REPO, "data", "audits.json")
+    if not os.path.exists(f):
+        return []
+    data = json.load(open(f, encoding="utf-8"))
+    return data.get("audits", []) if isinstance(data, dict) else list(data)
+
+
+def audit_summary_html(audits):
+    if not audits:
+        return "<p>No sampled re-transcription audits have been completed yet.</p>"
+    latest = audits[-1]
+    s = latest["summary"]
+    n_err = int(s["published_errors"])
+    n_amb = int(s.get("ambiguous", 0))
+    rate = float(s["rate_per_1000"])
+    ci_lo = float(s["ci95_low"])
+    ci_hi = float(s["ci95_high"])
+    err_word = "error" if n_err == 1 else "errors"
+    amb_note = f" ({n_amb} additional {'spot was' if n_amb == 1 else 'spots were'} genuinely ambiguous on the scan)" if n_amb else ""
+    per_100k = round(rate * 100)
+    parts = [
+        f"<p>In the latest audit ({esc(latest['date'])}), {s['pages']} pages ({s['words']:,} words) were randomly sampled across "
+        f"{s['books']} of the {latest['corpus_books']} published novels and re-transcribed independently from the page images. "
+        f"Comparing the re-transcriptions against the published editions found <strong>{n_err} confirmed transcription {err_word}</strong>"
+        f"{amb_note}, an estimated rate of <strong>{rate:.2f} errors per 1,000 words</strong> "
+        f"(95% confidence interval: {ci_lo:.2f}–{ci_hi:.2f}; roughly {per_100k} errors in a 100,000-word novel). "
+        + ("All confirmed errors were corrected in the published books." if n_err else "")
+        + "</p>"
+    ]
+    by_cat = s.get("by_category") or {}
+    if by_cat:
+        cat_items = ", ".join(
+            f"{AUDIT_CATEGORY_LABELS.get(k, k).lower()} ({v})"
+            for k, v in sorted(by_cat.items(), key=lambda kv: (-kv[1], kv[0]))
+        )
+        parts.append(f"<p>Errors by type in the latest sample: {esc(cat_items)}.</p>")
+    if len(audits) >= 2:
+        prev = audits[-2]["summary"]
+        prev_rate = float(prev["rate_per_1000"])
+        if abs(rate - prev_rate) < 0.05:
+            trend = f"roughly unchanged from {prev_rate:.2f} per 1,000 words in the previous audit ({esc(audits[-2]['date'])})"
+        elif rate < prev_rate:
+            trend = f"down from {prev_rate:.2f} per 1,000 words in the previous audit ({esc(audits[-2]['date'])})"
+        else:
+            trend = f"up from {prev_rate:.2f} per 1,000 words in the previous audit ({esc(audits[-2]['date'])})"
+        parts.append(f"<p>Trend across {len(audits)} audits: the latest rate is {trend}.</p>")
+    rows = []
+    for run in reversed(audits):
+        rs = run["summary"]
+        rows.append(
+            f"<tr><td>{esc(run['date'])}</td>"
+            f"<td>{rs['pages']} pages ({rs['books']} books)</td>"
+            f"<td>{rs['words']:,}</td>"
+            f"<td>{rs['published_errors']}</td>"
+            f"<td>{float(rs['rate_per_1000']):.2f} ({float(rs['ci95_low']):.2f}–{float(rs['ci95_high']):.2f})</td></tr>"
+        )
+    parts.append(
+        '<div class="tablewrap"><table class="doc">'
+        '<thead><tr><th scope="col">Date</th><th scope="col">Sample</th><th scope="col">Words</th>'
+        '<th scope="col">Errors</th><th scope="col">Errors / 1,000 words (95% CI)</th></tr></thead>'
+        f'<tbody>{"".join(rows)}</tbody></table></div>'
+    )
+    return "\n".join(parts)
+
+
+def md_page(out, name, title, src, replacements=None):
     lines = open(src, encoding="utf-8").read().splitlines()
     outl, i = [], 0
+    repl = replacements or {}
 
     def inl(s):
         s = "".join(x if x.startswith("`") else inline.smart_quotes(x) for x in re.split(r"(`[^`]+`)", s))
@@ -247,6 +327,10 @@ def md_page(out, name, title, src):
         return s
     while i < len(lines):
         ln = lines[i]
+        if ln.strip() in repl:
+            outl.append(repl[ln.strip()])
+            i += 1
+            continue
         if ln.startswith("```"):
             j = i + 1
             while j < len(lines) and not lines[j].startswith("```"):
@@ -281,7 +365,7 @@ def md_page(out, name, title, src):
             i += 1
         else:
             para = []
-            while i < len(lines) and lines[i].strip() and not re.match(r"(#{1,3} |- |\||```)", lines[i]):
+            while i < len(lines) and lines[i].strip() and lines[i].strip() not in repl and not re.match(r"(#{1,3} |- |\||```)", lines[i]):
                 para.append(lines[i].strip())
                 i += 1
             outl.append("<p>" + inl(" ".join(para)) + "</p>")
@@ -478,7 +562,8 @@ def main():
     build_index(out, carousel_html(books, record, have), len(books))
     build_books(out, books, queue, load_published_times())
     build_lists(out, books)
-    md_page(out, "about.html", "About", os.path.join(REPO, "site", "about.md"))
+    md_page(out, "about.html", "About", os.path.join(REPO, "site", "about.md"),
+            replacements={"<!-- QUALITY_AUDIT -->": audit_summary_html(load_audits())})
     md_page(out, "json-format.html", "The JSON format", os.path.join(REPO, "site", "json-format.md"))
     print(f"site written to {out}: {len(books)} books")
 

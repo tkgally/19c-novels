@@ -20,7 +20,13 @@ These novels were written between one and three centuries ago. They contain opin
 
 ## How the texts are made
 
-Each page of the scan is read by Gemini Pro and proofread against the page image by Gemini Flash. For pages where an automated recitation filter blocks direct output, the first reading is made by an OCR program (Tesseract) and corrected against the scan by Gemini Pro before the proofreading; a book that has such pages says so in its notes on the text. Where the two readings differ, a fresh blind Gemini Pro reading decides, and uncertain places are checked against enlarged images of the print. Before a novel is published, a set of automatic checks must pass, and a sample of pages is proofread again with deliberate errors added, to measure how many errors the proofreading finds.
+Each page of the scan is read by Gemini Pro and proofread against the page image by Gemini Flash. For pages where an automated recitation filter blocks direct output, the first reading is made by an OCR program (Tesseract) and corrected against the scan by Gemini Pro before the proofreading; a book that has such pages says so in its notes on the text. Where the two readings differ, a fresh blind Gemini Pro reading decides, and uncertain places are checked against enlarged images of the print. Before a novel is published, a set of automatic checks must pass.
+
+## Measured accuracy
+
+To measure how many transcription errors remain in published books, the project periodically draws a reproducible random sample of already-published pages—stratified across older and newer additions to the site, print eras, OCR-fallback books, and scan qualities—and re-transcribes each page independently from the page image without looking at the published text. Every difference in words, punctuation, hyphenation, italics, small capitals, or structure is checked against an enlarged crop of the scan to determine whether the published text is wrong, the re-transcription is wrong, or the print is genuinely ambiguous. Confirmed errors are fixed in the published editions, and recurring patterns are folded back into the transcription rules and automatic checks. Because an error that the same model repeats identically on a second independent reading would not appear as a difference, the measured rate is a lower bound (periodic runs also re-transcribe part of the sample with a second model to check for such correlated blind spots).
+
+<!-- QUALITY_AUDIT -->
 
 No transcription is free of errors. If you find one, please [report it on GitHub](https://github.com/tkgally/19c-novels/issues), giving the novel and the page or a few words of the passage. Corrected versions are published as needed; each novel’s page lists its versions.
 

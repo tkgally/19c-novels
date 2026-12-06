@@ -28,11 +28,10 @@ Follow `notes/workflow.md` stage by stage. Rules: `GEMINI.md`. Editorial & struc
   - Multi-volume (“three-decker”): Volume I’s title page is `{"at": "p00NN", "kind": "titlepage"}`; Volumes II, III… title pages and front matter are `{"at": "p10NN", "kind": "front", "reading": false}` (kept in JSON only); Volumes I, II, III… appear as `part` divisions (either from their printed half-title/`# Volume I` pages via `divisions` or via `"parts": [{"before": "p00NN", "title": "Volume I"}, …]`), keeping each volume’s own chapter numbering underneath!
 - **Metadata (`book.json`):** `setting`, `period` (when the story takes place), `volumes`, plain factual `summary` (60–150 words, no praise, serial commas, curly quotes), `omitted_from_reading`, `notes_on_text`.
 
-## 4. Preflight, blind sampled audit, and publish
+## 4. Preflight and publish
 
-1. Run `python3 tools/preflight.py wip/<slug>` — fix every real issue in `pages/` or `book.json` until all enforced checks pass (`0 to fix`).
-2. Run `python3 tools/audit_sample.py --pages-dir wip/<slug>/pages --images $B/pages --out wip/<slug>/audit --rules prompts/transcribe.md --prepare` and invoke a fresh **Gemini Pro** subagent (`Model: "pro"`) strictly on `wip/<slug>/audit/blind/INSTRUCTIONS.md`. Then run `audit_sample.py ... --score`, inspect every reported candidate on the scan, fix any real transcription error or mark any unmistakable printer’s error (`[[corr printed|corrected]]`), and record `"audit"` in `book.json`.
-3. Re-run `python3 tools/preflight.py wip/<slug>` -> must end `PASS`.
-4. Visually inspect built HTML pages (title page, book index page, several chapter openings, display controls).
-5. Run `python3 tools/publish.py <slug>` and `python3 tools/carousel.py add <slug> --kind cover|title|page`.
-6. Record the run in `books/<slug>/log.md` and `notes/metrics.md`, run `tools/run_tests.sh` and `tools/ledger.py check`, commit, push, merge to `main`, and verify the GitHub Pages + GitHub Releases deployment succeeded.
+1. Run `python3 tools/preflight.py wip/<slug>` — fix every real issue in `pages/` or `book.json` until all enforced checks pass (`0 to fix`). Run `python3 tools/worddiff.py` against IA `_djvu.txt` to confirm zero dropped lines/sentences.
+2. Re-run `python3 tools/preflight.py wip/<slug>` -> must end `PASS`.
+3. Visually inspect built HTML pages (title page, book index page, several chapter openings, display controls).
+4. Run `python3 tools/publish.py <slug>` and `python3 tools/carousel.py add <slug> --kind cover|title|page`.
+5. Record the run in `books/<slug>/log.md` and `notes/metrics.md`, run `tools/run_tests.sh` and `tools/ledger.py check`, commit, push, merge to `main`, and verify the GitHub Pages + GitHub Releases deployment succeeded. (Residual error rates across published novels are measured periodically via `tools/quality_audit.py`, not per-book planted-error checks.)

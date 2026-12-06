@@ -10,7 +10,7 @@
 | Second pass, every leaf | Gemini Flash subagents (`Model: "flash"`), `prompts/verify.md` (JSONL corrections list) | differently-biased second model reading; catches dropped lines, wrong words, and tag errors |
 | Judge, every spot where Pro and Flash differ in words or punctuation | Fresh Gemini Pro subagent (`Model: "pro"`), readings shuffled blindly as A/B (`tools/judge.py`) | settles disagreements without reading every leaf in the main session |
 | Scan check of uncertain judge spots and preflight observe lists | Main session or `pro` subagent on crops (`tools/crop_spot.py`) | judges err ~1 time in 6–30; catches unmarked printed misprints and rare spellings |
-| Blind sampled audit, 6 random pages with 5 planted errors each | Fresh Gemini Pro subagent (`Model: "pro"`) on `audit/blind/` (`tools/audit_sample.py`) | measures both the book’s residual error rate and the proofreader’s recall |
+| Periodic corpus quality audit (every 10 new novels) | Fresh blind re-transcription of stratified published pages (`tools/quality_audit.py`) | measures real residual errors per 1,000 words with 95% CIs, fixes confirmed errors, and feeds patterns back into prompts/tools |
 
 Never publish a single-model text; never let the same model act as both writer and sole checker.
 
@@ -82,22 +82,36 @@ Inspect every unapplied correction, length outlier, `[[cont]]` change, and `judg
 2. Run `python3 $R/tools/preflight.py $W` and inspect its `observe` lists (`misprints`, `rare-forms`, `missing-stop`, `accents`, `italic-brackets`, `openings`, `joins`, `hyphen-joins`, `folios`, `contents`) on scan crops, marking unmistakable printer’s errors `[[corr printed|corrected]]` and fixing any real transcription errors. Also run `python3 $R/tools/worddiff.py $W/pages $B/src-vN/*_djvu.txt --prefix p0` (etc.) to catch any dropped lines or sentences (always transcribing flagged lines from the scan, never from `_djvu.txt`).
 3. Spot-read front matter (especially Volume I’s title page), footnote pages, verse, letters, and foreign passages against the scan.
 
-## 5. Blind sampled audit and publication
+## 5. Preflight and publication
 
-```bash
-python3 $R/tools/audit_sample.py --pages-dir $W/pages --images $B/pages --out $W/audit --rules $R/prompts/transcribe.md --prepare
-# Invoke a fresh Gemini Pro subagent (Model: "pro") strictly on $W/audit/blind/INSTRUCTIONS.md
-python3 $R/tools/audit_sample.py --pages-dir $W/pages --images $B/pages --out $W/audit --rules $R/prompts/transcribe.md --score
-```
-Inspect every candidate in `$W/audit/candidates.tsv` on a scan crop (`tools/crop_spot.py`), fix any confirmed transcription error in `$W/pages/`, record `"audit"` in `$W/book.json`, re-run `python3 $R/tools/preflight.py $W` (must end `PASS`), inspect the built HTML pages, then publish:
+Run `python3 $R/tools/preflight.py $W` (must end `PASS`), inspect the built HTML pages (title page, book page, chapter openings, display controls), then publish:
 ```bash
 python3 $R/tools/publish.py <slug>
 python3 $R/tools/carousel.py add <slug> --kind cover|title|page
 ```
 Update `books/<slug>/log.md`, `notes/metrics.md`, `notes/lessons.md` (if anything new was learned), and `notes/sessions.md`; run `$R/tools/run_tests.sh` and `python3 $R/tools/ledger.py check`; commit, push, merge to `main`, and verify the GitHub Actions deploy and GitHub Release downloads.
 
+## 6. Periodic sampled re-transcription quality audit (across published books)
+
+Every 10 newly published novels (or as set in `notes/preferences.md`; include a paired second-model comparison every 5th audit run and when new models are released):
+```bash
+A=/tmp/novels/audit-NNN
+python3 $R/tools/quality_audit.py sample --out $A --id audit-NNN --seed audit-NNN-YYYY-MM-DD --books-per-stratum 2 --pages-per-book 5
+python3 $R/tools/quality_audit.py fetch --out $A
+python3 $R/tools/quality_audit.py prepare --out $A --model pro --batch-size 10
+# Run blind Pro subagents on $A/retrans_pro/batches/batch-NN.md (and ocr_fallback.py on any recitation-blocked pages)
+python3 $R/tools/normalize.py $A/retrans_pro
+python3 $R/tools/quality_audit.py diff --out $A --models pro
+python3 $R/tools/quality_audit.py prepare-adjudicate --out $A
+# Run blind Pro adjudicators on $A/adjudicate/tasks/batch-NN.md; double-check all confirmed/ambiguous/non-high spots on crops
+python3 $R/tools/quality_audit.py score --out $A
+# Fix confirmed errors in books/<slug>/pages/, bump version/date/history, preflight+publish, log in notes/errata.md
+python3 $R/tools/quality_audit.py record --result $A/audit_result.json
+```
+Update `notes/audits.md`, feed recurring patterns back into `prompts/`, `notes/lessons.md`, or `tools/preflight.py`, rebuild/test, and deploy so `about.html` reflects the latest measured error rate and trend.
+
 ## When a check is wrong
 
 1. Confirm from the scan that the page files are right and the check is raising a false alarm.
 2. Single item → add a `waivers` entry in `book.json` (`check`, `match`, `why`), note it in `metrics.md`, and publish.
-3. Systematic false alarm for a class of novels → finish the novel’s audit and leave it `in progress` (`ready to publish when check X is fixed`), then write a regression test with invented text first, fix the check, verify `tools/run_tests.sh` and `preflight.py` on all `books/`, and commit the check + test on their own. **The next session publishes the novel.**
+3. Systematic false alarm for a class of novels → finish the novel’s checks and leave it `in progress` (`ready to publish when check X is fixed`), then write a regression test with invented text first, fix the check, verify `tools/run_tests.sh` and `preflight.py` on all `books/`, and commit the check + test on their own. **The next session publishes the novel.**

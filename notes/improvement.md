@@ -10,10 +10,10 @@ Every novel should leave the pipeline cleaner and sharper than it found it.
 
 ## Review sessions (every fifth published novel, or when `metrics.md` shows a recurring issue)
 
-1. **Error analysis:** tabulate audit candidates, scan-overturned judge spots, and errata by category (misread letter, modernized spelling, italic/small-caps tags, dialogue punctuation, chapter/volume structure, crops). Address the top category with a tool check, test, or prompt refinement.
-2. **Stage evaluation:** check `metrics.md` — how many real catches did the Gemini Flash second pass make, how often did the scan overturn the Gemini Pro judge, and what was the audit recall?
+1. **Error analysis:** tabulate sampled re-transcription audit errors (`data/audits.json`, `notes/audits.md`), scan-overturned judge spots, and errata by category (misread letter, wrong word, modernized spelling, dropped/doubled word, punctuation, line-break hyphenation, italics/small-caps tags, structure/markup). Address the top category with a tool check, test, or prompt refinement.
+2. **Stage evaluation:** check `metrics.md` and `audits.md` — how many real catches did the Gemini Flash second pass make, how often did the scan overturn the Gemini Pro judge, and what is the measured residual error rate (and multi-model comparison when due)?
 3. **Preflight checks:** promote `observe` checks whose alarms are consistently real and clean; refine noisy ones (always with tests).
-4. **Carousel & live site check:** run `python3 tools/carousel.py check`, verify `cover.jpg` readability, add thumbnails (`carousel.py add`), and verify the live site’s HTML structure, links, downloads, and accessibility.
+4. **Carousel & live site check:** run `python3 tools/carousel.py check`, verify `cover.jpg` readability, add thumbnails (`carousel.py add`), and verify the live site’s HTML structure, links, downloads, About-page audit summary, and accessibility.
 
 ## Review log
 

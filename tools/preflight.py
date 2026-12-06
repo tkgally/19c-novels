@@ -43,7 +43,6 @@ CHECKS = collections.OrderedDict([
     ("nav",             ("enforce", "contents: at least one reading division; each has a title and text")),
     ("epubcheck",       ("enforce", "epubcheck: 0 fatals / 0 errors / 0 warnings")),
     ("odt",             ("enforce", "LibreOffice opens the ODT and converts it to PDF")),
-    ("audit",           ("enforce", "book.json records the sampled audit of this version")),
     ("hyphen-joins",    ("observe", "page-break hyphen joins (hyphen removed) that the book does not settle: read the list once")),
     ("joins",           ("observe", "page joins: missing [[cont]]")),
     ("folios",          ("observe", "printed page numbers that break the sequence")),
@@ -1174,9 +1173,6 @@ def run(bookdir, epubcheck=None, skip_epubcheck=False, skip_odt=False, verbose=F
             used = {os.path.basename(b["src"]) for d in book["divisions"] for b in d["blocks"] if b["type"] == "image"} | {"cover.jpg", "cover.png"}
             used |= {os.path.basename(e["src"]) for e in book.get("editor_images", [])}      # render_html.editor_figures
             res["images"] = [f"images/{f} is not used" for f in sorted(os.listdir(idir)) if f not in used]
-        a = cfg.get("audit") or {}
-        if a.get("version") != cfg.get("version") or not a.get("pages") or "real_errors" not in a or "recall" not in a:
-            res["audit"].append('book.json "audit" must record this version: {"version", "date", "pages", "recall", "real_errors", "fixed"}')
         sj = os.path.join(bookdir, "source.json")
         if not os.path.exists(sj):
             res["source"].append("no source.json")
