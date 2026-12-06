@@ -1,0 +1,85 @@
+{
+ "id": "canadian-jack-mackie",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "Canadian Jack",
+ "subtitle": "",
+ "short_title": "Canadian Jack",
+ "authors": [
+  {
+   "name": "John Mackie",
+   "sort": "Mackie, John",
+   "born": 1862,
+   "died": 1939
+  }
+ ],
+ "place": "London",
+ "publisher": "James Nisbet & Co., Limited",
+ "year": 1913,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Western Canada (Pembina Valley, Manitoba, and Saskatchewan — Qu’Appelle, Battleford, and Fort Pitt)",
+ "period": "1885 (North-West Rebellion)",
+ "subjects": [
+  "Canada",
+  "North-West Rebellion",
+  "North-West Mounted Police",
+  "Saskatchewan",
+  "Manitoba",
+  "frontier adventure",
+  "illustrated novels"
+ ],
+ "summary": "John Mackie (1862–1939) served in the North-West Mounted Police in Western Canada before writing adventure novels drawn from his frontier experience. Set in Manitoba and Saskatchewan during the North-West Rebellion of 1885, “Canadian Jack” follows young settler John “Jack” Irwin from the Pembina Valley as he volunteers alongside Sergeant Pollock of the Mounted Police and Irish recruit Terence O’Donohue to carry urgent dispatches by dog-team across hostile territory to Battleford and Fort Pitt. Along the way they face an attack on a snowbound outpost, enlist the help of the eccentric dwarf Pepin Quesnelle and his tame bear, slip through rebel lines, and escort settlers down the thawing Saskatchewan River. This edition includes all four original illustrations by Arthur Twidle.",
+ "source": {
+  "ia_identifier": "canadianjack00mack",
+  "contributor": "Fisher - University of Toronto",
+  "hidden_leaves": [0, 337]
+ },
+ "omitted_from_reading": "The half-title, the blank versos and blank plate faces, the printed table of contents, the list of illustrations, and the forty pages of separately paginated James Nisbet & Co. publisher’s catalogues at the end of the volume are omitted from the reading editions.",
+ "notes_on_text": [
+  "Transcribed from the 1913 James Nisbet & Co., Limited first edition (London, printed by Morrison & Gibb Limited, Edinburgh), including all four original plates by Arthur Twidle (two in colour and two in monochrome sepia)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Forewords"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0014",
+   "kind": "illustrations",
+   "reading": false,
+   "title": "List of Illustrations"
+  }
+ ],
+ "frontispiece": [
+  "p0008-1"
+ ]
+}
