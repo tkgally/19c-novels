@@ -5,7 +5,7 @@ Drive cache: folder `john-le-brun-cross` (`1r--djYzrudsWDIW76qUsrIazaNUt4G39`), 
 Eligibility: re-checked 2026-12-06 — 1740 London 2-volume English novel (reissue of 1739 sheets) by Richard Cross (d. 1760); complete 800 ppi `_jp2.zip` scans for both volumes; no free digital reading edition elsewhere; no post-1914 non-POD print edition.
 
 ## Status
-Stage reached: Stage 1 complete (scan check PASS, Drive cache uploaded, cover + 3 headpiece crops verified, initial `book.json`/`log.md` written, 20 Pro draft batches prepared) | Next step: Gemini Pro drafting (`wip/john-le-brun-cross/draft/batches/batch-01.md`–`batch-20.md`).
+Stage reached: Stage 2 complete (491/491 direct Pro draft complete, 0 recitation blocks, normalized; 20 Flash verify batches prepared) | Next step: Gemini Flash second-pass verification (`wip/john-le-brun-cross/verify/batches/batch-01.md`–`batch-20.md`).
 
 ## Page map
 ### Volume I (`p0000`–`p0239`, 240 leaves; body `leaf = page + 17`)
@@ -66,6 +66,7 @@ Scan check: all 13 contact sheets (`sheet-01.jpg`–`sheet-13.jpg`), automated p
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-06 | Gemini Pro | 491/491 | 20 batches (`batch-01`–`batch-20`), 0 recitation blocks; `check-draft` 491/491 complete (`missing=[]`, `refused=[]`); `normalize.py` 0 files changed |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
