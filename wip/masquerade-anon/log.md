@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_the-masquerade-or-the-_1769_1` (Vol. I, 215 leaves),
 Eligibility: re-checked 2026-12-06 — original 1769 English epistolary novel (London: Robinson and Roberts, 2 vols.), complete 800 ppi IA scans with `_jp2.zip` for both volumes, no free digital reading edition elsewhere, only POD scan reprints (Nabu Press, HardPress, Forgotten Books) after 1914.
 
 ## Status
-Stage reached: Stage 1 (scan inspection, Drive cache, cover crop) | Next step: Stage 2 Pro draft
+Stage reached: Stage 2 (Pro draft complete, 435/435 normalized) | Next step: Stage 3 Flash second pass + blind Pro judge
 
 ## Page map
 - Vol. I (`p0000`–`p0214`, 215 leaves): `p0000` half-title · `p0001` blank verso · `p0002` title page (`THE MASQUERADE; OR, THE HISTORY OF LORD AVON AND MISS TAMEWORTH. IN A SERIES OF LETTERS. VOL. I. LONDON, Printed for ROBINSON and ROBERTS, at No. 25, in Pater-Noster-Row. MDCCLXIX.`) · `p0003` blank verso (Harvard stamp) · `p0004`–`p0214` text pp. [1]–211 (Letters I–XXVIII, ending `The End of the First Volume.`).
@@ -20,6 +20,7 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`), 59 full-siz
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Stage 2 draft | 2026-12-06 | Gemini Pro | 435/435 | 18 batches direct, 0 recitation blocks, 0 fallback pages; `normalize.py` updated 207 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
