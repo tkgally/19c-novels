@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n14 The Last of the Knickerbockers\n\none, if blessed", "replace": "[[page 14]]\n\n[[cont]]one, if blessed"}
+{"find": "name—mais ce mest pas de quot, chere mademoiselle.", "replace": "name—<i>mais ce n’est pas de quoi, chère mademoiselle.</i>"}
+{"find": "my dear?’’ her", "replace": "my dear?” her"}
+{"find": "replied, ‘‘Oh", "replace": "replied, “Oh"}
+{"find": "candle-moth.”’", "replace": "candle-moth.”"}

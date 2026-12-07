@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nA Little Ladle 209\n\n", "replace": "[[page 209]]\n\n"}
+{"find": "said: ‘‘I saw", "replace": "[[cont]]said: “I saw"}
+{"find": "equipage.’”’", "replace": "equipage.”"}
+{"find": "I suppose?’", "replace": "I suppose?”"}
+{"find": "comfortable.’’", "replace": "comfortable.”"}
+{"find": "not long since.”’", "replace": "not long since.”"}
+{"find": "canvas-backs,’’ Bessie", "replace": "canvas-backs,” Bessie"}

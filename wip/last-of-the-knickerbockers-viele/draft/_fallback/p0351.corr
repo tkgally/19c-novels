@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\nThe Market Closes Strong 335\n\n", "replace": "[[page 335]]\n\n"}
+{"find": "‘‘There’s", "replace": "“There’s"}
+{"find": "Brisbane!’’ and", "replace": "Brisbane!” and"}
+{"find": "Big Bie", "replace": "Big B.”"}
+{"find": "‘Sold!’", "replace": "“Sold!”"}
+{"find": "any part!”’", "replace": "any part!”"}
+{"find": "fourteen—”’", "replace": "fourteen—”"}
+{"find": "exciting,’ cried", "replace": "exciting,” cried"}
+{"find": "‘‘did you", "replace": "“did you"}
+{"find": "he is!”’", "replace": "he is!”"}
+{"find": "contracts on\n\n”", "replace": "contracts on"}

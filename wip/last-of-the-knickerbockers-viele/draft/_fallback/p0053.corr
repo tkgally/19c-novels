@@ -1,0 +1,26 @@
+{"find": "[[page ?]]\n\nA Dish of Olives 37", "replace": "[[page 37]]"}
+{"find": "“T am very", "replace": "“I am very"}
+{"find": "you,’’ replied", "replace": "you,” replied"}
+{"find": "you,”’ he", "replace": "you,” he"}
+{"find": "‘‘Why is", "replace": "“Why is"}
+{"find": "Italy?’’", "replace": "Italy?”"}
+{"find": "‘‘I must", "replace": "“I must"}
+{"find": "plate.”’", "replace": "plate.”"}
+{"find": "‘‘Hoboken", "replace": "“Hoboken"}
+{"find": "droll!’ murmured", "replace": "droll!” murmured"}
+{"find": "shore,’’ observed", "replace": "shore,” observed"}
+{"find": "‘‘And when", "replace": "“And when"}
+{"find": "church—’”’", "replace": "church—”"}
+{"find": "““That’s", "replace": "“That’s"}
+{"find": "answer,’’ chuckled", "replace": "answer,” chuckled"}
+{"find": "‘““Edward,", "replace": "“Edward,"}
+{"find": "silent!’’ commanded", "replace": "silent!” commanded"}
+{"find": "*““My son", "replace": "“My son"}
+{"find": "gorgeous,’’ announced", "replace": "gorgeous,” announced"}
+{"find": "‘‘He was", "replace": "“He was"}
+{"find": "professionally.”’", "replace": "professionally.”"}
+{"find": "““Indeed!’’ remarked", "replace": "“Indeed!” remarked"}
+{"find": "suspicious.eyes", "replace": "suspicious eyes"}
+{"find": "‘‘I fancied", "replace": "“I fancied"}
+{"find": "abroad.’", "replace": "abroad.”"}
+{"find": "are,’’ the", "replace": "are,” the"}

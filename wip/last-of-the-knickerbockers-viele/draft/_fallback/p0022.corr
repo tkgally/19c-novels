@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\n6 The Last of the Knickerbockers\n\nWall Street,", "replace": "[[page 6]]\n\n[[cont]]Wall Street,"}
+{"find": "““When one thinks", "replace": "“When one thinks"}
+{"find": "Gentlewomen,”’ began", "replace": "Gentlewomen,” began"}
+{"find": "“There’s always something doing When O’Malley’s at the bat,”", "replace": "<verse>\n“There’s always something doing\nWhen O’Malley’s at the bat,”\n</verse>"}
+{"find": "‘‘Alida,’’ said her mother, ‘‘do ring", "replace": "“Alida,” said her mother, “do ring"}
+{"find": "forgotten it.”’", "replace": "forgotten it.”"}
+{"find": "““Mary is busy just at present,’’ replied", "replace": "“Mary is busy just at present,” replied"}
+{"find": "““How can you possibly know what she is doing?’’", "replace": "“How can you possibly know what she is doing?”"}
+{"find": "“*I saw the fishman", "replace": "“I saw the fishman"}
+{"find": "to the fishman.’’", "replace": "to the fishman.”"}
+{"find": "dear child!’’ protested", "replace": "dear child!” protested"}
+{"find": "“T wish you would not notice her,’’ the other whispered; ‘“‘she", "replace": "“I wish you would not notice her,” the other whispered; “she"}
+{"find": "dreadful things.”’", "replace": "dreadful things.”"}
+{"find": "for her to know—’’ began", "replace": "for her to know——” began"}

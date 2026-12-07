@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n34 The Last of the Knickerbockers\n\nWandeleer", "replace": "[[page 34]]\n\n[[cont]]Wandeleer"}
+{"find": "““Miss Deusenbury", "replace": "“Miss Deusenbury"}
+{"find": "these things?’’ she", "replace": "these things?” she"}
+{"find": "delightful,’’ replied her neiginbor,", "replace": "delightful,” replied her neighbor,"}
+{"find": "mistress of Jdelles-lettres, and out of the ciass-room", "replace": "mistress of <i>belles-lettres</i>, and out of the class-room"}

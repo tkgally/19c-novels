@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 111]]"}
+{"find": "CLARA RAVELL THE YELLOW SLEIGH", "replace": "# Chapter VII\n\n[[subtitle]] <i>The Yellow Sleigh</i>"}
+{"find": "classic facade of", "replace": "classic façade of"}
+{"find": "‘‘Really, I", "replace": "“Really, I"}
+{"find": "we are,’’ she", "replace": "we are,” she"}
+{"find": "\n\nIItl", "replace": ""}

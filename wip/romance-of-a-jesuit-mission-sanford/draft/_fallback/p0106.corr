@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 100]]"}
+{"find": "XIT The Search for the Dead", "replace": "# XII\n\n[[subtitle]] The Search for the Dead"}
+{"find": "“On the nineteenth of March,", "replace": "On the nineteenth of March,"}
+{"find": "from the burning dwellings.*", "replace": "from the burning dwellings.[[fnref *]]"}
+{"find": "*«“The site of St. Ignace", "replace": "[[fn *]] “The site of St. Ignace"}
+{"find": "Dr. Taché.” — PARKMAN.\n\n100", "replace": "Dr. Taché.”—P<sc>arkman</sc>."}

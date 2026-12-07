@@ -1,0 +1,17 @@
+{"find": "[[page ?]]\n\n130 The Last of the Knickerbockers", "replace": "[[page 130]]"}
+{"find": "crooked street where", "replace": "[[cont]]crooked street where"}
+{"find": "‘*This here", "replace": "“This here"}
+{"find": "Chinatown,’’ said", "replace": "Chinatown,” said"}
+{"find": "Aukes, ‘‘just", "replace": "Aukes, “just"}
+{"find": "dope!’’ Toa solitary", "replace": "dope!” To a solitary"}
+{"find": "called: ‘‘Hello,", "replace": "called: “Hello,"}
+{"find": "closed?”’", "replace": "closed?”"}
+{"find": "dead yet?’’ returned", "replace": "dead yet?” returned"}
+{"find": "genially. ‘‘Go", "replace": "genially. “Go"}
+{"find": "years.’”’ '", "replace": "years.”"}
+{"find": "‘*That’s Joe", "replace": "“That’s Joe"}
+{"find": "Brennan,’’ chuckled", "replace": "Brennan,” chuckled"}
+{"find": "time,’’ he", "replace": "time,” he"}
+{"find": "added, ‘‘I", "replace": "added, “I"}
+{"find": "to listen.’’", "replace": "to listen.”"}
+{"find": "listen,’’ Alida", "replace": "listen,” Alida"}

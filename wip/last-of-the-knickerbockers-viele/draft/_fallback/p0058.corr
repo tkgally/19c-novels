@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\n42 The Last of the Knickerbockers\n\n”\n\n“Well", "replace": "[[page 42]]\n\n“Well"}
+{"find": "be,’’ interrupted", "replace": "be,” interrupted"}
+{"find": "‘‘Aunt Rachel", "replace": "“Aunt Rachel"}
+{"find": "pleased.”’", "replace": "pleased.”"}
+{"find": "“*I’m sure", "replace": "“I’m sure"}
+{"find": "times,’’ murmured", "replace": "times,” murmured"}
+{"find": "“‘Can’t I help?’’", "replace": "“Can’t I help?”"}
+{"find": "handle,”’ said", "replace": "handle,” said"}
+{"find": "“T think,’’", "replace": "“I think,”"}
+{"find": "“‘I am convinced", "replace": "“I am convinced"}
+{"find": "Palmerston.”’", "replace": "Palmerston.”"}
+{"find": "you,”’ Miss Deusenbury", "replace": "you,” assented Miss Deusenbury"}
+{"find": "‘*Or even", "replace": "“Or even"}
+{"find": "Gladstone,’’", "replace": "Gladstone,”"}
+{"find": "‘‘Cousin Caroline,\n\nassented", "replace": "“Cousin Caroline,"}

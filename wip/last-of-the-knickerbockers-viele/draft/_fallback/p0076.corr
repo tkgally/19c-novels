@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\n60 The Last of the Knickerbockers\n\nfor the most", "replace": "[[page 60]]\n\n[[cont]]for the most"}
+{"find": "Van der * Werff’s", "replace": "Van der Werff’s"}
+{"find": "“Tl give", "replace": "“I’ll give"}
+{"find": "banisters,’’", "replace": "banisters,”"}
+{"find": "‘‘Do you", "replace": "“Do you"}
+{"find": "dear?”’", "replace": "dear?”"}
+{"find": "“‘T’m sorry", "replace": "“I’m sorry"}
+{"find": "it,’’ said", "replace": "it,” said"}
+{"find": "‘‘it’s very", "replace": "“it’s very"}
+{"find": "dead.”’", "replace": "dead.”"}
+{"find": "about—’’", "replace": "about—”"}
+{"find": "‘Fiddle!’ remarked", "replace": "“Fiddle!” remarked"}
+{"find": "anteroom,", "replace": "ante-room,"}
+{"find": "‘‘Why the", "replace": "“Why the"}
+{"find": "cat.”’", "replace": "cat.”"}

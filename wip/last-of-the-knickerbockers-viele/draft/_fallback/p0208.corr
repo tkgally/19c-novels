@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n192 The Last of the Knickerbockers\n\n", "replace": "[[page 192]]\n\n"}
+{"find": "““My thought", "replace": "“My thought"}
+{"find": "terra-cotta.”’", "replace": "terra-cotta.”"}
+{"find": "cars all © crowded", "replace": "cars all crowded"}
+{"find": "‘‘Fancy any", "replace": "“Fancy any"}
+{"find": "Year’s Day!’’ exclaimed", "replace": "Year’s Day!” exclaimed"}
+{"find": "Serena. ‘‘If one", "replace": "Serena. “If one"}
+{"find": "who knows.”’", "replace": "who knows.”"}
+{"find": "given up?”’ inquired", "replace": "given up?” inquired"}
+{"find": "not at all.”’ Serena", "replace": "not at all.” Serena"}

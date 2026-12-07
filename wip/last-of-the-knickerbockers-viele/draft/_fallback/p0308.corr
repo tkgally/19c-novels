@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\n292 The Last of the Knickerbockers\n\n", "replace": "[[page 292]]\n\n"}
+{"find": "party,’’ whispered", "replace": "party,” whispered"}
+{"find": "off.’’", "replace": "off.”"}
+{"find": "Nancy!’’ gasped", "replace": "Nancy!” gasped"}
+{"find": "‘‘the auto’s", "replace": "“the auto’s"}
+{"find": "busted!”’", "replace": "busted!”"}
+{"find": "Nick!’ cried", "replace": "Nick!” cried"}
+{"find": "‘‘can’t it", "replace": "“can’t it"}
+{"find": "go?’’", "replace": "go?”"}
+{"find": "‘\"No,’’", "replace": "“No,”"}
+{"find": "“‘it’s anchored", "replace": "“it’s anchored"}
+{"find": "wagon.”’", "replace": "wagon.”"}
+{"find": "““Hansoms!’’", "replace": "“Hansoms!”"}

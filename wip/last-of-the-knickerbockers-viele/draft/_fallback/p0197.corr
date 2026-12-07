@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\nThe Mark of the Dollar 181\n\n", "replace": "[[page 181]]\n\n"}
+{"find": "nothing, and I made", "replace": "[[cont]]nothing, and I made"}
+{"find": "it not?’”’", "replace": "it not?”"}
+{"find": "“IT don’t believe", "replace": "“I don’t believe"}
+{"find": "unfairly,’’ said", "replace": "unfairly,” said"}
+{"find": "all the same,’’ said", "replace": "all the same,” said"}
+{"find": "Brisbane, ‘that the", "replace": "Brisbane, “that the"}
+{"find": "St. Martin.”’ ~", "replace": "St. Martin.”"}
+{"find": "““T won’t believe", "replace": "“I won’t believe"}
+{"find": "believe it,’’ said", "replace": "believe it,” said"}
+{"find": "rising. ‘‘See there", "replace": "rising. “See there"}
+{"find": "holding up a muffin.”’", "replace": "holding up a muffin.”"}

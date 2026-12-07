@@ -1,0 +1,16 @@
+{"find": "[[page ?]]\n\n120 The Last of the Knickerbockers", "replace": "[[page 120]]"}
+{"find": "Washington,’’ remarked", "replace": "Washington,” remarked"}
+{"find": "““Yes,’’ assented", "replace": "“Yes,” assented"}
+{"find": "visit, ‘‘and", "replace": "visit, “and"}
+{"find": "it not?”’", "replace": "it not?”"}
+{"find": "““That’s right,’’", "replace": "“That’s right,”"}
+{"find": "Knickerbocker?”’", "replace": "Knickerbocker?”"}
+{"find": "‘Yes, he", "replace": "“Yes, he"}
+{"find": "Irving.”’", "replace": "Irving.”"}
+{"find": "““Correct, young", "replace": "“Correct, young"}
+{"find": "sitting.”’", "replace": "sitting.”"}
+{"find": "really?’ cried", "replace": "really?” cried"}
+{"find": "sleigh?’’", "replace": "sleigh?”"}
+{"find": "on pop.’’", "replace": "on pop.”"}
+{"find": "‘“How very", "replace": "“How very"}
+{"find": "I live.’’", "replace": "I live.”"}

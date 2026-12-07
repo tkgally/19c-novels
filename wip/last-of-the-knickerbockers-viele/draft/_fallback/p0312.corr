@@ -1,0 +1,18 @@
+{"find": "[[page ?]]\n\n296 The Last of the Knickerbockers\n\nshow how", "replace": "[[page 296]]\n\n[[cont]]show how"}
+{"find": "different.’’", "replace": "different.”"}
+{"find": "cleaying", "replace": "cleaving"}
+{"find": "“‘T am sure", "replace": "“I am sure"}
+{"find": "different,’’ said", "replace": "different,” said"}
+{"find": "“‘and may", "replace": "“and may"}
+{"find": "help?’’", "replace": "help?”"}
+{"find": "“Ves, you", "replace": "“Yes, you"}
+{"find": "hand,”’ he", "replace": "hand,” he"}
+{"find": "from the sdert:", "replace": "from the left."}
+{"find": "to-morrow?’’", "replace": "to-morrow?”"}
+{"find": "‘‘Were you", "replace": "“Were you"}
+{"find": "House?”’ she", "replace": "House?” she"}
+{"find": "““No,’’", "replace": "“No,”"}
+{"find": "‘‘you might", "replace": "“you might"}
+{"find": "meet me.”’", "replace": "meet me.”"}
+{"find": "absurd!’’", "replace": "absurd!”"}
+{"find": "playing— playing", "replace": "playing—playing"}

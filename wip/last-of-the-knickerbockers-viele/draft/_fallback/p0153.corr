@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\nIn Bowerie Lane 137", "replace": "[[page 137]]"}
+{"find": "and perhaps willing", "replace": "[[cont]]and perhaps willing"}
+{"find": "““Mr. Aukes,’’", "replace": "“Mr. Aukes,”"}
+{"find": "near, ‘‘I am", "replace": "near, “I am"}
+{"find": "to-night.’’", "replace": "to-night.”"}
+{"find": "““Pshaw,", "replace": "“Pshaw,"}
+{"find": "limber.”’", "replace": "limber.”"}
+{"find": "hats,’’ said", "replace": "hats,” said"}
+{"find": "“That's where", "replace": "“That’s where"}
+{"find": "sticks ’em,’’", "replace": "sticks ’em,”"}
+{"find": "alderman, ‘‘so", "replace": "alderman, “so"}
+{"find": "indoors. J used", "replace": "indoors. I used"}

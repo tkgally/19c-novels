@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n58 7 he Last of the Knickerbockers\n\nlanguage.", "replace": "[[page 58]]\n\n[[cont]]language."}
+{"find": "‘“Then you", "replace": "“Then you"}
+{"find": "so.”’", "replace": "so.”"}
+{"find": "home?’’", "replace": "home?”"}
+{"find": "‘In there,’’", "replace": "“In there,”"}
+{"find": "“‘There’s", "replace": "“There’s"}
+{"find": "guess.’’", "replace": "guess.”"}
+{"find": "us.’’", "replace": "us.”"}

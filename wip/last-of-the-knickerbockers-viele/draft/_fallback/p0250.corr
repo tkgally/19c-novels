@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 234]]"}
+{"find": "CHAPTER XVI GREEN MINT", "replace": "# Chapter XVI\n[[subtitle]] Green Mint"}
+{"find": "Mr. Leigh- Watkins, who", "replace": "Mr. Leigh-Watkins, who"}
+{"find": "““My thought is terra-cotta,’’ he", "replace": "“My thought is terra-cotta,” he"}
+{"find": "the neck, who\n\n234", "replace": "the neck, who"}

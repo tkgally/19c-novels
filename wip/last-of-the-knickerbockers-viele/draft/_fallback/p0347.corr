@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\nThe Market Closes Strong 331\n\n", "replace": "[[page 331]]\n\n"}
+{"find": "What's", "replace": "What’s"}
+{"find": "matter?’’ inquired", "replace": "matter?” inquired"}
+{"find": "‘‘Nawthing,’’", "replace": "“Nawthing,”"}
+{"find": "Extra! Extra! Extra!’’", "replace": "Extra! Extra! Extra!”"}
+{"find": "is not true,’’ said", "replace": "is not true,” said"}
+{"find": "‘‘It can’t", "replace": "“It can’t"}
+{"find": "be true!’’", "replace": "be true!”"}
+{"find": "“Stop!’’ ordered", "replace": "“Stop!” ordered"}
+{"find": "cab was ‘upon", "replace": "cab was upon"}
+{"find": "the Avening Bonfire,", "replace": "the <i>Evening Bonfire</i>,"}
+{"find": "STRICKEN.”’", "replace": "STRICKEN.”"}

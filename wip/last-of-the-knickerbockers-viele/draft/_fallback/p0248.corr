@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\n232 The Last of the Knickerbockers\n\ngesting amusingly", "replace": "[[page 232]]\n\n[[cont]]gesting amusingly"}
+{"find": "““We don’t deserve", "replace": "“We don’t deserve"}
+{"find": "of credit,’’ Bessie", "replace": "of credit,” Bessie"}
+{"find": "compliments; ‘‘Serena", "replace": "compliments; “Serena"}
+{"find": "everything herself.’’", "replace": "everything herself.”"}
+{"find": "‘*Then I shall live", "replace": "“Then I shall live"}
+{"find": "Serena Schepmoes,’’ declared", "replace": "Serena Schepmoes,” declared"}
+{"find": "of a rednosed footman.", "replace": "of a red-nosed footman."}
+{"find": "sit by me,’’ began", "replace": "sit by me,” began"}
+{"find": "affably; ‘I don’t", "replace": "affably; “I don’t"}
+{"find": "my dear!”’", "replace": "my dear!”"}
+{"find": "‘IT should like", "replace": "“I should like"}
+{"find": "Mrs. Brisbane,’’ she", "replace": "Mrs. Brisbane,” she"}
+{"find": "amiably: ‘‘Oh, no", "replace": "amiably: “Oh, no"}

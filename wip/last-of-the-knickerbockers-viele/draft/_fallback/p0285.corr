@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\nThe Burden of Nineveh 269\n\nwas So very", "replace": "[[page 269]]\n\n[[cont]]was so very"}
+{"find": "disturb you.”’", "replace": "disturb you.”"}
+{"find": "Mr. Bogardus.’’", "replace": "Mr. Bogardus.”"}
+{"find": "““My son,”’", "replace": "“My son,”"}
+{"find": "said, ‘‘so often", "replace": "said, “so often"}
+{"find": "pleasure,’’ was", "replace": "pleasure,” was"}
+{"find": "whom ‘‘placing’’ new", "replace": "whom “placing” new"}
+{"find": "I trust?’’", "replace": "I trust?”"}
+{"find": "professionally,’’ Anthony", "replace": "professionally,” Anthony"}
+{"find": "“Tam one", "replace": "“I am one"}
+{"find": "patients,’’ which", "replace": "patients,” which"}
+{"find": "to me,’’ she", "replace": "to me,” she"}
+{"find": "“T had a", "replace": "“I had a"}
+{"find": "Bogardus.’”’", "replace": "Bogardus.”"}

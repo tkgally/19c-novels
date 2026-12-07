@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\n200 The Last of the Knickerbockers\n\n", "replace": "[[page 200]]\n\n"}
+{"find": "“Yes,’’ she", "replace": "“Yes,” she"}
+{"find": "herself, “‘I wanted", "replace": "herself, “I wanted"}
+{"find": "the flowers.’”’", "replace": "the flowers.”"}
+{"find": "bored you?’’", "replace": "bored you?”"}
+{"find": "any more.”’", "replace": "any more.”"}
+{"find": "the ‘‘Serpent’’ won", "replace": "the “Serpent” won"}
+{"find": "‘You are letting", "replace": "“You are letting"}
+{"find": "easily,’’ he said", "replace": "easily,” he said"}
+{"find": "smile; ‘‘you are", "replace": "smile; “you are"}
+{"find": "leave that out?”’", "replace": "leave that out?”"}
+{"find": "flowers,’’ she", "replace": "flowers,” she"}
+{"find": "“T don’t mind", "replace": "“I don’t mind"}
+{"find": "but tact,’’ he said,", "replace": "but tact,” he said,"}

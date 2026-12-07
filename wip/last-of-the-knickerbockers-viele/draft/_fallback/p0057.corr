@@ -1,0 +1,21 @@
+{"find": "[[page ?]]\n\nA Dish of Olives 41\n\ngirl in flight", "replace": "[[page 41]]\n\n[[cont]]girl in flight"}
+{"find": "mudsplashed", "replace": "mud-splashed"}
+{"find": "‘‘it was rather", "replace": "“it was rather"}
+{"find": "cheered.’’", "replace": "cheered.”"}
+{"find": "“‘T remember", "replace": "“I remember"}
+{"find": "story,’’ announced", "replace": "story,” announced"}
+{"find": "‘‘Dandy", "replace": "“Dandy"}
+{"find": "applewoman", "replace": "apple-woman"}
+{"find": "Stewart’s.’’", "replace": "Stewart’s.”"}
+{"find": "fellow,’’ sighed", "replace": "fellow,” sighed"}
+{"find": "“T used", "replace": "“I used"}
+{"find": "sisters.”’", "replace": "sisters.”"}
+{"find": "Company,’’ proclaimed", "replace": "Company,” proclaimed"}
+{"find": "‘‘We wore", "replace": "“We wore"}
+{"find": "black.”’", "replace": "black.”"}
+{"find": "set,”’ admitted", "replace": "set,” admitted"}
+{"find": "‘‘but I", "replace": "“but I"}
+{"find": "times.’’", "replace": "times.”"}
+{"find": "knew.”’", "replace": "knew.”"}
+{"find": "‘“*Mrs. Slingerland", "replace": "“Mrs. Slingerland"}
+{"find": "aunt.’’", "replace": "aunt.”"}

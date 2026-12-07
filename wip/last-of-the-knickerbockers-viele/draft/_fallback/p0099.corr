@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\nThe End of a Century 83\n\nno more", "replace": "[[page 83]]\n\n[[cont]]no more"}
+{"find": "again.’’", "replace": "again.”"}
+{"find": "Alida,’’ whispered", "replace": "Alida,” whispered"}
+{"find": "‘The servants", "replace": "“The servants"}
+{"find": "dining-room.”’", "replace": "dining-room.”"}
+{"find": "““Alida,’’", "replace": "“Alida,”"}
+{"find": "‘‘we have", "replace": "“we have"}
+{"find": "right.’’", "replace": "right.”"}
+{"find": "“T think", "replace": "“I think"}
+{"find": "is,’’ replied", "replace": "is,” replied"}
+{"find": "‘‘If we", "replace": "“If we"}
+{"find": "better.”’", "replace": "better.”"}
+{"find": "thinks—’”’", "replace": "thinks—”"}
+{"find": "time?’’", "replace": "time?”"}

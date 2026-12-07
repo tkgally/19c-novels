@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\n8 The Last of the Knickerbockers", "replace": "[[page 8]]"}
+{"find": "at least,’’ graciously", "replace": "at least,” graciously"}
+{"find": "‘‘And what was she?”’", "replace": "“And what was she?”"}
+{"find": "“‘T think she was a Bean,’’ replied", "replace": "“I think she was a Bean,” replied"}
+{"find": "““A Bean,’’ repeated", "replace": "“A Bean,” repeated"}
+{"find": "‘‘or a Beed", "replace": "“or a Beed"}
+{"find": "certain which.”’", "replace": "certain which.”"}
+{"find": "“Tt doesn’t make much difference,’’. sniffed her godmother. ‘‘Did you havea pleasant", "replace": "“It doesn’t make much difference,” sniffed her godmother. “Did you have a pleasant"}
+{"find": "every year.’’", "replace": "every year.”"}
+{"find": "“To think of it,’’ sighed", "replace": "“To think of it,” sighed"}
+{"find": "more good.’’", "replace": "more good.”"}
+{"find": "Caroline!’’ protested", "replace": "Caroline!” protested"}

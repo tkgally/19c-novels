@@ -1,0 +1,17 @@
+{"find": "[[page ?]]\n\n84 The Last of the Knickerbockers\n\n", "replace": "[[page 84]]\n\n"}
+{"find": "funny?’’", "replace": "funny?”"}
+{"find": "‘‘I tried", "replace": "“I tried"}
+{"find": "that,’’ she", "replace": "that,” she"}
+{"find": "worse,’’ Alida", "replace": "worse,” Alida"}
+{"find": "‘‘Fancy", "replace": "“Fancy"}
+{"find": "just like —”’", "replace": "just like—”"}
+{"find": "say “‘like", "replace": "say “like"}
+{"find": "farce,’’ but", "replace": "farce,” but"}
+{"find": "boardinghouse!’’", "replace": "boarding-house!”"}
+{"find": "eyes. ‘Oh,", "replace": "eyes. “Oh,"}
+{"find": "life.’’", "replace": "life.”"}
+{"find": "only hates yanks,", "replace": "only hates me.”"}
+{"find": "‘‘When", "replace": "“When"}
+{"find": "it—”’", "replace": "it—”"}
+{"find": "“‘If", "replace": "“If"}
+{"find": "forget you.”’", "replace": "forget you.”"}

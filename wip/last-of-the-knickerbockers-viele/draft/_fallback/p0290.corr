@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n274 The Last of the Knickerbockers\n\nthe Tankard", "replace": "[[page 274]]\n\n[[cont]]the Tankard"}
+{"find": "““My aunt!’’", "replace": "“My aunt!”"}
+{"find": "moment. ‘‘Oh, yes,", "replace": "moment. “Oh, yes,"}
+{"find": "still living.’’", "replace": "still living.”"}
+{"find": "“Ts it not", "replace": "“Is it not"}
+{"find": "beautiful?’’ Alida", "replace": "beautiful?” Alida"}
+{"find": "cried. ‘‘Is it not", "replace": "cried. “Is it not"}
+{"find": "here— all alone", "replace": "here—all alone"}
+{"find": "three hours,’’ he", "replace": "three hours,” he"}

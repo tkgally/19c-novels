@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nA Dish of Olives re)", "replace": "[[page 47]]"}
+{"find": "you,”’ she", "replace": "you,” she"}
+{"find": "indulgently, ‘‘and", "replace": "indulgently, “and"}
+{"find": "sister.’", "replace": "sister.”"}
+{"find": "happened,’’ he", "replace": "happened,” he"}
+{"find": "laughing; ‘‘she", "replace": "laughing; “she"}
+{"find": "family. mostly under ground.’’", "replace": "family—mostly under ground.”"}
+{"find": "yourself?’’ she", "replace": "yourself?” she"}
+{"find": "“Oh I’m Mr. Knickerbocker, And my name is on the knocker,\n\nIf you want a real old-stocker Call on Gerritt Knickerbocker!”", "replace": "<verse>\n“Oh I’m Mr. Knickerbocker,\nAnd my name is on the knocker,\nIf you want a real old-stocker\nCall on Gerritt Knickerbocker!”\n</verse>"}

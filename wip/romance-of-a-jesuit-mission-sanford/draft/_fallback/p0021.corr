@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nA Mysterious Arrival 15", "replace": "[[page 15]]"}
+{"find": "\n\ncreature is full ten feet", "replace": "\n\n[[cont]]creature is full ten feet"}
+{"find": "When they reached 'the kitchen", "replace": "When they reached the kitchen"}

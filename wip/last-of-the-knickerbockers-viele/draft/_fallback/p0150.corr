@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n134 The Last of the Knickerbockers", "replace": "[[page 134]]"}
+{"find": "adventures.”’", "replace": "adventures.”"}
+{"find": "granted.”’", "replace": "granted.”"}
+{"find": "too.”’", "replace": "too.”"}
+{"find": "““And may I?’’", "replace": "“And may I?”"}
+{"find": "temper.”’", "replace": "temper.”"}
+{"find": "“Ves, a", "replace": "“Yes, a"}
+{"find": "temper,’’ he", "replace": "temper,” he"}
+{"find": "“© Are you coming out to-night, coming out to-night,\n\nTo dance by the light of the moon?’”— “but my grandfather was progressive in his way, for he sent his only daughter back East—to New Amsterdam, to school.’”’", "replace": "<verse>\n“‘Are you coming out to-night, coming out to-night,\nTo dance by the light of the moon?’”—\n</verse>\n\n“but my grandfather was progressive in his way, for he sent his only daughter back East—to New Amsterdam, to school.”"}
+{"find": "“*To Fulham", "replace": "“To Fulham"}

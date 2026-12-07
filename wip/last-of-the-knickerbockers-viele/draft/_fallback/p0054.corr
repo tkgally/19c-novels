@@ -1,0 +1,17 @@
+{"find": "[[page ?]]\n\n38 The Last of the Knickerbockers", "replace": "[[page 38]]"}
+{"find": "““It was", "replace": "“It was"}
+{"find": "He rana splinter", "replace": "He ran a splinter"}
+{"find": "thumb.’’", "replace": "thumb.”"}
+{"find": "‘‘Ah, really!’’", "replace": "“Ah, really!”"}
+{"find": "‘But is not", "replace": "“But is not"}
+{"find": "fairy-land?’’", "replace": "fairy-land?”"}
+{"find": "“‘T said", "replace": "“I said"}
+{"find": "Italy,’’ corrected", "replace": "Italy,” corrected"}
+{"find": "silent!’ admonished", "replace": "silent!” admonished"}
+{"find": "to you.”’", "replace": "to you.”"}
+{"find": "‘“Anybody", "replace": "“Anybody"}
+{"find": "piece!’’ piped", "replace": "piece!” piped"}
+{"find": "father,’’ whispered", "replace": "father,” whispered"}
+{"find": "‘‘they areall helped. Eatsomething", "replace": "“they are all helped. Eat something"}
+{"find": "please do.’’", "replace": "please do.”"}
+{"find": "expects.\n\n”", "replace": "expects."}

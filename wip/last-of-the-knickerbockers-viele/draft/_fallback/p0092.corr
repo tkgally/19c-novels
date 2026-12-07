@@ -1,0 +1,19 @@
+{"find": "[[page ?]]\n\n76 The Last of the Knickerbockers\n\nBella Junior", "replace": "[[page 76]]\n\n[[cont]]Bella Junior"}
+{"find": "last!’’ cried", "replace": "last!” cried"}
+{"find": "‘‘Here, puss", "replace": "“Here, puss"}
+{"find": "puss!’’", "replace": "puss!”"}
+{"find": "“Tf it’s", "replace": "“If it’s"}
+{"find": "Year,’’ said", "replace": "Year,” said"}
+{"find": "surprised,’’ went", "replace": "surprised,” went"}
+{"find": "‘‘Oh, do you think that every one—’”’", "replace": "“Oh, do you think that every one—”"}
+{"find": "‘‘Oh, no,", "replace": "“Oh, no,"}
+{"find": "not,’’ answered", "replace": "not,” answered"}
+{"find": "added, ‘They", "replace": "added, “They"}
+{"find": "ago.”’", "replace": "ago.”"}
+{"find": "‘Of course you understand—”", "replace": "“Of course you understand—”"}
+{"find": "word,”’ Alida", "replace": "word,” Alida"}
+{"find": "““And nobody", "replace": "“And nobody"}
+{"find": "say,’’ said", "replace": "say,” said"}
+{"find": "understand,’’ resumed", "replace": "understand,” resumed"}
+{"find": "‘‘that the", "replace": "“that the"}
+{"find": "me.”’", "replace": "me.”"}

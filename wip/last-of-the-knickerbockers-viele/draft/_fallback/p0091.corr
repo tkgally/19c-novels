@@ -1,0 +1,19 @@
+{"find": "[[page ?]]\n\nThe End of a Century 75\n\n“‘Why not?’’", "replace": "[[page 75]]\n\n“Why not?”"}
+{"find": "*‘We might", "replace": "“We might"}
+{"find": "seats.’’", "replace": "seats.”"}
+{"find": "‘No, no!”’ cried", "replace": "“No, no!” cried"}
+{"find": "‘‘we must", "replace": "“we must"}
+{"find": "permission.’’ While", "replace": "permission.” While"}
+{"find": "“Then,”’ said", "replace": "“Then,” said"}
+{"find": "‘‘there is nothing", "replace": "“there is nothing"}
+{"find": "“Trinity Bells!’’", "replace": "“Trinity Bells!”"}
+{"find": "“‘Trinity Bells!’", "replace": "“Trinity Bells!”"}
+{"find": "scheme,’’ and", "replace": "scheme,” and"}
+{"find": "‘‘We will", "replace": "“We will"}
+{"find": "bed-time’’—here", "replace": "bed-time”—here"}
+{"find": "door—‘‘then", "replace": "door—“then"}
+{"find": "sneak.’”’", "replace": "sneak.”"}
+{"find": "““A what?’ asked", "replace": "“A what?” asked"}
+{"find": "‘“‘A vanishing", "replace": "“A vanishing"}
+{"find": "gone.’”’", "replace": "gone.”"}
+{"find": "of it?’ cried", "replace": "of it?” cried"}

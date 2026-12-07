@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n54 The Last of the Knickerbockers", "replace": "[[page 54]]"}
+{"find": "‘‘T remember", "replace": "“I remember"}
+{"find": "corner,’’ began", "replace": "corner,” began"}
+{"find": "Strapp.’’ Alida", "replace": "Strapp.” Alida"}
+{"find": "‘‘I wonder", "replace": "“I wonder"}
+{"find": "tea?”’", "replace": "tea?”"}
+{"find": "““Alida,’’", "replace": "“Alida,”"}
+{"find": "‘“how can", "replace": "“how can"}
+{"find": "heartless!’’", "replace": "heartless!”"}
+{"find": "not,’’ protested", "replace": "not,” protested"}
+{"find": "‘“‘if I", "replace": "“if I"}

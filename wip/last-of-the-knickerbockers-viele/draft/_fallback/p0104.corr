@@ -1,0 +1,19 @@
+{"find": "[[page ?]]\n\n88 The Last of the Knickerbockers\n\n", "replace": "[[page 88]]\n\n"}
+{"find": "Caroline?’’", "replace": "Caroline?”"}
+{"find": "you.”’", "replace": "you.”"}
+{"find": "““A cowlick", "replace": "“A cowlick"}
+{"find": "it,’’ said", "replace": "it,” said"}
+{"find": "‘‘Perhaps", "replace": "“Perhaps"}
+{"find": "so,’’ assented", "replace": "so,” assented"}
+{"find": "‘‘but for", "replace": "“but for"}
+{"find": "late.’’", "replace": "late.”"}
+{"find": "in.”’", "replace": "in.”"}
+{"find": "in,’’ repeated", "replace": "in,” repeated"}
+{"find": "‘‘No, children", "replace": "“No, children"}
+{"find": "Coming.’”’", "replace": "Coming.’”"}
+{"find": "still,’’ cried", "replace": "still,” cried"}
+{"find": "throwing’ her", "replace": "throwing her"}
+{"find": "‘‘Say that", "replace": "“Say that"}
+{"find": "still.’”’", "replace": "still.”"}
+{"find": "‘“Not coming", "replace": "“Not coming"}
+{"find": "here,’”’", "replace": "here,”"}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 142]]"}
+{"find": "CHAPTER IX STERILIZED MILK", "replace": "# Chapter IX\n\n[[subtitle]] Sterilized Milk"}
+{"find": "‘“‘T should", "replace": "“I should"}
+{"find": "think,’’ suggested", "replace": "think,” suggested"}
+{"find": "assisting, “‘that", "replace": "assisting, “that"}
+{"find": "babies.”’", "replace": "babies.”"}
+{"find": "“No,’’ argued", "replace": "“No,” argued"}
+{"find": "one-half!’ ’’", "replace": "one-half!’”"}
+{"find": "‘I suppose", "replace": "“I suppose"}
+{"find": "individual,’’ observed", "replace": "individual,” observed"}
+{"find": "marbletopped table", "replace": "marble-topped table"}
+{"find": "\n\n142", "replace": ""}

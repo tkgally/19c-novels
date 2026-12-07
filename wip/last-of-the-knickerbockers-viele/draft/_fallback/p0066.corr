@@ -1,0 +1,19 @@
+{"find": "[[page ?]]\n\n50 The Last of the Knickerbockers\n\nhave the honor", "replace": "[[page 50]]\n\n[[cont]]have the honor"}
+{"find": "Alhambra!”’", "replace": "Alhambra!”"}
+{"find": "“‘The Alhambra? You!’’", "replace": "“The Alhambra? You!”"}
+{"find": "‘*The same,’’", "replace": "“The same,”"}
+{"find": "‘‘My post", "replace": "“My post"}
+{"find": "her.”’", "replace": "her.”"}
+{"find": "necessary,’’ answered", "replace": "necessary,” answered"}
+{"find": "“T have no", "replace": "“I have no"}
+{"find": "adapted.”’", "replace": "adapted.”"}
+{"find": "compliment,’’ he", "replace": "compliment,” he"}
+{"find": "‘‘but anything", "replace": "“but anything"}
+{"find": "yourself.’ ’’", "replace": "yourself.’”"}
+{"find": "it?’ she", "replace": "it?” she"}
+{"find": "‘“‘If you", "replace": "“If you"}
+{"find": "actor?”’", "replace": "actor?”"}
+{"find": "you?’’ he", "replace": "you?” he"}
+{"find": "‘‘Would it", "replace": "“Would it"}
+{"find": "ever?’’", "replace": "ever?”"}
+{"find": "friend—’’ began", "replace": "friend—” began"}

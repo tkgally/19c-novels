@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nReddens Laudes Domino 101\n\nman with", "replace": "[[page 101]]\n\n[[cont]]man with"}
+{"find": "‘“‘T guess", "replace": "“I guess"}
+{"find": "cheek,”’ remarked", "replace": "cheek,” remarked"}
+{"find": "“PRAISE GOD FROM WHOM ALL BLESSINGS FLOW,\n\nPRAISE HIM ALL CREATURES HERE BELOW.”", "replace": "[[center]] “<sc>praise god from whom all blessings flow, praise him all creatures here below</sc>.”"}
+{"find": "the are lights", "replace": "the arc lights"}

@@ -1,0 +1,17 @@
+{"find": "[[page ?]]\n\na12 The Last of the Knickerbockers\n\n", "replace": "[[page 212]]\n\n"}
+{"find": "““How very", "replace": "“How very"}
+{"find": "a moment.’”", "replace": "a moment.”"}
+{"find": "“‘I’m not", "replace": "“I’m not"}
+{"find": "wedding march!”’", "replace": "wedding march!”"}
+{"find": "‘Perhaps it", "replace": "“Perhaps it"}
+{"find": "omen,’’ suggested", "replace": "omen,” suggested"}
+{"find": "have it,’’ returned", "replace": "have it,” returned"}
+{"find": "“Tam Mrs.", "replace": "“I am Mrs."}
+{"find": "Mrs. Fosdick,’’ she", "replace": "Mrs. Fosdick,” she"}
+{"find": "low—‘‘and this", "replace": "low—“and this"}
+{"find": "I am sure.’’", "replace": "I am sure.”"}
+{"find": "patronage, ‘‘Well,", "replace": "patronage, “Well,"}
+{"find": "be anybody.”’", "replace": "be anybody.”"}
+{"find": "shoulders. ‘‘This is", "replace": "shoulders. “This is"}
+{"find": "Wandeleer,’’ she", "replace": "Wandeleer,” she"}
+{"find": "“Not the Miss Van", "replace": "“Not <i>the</i> Miss Van"}

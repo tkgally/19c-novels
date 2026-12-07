@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n276 The Last of the Knickerbockers\n\nLenox Hill,", "replace": "[[page 276]]\n\n[[cont]]Lenox Hill,"}
+{"find": "“‘Won’t you", "replace": "“Won’t you"}
+{"find": "aunt?’’ she", "replace": "aunt?” she"}
+{"find": "no,’’ he", "replace": "no,” he"}
+{"find": "said; ‘‘I’m", "replace": "said; “I’m"}
+{"find": "will Keeps:", "replace": "will keep.”"}
+{"find": "“Good by,’’ she", "replace": "“Good by,” she"}
+{"find": "““Miss Van", "replace": "“Miss Van"}
+{"find": "Wandeleer,’’ he", "replace": "Wandeleer,” he"}

@@ -1,0 +1,19 @@
+{"find": "[[page ?]]\n\nAt the Tomb of a Bishop 321\n\ninterest", "replace": "[[page 321]]\n\n[[cont]]interest"}
+{"find": "‘‘I thought", "replace": "“I thought"}
+{"find": "frogs.’’", "replace": "frogs.”"}
+{"find": "“That's right,’’", "replace": "“That’s right,”"}
+{"find": "her. ‘I guess", "replace": "her. “I guess"}
+{"find": "on that,’’", "replace": "on that,”"}
+{"find": "“Naw,’’ he", "replace": "“Naw,” he"}
+{"find": "‘‘I haven’t", "replace": "“I haven’t"}
+{"find": "the margin.", "replace": "the margin.”"}
+{"find": "“*That’s too", "replace": "“That’s too"}
+{"find": "bad,’’ said", "replace": "bad,” said"}
+{"find": "upon hiserrand.", "replace": "upon his errand."}
+{"find": "‘“‘I take", "replace": "“I take"}
+{"find": "Anarchist.’’", "replace": "Anarchist.”"}
+{"find": "you,’’ said", "replace": "you,” said"}
+{"find": "‘‘and, by", "replace": "“and, by"}
+{"find": "for you.”’", "replace": "for you.”"}
+{"find": "‘That be", "replace": "“That be"}
+{"find": "fora yarn,’’", "replace": "for a yarn,”"}

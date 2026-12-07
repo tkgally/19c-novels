@@ -1,0 +1,16 @@
+{"find": "[[page ?]]\n\n24 The Last of the Knickerbockers", "replace": "[[page 24]]"}
+{"find": "Thank you,’’ he said. ‘‘I had", "replace": "Thank you,” he said. “I had"}
+{"find": "dinner-time.”’", "replace": "dinner-time.”"}
+{"find": "early,’’ said", "replace": "early,” said"}
+{"find": "information, ‘‘on", "replace": "information, “on"}
+{"find": "very old.”’", "replace": "very old.”"}
+{"find": "call again.”’", "replace": "call again.”"}
+{"find": "so sorry—’’", "replace": "so sorry—”"}
+{"find": "rejoined, ‘“‘I’m", "replace": "rejoined, “I’m"}
+{"find": "Wint Iam looking", "replace": "Wint I am looking"}
+{"find": "some charity.’’", "replace": "some charity.”"}
+{"find": "“Ves, she is secretary for ever so many charities’", "replace": "“Yes, she is secretary for ever so many charities.”"}
+{"find": "“‘This one", "replace": "“This one"}
+{"find": "escaped convicts.”’", "replace": "escaped convicts.”"}
+{"find": "only, ‘“‘That society is for the aid of released convicts’’; making", "replace": "only, “That society is for the aid of <i>released</i> convicts”; making"}
+{"find": "““Oh, really!’’", "replace": "“Oh, really!”"}

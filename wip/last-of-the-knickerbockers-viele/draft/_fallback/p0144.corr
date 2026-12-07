@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 128]]"}
+{"find": "(QQSUAIEMTOAS WANE IN BOWERIE LANE", "replace": "# Chapter VIII\n\n[[subtitle]] <i>In</i> Bowerie Lane"}
+{"find": "“‘Tombs,", "replace": "“Tombs,"}
+{"find": "left,’’ announced", "replace": "left,” announced"}
+{"find": "couldn’t he?’’", "replace": "couldn’t he?”"}
+{"find": "‘*You ought", "replace": "“You ought"}
+{"find": "Alderman,’’ suggested", "replace": "Alderman,” suggested"}
+{"find": "\n\n128", "replace": ""}

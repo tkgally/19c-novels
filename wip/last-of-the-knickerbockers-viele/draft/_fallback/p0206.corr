@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n190 The Last of the Knickerbockers\n\n", "replace": "[[page 190]]\n\n"}
+{"find": "every other body—I", "replace": "[[cont]]every other body—I"}
+{"find": "good-looking body—’’ and", "replace": "good-looking body—” and"}
+{"find": "good-looking,’’ said", "replace": "good-looking,” said"}
+{"find": "Alida, ‘‘and I", "replace": "Alida, “and I"}
+{"find": "at all alike.’’", "replace": "at all alike.”"}
+{"find": "beautiful?’’ Alida", "replace": "beautiful?” Alida"}
+{"find": "“T see!’’ assented", "replace": "“I see!” assented"}
