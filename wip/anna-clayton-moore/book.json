@@ -1,0 +1,49 @@
+{
+ "id": "anna-clayton-moore",
+ "version": 1,
+ "date": "2026-12-07",
+ "title": "Anna Clayton; or, The Mother’s Trial",
+ "subtitle": "A Tale of Real Life",
+ "short_title": "Anna Clayton",
+ "authors": [
+  {
+   "name": "Mrs. H. J. Moore",
+   "sort": "Moore, Mrs. H. J."
+  }
+ ],
+ "place": "Boston and Philadelphia",
+ "publisher": "L. P. Crown & Co.; J. W. Bradley",
+ "year": 1856,
+ "edition_statement": "Fourth edition (first published 1855)",
+ "setting": "New England, England, and France",
+ "period": "1850s",
+ "subjects": [
+  "family separation",
+  "anti-Catholic fiction",
+  "New England",
+  "domestic novel"
+ ],
+ "summary": "Draft summary to be finalized in Stage 4.",
+ "source": {
+  "ia_identifier": "annaclaytonormot00unse",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 373]
+ },
+ "omitted_from_reading": "The publisher’s press notices and advertisements at the end of the volume are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously on the title page; attributed to Mrs. H. J. Moore (Hannah J. Moore) in standard bibliographies and the University of Illinois copy’s catalogue markings."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-07",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0009", "kind": "preface", "title": "Preface to Second Edition"},
+  {"at": "p0011", "kind": "chapter"},
+  {"at": "p0357", "kind": "advertisements"}
+ ]
+}

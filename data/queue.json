@@ -2040,8 +2040,9 @@
       "images": 374,
       "setting": "New England and Britain",
       "period": "1850s",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-06: Rule 1: complete single-volume 300 ppi UIUC scan on IA (_jp2.zip; Boston: L. P. Crown & Co. / Philadelphia: J. W. Bradley, 1856 Fourth Edition, copyright 1855; 374 images; zero internal Deletes, zero pagination gaps; prose runs continuously through Chapter XXXIV ending cleanly on p. 350 before press opinions and publisher ads). Rule 2: original English novel, 1856 (first published 1855). Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google search (“learn to thank you, a few years hence, for bringing them”). Rule 4: Open Library and Google show only 1855–1859 editions and Kessinger/POD scan reprints. Rule 5: published before 1914."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-06: Rule 1: complete single-volume 300 ppi UIUC scan on IA (_jp2.zip; Boston: L. P. Crown & Co. / Philadelphia: J. W. Bradley, 1856 Fourth Edition, copyright 1855; 374 images; zero internal Deletes, zero pagination gaps; prose runs continuously through Chapter XXXIV ending cleanly on p. 350 before press opinions and publisher ads). Rule 2: original English novel, 1856 (first published 1855). Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google search (“learn to thank you, a few years hence, for bringing them”). Rule 4: Open Library and Google show only 1855–1859 editions and Kessinger/POD scan reprints. Rule 5: published before 1914.",
+      "started": "2026-12-06"
     },
     {
       "slug": "sedgeborough-world-farebrother",
