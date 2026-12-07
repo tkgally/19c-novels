@@ -740,6 +740,39 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
         self.assertIn("“desined” — “defined”", joined)
         self.assertNotIn("house", joined)
 
+    def test_extract_id_preserves_trailing_hyphen(self):
+        slug = "tremaine-ward"
+        plain_out = f"Created folder {slug} (id: 18QRe4GNoM4eKGw7b1RkJSuXd_GYt7AD-)\n"
+        self.assertEqual(
+            drive_cache._extract_id(plain_out, exclude=(slug,)),
+            "18QRe4GNoM4eKGw7b1RkJSuXd_GYt7AD-",
+        )
+
+    def test_note_tail_ignores_fnref_at_line_start(self):
+        pages = [
+            ("p0174", "[[page 166]]\n\n[[fnref *]]The letter begins here.\n\nSecond paragraph.\n\n[[fn *]] A genuine footnote.\n"),
+            ("p0175", "[[page 167]]\n\nBody text.\n\n[[fn *]] First footnote line.\n\nStray non-note tail line.\n"),
+        ]
+        hits = preflight.check_note_tail(pages)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("p0175", hits[0])
+
+    def test_lowercase_after_stop_exempts_bart(self):
+        fake_book = {
+            "divisions": [{
+                "kind": "chapter",
+                "reading": True,
+                "blocks": [{
+                    "type": "paragraph",
+                    "leaf": "p0010",
+                    "text": "Sir John Falstaff, Bart. called on the baroness. she answered at once.",
+                }],
+            }]
+        }
+        hits = preflight.check_lowercase_after_stop(fake_book)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("baroness. she", hits[0])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -122,7 +122,7 @@ def _extract_id(stdout, exclude=()):
     for m in re.finditer(r'"id"\s*:\s*"([^"]+)"', text):
         if m.group(1) not in exclude:
             return m.group(1)
-    for m in re.finditer(r"\b([A-Za-z0-9_-]{20,})\b", text):
+    for m in re.finditer(r"(?<![A-Za-z0-9_-])([A-Za-z0-9_-]{20,})(?![A-Za-z0-9_-])", text):
         tok = m.group(1)
         if tok not in exclude and tok.count("-") < 3:
             return tok

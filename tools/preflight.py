@@ -541,7 +541,7 @@ def check_note_tail(pages):
         seen = False
         for ln in text.splitlines():
             s = ln.strip()
-            if s.startswith("[[fn"):
+            if s.startswith("[[fn "):
                 seen = True
             elif seen and s:
                 out.append(f"{leaf}: after the notes: {s[:60]!r}")
@@ -723,7 +723,7 @@ def spacing_items(book):
 STOP_ABBR = {
     "mr", "mrs", "ms", "dr", "st", "rev", "hon", "capt", "col", "gen", "maj", "lieut", "sergt", "prof",
     "messrs", "no", "nos", "vol", "vols", "p", "pp", "etc", "viz", "cf", "vs", "co", "ltd", "jr", "sr",
-    "esq", "ch", "chap", "nem", "con", "fig", "ed", "cent", "8vo", "12mo",
+    "esq", "bart", "ch", "chap", "nem", "con", "fig", "ed", "cent", "8vo", "12mo",
     "jan", "feb", "mar", "apr", "aug", "sept", "oct", "nov", "dec",
 }
 
