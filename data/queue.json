@@ -2162,8 +2162,9 @@
       "images": 403,
       "setting": "London, France, and Ireland",
       "period": "Late eighteenth century",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-07: Rule 1: complete 2-volume IA Eighteenth-Century scans (185+218=403 images; both have _jp2.zip, _scandata.xml, and _djvu.txt; London: Printed for J. MacGowan, 1781; uses long s; 0 Delete leaves and 0 pagination gaps in both volumes; Vol. I numbered pp. 2–183 ending “End of the First Volume.”; Vol. II numbered pp. 3–211 ending cleanly before publisher’s ads). Rule 2: original epistolary English novel, 1781. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“a rendezvous was appointed at a grand entertainment”: 0 hits). Rule 4: Open Library and Google show only the 1781 edition; no post-1914 non-POD print edition found. Rule 5: published before 1914 (1781)."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 2-volume IA Eighteenth-Century scans (185+218=403 images; both have _jp2.zip, _scandata.xml, and _djvu.txt; London: Printed for J. MacGowan, 1781; uses long s; 0 Delete leaves and 0 pagination gaps in both volumes; Vol. I numbered pp. 2–183 ending “End of the First Volume.”; Vol. II numbered pp. 3–211 ending cleanly before publisher’s ads). Rule 2: original epistolary English novel, 1781. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“a rendezvous was appointed at a grand entertainment”: 0 hits). Rule 4: Open Library and Google show only the 1781 edition; no post-1914 non-POD print edition found. Rule 5: published before 1914 (1781).",
+      "started": "2026-12-07"
     },
     {
       "slug": "david-dumps-bayly",
