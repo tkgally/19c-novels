@@ -24,7 +24,7 @@
   "French society",
   "courtship and marriage"
  ],
- "summary": "Published anonymously in two volumes in London in 1781 by J. Macgowan, Colonel Ormsby; or, The Genuine History of an Irish Nobleman, in the French Service is an epistolary novel told through ninety-four numbered letters, billets, and replies. Its correspondents include Colonel Ormsby, an Irish officer in French society; his friend Mr. Neville, living in rural retirement; Eloisa, Lady Beaumont; her confidante Madame St. Alban; and the rival Parisian figures the Countess Dubois and the Marquis de ****. The letters follow Ormsby’s attachment to Lady Beaumont, the intrigues of the Countess Dubois, Lady Beaumont’s flight and confinement in a convent under a lettre de cachet, and the couple’s eventual union. The two original volumes are combined here into a single digital edition.",
+ "summary": "Published anonymously in two volumes in London in 1781 by J. Macgowan, Colonel Ormsby; or, The Genuine History of an Irish Nobleman, in the French Service is an epistolary novel told through ninety-four numbered letters together with intervening billets and replies. Its correspondents include Colonel Ormsby, an Irish officer in French society; his friend Mr. Neville, living in rural retirement; Eloisa, Lady Beaumont; her confidante Madame St. Alban; and the rival Parisian figures the Countess Dubois and the Marquis de ****. The letters follow Ormsby’s attachment to Lady Beaumont, the intrigues of the Countess Dubois, Lady Beaumont’s flight from Paris, her confinement in a convent under a lettre de cachet, and the couple’s eventual union. The two original volumes are combined here into a single digital edition.",
  "source": {
   "ia_identifier": "bim_eighteenth-century_colonel-ormsby-or-the-g_1781_1",
   "contributor": "Internet Archive",
@@ -47,7 +47,9 @@
  "omitted_from_reading": "The blank title-page versos, the title page of Volume II, the blank leaf following Volume II, and the publisher’s advertisements at the end of Volume II are in the JSON only.",
  "notes_on_text": [
   "Published anonymously in two volumes in London in 1781 by J. Macgowan; combined here into a single digital volume with Volumes I and II as parts.",
-  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, running heads, drop-head titles (“COLONEL ORMSBY.”) at the opening of each volume, printer’s signatures, and Harvard College Library acquisition stamps (June 30, 1932) have been omitted."
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, running heads, drop-head titles (“COLONEL ORMSBY.”) at the opening of each volume, printer’s signatures, and Harvard College Library acquisition stamps (June 30, 1932) have been omitted.",
+  "Running opening quotation marks repeated down the left margin of quoted passages in the 1781 printing have been removed, retaining each quotation’s own opening and closing marks.",
+  "Eighteenth-century spellings and proper-name variants (such as “tranquility”, “shew”, “couped”, “wofully”, “Dutchess”, “inchantment”, “heighth”, “loaths”, “Melastasio”, and “Gluch”) are preserved as printed. Thirty-five unmistakable printer’s errors (including wrong-sort “f” for long “ſ”, transposed or doubled letters, doubled periods, and missing or misplaced quotation marks) are marked in the JSON and corrected in the reading editions."
  ],
  "history": [
   {
@@ -68,8 +70,9 @@
    "title": "Title page (Volume II)"
   },
   {
-   "at": "p1213",
+   "at": "p1214",
    "kind": "advertisements",
+   "reading": false,
    "title": "Advertisements (Volume II)"
   }
  ],
