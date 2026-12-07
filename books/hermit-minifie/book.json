@@ -1,7 +1,7 @@
 {
  "id": "hermit-minifie",
- "version": 1,
- "date": "2026-11-29",
+ "version": 2,
+ "date": "2026-12-06",
  "title": "The Hermit: A Novel",
  "subtitle": "",
  "short_title": "The Hermit",
@@ -71,6 +71,11 @@
    "version": 1,
    "date": "2026-11-29",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-06",
+   "note": "Quality audit #2 fix on Vol. II p. 96 (p1106): restored 2-em dash (“Mr.——”) as printed."
   }
  ],
  "audit": {

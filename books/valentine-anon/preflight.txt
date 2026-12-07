@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0022: …and she antici-|pates his retur… (hyphen removed; check)
             - hyphen join at p0032: …Majesty, on as-|cending the thr… (hyphen removed; check)
@@ -55,12 +54,11 @@
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0037: “seclude” — “secluded” is common (68; a letter dropped or transposed?)
-            - p0045: “exceded” — “exceeded” is common (41; a letter dropped or transposed?)
-            - p0061: “proceded” — “proceeded” is common (567; a letter dropped or transposed?)
-            - p0100: “pantings” — “paintings” is common (42; a letter dropped or transposed?)
-            - p1096: “alloted” — “allotted” is common (50; a letter dropped or transposed?)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0045: “exceded” — “exceeded” is common (47; a letter dropped or transposed?)
+            - p0061: “proceded” — “proceeded” is common (696; a letter dropped or transposed?)
+            - p0100: “pantings” — “paintings” is common (46; a letter dropped or transposed?)
+            - p1096: “alloted” — “allotted” is common (64; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -74,4 +72,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: valentine-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 3, quote-balance 10, rare-forms 5, serial-commas 1, catchwords 1 — tools@f13e1bfa 2026-12-06
+preflight PASS: valentine-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 3, quote-balance 10, rare-forms 4, serial-commas 1, catchwords 1 — tools@8a88514b 2026-12-07

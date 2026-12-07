@@ -7,6 +7,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | Audit | Date | Seed | Corpus | Sample | Words | Confirmed errors | Ambiguous | Rate / 1,000 words (95% CI) | Models |
 |---|---|---|---:|---|---:|---:|---:|---|---|
 | `audit-001` | 2026-12-06 | `audit-001-2026-12-06` | 70 | 96 pp. (12 books × 8) | 22,320 | 5 (1 reading-text, 1 false `[[corr]]`, 3 unmarked `[[corr]]`) | 8 | **0.22** (0.05–0.52) | Pro (96 pp.) + Flash paired (48 pp.) |
+| `audit-002` | 2026-12-06 | `audit-002-2026-12-06` | 80 | 60 pp. (12 books × 5) | 10,347 | 5 (0 word/letter; 4 2-em dashes, 1 `<sc>` possessive) | 3 | **0.48** (0.00–1.26) | Pro (60 pp.) |
 
 ---
 
@@ -63,3 +64,46 @@ Running log of periodic stratified sampled re-transcription audits across publis
 - All 5 confirmed errors (plus adjacent `he had.` on `onslow-oliver` `p0093`) fixed and republished as v2 (`onslow-oliver`, `castaway-yates`, `chit-chat-collet`, `vale-of-glendor-cartwright`), logged in `notes/errata.md`.
 - Updated `prompts/_verify-task.md` (and rebuilt `prompts/verify.md`) and `notes/lessons.md` to warn specifically against silent normalization of original printer’s typos (wrong-sort letters/accents, missing sentence-end stops), single-letter real-word swaps (`wresting`/`wrestling`), and unverified `[[corr]]` printed readings.
 - Canonicalized equivalent `<sc>` full-cap placement and `</verse> [[right]]` spacing in `tools/quality_audit.py` (with regression test), cutting diff noise by 32% (44 → 30 spots).
+
+---
+
+## Audit #2 (`audit-002`, 2026-12-06)
+
+- **Seed:** `audit-002-2026-12-06` (reproducible via `tools/quality_audit.py sample --id audit-002 --seed audit-002-2026-12-06 --date 2026-12-06 --books-per-stratum 2 --pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 80 published books (**10,347 words**), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`) and across scan-noise quantiles (5 IA contributor libraries: UIUC, UCal, IA microfilm, Library of Congress, University of Toronto; visual scan quality: 6 `clean`, 3 `moderate`, 3 `rough`). Re-transcription: Gemini Pro (`53/60` direct, `7/60` = `11.7%` recitation-blocked routed cleanly through `ocr_fallback.py` with `0` skipped patches; `51/60` = `85.0%` exact full-markup match pages, up from `82.3%` in Audit #1).
+- **Headline result:** **5 confirmed published errors** in 10,347 words = **0.48 errors per 1,000 words** (95% CI **0.00–1.26**; exact Poisson `0.16–1.13`, book-level cluster bootstrap `0.00–1.26`).
+  - **Word, letter, spelling, dropped/doubled-word, unmarked-misprint, or spurious-`[[corr]]` errors:** **0** across all 10,347 words.
+  - **2-em dashes flattened to single em-dashes:** **4**: `valentine-anon` `p0139` (`Magdeburg?——`, `Staudentz;——`, `Valentine.——`, where the book already distinguishes 248 `——` from 890 `—`), and `hermit-minifie` `p1106` (`Mr.——`, interrupted/redacted surname).
+  - **Small-cap possessive outside `</sc>`:** **1**: `singleton-fontenoy-hannay` `p0153` footnote `*` (`E<sc>merson</sc>’s` where the 4× crop confirms small-cap `S`: `E<sc>merson’s</sc>`).
+- **Ambiguous spots:** 3 (representing 2 physical spots: borderline comma slant after `<i>Berlin</i>` on `valentine-anon` `p0139`, and a full-width cast printer’s-flower chapter border above `CHAP. II.` on `hermit-minifie` `p0014`).
+- **Errors by scan quality:** `clean` (6 books, 5,192 words): **0** (`0.00`/1k); `moderate` (3 books, 2,116 words): **1** (`0.47`/1k); `rough` (3 books, 3,039 words): **4** (`1.32`/1k).
+- **Adjudication verification:** 4 blind adjudicator picks were corrected on full-width/4× scan checks: `singleton-fontenoy-hannay` `p0153` `p0009#1` (`[[fn *]]` before `# Chapter IX.` is required by `compile_book.py` to attach footnote `*` to Chapter VIII), `p0009#2` (full-width crop confirmed all 7 spaced periods `. . . . . . .` where the auto-crop had clipped the leftmost 2 dots), `p0009#3` (isolated the genuine small-cap `S` in `E<sc>merson’s</sc>`), and `valentine-anon` `p0139` `p0012#1` (all three lines `ISABELLA, / TO / VALENTINE.` are uniform italic capitals harmonized to plain title-case `# ` headings across all 23 letters).
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `punctuation` | 4 | 80% | `valentine-anon` `p0139` (×3 `——` flattened to `—`); `hermit-minifie` `p1106` (`Mr.——` flattened to `Mr.—`) |
+| `italics-or-sc` | 1 | 20% | `singleton-fontenoy-hannay` `p0153` (`E<sc>merson</sc>’s` for printed `E<sc>merson’s</sc>`) |
+
+### Per-book results
+
+| Book | Stratum | Scan quality | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---|---:|---:|---:|---:|---|---|
+| `hermit-minifie` (1769, v1) | `older:early` | moderate | 5 | 493 | 1 | 2.03 | 0.05–11.30 | v2 |
+| `vale-of-glendor-cartwright` (1785, v2) | `older:early` | rough | 5 | 580 | 0 | 0.00 | 0.00–6.36 | — |
+| `john-and-i-betham-edwards` (1862, v1) | `older:modern_direct` | clean | 5 | 575 | 0 | 0.00 | 0.00–6.42 | — |
+| `loyal-traitors-bridgman` (1903, v1) | `older:modern_direct` | clean | 5 | 1,059 | 0 | 0.00 | 0.00–3.48 | — |
+| `castaway-yates` (1872, v2) | `older:modern_fallback` | moderate | 5 | 935 | 0 | 0.00 | 0.00–3.94 | — |
+| `marquis-and-merchant-collins` (1871, v1) | `older:modern_fallback` | clean | 5 | 686 | 0 | 0.00 | 0.00–5.38 | — |
+| `times-anon` (1811, v1) | `newer:early` | moderate | 5 | 688 | 0 | 0.00 | 0.00–5.36 | — |
+| `valentine-anon` (1790, v1) | `newer:early` | rough | 5 | 557 | 3 | 5.39 | 1.11–15.74 | v2 |
+| `ernest-carroll-greenough` (1858, v1) | `newer:modern_direct` | clean | 5 | 962 | 0 | 0.00 | 0.00–3.83 | — |
+| `singleton-fontenoy-hannay` (1854, v1) | `newer:modern_direct` | rough | 5 | 1,902 | 1 | 0.53 | 0.01–2.93 | v2 |
+| `stiff-necked-generation-walford` (1889, v1) | `newer:modern_fallback` | clean | 5 | 802 | 0 | 0.00 | 0.00–4.60 | — |
+| `canadian-jack-mackie` (1913, v1) | `newer:modern_fallback` | clean | 5 | 1,108 | 0 | 0.00 | 0.00–3.33 | — |
+
+### Follow-through
+- All 5 confirmed errors fixed and republished as v2 (`hermit-minifie`, `valentine-anon`, `singleton-fontenoy-hannay`; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Updated `prompts/_rules.md` (and rebuilt `prompts/transcribe.md` and `prompts/verify.md`) to distinguish visibly double-length 2-em dashes (`——`) from single em-dashes (`—`) and to include small-capital possessive `’s` inside `<sc>…</sc>`.
+- Cumulative corpus audits (`audit-001` + `audit-002`): 10 confirmed errors across 156 pages (32,667 words) = **0.31 / 1,000 words** (only **1** reader-visible word error across 32,667 audited words = **0.031 / 1,000 words**; **0** errors across all 10 clean-scan books / 11,953 words). Next audit (`audit-003`, 60 pp.) due at **90 published novels**.

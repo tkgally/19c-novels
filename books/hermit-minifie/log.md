@@ -39,3 +39,4 @@ Published v1 (2026-11-29).
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-11-29 | `preflight PASS: hermit-minifie v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, quote-balance 1, accents 1, rare-forms 2, serial-commas 1 — tools@57c797e 2026-11-29` | 6 pp, `30/30` (`100%`), `0` real errors | First publication; first 18th-century novel on the site (1769, 2 vols., 3 ornaments) |
+| 2 | 2026-12-06 | `preflight PASS: hermit-minifie v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, quote-balance 1, accents 1, rare-forms 2, serial-commas 1 — tools@8a88514b 2026-12-07` | Corpus `audit-002` (5 pp., 1 error fixed) | Restored printed 2-em dash (`Mr.——`) on Vol. II p. 96 (`p1106`) |

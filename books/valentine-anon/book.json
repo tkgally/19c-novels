@@ -1,6 +1,6 @@
 {
  "id": "valentine-anon",
- "version": 1,
+ "version": 2,
  "date": "2026-12-06",
  "title": "Valentine",
  "subtitle": "A Novel",
@@ -60,6 +60,11 @@
    "version": 1,
    "date": "2026-12-06",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-06",
+   "note": "Quality audit #2 fix on Vol. I p. 134 (p0139): restored three 2-em dashes (“——”) as printed."
   }
  ],
  "audit": {

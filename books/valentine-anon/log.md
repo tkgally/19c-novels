@@ -49,3 +49,4 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`) and 20 full-s
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-06 | `tools@f13e1bfa 2026-12-06` | 30/30 recall (6 pp.), 0 real errors, 0 fixed | First publication (2 vols combined, 340 transcribed leaves, 18 `[[corr]]`, 1 ornament) |
+| 2 | 2026-12-06 | `preflight PASS: valentine-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 3, quote-balance 10, serial-commas 1, catchwords 1 — tools@8a88514b 2026-12-07` | Corpus `audit-002` (5 pp., 3 errors fixed) | Restored three printed 2-em dashes (`——`) on Vol. I p. 134 (`p0139`) |

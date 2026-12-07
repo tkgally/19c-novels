@@ -583,8 +583,8 @@
    "status": "published",
    "eligibility": "Checked 2026-11-29: original English novel published anonymously (“By a Lady”; 1770 Dublin ed. adds “By Miss Minifie, author of Barford-Abbey, The Cottage, &c.”) in 1769 (London: Printed for H. Gardner, J. Walter, and G. Pearch, 2 vols., first ed.). Complete, crisp 500 ppi UIUC scans on Internet Archive (hermitnovel01lond: 212 images, pp. [1]–192 “END of the FIRST VOLUME.”; hermitnovel02lond: 204 images, pp. [1]–184 “FINIS.”; 416 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library (OL10322161W / OL24547276W) and Google Search (incl. quoted-phrase, Garland, Broadview, Chawton, Pickering & Chatto checks) show only 1769–1771 editions and Gale ECCO POD scan replicas (noting that modern scholarly reprints edited another Minifie novel, Barford Abbey, not The Hermit). Margaret Minifie (1734–1803) died >70 years ago (Rule 5 met).",
    "started": "2026-11-29",
-   "version": 1,
-   "published": "2026-11-29"
+   "version": 2,
+   "published": "2026-12-06"
   },
   {
    "slug": "history-of-miss-greville-keir",
@@ -1601,8 +1601,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume UIUC scan on IA (_jp2.zip; 650 ppi; 362 images) of George Routledge & Co.’s 1854 “New Edition, Revised” (first published in 3 vols. by H. Colburn in 1850); Arabic pagination runs continuously pp. [1]–350 (Books I–IV), ending cleanly with “THE END.” and printer colophon on p. 350 with zero gaps or Delete leaves. Rule 2: original English novel, 1854 revised 1-vol. edition (1850 first edition; 1700–1913). Rule 3: not in PG (pg_catalog.csv), Standard Ebooks, Wikisource (only Hannay biographical articles), Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1850–1888 print editions and POD scan reprints; no post-1914 non-POD print edition found. Rule 5: James Hannay (1827–1873) died more than 70 years ago (< 1914).",
    "started": "2026-12-04",
-   "version": 1,
-   "published": "2026-12-04"
+   "version": 2,
+   "published": "2026-12-06"
   },
   {
    "slug": "ernest-carroll-greenough",
@@ -1749,7 +1749,7 @@
    "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; Printed for W. Lane, Leadenhall-Street, London, 1790; vol. 1: 166 images, pp. [1]–160 continuous ending “END OF THE FIRST VOLUME.”; vol. 2: 175 images, pp. [1]–172 continuous ending cleanly on p. 172 with “FINIS.”); zero scandata gaps, zero Delete leaves, and zero unreadable OCR chunks. Rule 2: original English novel, 1790 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“although so unhappily fatal to his dearest friends” “Valentine” = 0 hits). Rule 4: Open Library and Google show only the 1790 Minerva Press (W. Lane) edition and 2018 Gale ECCO POD scan reprints; no post-1914 non-POD print edition found. Rule 5: published 1790 (< 1914).",
    "started": "2026-12-06",
-   "version": 1,
+   "version": 2,
    "published": "2026-12-06"
   },
   {

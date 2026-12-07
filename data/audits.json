@@ -2195,6 +2195,1434 @@
     "adjudication_wall_min": 12.0
    },
    "notes": "Baseline Audit #1 (96 pages = 12 books x 8 pages across all 6 strata, 22,320 words; 48 paired Flash pages). Of 5 confirmed published errors (0.22/1,000 words, 95% CI 0.05-0.52), only 1 was a reader-visible text error in the reading editions (onslow-oliver p0064 'wrestling' for printed 'wresting', 0.045/1,000 words); 1 was a spurious [[corr]] mark (castaway-yates p2152); and 3 were original printer's typos silently normalized without [[corr]] (onslow-oliver p0093, chit-chat-collet p0148, vale-of-glendor-cartwright p0084). All 5 (plus 1 adjacent compositor period spotted on the onslow-oliver p0093 crop) were fixed and republished as v2."
+  },
+  {
+   "id": "audit-002",
+   "date": "2026-12-06",
+   "seed": "audit-002-2026-12-06",
+   "corpus_books": 80,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 10347,
+    "published_errors": 5,
+    "ambiguous": 3,
+    "retrans_errors": 20,
+    "rate_per_1000": 0.483,
+    "ci95_low": 0.0,
+    "ci95_high": 1.265,
+    "poisson_ci95": [
+     0.157,
+     1.128
+    ],
+    "bootstrap_ci95": [
+     0.0,
+     1.265
+    ],
+    "by_category": {
+     "punctuation": 4,
+     "italics-or-sc": 1
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1245,
+      "errors": 3,
+      "rate_per_1000": 2.41,
+      "ci95": [
+       0.497,
+       7.042
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2864,
+      "errors": 1,
+      "rate_per_1000": 0.349,
+      "ci95": [
+       0.009,
+       1.945
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 1910,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.931
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1073,
+      "errors": 1,
+      "rate_per_1000": 0.932,
+      "ci95": [
+       0.024,
+       5.193
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1634,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.258
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1621,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.276
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "year": 1769,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 493,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 8,
+     "rate_per_1000": 2.028,
+     "ci95_low": 0.051,
+     "ci95_high": 11.302
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "year": 1785,
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 580,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.36
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "year": 1862,
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 575,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.415
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 1,
+     "year": 1903,
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 1059,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.483
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 2,
+     "year": 1872,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 935,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.945
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "year": 1871,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 686,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.377
+    },
+    {
+     "slug": "times-anon",
+     "version": 1,
+     "year": 1811,
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 688,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.362
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 1,
+     "year": 1790,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 557,
+     "published_errors": 3,
+     "ambiguous": 2,
+     "retrans_errors": 4,
+     "rate_per_1000": 5.386,
+     "ci95_low": 1.111,
+     "ci95_high": 15.74
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "year": 1858,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 962,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.835
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 1,
+     "year": 1854,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 1902,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.526,
+     "ci95_low": 0.013,
+     "ci95_high": 2.929
+    },
+    {
+     "slug": "stiff-necked-generation-walford",
+     "version": 1,
+     "year": 1889,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 802,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.6
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "year": 1913,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 1108,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.329
+    }
+   ],
+   "errors": [
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "page": "p0153",
+     "stratum": "newer:modern_direct",
+     "category": "italics-or-sc",
+     "published": "E<sc>merson</sc>’s",
+     "print": "E<sc>merson’s</sc>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "4x crop confirms the possessive 'S' in EMERSON’S inside footnote * is printed as a small capital (E<sc>merson’s</sc>), not lowercase outside </sc> (E<sc>merson</sc>’s).",
+     "fixed_in_version": 2
+    },
+    {
+     "slug": "valentine-anon",
+     "page": "p0139",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": "—",
+     "print": "——",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Scan prints a 2-em dash (two adjacent em-dashes with visible center seam) after 'Magdeburg?', twice the width of the single em-dashes in 'well — I am well —'.",
+     "fixed_in_version": 2
+    },
+    {
+     "slug": "valentine-anon",
+     "page": "p0139",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": ";—",
+     "print": ";——",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "Scan prints both the roman semicolon outside <i>Staudentz</i> and a 2-em dash (;——); A gives only ';' (leaving a 1-em dash) and B gives only '—' (omitting ';').",
+     "fixed_in_version": 2
+    },
+    {
+     "slug": "valentine-anon",
+     "page": "p0139",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": "—",
+     "print": "——",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Scan prints a 2-em dash (two adjacent em-dashes with visible center join) after 'Valentine.', twice the width of single em-dashes two lines below.",
+     "fixed_in_version": 2
+    },
+    {
+     "slug": "hermit-minifie",
+     "page": "p1106",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": "—",
+     "print": "——",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Scan prints a 2-em dash (——, ~2x width of M in 'Mr.' with a faint center join between two em-dash sorts) after 'Mr.', so B adds the second '—'.",
+     "fixed_in_version": 2
+    }
+   ],
+   "sample": [
+    {
+     "slug": "times-anon",
+     "version": 1,
+     "page": "p1165",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 132,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stiff-necked-generation-walford",
+     "version": 1,
+     "page": "p0282",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 140,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 1,
+     "page": "p0268",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 246,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 2,
+     "page": "p0231",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 193,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0104",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 211,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 1,
+     "page": "p0235",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 234,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0305",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 189,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 2,
+     "page": "p1015",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 183,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 1,
+     "page": "p0153",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 403,
+     "diffs": 3,
+     "published_errors": 1,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0123",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 218,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stiff-necked-generation-walford",
+     "version": 1,
+     "page": "p2177",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 176,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 1,
+     "page": "p0139",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 83,
+     "diffs": 9,
+     "published_errors": 3,
+     "retrans_errors": 4,
+     "ambiguous": 2
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p1062",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 104,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0254",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 190,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0022",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 110,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p0014",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 101,
+     "diffs": 5,
+     "published_errors": 0,
+     "retrans_errors": 4,
+     "ambiguous": 1
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p1092",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 118,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p0027",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 119,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "times-anon",
+     "version": 1,
+     "page": "p1118",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 154,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0016",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 201,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p0133",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 67,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p0215",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 140,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p2201",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p0032",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 135,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 1,
+     "page": "p0063",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 47,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "times-anon",
+     "version": 1,
+     "page": "p1067",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 135,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 2,
+     "page": "p0083",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 180,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 1,
+     "page": "p1042",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 121,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0289",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 232,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 1,
+     "page": "p1080",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 121,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p2184",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 136,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 1,
+     "page": "p0174",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 318,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 1,
+     "page": "p0170",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 391,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0149",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 113,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0216",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 233,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stiff-necked-generation-walford",
+     "version": 1,
+     "page": "p1042",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 168,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0215",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 189,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0144",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 119,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p0191",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 78,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p1238",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 136,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stiff-necked-generation-walford",
+     "version": 1,
+     "page": "p1065",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 152,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 2,
+     "page": "p2025",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 180,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p2125",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p1095",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 104,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stiff-necked-generation-walford",
+     "version": 1,
+     "page": "p2260",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 166,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 1,
+     "page": "p1168",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 120,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0210",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 193,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 1,
+     "page": "p1089",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 112,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "times-anon",
+     "version": 1,
+     "page": "p0178",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 137,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p1141",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 120,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "times-anon",
+     "version": 1,
+     "page": "p1167",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 130,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "castaway-yates",
+     "version": 2,
+     "page": "p2076",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 199,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 1,
+     "page": "p0145",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 259,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p2087",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 116,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 1,
+     "page": "p0075",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 273,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 1,
+     "page": "p0294",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 381,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0232",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 214,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p1101",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 102,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 409,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 1,
+     "page": "p1106",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 108,
+     "diffs": 3,
+     "published_errors": 1,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }
