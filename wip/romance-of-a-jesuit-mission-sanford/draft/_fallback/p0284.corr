@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n278 The Romance of a Jesuit Mission\n\n", "replace": "[[page 278]]\n\n"}
+{"find": "“* Are you Godfrey", "replace": "“‘Are you Godfrey"}
+{"find": "“That is my name,", "replace": "“‘That is my name,"}
+{"find": "““T have come many miles", "replace": "“‘I have come many miles"}
+{"find": "““T saw her but a few", "replace": "“‘I saw her but a few"}
+{"find": "“*We but lately heard,’", "replace": "“‘We but lately heard,’"}

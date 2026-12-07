@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 120]]"}
+{"find": "120 The tRomance of a Jesuit Misston\n\n", "replace": ""}
+{"find": "space, seeing no one,", "replace": "[[cont]]space, seeing no one,"}
+{"find": "““O, Washaka,", "replace": "“O, Washaka,"}

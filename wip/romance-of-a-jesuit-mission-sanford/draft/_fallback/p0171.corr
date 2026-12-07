@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIsle St. Joseph 165\n\nbound to prevent", "replace": "[[page 165]]\n\n[[cont]]bound to prevent"}
+{"find": "a picturesque.and melancholy", "replace": "a picturesque and melancholy"}
+{"find": "houses for lodging.*", "replace": "houses for lodging.[[fnref *]]"}
+{"find": "* A well, and the ruins", "replace": "[[fn *]] A well, and the ruins"}
