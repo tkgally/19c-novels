@@ -1,0 +1,64 @@
+{
+ "id": "dangerfields-rest-sedley",
+ "version": 1,
+ "date": "2026-12-07",
+ "title": "Dangerfield’s Rest; or, Before the Storm",
+ "subtitle": "A Novel of American Life and Manners",
+ "short_title": "Dangerfield’s Rest",
+ "authors": [
+  {
+   "name": "Henry Sedley",
+   "sort": "Sedley, Henry",
+   "born": 1835,
+   "died": 1899
+  }
+ ],
+ "place": "New York",
+ "publisher": "Sheldon & Company",
+ "year": 1864,
+ "volumes": 1,
+ "edition_statement": "First edition (published anonymously)",
+ "setting": "New York City, the Hudson River valley, Newport, and the Atlantic Ocean",
+ "period": "1850s",
+ "subjects": [
+  "American society",
+  "New York City",
+  "pre-Civil War politics",
+  "inheritance",
+  "theatre"
+ ],
+ "summary": "Published anonymously in New York in 1864 by the American journalist and novelist Henry Sedley (1835–1899), Dangerfield’s Rest; or, Before the Storm is a single-volume novel of American society and politics in the years preceding the Civil War. Opening aboard an Atlantic steamship bound for New York, the narrative follows the English traveller Robert Eliot, the Southern planter Cuthbert Boynton, the Vernon family, and Stephen Dangerfield of Dangerfield’s Rest on the Hudson, alongside a financial conspiracy involving Stephen’s father, Martin Dangerfield, and the scheming James Kirkwood, and Elinor’s attempt to earn an independent living on the New York stage. Dialogue includes period political satire and colloquial American speech, kept as printed.",
+ "source": {
+  "ia_identifier": "dangerfieldsrest00sedl",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   409,
+   410,
+   411,
+   412,
+   413
+  ]
+ },
+ "omitted_from_reading": "The four pages of Sheldon & Company publisher’s advertisements at the end of the volume are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-07",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0399",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisements"
+  }
+ ]
+}

@@ -2189,8 +2189,9 @@
       "images": 412,
       "setting": "Atlantic Ocean, New York City, and coastal New England",
       "period": "Late 1850s to early 1860s",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume University of California Libraries scan (412 images; _jp2.zip, _scandata.xml, _djvu.txt; New York: Sheldon & Company, 1864, published anonymously; 0 pagination gaps across numbered pp. 6–392; only 2 Delete leaves at cover/endpaper leaves 0 and 409; title page and clean ending on p. 392 verified before publisher’s ads). Rule 2: original American novel in English, 1864. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource (only an 1864 Knickerbocker review notice), Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“neither they nor mankind would have been satisfied until”: 0 hits). Rule 4: Open Library and Google show only the 1864 edition and POD scan reprints (Palala Press, Nabu Press, Forgotten Books, Wentworth Press); no post-1914 non-POD print edition found. Rule 5: Henry Sedley (1835–1899) died over 70 years ago."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume University of California Libraries scan (412 images; _jp2.zip, _scandata.xml, _djvu.txt; New York: Sheldon & Company, 1864, published anonymously; 0 pagination gaps across numbered pp. 6–392; only 2 Delete leaves at cover/endpaper leaves 0 and 409; title page and clean ending on p. 392 verified before publisher’s ads). Rule 2: original American novel in English, 1864. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource (only an 1864 Knickerbocker review notice), Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“neither they nor mankind would have been satisfied until”: 0 hits). Rule 4: Open Library and Google show only the 1864 edition and POD scan reprints (Palala Press, Nabu Press, Forgotten Books, Wentworth Press); no post-1914 non-POD print edition found. Rule 5: Henry Sedley (1835–1899) died over 70 years ago.",
+      "started": "2026-12-07"
     },
     {
       "slug": "romance-of-a-jesuit-mission-sanford",
