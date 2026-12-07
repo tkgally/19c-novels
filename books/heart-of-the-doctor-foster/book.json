@@ -26,9 +26,12 @@
     "courtship"
   ],
   "summary": "A novel by Mabel G. Foster set in Boston’s North End Italian Quarter around the turn of the twentieth century. Philip Burroughs, a young medical student serving at St. Luke’s Charitable Dispensary on Spring Hill Street, treats Italian immigrant families, confronts a rival quack practitioner, and cares for a morphine-addicted former physician while navigating his attachment to Margaret Worthington, whose wealthy father opposes the match.",
-  "frontispiece": "images/frontispiece.jpg",
+  "frontispiece": "p0008-1",
   "ornaments": [
-    "images/title-device.jpg"
+    "p0011-1"
+  ],
+  "keep_hyphens": [
+    "p0036"
   ],
   "source": {
     "ia_identifier": "heartofdoctorsto00fost",
@@ -36,7 +39,9 @@
     "hidden_leaves": [0, 281]
   },
   "omitted_from_reading": "The printed table of contents, the printer’s colophon, and the publisher’s advertisements at the back are in the JSON only.",
-  "notes_on_text": [],
+  "notes_on_text": [
+    "Pages p0017–p0034, p0060–p0084, p0090–p0109, p0115–p0272, and p0275–p0276 (223 leaves) were drafted via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scans after automated recitation-filter blocks, then verified independently in the second pass with Gemini Flash."
+  ],
   "history": [
     {
       "version": 1,
