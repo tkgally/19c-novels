@@ -1,0 +1,88 @@
+{
+ "id": "masquerade-anon",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "The Masquerade; or, The History of Lord Avon and Miss Tameworth",
+ "subtitle": "In a Series of Letters",
+ "short_title": "The Masquerade",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "Robinson and Roberts",
+ "year": 1769,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "London, Richmond, and English country estates",
+ "period": "1760s",
+ "subjects": [
+  "eighteenth-century fiction",
+  "epistolary novel",
+  "courtship",
+  "London society"
+ ],
+ "summary": "Published anonymously in two volumes in London in 1769 by Robinson and Roberts, “The Masquerade; or, The History of Lord Avon and Miss Tameworth” is an English epistolary novel set in London, Richmond, and English country estates in the late 1760s, opening at the King of Denmark’s masquerade. Told through sixty-four letters exchanged among Lord Avon, his friend Ned Mountney, Eudocia Tameworth, Olivia and Alicia Heber, Sir Charles Sedley, Colonel Ackworth, and Lord Melville, the story follows Avon’s courtship and marriage to Eudocia, the jealousy and intrigues stirred up by Sedley and the widow Mrs. Minchin, and the couple’s eventual reconciliation. The two original volumes are combined here into a single digital edition.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-masquerade-or-the-_1769_1",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-masquerade-or-the-_1769_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-masquerade-or-the-_1769_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, blank versos, and the title page of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously in two volumes in London in 1769 by Robinson and Roberts; combined here into a single digital volume with Volumes I and II as parts.",
+  "Long s (ſ) has been normalized to modern s; running opening quotation marks printed down the left margin of extended quotations, bottom-of-page catchwords, running heads, drop-head titles (“THE MASQUERADE.”) at the opening of each volume, printer’s signatures, press figures, and Harvard College Library stamps have been omitted.",
+  "Eighteenth-century spellings and grammar (such as “chearful”, “shew”, “surprize”, “sollicitous”, “your’s”, and “you was”) are preserved as printed. In Volume II, the printed page numbers 30 and 31 are transposed on leaves p1033 and p1034. Twenty-six unmistakable printer’s errors (wrong or turned sorts, repeated words, and plainly missing or stray quotation marks) are marked in the JSON and corrected in the reading editions."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0004",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1004",
+   "title": "Volume II"
+  }
+ ]
+}
