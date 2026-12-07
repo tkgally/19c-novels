@@ -2083,9 +2083,11 @@
    "images": 456,
    "setting": "American Midwest, New England, and Europe",
    "period": "1880s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-06: Rule 1: complete single-volume 360 ppi Boston Public Library scan on IA (_jp2.zip; Boston: Ticknor and Company, Seventh Edition, copyright 1887; originally issued as Love and Theology, 1887; 456 images; zero internal Deletes, zero pagination gaps; prose runs continuously through “Afterwards” ending cleanly on p. 439 before Ticknor ads). Rule 2: original English novel, 1887. Rule 3: neither Rachel Armstrong nor Love and Theology is in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google search (“preventing us all from going over to the Congregationalists”). Rule 4: Open Library and Google show only 1887–1888 Ticknor editions and Forgotten Books / Creative Media Partners POD scan reprints. Rule 5: Celia Parker Woolley (1848–1918) died over 70 years ago.",
-   "started": "2026-12-06"
+   "started": "2026-12-06",
+   "version": 1,
+   "published": "2026-12-07"
   },
   {
    "slug": "miss-brooks-white",

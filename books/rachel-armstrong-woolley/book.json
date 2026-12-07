@@ -1,7 +1,7 @@
 {
  "id": "rachel-armstrong-woolley",
  "version": 1,
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "title": "Rachel Armstrong; or, Love and Theology",
  "subtitle": "A Novel",
  "short_title": "Rachel Armstrong",
@@ -32,13 +32,17 @@
   "contributor": "Boston Public Library",
   "hidden_leaves": [0, 455]
  },
- "ornaments": ["title-device.jpg"],
+ "ornaments": ["p0009-1.jpg"],
+ "keep_hyphens": ["p0131", "p0283", "p0439"],
  "omitted_from_reading": "The half-title, the printed table of contents, and the publisher’s advertisements are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Four hundred and twelve leaves (p0014–p0031, p0042–p0056, p0067–p0232, p0235, and p0237–p0448) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro line-by-line JSONL corrections against the scans, then proofread by Gemini Flash and judged by Gemini Pro as usual.",
+  "Eight unmistakable printer’s errors have been corrected in the reading editions (preserving the printed forms in the JSON): “said.” to “said,” (p. 33), “Virgina” to “Virginia” (p. 51), “excursoins” to “excursions” (p. 52), “aud” to “and” (p. 59), stray closing quotation mark after “share it!” (p. 113), missing closing quotation mark after “opposite.” (p. 202), “againt” to “against” (p. 353), and missing opening quotation mark before “Oh, for pity’s sake, hush!” (p. 403)."
+ ],
  "history": [
   {
    "version": 1,
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "note": "First publication."
   }
  ],
@@ -48,6 +52,6 @@
   {"at": "p0009", "kind": "titlepage"},
   {"at": "p0011", "kind": "contents"},
   {"at": "p0013", "kind": "chapter"},
-  {"at": "p0446", "kind": "advertisements"}
+  {"at": "p0447", "kind": "advertisements"}
  ]
 }
