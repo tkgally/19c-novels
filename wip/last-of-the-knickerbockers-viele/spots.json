@@ -1,0 +1,119 @@
+{
+ "p0012": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "1901, B<sc>y</sc>",
+   "replace": "1901, <sc>by</sc>",
+   "draft": "1901, B<sc>y</sc>",
+   "verified": "1901, <sc>by</sc>",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] C<sc>opyright</sc>, 1901, B<sc>y</sc> ⏎  ⏎ [[center]] H<sc>erbert</sc> S. S<sc>tone</sc> & C<sc>o</sc"
+  }
+ ],
+ "p0031": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "““Josephine, my dear",
+   "replace": "“Josephine, my dear",
+   "draft": "““Josephine, ",
+   "verified": "“Josephine, ",
+   "context": "that gravy is a liquid,” began Mrs. Van Wandeleer, feebly. ⏎  ⏎ ““Josephine, my dear, why can’t you let the poor child have a little pleasure?” "
+  }
+ ],
+ "p0083": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "““Not very much, I fear,”",
+   "replace": "“Not very much, I fear,”",
+   "draft": "““Not very mu",
+   "verified": "“Not very mu",
+   "context": "m dreams.” ⏎  ⏎ “But won’t your people miss you?” asked Alida. ⏎  ⏎ ““Not very much, I fear,” he answered; “but I shall miss the squirrels in the Park.” ⏎ "
+  }
+ ],
+ "p0111": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“C<sc>aput apri defero</sc>",
+   "replace": "“<sc>caput apri defero</sc>",
+   "draft": "“C<sc>aput apri de",
+   "verified": "“<sc>caput apri de",
+   "context": "he stillness came the first sounds of the chimes:— ⏎  ⏎ <verse> ⏎ “C<sc>aput apri defero</sc> ⏎ R<sc>eddens laudes domino</sc> ⏎ Q<sc>ui estis in convivio</s"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "R<sc>eddens laudes domino</sc>",
+   "replace": "<sc>reddens laudes domino</sc>",
+   "draft": "R<sc>eddens laude",
+   "verified": "<sc>reddens laude",
+   "context": "sounds of the chimes:— ⏎  ⏎ <verse> ⏎ “<sc>caput apri defero</sc> ⏎ R<sc>eddens laudes domino</sc> ⏎ Q<sc>ui estis in convivio</sc>,” ⏎ </verse> ⏎  ⏎ and it was not n"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "Q<sc>ui estis in convivio</sc>,”",
+   "replace": "<sc>qui estis in convivio</sc>,”",
+   "draft": "Q<sc>ui estis in ",
+   "verified": "<sc>qui estis in ",
+   "context": " ⏎ “<sc>caput apri defero</sc> ⏎ <sc>reddens laudes domino</sc> ⏎ Q<sc>ui estis in convivio</sc>,” ⏎ </verse> ⏎  ⏎ and it was not necessary to know bell Latin to un"
+  }
+ ],
+ "p0165": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Judge Gansvoordt and",
+   "replace": "Judge Gansyourdt and",
+   "draft": "Judge Gansvoordt and",
+   "verified": "Judge Gansyourdt and",
+   "context": "e. We had two less than last year, did we not?” ⏎  ⏎ “Yes, two. Judge Gansvoordt and old Mr. Van der Mark. Last year he brought a box of candy, "
+  }
+ ],
+ "p0172": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "danced with you at——”",
+   "replace": "danced with you at—”",
+   "draft": "with you at——”",
+   "verified": "with you at—”",
+   "context": "Owlet, of course?” ⏎  ⏎ “Yes, I have met Mr. Herbert Howlet. He danced with you at——” ⏎  ⏎ “He called it dancing,” corrected Bessie, sadly; “well, an"
+  }
+ ],
+ "p0215": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "might come,” he said,",
+   "replace": "might come,” he said.",
+   "draft": "me,” he said,",
+   "verified": "me,” he said.",
+   "context": "tures, nor motion of his small, neat head. ⏎  ⏎ “You wrote me I might come,” he said, ⏎ "
+  }
+ ],
+ "p0322": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "““No; no more flats,”",
+   "replace": "“No; no more flats,”",
+   "draft": "““No; no more",
+   "verified": "“No; no more",
+   "context": "g, Bell? Look at flats?” ⏎  ⏎ Bell laughed and shook her head. ⏎  ⏎ ““No; no more flats,” she said, mysteriously. ⏎  ⏎ “Why not?” demanded the other, wit"
+  }
+ ],
+ "p0364": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "““That was a good idea.”",
+   "replace": "“That was a good idea.”",
+   "draft": "““That was a ",
+   "verified": "“That was a ",
+   "context": "sylvania cab to take me to the Twenty-third Street ferry.” ⏎  ⏎ ““That was a good idea.” ⏎  ⏎ “Yes, wasn’t it? My foxy friend came in, too, to consult t"
+  }
+ ]
+}
