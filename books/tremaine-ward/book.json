@@ -1,0 +1,126 @@
+{
+ "id": "tremaine-ward",
+ "version": 1,
+ "date": "2026-12-07",
+ "title": "Tremaine",
+ "subtitle": "Or, The Man of Refinement",
+ "short_title": "Tremaine",
+ "authors": [
+  {
+   "name": "Robert Plumer Ward",
+   "sort": "Ward, Robert Plumer",
+   "born": 1765,
+   "died": 1846
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry Colburn",
+ "year": 1825,
+ "volumes": 3,
+ "edition_statement": "Second edition, in three volumes",
+ "setting": "Northamptonshire, Yorkshire, and France",
+ "period": "Early nineteenth century",
+ "subjects": [
+  "country life",
+  "philosophical dialogue",
+  "religious doubt",
+  "courtship"
+ ],
+ "summary": "Published anonymously in 1825 by the English lawyer, politician, and novelist Robert Plumer Ward (1765–1846), Tremaine follows a wealthy, fastidious former statesman who retires from London to his country estates in Northamptonshire and Yorkshire in search of solitude. At Woodington he renews his acquaintance with Dr. Evelyn, a neighbouring clergyman and magistrate, and forms an attachment to Evelyn’s daughter, Georgina. Across three volumes set in rural England and later near Orleans in France, the narrative alternates between country society, courtship, and extended philosophical conversations on retirement, religion, free will, and providence. Originally issued in three volumes; this digital edition combines all three into a single volume.",
+ "source": {
+  "ia_identifier": "tremaineormanofr01war",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 4, 5, 100, 101, 122, 123, 316, 317, 344, 345, 346, 347, 362, 363, 385, 386, 387, 388, 389],
+  "items": [
+   {
+    "ia_identifier": "tremaineormanofr01war",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 4, 5, 100, 101, 122, 123, 316, 317, 344, 345, 346, 347, 362, 363, 385, 386, 387, 388, 389],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "tremaineormanofr02ward",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 134, 135, 146, 147, 403, 404, 405, 406, 407],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "tremaineormanofr03ward",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 397, 398, 399, 400, 401],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "frontispiece": "p0010-1",
+ "keep_hyphens": [
+  "p0195",
+  "p2132"
+ ],
+ "omitted_from_reading": "The title pages and printer’s colophon of Volumes II and III are in the JSON only.",
+ "notes_on_text": [
+  "Published originally in three volumes; combined here into a single digital volume with each volume’s own chapter numbering preserved under Volume I, Volume II, and Volume III.",
+  "On Volume I, page 217 (leaf p0243), a nested footnote reference inside a continued footnote is rendered parenthetically in place: “(Mém. Marmontel, tom iii. p. 18.)”.",
+  "Nine obvious printer’s errors are corrected in the reading text and recorded in the JSON edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-07",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface",
+   "title": "The Author’s Preface"
+  },
+  {
+   "at": "p0019",
+   "kind": "preface",
+   "title": "The Editor’s Preface"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1396",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon (Volume II)"
+  },
+  {
+   "at": "p2007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  },
+  {
+   "at": "p2389",
+   "kind": "notes",
+   "title": "Note"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0023",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}

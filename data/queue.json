@@ -1061,9 +1061,11 @@
    "period": "Early 1810s Regency era",
    "from": "blog_2021",
    "blog_2021": 47,
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans of the 1825 Second Edition (500 ppi; 374+402+400=1176 images; Henry Colburn 1825; Vol. I–III verified in order, ending cleanly at pp. 344, 383, and 380 plus author’s postscript Note, with “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.”; internal leaves marked Delete in _scandata.xml—Vol. I 4–5 [library slip/blank], 100–101, 122–123, 316–317, 344–347, 362–363 [including final pp. 343–344]; Vol. II 134–135, 146–147—are all confirmed present in _jp2.zip and continuous in _djvu.xml). Rule 2: English novel, 1825. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google searches. Rule 4: Open Library & Google show only 1825–1836 editions (Colburn, Littell) and modern POD scan reprints (Kessinger, Forgotten Books, Franklin Classics, HardPress, Creative Media Partners, Gale NCCO Print Editions); no post-1914 non-POD print edition found. Rule 5: Robert Plumer Ward (1765–1846) died over 70 years ago.",
-   "started": "2026-12-07"
+   "started": "2026-12-07",
+   "version": 1,
+   "published": "2026-12-07"
   },
   {
    "slug": "castaway-yates",
