@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n354 The Last of the Knickerbockers\n\n", "replace": "[[page 354]]\n\n"}
+{"find": "“And have you been to Borderland?” she sang.", "replace": "<verse>\n“And have you been to Borderland?”\n</verse>\n\nshe sang."}
+{"find": "“Some day together, hand in hand, T’ll take you there, to Borderland, Beside the river I forget. Some day when all our dreams come true, One kiss for me and one—”", "replace": "<verse>\n“Some day together, hand in hand,\nI’ll take you there, to Borderland,\nBeside the river I forget.\nSome day when all our dreams come true,\nOne kiss for me and one—”\n</verse>"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n282 The Last of the Knickerbockers\n\nher half seriously.", "replace": "[[page 282]]\n\n[[cont]]her half seriously."}
+{"find": "‘“Does any one", "replace": "“Does any one"}
+{"find": "Knickerbocker?’", "replace": "Knickerbocker?”"}
+{"find": "‘Alida, you’re", "replace": "“Alida, you’re"}
+{"find": "beach,”’ remarked", "replace": "beach,” remarked"}
+{"find": "complainingly. ‘‘Nobody", "replace": "complainingly. “Nobody"}
+{"find": "for me.”’", "replace": "for me.”"}
+{"find": "closed,’’ replied", "replace": "closed,” replied"}

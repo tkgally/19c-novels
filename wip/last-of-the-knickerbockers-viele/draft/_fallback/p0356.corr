@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n340 The Last of the Knickerbockers\n\n", "replace": "[[page 340]]\n\n"}
+{"find": "“““WHO WAS THE GIRLIN GRAY?’”’", "replace": "“‘W<sc>ho was the</sc> G<sc>irl in</sc> G<sc>ray</sc>?’”"}
+{"find": "headline, “* “Supposed", "replace": "headline, “‘Supposed"}
+{"find": "society belle,’ ’’", "replace": "society belle,’”"}
+{"find": "probability, ‘‘Supposed", "replace": "probability, “Supposed"}
+{"find": "to be a hussy!”’", "replace": "to be a hussy!”"}
+{"find": "papers say,’’ and", "replace": "papers say,” and"}
+{"find": "brokers,’’ commented", "replace": "brokers,” commented"}
+{"find": "‘‘T dislike", "replace": "“I dislike"}
+{"find": "extremely.”’", "replace": "extremely.”"}

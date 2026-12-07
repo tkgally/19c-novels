@@ -4,7 +4,7 @@
 {"find": "about to sing,’’ said", "replace": "about to sing,” said"}
 {"find": "Bogardus, ‘“‘either Tannhauser or", "replace": "Bogardus, “either Tannhäuser or"}
 {"find": "fifteen minutes.”’", "replace": "fifteen minutes.”"}
-{"find": "“Oh!”’ cried the others, in a chorus, ‘‘How delightful!\"", "replace": "“Oh!” cried the others, in a chorus, “How delightful!”"}
+{"find": "“Oh!”’ cried the others, in a chorus, ‘‘How delightful!”", "replace": "“Oh!” cried the others, in a chorus, “How delightful!”"}
 {"find": "“Shall we go?’’ asked", "replace": "“Shall we go?” asked"}
 {"find": "wish it,’’ he", "replace": "wish it,” he"}
 {"find": "replied; ‘‘but I hoped", "replace": "replied; “but I hoped"}

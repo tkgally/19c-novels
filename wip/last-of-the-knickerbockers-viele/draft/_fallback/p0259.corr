@@ -2,9 +2,7 @@
 {"find": "“‘No,’’ answered Volkert, “‘I am", "replace": "“No,” answered Volkert, “I am"}
 {"find": "will tell you.”’", "replace": "will tell you.”"}
 {"find": "‘‘Perhaps you will like mine better.", "replace": "“Perhaps you will like mine better."}
-{"find": "quite another direction.\"", "replace": "quite another direction.”"}
 {"find": "‘“‘That is not advice,’’ said Volkert, ‘‘that is", "replace": "“That is not advice,” said Volkert, “that is"}
-{"find": "direction, I suppose?\"", "replace": "direction, I suppose?”"}
 {"find": "‘“‘Ves,”’ said the other, seriously, ‘‘I know", "replace": "“Yes,” said the other, seriously, “I know"}
 {"find": "the Chinese army.”’", "replace": "the Chinese army.”"}
 {"find": "standing up to talk?’’ she", "replace": "standing up to talk?” she"}

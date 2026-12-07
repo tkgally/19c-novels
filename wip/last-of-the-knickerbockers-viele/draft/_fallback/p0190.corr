@@ -5,7 +5,7 @@
 {"find": "again,’’ pleaded", "replace": "again,” pleaded"}
 {"find": "“‘T sha’n’t,’’ he answered,", "replace": "“I sha’n’t,” he answered,"}
 {"find": "reassuringly; “‘I am", "replace": "reassuringly; “I am"}
-{"find": "room A.”’", "replace": "room A.”"}
+{"find": "room A.’’", "replace": "room A.”"}
 {"find": "‘But you must", "replace": "“But you must"}
 {"find": "in here!”’", "replace": "in here!”"}
 {"find": "fine artsas", "replace": "fine arts.”"}

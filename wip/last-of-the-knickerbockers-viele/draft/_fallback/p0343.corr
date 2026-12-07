@@ -16,5 +16,5 @@
 {"find": "‘a remark made", "replace": "“A remark made"}
 {"find": "become a\n\nrendezvous", "replace": "become a rendezvous"}
 {"find": "““But they have", "replace": "“But they have"}
-{"find": "‘“‘Vour argument", "replace": "“Your argument"}
+{"find": "“‘Vour argument", "replace": "“Your argument"}
 {"find": "unanswerable,’ he", "replace": "unanswerable,” he"}
