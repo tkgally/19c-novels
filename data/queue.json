@@ -2137,6 +2137,81 @@
       "started": "2026-12-06",
       "version": 1,
       "published": "2026-12-06"
+    },
+    {
+      "slug": "colonel-ormsby-anon",
+      "title": "Colonel Ormsby; or, The Genuine History of an Irish Nobleman, in the French Service",
+      "author": "Anonymous",
+      "year": 1781,
+      "volumes": 2,
+      "ia": "bim_eighteenth-century_colonel-ormsby-or-the-g_1781_1",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "bim_eighteenth-century_colonel-ormsby-or-the-g_1781_1"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "bim_eighteenth-century_colonel-ormsby-or-the-g_1781_2"
+        }
+      ],
+      "images": 403,
+      "setting": "London, France, and Ireland",
+      "period": "Late eighteenth century",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 2-volume IA Eighteenth-Century scans (185+218=403 images; both have _jp2.zip, _scandata.xml, and _djvu.txt; London: Printed for J. MacGowan, 1781; uses long s; 0 Delete leaves and 0 pagination gaps in both volumes; Vol. I numbered pp. 2–183 ending “End of the First Volume.”; Vol. II numbered pp. 3–211 ending cleanly before publisher’s ads). Rule 2: original epistolary English novel, 1781. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“a rendezvous was appointed at a grand entertainment”: 0 hits). Rule 4: Open Library and Google show only the 1781 edition; no post-1914 non-POD print edition found. Rule 5: published before 1914 (1781)."
+    },
+    {
+      "slug": "david-dumps-bayly",
+      "title": "David Dumps; or, The Budget of Blunders",
+      "author": "Thomas Haynes Bayly",
+      "year": 1838,
+      "volumes": 1,
+      "ia": "daviddumpsorbudg00bayl",
+      "images": 218,
+      "setting": "London, Malvern, and English country houses",
+      "period": "1830s",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume University of California Libraries (UCLA) scan (218 images; _jp2.zip, _scandata.xml, _djvu.txt; Philadelphia: E. L. Carey and A. Hart, 1838; 0 pagination gaps across numbered pp. 4–204; only 2 Delete leaves at cover/endpaper leaves 0 and 215; title page and clean ending on p. 204 verified). Rule 2: original comic English novel, 1838 (first standalone edition; originally appeared in Kindness in Women, 1837). Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, or quoted-phrase Google search (“Had a duchess promised to drink tea with my aunt”: 0 hits); Online Books Page lists page images at HathiTrust only. Rule 4: Open Library and Google show only 1837–1838 editions and POD scan reprints (Palala Press); no post-1914 non-POD print edition found. Rule 5: Thomas Haynes Bayly (1797–1839) died over 70 years ago."
+    },
+    {
+      "slug": "dangerfields-rest-sedley",
+      "title": "Dangerfield’s Rest; or, Before the Storm",
+      "author": "Henry Sedley",
+      "year": 1864,
+      "volumes": 1,
+      "ia": "dangerfieldsrest00sedl",
+      "images": 412,
+      "setting": "Atlantic Ocean, New York City, and coastal New England",
+      "period": "Late 1850s to early 1860s",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume University of California Libraries scan (412 images; _jp2.zip, _scandata.xml, _djvu.txt; New York: Sheldon & Company, 1864, published anonymously; 0 pagination gaps across numbered pp. 6–392; only 2 Delete leaves at cover/endpaper leaves 0 and 409; title page and clean ending on p. 392 verified before publisher’s ads). Rule 2: original American novel in English, 1864. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource (only an 1864 Knickerbocker review notice), Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“neither they nor mankind would have been satisfied until”: 0 hits). Rule 4: Open Library and Google show only the 1864 edition and POD scan reprints (Palala Press, Nabu Press, Forgotten Books, Wentworth Press); no post-1914 non-POD print edition found. Rule 5: Henry Sedley (1835–1899) died over 70 years ago."
+    },
+    {
+      "slug": "romance-of-a-jesuit-mission-sanford",
+      "title": "The Romance of a Jesuit Mission: A Historical Novel",
+      "author": "Mary Bourchier Sanford",
+      "year": 1897,
+      "volumes": 1,
+      "ia": "31383023763520",
+      "images": 310,
+      "setting": "Fort Sainte-Marie among the Hurons (Simcoe County, Ontario) and Lake Huron",
+      "period": "1640s (1648–1649 Huron mission)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume Vancouver Public Library scan (2024 IA digitization; 310 images; _jp2.zip, _scandata.xml, _djvu.txt; Toronto: Fleming H. Revell Company, 1897, copyright 1897 by The Baker & Taylor Company; 0 Delete leaves and 0 pagination gaps across numbered pp. 7–302; title page, preface, and clean ending on p. 292 verified before publisher’s ads). Rule 2: original Canadian historical novel in English, 1897. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“The arrival of the party from the palisades roused them”: 0 hits). Rule 4: Open Library and Google show only 1897 editions and POD scan reprints (Forgotten Books, Palala Press); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1897)."
+    },
+    {
+      "slug": "last-of-the-knickerbockers-viele",
+      "title": "The Last of the Knickerbockers: A Comedy Romance",
+      "author": "Herman Knickerbocker Vielé",
+      "year": 1901,
+      "volumes": 1,
+      "ia": "lastofknickerboc00viel",
+      "images": 378,
+      "setting": "New York City",
+      "period": "Turn of the twentieth century (1899–1900)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume University of Toronto (Fisher Library) scan (2024 IA digitization; 378 images; _jp2.zip, _scandata.xml, _djvu.txt; Toronto: McLeod & Allen, 1901, copyright 1901 by Herbert S. Stone & Co.; 0 Delete leaves and 0 pagination gaps across numbered pp. 1–360; title page, contents, clean ending on p. 354, and Lakeside Press colophon verified). Rule 2: original American novel in English, 1901. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“much redder than he turned himself when the dollar mark”: 0 hits); Wikisource author page lists only an unstarted redlink/external scan. Rule 4: Open Library and Google show only 1901 editions and POD scan reprints (Forgotten Books, Nabu Press, etc.); no post-1914 non-POD print edition found. Rule 5: Herman Knickerbocker Vielé (1856–1908) died over 70 years ago."
     }
   ],
   "rejected": [
@@ -2775,6 +2850,13 @@
       "year": 1913,
       "ia": "idoniaromanceofo00wall",
       "why": "Rule 3 (checked 2026-12-06): free digital reading edition available on Project Gutenberg (eBook #34105)."
+    },
+    {
+      "title": "Oakwood Hall: A Novel",
+      "author": "Catherine Hutton",
+      "year": 1819,
+      "ia": "oakwoodhallnovel01huttiala",
+      "why": "Rule 1 (checked 2026-12-07): incomplete 3-volume IA set; Vol. III (oakwoodhallnovel03huttiala) lacks _jp2.zip/_jp2.tar and _djvu.txt files."
     }
   ]
 }
