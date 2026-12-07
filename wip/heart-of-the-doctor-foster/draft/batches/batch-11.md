@@ -1,0 +1,24 @@
+# Draft Transcription Batch 11 (15 pages)
+
+1. First read the transcription rules and markup specification in `/home/antigravity/tkgally/19c-novels/prompts/transcribe.md`.
+2. For each page listed below, inspect the scan image directly with `view_file` (do NOT use IA's `_djvu.txt` or OCR files; transcribe strictly from the visual scan) and write the exact page-markup transcription to its output `.txt` file using `write_to_file`.
+3. Watch carefully for two known pitfalls: NEVER modernize or normalize unusual/old spellings (e.g. keep `neophite`, `shew`, `connexion`, `to-day` exactly as printed), and keep roman parentheses/brackets OUTSIDE `<i>…</i>` tags.
+4. If the platform blocks outputting any page due to a recitation/content filter, do NOT retry or rephrase that page; instead append `{"page": "<stem>", "error": "recitation"}` to `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/log.jsonl` and continue to the next page.
+
+## Pages in this batch
+
+- `p0260`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0260.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0260.txt`
+- `p0261`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0261.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0261.txt`
+- `p0262`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0262.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0262.txt`
+- `p0263`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0263.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0263.txt`
+- `p0264`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0264.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0264.txt`
+- `p0265`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0265.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0265.txt`
+- `p0266`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0266.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0266.txt`
+- `p0267`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0267.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0267.txt`
+- `p0268`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0268.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0268.txt`
+- `p0269`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0269.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0269.txt`
+- `p0270`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0270.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0270.txt`
+- `p0271`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0271.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0271.txt`
+- `p0272`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0272.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0272.txt`
+- `p0275`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0275.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0275.txt`
+- `p0276`: image `/tmp/novels/heart-of-the-doctor-foster/pages/p0276.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/heart-of-the-doctor-foster/draft/p0276.txt`
