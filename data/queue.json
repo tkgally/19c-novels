@@ -2203,8 +2203,9 @@
       "images": 310,
       "setting": "Fort Sainte-Marie among the Hurons (Simcoe County, Ontario) and Lake Huron",
       "period": "1640s (1648–1649 Huron mission)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume Vancouver Public Library scan (2024 IA digitization; 310 images; _jp2.zip, _scandata.xml, _djvu.txt; Toronto: Fleming H. Revell Company, 1897, copyright 1897 by The Baker & Taylor Company; 0 Delete leaves and 0 pagination gaps across numbered pp. 7–302; title page, preface, and clean ending on p. 292 verified before publisher’s ads). Rule 2: original Canadian historical novel in English, 1897. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“The arrival of the party from the palisades roused them”: 0 hits). Rule 4: Open Library and Google show only 1897 editions and POD scan reprints (Forgotten Books, Palala Press); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1897)."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume Vancouver Public Library scan (2024 IA digitization; 310 images; _jp2.zip, _scandata.xml, _djvu.txt; Toronto: Fleming H. Revell Company, 1897, copyright 1897 by The Baker & Taylor Company; 0 Delete leaves and 0 pagination gaps across numbered pp. 7–302; title page, preface, and clean ending on p. 292 verified before publisher’s ads). Rule 2: original Canadian historical novel in English, 1897. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“The arrival of the party from the palisades roused them”: 0 hits). Rule 4: Open Library and Google show only 1897 editions and POD scan reprints (Forgotten Books, Palala Press); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1897).",
+      "started": "2026-12-07"
     },
     {
       "slug": "last-of-the-knickerbockers-viele",

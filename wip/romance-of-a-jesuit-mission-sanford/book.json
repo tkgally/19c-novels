@@ -1,0 +1,77 @@
+{
+ "id": "romance-of-a-jesuit-mission-sanford",
+ "version": 1,
+ "date": "2026-12-07",
+ "title": "The Romance of a Jesuit Mission",
+ "subtitle": "A Historical Novel",
+ "short_title": "The Romance of a Jesuit Mission",
+ "authors": [
+  {
+   "name": "Mary Bourchier Sanford",
+   "sort": "Sanford, Mary Bourchier"
+  }
+ ],
+ "place": "Toronto",
+ "publisher": "Fleming H. Revell Company",
+ "year": 1897,
+ "volumes": 1,
+ "edition_statement": "First edition (Toronto issue of The Baker & Taylor Company’s 1897 edition)",
+ "setting": "Fort Sainte-Marie among the Hurons (Simcoe County, Ontario) and Isle St. Joseph (Christian Island), Lake Huron",
+ "period": "1649–1650 (final year of the Huron mission)",
+ "subjects": [
+  "historical fiction",
+  "Jesuit missions",
+  "New France",
+  "Hurons",
+  "Ontario"
+ ],
+ "summary": "Published in 1897 under the name M. Bourchier Sanford, this historical novel by Canadian writer Mary Bourchier Sanford is set in 1649–1650 during the final year of the Jesuit mission to the Hurons in what is now Simcoe County, Ontario. On a winter night, a young Englishwoman named Dorothy arrives half-frozen at Fort Sainte-Marie and is sheltered in the Huron lodge of Kishik and Nialona. Léon de Charolais, a young French nobleman serving his novitiate under Father Paul Ragueneau and mentored by Father Jean de Brébeuf, is torn between his duty to the Society and his love for Dorothy. Drawing on Francis Parkman’s histories, the narrative follows the Iroquois raids, the deaths of Brébeuf and Gabriel Lalemant, the retreat to Isle St. Joseph (Christian Island), and the abandonment of the Huron mission.",
+ "source": {
+  "ia_identifier": "31383023763520",
+  "contributor": "Vancouver Public Library",
+  "hidden_leaves": [
+   0,
+   309
+  ]
+ },
+ "ornaments": [
+  "p0009-1"
+ ],
+ "omitted_from_reading": "The half-title, the printed table of contents, and the four pages of Baker & Taylor Co. publisher’s advertisements at the end of the volume are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-07",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents"
+  },
+  {
+   "at": "p0299",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisements"
+  }
+ ]
+}
