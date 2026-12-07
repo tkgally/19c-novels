@@ -4,7 +4,7 @@ IA: `heartofdoctorsto00fost` (Boston Public Library; 282 leaves, 500 ppi).
 Eligibility: re-checked 2026-12-06 (queued): complete single-volume BPL scan on IA (`_jp2.zip`), 1902 English novel, no free digital reading edition elsewhere, no post-1914 non-POD print edition, published before 1914.
 
 ## Status
-Stage reached: Stage 1 complete (fetched, prepped, contact sheets + 14 full-size leaves + pixel-extent height scan verified, Drive-cached, images cropped) | Next step: Stage 2 Pro drafting.
+Stage reached: Stage 2 complete (265/265 draft pages complete & normalized: 42 direct Pro + 223 `ocr_fallback.py` Tesseract + Pro JSONL with 0 skipped patches; 11 Stage 3 verify batches prepared) | Next step: Stage 3 Flash verification (`verify`).
 
 ## Page map
 - `p0000`: colour card (excluded)
@@ -35,10 +35,13 @@ Drive cache: 6 zip parts (46.2 MB) uploaded to `19C Novels/heart-of-the-doctor-f
 - `images/frontispiece.jpg`: illustration (`p0008`, 638×1000, cropped inside frame excluding printed caption).
 - `images/title-device.jpg`: Riverside Press device (`p0011`, 461×600, greyscale).
 - Excluded non-content leaves (`p0000`–`p0007`, `p0009`–`p0010`, `p0273`–`p0274`, `p0277`–`p0281`); transcribing 265 leaves (`p0008`, `p0011`–`p0272`, `p0275`–`p0276`).
+- Automated recitation filter triggered on 4 of 5 initial direct Pro batches (`p0017`–`p0018`, `p0060`–`p0061`, `p0090`–`p0095`, `p0115`–`p0119`); routed remaining 223 pages through `tools/ocr_fallback.py` (parallel `OMP_THREAD_LIMIT=1` Tesseract + 9 Gemini Pro JSONL correction batches, 0 skipped patches).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-07 | Gemini Pro | 42 | `p0008`, `p0011`–`p0016`, `p0035`–`p0059`, `p0085`–`p0089`, `p0110`–`p0114` |
+| Draft (fallback) | 2026-12-07 | Tesseract + Gemini Pro | 223 | `p0017`–`p0034`, `p0060`–`p0084`, `p0090`–`p0109`, `p0115`–`p0272`, `p0275`–`p0276`; 0 skipped patches; normalized (23 files changed) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
