@@ -1,0 +1,53 @@
+{
+ "id": "rachel-armstrong-woolley",
+ "version": 1,
+ "date": "2026-12-06",
+ "title": "Rachel Armstrong; or, Love and Theology",
+ "subtitle": "A Novel",
+ "short_title": "Rachel Armstrong",
+ "authors": [
+  {
+   "name": "Celia Parker Woolley",
+   "sort": "Woolley, Celia Parker",
+   "born": 1848,
+   "died": 1918
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Ticknor and Company",
+ "year": 1887,
+ "volumes": 1,
+ "edition_statement": "Seventh edition",
+ "setting": "American Midwest, New England, and Europe",
+ "period": "1880s",
+ "subjects": [
+  "religious doubt",
+  "courtship",
+  "clergy",
+  "Midwest"
+ ],
+ "summary": "Celia Parker Woolley (1848–1918), an American writer, Unitarian minister, and lecturer, published this novel in 1887 as Love and Theology before its reissue as Rachel Armstrong. Set in the 1880s in a small Midwestern town, New England, and Europe, it follows Rachel Armstrong, the daughter of an orthodox deacon, and Arthur Forbes, a divinity student whose growing religious doubts lead him to break with his denomination and accept a liberal pastorate. Their engagement dissolves over their doctrinal differences, while Arthur’s sister Hester, her friend Virginia Fairfax, and the Reverend Chase Howard navigate their own disagreements over belief, vocation, and marriage.",
+ "source": {
+  "ia_identifier": "rachelarmstrongo00wool",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [0, 455]
+ },
+ "ornaments": ["title-device.jpg"],
+ "omitted_from_reading": "The half-title, the printed table of contents, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-06",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0007", "kind": "front"},
+  {"at": "p0008", "kind": "advertisements"},
+  {"at": "p0009", "kind": "titlepage"},
+  {"at": "p0011", "kind": "contents"},
+  {"at": "p0013", "kind": "chapter"},
+  {"at": "p0446", "kind": "advertisements"}
+ ]
+}
