@@ -1,0 +1,116 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (18)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0051: …words, and sor-|rowfully I say … (hyphen removed; check)
+            - hyphen join at p0102: …hood of Spring-|mount now began… (hyphen removed; check) — the book prints “spring-mount” elsewhere: keep_hyphens?
+            - hyphen join at p0139: …d the ameliora-|tion which the … (hyphen removed; check)
+            - hyphen join at p0158: … boy, Bill Mul-|louny, began to… (hyphen removed; check)
+            - hyphen join at p1062: …ue of a French-|woman’s remedie… (hyphen removed; check)
+            - hyphen join at p1131: …lity of miscon-|struction, and … (hyphen removed; check)
+            - hyphen join at p1142: …well as of eti-|quette, has its… (hyphen removed; check)
+            - hyphen join at p1193: …ll this change-|ment, for I’m s… (hyphen removed; check)
+            - hyphen join at p1204: …revenge or ran-|cour but serves… (hyphen removed; check)
+            - hyphen join at p1207: …ssed by the ma-|jority in Irela… (hyphen removed; check)
+            - hyphen join at p1246: …mit to the nui-|sances you have… (hyphen removed; check)
+            - hyphen join at p1256: … busts of Demo-|sthenes, who is… (hyphen removed; check)
+            - hyphen join at p1258: …st be a megalo-|saure, an anted… (hyphen removed; check)
+            - hyphen join at p1324: …the fallacious-|ness of this be… (hyphen removed; check)
+            - hyphen join at p2094: …und it so irre-|sistible. “When… (hyphen removed; check)
+            - hyphen join at p2277: …d, which satis-|factorily convi… (hyphen removed; check)
+            - hyphen join at p2325: … saw the diffi-|dent looks and … (hyphen removed; check)
+            - (and 103 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1010: page 2 after page 316 (p0324)
+            - p2012: page 2 after page 348 (p1358)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (7)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0045: closing ” with no opening “: '“Och! Jim, your poor head is surely turned. How can you say '
+            - p0296: closing ” with no opening “: 'The interesting investigations of the comparative merits of '
+            - p1059: closing ” with no opening “: 'Lord Oriel passed the night in feverish slumbers, reclining '
+            - p1247: closing ” with no opening “: 'there can be no excuse for clemency. She has been warned by '
+            - p1274: closing ” with no opening “: 'Lady Oriel, amused with the unsophisticated raptures of Lady'
+            - p1296: closing ” with no opening “: '“This is a great merit,” said Lady Oriel, in an age when peo'
+            - p1298: closing ” with no opening “: '‘Chi pensa male spesso l’indovina.’”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (25)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0141, p0276, p0301, p0304, p0322, p1025…)
+            - coute: coute (p2041); coûte (p1075)
+            - depend: depend (p0150, p0153, p0239, p0274, p1018, p1182…); dépend (p2037)
+            - des: des (p1142, p1143, p1241, p1259, p1262, p2234); dès (p1330)
+            - devouement: devouement (p0320); dévouement (p1241)
+            - e: e (p0009, p0111, p0141, p1009, p1198, p1209…); è (p1299)
+            - eloquence: eloquence (p0264, p0280, p1122, p1248, p1285, p1287…); éloquence (p1241)
+            - eloquent: eloquent (p0282, p1287, p1357); éloquent (p1241)
+            - esprit: esprit (p0311); ésprit (p0141)
+            - expose: expose (p0209, p1111, p2299); exposé (p2117, p2146)
+            - fete: fête (p0071, p1178, p1322, p1323, p1329, p2013…); fêté (p0294)
+            - gene: gené (p2123); gênè (p1107)
+            - helas: helas (p1230); hélas (p2038)
+            - hotel: hotel (p1138, p2122, p2129, p2143, p2149, p2153…); hôtel (p1049, p1050, p2013)
+            - ideal: ideal (p0171, p2019); idéal (p0313, p1254)
+            - marine: marine (p0124, p0125); mariné (p1293)
+            - mere: mere (p0176, p0290, p2099); mère (p1348)
+            - opera: opera (p1228, p1229, p2087, p2090, p2127); opéra (p2036)
+            - ou: ou (p2067); où (p0302, p1262)
+            - pose: pose (p1186); posé (p0228)
+            - recherche: recherché (p0296, p1345, p2234); récherché (p1227)
+            - reputation: reputation (p0114, p0259, p0302, p0313, p0323, p1027…); réputation (p0302)
+            - stael: stael (p2240); staël (p1249)
+            - theatre: theatre (p1143, p1229, p1230, p1350, p2194); théatre (p0145)
+            - veritable: veritable (p0107); véritable (p1241)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (17)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0013: “chating” — “chatting” is common (61; a letter dropped or transposed?)
+            - p0016: “praties” — “parties” is common (531; a letter dropped or transposed?)
+            - p0016: “mather” — “masther” is common (46; a letter dropped or transposed?)
+            - p0017: “bates” — “hates” is common (59)
+            - p0021: “paceful” — “peaceful” is common (210; a letter dropped or transposed?)
+            - p0022: “repating” — “repeating” is common (122; a letter dropped or transposed?)
+            - p0040: “hanks” — “banks” is common (179)
+            - p0078: “laving” — “leaving” is common (1124; a letter dropped or transposed?)
+            - p0085: “courtsey” — “courtesy” is common (193; a letter dropped or transposed?)
+            - p0101: “soils” — “spoils” is common (42; a letter dropped or transposed?)
+            - p0243: “sait” — “salt” is common (101)
+            - p0256: “ripping” — “dripping” is common (77; a letter dropped or transposed?)
+            - p1011: “rading” — “reading” is common (760; a letter dropped or transposed?)
+            - p1022: “sarving” — “starving” is common (69; a letter dropped or transposed?)
+            - p1102: “continuall” — “continually” is common (237; a letter dropped or transposed?)
+            - p1241: “philosophie” — “philosophic” is common (40)
+            - p1357: “ancor” — “anchor” is common (83; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …s, the Desmonds of Springmount, and the fashionable circles of Lord and Lady Oriel, Lord Del…
+[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0028: “believe He” in …never can be wrong if we believe He will show His…
+            - p0028: “show His” in …ng if we believe He will show His mercy to those…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: grace-cassidy-blessington v1 — 0 to fix, 0 waived; to look at: hyphen-joins 18, folios 2, quote-balance 7, accents 25, rare-forms 17, serial-commas 1, missing-stop 2 — tools@05126916 2026-12-07
