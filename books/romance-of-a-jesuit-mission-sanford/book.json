@@ -1,0 +1,88 @@
+{
+ "id": "romance-of-a-jesuit-mission-sanford",
+ "version": 1,
+ "date": "2026-12-07",
+ "title": "The Romance of a Jesuit Mission",
+ "subtitle": "A Historical Novel",
+ "short_title": "The Romance of a Jesuit Mission",
+ "authors": [
+  {
+   "name": "Mary Bourchier Sanford",
+   "sort": "Sanford, Mary Bourchier"
+  }
+ ],
+ "place": "Toronto",
+ "publisher": "Fleming H. Revell Company",
+ "year": 1897,
+ "volumes": 1,
+ "edition_statement": "First edition (Toronto issue of The Baker & Taylor Company’s 1897 edition)",
+ "setting": "Fort Sainte-Marie among the Hurons (Simcoe County, Ontario) and Isle St. Joseph (Christian Island), Lake Huron",
+ "period": "1649–1650 (final year of the Huron mission)",
+ "subjects": [
+  "historical fiction",
+  "Jesuit missions",
+  "New France",
+  "Hurons",
+  "Ontario"
+ ],
+ "summary": "Published in 1897 under the name M. Bourchier Sanford, this historical novel by Canadian writer Mary Bourchier Sanford is set in 1649–1650 during the final year of the Jesuit mission to the Hurons in what is now Simcoe County, Ontario. On a winter night, a young Englishwoman named Dorothy arrives half-frozen at Fort Sainte-Marie and is sheltered in the Huron lodge of Kishik and Nialona. Léon de Charolais, a young French nobleman serving his novitiate under Father Paul Ragueneau and mentored by Father Jean de Brébeuf, is torn between his duty to the Society and his love for Dorothy. Drawing on Francis Parkman’s histories, the narrative follows the Iroquois raids, the deaths of Brébeuf and Gabriel Lalemant, the retreat to Isle St. Joseph (Christian Island), and the abandonment of the Huron mission.",
+ "source": {
+  "ia_identifier": "31383023763520",
+  "contributor": "Vancouver Public Library",
+  "hidden_leaves": [
+   0,
+   309
+  ]
+ },
+ "ornaments": [
+  "p0009-1"
+ ],
+ "omitted_from_reading": "The half-title, the printed table of contents, and the four pages of Baker & Taylor Co. publisher’s advertisements at the end of the volume are in the JSON only.",
+ "notes_on_text": [
+  "The 1897 Toronto issue of The Baker & Taylor Company’s edition mixes Canadian and American spellings (such as “defence,” “counselled,” “honor,” “favorite,” “laborers,” “woful,” and “clew”) and period compounds (such as “to-day,” “to-morrow,” “gate-way,” and “child-like”); these, along with French names, accented verse forms (“blesséd,” “lovéd”), and the book’s three historical footnotes, are retained as printed.",
+  "Three unmistakable missing full stops in the 1897 printing—after “countenance” at the end of a paragraph on p. 272 (leaf p0278), after “Horace Greeley” in the publisher’s advertisements (leaf p0300), and after “Home” in the publisher’s advertisements (leaf p0302)—are corrected in the reading editions and recorded with their original printed forms in the JSON.",
+  "The repeated book title printed above Chapter I on p. 11 (leaf p0017) is omitted so that the reading editions open with the title page; blackletter display headings and chapter titles are set in ordinary roman type.",
+  "Two hundred ninety-one pages that an automated output filter blocked during direct drafting (leaves p0012–p0302) were transcribed from local Tesseract OCR and proofread against the page scans with Gemini Pro JSONL corrections, followed by independent Gemini Flash second-pass verification across all 296 leaves (p0007–p0302), blind Gemini Pro adjudication of disagreements, a full-book word-stream comparison against Internet Archive OCR, and visual spot-reads against the scans."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-07",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents"
+  },
+  {
+   "at": "p0299",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisements"
+  }
+ ]
+}
