@@ -27,7 +27,7 @@
   "inheritance",
   "theatre"
  ],
- "summary": "Published anonymously in New York in 1864 by the American journalist and novelist Henry Sedley (1835–1899), Dangerfield’s Rest; or, Before the Storm is a single-volume novel of American society and politics in the years preceding the Civil War. Opening aboard an Atlantic steamship bound for New York, the narrative follows the English traveller Robert Eliot, the Southern planter Cuthbert Boynton, the Vernon family, and Stephen Dangerfield of Dangerfield’s Rest on the Hudson, alongside a financial conspiracy involving Stephen’s father, Martin Dangerfield, and the scheming James Kirkwood, and Elinor’s attempt to earn an independent living on the New York stage. Dialogue includes period political satire and colloquial American speech, kept as printed.",
+ "summary": "Published anonymously in New York in 1864 by the American journalist and novelist Henry Sedley (1835–1899), Dangerfield’s Rest; or, Before the Storm is a single-volume novel of American society, politics, and manners in the decade before the Civil War. Opening aboard an Atlantic steamship bound for New York, the story follows the English traveller Robert Eliot, the Southern planter Cuthbert Boynton, Oliver Vernon and his daughter Grace at Uplands, and Stephen Dangerfield of Dangerfield’s Rest on the Hudson. Interwoven with debates over slavery, suffrage, and municipal politics are James Kirkwood’s blackmail of Martin Dangerfield over a long-buried crime and Elinor Grazebrook’s struggle for independence on the provincial and New York stage. Colloquial American speech, dialect, and period spellings are kept as printed.",
  "source": {
   "ia_identifier": "dangerfieldsrest00sedl",
   "contributor": "University of California Libraries",
@@ -40,8 +40,16 @@
    413
   ]
  },
+ "keep_hyphens": [
+  "p0267"
+ ],
  "omitted_from_reading": "The four pages of Sheldon & Company publisher’s advertisements at the end of the volume are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The 1864 first edition skips chapter number XXVIII between Chapter XXVII (p. 218) and Chapter XXIX (p. 225); the printed numbering of the 54 chapters (I–XXVII, XXIX–LV) is preserved as printed.",
+  "On p. 119 (leaf p0125), the damaged final numeral in the heading “Chapter XIV.” is supplied from sequence and recorded as supplied in the JSON.",
+  "Twenty-eight unmistakable printer’s errors (turned or wrong letters, dropped letters, transposed spacing, missing periods, and stray or mismatched quotation marks) are corrected in the reading editions and recorded with the original printed readings in the JSON; an omitted page-break hyphen between pp. 307 and 308 (“pro-” / “perty”) is supplied so the word joins cleanly.",
+  "Period American spellings, French loanword accents, and colloquial or dialect dialogue (such as “recal,” “connexion,” “gallopped,” “trowsers,” “b’hoys,” and “demercratic”) are kept as printed."
+ ],
  "history": [
   {
    "version": 1,
