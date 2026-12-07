@@ -1,0 +1,45 @@
+{
+ "id": "david-dumps-bayly",
+ "version": 1,
+ "date": "2026-12-07",
+ "title": "David Dumps; or, The Budget of Blunders",
+ "subtitle": "A Tale",
+ "short_title": "David Dumps",
+ "authors": [
+  {
+   "name": "Thomas Haynes Bayly",
+   "sort": "Bayly, Thomas Haynes",
+   "born": 1797,
+   "died": 1839
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "E. L. Carey and A. Hart",
+ "year": 1838,
+ "edition_statement": "Philadelphia edition, in one volume",
+ "setting": "London, Boulogne-sur-Mer, Cheltenham, and Bath",
+ "period": "1830s",
+ "subjects": [
+  "comic fiction",
+  "English society",
+  "courtship",
+  "mistaken identity"
+ ],
+ "summary": "A comic novel by Thomas Haynes Bayly following the perpetually gloomy David Dumps, born in Burying-ground Buildings on the Paddington Road, through a sequence of domestic and travel misadventures in London, Boulogne-sur-Mer, Tewkesbury, Cheltenham, and Bath. Sent abroad by his father, David becomes entangled with smugglers, a duel, a sea-sick yacht voyage to Cherbourg, a case of mistaken identity on the provincial stage, an accusation of diamond robbery, and rival courtships involving Rebecca Tatum and Clara Titterton, before finally marrying Clara and inheriting Mr. Mildmay’s estate.",
+ "source": {
+  "ia_identifier": "daviddumpsorbudg00bayl",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [0, 215, 216, 217, 218, 219]
+ },
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-07",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "titlepage"}
+ ]
+}
