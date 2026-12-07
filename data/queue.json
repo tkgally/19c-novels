@@ -2221,6 +2221,182 @@
       "status": "in progress",
       "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume University of Toronto (Fisher Library) scan (2024 IA digitization; 378 images; _jp2.zip, _scandata.xml, _djvu.txt; Toronto: McLeod & Allen, 1901, copyright 1901 by Herbert S. Stone & Co.; 0 Delete leaves and 0 pagination gaps across numbered pp. 1–360; title page, contents, clean ending on p. 354, and Lakeside Press colophon verified). Rule 2: original American novel in English, 1901. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“much redder than he turned himself when the dollar mark”: 0 hits); Wikisource author page lists only an unstarted redlink/external scan. Rule 4: Open Library and Google show only 1901 editions and POD scan reprints (Forgotten Books, Nabu Press, etc.); no post-1914 non-POD print edition found. Rule 5: Herman Knickerbocker Vielé (1856–1908) died over 70 years ago.",
       "started": "2026-12-07"
+    },
+    {
+      "slug": "female-politician-anon",
+      "title": "The Female Politician: or, The Statesman Unmask’d",
+      "author": "Anonymous",
+      "year": 1733,
+      "volumes": 1,
+      "ia": "bim_eighteenth-century_the-female-politician-o_author-of-the-prude_1733",
+      "images": 103,
+      "setting": "A European royal court and country estates (French-named allegory of British court politics)",
+      "period": "Early 18th century",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume 800 ppi IA BIM scan (103 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Printed for S. Huddlestone, and sold by J. Wilford, [1733]; published anonymously as “By the Author of The Prude”). Zero pagination gaps and zero Delete leaves in scandata.xml across numbered pp. 3–87 (leaves 14–98), continuing cleanly on leaves 99–101 through p. 90 (“to compleat the Happiness of those two amiable Ladies.”). Title page, Dedication, Letter to the Bookseller, and clean ending verified in _djvu.txt. Rule 2: original English novel (political and courtly intrigue), 1733. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Penn Early Novels Digital Collection (which hosts The Prude but not The Female Politician), Online Books Page, or quoted-phrase Google search (“Mother up to make him either very unhappy”: 0 hits). Rule 4: Open Library and Google show no post-1914 non-POD print edition (unrelated 1732/1739 plays with similar subtitles are distinct works). Rule 5: published before 1914 (1733)."
+    },
+    {
+      "slug": "family-pictures-anon",
+      "title": "Family Pictures: A Novel",
+      "author": "Anonymous",
+      "year": 1764,
+      "volumes": 2,
+      "ia": "bim_eighteenth-century_family-pictures-a-novel_gunning-mrs-susannah_1764_1_0",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "bim_eighteenth-century_family-pictures-a-novel_gunning-mrs-susannah_1764_1_0"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "bim_eighteenth-century_family-pictures-a-novel_gunning-mrs-susannah_1764_2_0"
+        }
+      ],
+      "images": 408,
+      "setting": "W—re (an English county) and London",
+      "period": "Mid-18th century (c. 1760s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 2-volume 400 ppi IA BIM scans (192 + 216 = 408 images; _jp2.zip, _scandata.xml, _djvu.txt for both; London: Printed for W. Nicoll and T. Durham, 1764; published anonymously as “By a Lady” and variously attributed to Susannah Gunning or Margaret Minifie; subtitle “Containing Curious and Interesting Memoirs of Several Persons of Fashion in W—re”). Zero pagination gaps and zero Delete leaves in scandata.xml across both volumes: Vol. I pp. [1]–179 (“End of the First Volume.”), Vol. II pp. [1]–214 (clean conclusion verified in _djvu.txt). Rule 2: original English domestic/society novel, 1764. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google search (“My heart bounded with joy at this obliging”: 0 hits). Rule 4: Open Library (OL11882702W, OL3211255W) and Google show only 1764 London/Dublin editions and no post-1914 non-POD print edition. Rule 5: published before 1914 (1764; both Susannah Gunning [1740–1800] and Margaret Minifie [1734–1803] died over 70 years ago)."
+    },
+    {
+      "slug": "female-gamester-anon",
+      "title": "The Female Gamester; or, The Pupil of Fashion",
+      "author": "Anonymous",
+      "year": 1796,
+      "volumes": 2,
+      "ia": "bim_eighteenth-century_the-female-gamester-or-_1796_1",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "bim_eighteenth-century_the-female-gamester-or-_1796_1"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "bim_eighteenth-century_the-female-gamester-or-_1796_2"
+        }
+      ],
+      "images": 478,
+      "setting": "The Lake District (Windermere), London, and continental Europe (Geneva)",
+      "period": "Late 18th century (1790s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 2-volume 800 ppi IA BIM scans (225 + 253 = 478 images; _jp2.zip, _scandata.xml, _djvu.txt for both; London: Printed for the Author, and sold by Vernor and Hood, Birchin-Lane, 1796; dedication dated London, March 28, 1795). Zero Delete leaves and zero missing pages across both volumes: Vol. I pp. [1]–217 (“END OF VOL. I.”, zero scandata gaps); Vol. II pp. [1]–247 (clean final letter signed “T. M. LEXINGTON.”; scandata leaves 28–29 and 30–31 verified in _djvu.txt to be a duplicate camera capture of pp. 27–28 with full textual continuity into p. 29). Rule 2: original English epistolary novel, 1796. Rule 3: not in local pg_catalog.csv (PG #7840 is Gorges Edmond Howard’s unrelated 1778 tragedy of the same name), Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“With an anxiety wherein the heart was”: 0 hits). Rule 4: Open Library (OL38604987W) and Google show only the 1796 Vernor and Hood edition and no post-1914 non-POD print edition. Rule 5: published before 1914 (1796)."
+    },
+    {
+      "slug": "eve-of-san-pietro-neri",
+      "title": "The Eve of San-Pietro: A Tale",
+      "author": "Mary Anne Neri",
+      "year": 1804,
+      "volumes": 3,
+      "ia": "eveofsanpietrota01neri",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "eveofsanpietrota01neri"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "eveofsanpietrota02neri"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "eveofsanpietrota03neri"
+        }
+      ],
+      "images": 870,
+      "setting": "Southern Italy (Naples, Lavora, and Apennine castles and convents)",
+      "period": "Historical Italian Gothic setting",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (308 + 292 + 270 = 870 images; _jp2.zip, _scandata.xml, _djvu.txt for all 3; London: Printed for T. Cadell and W. Davies by I. Gold, 1804; published anonymously, author Mary Anne Neri confirmed by Huntington Library Cadell & Davies archival correspondence 1803–1804). Zero pagination gaps across all three volumes: Vol. I pp. [1]–290 (“END OF THE FIRST VOLUME.”, 0 internal Deletes); Vol. II pp. [1]–278 (“END OF THE SECOND VOLUME.”, 0 internal Deletes); Vol. III pp. [1]–250 (“FINIS.” followed by Cadell & Davies ads; internal Delete pair leaves 222–223 sits cleanly between p. 213 and p. 214 with exact word-for-word continuity verified in _djvu.txt: “perishing with want / and” → “and famine”). Rule 2: original English Gothic novel, 1804. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“He lamented the differences that so long had existed”: 0 hits). Rule 4: Open Library (OL13789960W, OL22226057W) and Google show only the 1804 Cadell & Davies edition and modern POD scan replicas (Palala Press, HardPress, Kessinger); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1804)."
+    },
+    {
+      "slug": "strawberry-hill-williams",
+      "title": "Strawberry Hill: An Historical Novel",
+      "author": "Robert Folkestone Williams",
+      "year": 1847,
+      "volumes": 3,
+      "ia": "strawberryhillhi01will",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "strawberryhillhi01will"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "strawberryhillhi02will"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "strawberryhillhi03will"
+        }
+      ],
+      "images": 1024,
+      "setting": "Twickenham (Strawberry Hill) and London (framed by the 1842 Strawberry Hill auction)",
+      "period": "Mid-18th century (reign of George II and the 1745 Jacobite rising)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 3-volume 400 ppi UIUC scans on IA (350 + 330 + 344 = 1,024 images; _jp2.zip, _scandata.xml, _djvu.txt for all 3; London: Henry Colburn, 1847; published anonymously as “By the Author of ‘Shakspeare and His Friends,’ ‘Maids of Honour,’ ‘Sir Roger de Coverley,’ &c.”). Zero pagination gaps in novel text across all three volumes: Vol. I Introduction + pp. [1]–316 (“END OF VOL. I.”, 0 internal Deletes); Vol. II pp. [1]–312 (“END OF VOL. II.”, 0 internal Deletes); Vol. III pp. [1]–304 (“THE END.” followed by Henry Colburn’s 24-page publisher’s catalogue; internal Delete leaves 220–223 sit cleanly between p. 211 and p. 212 with exact word-for-word continuity verified in _djvu.txt: “My Lord” → “Falkland’s case”). Rule 2: original English historical novel, 1847. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Online Books Page, or quoted-phrase Google search (“Laplander prefers his cheerless snows to the sunniest”: 0 hits). Rule 4: Open Library (OL7419322W, OL15370567W, OL18048219W) and Google show only 1847 London/Paris editions and modern POD scan reprints (Forgotten Books, Creative Media Partners); no post-1914 non-POD print edition found. Rule 5: Robert Folkestone Williams (c. 1805–1872) died over 70 years ago."
+    },
+    {
+      "slug": "scandinavian-ring-pomeroy",
+      "title": "The Scandinavian Ring: A Novel",
+      "author": "John Pomeroy [Anne Denn Pollard]",
+      "year": 1871,
+      "volumes": 3,
+      "ia": "scandinavianring01pome",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "scandinavianring01pome"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "scandinavianring02pome"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "scandinavianring03pome"
+        }
+      ],
+      "images": 904,
+      "setting": "England (Dover, Canterbury, London, Oxford), France (St. Omer, Amiens, Paris), and Copenhagen",
+      "period": "Mid-19th century",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (298 + 296 + 310 = 904 images; _jp2.zip, _scandata.xml, _djvu.txt for all 3; London: Tinsley Brothers, 1871; published under pseudonym “John Pomeroy”, real name Anne Denn Pollard per At the Circulating Library). Zero pagination gaps across all three volumes: Vol. I Contents + pp. [1]–280 (“END OF VOL. I.”, 0 internal Deletes); Vol. II Contents + pp. [1]–278 (“END OF VOL. II.”; internal Delete pair leaves 278–279 sits cleanly between p. 267 and p. 268 with exact word-for-word continuity verified in _djvu.txt: “but he” → “made no demonstration”); Vol. III Contents + pp. [1]–292 (“THE END.”, 0 internal Deletes). Rule 2: original English novel, 1871. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“The parting from the old house took place so early”: 0 hits). Rule 4: Open Library (OL16779843W) and Google show only the 1871 Tinsley Brothers edition and modern POD scan reprints (Hansebooks, Anatiposi/BoD); no post-1914 non-POD print edition found. Rule 5: Anne Denn Pollard (1831–1893) died over 70 years ago."
+    },
+    {
+      "slug": "perfect-path-glaister",
+      "title": "The Perfect Path: A Novel",
+      "author": "Elizabeth Glaister",
+      "year": 1884,
+      "volumes": 2,
+      "ia": "perfectpathnovel01glai",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "perfectpathnovel01glai"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "perfectpathnovel02glai"
+        }
+      ],
+      "images": 588,
+      "setting": "Maybury (an English country parish), the south of France (Monte Carlo), and Assiniboine (Canada)",
+      "period": "1880s",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (304 + 284 = 588 images; _jp2.zip, _scandata.xml, _djvu.txt for both; London: Smith, Elder, & Co., 1884). Zero pagination gaps across both volumes: Vol. I half-title, title page, Contents, and text pp. [1]–281 (“END OF THE FIRST VOLUME.” followed by Smith, Elder ads; 0 internal Deletes; scandata.xml tags pp. 2–213 on leaves 14–225 and _djvu.txt verifies continuous pagination from p. 213 through p. 281 across leaves 226–293); Vol. II half-title, title page, Contents, and text pp. [1]–264 (“THE END.”; internal Delete pair leaves 80–81 sits cleanly between p. 67 and p. 68 with exact word-for-word continuity verified in _djvu.txt: “the difficulty” → “is admittedly immense”). Rule 2: original English novel, 1884. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“Words alter their force as years go on” “Odiarne”: 0 hits). Rule 4: Open Library (OL7724743W) and Google show only the 1884 Smith, Elder edition and modern POD scan reprints (Hansebooks); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1884)."
+    },
+    {
+      "slug": "mey-wing-houston",
+      "title": "Mey Wing: A Romance of Cathay",
+      "author": "Thomas W. Houston",
+      "year": 1912,
+      "volumes": 1,
+      "ia": "meywingromanceof00hous",
+      "images": 202,
+      "setting": "Tong Dsing, China",
+      "period": "Late 19th to early 20th century",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (202 images; _jp2.zip, _scandata.xml, _djvu.txt; Topeka, Kansas: Crane & Company, 1912; copyright 1912 by Thomas W. Houston, Chaplain of the Kansas State Penitentiary, Lansing, Kansas). Zero pagination gaps and zero Delete leaves in scandata.xml across numbered pp. 5–195 (leaves 9–199); title page, copyright, Table of Contents (Ch. I–X), and clean ending (“THE END”) on p. 195 verified in _djvu.txt. Rule 2: original American novel in English, 1912 (1700 <= 1912 <= 1913). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Online Books Page, or quoted-phrase Google search (“In spite of care and skill she failed rapidly”: 0 hits). Rule 4: Open Library (OL7721960W, OL24508101W) and Google show only the 1912 Crane & Company edition and modern POD scan replicas (Creative Media Partners, Franklin Classics, Clear Prints); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1912)."
     }
   ],
   "rejected": [
@@ -2866,6 +3042,62 @@
       "year": 1819,
       "ia": "oakwoodhallnovel01huttiala",
       "why": "Rule 1 (checked 2026-12-07): incomplete 3-volume IA set; Vol. III (oakwoodhallnovel03huttiala) lacks _jp2.zip/_jp2.tar and _djvu.txt files."
+    },
+    {
+      "title": "The Generous Rivals: Or, Love Triumphant",
+      "author": "Anonymous",
+      "year": 1713,
+      "ia": "bim_eighteenth-century_the-generous-rivals-or-_1713",
+      "why": "Rule 4 (checked 2026-12-07): post-1914 scholarly reprint published by Garland Publishing (New York, 1973; Open Library OL18259170W)."
+    },
+    {
+      "title": "The Prude; A Novel",
+      "author": "M. A.",
+      "year": 1726,
+      "ia": "bim_eighteenth-century_the-prude-a-novel-comp_ma-a_1726",
+      "why": "Rule 3 (checked 2026-12-07): free digital full-text edition of the 1724 printing available in Penn’s Early Novels Digital Collection (github.com/earlynovels/digital-collection)."
+    },
+    {
+      "title": "Love After Enjoyment; or, Fatal Constancy",
+      "author": "David Crawfurd",
+      "year": 1735,
+      "ia": "bim_eighteenth-century_love-after-enjoyment-or_crawfurd-david_1735",
+      "why": "Rule 1 (checked 2026-12-07): incomplete IA scan; scandata.xml jumps from p. 4 (leaf 11) to p. 7 (leaf 12), missing pp. 5–6."
+    },
+    {
+      "title": "The Temple Beau; or, The Town Coquets",
+      "author": "Anonymous",
+      "year": 1754,
+      "ia": "bim_eighteenth-century_the-temple-beau-or-the-_1754",
+      "why": "Rule 4 (checked 2026-12-07): post-1914 scholarly reprint published by Garland Publishing (New York, 1974; Toronto Public Library record S234C2252527)."
+    },
+    {
+      "title": "The Sedan: A Novel",
+      "author": "Anonymous",
+      "year": 1757,
+      "ia": "bim_eighteenth-century_the-sedan-a-novel-in-w_1757_1",
+      "why": "Rule 4 (checked 2026-12-07): reset in Pickering & Chatto / Routledge’s British It-Narratives, 1750–1830, Vol. 3 (ed. Mark Blackwell et al., 2012)."
+    },
+    {
+      "title": "The Mother: or, The Happy Distress",
+      "author": "William Guthrie",
+      "year": 1759,
+      "ia": "bim_eighteenth-century_the-mother-or-the-happ_guthrie-william_1759_1",
+      "why": "Rule 1 (checked 2026-12-07): incomplete Vol. I scan; scandata.xml and _djvu.txt jump mid-narrative from p. 91 (leaf 94) to p. 94 (leaf 95), missing p. 92 and transposing p. 93."
+    },
+    {
+      "title": "The Mill Wheel: A Novel",
+      "author": "Helen Dickens",
+      "year": 1874,
+      "ia": "millwheelnovelin01dick",
+      "why": "Rule 2 (checked 2026-12-07): composite work; Vol. III appends an unrelated short story (“Lost: A Tale”)."
+    },
+    {
+      "title": "Highland Mary: The Romance of a Poet",
+      "author": "Clayton Mackenzie Legge",
+      "year": 1906,
+      "ia": "highlandmaryroma00legg",
+      "why": "Rule 3 (checked 2026-12-07): free digital reading edition available on Project Gutenberg (eBook #60455)."
     }
   ]
 }
