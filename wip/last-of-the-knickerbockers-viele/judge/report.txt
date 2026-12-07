@@ -1,3 +1,0 @@
-judge gemini-pro: 11 spots on 9 pages: {'draft': 2, 'verified': 9}
-p0012 #1 [draft, sure: high] draft '1901, B<sc>y</sc>' | verified '1901, <sc>by</sc>' | judge reads '1901, B<sc>y</sc>'
-p0172 #1 [draft, sure: high] draft 'with you at——”' | verified 'with you at—”' | judge reads 'with you at——”'

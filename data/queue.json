@@ -2226,9 +2226,11 @@
    "images": 378,
    "setting": "New York City",
    "period": "Turn of the twentieth century (1899–1900)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume University of Toronto (Fisher Library) scan (2024 IA digitization; 378 images; _jp2.zip, _scandata.xml, _djvu.txt; Toronto: McLeod & Allen, 1901, copyright 1901 by Herbert S. Stone & Co.; 0 Delete leaves and 0 pagination gaps across numbered pp. 1–360; title page, contents, clean ending on p. 354, and Lakeside Press colophon verified). Rule 2: original American novel in English, 1901. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“much redder than he turned himself when the dollar mark”: 0 hits); Wikisource author page lists only an unstarted redlink/external scan. Rule 4: Open Library and Google show only 1901 editions and POD scan reprints (Forgotten Books, Nabu Press, etc.); no post-1914 non-POD print edition found. Rule 5: Herman Knickerbocker Vielé (1856–1908) died over 70 years ago.",
-   "started": "2026-12-07"
+   "started": "2026-12-07",
+   "version": 1,
+   "published": "2026-12-07"
   },
   {
    "slug": "female-politician-anon",
