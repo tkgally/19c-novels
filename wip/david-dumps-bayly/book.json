@@ -25,13 +25,17 @@
   "courtship",
   "mistaken identity"
  ],
- "summary": "A comic novel by Thomas Haynes Bayly following the perpetually gloomy David Dumps, born in Burying-ground Buildings on the Paddington Road, through a sequence of domestic and travel misadventures in London, Boulogne-sur-Mer, Tewkesbury, Cheltenham, and Bath. Sent abroad by his father, David becomes entangled with smugglers, a duel, a sea-sick yacht voyage to Cherbourg, a case of mistaken identity on the provincial stage, an accusation of diamond robbery, and rival courtships involving Rebecca Tatum and Clara Titterton, before finally marrying Clara and inheriting Mr. Mildmay’s estate.",
+ "summary": "Published in Philadelphia in 1838, David Dumps; or, The Budget of Blunders is a comic novel by the English writer Thomas Haynes Bayly. Born in Burying-ground Buildings on the Paddington Road to a retired undertaker, the gloomy David Dumps is sent abroad by his father and falls into a sequence of travel, social, and romantic misadventures across London, Boulogne-sur-Mer, Cherbourg, Tewkesbury, Cheltenham, and Bath. Along the way he encounters French customs officers, a duel over Rebecca Tatum, a seasick yacht voyage, a case of mistaken identity as the actor John Liston, an accusation of diamond robbery, and rival courtships involving Rebecca and Clara Titterton, before marrying Clara and inheriting Mr. Mildmay’s estate.",
  "source": {
   "ia_identifier": "daviddumpsorbudg00bayl",
   "contributor": "University of California Libraries",
   "hidden_leaves": [0, 215, 216, 217, 218, 219]
  },
- "notes_on_text": [],
+ "keep_hyphens": ["p0020", "p0068"],
+ "notes_on_text": [
+  "Twenty-six unmistakable printer’s errors in the 1838 Philadelphia edition—including the misprinted heading “Chapter XXI.” for Chapter XXII on p. 170, dropped or doubled letters, and misplaced quotation marks—are corrected in the reading editions and recorded with their original printed forms in the JSON.",
+  "Period spellings and compounds of the 1838 printing (such as “visiter,” “dulness,” “deuse,” “suiters,” “any thing,” and “every body”) are retained as printed."
+ ],
  "history": [
   {
    "version": 1,
