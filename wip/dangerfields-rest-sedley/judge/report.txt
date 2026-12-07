@@ -1,0 +1,9 @@
+judge gemini-pro: 15 spots on 14 pages: {'neither': 1, 'verified': 10, 'draft': 4}
+p0009 #1 [neither, sure: medium] draft '835 B<sc>roadway</sc>, C<sc>or</sc>. W<s' | verified '335 B<sc>roadway</sc>, <sc>cor</sc>. W<s' | judge reads '835 B<sc>roadway</sc>, <sc>cor</sc>. W<s'
+p0011 #1 [verified, sure: high] draft '[[page ?]]\n\n# Chapter ' | verified '[[page ?]]\n\n[[center]] DANGERFIELD’S REST.\n\n[[center]] OR,\n\n[[center]] BEFORE THE STORM.\n\n# Chapter ' | judge reads '[[page ?]]\n\n[[center]] DANGERFIELD’S REST.\n\n[[center]] OR,\n\n[[center]] BEFORE THE STORM.\n\n# Chapter '
+p0223 #1 [draft, sure: medium] draft 'king Ladies,” and' | verified 'king Ladies, and' | judge reads 'king Ladies,” and'
+p0252 #1 [draft, sure: high] draft '20th, 185–.</i>' | verified '20th, 185—.</i>' | judge reads '20th, 185–.</i>'
+p0254 #1 [draft, sure: high] draft '10th, 185–.</i>' | verified '10th, 185—.</i>' | judge reads '10th, 185–.</i>'
+p0255 #1 [draft, sure: high] draft '25th, 185–.</i>' | verified '25th, 185—.</i>' | judge reads '25th, 185–.</i>'
+p0400 #1 [verified, sure: medium] draft '[[center]] <i>Books Published by Sheldon & Co.</i>\n\n' | verified '' | judge reads ''
+p0402 #1 [verified, sure: medium] draft '[[center]] <i>Books Published by Sheldon & Co.</i>\n\n' | verified '' | judge reads ''

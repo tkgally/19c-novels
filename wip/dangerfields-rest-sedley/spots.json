@@ -1,0 +1,165 @@
+{
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "835 B<sc>roadway</sc>, C<sc>or</sc>. W<sc>orth</sc> S<sc>treet</sc>.",
+   "replace": "335 B<sc>roadway</sc>, <sc>cor</sc>. W<sc>orth</sc> S<sc>treet</sc>.",
+   "draft": "835 B<sc>roadway</sc>, C<sc>or</sc>. W<s",
+   "verified": "335 B<sc>roadway</sc>, <sc>cor</sc>. W<s",
+   "context": "ORK: ⏎  ⏎ [[center]] SHELDON & COMPANY, PUBLISHERS, ⏎  ⏎ [[center]] 835 B<sc>roadway</sc>, C<sc>or</sc>. W<sc>orth</sc> S<sc>treet</sc>. ⏎  ⏎ [[center]] 1864. ⏎ "
+  }
+ ],
+ "p0011": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]\n\n# Chapter I.",
+   "replace": "[[page ?]]\n\n[[center]] DANGERFIELD’S REST.\n\n[[center]] OR,\n\n[[center]] BEFORE THE STORM.\n\n# Chapter I.",
+   "draft": "[[page ?]]\n\n# Chapter ",
+   "verified": "[[page ?]]\n\n[[center]] DANGERFIELD’S REST.\n\n[[center]] OR,\n\n[[center]] BEFORE THE STORM.\n\n# Chapter ",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter I. ⏎  ⏎ WHOEVER had been in the middle of the Atlantic Ocean, on F"
+  }
+ ],
+ "p0169": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“And did it never",
+   "replace": "“¿And did it never",
+   "draft": "“And did it n",
+   "verified": "“¿And did it n",
+   "context": "n extent nearly equalling its entire value!” ⏎  ⏎ “Precisely.” ⏎  ⏎ “And did it never strike you that there might be something wrong in all this?"
+  }
+ ],
+ "p0223": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“First Walking Ladies,” and",
+   "replace": "“First Walking Ladies, and",
+   "draft": "king Ladies,” and",
+   "verified": "king Ladies, and",
+   "context": "sed for her acceptance an engagement for the season to play “First Walking Ladies,” and a portion of the light comedy,” in consideration of ten dol"
+  }
+ ],
+ "p0225": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "a scheme which Mrs. Maberly",
+   "replace": "a scheme, which Mrs. Maberly",
+   "draft": "a scheme which Mrs. ",
+   "verified": "a scheme, which Mrs. ",
+   "context": "onths of practice, to make an appearance in the metropolis; a scheme which Mrs. Maberly approved, because she believed it would bring matters to a "
+  }
+ ],
+ "p0252": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "20th, 185–.</i>",
+   "replace": "20th, 185—.</i>",
+   "draft": "20th, 185–.</i>",
+   "verified": "20th, 185—.</i>",
+   "context": "to Elinor Grazebrook. ⏎  ⏎ [[right]] U<sc>plands</sc>, <i>April 20th, 185–.</i> ⏎  ⏎ D<sc>earest</sc> N<sc>elly</sc>:—You have been nearly six "
+  }
+ ],
+ "p0254": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "10th, 185–.</i>",
+   "replace": "10th, 185—.</i>",
+   "draft": "10th, 185–.</i>",
+   "verified": "10th, 185—.</i>",
+   "context": ". ⏎  ⏎ [[right]] D<sc>angerfield’s</sc> R<sc>est</sc>, <i>April 10th, 185–.</i> ⏎  ⏎ Your last letter, my son, has given me very serious concer"
+  }
+ ],
+ "p0255": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "25th, 185–.</i>",
+   "replace": "25th, 185—.</i>",
+   "draft": "25th, 185–.</i>",
+   "verified": "25th, 185—.</i>",
+   "context": "s Kirkwood. ⏎  ⏎ [[right]] N<sc>ew</sc> Y<sc>ork</sc>, <i>April 25th, 185–.</i> ⏎  ⏎ You have disregarded my former letters. You will find it w"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "15th, 185–.</i>",
+   "replace": "15th, 185—.</i>",
+   "draft": "15th, 185–.</i>",
+   "verified": "15th, 185—.</i>",
+   "context": "on. ⏎  ⏎ [[right]] M<sc>ontgomery</sc>, A<sc>la</sc>., <i>April 15th, 185–.</i> ⏎  ⏎ This will be the last letter, My Dear Sir, which I shall b"
+  }
+ ],
+ "p0258": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "26th, 185–.</i>",
+   "replace": "26th, 185—.</i>",
+   "draft": "26th, 185–.</i>",
+   "verified": "26th, 185—.</i>",
+   "context": ". Staggers. ⏎  ⏎ [[right]] T<sc>he</sc> R<sc>est</sc>, <i>April 26th, 185–.</i> ⏎  ⏎ My Dear Sir:— ⏎  ⏎ I shall be in New York this week, and will "
+  }
+ ],
+ "p0293": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "human souls shall",
+   "replace": "human sou!s shall",
+   "draft": "human souls shall",
+   "verified": "human sou!s shall",
+   "context": "which experience ever teaches, that, even in the darkest of human souls shall be found some redeeming glimmer—however faint though it be—"
+  }
+ ],
+ "p0297": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to the P—— Lyceum",
+   "replace": "to the P— Lyceum",
+   "draft": "to the P—— Lyceum",
+   "verified": "to the P— Lyceum",
+   "context": "of Elinor’s griefs and annoyances. There came in due course to the P—— Lyceum a succession of “stars—” persons who, with some worthy exce"
+  }
+ ],
+ "p0345": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Kirkwood meditated, it had",
+   "replace": "Kirkwood meditatéd, it had",
+   "draft": "wood meditated, it had",
+   "verified": "wood meditatéd, it had",
+   "context": ", our narrative commenced. Whatever the blow might be which Kirkwood meditated, it had not yet been struck. Stephen’s visits at Uplands were as fr"
+  }
+ ],
+ "p0400": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] <i>Books Published by Sheldon & Co.</i>\n\n",
+   "replace": "",
+   "draft": "[[center]] <i>Books Published by Sheldon & Co.</i>\n\n",
+   "verified": "",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] <i>Books Published by Sheldon & Co.</i> ⏎  ⏎ [[center]] Ready April 15th. ⏎  ⏎ [[center]] DANGERFIELD’S REST."
+  }
+ ],
+ "p0402": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] <i>Books Published by Sheldon & Co.</i>\n\n",
+   "replace": "",
+   "draft": "[[center]] <i>Books Published by Sheldon & Co.</i>\n\n",
+   "verified": "",
+   "context": "[[page ?]] ⏎  ⏎ [[center]] <i>Books Published by Sheldon & Co.</i> ⏎  ⏎ [[center]] MARION HARLAND’S WORKS. ⏎  ⏎ Uniform editions of the "
+  }
+ ]
+}
