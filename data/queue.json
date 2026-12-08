@@ -2408,6 +2408,165 @@
    "status": "in progress",
    "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (202 images; _jp2.zip, _scandata.xml, _djvu.txt; Topeka, Kansas: Crane & Company, 1912; copyright 1912 by Thomas W. Houston, Chaplain of the Kansas State Penitentiary, Lansing, Kansas). Zero pagination gaps and zero Delete leaves in scandata.xml across numbered pp. 5–195 (leaves 9–199); title page, copyright, Table of Contents (Ch. I–X), and clean ending (“THE END”) on p. 195 verified in _djvu.txt. Rule 2: original American novel in English, 1912 (1700 <= 1912 <= 1913). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Online Books Page, or quoted-phrase Google search (“In spite of care and skill she failed rapidly”: 0 hits). Rule 4: Open Library (OL7721960W, OL24508101W) and Google show only the 1912 Crane & Company edition and modern POD scan replicas (Creative Media Partners, Franklin Classics, Clear Prints); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1912).",
    "started": "2026-12-08"
+  },
+  {
+   "slug": "cleora-anon",
+   "title": "Cleora: or, The Fair Inconstant",
+   "author": "Anonymous",
+   "year": 1752,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_cleora-or-the-fair-inc_1752",
+   "images": 319,
+   "setting": "London, the English countryside, and Aix-la-Chapelle",
+   "period": "Mid-18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 800 ppi IA BIM scan (319 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Printed by J. Everingham and T. Reynolds, and sold by J. Hodges, A. Strahan, M. Cooper, R. Baldwin, A. Millar, et al., 1752). Continuous pagination across front matter (Title, Preface pp. v–x, Contents pp. xi–xvi) and body prose (Book I Ch. I starting on p. 17 through Book III ending cleanly at p. 316: “remains a lasting memorial to her, and the whole female sex, of the folly of Inconstancy, Vanity, and Pride.”). Zero Delete leaves and zero missing pages; leaves 295–296 are a microfilm duplicate retake of opening pp. 294–295 (verified identical in _djvu.txt before continuing cleanly to p. 296 on leaf 297). Rule 2: original English novel (3 books, 1752). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Chawton House Novels Online, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google search (“glad you have sense enough to see your own folly”: 0 hits). Rule 4: Open Library and Google show only the 1752 edition (no post-1914 non-POD print edition). Rule 5: published before 1914 (1752)."
+  },
+  {
+   "slug": "charles-and-teresa-white",
+   "title": "Charles and Teresa: An Original Novel",
+   "author": "Joseph White",
+   "year": 1774,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_charles-and-teresa-an-o_white-joseph-novelist_1774",
+   "images": 255,
+   "setting": "France (the court of Henry III and provincial châteaux during the Wars of Religion)",
+   "period": "Late 16th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 800 ppi IA BIM scan (255 images; _jp2.zip, _scandata.xml, _djvu.txt; Dublin: Printed by Messrs. J. Williams, J. A. Husband, T. Walker, and C. Jenkin, 1774). Title page, Preface, Dedication signed Joseph White, and epistolary body pp. [1]–244 ending cleanly (“Adieu. Valsain.” and P.S.) verified in _djvu.txt. Zero Delete leaves and zero missing pages; leaves 208–209 are a microfilm duplicate retake of opening pp. 200–201 (which tripped _scandata.xml auto-numbering to “9”, verified continuous pp. 200–201–202–203…244 in _djvu.txt). Rule 2: original English epistolary historical novel (“an original novel. In a series of letters, founded on truth”), 1774. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“The surviving part of us, mournful inhabitants of this now”: 0 hits). Rule 4: Open Library and Google show only the 1774 edition (no post-1914 non-POD print edition). Rule 5: published before 1914 (1774)."
+  },
+  {
+   "slug": "duped-guardian-cartwright",
+   "title": "The Duped Guardian: or, The Amant Malade",
+   "author": "Mrs. H. Cartwright",
+   "year": 1785,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-duped-guardian-or-_cartwright-h_1785_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-duped-guardian-or-_cartwright-h_1785_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-duped-guardian-or-_cartwright-h_1785_2"
+    }
+   ],
+   "images": 462,
+   "setting": "England and northern France (a convent at St. Omer and Calais)",
+   "period": "Late 18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 2-volume 800 ppi IA BIM scans (235 + 227 = 462 images; _jp2.zip, _scandata.xml, _djvu.txt for both; London: Printed for W. Cass, Lamb’s Conduit-Street, Holborn, 1785). Zero pagination gaps, zero duplicates, and zero Delete leaves in scandata.xml across both volumes; Vol. I pp. [1]–230 ends “END OF THE FIRST VOLUME.” and Vol. II pp. [1]–221 ends cleanly (“Yours, Harriot Pelham.”). Rule 2: original English epistolary novel, 1785. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Chawton House Novels Online, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google search (“I bethought me of becoming a boarder in a convent”: 0 hits). Rule 4: Open Library and Google show only the 1785 edition (no post-1914 non-POD print edition). Rule 5: published before 1914 (1785)."
+  },
+  {
+   "slug": "mountain-chief-anon",
+   "title": "The Mountain Chief; or, The Descendant of William Tell",
+   "author": "Anonymous",
+   "year": 1811,
+   "volumes": 4,
+   "ia": "mountainchieford01lond",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "mountainchieford01lond"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "mountainchieford02lond"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "mountainchieford03lond"
+    },
+    {
+     "label": "vol. 4",
+     "ia_identifier": "mountainchieford04lond"
+    }
+   ],
+   "images": 922,
+   "setting": "Switzerland (Mont Blanc, Chamouny, Zurich, and Lucerne)",
+   "period": "14th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 4-volume 500 ppi UIUC scans on IA (254 + 230 + 204 + 234 = 922 images; _jp2.zip, _scandata.xml, _djvu.txt in all 4 volumes; London: Printed by John Dean for George Hughes, 1811). Zero pagination gaps and zero duplicates across all 4 volumes; all 6 internal Delete leaf pairs (Vol. I leaves 12–13 between pp. 5–6 and 150–151 between pp. 141–142; Vol. II leaves 50–51 between pp. 43–44; Vol. III leaves 188–189 between pp. 181–182; Vol. IV leaves 216–217 between pp. 209–210 and 228–229 between pp. 219–220) verified as UIUC camera-retake pairs with unbroken textual continuity in _djvu.txt. Vol. I ends “END OF VOL. I.” (p. 240), Vol. II ends “END OF VOL. II.” (p. 216), Vol. III ends “END OF VOL. III.” (p. 190), and Vol. IV ends “THE END.” (p. 220). Rule 2: original English historical romance novel, 1811. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Chawton House Novels Online, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google search (“unsuccessfully pursuing the dangerous” “chamois” “Ulric”: 0 hits; HathiTrust and NDLI host only page-scan PDFs). Rule 4: Open Library and Google show only the 1811 edition (unrelated 1851 Thomas Peckett Prest / Harry Hazel novel The Brigand, or The Mountain Chief is a distinct work). Rule 5: published before 1914 (1811)."
+  },
+  {
+   "slug": "marston-st-clair",
+   "title": "Marston: A Novel",
+   "author": "Rosalia St. Clair",
+   "year": 1835,
+   "volumes": 3,
+   "ia": "marstonnovelinth01stcl",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "marstonnovelinth01stcl"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "marstonnovelinth02stcl"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "marstonnovelinth03stcl"
+    }
+   ],
+   "images": 958,
+   "setting": "England, Scotland, Italy (Florence and Naples), France, and Vienna",
+   "period": "Early 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (330 + 312 + 316 = 958 images; _jp2.zip, _scandata.xml, _djvu.txt in all 3 volumes; London: Thomas Hookham, Old Bond Street, 1835; published “By a Lady” and attributed to Rosalia St. Clair, pseud.). Zero pagination gaps, zero duplicates, and zero internal body Delete leaves across all 3 volumes (Vol. II leaves 8–9 are front-matter retakes between Title leaf 7 and Copyright leaf 10). Vol. I pp. [1]–307 ends with author’s historical Notes, Vol. II pp. [1]–292 ends “END OF VOL. II.” followed by Notes, and Vol. III pp. [1]–297 ends “THE END.” on p. 281 followed by Notes through p. 297. Rule 2: original English novel, 1835. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Chawton House Novels Online, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google searches (“my carriage was overturned at a short distance from Florence” and “the protecting charge of you confided to me”: 0 hits; HathiTrust hosts only the UIUC scans). Rule 4: Open Library and Google show only the 1835 London edition (no post-1914 print edition). Rule 5: published before 1914 (1835)."
+  },
+  {
+   "slug": "wilmingtons-marsh-caldwell",
+   "title": "The Wilmingtons: A Novel",
+   "author": "Anne Marsh-Caldwell",
+   "year": 1852,
+   "volumes": 1,
+   "ia": "wilmingtonsnovel00mars",
+   "images": 370,
+   "setting": "London and rural England",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 500 ppi UIUC scan on IA (370 images; _jp2.zip, _scandata.xml, _djvu.txt; London & Belfast: Simms and M’Intyre, 1852, Parlour Library vol. 79; first published in 3 volumes by Henry Colburn, 1850). Zero pagination gaps, zero duplicates, and zero Delete leaves across numbered pp. 8–369 (starting Ch. I on p. [7]), ending cleanly “THE END.” on p. 369. Rule 2: original English novel, 1852 (first ed. 1850). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource (author page links only to Google Books scans), Faded Page, Celebration of Women Writers, Online Books Page (lists only an 1850 German translation scan at HathiTrust), or quoted-phrase Google search (“He could no longer delude himself with the excuses he had made to Harry”: 0 hits). Rule 4: Open Library and Google show only 1850–1852 editions and POD scan replicas (Nabu Press, Palala Press). Rule 5: Anne Marsh-Caldwell (1791–1874) died over 70 years ago."
+  },
+  {
+   "slug": "undercurrents-kimball",
+   "title": "Undercurrents: A Novel",
+   "author": "Richard B. Kimball",
+   "year": 1864,
+   "volumes": 1,
+   "ia": "undercurrentsnov00kimb",
+   "images": 446,
+   "setting": "New York City (Wall Street)",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 650 ppi UIUC scan on IA (446 images; _jp2.zip, _scandata.xml, _djvu.txt; New York: Carleton / Leipzig: Tauchnitz, 1864, Seventh Edition; first published 1862 as Undercurrents of Wall-Street: A Romance of Business). Zero pagination gaps, zero duplicates, and zero Delete leaves across body pp. [7]–428, ending cleanly “THE END.” on p. 428 (leaf 434), followed by 6 pages of Carleton publisher advertisements. Rule 2: original English (American) novel, 1864 (first ed. 1862). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“I felt a certain sense of diminution as I walked up the stairs”: 0 hits). Rule 4: Open Library and Google show only 1860s editions and POD scan replicas (Forgotten Books, Legare Street Press, Kessinger; no Gregg/Arno/AMS or scholarly reset edition). Rule 5: Richard Burleigh Kimball (1816–1892) died over 70 years ago."
+  },
+  {
+   "slug": "in-crimes-disguise-milford",
+   "title": "In Crime’s Disguise: A Novel",
+   "author": "Fred C. Milford",
+   "year": 1890,
+   "volumes": 1,
+   "ia": "incrimesdisguise00milf",
+   "images": 234,
+   "setting": "London and southern England",
+   "period": "1875–1885",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi University of Toronto (Fisher Library) scan on IA (234 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Trischler and Company, 1890, Fifth Thousand). Zero pagination gaps, zero duplicates, and zero Delete leaves across numbered pp. 10–227; title page verified on leaf 13, narrative ends cleanly “THE END.” on p. 224 (followed by rear advertisements on pp. 225–227). Rule 2: original English crime/mystery novel, 1890. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“would be but little of a dilemma to her loving”: 0 hits). Rule 4: Open Library and Google show only the 1890 London edition and a POD scan replica (British Library Historical Print Editions, 2011). Rule 5: published before 1914 (1890)."
+  },
+  {
+   "slug": "shipmates-in-sunshine-moore",
+   "title": "Shipmates in Sunshine: Their Romance on the Caribbean Cruise",
+   "author": "Frank Frankfort Moore",
+   "year": 1903,
+   "volumes": 1,
+   "ia": "shipmatesinsunsh00moor",
+   "images": 366,
+   "setting": "Aboard a British mail steamer and across the Caribbean islands (including Jamaica, Barbados, and Martinique)",
+   "period": "Early 20th century (1902)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 650 ppi UIUC scan on IA (366 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Hutchinson & Co., 1903). Zero pagination gaps, zero duplicates, and zero Delete leaves across Contents (Chapters I–XXVIII) and numbered pp. [1]–346, ending cleanly “THE END.” on p. 346. Rule 2: original English comic romance novel, 1903. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“the curtain which was rung down at the end of the first act of the” “Shipmates” OR “Wingfield”: 0 hits). Rule 4: Open Library and Google show only the 1903 editions and POD scan replicas (Kessinger/facsimile reprints). Rule 5: Frank Frankfort Moore (1855–1931) died over 70 years ago."
   }
  ],
  "rejected": [
@@ -3109,6 +3268,20 @@
    "year": 1906,
    "ia": "highlandmaryroma00legg",
    "why": "Rule 3 (checked 2026-12-07): free digital reading edition available on Project Gutenberg (eBook #60455)."
+  },
+  {
+   "title": "Mystery and Confidence: A Tale",
+   "author": "Elizabeth Sibthorpe Pinchard",
+   "year": 1814,
+   "ia": "mysteryconfidenc01pinc",
+   "why": "Rule 3 (checked 2026-12-08): free digital reading edition available on Project Gutenberg (eBooks #34932, #34968, and #34933)."
+  },
+  {
+   "title": "Two Knapsacks: A Novel of Canadian Summer Life",
+   "author": "J. Cawdor Bell [John Campbell]",
+   "year": 1892,
+   "ia": "twoknapsacksnove00bell",
+   "why": "Rule 3 (checked 2026-12-08): free digital reading edition available on Project Gutenberg (eBook #17532)."
   }
  ]
 }
