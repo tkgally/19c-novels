@@ -1,0 +1,90 @@
+{
+ "p0069": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "understand this—your expenses",
+   "replace": "understand this——your expenses",
+   "draft": "rstand this—your expense",
+   "verified": "rstand this——your expense",
+   "context": " governess! Really, Cordelia, you are too childish. Can you understand this—your expenses at this hotel, merely for your living, are not less than fo"
+  }
+ ],
+ "p0147": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "aimer ce qu’on a!”’ said Mayne.",
+   "replace": "aimer ce qu’on a!’” said Mayne.",
+   "draft": " ce qu’on a!”’ said Mayne.",
+   "verified": " ce qu’on a!’” said Mayne.",
+   "context": "om the wind. Well, “Quand on n’a pas ce qu’on aime, il faut aimer ce qu’on a!”’ said Mayne. ⏎  ⏎ ‘I thought that was one of the devil’s proverbs,’ said Cor"
+  }
+ ],
+ "p0236": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "drunk and fell over the",
+   "replace": "drunk and fel! over the",
+   "draft": "runk and fell over the",
+   "verified": "runk and fel! over the",
+   "context": "ited on the children. What does it mean?’ ⏎  ⏎ ‘George Luck got drunk and fell over the cradle; the baby was hurt and will always be lame.’ ⏎  ⏎ ‘Poor "
+  }
+ ],
+ "p0295": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "J. E. M<sc>illais</sc>, R.A., G<sc>eorge</sc>",
+   "replace": "J. E. M<sc>illais</sc>, R.A.. G<sc>eorge</sc>",
+   "draft": "s</sc>, R.A., G<sc>eorge<",
+   "verified": "s</sc>, R.A.. G<sc>eorge<",
+   "context": "HE MEMOIRS OF BARRY LYNDON; THE FATAL BOOTS. Illustrated by J. E. M<sc>illais</sc>, R.A., G<sc>eorge</sc> C<sc>ruikshank</sc>, and W. R<sc>alston</sc>. ⏎  ⏎ CATHERINE: a"
+  }
+ ],
+ "p1013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Thou vain Philosophy!",
+   "replace": "Thou vain Philòsophy!",
+   "draft": "ou vain Philosophy!",
+   "verified": "ou vain Philòsophy!",
+   "context": "btitle]] A Step Unawares. ⏎  ⏎ <verse> ⏎ Away, haunt thou not me, ⏎ Thou vain Philosophy! ⏎ Little hast thou bestead, ⏎ Save to perplex the head, ⏎ And lea"
+  }
+ ],
+ "p1054": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Oh! Lattice, I",
+   "replace": "Oh! Lettice, I",
+   "draft": "Oh! Lattice, I",
+   "verified": "Oh! Lettice, I",
+   "context": "se; it is no such mighty matter. What shall I say?’ ⏎  ⏎ ‘I—I—— Oh! Lattice, I don’t know!’ ⏎  ⏎ ‘Oh, Cordie! I know; but I will not tell what"
+  }
+ ],
+ "p1099": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "again as she went",
+   "replace": "again as. she went",
+   "draft": "again as she went",
+   "verified": "again as. she went",
+   "context": "he child dropped asleep in her arms, and then she sang them again as she went to bed and fell asleep herself. ⏎ "
+  }
+ ],
+ "p1120": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "on the way—only I am",
+   "replace": "on the way——only I am",
+   "draft": "on the way—only I am",
+   "verified": "on the way——only I am",
+   "context": " ⏎  ⏎ ‘Do you, dear? That would be a strong reason for stopping on the way—only I am gone.’ ⏎  ⏎ ‘Come back, then.’ ⏎ "
+  }
+ ]
+}
