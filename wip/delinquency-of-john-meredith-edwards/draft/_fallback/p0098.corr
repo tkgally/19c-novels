@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nA SOCIAL DELINQUEN'T 99\n\n“No,", "replace": "[[page 99]]\n\n“No,"}
+{"find": "‘Faust,’ ’? I replied.", "replace": "‘Faust,’” I replied."}
+{"find": "a good deal, I know.”’", "replace": "a good deal, I know.”"}
+{"find": "‘Thank you, Professor,", "replace": "“Thank you, Professor,"}
+{"find": "What is Faust???", "replace": "What is Faust?”"}
+{"find": "‘‘Oh, Faust is", "replace": "“Oh, Faust is"}
+{"find": "in by the stage.’’", "replace": "in by the stage.”"}
+{"find": "translated ‘‘Faust.’? As", "replace": "translated “Faust.” As"}
+{"find": "fury of the stormking.", "replace": "fury of the storm-king."}

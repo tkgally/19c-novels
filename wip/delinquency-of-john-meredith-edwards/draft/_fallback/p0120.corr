@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n& SOOIAL DELINQUENT 121\n\npathy,", "replace": "[[page 121]]\n\n[[cont]]pathy,"}
+{"find": "she was goodlooking or not", "replace": "she was good-looking or not"}
+{"find": "called: ‘‘Milton, please stop!’’ Milton stopped short. ;", "replace": "called: “Milton, please stop!” Milton stopped short."}
+{"find": "‘*Wouldn’t it be", "replace": "“Wouldn’t it be"}
+{"find": "you think?’’", "replace": "you think?”"}
+{"find": "‘Sis, I think I had better,’’", "replace": "“Sis, I think I had better,”"}
+{"find": "‘‘Thank you, Milton,’’ she said sweetly.", "replace": "“Thank you, Milton,” she said sweetly."}
+{"find": "music of her ‘‘Thank you, Milton,’’ sounded", "replace": "music of her “Thank you, Milton,” sounded"}

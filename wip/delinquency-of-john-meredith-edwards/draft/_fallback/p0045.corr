@@ -1,0 +1,16 @@
+{"find": "[[page ?]]\n\n46 A SOCIAL DELINQUENT\n\nand many", "replace": "[[page 46]]\n\n[[cont]]and many"}
+{"find": "‘‘Wine weather!’ said", "replace": "“Fine weather!” said"}
+{"find": "‘‘Beautiful weather, sir!’’", "replace": "“Beautiful weather, sir!”"}
+{"find": "‘*We live in a grand country, don’t you think so, Professor Schmidt?’", "replace": "“We live in a grand country, don’t you think so, Professor Schmidt?”"}
+{"find": "‘Fine, good, very good,’’ said", "replace": "“Fine, good, very good,” said"}
+{"find": "Canadian, Professor?’’", "replace": "Canadian, Professor?”"}
+{"find": "course Iam!”’", "replace": "course I am!”"}
+{"find": "_ “Well, what I mean is that you were not born\n\nin Canada,’’", "replace": "“Well, what I mean is that you were not born in Canada.”"}
+{"find": "“‘T was born in a country just as good.’’", "replace": "“I was born in a country just as good.”"}
+{"find": "‘‘No doubt of that, Professor.’’", "replace": "“No doubt of that, Professor.”"}
+{"find": "‘No, I was not born in this country, but I am Canadian all the same.’’", "replace": "“No, I was not born in this country, but I am Canadian all the same.”"}
+{"find": "‘When did you come to Canada?’’ asked", "replace": "“When did you come to Canada?” asked"}
+{"find": "‘*T came to this country in sixty-eight.’’", "replace": "“I came to this country in sixty-eight.”"}
+{"find": "Franco-German war.”?", "replace": "Franco-German war.”"}
+{"find": "‘*Before, just before,’’ answered", "replace": "“Before, just before,” answered"}
+{"find": "‘“When the call came", "replace": "“When the call came"}

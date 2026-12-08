@@ -9,7 +9,7 @@ Eligibility: re-checked 2026-12-08:
 5. Published before 1914 (1910).
 
 ## Status
-Stage reached: Stage 1 complete (IA fetched, all 224 leaves inspected, Drive cache uploaded, `cover.jpg` cropped and verified, drafting batches prepared) | Next step: Pro drafting (`draft/batches/batch-01.md`..`batch-09.md`).
+Stage reached: Stage 2 complete (222/222 drafted & normalized: 15 direct Pro + 207 `ocr_fallback.py` Pro with 0 skipped patches; 9 Flash verify batches prepared) | Next step: Gemini Flash second-pass verification (`verify/batches/batch-01.md`..`batch-09.md`).
 
 ## Page map
 - `p0000` front cloth cover (`THE DELINQUENCY of JOHN MEREDITH / PHIL. EDWARDS`; cropped to `images/cover.jpg`)
@@ -43,6 +43,8 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`), full PIL pix
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-08 | Gemini Pro | `p0002`–`p0016` (15) | Hit 2 consecutive recitation blocks on `p0017`–`p0018`; fast-bailed cleanly. |
+| Draft (`ocr_fallback.py`) | 2026-12-08 | Tesseract + Gemini Pro | `p0017`–`p0223` (207) | 7 parallel Pro JSONL correction batches; 1 quote mismatch in `p0222.corr` fixed and re-applied (0 skipped patches); 222/222 complete, 0 bad folios, 0 `〓`, normalized. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

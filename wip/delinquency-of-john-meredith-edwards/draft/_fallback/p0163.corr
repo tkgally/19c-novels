@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n164 A SOOIAL DELINQUENT!\n\nten or fifteen", "replace": "[[page 164]]\n\n[[cont]]ten or fifteen"}
+{"find": "lots of people.’’", "replace": "lots of people.”"}
+{"find": "‘“‘What you say,", "replace": "“What you say,"}
+{"find": "and farm.’?", "replace": "and farm.”"}
+{"find": "‘‘No, John Meredith,", "replace": "“No, John Meredith,"}
+{"find": "“‘Ympossible!?’", "replace": "“Impossible!”"}
+{"find": "‘“‘Quite possible, John.", "replace": "“Quite possible, John."}
+{"find": "strong .as any man,", "replace": "strong as any man,"}
+{"find": "like aman. Damn", "replace": "like a man. Damn"}
+{"find": "you are a _ match", "replace": "you are a match"}
+{"find": "for them all.’’", "replace": "for them all.”"}

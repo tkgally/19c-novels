@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nA SOOIAL DELINQUENT 101.\n\nWhat a night!", "replace": "[[page 101]]\n\nWhat a night!"}
+{"find": "of Goethe -and ‘‘Faust.’’?", "replace": "of Goethe and “Faust.”"}
+{"find": "Beginning with ‘‘Faust’’ I read", "replace": "Beginning with “Faust” I read"}
+{"find": "‘Faust’? was only a beginning, and to tell the truth, Faust soon lost its power ovér my", "replace": "“Faust” was only a beginning, and to tell the truth, Faust soon lost its power over my"}
+{"find": "Sophocles and Auschylus.", "replace": "Sophocles and Æschylus."}

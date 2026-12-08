@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n106 & SOCIAL DELINQUENT\n\nsuch as", "replace": "[[page 106]]\n\n[[cont]]such as"}
+{"find": "Goethe’s ‘‘Faust’’", "replace": "Goethe’s “Faust”"}
+{"find": "“Fanst’? was forgotten.", "replace": "“Faust” was forgotten."}
+{"find": "and ‘‘Faust,’’ as", "replace": "and “Faust,” as"}
