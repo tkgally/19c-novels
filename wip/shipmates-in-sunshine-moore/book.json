@@ -1,0 +1,64 @@
+{
+ "id": "shipmates-in-sunshine-moore",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "Shipmates in Sunshine",
+ "subtitle": "Their Romance on the Caribbean Cruise",
+ "short_title": "Shipmates in Sunshine",
+ "authors": [
+  {
+   "name": "Frank Frankfort Moore",
+   "sort": "Moore, Frank Frankfort",
+   "born": 1855,
+   "died": 1931
+  }
+ ],
+ "place": "London",
+ "publisher": "Hutchinson & Co.",
+ "year": 1903,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Aboard a British Royal Mail steamer and across the Caribbean islands (including Barbados, St. Lucia, Martinique, Guadeloupe, Antigua, St. Kitts, St. Thomas, St. Vincent, Grenada, Trinidad, Tobago, and Caracas)",
+ "period": "Early 20th century (1902)",
+ "subjects": [
+  "Caribbean",
+  "ocean voyage",
+  "comedy",
+  "romance",
+  "travel"
+ ],
+ "summary": "Frank Frankfort Moore (1855–1931) was an Irish-born journalist, dramatist, and novelist who wrote “I Forbid the Banns” (1893) and “The Jessamy Bride” (1897). Published in 1903, “Shipmates in Sunshine” follows an unnamed narrator sailing aboard a Royal Mail steamer from Southampton across the West Indies and to Venezuela shortly before the 1902 eruption of Mont Pelée on Martinique. As the passengers visit Barbados, St. Lucia, St. Pierre, Guadeloupe, Antigua, St. Kitts, St. Thomas, Trinidad, Tobago, and Caracas, the narrator observes and assists the overlapping courtships and misunderstandings among his fellow travellers, including Major Wingfield, Ethel Hope, Myra Ormsby, and Miss Crofton.",
+ "source": {
+  "ia_identifier": "shipmatesinsunsh00moor",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   365
+  ]
+ },
+ "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ]
+}

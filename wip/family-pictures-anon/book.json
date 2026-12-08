@@ -1,0 +1,93 @@
+{
+ "id": "family-pictures-anon",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "Family Pictures: A Novel",
+ "subtitle": "Containing Curious and Interesting Memoirs of Several Persons of Fashion in W——re",
+ "short_title": "Family Pictures",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "W. Nicoll and T. Durham",
+ "year": 1764,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "Worcestershire (W——re), Hertfordshire, Bedfordshire, and London",
+ "period": "Mid-18th century (c. 1760s)",
+ "subjects": [
+  "family conflict",
+  "inheritance",
+  "courtship",
+  "18th-century fiction"
+ ],
+ "summary": "Published anonymously in 1764 as “By a Lady” and variously attributed in library catalogues to Susannah Gunning or Margaret Minifie, Family Pictures is a two-volume domestic novel set in Worcestershire, neighbouring English counties, and London during the mid-eighteenth century. Blending third-person narration with letters, the first volume follows the virtuous Anthony Bentley, his marriage to Eliza Parker, and the contrasting avarice of his younger brother Daniel, who gains custody of Anthony’s orphaned daughter Louisa. The second volume traces Louisa’s mistreatment, her secret removal to a country cottage under a false name, and the eventual exposure of her uncle’s schemes.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_family-pictures-a-novel_gunning-mrs-susannah_1764_1_0",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_family-pictures-a-novel_gunning-mrs-susannah_1764_1_0",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_family-pictures-a-novel_gunning-mrs-susannah_1764_2_0",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0002-1",
+  "p0012-1",
+  "p1002-1",
+  "p1215-1"
+ ],
+ "omitted_from_reading": "The title page of Volume II is in the JSON only.",
+ "notes_on_text": [
+  "Published originally in two volumes, combined here into one digital volume.",
+  "Published anonymously as “By a Lady” and variously attributed in library catalogues to Susannah Gunning or Margaret Minifie.",
+  "Long s (ſ) is transcribed as s, and running opening quotation marks printed down the left margin of extended speeches are omitted on continuation lines so multi-paragraph quotations carry an opening mark at the start of each paragraph and a closing mark at the end of the speech."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "The Editor’s Preface to the Bookseller"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0012",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ]
+}
