@@ -124,7 +124,11 @@ def _extract_id(stdout, exclude=()):
             return m.group(1)
     for m in re.finditer(r"(?<![A-Za-z0-9_-])([A-Za-z0-9_-]{20,})(?![A-Za-z0-9_-])", text):
         tok = m.group(1)
-        if tok not in exclude and tok.count("-") < 3:
+        if tok in exclude:
+            continue
+        if re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+){2,}", tok):
+            continue
+        if any(c.isupper() for c in tok) or any(c.isdigit() for c in tok):
             return tok
     return None
 

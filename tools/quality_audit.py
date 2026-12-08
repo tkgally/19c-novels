@@ -131,8 +131,9 @@ def canonicalize(text, is_published=False):
     joined = re.sub(r"\b([A-Z])<sc>([a-z][^<]*)</sc>", r"<sc>\1\2</sc>", joined)
     joined = re.sub(r"</sc>(\s+)<sc>", r"\1", joined)
     joined = re.sub(r"([.,;:!?])</sc>", r"</sc>\1", joined)
-    # 2. Optional blank line between </verse> and [[right]] attribution
+    # 2. Optional blank line between </verse> and [[right]] attribution, or heading and [[subtitle]]
     joined = re.sub(r"</verse>\s*⏎\s*\[\[right\]\]", "</verse> [[right]]", joined)
+    joined = re.sub(r"(^|⏎\s*)(#{1,3}\s+[^\n⏎]+?)\s*⏎\s*(\[\[subtitle\]\])", r"\1\2 \3", joined)
     # Normalize quote curliness (straight vs curly is mechanical normalization, not a reading error)
     joined = joined.replace("“", '"').replace("”", '"').replace("‘", "'").replace("’", "'")
     joined = re.sub(r"[ \t]+", " ", joined).strip()

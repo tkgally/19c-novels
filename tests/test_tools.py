@@ -773,6 +773,21 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
         self.assertEqual(len(hits), 1)
         self.assertIn("baroness. she", hits[0])
 
+    def test_extract_id_allows_three_or_more_hyphens(self):
+        slug = "female-politician-anon"
+        plain_out = f"---------------------------------\nCreated folder {slug} (id: 1vAKLPqq-UU-udfUCzdHn3HDq-rFnfGX8)\n"
+        self.assertEqual(
+            drive_cache._extract_id(plain_out, exclude=(slug,)),
+            "1vAKLPqq-UU-udfUCzdHn3HDq-rFnfGX8",
+        )
+        slug_only = "Created folder browns-and-the-smiths-davies without id\n"
+        self.assertIsNone(drive_cache._extract_id(slug_only))
+
+    def test_quality_audit_canonicalizes_heading_subtitle_blank_line(self):
+        pub = "[[page 1]]\n\n# Chapter I.\n\n[[subtitle]] An Opening.\n\nFirst line.\n"
+        ret = "[[page 1]]\n\n# Chapter I.\n[[subtitle]] An Opening.\n\nFirst line.\n"
+        self.assertEqual(quality_audit.diff_page(pub, ret), [])
+
 
 if __name__ == "__main__":
     unittest.main()
