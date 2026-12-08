@@ -2720,8 +2720,9 @@
    "images": 300,
    "setting": "Guernsey (Channel Islands), Paris during the 1870–1871 Siege, and the Baths of La Bourboule, France",
    "period": "1870s (through the Franco-Prussian War and Siege of Paris)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA (300 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Digby, Long & Co., 1893, “A New Edition”; by M. G. [Marianne G.] Le Mottée). Zero pagination gaps and zero Delete leaves across Contents (Parts I–II, Chapters I–XVII) and numbered body pp. [1]–276, ending cleanly “THE END.” on p. 276 followed by a May 1893 Digby, Long & Co. publisher catalogue (leaves 289–297, separately numbered 3–11). Rule 2: original English novel, 1893 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“in vain Colley tried to wrench the knife away” / “Over him bent the mask” “Colley”: 0 hits). Rule 4: Open Library and Google searches show only the 1893 Digby, Long edition (no post-1914 print edition). Rule 5: published before 1914 (1893)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA (300 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Digby, Long & Co., 1893, “A New Edition”; by M. G. [Marianne G.] Le Mottée). Zero pagination gaps and zero Delete leaves across Contents (Parts I–II, Chapters I–XVII) and numbered body pp. [1]–276, ending cleanly “THE END.” on p. 276 followed by a May 1893 Digby, Long & Co. publisher catalogue (leaves 289–297, separately numbered 3–11). Rule 2: original English novel, 1893 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“in vain Colley tried to wrench the knife away” / “Over him bent the mask” “Colley”: 0 hits). Rule 4: Open Library and Google searches show only the 1893 Digby, Long edition (no post-1914 print edition). Rule 5: published before 1914 (1893).",
+   "started": "2026-12-08"
   },
   {
    "slug": "marcia-kirk",
