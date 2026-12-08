@@ -4993,6 +4993,1403 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-004",
+   "date": "2026-12-08",
+   "seed": "audit-004-2026-12-08",
+   "corpus_books": 101,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 13624,
+    "published_errors": 3,
+    "ambiguous": 4,
+    "retrans_errors": 6,
+    "rate_per_1000": 0.22,
+    "ci95_low": 0.0,
+    "ci95_high": 0.644,
+    "poisson_ci95": [
+     0.045,
+     0.644
+    ],
+    "bootstrap_ci95": [
+     0.0,
+     0.386
+    ],
+    "by_category": {
+     "misread-letter": 1,
+     "punctuation": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1378,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.677
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2358,
+      "errors": 1,
+      "rate_per_1000": 0.424,
+      "ci95": [
+       0.011,
+       2.363
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 1999,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.845
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1427,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.585
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 4938,
+      "errors": 2,
+      "rate_per_1000": 0.405,
+      "ci95": [
+       0.049,
+       1.463
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1524,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.421
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "year": 1795,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 445,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 8.29
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "year": 1825,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 982,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.756
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "year": 1852,
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 792,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.658
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 2,
+     "year": 1844,
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 4146,
+     "published_errors": 2,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.482,
+     "ci95_low": 0.058,
+     "ci95_high": 1.743
+    },
+    {
+     "slug": "transgression-of-terence-clancy-vallings",
+     "version": 2,
+     "year": 1893,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 698,
+     "published_errors": 0,
+     "ambiguous": 3,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.285
+    },
+    {
+     "slug": "lescar-the-universalist-grant",
+     "version": 1,
+     "year": 1874,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 826,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.466
+    },
+    {
+     "slug": "masquerade-anon",
+     "version": 1,
+     "year": 1769,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 686,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.377
+    },
+    {
+     "slug": "charles-and-teresa-white",
+     "version": 1,
+     "year": 1774,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 692,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.331
+    },
+    {
+     "slug": "mrs-greville-ursula",
+     "version": 1,
+     "year": 1874,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 925,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.988
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 1,
+     "year": 1864,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 1433,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.698,
+     "ci95_low": 0.018,
+     "ci95_high": 3.888
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "year": 1896,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 1075,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.432
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "year": 1890,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 924,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.992
+    }
+   ],
+   "errors": [
+    {
+     "slug": "onslow-oliver",
+     "page": "p0139",
+     "stratum": "older:modern_direct",
+     "category": "punctuation",
+     "published": "",
+     "print": "”",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Full page p0015.jpg (col. 1, near bottom) clearly prints a closing double quotation mark after 'Forest Hill.' (an original printer's error, kept as printed)."
+    },
+    {
+     "slug": "onslow-oliver",
+     "page": "p0139",
+     "stratum": "older:modern_direct",
+     "category": "misread-letter",
+     "published": "visitation",
+     "print": "wisitation",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Magnified crop p0015_2.png unmistakably shows dialect 'wisitation' starting with 'w' (matching 'w' in 'warlike', unlike 'v' in 'perceiving' and 'devilment')."
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "page": "p0125",
+     "stratum": "newer:modern_direct",
+     "category": "punctuation",
+     "published": "",
+     "print": "—",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Crop p0034_1.png shows a double-length 2-em dash ('him——my-'), composed of two visible em-dash pieces and twice the width of the single '—' in 'him—a' on line 20 of p0034.jpg."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "charles-and-teresa-white",
+     "version": 1,
+     "page": "p0121",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 150,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 2,
+     "page": "p0168",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 876,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p1241",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 161,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0052",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 242,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "transgression-of-terence-clancy-vallings",
+     "version": 2,
+     "page": "p0241",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 103,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0217",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 217,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0242",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 207,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "masquerade-anon",
+     "version": 1,
+     "page": "p1069",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 39,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p0151",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 95,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p0208",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 83,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0139",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 191,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "lescar-the-universalist-grant",
+     "version": 1,
+     "page": "p0018",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 191,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p0017",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 94,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mrs-greville-ursula",
+     "version": 1,
+     "page": "p2122",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 209,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 2,
+     "page": "p0139",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 836,
+     "diffs": 2,
+     "published_errors": 2,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "charles-and-teresa-white",
+     "version": 1,
+     "page": "p0025",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 164,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "transgression-of-terence-clancy-vallings",
+     "version": 2,
+     "page": "p2202",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "masquerade-anon",
+     "version": 1,
+     "page": "p1030",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 141,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "lescar-the-universalist-grant",
+     "version": 1,
+     "page": "p2019",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 195,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0291",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 198,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mrs-greville-ursula",
+     "version": 1,
+     "page": "p2028",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 177,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p0144",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "transgression-of-terence-clancy-vallings",
+     "version": 2,
+     "page": "p0073",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 104,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p0048",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 157,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 1,
+     "page": "p0039",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 283,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "lescar-the-universalist-grant",
+     "version": 1,
+     "page": "p1018",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 34,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0053",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 35,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "charles-and-teresa-white",
+     "version": 1,
+     "page": "p0216",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "transgression-of-terence-clancy-vallings",
+     "version": 2,
+     "page": "p1116",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 185,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0219",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 226,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0139",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 162,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 2,
+     "page": "p0072",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 862,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "lescar-the-universalist-grant",
+     "version": 1,
+     "page": "p2246",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 203,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 1,
+     "page": "p0125",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 302,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0190",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 202,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0069",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 236,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mrs-greville-ursula",
+     "version": 1,
+     "page": "p1278",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 213,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1053",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 196,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0086",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 216,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mrs-greville-ursula",
+     "version": 1,
+     "page": "p0224",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 114,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 3,
+     "ambiguous": 0
+    },
+    {
+     "slug": "lescar-the-universalist-grant",
+     "version": 1,
+     "page": "p1029",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 203,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "charles-and-teresa-white",
+     "version": 1,
+     "page": "p0021",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 104,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 1,
+     "page": "p0308",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 298,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mrs-greville-ursula",
+     "version": 1,
+     "page": "p2120",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 212,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p0104",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 82,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "masquerade-anon",
+     "version": 1,
+     "page": "p0163",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 176,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0119",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 233,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "masquerade-anon",
+     "version": 1,
+     "page": "p1189",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 172,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 1,
+     "page": "p0427",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 271,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "masquerade-anon",
+     "version": 1,
+     "page": "p1131",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p1049",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 91,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "charles-and-teresa-white",
+     "version": 1,
+     "page": "p0178",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0312",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 190,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p0322",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 152,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0202",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 230,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "transgression-of-terence-clancy-vallings",
+     "version": 2,
+     "page": "p0117",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 2,
+     "page": "p0142",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 777,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 1,
+     "page": "p0400",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 279,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 2,
+     "page": "p0224",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 795,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p1158",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 169,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

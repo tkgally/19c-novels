@@ -62,4 +62,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: undercurrents-kimball v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, contents 2, verse-joins 1, accents 1, rare-forms 1, missing-stop 7 — tools@b1a58a63 2026-12-08
+preflight PASS: undercurrents-kimball v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, contents 2, verse-joins 1, accents 1, rare-forms 1, missing-stop 7 — tools@2f4aba4f 2026-12-08

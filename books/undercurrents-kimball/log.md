@@ -51,3 +51,4 @@ Scan check: all 12 contact sheets (`sheet-01.jpg`–`sheet-12.jpg`), 29 full-siz
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-08 | `preflight PASS: undercurrents-kimball v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, contents 2, verse-joins 1, accents 1, rare-forms 1, missing-stop 7 — tools@b1a58a63 2026-12-08` | Corpus sampled audits (`data/audits.json`) | First publication (100th published novel); HTML visually verified (`index.html`, `01.html`–`04.html`, `07.html`, `23.html`, `47.html`, `48.html`, `68.html`, `71.html`); `carousel.py add --kind title` |
+| 2 | 2026-12-08 | `preflight PASS: undercurrents-kimball v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, contents 2, verse-joins 1, accents 1, rare-forms 1, missing-stop 7 — tools@2f4aba4f 2026-12-08` | Quality audit #4 (`data/audits.json`) | Quality audit #4 (`audit-004`): restored 2-em dash `him——myself.` on `p0125`. |

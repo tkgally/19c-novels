@@ -1,7 +1,7 @@
 {
  "id": "onslow-oliver",
- "version": 2,
- "date": "2026-12-06",
+ "version": 3,
+ "date": "2026-12-08",
  "title": "Onslow, or the Protégé of an Enthusiast",
  "subtitle": "An Historical Traditionary Tale of the South",
  "short_title": "Onslow",
@@ -42,6 +42,11 @@
    "version": 2,
    "date": "2026-12-06",
    "note": "Quality audit #1 fixes: corrected “wrestling” to printed “wresting” on p. 60 (p0064), and marked two original printer’s period errors (“had.” and missing stop after “king”) on p. 89 (p0093)."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-08",
+   "note": "Quality audit #4 fixes: restored dialect “wisitation” (for “visitation”) and marked an original stray closing quotation mark (“Forest Hill.”) on p. 135 (p0139)."
   }
  ],
  "audit": {

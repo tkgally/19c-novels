@@ -1,6 +1,6 @@
 {
  "id": "undercurrents-kimball",
- "version": 1,
+ "version": 2,
  "date": "2026-12-08",
  "title": "Undercurrents",
  "subtitle": "A Novel",
@@ -54,6 +54,11 @@
    "version": 1,
    "date": "2026-12-08",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-08",
+   "note": "Quality audit #4 fix: restored 2-em dash (“him——myself.”) on p. 119 (p0125)."
   }
  ],
  "divisions": [

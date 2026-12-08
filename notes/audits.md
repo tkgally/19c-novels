@@ -9,6 +9,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-001` | 2026-12-06 | `audit-001-2026-12-06` | 70 | 96 pp. (12 books × 8) | 22,320 | 5 (1 reading-text, 1 false `[[corr]]`, 3 unmarked `[[corr]]`) | 8 | **0.22** (0.05–0.52) | Pro (96 pp.) + Flash paired (48 pp.) |
 | `audit-002` | 2026-12-06 | `audit-002-2026-12-06` | 80 | 60 pp. (12 books × 5) | 10,347 | 5 (0 word/letter; 4 2-em dashes, 1 `<sc>` possessive) | 3 | **0.48** (0.00–1.26) | Pro (60 pp.) |
 | `audit-003` | 2026-12-08 | `audit-003-2026-12-08` | 91 | 60 pp. (12 books × 5) | 9,930 | 1 (1 reading-text dialect letter) | 1 | **0.10** (0.00–0.56) | Pro (60 pp.) |
+| `audit-004` | 2026-12-08 | `audit-004-2026-12-08` | 101 | 60 pp. (12 books × 5) | 13,624 | 3 (1 reading-text dialect letter, 1 unmarked `[[corr]]` quote, 1 2-em dash) | 4 | **0.22** (0.00–0.64) | Pro (60 pp.) |
 
 ---
 
@@ -149,3 +150,46 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - Confirmed error fixed and republished as v2 (`stanley-thorn-cockton`; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` + `audit-002` + `audit-003`): **11 confirmed errors** across 216 pages (**42,597 words**) = **0.26 / 1,000 words** (only **2** reader-visible word/letter errors across 42,597 audited words = **0.047 / 1,000 words**; **0** errors across all 15 clean-scan books / 15,911 words). Next audit (`audit-004`, 60 pp.) due at **100 published novels**.
+
+---
+
+## Audit #4 (`audit-004`, 2026-12-08)
+
+- **Seed:** `audit-004-2026-12-08` (reproducible via `tools/quality_audit.py sample --id audit-004 --seed audit-004-2026-12-08 --date 2026-12-08 --books-per-stratum 2 --pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 101 published books (**13,624 words**), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`) and across scan-noise quantiles (6 IA contributor libraries; visual scan quality: 6 `clean`, 3 `moderate`, 3 `rough`). Re-transcription: Gemini Pro (`47/60` direct, `13/60` = `21.7%` routed cleanly through `ocr_fallback.py` with `0` skipped patches; `50/60` = `83.3%` exact full-markup match pages; 13 diff spots across 10 pages).
+- **Headline result:** **3 confirmed published errors** in 13,624 words = **0.22 errors per 1,000 words** (95% CI **0.00–0.64**; exact Poisson `0.04–0.64`, book-level cluster bootstrap `0.00–0.39`).
+  - **Reader-visible reading-edition word/letter error:** **1** (`0.073` per 1,000 words): `onslow-oliver` `p0139` (p. 135), dialect `wisitation` normalized to `visitation`.
+  - **Unmarked original-print stray closing quotation mark (JSON-only):** **1**: `onslow-oliver` `p0139` (p. 135), stray printed closing quote on unquoted narration (`Forest Hill.”`) silently dropped rather than marked `[[corr Forest Hill.”|Forest Hill.]]`.
+  - **2-em dash flattened to single em-dash:** **1**: `undercurrents-kimball` `p0125` (p. 119), `him——myself.` flattened to `him—myself.` in a book preserving 21 `——` vs. 479 `—`.
+- **Ambiguous spots:** 4 (`transgression-of-terence-clancy-vallings` `p0073` and `p0241` repeating Bentley stock insect headpieces intentionally omitted per `log.md`, following Audit #2 `hermit-minifie` `p0014` precedent; `p1116` line-end `gossip- / mongers`; `charles-and-teresa-white` `p0021` stepped 18c closing `Sincere,`).
+- **Re-transcription errors (false alarms):** 6 (4 physical spots: doubled `the` on `contrast-gooch` `p0017`, missed small-cap `Y<sc>ou</sc>` on `charles-and-teresa-white` `p0121`, Shakespeare 1-line verse epigraph tagged `<blockquote>` on `mrs-greville-ursula` `p0224` [3 diffs], `fhe` for long-`ſ` `ſhe` on `masquerade-anon` `p1189`).
+- **Errors by scan quality:** `clean` (6 books, 5,240 words): **0** (`0.00`/1k); `moderate` (3 books, 2,860 words): **1** (`0.35`/1k); `rough` (3 books, 5,524 words): **2** (`0.36`/1k).
+- **Adjudication verification:** All 13 spots independently verified on magnified scan crops and book logs; 3 overrides applied (`p0001#1` `charles-and-teresa-white` `p0121` 5× zoom confirmed symmetric small-cap `U` in `Y<sc>ou</sc>`; `p0005#1` and `p0023#1` `transgression-of-terence-clancy-vallings` stock headpieces → `ambiguous`).
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `punctuation` | 2 | 67% | `onslow-oliver` `p0139` (silently dropped stray closing quote `Forest Hill.”`); `undercurrents-kimball` `p0125` (`him——myself.` flattened to `—`) |
+| `misread-letter` | 1 | 33% | `onslow-oliver` `p0139` (`visitation` for printed dialect `wisitation`) |
+
+### Per-book results
+
+| Book | Stratum | Scan quality | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---|---:|---:|---:|---:|---|---|
+| `contrast-gooch` (1795, v1) | `older:early` | moderate | 5 | 445 | 0 | 0.00 | 0.00–8.29 | — |
+| `story-of-a-life-sherer` (1825, v1) | `older:early` | moderate | 5 | 982 | 0 | 0.00 | 0.00–3.76 | — |
+| `professions-tayleure` (1852, v1) | `older:modern_direct` | clean | 5 | 792 | 0 | 0.00 | 0.00–4.66 | — |
+| `onslow-oliver` (1844, v2) | `older:modern_direct` | rough | 5 | 4,146 | 2 | 0.48 | 0.06–1.74 | v3 |
+| `transgression-of-terence-clancy-vallings` (1893, v2) | `older:modern_fallback` | clean | 5 | 698 | 0 | 0.00 | 0.00–5.29 | — |
+| `lescar-the-universalist-grant` (1874, v1) | `older:modern_fallback` | clean | 5 | 826 | 0 | 0.00 | 0.00–4.47 | — |
+| `masquerade-anon` (1769, v1) | `newer:early` | rough | 5 | 686 | 0 | 0.00 | 0.00–5.38 | — |
+| `charles-and-teresa-white` (1774, v1) | `newer:early` | rough | 5 | 692 | 0 | 0.00 | 0.00–5.33 | — |
+| `mrs-greville-ursula` (1874, v1) | `newer:modern_direct` | clean | 5 | 925 | 0 | 0.00 | 0.00–3.99 | — |
+| `undercurrents-kimball` (1864, v1) | `newer:modern_direct` | moderate | 5 | 1,433 | 1 | 0.70 | 0.02–3.89 | v2 |
+| `x-jewel-moncreiff` (1896, v1) | `newer:modern_fallback` | clean | 5 | 1,075 | 0 | 0.00 | 0.00–3.43 | — |
+| `in-crimes-disguise-milford` (1890, v1) | `newer:modern_fallback` | clean | 5 | 924 | 0 | 0.00 | 0.00–3.99 | — |
+
+### Follow-through
+- All 3 confirmed errors fixed and republished (`onslow-oliver` v3, `undercurrents-kimball` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-004`): **14 confirmed errors** across 276 pages (**56,221 words**) = **0.25 / 1,000 words** (only **3** reader-visible word/letter errors across 56,221 audited words = **0.053 / 1,000 words**; **0** errors across all 21 clean-scan books / 21,151 words). Next audit (`audit-005`, 60 pp.) due at **110 published novels** (and next paired multi-model comparison due at `audit-006`).
