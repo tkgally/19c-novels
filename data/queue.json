@@ -2584,6 +2584,170 @@
    "started": "2026-12-08",
    "version": 1,
    "published": "2026-12-08"
+  },
+  {
+   "slug": "generous-guardian-anon",
+   "title": "The Generous Guardian: or, The History of Horatio Saville, Esq. and Miss Louisa C*****",
+   "author": "Anonymous",
+   "year": 1767,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-generous-guardianbo_1767_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-generous-guardianbo_1767_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-generous-guardianbo_1767_2"
+    }
+   ],
+   "images": 468,
+   "setting": "England (London and country estates), aboard ship via St. Helena, and India",
+   "period": "Mid-18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 2-volume 800 ppi Internet Archive / Eighteenth Century Collection scans on IA (262 + 206 = 468 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Printed for T. Vernor and J. Chater, at their Circulating Library, on Ludgate-Hill, 1767). Zero pagination gaps, zero duplicates, and zero Delete leaves across Vol. I numbered pp. 3–250 (ending “END of the FIRST VOLUME.”) and Vol. II numbered pp. 4–201 plus final p. 202 (ending cleanly “SACRED TO THE MEMORY OF A TENDER FATHER AND GENEROUS GUARDIAN.”). Note: 18th-century long ſ and catchwords present. Rule 2: original English novel, 1767 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“had received a slight wound in the breast” “Bransley” / “erected for him an elegant monument” “Acasto”: 0 hits). Rule 4: Open Library and Google searches show only the 1767 London edition (no Garland, Broadview, Chawton, or post-1914 non-POD print edition). Rule 5: published before 1914 (1767)."
+  },
+  {
+   "slug": "false-friends-anon",
+   "title": "The False Friends: A Novel",
+   "author": "Anonymous",
+   "year": 1785,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_2"
+    }
+   ],
+   "images": 538,
+   "setting": "England (London, Southampton, and country estates)",
+   "period": "Late 18th century (c. 1780s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 2-volume 800 ppi Internet Archive / Eighteenth Century Collection scans on IA (262 + 276 = 538 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Printed for J. Barker, near the Pit-Door, in Russell-Court, Drury-Lane, 1785; published “In a Series of Letters. By the Author of The Ring.”). Zero pagination gaps, zero duplicates, and zero Delete leaves across Vol. I numbered pp. 8–262 (ending “EDWARD WESTON. / End of the First Volume.”) and Vol. II numbered pp. 2–274 (ending cleanly “Farewel and believe me / Your sincere friend, / HENRY WIMBLETON.”). Note: 18th-century long ſ and catchwords present. Rule 2: original English epistolary novel, 1785 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv (PG#14543 False Friends, and The Sailor’s Resolve is an unrelated later tract), Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“horrid one at describing a love scene” / “dismissed Sir Henry Fortescue, and is gone to Southampton”: 0 hits). Rule 4: Open Library and Google searches show only the 1785 London edition (no Garland, Broadview, Chawton, or post-1914 non-POD print edition). Rule 5: published before 1914 (1785)."
+  },
+  {
+   "slug": "our-first-families-anon",
+   "title": "Our “First Families”: A Novel of Philadelphia Good Society",
+   "author": "Anonymous",
+   "year": 1855,
+   "volumes": 1,
+   "ia": "ourfirstfamilies00phil",
+   "images": 424,
+   "setting": "Philadelphia, Pennsylvania, and Genoa, Italy",
+   "period": "Mid-19th century (c. 1850s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 500 ppi University of California Libraries (UCLA) scan on IA (424 images; _jp2.zip, _scandata.xml, _djvu.txt; Philadelphia: Whilt & Yost, 309 Market Street, 1855; published “By a Descendant of the ‘Pens’”). Zero pagination gaps, zero duplicates, and zero internal body Delete leaves (only outer cover/endpaper leaves 0 and 421) across numbered pp. 13–407, opening with Publisher’s Notice, Title Page, Preface, verse Dedication (June 1855), and Contents, and ending cleanly “THE END.” before rear Whilt & Yost advertisements. Rule 2: original English (American) satirical novel, 1855 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource (New Brunswick Magazine articles of the same title are unrelated), Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“dainty historians of scollops and corsages”: 0 hits). Rule 4: Open Library and Google searches show only the 1855–1857 editions and modern POD facsimile reprints (no post-1914 trade/scholarly print edition). Rule 5: published before 1914 (1855)."
+  },
+  {
+   "slug": "almost-a-heroine-sheppard",
+   "title": "Almost a Heroine",
+   "author": "Elizabeth Sara Sheppard",
+   "year": 1860,
+   "volumes": 1,
+   "ia": "almostheroine00shep",
+   "images": 432,
+   "setting": "England and Italy",
+   "period": "Early to mid-19th century (post-Waterloo)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi Boston Public Library scan on IA (432 images; _jp2.zip, _scandata.xml, _djvu.txt; Boston: Ticknor and Fields, 1860, “Author’s Edition,” stereotyped and printed by H. O. Houghton and Company; first published London: Hurst and Blackett, 1859, 3 vols., as “By the Author of ‘Charles Auchester,’ ‘Counterparts,’ etc., etc.”). Zero pagination gaps and zero Delete leaves across numbered body pp. [1]–399/401, ending cleanly “THE END.” followed by a 16-page August 1859 Ticknor and Fields publisher catalogue (leaves 416–431, separately numbered 1–16). Rule 2: original English novel, 1860 (first ed. 1859; middle prose sampled). Rule 3: not in local pg_catalog.csv (PG hosts only Sheppard’s Charles Auchester), Standard Ebooks, English Wikisource (only DNB biography entry), Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“How that child Hilary sneered at me that night” / “she is fit for nothing better” “Philippa” “Hilary”: 0 hits; HathiTrust hosts only page images). Rule 4: Open Library and Google searches show only 1859–1860 editions and modern POD scan replicas (Kessinger, HardPress; no Broadview, Valancourt, Virago, Garland, Oxford, Penguin, Cambridge Library Collection, or Routledge edition). Rule 5: Elizabeth Sara Sheppard (1830–1862) died over 70 years ago."
+  },
+  {
+   "slug": "giulio-malatesta-trollope",
+   "title": "Giulio Malatesta: A Novel",
+   "author": "Thomas Adolphus Trollope",
+   "year": 1863,
+   "volumes": 3,
+   "ia": "giuliomalatestan03trol",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "giuliomalatestan03trol"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "giuliomalatestan02trol"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "giuliomalatestan01trol"
+    }
+   ],
+   "images": 1008,
+   "setting": "Italy (Bologna, Fermo, Florence, Curtatone, Montepulciano, and Foligno)",
+   "period": "1828–1849 (Italian Risorgimento and Revolutions of 1848)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete matched 3-volume 500 ppi UIUC scans on IA (344 + 328 + 336 = 1,008 images; _jp2.zip, _scandata.xml, _djvu.txt in all 3 volumes; London: Chapman and Hall, 193, Piccadilly, 1863, Second Edition). Note IA identifier swap verified on title pages and volume endings: Vol. I = giuliomalatestan03trol (Books I–II, pp. [1]–327, “END OF BOOK II. AND OF VOL. I.”, zero gaps/dups/body Deletes), Vol. II = giuliomalatestan02trol (Books III–IV, pp. [1]–312, “END OF VOL. II.”, zero gaps/dups/body Deletes), Vol. III = giuliomalatestan01trol (Book IV cont.–Book VI, pp. [1]–319, “THE END.”, zero gaps/dups; 3 internal Delete pairs at leaves 36–37 between pp. 27–28, leaves 158–159 between pp. 147–148, and leaves 164–165 between pp. 151–152 verified in _scandata.xml as camera-retake pairs with unbroken page numbering). Rule 2: original English historical novel, 1863 (middle prose sampled in all 3 volumes). Rule 3: not in local pg_catalog.csv (PG hosts only T. A. Trollope’s A Siren), Standard Ebooks, English Wikisource (DNB/Atlantic references only), Faded Page, Online Books Page (lists only A Siren on PG and HathiTrust page images for other works), or quoted-phrase Google searches (“There is only one thing, Francesca” “happy to die for the cause of Italy” / “Professor Pietro Varani”: 0 hits). Rule 4: Open Library and Google searches show only 1863–1884 editions and modern POD scan replicas (British Library Historical Print Editions, Hansebooks; no post-1914 reset or scholarly print edition). Rule 5: Thomas Adolphus Trollope (1810–1892) died over 70 years ago."
+  },
+  {
+   "slug": "reverend-idol-noble",
+   "title": "A Reverend Idol: A Novel",
+   "author": "Lucretia Gray Noble",
+   "year": 1882,
+   "volumes": 1,
+   "ia": "reverendidolnove00nobl",
+   "images": 466,
+   "setting": "Boston and Cape Cod, Massachusetts",
+   "period": "Late 19th century (c. 1880s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi Boston Public Library scan on IA (466 images; _jp2.zip, _scandata.xml, _djvu.txt; copyright 1882 by James R. Osgood and Company, Boston; later Houghton, Mifflin / Riverside Press issue from same plates). Zero pagination gaps, zero duplicates, and zero Delete leaves across numbered pp. 1–456 (body ends cleanly on p. 450: “it will be seen that the parish was satisfied. That is enough.”). Rule 2: original English (American) novel, 1882 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers (listed only in the 1893 Woman’s Building Library catalogue, no e-text), Online Books Page, or quoted-phrase Google searches (“quiet fixing-up of things down there in the Cape-Cod desert” / “speculations to come out of a bandbox”: 0 hits). Rule 4: Open Library and Google searches show only 1882–1880s editions and modern POD scan replicas (Hansebooks, Classic Reprint; no post-1914 trade/scholarly print edition). Rule 5: published before 1914 (1882)."
+  },
+  {
+   "slug": "current-repentance-bulman",
+   "title": "Current Repentance: A Novel",
+   "author": "Albert Bulman",
+   "year": 1886,
+   "volumes": 1,
+   "ia": "currentrepentanc00bulm",
+   "images": 394,
+   "setting": "Rural England (Slagby) and colonial British India (Beshuckabad and Diknugger)",
+   "period": "Mid-to-late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA (394 images; _jp2.zip, _scandata.xml, _djvu.txt; London: John & Robert Maxwell, 1886; first published London: John Maxwell, 1885, 3 vols.; note IA metadata erroneously records “Bulman, Alfred” whereas the title page prints “By ALBERT BULMAN” and At the Circulating Library confirms Albert Robinson Bulman). Zero pagination gaps, zero duplicates, and zero Delete leaves across Contents (Chapters I–XXIII) and numbered pp. 1–383, ending cleanly “THE END.” before rear John & Robert Maxwell advertisements. Rule 2: original English novel, 1886 (first ed. 1885; middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Online Books Page, or quoted-phrase Google searches (“aroused a demon of sullen anger and savage vengeance at her heart” / “Commissioner of Beshuckabad”: 0 hits). Rule 4: Open Library, Victoria Research Web, and Google searches show only the 1885–1886 Maxwell editions (no post-1914 print edition). Rule 5: published before 1914 (1886)."
+  },
+  {
+   "slug": "legend-and-romance-le-mottee",
+   "title": "Legend and Romance: A Novel",
+   "author": "Marianne G. Le Mottée",
+   "year": 1893,
+   "volumes": 1,
+   "ia": "legendromancenov00lemo",
+   "images": 300,
+   "setting": "Guernsey (Channel Islands), Paris during the 1870–1871 Siege, and the Baths of La Bourboule, France",
+   "period": "1870s (through the Franco-Prussian War and Siege of Paris)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA (300 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Digby, Long & Co., 1893, “A New Edition”; by M. G. [Marianne G.] Le Mottée). Zero pagination gaps and zero Delete leaves across Contents (Parts I–II, Chapters I–XVII) and numbered body pp. [1]–276, ending cleanly “THE END.” on p. 276 followed by a May 1893 Digby, Long & Co. publisher catalogue (leaves 289–297, separately numbered 3–11). Rule 2: original English novel, 1893 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“in vain Colley tried to wrench the knife away” / “Over him bent the mask” “Colley”: 0 hits). Rule 4: Open Library and Google searches show only the 1893 Digby, Long edition (no post-1914 print edition). Rule 5: published before 1914 (1893)."
+  },
+  {
+   "slug": "marcia-kirk",
+   "title": "Marcia: A Novel",
+   "author": "Ellen Olney Kirk",
+   "year": 1907,
+   "volumes": 1,
+   "ia": "marcianovel00kirk",
+   "images": 418,
+   "setting": "New England (Massachusetts) and England",
+   "period": "Early 20th century (c. 1900s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 500 ppi Boston Public Library scan on IA (418 images; _jp2.zip, _scandata.xml, _djvu.txt; Boston and New York: Houghton, Mifflin and Company / The Riverside Press, Cambridge, 1907). Zero pagination gaps, zero duplicates, and zero Delete leaves across numbered pp. 2–400, ending cleanly on p. 391 (Chapter XXVII: ““She will,” I promised him.”). Rule 2: original English (American) novel, 1907 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“eating his dinner in a quiet absorbed fashion” “Jean Darcy”: 0 hits). Rule 4: Open Library and Google searches show only the 1907 Houghton Mifflin edition (no post-1914 trade/scholarly print edition). Rule 5: Ellen Olney Kirk (1842–1928) died over 70 years ago."
+  },
+  {
+   "slug": "delinquency-of-john-meredith-edwards",
+   "title": "The Delinquency of John Meredith",
+   "author": "Phil Edwards",
+   "year": 1910,
+   "volumes": 1,
+   "ia": "P003416",
+   "images": 224,
+   "setting": "Manitoba (the Canadian bush and prairies)",
+   "period": "Late 19th to early 20th century (c. 1880–1910)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume high-resolution University of Alberta Libraries / Peel’s Prairie Provinces scan on IA (P003416, 224 images at 1497×2325 px; _jp2.zip, _scandata.xml, _djvu.txt; Toronto: The Musson Book Company, Limited, 1910; Foreword dated Emerson, Manitoba, October 1910). Zero pagination gaps, zero duplicates, and zero Delete leaves across all 224 leaves (scandata labels pp. 3–220 on leaves 2–219; leaves 0–1 and 220–223 hold title/front matter and closing pp. 221–224, ending cleanly on p. 224: “I can never forget. / THE END.”). Rule 2: original English (Canadian) novel, 1910 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Online Books Page, or quoted-phrase Google searches (“Professor Rudolph Schmidt” “John Meredith”: 0 hits). Rule 4: Open Library and Google searches show only the 1910 Musson Book Co. edition and modern POD facsimile reprints (Classic Reprint, 9780366563999; no post-1914 trade/scholarly print edition). Rule 5: published before 1914 (1910)."
   }
  ],
  "rejected": [
@@ -3306,6 +3470,27 @@
    "year": 1852,
    "ia": "wilmingtonsnovel00mars",
    "why": "Stage 1 contact-sheet inspection (2026-12-08) found a balanced +2/-2 defect in UIUC 1852 1-vol Parlour Library scan wilmingtonsnovel00mars: duplicate scans of pp. 332–333 (p0332–p0333) and missing printed pp. 358–359 between p0357 (p. 357) and p0358 (p. 360), with no alternate IA scan of the 1852 edition. Note: the 1850 3-vol London (Henry Colburn) first edition exists on IA as wilmingtonsnovel01mars/02mars/03mars (UIUC, 500 ppi) for future vetting."
+  },
+  {
+   "title": "The Fair Moralist; or, Love and Virtue",
+   "author": "Charlotte McCarthy",
+   "year": 1746,
+   "ia": "bim_eighteenth-century_the-fair-moralist-or-l_mccarthy-charlotte_1746",
+   "why": "Rule 4 (post-1914 scholarly reprint): reprinted in Garland Publishing’s The Flowering of the Novel series (New York: Garland, 1974); the 1746 second edition also appends essays and poems."
+  },
+  {
+   "title": "Justo Ucundono, Prince of Japan",
+   "author": "John E. Blox",
+   "year": 1854,
+   "ia": "justoucundonopri00blox",
+   "why": "Rule 2 (not a novel): Catholic apologetic treatise and doctrinal polemic (chapters include “Various Revelations” and “The Church Triumphant”) framed around Takayama Ukon rather than a work of fiction."
+  },
+  {
+   "title": "The Sorrows of the Heart: A Novel",
+   "author": "John Heriot",
+   "year": 1787,
+   "ia": "bim_eighteenth-century_the-sorrows-of-the-heart_heriot-j-john_1787_1",
+   "why": "Rule 1 (incomplete scan): Volume II (bim_eighteenth-century_the-sorrows-of-the-heart_heriot-j-john_1787_2) breaks off mid-sentence at the bottom of p. 205 (“have seldom been the Portion of the most wretched”) directly before J. Murray’s rear book catalogue, missing the final leaf (p. 206+)."
   }
  ]
 }
