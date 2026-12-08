@@ -1,0 +1,85 @@
+{
+ "id": "charles-and-teresa-white",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "Charles and Teresa: An Original Novel",
+ "subtitle": "In a Series of Letters, Founded on Truth",
+ "short_title": "Charles and Teresa",
+ "authors": [
+  {
+   "name": "Joseph White",
+   "sort": "White, Joseph"
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "J. Williams, J. A. Husband, T. Walker, and C. Jenkin",
+ "year": 1774,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "France (the court of Henry III and provincial châteaux during the Wars of Religion)",
+ "period": "Late 16th century",
+ "subjects": [
+  "epistolary fiction",
+  "historical fiction",
+  "French Wars of Religion",
+  "courtship",
+  "18th-century fiction"
+ ],
+ "summary": "Written by Joseph White and published in Dublin in 1774, Charles and Teresa is an epistolary historical novel set in late sixteenth-century France during the Wars of Religion, under the reign of Henry III and the rise of Henry of Navarre. Told through a sequence of letters among Charles, Count de St. Blaise, his confidant the Marquis de Valsain, Teresa de Chamont, and the Marchioness de Fraise, the story traces the attachment between the Catholic Count and the daughter of a staunchly Calvinist Marechal amid court intrigue, religious division, and family opposition.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_charles-and-teresa-an-o_white-joseph-novelist_1774",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "ornaments": [
+  "p0008-1"
+ ],
+ "keep_hyphens": [
+  "p0087"
+ ],
+ "omitted_from_reading": "The half-title is in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) is transcribed as s; printed catchwords, printer’s signatures, and the drop-head title above Letter I are omitted; running opening quotation marks repeated down the left margins of quoted verse are removed.",
+  "Two duplicate microfilm retake leaves in the Internet Archive scan (leaves 209–210, repeating printed pp. 200–201) are omitted in favour of the cleaner scans on leaves 207–208.",
+  "Nineteen unmistakable printer’s errors (wrong-sort letters, dropped or doubled letters, a missing word space, and stray mid-sentence periods) are corrected and recorded in the JSON; eighteenth-century spellings and variants (such as stile, publick, surprize, compleat, chearful, farewel, Madamoiselle, it’s, your’s, and her’s) are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0004",
+   "kind": "preface"
+  },
+  {
+   "at": "p0006",
+   "kind": "dedication"
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0209: no page file",
+   "why": "Microfilm duplicate retake of printed p. 200 (already cleanly scanned on p0207)."
+  },
+  {
+   "check": "leaves",
+   "match": "p0210: no page file",
+   "why": "Microfilm duplicate retake of printed p. 201 (already cleanly scanned on p0208)."
+  }
+ ]
+}

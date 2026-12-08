@@ -2447,9 +2447,11 @@
    "images": 255,
    "setting": "France (the court of Henry III and provincial châteaux during the Wars of Religion)",
    "period": "Late 16th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 800 ppi IA BIM scan (255 images; _jp2.zip, _scandata.xml, _djvu.txt; Dublin: Printed by Messrs. J. Williams, J. A. Husband, T. Walker, and C. Jenkin, 1774). Title page, Preface, Dedication signed Joseph White, and epistolary body pp. [1]–244 ending cleanly (“Adieu. Valsain.” and P.S.) verified in _djvu.txt. Zero Delete leaves and zero missing pages; leaves 208–209 are a microfilm duplicate retake of opening pp. 200–201 (which tripped _scandata.xml auto-numbering to “9”, verified continuous pp. 200–201–202–203…244 in _djvu.txt). Rule 2: original English epistolary historical novel (“an original novel. In a series of letters, founded on truth”), 1774. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“The surviving part of us, mournful inhabitants of this now”: 0 hits). Rule 4: Open Library and Google show only the 1774 edition (no post-1914 non-POD print edition). Rule 5: published before 1914 (1774).",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   },
   {
    "slug": "duped-guardian-cartwright",
