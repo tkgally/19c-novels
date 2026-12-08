@@ -2321,9 +2321,11 @@
    "images": 870,
    "setting": "Southern Italy (Naples, Lavora, and Apennine castles and convents)",
    "period": "Historical Italian Gothic setting",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-07: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (308 + 292 + 270 = 870 images; _jp2.zip, _scandata.xml, _djvu.txt for all 3; London: Printed for T. Cadell and W. Davies by I. Gold, 1804; published anonymously, author Mary Anne Neri confirmed by Huntington Library Cadell & Davies archival correspondence 1803–1804). Zero pagination gaps across all three volumes: Vol. I pp. [1]–290 (“END OF THE FIRST VOLUME.”, 0 internal Deletes); Vol. II pp. [1]–278 (“END OF THE SECOND VOLUME.”, 0 internal Deletes); Vol. III pp. [1]–250 (“FINIS.” followed by Cadell & Davies ads; internal Delete pair leaves 222–223 sits cleanly between p. 213 and p. 214 with exact word-for-word continuity verified in _djvu.txt: “perishing with want / and” → “and famine”). Rule 2: original English Gothic novel, 1804. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“He lamented the differences that so long had existed”: 0 hits). Rule 4: Open Library (OL13789960W, OL22226057W) and Google show only the 1804 Cadell & Davies edition and modern POD scan replicas (Palala Press, HardPress, Kessinger); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1804).",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   },
   {
    "slug": "strawberry-hill-williams",

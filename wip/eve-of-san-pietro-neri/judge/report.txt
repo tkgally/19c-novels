@@ -1,5 +1,0 @@
-judge gemini-pro: 14 spots on 14 pages: {'verified': 11, 'draft': 3}
-p0179 #1 [draft, sure: high] draft 'meek, and unresis' | verified 'meek and unresis' | judge reads 'meek, and unresis'
-p0226 #1 [draft, sure: medium] draft ' now [[corr It|felt]] imp' | verified ' now [[corr lt|felt]] imp' | judge reads ' now [[corr It|felt]] imp'
-p1005 #1 [draft, sure: medium] draft 'FLEET-STREET.' | verified 'FLEET-STREET,' | judge reads 'FLEET-STREET.'
-p1261 #1 [verified, sure: medium] draft 'reat account; Did' | verified 'reat account, Did' | judge reads 'reat account, Did'
