@@ -2578,9 +2578,11 @@
    "images": 366,
    "setting": "Aboard a British mail steamer and across the Caribbean islands (including Jamaica, Barbados, and Martinique)",
    "period": "Early 20th century (1902)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 650 ppi UIUC scan on IA (366 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Hutchinson & Co., 1903). Zero pagination gaps, zero duplicates, and zero Delete leaves across Contents (Chapters I–XXVIII) and numbered pp. [1]–346, ending cleanly “THE END.” on p. 346. Rule 2: original English comic romance novel, 1903. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“the curtain which was rung down at the end of the first act of the” “Shipmates” OR “Wingfield”: 0 hits). Rule 4: Open Library and Google show only the 1903 editions and POD scan replicas (Kessinger/facsimile reprints). Rule 5: Frank Frankfort Moore (1855–1931) died over 70 years ago.",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   }
  ],
  "rejected": [

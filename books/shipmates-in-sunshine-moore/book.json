@@ -37,7 +37,16 @@
   ]
  },
  "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only.",
- "notes_on_text": [],
+ "keep_hyphens": [
+  "p0029",
+  "p0228"
+ ],
+ "notes_on_text": [
+  "Transcribed from the first edition (London: Hutchinson & Co., 1903; 1 vol., 346 pp.).",
+  "Three hundred and three pages (leaves p0017–p0032, p0043, p0055–p0056, p0062, p0068, p0074, p0076, and p0079–p0358; pp. 5–20, 31, 43–44, 50, 56, 62, 64, and 67–346) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR corrected against the scans by Gemini Pro (ocr_fallback.py); all 352 transcribed leaves went through the same independent Gemini Flash second pass, blind Gemini Pro judging, and magnified scan-crop verification.",
+  "Seventeen unmistakable printer’s errors (p. 29 “’” → “””; p. 73 “facc” → “face”; p. 85 “shallowist” → “shallowest”; p. 92 “unpreturbed” → “unperturbed”; p. 93 “Mr” → “Mr.”; p. 113 “immeditaely” → “immediately”; p. 121 “said,” → “said.”; p. 145 “yard,” → “yard.”; p. 177 “If” → “It”; p. 224 “were were” → “were”; p. 239 “climber.” → “climber,”; p. 260 “evening.” → “evening,”; p. 274 “be always be” → “always be”; p. 295 “wordly” → “worldly” and “advise” → “advice”; p. 329 missing full stop after “abhorrent”; and p. 340 “nformation” → “information”) are corrected in the reading editions and recorded with their printed readings in the JSON.",
+  "Period British spellings, variant forms, dialect, and French accents (such as “enquired,” “cocoanut,” “waggon,” “caligraphy,” “mulattos” alongside “mulattoes,” “bandelleros,” “casuality,” “De Foe,” “Rosetti,” “Lloyds,” “Guadaloupe,” “Carthagena,” and “decolleté” on p. 136 alongside “décolleté” on p. 237) are kept as printed. A raised letterpress space printed before the numeral in “CHAPTER [X.” (p. 103, leaf p0115) is omitted."
+ ],
  "history": [
   {
    "version": 1,
