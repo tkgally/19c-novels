@@ -2747,9 +2747,11 @@
    "images": 224,
    "setting": "Manitoba (the Canadian bush and prairies)",
    "period": "Late 19th to early 20th century (c. 1880–1910)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume high-resolution University of Alberta Libraries / Peel’s Prairie Provinces scan on IA (P003416, 224 images at 1497×2325 px; _jp2.zip, _scandata.xml, _djvu.txt; Toronto: The Musson Book Company, Limited, 1910; Foreword dated Emerson, Manitoba, October 1910). Zero pagination gaps, zero duplicates, and zero Delete leaves across all 224 leaves (scandata labels pp. 3–220 on leaves 2–219; leaves 0–1 and 220–223 hold title/front matter and closing pp. 221–224, ending cleanly on p. 224: “I can never forget. / THE END.”). Rule 2: original English (Canadian) novel, 1910 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Online Books Page, or quoted-phrase Google searches (“Professor Rudolph Schmidt” “John Meredith”: 0 hits). Rule 4: Open Library and Google searches show only the 1910 Musson Book Co. edition and modern POD facsimile reprints (Classic Reprint, 9780366563999; no post-1914 trade/scholarly print edition). Rule 5: published before 1914 (1910).",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   }
  ],
  "rejected": [

@@ -1,0 +1,64 @@
+{
+ "id": "delinquency-of-john-meredith-edwards",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "The Delinquency of John Meredith",
+ "subtitle": "",
+ "short_title": "The Delinquency of John Meredith",
+ "authors": [
+  {
+   "name": "Phil Edwards",
+   "sort": "Edwards, Phil"
+  }
+ ],
+ "place": "Toronto",
+ "publisher": "The Musson Book Company, Limited",
+ "year": 1910,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Rural Ontario (Forresthill and the woods along the Cedar River)",
+ "period": "1880s to c. 1910",
+ "subjects": [
+  "Ontario",
+  "Canadian fiction",
+  "solitude",
+  "wilderness life",
+  "personal redemption"
+ ],
+ "summary": "A Canadian novel by Phil Edwards, with a Foreword dated from Emerson, Manitoba, in October 1910. Narrated in retrospect by sixty-year-old John Meredith, the story recounts his ten-year withdrawal from society after a disappointment in love at age thirty. Leaving the Ontario town of Forresthill in 1882 with his dog, Romper, Meredith builds a cabin in the woods near Beecher’s Point on the Cedar River. There he forms a lasting friendship with Rudolph Schmidt, a German music-master who introduces him to Goethe, and becomes drawn into the lives of neighboring settlers—especially the Campbell family, whose troubled son Milton and daughter Julia gradually restore Meredith to fellowship, faith, and marriage.",
+ "source": {
+  "ia_identifier": "P003416",
+  "contributor": "University of Alberta Libraries (Peel’s Prairie Provinces)",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The half-title preceding Chapter I is preserved in the JSON only; the front cloth cover is used as the cover image.",
+ "notes_on_text": [
+  "Transcribed from the first edition published in Toronto by The Musson Book Company, Limited (copyrighted Canada, 1910; Foreword dated Emerson, Manitoba, October, 1910). The running title printed across the body pages of the book is “A Social Delinquent.”",
+  "Fifteen leaves (title page, copyright, Foreword, half-title, and pp. 9–17, leaves p0002–p0016) were drafted directly by Gemini Pro; after an automated recitation filter blocked direct drafting on leaves p0017–p0018, the remaining 207 leaves (pp. 18–224, leaves p0017–p0223) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py). All 222 transcribed leaves underwent an independent Gemini Flash second pass, blind Gemini Pro judging of disagreements, a full-volume word-stream check against Internet Archive OCR, and magnified scan-crop verification.",
+  "Original 1910 spellings, punctuation, and authorial variants (including “Forresthill” alongside “Forestville” on p. 61 and “toot toot” on p. 41) are kept as printed. Sixteen unmistakable printer’s errors (such as “PHIL, EDWARDS” on the title page, “stop m ears” on p. 32, “felllow-passengers” on p. 49, “produecd” on p. 75, “Willliam” on p. 84, “possilbe” on p. 86, “won‘t” on p. 112, “recieved” on p. 191, “permision” on p. 199, “consin’s” on p. 223, and two missing closing quotation marks on pp. 48 and 164) are corrected inline and preserved with their printed readings in the JSON edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0004",
+   "kind": "preface",
+   "title": "Foreword"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  }
+ ]
+}

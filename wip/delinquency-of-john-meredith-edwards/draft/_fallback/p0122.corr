@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\nA SOCIAL DELINQUENT 123\n\nmade a mistuke.", "replace": "[[page 123]]\n\n[[cont]]made a mistake."}
-{"find": "to be done.’’", "replace": "to be done.”"}
-{"find": "‘You are not far", "replace": "“You are not far"}
-{"find": "house is not,’’ I said.", "replace": "house is not,” I said."}
-{"find": "“Too far, though! Good day!’?", "replace": "“Too far, though! Good day!”"}
-{"find": "“Good day, Mr. Campbell.’’", "replace": "“Good day, Mr. Campbell.”"}
-{"find": "answer was: ‘‘What is", "replace": "answer was: “What is"}
-{"find": "Answer that.’’", "replace": "Answer that.”"}
