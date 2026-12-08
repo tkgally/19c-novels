@@ -1,0 +1,77 @@
+{
+ "id": "perfect-path-glaister",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "The Perfect Path",
+ "subtitle": "A Novel",
+ "short_title": "The Perfect Path",
+ "authors": [
+  {
+   "name": "Elizabeth Glaister",
+   "sort": "Glaister, Elizabeth",
+   "born": 1839,
+   "died": 1892
+  }
+ ],
+ "place": "London",
+ "publisher": "Smith, Elder, & Co.",
+ "year": 1884,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "Mentone and Monte Carlo, Maybury (an English country town), and Assiniboine (Canada)",
+ "period": "1880s",
+ "subjects": [
+  "French Riviera",
+  "English parish life",
+  "coming of age",
+  "religious devotion",
+  "courtship"
+ ],
+ "summary": "Written by the English novelist and needlework writer Elizabeth Glaister (1839–1892), this two-volume novel follows Cordelia Ashby, an impulsive young woman living on the French Riviera with her father, Colonel Ashby, and her married half-sister, Mrs. Lichfield. After an escapade at the gambling tables of Monte Carlo, Cordelia is sent to stay with her aunt, Miss Hooper, in the English country town of Maybury. There she comes under the guidance of the Maybury vicar, Philip Odiarne, and forms close ties with Mayne and Lettice Wastel before returning to Mentone, where illness, bereavement, and her family’s worldliness test her convictions. Originally published in two volumes by Smith, Elder, & Co. in 1884, the novel is combined here into a single digital edition.",
+ "source": {
+  "ia_identifier": "perfectpathnovel01glai",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 301, 302, 303, 304, 305],
+  "items": [
+   {
+    "ia_identifier": "perfectpathnovel01glai",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 301, 302, 303, 304, 305],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "perfectpathnovel02glai",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 80, 81, 283, 284, 285, 286, 287],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the title page of Volume II, the printed tables of contents, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Published originally in two volumes, combined here into a single digital edition with each volume presented as a part.",
+  "In Volume II, two uncropped duplicate re-shoot leaves (leaves 80–81, repeating printed pp. 66–67) were excluded; printed pp. 66–68 are continuous across leaves 78, 79, and 82.",
+  "Two printed page numbers are misnumbered in the original print: Volume I p. 43 (leaf 55, opening Chapter III) is printed 34, and Volume II p. 190 (leaf 204) is printed 180.",
+  "Twenty-two unmistakable printer’s errors (dropped full stops, missing or stray quotation marks, a doubled word at a line break, a turned letter, a dropped letter, a word transposition, and a wrong-sort accent) are corrected and recorded in the corrections table."
+ ],
+ "keep_hyphens": ["p0047", "p0111", "p0249", "p1112", "p1139"],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0007", "kind": "front", "reading": false, "title": "Half-title (Volume I)"},
+  {"at": "p0009", "kind": "titlepage"},
+  {"at": "p0011", "kind": "contents"},
+  {"at": "p0295", "kind": "advertisements", "title": "Advertisements (Volume I)"},
+  {"at": "p1007", "kind": "front", "reading": false, "title": "Front matter (Volume II)"},
+  {"at": "p1011", "kind": "contents", "reading": false, "title": "Contents (Volume II)"}
+ ],
+ "parts": [
+  {"before": "p0013", "title": "Volume I"},
+  {"before": "p1013", "title": "Volume II"}
+ ]
+}
