@@ -1,4 +1,0 @@
-judge gemini-pro: 43 spots on 42 pages: {'verified': 40, 'neither': 1, 'draft': 2}
-p1127 #1 [neither, sure: low] draft '— — — — — — I should hav' | verified '— — — — — — — I should hav' | judge reads '— — — — — — — — — — I should hav'
-p1233 #1 [draft, sure: high] draft 'at the houfe of' | verified 'at the house of' | judge reads 'at the houfe of'
-p1239 #1 [draft, sure: high] draft 'whole houfe, and' | verified 'whole house, and' | judge reads 'whole houfe, and'
