@@ -2531,19 +2531,6 @@
    "eligibility": "Checked 2026-12-08: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (330 + 312 + 316 = 958 images; _jp2.zip, _scandata.xml, _djvu.txt in all 3 volumes; London: Thomas Hookham, Old Bond Street, 1835; published “By a Lady” and attributed to Rosalia St. Clair, pseud.). Zero pagination gaps, zero duplicates, and zero internal body Delete leaves across all 3 volumes (Vol. II leaves 8–9 are front-matter retakes between Title leaf 7 and Copyright leaf 10). Vol. I pp. [1]–307 ends with author’s historical Notes, Vol. II pp. [1]–292 ends “END OF VOL. II.” followed by Notes, and Vol. III pp. [1]–297 ends “THE END.” on p. 281 followed by Notes through p. 297. Rule 2: original English novel, 1835. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Chawton House Novels Online, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google searches (“my carriage was overturned at a short distance from Florence” and “the protecting charge of you confided to me”: 0 hits; HathiTrust hosts only the UIUC scans). Rule 4: Open Library and Google show only the 1835 London edition (no post-1914 print edition). Rule 5: published before 1914 (1835)."
   },
   {
-   "slug": "wilmingtons-marsh-caldwell",
-   "title": "The Wilmingtons: A Novel",
-   "author": "Anne Marsh-Caldwell",
-   "year": 1852,
-   "volumes": 1,
-   "ia": "wilmingtonsnovel00mars",
-   "images": 370,
-   "setting": "London and rural England",
-   "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 500 ppi UIUC scan on IA (370 images; _jp2.zip, _scandata.xml, _djvu.txt; London & Belfast: Simms and M’Intyre, 1852, Parlour Library vol. 79; first published in 3 volumes by Henry Colburn, 1850). Zero pagination gaps, zero duplicates, and zero Delete leaves across numbered pp. 8–369 (starting Ch. I on p. [7]), ending cleanly “THE END.” on p. 369. Rule 2: original English novel, 1852 (first ed. 1850). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource (author page links only to Google Books scans), Faded Page, Celebration of Women Writers, Online Books Page (lists only an 1850 German translation scan at HathiTrust), or quoted-phrase Google search (“He could no longer delude himself with the excuses he had made to Harry”: 0 hits). Rule 4: Open Library and Google show only 1850–1852 editions and POD scan replicas (Nabu Press, Palala Press). Rule 5: Anne Marsh-Caldwell (1791–1874) died over 70 years ago."
-  },
-  {
    "slug": "undercurrents-kimball",
    "title": "Undercurrents: A Novel",
    "author": "Richard B. Kimball",
@@ -3296,6 +3283,13 @@
    "year": 1892,
    "ia": "twoknapsacksnove00bell",
    "why": "Rule 3 (checked 2026-12-08): free digital reading edition available on Project Gutenberg (eBook #17532)."
+  },
+  {
+   "title": "The Wilmingtons: A Novel",
+   "author": "Anne Marsh-Caldwell",
+   "year": 1852,
+   "ia": "wilmingtonsnovel00mars",
+   "why": "Stage 1 contact-sheet inspection (2026-12-08) found a balanced +2/-2 defect in UIUC 1852 1-vol Parlour Library scan wilmingtonsnovel00mars: duplicate scans of pp. 332–333 (p0332–p0333) and missing printed pp. 358–359 between p0357 (p. 357) and p0358 (p. 360), with no alternate IA scan of the 1852 edition. Note: the 1850 3-vol London (Henry Colburn) first edition exists on IA as wilmingtonsnovel01mars/02mars/03mars (UIUC, 500 ppi) for future vetting."
   }
  ]
 }
