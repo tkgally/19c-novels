@@ -1,0 +1,70 @@
+{
+  "id": "our-first-families-anon",
+  "version": 1,
+  "date": "2026-12-08",
+  "title": "Our “First Families”",
+  "subtitle": "A Novel of Philadelphia Good Society",
+  "short_title": "Our “First Families”",
+  "authors": [
+    {
+      "name": "Anonymous",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "Whilt & Yost",
+  "year": 1855,
+  "edition_statement": "First edition (“By a Descendant of the ‘Pens’”)",
+  "setting": "Philadelphia, Pennsylvania, and Genoa, Italy",
+  "period": "Mid-19th century (c. 1850s)",
+  "subjects": [
+    "Philadelphia",
+    "Quakers",
+    "high society",
+    "satire",
+    "inheritance",
+    "crime",
+    "Genoa"
+  ],
+  "summary": "Published anonymously in Philadelphia in 1855 “by a Descendant of the ‘Pens,’” this satirical novel portrays fashionable and Quaker society in mid-nineteenth-century Philadelphia before moving to Genoa, Italy. The story follows the wealthy merchant Ira Henderson, his worldly nephew Edward Ingraham, the impoverished Wilmar siblings—Arthur, a struggling musician, and his sisters Helen and Kate—the French singer Madame de Saintfien, and the independent actress Mrs. Attarby through social ambition, financial ruin, and a murder investigation.",
+  "source": {
+    "ia_identifier": "ourfirstfamilies00phil",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": [0, 421, 422, 423, 424, 425]
+  },
+  "omitted_from_reading": "The publisher’s notice for the first edition preceding the title page and the printed table of contents are in the JSON only; the four trailing pages of publisher’s advertisements at the end of the volume were not transcribed.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "front",
+      "reading": false,
+      "title": "Notice for First Edition"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0011",
+      "kind": "preface",
+      "title": "Special Notice"
+    },
+    {
+      "at": "p0013",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p0015",
+      "kind": "contents"
+    }
+  ]
+}
