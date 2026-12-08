@@ -2546,9 +2546,11 @@
    "images": 446,
    "setting": "New York City (Wall Street)",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 650 ppi UIUC scan on IA (446 images; _jp2.zip, _scandata.xml, _djvu.txt; New York: Carleton / Leipzig: Tauchnitz, 1864, Seventh Edition; first published 1862 as Undercurrents of Wall-Street: A Romance of Business). Zero pagination gaps, zero duplicates, and zero Delete leaves across body pp. [7]–428, ending cleanly “THE END.” on p. 428 (leaf 434), followed by 6 pages of Carleton publisher advertisements. Rule 2: original English (American) novel, 1864 (first ed. 1862). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“I felt a certain sense of diminution as I walked up the stairs”: 0 hits). Rule 4: Open Library and Google show only 1860s editions and POD scan replicas (Forgotten Books, Legare Street Press, Kessinger; no Gregg/Arno/AMS or scholarly reset edition). Rule 5: Richard Burleigh Kimball (1816–1892) died over 70 years ago.",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   },
   {
    "slug": "in-crimes-disguise-milford",

@@ -1,0 +1,95 @@
+{
+ "id": "undercurrents-kimball",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "Undercurrents",
+ "subtitle": "A Novel",
+ "short_title": "Undercurrents",
+ "authors": [
+  {
+   "name": "Richard B. Kimball",
+   "sort": "Kimball, Richard B.",
+   "born": 1816,
+   "died": 1892
+  }
+ ],
+ "place": "New York",
+ "publisher": "Carleton",
+ "year": 1864,
+ "volumes": 1,
+ "edition_statement": "Seventh edition (first published 1862 as Undercurrents of Wall-Street: A Romance of Business)",
+ "setting": "New York City (Wall Street)",
+ "period": "1840s–1850s",
+ "subjects": [
+  "Wall Street",
+  "New York City",
+  "bankruptcy",
+  "commercial credit",
+  "business life"
+ ],
+ "summary": "First published in 1862 and issued here in its seventh edition by Carleton in New York in 1864, Undercurrents is a novel of business life in mid-nineteenth-century New York by the American lawyer, railway promoter, and novelist Richard Burleigh Kimball (1816–1892). Narrated in the first person by Charles E. Parkinson, a prosperous merchant ruined by a commercial panic in 1847, the story traces his fall from credit, his struggle to support his family as a basement Wall Street note-broker among usurers, promoters, and failing merchants, and the shifting fortunes of his household through the financial crisis of 1857. Period American spellings and punctuation are kept as printed.",
+ "source": {
+  "ia_identifier": "undercurrentsnov00kimb",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   445
+  ]
+ },
+ "ornaments": [
+  "p0009-1",
+  "p0435-1"
+ ],
+ "keep_hyphens": [
+  "p0088"
+ ],
+ "omitted_from_reading": "The half-title, the list of the author’s uniform works facing the title page, the printed table of contents, and the four pages of Carleton publisher’s advertisements at the end of the volume are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1864 seventh edition (New York: Carleton; Leipsic: Tauchnitz), originally published in 1862 as Undercurrents of Wall-Street: A Romance of Business.",
+  "One leaf (p0177, p. 171) was transcribed via local OCR with scan-verified corrections (ocr_fallback.py) after an automated recitation filter intervened during direct drafting, and was verified letter-by-letter against the scan.",
+  "Thirty-four unmistakable printer’s errors (turned or wrong-sort letters, dropped letters, wrong-sort stops, a doubled period, and mismatched quotation marks) are corrected and recorded in the JSON; one omitted page-end hyphen (questiona/ble, pp. 284–285) is restored on joining. Period American spellings (such as wont, any thing, every thing, every body, indorsed, segar, practise, pretence, offence, defenceless, marvellous, gayety, staid, meagre, Wall-street, New-York, and forebore) and original punctuation are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "part",
+   "title": "Part First"
+  },
+  {
+   "at": "p0149",
+   "kind": "part",
+   "title": "Part Second"
+  },
+  {
+   "at": "p0305",
+   "kind": "part",
+   "title": "Part the Last"
+  },
+  {
+   "at": "p0435",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisements"
+  }
+ ]
+}
