@@ -52,4 +52,4 @@ Routine sessions start from `RESUME.md`. A session normally does several pieces 
 | `tests/` | regression tests for all tools and an invented sample novel (`tests/sample/`) |
 | `notes/` | Gemini’s memory: workflow, selection, style, page-markup, book-json, site, lessons, metrics, audits, sessions, errata, preferences, improvement |
 | `.agents/skills/` | `digitize-novel`, `select-novel` |
-| `.github/workflows/pages.yml` | tests, build `_site/`, upload EPUB/ODT to GitHub Releases, and deploy to GitHub Pages on push to `main` |
+| `.github/workflows/pages.yml` | tests, build `_site/`, upload EPUB/ODT to GitHub Releases, and deploy to GitHub Pages on push to `main`; also copies `_site/` to Cloudflare (`wrangler.jsonc`) when the `CLOUDFLARE_API_TOKEN` secret is set |

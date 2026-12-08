@@ -1,0 +1,11 @@
+// Cloudflare Workers deployment of the built site (test copy, alongside GitHub Pages).
+// The Pages workflow builds _site/ and, when the CLOUDFLARE_API_TOKEN secret is set,
+// uploads it with `wrangler deploy`; only new or changed files are uploaded.
+{
+  "name": "forgotten-novels",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./_site",
+    "html_handling": "auto-trailing-slash"
+  }
+}
