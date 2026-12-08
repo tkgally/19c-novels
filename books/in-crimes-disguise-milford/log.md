@@ -4,7 +4,7 @@ IA: `incrimesdisguise00milf` (University of Toronto / Thomas Fisher Rare Book Li
 Eligibility: checked 2026-12-08 (recorded in `data/queue.json`): complete 1-volume 360 ppi University of Toronto scan on IA (`_jp2.zip`, `_scandata.xml`, `_djvu.txt`; London: Trischler and Company, 1890, Fifth Thousand); original 1890 English crime/mystery novel; not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or Google quoted-phrase search; no post-1914 non-POD print edition; published before 1914.
 
 ## Status
-Stage reached: Stage 2 complete (227/227 drafted & normalized; Stage 3 verify batches prepared) | Next step: Stage 3 Gemini Flash second-pass verification (`verify/batches/batch-01.md`..`batch-10.md`)
+Stage reached: Published v1 (2026-12-08) | Next step: none
 
 ## Page map
 - `p0000` colour card (hidden, omitted)
@@ -32,13 +32,17 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`..`sheet-06.jpg`), full PIL pixe
 ## Decisions
 - Transcribe contiguous book block `p0005`–`p0231` (227 leaves): gathering A (`p0005`–`p0012`: half-title, title page, contents, Introductory, and interspersed verso ads), narrative (`p0013`–`p0228`), and rear ad leaves (`p0229`–`p0231`). Exclude colour cards (`p0000`, `p0233`), outer wrappers (`p0001`, `p0232`), and front wrapper/inserted ads before the half-title (`p0002`–`p0004`).
 - `images/cover.jpg` cropped from full-size colour front pictorial wrapper `p0001` (crisp red display title “IN CRIME’S DISGUISE / BY F. C. MILFORD.” and colour sea-boat illustration). No illustrations or decorative ornaments occur in the novel text (`p0007`–`p0228`).
-- Omit handwritten reader/librarian notes (`p0005` pencil note, `p0228` “Stirling, December 1894—”), running headers, and bottom printer’s signatures (`B`, `C`, etc.).
+- Omit handwritten reader/librarian notes (`p0005` pencil note, `p0228` “Stirling, December 1894—”), running headers, drop-head title above Part I on `p0013`, commercial-advertisement engravings on non-reading leaves, and bottom printer’s signatures (`B`, `C`, etc.).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft | 2026-12-08 | Gemini Pro + `ocr_fallback.py` | 227 (`p0005`–`p0231`) | 220 Pro direct + 7 `ocr_fallback.py` (`p0223`–`p0229` after recitation blocks on `p0223`–`p0224`, 0 skipped patches); `check-draft` 227/227; normalized (92 files) |
+| Verify | 2026-12-08 | Gemini Flash (`flash`, 10 batches) | 227 (`p0005`–`p0231`) | `27` corrections applied (`0` skipped); `4` unjudged inline-markup edits verified on scans (`p0101` reverted to roman `the`; `p0113`, `p0147`, `p0228` kept) |
+| Judge | 2026-12-08 | Gemini Pro (`pro`, blind) | 4 pp (`5` spots) | `p0006`, `p0007` (×2), `p0017`, `p0034`; Stage 4 full-scan inspection standardized uniform small-size capitals on `p0007` |
+| Structure & verification | 2026-12-08 | Coordinator + worker | 227 | `worddiff.py` across 45,333 reading words confirmed `0` dropped lines/words; `8` crop-verified `[[corr]]` marks; `2` `keep_hyphens` (`p0028`, `p0034`); `18` reading divisions; rendered HTML verified |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-08 | `preflight PASS: in-crimes-disguise-milford v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, accents 3, rare-forms 3, serial-commas 2 — tools@d91e9727 2026-12-08` | Corpus sampled audits (`data/audits.json`) | First publication (97th published novel). |

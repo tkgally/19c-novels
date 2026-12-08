@@ -1,0 +1,116 @@
+{
+ "id": "in-crimes-disguise-milford",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "In Crime’s Disguise: A Novel",
+ "subtitle": "",
+ "short_title": "In Crime’s Disguise",
+ "authors": [
+  {
+   "name": "Fred C. Milford",
+   "sort": "Milford, Fred C."
+  }
+ ],
+ "place": "London",
+ "publisher": "Trischler and Company",
+ "year": 1890,
+ "volumes": 1,
+ "edition_statement": "Fifth Thousand",
+ "setting": "New York, the Atlantic Ocean, London, and Genoa",
+ "period": "1875–1885",
+ "subjects": [
+  "secret societies",
+  "blackmail",
+  "mistaken identity",
+  "London theatre",
+  "crime"
+ ],
+ "summary": "Written by English novelist Fred C. Milford and published in London in 1890, In Crime’s Disguise opens in New York in 1875. Wilfred Sullivan, a young Irish-American, is chosen by a secret political brotherhood to carry out an assassination. He flees the decree by sea, survives a shipwreck, and assumes another man’s identity. Ten years later in London, the successful dramatist William Escott is confronted by an American blackmailer who accuses him of being William Ffrench, a man linked to that past. As the plot threatens Escott’s marriage, his career, and his friend Lord Ravenscourt’s engagement to the singer Madame Francese, the confrontation moves from London to Genoa.",
+ "source": {
+  "ia_identifier": "incrimesdisguise00milf",
+  "contributor": "University of Toronto (Thomas Fisher Rare Book Library)",
+  "hidden_leaves": [
+   0,
+   233
+  ]
+ },
+ "omitted_from_reading": "The half-title, the printed table of contents, and the commercial and publisher’s advertisements (front-matter versos and rear leaves) are preserved in the JSON only; the outer wrappers and inserted wrapper advertisements are omitted.",
+ "keep_hyphens": [
+  "p0028",
+  "p0034"
+ ],
+ "notes_on_text": [
+  "Transcribed from the Fifth Thousand edition (London: Trischler and Company, 1890; University of Toronto / Thomas Fisher Rare Book Library copy on the Internet Archive). Seven pages (pp. 219–224 and rear advertisement leaf p0229, leaves p0223–p0229) were drafted via local Tesseract OCR corrected line by line against the scans by Gemini Pro (ocr_fallback.py) after an automated recitation filter blocked direct drafting on leaves p0223–p0224; all 227 transcribed leaves went through independent Gemini Flash second-pass proofreading, blind Gemini Pro judging, and magnified scan-crop verification.",
+  "Running headers, printer’s signatures, the repeated drop-head title (“IN CRIME’S DISGUISE.”) above Part I on p. [9] (p0013), commercial-advertisement engravings on non-reading leaves (p0006, p0012, p0229, and p0231), and handwritten library or reader notes (p0005, p0228) are omitted.",
+  "Original 1890 spellings, dialect, foreign phrases (such as “à son égard” and “Hôtel des Quatre Nations” alongside unaccented English “hotel”), and punctuation (including “CHAPTER V” without a full stop on p. 119 and “AT BAY.” on p. 165 beside “At Bay!” in the Contents) are kept as printed.",
+  "Eight unmistakable printer’s errors are corrected in the reading editions and recorded with their printed readings in the JSON: p. [4] (p0008, title-verso advertisement), “sof” → “soft” and “o” → “on”; p. 64 (p0068), “cahir” → “chair”; p. 74 (p0078), “to” → “Se” in “Se non è vero, è ben trovato,”; p. 97 (p0101), “gentle man’s” → “gentleman’s” (missing line-end hyphen); p. 128 (p0132), “that” → “that I” (dropped pronoun); p. 135 (p0139), “this?” → “this?”” (missing closing quotation mark); p. 147 (p0151), “Palaces” → “Palaces’” (missing closing single quotation mark)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0006",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Advertisements (half-title verso)"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Advertisement (title verso)"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0010",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisement"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Introductory"
+  },
+  {
+   "at": "p0012",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Advertisements (introductory verso)"
+  },
+  {
+   "at": "p0013",
+   "kind": "part",
+   "title": "Part I.—The Crime—1875"
+  },
+  {
+   "at": "p0055",
+   "kind": "part",
+   "title": "Part II.—In Its Disguise—1885"
+  },
+  {
+   "at": "p0229",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Advertisements"
+  }
+ ]
+}

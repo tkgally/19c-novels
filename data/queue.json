@@ -2556,9 +2556,11 @@
    "images": 234,
    "setting": "London and southern England",
    "period": "1875–1885",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi University of Toronto (Fisher Library) scan on IA (234 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Trischler and Company, 1890, Fifth Thousand). Zero pagination gaps, zero duplicates, and zero Delete leaves across numbered pp. 10–227; title page verified on leaf 13, narrative ends cleanly “THE END.” on p. 224 (followed by rear advertisements on pp. 225–227). Rule 2: original English crime/mystery novel, 1890. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“would be but little of a dilemma to her loving”: 0 hits). Rule 4: Open Library and Google show only the 1890 London edition and a POD scan replica (British Library Historical Print Editions, 2011). Rule 5: published before 1914 (1890).",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   },
   {
    "slug": "shipmates-in-sunshine-moore",
