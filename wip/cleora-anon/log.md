@@ -9,7 +9,7 @@ Eligibility: re-checked 2026-12-08:
 - Rule 5: Published before 1914 (1752).
 
 ## Status
-Stage reached: Stage 1 (scan verified, Drive cache uploaded, cover cropped, Pro draft batches prepared) | Next step: Gemini Pro drafting (`wip/cleora-anon/draft/batches/batch-01.md`–`batch-13.md`).
+Stage reached: Stage 2 (Pro draft complete & normalized, Flash verify batches prepared) | Next step: Gemini Flash second-pass verification (`wip/cleora-anon/verify/batches/batch-01.md`–`batch-13.md`).
 
 ## Page map
 - `p0000`: Half-title (`CLEORA: OR, The Fair Inconstant. A Recent and Authentic History.`, unnumbered `[i]`; typographic fleuron rules top and bottom)
@@ -34,6 +34,7 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`), strict inter
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-08 | Gemini Pro (`pro`) | 316 (`p0000`–`p0294`, `p0297`–`p0317`) | 13 batches, 0 recitation blocks, 0 missing/refused, 0 bad folios, 0 `〓`, 0 leftover `ſ`; `normalize.py` touched 161 files; all 12 batch boundaries + `p0294`→`p0297` verified continuous |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
