@@ -2268,9 +2268,11 @@
    "images": 408,
    "setting": "W—re (an English county) and London",
    "period": "Mid-18th century (c. 1760s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-07: Rule 1: complete 2-volume 400 ppi IA BIM scans (192 + 216 = 408 images; _jp2.zip, _scandata.xml, _djvu.txt for both; London: Printed for W. Nicoll and T. Durham, 1764; published anonymously as “By a Lady” and variously attributed to Susannah Gunning or Margaret Minifie; subtitle “Containing Curious and Interesting Memoirs of Several Persons of Fashion in W—re”). Zero pagination gaps and zero Delete leaves in scandata.xml across both volumes: Vol. I pp. [1]–179 (“End of the First Volume.”), Vol. II pp. [1]–214 (clean conclusion verified in _djvu.txt). Rule 2: original English domestic/society novel, 1764. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google search (“My heart bounded with joy at this obliging”: 0 hits). Rule 4: Open Library (OL11882702W, OL3211255W) and Google show only 1764 London/Dublin editions and no post-1914 non-POD print edition. Rule 5: published before 1914 (1764; both Susannah Gunning [1740–1800] and Margaret Minifie [1734–1803] died over 70 years ago).",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   },
   {
    "slug": "female-gamester-anon",
