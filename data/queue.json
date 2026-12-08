@@ -2411,9 +2411,11 @@
    "images": 202,
    "setting": "Tong Dsing, China",
    "period": "Late 19th to early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (202 images; _jp2.zip, _scandata.xml, _djvu.txt; Topeka, Kansas: Crane & Company, 1912; copyright 1912 by Thomas W. Houston, Chaplain of the Kansas State Penitentiary, Lansing, Kansas). Zero pagination gaps and zero Delete leaves in scandata.xml across numbered pp. 5–195 (leaves 9–199); title page, copyright, Table of Contents (Ch. I–X), and clean ending (“THE END”) on p. 195 verified in _djvu.txt. Rule 2: original American novel in English, 1912 (1700 <= 1912 <= 1913). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Online Books Page, or quoted-phrase Google search (“In spite of care and skill she failed rapidly”: 0 hits). Rule 4: Open Library (OL7721960W, OL24508101W) and Google show only the 1912 Crane & Company edition and modern POD scan replicas (Creative Media Partners, Franklin Classics, Clear Prints); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1912).",
-   "started": "2026-12-08"
+   "started": "2026-12-08",
+   "version": 1,
+   "published": "2026-12-08"
   },
   {
    "slug": "cleora-anon",
