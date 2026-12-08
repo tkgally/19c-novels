@@ -1,0 +1,473 @@
+{
+ "p0000": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] <sc>London</sc>:",
+   "replace": "[[center]] LONDON:",
+   "draft": "[[center]] <sc>London</sc>:",
+   "verified": "[[center]] LONDON:",
+   "context": "ngerous Examples.” ⏎  ⏎ [[right]] MADAME GENLIS. ⏎ </blockquote> ⏎  ⏎ [[center]] <sc>London</sc>: ⏎  ⏎ [[center]] <sc>Printed For The Author</sc>; ⏎  ⏎ [[center]] AN"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "[[center]] <sc>Printed For The Author</sc>;",
+   "replace": "[[center]] PRINTED FOR THE AUTHOR;",
+   "draft": "[[center]] <sc>Printed For The Author</sc>;",
+   "verified": "[[center]] PRINTED FOR THE AUTHOR;",
+   "context": "[[right]] MADAME GENLIS. ⏎ </blockquote> ⏎  ⏎ [[center]] LONDON: ⏎  ⏎ [[center]] <sc>Printed For The Author</sc>; ⏎  ⏎ [[center]] AND SOLD BY VERNOR AND HOOD, BIRCHIN-LANE. ⏎  ⏎ [[c"
+  }
+ ],
+ "p0024": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "I soon, after, dispatching",
+   "replace": "I soon after, dispatching",
+   "draft": "I soon, after, disp",
+   "verified": "I soon after, disp",
+   "context": "engths in <i>my old age</i>; but repentance comes too late. I soon, after, dispatching my last, offered myself in form to Mrs. Newborough, as a hu"
+  }
+ ],
+ "p0039": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "husband’s sake,",
+   "replace": "husband’s fake,",
+   "draft": "husband’s sake,",
+   "verified": "husband’s fake,",
+   "context": "e added, <i>he would watch me like cat does a mouse, for my husband’s sake,</i> who he idolizes—But indeed he shall not—To have a guard"
+  }
+ ],
+ "p0079": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Come, come, my sweet friend,",
+   "replace": "Come, come, my, sweet friend,",
+   "draft": "me, come, my sweet frien",
+   "verified": "me, come, my, sweet frien",
+   "context": "he thought the Dutchess of Wolsingham very <i>saving</i>.” ⏎  ⏎ Come, come, my sweet friend, away with those ugly scruples; a mind, like your’s, will te"
+  }
+ ],
+ "p0088": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the loss of <sc>peace of mind</sc>.",
+   "replace": "the loss of PEACE OF MIND.",
+   "draft": "the loss of <sc>peace of mind</sc>.",
+   "verified": "the loss of PEACE OF MIND.",
+   "context": "rrow, and unavailing repentance, remorse of conscience, and the loss of <sc>peace of mind</sc>. ⏎  ⏎ Consider all this, my beloved child, and then think if a m"
+  }
+ ],
+ "p0093": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "doleful countenance that",
+   "replace": "doleful countenence that",
+   "draft": "eful countenance that",
+   "verified": "eful countenence that",
+   "context": "ill do finely—Why every tale of sorrow that you hear, every doleful countenance that you see, will make you weep; why this is weakness, and <i>e"
+  }
+ ],
+ "p0098": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Oh! irresistible sorceress;",
+   "replace": "Oh! irresistable sorceress;",
+   "draft": "Oh! irresistible sorceres",
+   "verified": "Oh! irresistable sorceres",
+   "context": ", the whole universe, and wish all annihilated but Ophelia! Oh! irresistible sorceress; why did I ever behold you!—To live for nought but despair, "
+  }
+ ],
+ "p0101": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "in her countenance my very",
+   "replace": "in her countenence my very",
+   "draft": " her countenance my very",
+   "verified": " her countenence my very",
+   "context": " her roses restored; for if I perceive but the least change in her countenance my very heart bleeds.—I am interrupted. ⏎  ⏎ [[break]] ⏎  ⏎ [[center]] <i>I"
+  }
+ ],
+ "p0133": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "unhappy?”—“Oh, madam, have I",
+   "replace": "unhappy?”—“Ch, madam, have I",
+   "draft": "unhappy?”—“Oh, madam, ha",
+   "verified": "unhappy?”—“Ch, madam, ha",
+   "context": " you will kill yourself. Do, pray, cheer up: why are you so unhappy?”—“Oh, madam, have I not cause?”—“I do not know, child; come, make me your confi"
+  }
+ ],
+ "p0135": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[right]] “LEXINGTON.”",
+   "replace": "[[right]] “L<sc>exington</sc>.”",
+   "draft": "[[right]] “LEXINGTON.”",
+   "verified": "[[right]] “L<sc>exington</sc>.”",
+   "context": "ter]] “And remain, ⏎  ⏎ [[center]] “Your affectionate brother, ⏎  ⏎ [[right]] “LEXINGTON.” ⏎  ⏎ P. S. Attend to nothing the girl shall say. ⏎ "
+  }
+ ],
+ "p0141": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to the East-Indies. Oh, my God! when I",
+   "replace": "to the East-Indies. Ch, my God! when I",
+   "draft": "ast-Indies. Oh, my God! w",
+   "verified": "ast-Indies. Ch, my God! w",
+   "context": "d he then declared, that Mrs. Newborough had been sent over to the East-Indies. Oh, my God! when I thought of the sufferings of my poor girl, my intellects we"
+  }
+ ],
+ "p0158": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "and he pressed my hands",
+   "replace": "and he pressèd my hands",
+   "draft": "and he pressed my hands",
+   "verified": "and he pressèd my hands",
+   "context": " you doubt my love, or suppose me mercenary?—Oh! Polyxena;” and he pressed my hands to his lips, and I felt a tear drop on it. “Oh, Polyxena! c"
+  }
+ ],
+ "p0165": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "a crape robe, quite",
+   "replace": "a crapé robe, quite",
+   "draft": "a crape robe, quite",
+   "verified": "a crapé robe, quite",
+   "context": " with long sleeves, richly embroidered with coloured foils; a crape robe, quite loose, hung a little lower than her knees, this was edged w"
+  }
+ ],
+ "p0166": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "hold you in the light",
+   "replace": "hold you in thé light",
+   "draft": "ld you in the light",
+   "verified": "ld you in thé light",
+   "context": "sense.”—“I know you,” said the other coolly; “and therefore hold you in the light you merit.” ⏎ "
+  }
+ ],
+ "p0170": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Mr. Froome at table, and in a",
+   "replace": "Mr. Froome at table; and in a",
+   "draft": "ome at table, and in a",
+   "verified": "ome at table; and in a",
+   "context": "cted, Colonel Clifford; but what amazed me most, was to see Mr. Froome at table, and in a domino. I imagine it was the Duke’s whisper, that he should"
+  }
+ ],
+ "p0173": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Dutchess imparted to me, who",
+   "replace": "Dutchess imparted me, who",
+   "draft": "ss imparted to me, who",
+   "verified": "ss imparted me, who",
+   "context": "f the Duke, which I was a stranger to before; and which the Dutchess imparted to me, who heard it but last night. ⏎  ⏎ The mother of the Duke of Wolsing"
+  }
+ ],
+ "p0175": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "in despair; I must go",
+   "replace": "in despair; “I must go",
+   "draft": "in despair; I must go",
+   "verified": "in despair; “I must go",
+   "context": "ke an account of his lady having died suddenly. Polyxena is in despair; I must go and console her. ⏎  ⏎ [[center]] Farewell, ⏎  ⏎ [[right]] HENRIETTA"
+  }
+ ],
+ "p0190": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "with irresistible power,",
+   "replace": "with irresistless power,",
+   "draft": "ith irresistible power,",
+   "verified": "ith irresistless power,",
+   "context": ", ⏎ When awful silence unmolested reigns; ⏎ When Morpheus rules with irresistible power, ⏎ And peaceful slumbers wait on village swains. ⏎  ⏎ That hour to"
+  }
+ ],
+ "p0207": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "epistle——————————My",
+   "replace": "epistle———————————My",
+   "draft": "le——————————My",
+   "verified": "le———————————My",
+   "context": "na. ⏎  ⏎ So much for my misfortune; and now to answer your last epistle——————————My dearest Polyxena, your pathetic effusions wring my very sou"
+  }
+ ],
+ "p0216": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "me—a gentleman",
+   "replace": "me——a gentleman",
+   "draft": "me—a gentleman",
+   "verified": "me——a gentleman",
+   "context": "r? ⏎  ⏎ The lady, who had curtesied, came and seated herself by me—a gentleman saluted her by the name of Mrs. Burgess. ⏎ "
+  }
+ ],
+ "p1032": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "they looked very cool.",
+   "replace": "they looked very coel.",
+   "draft": "oked very cool.",
+   "verified": "oked very coel.",
+   "context": "pent the evening out, I was summoned to supper—I went down; they looked very cool. When the servant ⏎ "
+  }
+ ],
+ "p1043": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "England next week. My Henry",
+   "replace": "England next week, My Henry",
+   "draft": "nd next week. My Henry",
+   "verified": "nd next week, My Henry",
+   "context": "is girl, has none remaining for my darling. ⏎  ⏎ We set out for England next week. My Henry goes not with us, but joins us in February.——Adieu, dear He"
+  }
+ ],
+ "p1045": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "till his Grace returns.”",
+   "replace": "till his Grace returns.",
+   "draft": "ace returns.”",
+   "verified": "ace returns.",
+   "context": "t, and if so, to offer you the protection of Lady Fortesque till his Grace returns.” ⏎  ⏎ By this time I was somewhat recovered, returned him my tha"
+  }
+ ],
+ "p1080": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "ALL, all is over!",
+   "replace": "A<sc>ll</sc>, all is over!",
+   "draft": "ALL, all is ove",
+   "verified": "A<sc>ll</sc>, all is ove",
+   "context": "itle]] Stolina Lucchesini to the Marchioness dell’ Orsino. ⏎  ⏎ ALL, all is over! My Lord Fortesque is returned, my uncle is no more, and his"
+  }
+ ],
+ "p1081": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "strange also that a",
+   "replace": "strange alfo that a",
+   "draft": "strange also that a",
+   "verified": "strange alfo that a",
+   "context": "ned, and am yet full of doubts and perplexities. I think it strange also that a woman of her rank, who scarce exists out of the metropolis,"
+  }
+ ],
+ "p1084": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "FORGIVE, madam,",
+   "replace": "F<sc>orgive</sc>, madam,",
+   "draft": "FORGIVE, madam,",
+   "verified": "F<sc>orgive</sc>, madam,",
+   "context": "btitle]] Stolina Lucchesini to the Dutchess of Wolsingham. ⏎  ⏎ FORGIVE, madam, the solicitations of the most wretched and unfortunate of b"
+  }
+ ],
+ "p1086": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "I <sc>a</sc>m at a loss,",
+   "replace": "I Am at a loss,",
+   "draft": "I <sc>a</sc>m at a loss,",
+   "verified": "I Am at a loss,",
+   "context": "ubtitle]] The Dutchess of Wolsingham to Stolina Luchesini. ⏎  ⏎ I <sc>a</sc>m at a loss, madam, to answer the letter with which you have favoured me"
+  }
+ ],
+ "p1092": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "DAMNATION! if a man",
+   "replace": "D<sc>amnation</sc>! if a man",
+   "draft": "DAMNATION! if a man",
+   "verified": "D<sc>amnation</sc>! if a man",
+   "context": "r XXV. ⏎  ⏎ [[subtitle]] Lord Hastings to Sir Herbert Bedford. ⏎  ⏎ DAMNATION! if a man was to study plotting the whole of his life—if he was to ma"
+  }
+ ],
+ "p1095": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "I <sc>a</sc>ddress myself",
+   "replace": "I Address myself",
+   "draft": "I <sc>a</sc>ddress mysel",
+   "verified": "I Address mysel",
+   "context": "itle]] Stolina Lucchesini to the Marchioness dell’ Orsino. ⏎  ⏎ I <sc>a</sc>ddress myself to you, Antonia, but the transcript of my wretched soul wil"
+  }
+ ],
+ "p1096": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "know not his reason for this",
+   "replace": "know not his reafon for this",
+   "draft": " not his reason for this",
+   "verified": " not his reafon for this",
+   "context": "[[page 93]] ⏎  ⏎ [[cont]]he says.—I know not his reason for this removal—I fear every thing, and have no hope. ⏎  ⏎ The lady of "
+  }
+ ],
+ "p1098": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "I <sc>a</sc>ccept your symphathy,",
+   "replace": "I Accept your symphathy,",
+   "draft": "I <sc>a</sc>ccept your s",
+   "verified": "I Accept your s",
+   "context": "I. ⏎  ⏎ [[subtitle]] Lady Theodosia Belmont to Miss Montacute. ⏎  ⏎ I <sc>a</sc>ccept your symphathy, dear Cecilia, for in truth I am most wretched;—Lexington ha"
+  }
+ ],
+ "p1100": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "YOU have assured me,",
+   "replace": "Y<sc>ou</sc> have assured me,",
+   "draft": "YOU have assure",
+   "verified": "Y<sc>ou</sc> have assure",
+   "context": "] The Earl of Lexington to Lady Theodosia Matilda Belmont. ⏎  ⏎ YOU have assured me, your love for me exceeded every thing in the world. Now, th"
+  }
+ ],
+ "p1121": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "general eclaircissement took",
+   "replace": "general eclaircissèment took",
+   "draft": "l eclaircissement took",
+   "verified": "l eclaircissèment took",
+   "context": " my feelings were to great for utterance.—On this evening a general eclaircissement took place—I related every occurrence of my life—and the Dutches"
+  }
+ ],
+ "p1126": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "in the first place, she stands",
+   "replace": "in the first place. she stands",
+   "draft": " first place, she stands",
+   "verified": " first place. she stands",
+   "context": "e Duke to England.—This girl has strong claims on my heart; in the first place, she stands as it were alone in the world, without a friend or relative"
+  }
+ ],
+ "p1127": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "I am interrupted — — — — — — — — — — I should have",
+   "replace": "I am interrupted — — — — — — — — — — — I should have",
+   "draft": "— — — — — — I should hav",
+   "verified": "— — — — — — — I should hav",
+   "context": "—Ah, Henrietta, I sicken at the thoughts of what’s to come! I am interrupted — — — — — — — — — — I should have informed you of the conversation which took place between m"
+  }
+ ],
+ "p1136": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "—————She is come!",
+   "replace": "————She is come!",
+   "draft": "—————She is c",
+   "verified": "————She is c",
+   "context": "orse than the most wretched confirmation——————— ⏎  ⏎ [[break]] ⏎  ⏎ —————She is come! This heiress! this divinity! this idol is arrived! Lay stil"
+  }
+ ],
+ "p1153": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "—looks—sighs and",
+   "replace": "—looks—fighs and",
+   "draft": "—looks—sighs and",
+   "verified": "—looks—fighs and",
+   "context": "r marriage, and then, confound their reproaches, it is tears—looks—sighs and hysterics, and the whole train of humbuging finesse. ⏎ "
+  }
+ ],
+ "p1187": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "other for the sake of my",
+   "replace": "other for the fake of my",
+   "draft": "her for the sake of my",
+   "verified": "her for the fake of my",
+   "context": "as the wretch who had deserted one child, and destroyed the other for the sake of my own interest. ⏎  ⏎ Ah! what a dreadful picture is this—how glow"
+  }
+ ],
+ "p1215": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "glorious saviour, consent",
+   "replace": "glorious faviour, consent",
+   "draft": "glorious saviour, cons",
+   "verified": "glorious faviour, cons",
+   "context": "lfil it.”—“Indeed!” returned she with extacy, “oh, then, my glorious saviour, consent to name the day at once. Henry must be a stranger to it—it "
+  }
+ ],
+ "p1233": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "at the houfe of",
+   "replace": "at the house of",
+   "draft": "at the houfe of",
+   "verified": "at the house of",
+   "context": " was on the Monday that I saw my sweet unfortunate Stolina, at the houfe of ⏎ "
+  }
+ ],
+ "p1236": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "despair,—“she is dead then!”",
+   "replace": "despair,—“the is dead then!”",
+   "draft": "despair,—“she is dead t",
+   "verified": "despair,—“the is dead t",
+   "context": "ther!”—exclaimed I, clasping my hands in the most agonizing despair,—“she is dead then!”—“Lexing- ⏎ "
+  }
+ ],
+ "p1239": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "whole houfe, and",
+   "replace": "whole house, and",
+   "draft": "whole houfe, and",
+   "verified": "whole house, and",
+   "context": " to Grosvenor Square. The very porter was an epitome of the whole houfe, and prepared me for what I had to expect. ⏎  ⏎ The good old steward"
+  }
+ ]
+}
