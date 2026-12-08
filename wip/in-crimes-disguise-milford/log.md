@@ -4,7 +4,7 @@ IA: `incrimesdisguise00milf` (University of Toronto / Thomas Fisher Rare Book Li
 Eligibility: checked 2026-12-08 (recorded in `data/queue.json`): complete 1-volume 360 ppi University of Toronto scan on IA (`_jp2.zip`, `_scandata.xml`, `_djvu.txt`; London: Trischler and Company, 1890, Fifth Thousand); original 1890 English crime/mystery novel; not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or Google quoted-phrase search; no post-1914 non-POD print edition; published before 1914.
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cached, cover cropped, draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`batches/batch-01.md`..`batch-10.md`)
+Stage reached: Stage 2 complete (227/227 drafted & normalized; Stage 3 verify batches prepared) | Next step: Stage 3 Gemini Flash second-pass verification (`verify/batches/batch-01.md`..`batch-10.md`)
 
 ## Page map
 - `p0000` colour card (hidden, omitted)
@@ -37,6 +37,7 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`..`sheet-06.jpg`), full PIL pixe
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-08 | Gemini Pro + `ocr_fallback.py` | 227 (`p0005`–`p0231`) | 220 Pro direct + 7 `ocr_fallback.py` (`p0223`–`p0229` after recitation blocks on `p0223`–`p0224`, 0 skipped patches); `check-draft` 227/227; normalized (92 files) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
