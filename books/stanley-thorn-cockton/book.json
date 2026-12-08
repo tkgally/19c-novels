@@ -1,7 +1,7 @@
 {
  "id": "stanley-thorn-cockton",
- "version": 1,
- "date": "2026-11-29",
+ "version": 2,
+ "date": "2026-12-08",
  "title": "Stanley Thorn",
  "subtitle": "",
  "short_title": "Stanley Thorn",
@@ -91,6 +91,11 @@
    "version": 1,
    "date": "2026-11-29",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-08",
+   "note": "Restored printed Cockney dialect ‘vithout’ on Vol. II p. 13 (p1023), found in Quality Audit #3."
   }
  ],
  "divisions": [

@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [look (15)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p2043: … a nice assort-|ment of candle-… (hyphen removed; check)
             - hyphen join at p2170: …aim her unmiti-|gatedly and dec… (hyphen removed; check)
@@ -41,6 +40,10 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (3)] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+            - p0013: centered text 'STANLEY THORN.' above '# Chapter I.'
+            - p1011: centered text 'STANLEY THORN.' above '# Chapter I.'
+            - p2011: centered text 'STANLEY THORN.' above '# Chapter I.'
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
@@ -53,28 +56,41 @@
             - soiree: soiree (p0155); soirée (p0157, p0163, p0164, p0165, p0166, p0170…)
 [ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
             - p2321: “th” in …tered into the spirit of th…
-[look (20)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p2035: “hitter” — “bitter” is common (122)
-            - p2089: “eally” — “really” is common (537; a letter dropped or transposed?)
-            - p2164: “thees” — “these” is common (1000; a letter dropped or transposed?)
-            - p2241: “throwin” — “throwing” is common (58; a letter dropped or transposed?)
-            - p2241: “learnin” — “learning” is common (44; a letter dropped or transposed?)
-            - p1109: “magination” — “imagination” is common (90; a letter dropped or transposed?)
-            - p1165: “sec” — “see” is common (1658)
-            - p1202: “settin” — “setting” is common (50; a letter dropped or transposed?)
-            - p0025: “fightin” — “fighting” is common (91; a letter dropped or transposed?)
-            - p0026: “comfor” — “comfort” is common (167; a letter dropped or transposed?)
-            - p0068: “frend” — “friend” is common (841; a letter dropped or transposed?)
-            - p0127: “inted” — “intend” is common (51; a letter dropped or transposed?)
-            - p0134: “appened” — “happened” is common (160; a letter dropped or transposed?)
-            - p0138: “fortun” — “fortune” is common (187; a letter dropped or transposed?)
-            - p0174: “magine” — “imagine” is common (84; a letter dropped or transposed?)
-            - p0204: “smilin” — “smiling” is common (86; a letter dropped or transposed?)
-            - p0207: “drawin” — “drawing” is common (170; a letter dropped or transposed?)
-            - p0214: “pertend” — “pretend” is common (46; a letter dropped or transposed?)
-            - p0246: “percisely” — “precisely” is common (64; a letter dropped or transposed?)
-            - p0248: “certinly” — “certainly” is common (287; a letter dropped or transposed?)
+[look (31)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p2089: “eally” — “really” is common (3196; a letter dropped or transposed?)
+            - p2163: “fay” — “say” is common (9755)
+            - p2163: “beforehan” — “beforehand” is common (60; a letter dropped or transposed?)
+            - p2164: “thees” — “these” is common (6786; a letter dropped or transposed?)
+            - p2245: “woodn” — “wooden” is common (171; a letter dropped or transposed?)
+            - p2258: “polis” — “polish” is common (61; a letter dropped or transposed?)
+            - p1082: “winnin” — “winning” is common (157; a letter dropped or transposed?)
+            - p1109: “magination” — “imagination” is common (638; a letter dropped or transposed?)
+            - p1160: “consumate” — “consummate” is common (52; a letter dropped or transposed?)
+            - p1194: “blowin” — “blowing” is common (73; a letter dropped or transposed?)
+            - p1195: “arness” — “harness” is common (46; a letter dropped or transposed?)
+            - p1209: “boney” — “honey” is common (83)
+            - p1260: “ketching” — “sketching” is common (51; a letter dropped or transposed?)
+            - p1260: “providin” — “providing” is common (50; a letter dropped or transposed?)
+            - p1263: “cuttin” — “cutting” is common (168; a letter dropped or transposed?)
+            - p1280: “arrangin” — “arranging” is common (111; a letter dropped or transposed?)
+            - p0026: “comfor” — “comfort” is common (1058; a letter dropped or transposed?)
+            - p0027: “ungry” — “hungry” is common (218; a letter dropped or transposed?)
+            - p0027: “unger” — “hunger” is common (95; a letter dropped or transposed?)
+            - p0127: “stablish” — “establish” is common (111; a letter dropped or transposed?)
+            - p0134: “appened” — “happened” is common (1188; a letter dropped or transposed?)
+            - p0138: “fortun” — “fortune” is common (1580; a letter dropped or transposed?)
+            - p0157: “biled” — “boiled” is common (61; a letter dropped or transposed?)
+            - p0158: “sarce” — “farce” is common (52)
+            - p0174: “magine” — “imagine” is common (753; a letter dropped or transposed?)
+            - p0204: “smilin” — “smiling” is common (858; a letter dropped or transposed?)
+            - p0205: “offerin” — “offering” is common (223; a letter dropped or transposed?)
+            - p0214: “pertend” — “pretend” is common (207; a letter dropped or transposed?)
+            - p0246: “percisely” — “precisely” is common (231; a letter dropped or transposed?)
+            - p0248: “certinly” — “certainly” is common (1889; a letter dropped or transposed?)
+            - p0251: “scort” — “escort” is common (137; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …mes by Richard Bentley in 1841, this edition combines all three volumes into one and includes the fifteen…
             - book.json notes_on_text: …canned on the Internet Archive, the binder transposed the sheets of Volume I and Volume III after pag…
@@ -83,9 +99,10 @@
             - p0068: “at It” in …an noboddy dont git fat at It speshly as thymes…
 [ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
             - p2290: “tem. he” in …nt took his arm pro tem. he began to notic…
-[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: check whether the brackets themselves are roman
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
 [ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
             - p2144→p2145: …quite a mistake.” | “A mistake,” cried…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: stanley-thorn-cockton v1 — 0 to fix, 0 waived; to look at: hyphen-joins 15, folios 2, accents 6, misprints 1, rare-forms 20, serial-commas 3, missing-stop 1, lowercase-after-stop 1, catchwords 1 — tools@5b17065 2026-11-29
+preflight PASS: stanley-thorn-cockton v2 — 0 to fix, 0 waived; to look at: hyphen-joins 15, folios 2, drop-head-title 3, accents 6, misprints 1, rare-forms 31, serial-commas 3, missing-stop 1, lowercase-after-stop 1, catchwords 1 — tools@302f7049 2026-12-08

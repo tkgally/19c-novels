@@ -3623,6 +3623,1376 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-003",
+   "date": "2026-12-08",
+   "seed": "audit-003-2026-12-08",
+   "corpus_books": 91,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 9930,
+    "published_errors": 1,
+    "ambiguous": 1,
+    "retrans_errors": 3,
+    "rate_per_1000": 0.101,
+    "ci95_low": 0.0,
+    "ci95_high": 0.561,
+    "poisson_ci95": [
+     0.003,
+     0.561
+    ],
+    "bootstrap_ci95": [
+     0.0,
+     0.319
+    ],
+    "by_category": {
+     "misread-letter": 1
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1192,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       3.095
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 1453,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.539
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2232,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.653
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1589,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.322
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1769,
+      "errors": 1,
+      "rate_per_1000": 0.565,
+      "ci95": [
+       0.014,
+       3.15
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1695,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.176
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "fashionable-friend-bonhote",
+     "version": 1,
+     "year": 1773,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 604,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.107
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "year": 1825,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 985,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.745
+    },
+    {
+     "slug": "loves-old-sweet-song-bingham",
+     "version": 1,
+     "year": 1912,
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 798,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.623
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 1,
+     "year": 1841,
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 971,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.03,
+     "ci95_low": 0.026,
+     "ci95_high": 5.738
+    },
+    {
+     "slug": "mr-salt-payne",
+     "version": 1,
+     "year": 1903,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 928,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.975
+    },
+    {
+     "slug": "contessas-sister-teall",
+     "version": 1,
+     "year": 1911,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 767,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.809
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "year": 1813,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 607,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.077
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "year": 1773,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 585,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.306
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "year": 1853,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 717,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.145
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "year": 1848,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 736,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.012
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "year": 1872,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 748,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.932
+    },
+    {
+     "slug": "bluegrass-and-wattle-bayne",
+     "version": 1,
+     "year": 1909,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 1484,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.486
+    }
+   ],
+   "errors": [
+    {
+     "slug": "stanley-thorn-cockton",
+     "page": "p1023",
+     "stratum": "older:modern_direct",
+     "category": "misread-letter",
+     "published": "without",
+     "print": "vithout",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clearly printed with initial 'v' ('vithout') in Cockney dialect, matching the 'v' in 'never' on the line below."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "fashionable-friend-bonhote",
+     "version": 1,
+     "page": "p1146",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 116,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fashionable-friend-bonhote",
+     "version": 1,
+     "page": "p0011",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 148,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p0117",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 150,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p1178",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p1013",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 130,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-salt-payne",
+     "version": 1,
+     "page": "p0210",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 214,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "bluegrass-and-wattle-bayne",
+     "version": 1,
+     "page": "p0034",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 307,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 1,
+     "page": "p1023",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 205,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p1228",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-salt-payne",
+     "version": 1,
+     "page": "p0079",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 216,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p1162",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 117,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 1,
+     "page": "p0017",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 188,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p0172",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 141,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p0177",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contessas-sister-teall",
+     "version": 1,
+     "page": "p0038",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 160,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fashionable-friend-bonhote",
+     "version": 1,
+     "page": "p1119",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 115,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loves-old-sweet-song-bingham",
+     "version": 1,
+     "page": "p0046",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 166,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 1,
+     "page": "p1297",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 182,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "bluegrass-and-wattle-bayne",
+     "version": 1,
+     "page": "p0166",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 285,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-salt-payne",
+     "version": 1,
+     "page": "p0135",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 197,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0259",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 203,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p1113",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0060",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 184,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p0205",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 140,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p1040",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 149,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loves-old-sweet-song-bingham",
+     "version": 1,
+     "page": "p0044",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 157,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-salt-payne",
+     "version": 1,
+     "page": "p0151",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 219,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p0116",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 125,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loves-old-sweet-song-bingham",
+     "version": 1,
+     "page": "p0278",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "bluegrass-and-wattle-bayne",
+     "version": 1,
+     "page": "p0074",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 302,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 1,
+     "page": "p0185",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 204,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contessas-sister-teall",
+     "version": 1,
+     "page": "p0198",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 36,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0146",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p1184",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 115,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 195,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p0201",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 37,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fashionable-friend-bonhote",
+     "version": 1,
+     "page": "p0181",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 134,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loves-old-sweet-song-bingham",
+     "version": 1,
+     "page": "p0255",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 182,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1221",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 209,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contessas-sister-teall",
+     "version": 1,
+     "page": "p0154",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 179,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 1,
+     "page": "p1157",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p0003",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 105,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p0258",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 152,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "bluegrass-and-wattle-bayne",
+     "version": 1,
+     "page": "p0227",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 301,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p1064",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 140,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contessas-sister-teall",
+     "version": 1,
+     "page": "p0055",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 211,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "bluegrass-and-wattle-bayne",
+     "version": 1,
+     "page": "p0050",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 289,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-salt-payne",
+     "version": 1,
+     "page": "p0226",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 82,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p0105",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 149,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p1208",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p0193",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 155,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p1077",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 151,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fashionable-friend-bonhote",
+     "version": 1,
+     "page": "p1091",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 91,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 1
+    },
+    {
+     "slug": "contessas-sister-teall",
+     "version": 1,
+     "page": "p0106",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 181,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p0257",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p0015",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 118,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p0292",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p0180",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 139,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p1021",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 155,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loves-old-sweet-song-bingham",
+     "version": 1,
+     "page": "p0158",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 150,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

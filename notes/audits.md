@@ -8,6 +8,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 |---|---|---|---:|---|---:|---:|---:|---|---|
 | `audit-001` | 2026-12-06 | `audit-001-2026-12-06` | 70 | 96 pp. (12 books × 8) | 22,320 | 5 (1 reading-text, 1 false `[[corr]]`, 3 unmarked `[[corr]]`) | 8 | **0.22** (0.05–0.52) | Pro (96 pp.) + Flash paired (48 pp.) |
 | `audit-002` | 2026-12-06 | `audit-002-2026-12-06` | 80 | 60 pp. (12 books × 5) | 10,347 | 5 (0 word/letter; 4 2-em dashes, 1 `<sc>` possessive) | 3 | **0.48** (0.00–1.26) | Pro (60 pp.) |
+| `audit-003` | 2026-12-08 | `audit-003-2026-12-08` | 91 | 60 pp. (12 books × 5) | 9,930 | 1 (1 reading-text dialect letter) | 1 | **0.10** (0.00–0.56) | Pro (60 pp.) |
 
 ---
 
@@ -107,3 +108,44 @@ Running log of periodic stratified sampled re-transcription audits across publis
 - All 5 confirmed errors fixed and republished as v2 (`hermit-minifie`, `valentine-anon`, `singleton-fontenoy-hannay`; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Updated `prompts/_rules.md` (and rebuilt `prompts/transcribe.md` and `prompts/verify.md`) to distinguish visibly double-length 2-em dashes (`——`) from single em-dashes (`—`) and to include small-capital possessive `’s` inside `<sc>…</sc>`.
 - Cumulative corpus audits (`audit-001` + `audit-002`): 10 confirmed errors across 156 pages (32,667 words) = **0.31 / 1,000 words** (only **1** reader-visible word error across 32,667 audited words = **0.031 / 1,000 words**; **0** errors across all 10 clean-scan books / 11,953 words). Next audit (`audit-003`, 60 pp.) due at **90 published novels**.
+
+---
+
+## Audit #3 (`audit-003`, 2026-12-08)
+
+- **Seed:** `audit-003-2026-12-08` (reproducible via `tools/quality_audit.py sample --id audit-003 --seed audit-003-2026-12-08 --date 2026-12-08 --books-per-stratum 2 --pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 91 published books (**9,930 words**), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`) and across scan-noise quantiles (5 IA contributor libraries: Boston Public Library, British Library, Library of Congress, UIUC, University of Toronto; visual scan quality: 5 `clean`, 5 `moderate`, 2 `rough`). Re-transcription: Gemini Pro (`52/60` direct, `8/60` = `13.3%` recitation-blocked routed cleanly through `ocr_fallback.py` with `0` skipped patches; `56/60` = `93.3%` exact full-markup match pages, up from `82.3%` in Audit #1 and `85.0%` in Audit #2).
+- **Headline result:** **1 confirmed published error** in 9,930 words = **0.10 errors per 1,000 words** (95% CI **0.00–0.56**; exact Poisson `0.00–0.56`, book-level cluster bootstrap `0.00–0.32`).
+  - **Reader-visible reading-edition text error:** **1** (`0.10` per 1,000 words): `stanley-thorn-cockton` `p1023` (Vol. II p. 13), Cockney dialect `vithout` normalized to `without` (`…yer see, vithout betraying confidence…`, confirmed on 4× crop against `never` on the line below).
+  - **Unmarked printer’s typos, spurious `[[corr]]` marks, punctuation/dash, or inline-markup errors:** **0** across all 9,930 words.
+- **Ambiguous spots:** 1 (`fashionable-friend-bonhote` `p1091`, blank line vs. no blank line between `# Letter XLIV.` and `[[subtitle]]`, which `compile_book.py` parses identically).
+- **Re-transcription errors (false alarms):** 3 (all verified against 4×/8× scan crops: dropped paragraph break on `contessas-sister-teall` `p0055`, `<sc>Why</sc>` for drop-initial + full-height capitals `WHY` on `fashionable-friend-bonhote` `p1091`, and `he` for lightly-inked/worn `b` in `be` on `nelly-armstrong-whitehead` `p0292`).
+- **Errors by scan quality:** `clean` (5 books, 3,958 words): **0** (`0.00`/1k); `moderate` (5 books, 4,780 words): **1** (`0.21`/1k); `rough` (2 books, 1,192 words): **0** (`0.00`/1k).
+- **Adjudication verification:** All 5 diff spots independently inspected on 4× crops (and 8× zoom for `p0057#1`); 0 adjudicator overrides needed.
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `misread-letter` | 1 | 100% | `stanley-thorn-cockton` `p1023` (`without` for printed Cockney dialect `vithout`) |
+
+### Per-book results
+
+| Book | Stratum | Scan quality | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---|---:|---:|---:|---:|---|---|
+| `fashionable-friend-bonhote` (1773, v1) | `older:early` | moderate | 5 | 604 | 0 | 0.00 | 0.00–6.11 | — |
+| `story-of-a-life-sherer` (1825, v1) | `older:early` | moderate | 5 | 985 | 0 | 0.00 | 0.00–3.75 | — |
+| `loves-old-sweet-song-bingham` (1912, v1) | `older:modern_direct` | clean | 5 | 798 | 0 | 0.00 | 0.00–4.62 | — |
+| `stanley-thorn-cockton` (1841, v1) | `older:modern_direct` | moderate | 5 | 971 | 1 | 1.03 | 0.03–5.74 | v2 |
+| `mr-salt-payne` (1903, v1) | `older:modern_fallback` | clean | 5 | 928 | 0 | 0.00 | 0.00–3.98 | — |
+| `contessas-sister-teall` (1911, v1) | `older:modern_fallback` | clean | 5 | 767 | 0 | 0.00 | 0.00–4.81 | — |
+| `strathmay-scott` (1813, v1) | `newer:early` | rough | 5 | 607 | 0 | 0.00 | 0.00–6.08 | — |
+| `sentimental-spy-anon` (1773, v1) | `newer:early` | rough | 5 | 585 | 0 | 0.00 | 0.00–6.31 | — |
+| `nelly-armstrong-whitehead` (1853, v1) | `newer:modern_direct` | clean | 5 | 717 | 0 | 0.00 | 0.00–5.14 | — |
+| `privateer-anon` (1848, v1) | `newer:modern_direct` | moderate | 5 | 736 | 0 | 0.00 | 0.00–5.01 | — |
+| `sedgeborough-world-farebrother` (1872, v1) | `newer:modern_fallback` | clean | 5 | 748 | 0 | 0.00 | 0.00–4.93 | — |
+| `bluegrass-and-wattle-bayne` (1909, v1) | `newer:modern_fallback` | moderate | 5 | 1,484 | 0 | 0.00 | 0.00–2.49 | — |
+
+### Follow-through
+- Confirmed error fixed and republished as v2 (`stanley-thorn-cockton`; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` + `audit-002` + `audit-003`): **11 confirmed errors** across 216 pages (**42,597 words**) = **0.26 / 1,000 words** (only **2** reader-visible word/letter errors across 42,597 audited words = **0.047 / 1,000 words**; **0** errors across all 15 clean-scan books / 15,911 words). Next audit (`audit-004`, 60 pp.) due at **100 published novels**.
