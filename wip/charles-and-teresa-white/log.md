@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_charles-and-teresa-an-o_white-joseph-novelist_1774` 
 Eligibility: checked 2026-12-08 (see `data/queue.json`): original English epistolary historical novel published in Dublin in 1774 (Printed by Messrs. J. Williams, J. A. Husband, T. Walker, and C. Jenkin). Complete 800 ppi scan with `_jp2.zip`, `_scandata.xml`, and `_djvu.txt`. Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or web search; no post-1914 non-POD print edition; published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (scan check passed, cached in Drive, cover/ornament cropped, Stage 2 draft batches prepared) | Next step: Stage 2 Pro drafting.
+Stage reached: Stage 2 complete (252/252 Pro direct drafts checked & normalized; Stage 3 Flash verify batches prepared) | Next step: Stage 3 Flash second-pass verification.
 
 ## Page map
 - `p0000`: Half-title (`CHARLES and TERESA. / AN ORIGINAL / N O V E L.`; top-right MS shelfmark `1487. aaa. 5.` omitted)
@@ -30,6 +30,7 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), full PIL pap
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-08 | Gemini Pro (`pro`, 11 batches) | 252 (`p0000`–`p0208`, `p0211`–`p0253`) | 252/252 Pro direct complete, 0 recitation blocks, 0 fallback pages, 0 `〓`; `normalize.py` changed 59 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
