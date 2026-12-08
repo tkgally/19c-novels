@@ -1,0 +1,81 @@
+{
+ "id": "female-politician-anon",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "The Female Politician: or, The Statesman Unmask’d",
+ "subtitle": "A Novel",
+ "short_title": "The Female Politician",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "S. Huddlestone; J. Wilford",
+ "year": 1733,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "France",
+ "period": "Early 18th century",
+ "subjects": [
+  "court intrigue",
+  "marriage plots",
+  "18th-century France",
+  "ambition",
+  "family fortunes"
+ ],
+ "summary": "Published anonymously in London in 1733 as “By the Author of The Prude” and dedicated to the Countess of Cardigan, The Female Politician: or, The Statesman Unmask’d is a short prose novel set in France. Left a widow with a small estate and three children, Madam De Bassonville remains at court and schemes to advance her family through advantageous marriages. Her plans become entangled with the powerful statesman Mecænas, his son De Amie, the wealthy heiress Mademoiselle La Mode, the virtuous Amiana, her daughters Flavia and Charlot, and her son the Chevalier De Bassonville (known to Amiana as Bellmont), leading through a masquerade, rivalries, and an attempted abduction before the statesman’s designs are exposed.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-female-politician-o_author-of-the-prude_1733",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "ornaments": [
+  "p0004-1",
+  "p0008-1",
+  "p0011-1",
+  "p0012-1",
+  "p0101-1"
+ ],
+ "omitted_from_reading": "The half-title leaf is in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously as “By the Author of The Prude” and transcribed from the 1733 London first edition printed for S. Huddlestone and sold by J. Wilford (Harvard College Library copy via the Internet Archive microfilm scan), including its five decorative woodcut headpieces and tailpieces.",
+  "The printer’s long s (ſ) is modernized to s, and running titles, catchwords, printer’s signatures, manuscript library shelfmarks, and the Harvard College Library Dexter Fund stamp are omitted. Eighteenth-century spellings, capitalization, and punctuation (including “Françe” with a printed cedilla on p. 14, the name shift “De Aviline” to “De Aveline,” and period forms such as “persue,” “oftner,” “softned,” “wearisom,” “rased,” “alass,” and “Heroe”) are preserved as printed.",
+  "Eight unmistakable printer’s errors (“Chalot” for “Charlot” on p. 3, “petfectly” on p. 13, “poiite” on p. 26, “mnch” on p. 29, “cteates” on p. 38, “rhe” on p. 50, “unsupecting” on p. 71, and the trailing comma in “amiable Ladies,” at the end of p. 90) are corrected in the reading editions and recorded with their original readings in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0004",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0008",
+   "kind": "preface",
+   "title": "A Letter from a Gentleman to the Bookseller"
+  },
+  {
+   "at": "p0012",
+   "kind": "chapter",
+   "title": "The Female Politician"
+  }
+ ]
+}

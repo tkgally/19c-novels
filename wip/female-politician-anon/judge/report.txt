@@ -1,6 +1,0 @@
-judge gemini-pro: 10 spots on 6 pages: {'verified': 7, 'draft': 3}
-p0012 #1 [verified, sure: high] draft '12-1.jpg]]\n\nMADAM' | verified '12-1.jpg]]\n\n# The <i>Female Politician.</i>\n\nMADAM' | judge reads '12-1.jpg]]\n\n# The <i>Female Politician.</i>\n\nMADAM'
-p0036 #1 [draft, sure: medium] draft 'rtaking them. At the' | verified 'rtaking them: At the' | judge reads 'rtaking them. At the'
-p0067 #1 [draft, sure: high] draft 'Beauty. When I reflected o' | verified 'Beauty. When reflected o' | judge reads 'Beauty. When I reflected o'
-p0074 #1 [verified, sure: medium] draft 'i>Amiana</i>, like happy' | verified 'i>Amiana</i>; like happy' | judge reads 'i>Amiana</i>; like happy'
-p0075 #1 [draft, sure: high] draft ' her, said, ’Tho’ you sho' | verified ' her, said, Tho’ you sho' | judge reads ' her, said, ’Tho’ you sho'
