@@ -1,0 +1,56 @@
+{
+ "id": "reverend-idol-noble",
+ "version": 1,
+ "date": "2026-12-09",
+ "title": "A Reverend Idol",
+ "subtitle": "A Novel",
+ "short_title": "A Reverend Idol",
+ "authors": [
+  {
+   "name": "Lucretia Gray Noble",
+   "sort": "Noble, Lucretia Gray"
+  }
+ ],
+ "place": "Boston",
+ "publisher": "James R. Osgood and Company",
+ "year": 1882,
+ "edition_statement": "Later issue from the 1882 plates (title page supplied from the Ticknor and Company fifteenth edition)",
+ "setting": "Cape Cod and Boston, Massachusetts",
+ "period": "1880s",
+ "subjects": [
+  "New England",
+  "Cape Cod",
+  "clergy",
+  "artists",
+  "courtship"
+ ],
+ "summary": "First published anonymously in Boston in 1882 and attributed to Lucretia Gray Noble, A Reverend Idol is set on Cape Cod and in Boston during the late nineteenth century. The Rev. Kenyon Leigh, an admired New York preacher seeking a quiet summer retreat on Cape Cod, lodges at the widow Mrs. Doane’s cottage, where he unexpectedly encounters Miss Monny Rivers, a candid young artist from Boston. Their growing attachment is complicated by Monny’s artistic ambitions, a youthful escapade from her school days, and the schemes of Mrs. Van Cortlandt, a wealthy New York widow who follows Leigh to the Cape.",
+ "source": {
+  "ia_identifier": "reverendidolnove00nobl",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [0, 465],
+  "extra_leaves": {
+   "p0005a": {
+    "ia_identifier": "areverendidol00noblrich",
+    "n": 6
+   }
+  }
+ },
+ "ornaments": ["p0005a-1.jpg"],
+ "omitted_from_reading": "The front flyleaf bearing a library stamp and the printed table of contents are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously on the title page; attributed to Lucretia Gray Noble in contemporary bibliographies and library catalogues.",
+  "The Boston Public Library scan (reverendidolnove00nobl, a Houghton, Mifflin and Company issue from the 1882 James R. Osgood and Company plates) omitted the recto of the title page during scanning (retaining only its copyright verso, p0006). The title page (p0005a) is supplied from the University of California Libraries scan of Ticknor and Company’s fifteenth edition printed from the same 1882 plates (areverendidol00noblrich, leaf n6)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-09",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005a", "kind": "titlepage"},
+  {"at": "p0007", "kind": "contents"}
+ ]
+}

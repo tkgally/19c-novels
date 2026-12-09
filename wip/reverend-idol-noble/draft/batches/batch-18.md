@@ -1,0 +1,34 @@
+# Draft Transcription Batch 18 (25 pages)
+
+1. First read the transcription rules and markup specification in `/home/antigravity/tkgally/19c-novels/prompts/transcribe.md`.
+2. For each page listed below, inspect the scan image directly with `view_file` (do NOT use IA's `_djvu.txt` or OCR files; transcribe strictly from the visual scan) and write the exact page-markup transcription to its output `.txt` file using `write_to_file`.
+3. Watch carefully for two known pitfalls: NEVER modernize or normalize unusual/old spellings (e.g. keep `neophite`, `shew`, `connexion`, `to-day` exactly as printed), and keep roman parentheses/brackets OUTSIDE `<i>…</i>` tags.
+4. If the platform blocks outputting any page due to a recitation/content filter, do NOT retry or rephrase that page; instead append `{"page": "<stem>", "error": "recitation"}` to `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/log.jsonl` and continue to the next page.
+
+## Pages in this batch
+
+- `p0429`: image `/tmp/novels/reverend-idol-noble/pages/p0429.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0429.txt`
+- `p0430`: image `/tmp/novels/reverend-idol-noble/pages/p0430.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0430.txt`
+- `p0431`: image `/tmp/novels/reverend-idol-noble/pages/p0431.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0431.txt`
+- `p0432`: image `/tmp/novels/reverend-idol-noble/pages/p0432.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0432.txt`
+- `p0433`: image `/tmp/novels/reverend-idol-noble/pages/p0433.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0433.txt`
+- `p0434`: image `/tmp/novels/reverend-idol-noble/pages/p0434.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0434.txt`
+- `p0435`: image `/tmp/novels/reverend-idol-noble/pages/p0435.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0435.txt`
+- `p0436`: image `/tmp/novels/reverend-idol-noble/pages/p0436.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0436.txt`
+- `p0437`: image `/tmp/novels/reverend-idol-noble/pages/p0437.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0437.txt`
+- `p0438`: image `/tmp/novels/reverend-idol-noble/pages/p0438.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0438.txt`
+- `p0439`: image `/tmp/novels/reverend-idol-noble/pages/p0439.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0439.txt`
+- `p0440`: image `/tmp/novels/reverend-idol-noble/pages/p0440.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0440.txt`
+- `p0441`: image `/tmp/novels/reverend-idol-noble/pages/p0441.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0441.txt`
+- `p0442`: image `/tmp/novels/reverend-idol-noble/pages/p0442.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0442.txt`
+- `p0443`: image `/tmp/novels/reverend-idol-noble/pages/p0443.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0443.txt`
+- `p0444`: image `/tmp/novels/reverend-idol-noble/pages/p0444.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0444.txt`
+- `p0445`: image `/tmp/novels/reverend-idol-noble/pages/p0445.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0445.txt`
+- `p0446`: image `/tmp/novels/reverend-idol-noble/pages/p0446.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0446.txt`
+- `p0447`: image `/tmp/novels/reverend-idol-noble/pages/p0447.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0447.txt`
+- `p0448`: image `/tmp/novels/reverend-idol-noble/pages/p0448.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0448.txt`
+- `p0449`: image `/tmp/novels/reverend-idol-noble/pages/p0449.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0449.txt`
+- `p0450`: image `/tmp/novels/reverend-idol-noble/pages/p0450.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0450.txt`
+- `p0451`: image `/tmp/novels/reverend-idol-noble/pages/p0451.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0451.txt`
+- `p0452`: image `/tmp/novels/reverend-idol-noble/pages/p0452.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0452.txt`
+- `p0453`: image `/tmp/novels/reverend-idol-noble/pages/p0453.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/reverend-idol-noble/draft/p0453.txt`
