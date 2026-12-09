@@ -1,0 +1,100 @@
+{
+ "id": "generous-guardian-anon",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "The Generous Guardian: Or, The History of Horatio Saville, Esq., and Miss Louisa C****",
+ "subtitle": "",
+ "short_title": "The Generous Guardian",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Vernor and J. Chater",
+ "year": 1767,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "England (the West of England, London, and country estates), aboard ship via St. Helena, and India",
+ "period": "Mid-18th century",
+ "subjects": [
+  "18th-century fiction",
+  "courtship",
+  "guardianship",
+  "sea voyages",
+  "India"
+ ],
+ "summary": "Published anonymously in 1767 in two volumes by T. Vernor and J. Chater of Ludgate-Hill, London, The Generous Guardian follows Horatio Saville, left an orphan in the West of England under the guardianship of his father’s friend Acasto, and Louisa, Acasto’s daughter. Their attachment is thwarted by Acasto’s jealous nephew Bransley, whose intrigues drive Horatio from the estate to London, where he falls among fashionable sharper companions, fights a duel, and eventually embarks on a voyage to India via St. Helena. Meanwhile Bransley plots to force Louisa into marriage during Acasto’s absence in the West Indies before events bring the separated characters back together in England.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-generous-guardianbo_1767_1",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-generous-guardianbo_1767_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-generous-guardianbo_1767_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0012-1",
+  "p1006-1"
+ ],
+ "omitted_from_reading": "The printed tables of contents of both volumes and the title page of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Published originally in two volumes (London: Printed for T. Vernor and J. Chater, 1767), combined here into a single digital volume.",
+  "Long s (ſ) is transcribed as s, bottom-right catchwords and printer’s signatures are omitted, and running opening quotation marks printed down the left margin of speeches and letters are removed on continuation lines.",
+  "In Volume II of the 1767 printing, the verso of the unnumbered opening page (sig. B1v, leaf p1007) is misnumbered page 4 instead of 2, and subsequent pages run continuously 5–202 without any missing text."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "The Preface"
+  },
+  {
+   "at": "p0006",
+   "kind": "contents"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1002",
+   "kind": "contents"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0012",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1006",
+   "title": "Volume II"
+  }
+ ]
+}
