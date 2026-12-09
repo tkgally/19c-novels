@@ -1,0 +1,90 @@
+{
+ "p0008": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "DODD. MEAD AND COMPANY.",
+   "replace": "DODD, MEAD AND COMPANY.",
+   "draft": "DODD. MEAD AND CO",
+   "verified": "DODD, MEAD AND CO",
+   "context": "nter]] C<sc>opyright</sc>, 1896, ⏎  ⏎ [[center]] BY ⏎  ⏎ [[center]] DODD. MEAD AND COMPANY. ⏎ "
+  }
+ ],
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 3]]\n\n# Chapter I",
+   "replace": "[[page 3]]\n\n[[center]] <i>PART I</i>\n\n# Chapter I",
+   "draft": "[[page 3]]\n\n# Chapter ",
+   "verified": "[[page 3]]\n\n[[center]] <i>PART I</i>\n\n# Chapter ",
+   "context": "[[page 3]] ⏎  ⏎ # Chapter I ⏎ [[subtitle]] The Ancestral Coffin-shop ⏎  ⏎ C<sc>hun</sc> T<sc>"
+  }
+ ],
+ "p0025": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to its proper destination.",
+   "replace": "to its proper destination,",
+   "draft": " destination.",
+   "verified": " destination,",
+   "context": "s baggage, which Pei, after having it pointed out, had sent to its proper destination. ⏎ "
+  }
+ ],
+ "p0055": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "courage and promptitude were of value",
+   "replace": "courage and prompttitude were of value",
+   "draft": "ge and promptitude were ",
+   "verified": "ge and prompttitude were ",
+   "context": "advancement, but happening to fall upon times when personal courage and promptitude were of value, he had found his services appreciated. ⏎  ⏎ He had been on fri"
+  }
+ ],
+ "p0056": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "in the disturbance,",
+   "replace": "in the disturbance.",
+   "draft": " disturbance,",
+   "verified": " disturbance.",
+   "context": "had caught sight of the prominent place taken by his nephew in the disturbance, ⏎ "
+  }
+ ],
+ "p0059": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "there were claims by silkmen",
+   "replace": "there were claims Dy silkmen",
+   "draft": "were claims by silkmen",
+   "verified": "were claims Dy silkmen",
+   "context": "hip at his Grave ⏎  ⏎ I<sc>t</sc> was a busy time at the Yamen; there were claims by silkmen against the pawnshops for having sold their silks in too gr"
+  }
+ ],
+ "p0153": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "his limp handshake, the remainder",
+   "replace": "his limp hand-shake, the remainder",
+   "draft": "is limp handshake, the r",
+   "verified": "is limp hand-shake, the r",
+   "context": "ed with amusement the Marquis’s grave bow of salutation and his limp handshake, the remainder of his suite bowing in conformity. Young Marston of the For"
+  }
+ ],
+ "p0202": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "green gauze silk,",
+   "replace": "green gauze silk.",
+   "draft": "n gauze silk,",
+   "verified": "n gauze silk.",
+   "context": "off from our bedrooms by half-doors, the centre filled with green gauze silk, ⏎  ⏎ <i>Saturday.</i>—This morning Chun sent the boy into my ro"
+  }
+ ]
+}

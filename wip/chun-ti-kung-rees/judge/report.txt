@@ -1,0 +1,5 @@
+judge gemini-pro: 8 spots on 8 pages: {'draft': 1, 'verified': 7}
+p0008 #1 [draft, sure: medium] draft 'DODD. MEAD AND CO' | verified 'DODD, MEAD AND CO' | judge reads 'DODD. MEAD AND CO'
+p0013 #1 [verified, sure: high] draft '[[page 3]]\n\n# Chapter ' | verified '[[page 3]]\n\n[[center]] <i>PART I</i>\n\n# Chapter ' | judge reads '[[page 3]]\n\n[[center]] <i>PART I</i>\n\n# Chapter '
+p0059 #1 [verified, sure: medium] draft 'were claims by silkmen' | verified 'were claims Dy silkmen' | judge reads 'were claims Dy silkmen'
+p0153 #1 [verified, sure: medium] draft 'is limp handshake, the r' | verified 'is limp hand-shake, the r' | judge reads 'is limp hand-shake, the r'
