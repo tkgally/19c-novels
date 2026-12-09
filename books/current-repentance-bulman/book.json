@@ -1,0 +1,67 @@
+{
+ "id": "current-repentance-bulman",
+ "version": 1,
+ "date": "2026-12-09",
+ "title": "Current Repentance",
+ "subtitle": "A Novel",
+ "short_title": "Current Repentance",
+ "authors": [
+  {
+   "name": "Albert Bulman",
+   "sort": "Bulman, Albert"
+  }
+ ],
+ "place": "London",
+ "publisher": "John & Robert Maxwell",
+ "year": 1886,
+ "volumes": 1,
+ "edition_statement": "One-volume cheap edition (first published in three volumes, 1885)",
+ "setting": "Rural England (Slagby) and colonial British India (Béshuckabad and Diknugger)",
+ "period": "Mid-to-late 19th century",
+ "subjects": [
+  "British India",
+  "Anglo-Indian civil service",
+  "rural England",
+  "family secrets",
+  "courtship"
+ ],
+ "summary": "Albert Bulman’s novel was first published in three volumes in 1885; this edition follows the 1886 one-volume reissue. Opening in the English village of Slagby, the narrative follows young civil-service candidate George Steel in his attachment to Mary Lee, whose disappearance shadows his subsequent career in British India. Years later, Steel serves as Commissioner of Béshuckabad; his ward Grace Hawthorn lives alongside Mrs. Steel and her daughter Bella amid British station society at Béshuckabad and Diknugger. Through rival courtships, official disputes, local unrest, and a long-concealed letter from Slagby, Grace’s parentage and the truth behind Mary Lee’s fate come to light.",
+ "source": {
+  "ia_identifier": "currentrepentanc00bulm",
+  "contributor": "Fisher - University of Toronto",
+  "hidden_leaves": [
+   0,
+   393
+  ]
+ },
+ "omitted_from_reading": "The printed table of contents is preserved in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the undated one-volume cheap yellowback edition issued by John & Robert Maxwell (London, 1886; first published in three volumes in 1885). Although the Internet Archive catalogue record lists the author as “Bulman, Alfred,” the title page prints “By ALBERT BULMAN.”",
+  "One page (p. 272, leaf p0280) was drafted via local Tesseract OCR corrected line-by-line against the scan by Gemini Pro (ocr_fallback.py) after an automated recitation filter blocked direct drafting; all 384 transcribed leaves went through the same independent Gemini Flash second pass, blind Gemini Pro judging, magnified scan-crop verification, and full-volume word-stream completeness check.",
+  "Original 1886 British and Anglo-Indian spellings, dialect, and variant accents (such as “Dilawar” on pp. 238 and 246 alongside “Dilawár” in Chapters XXI–XXIII) are kept as printed. Two letters abraded on the scan in “immediately” (p. 380, leaf p0388) are supplied from context and marked in the JSON edition. Twenty-four unmistakable printer’s errors (dropped, doubled, or wrong letters, missing spaces, and mismatched quotation marks) are corrected inline and recorded with their printed readings in the JSON edition."
+ ],
+ "ornaments": [
+  "p0005-1"
+ ],
+ "keep_hyphens": [
+  "p0098",
+  "p0239"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-09",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents"
+  }
+ ]
+}

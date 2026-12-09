@@ -2695,9 +2695,11 @@
    "images": 394,
    "setting": "Rural England (Slagby) and colonial British India (Beshuckabad and Diknugger)",
    "period": "Mid-to-late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA (394 images; _jp2.zip, _scandata.xml, _djvu.txt; London: John & Robert Maxwell, 1886; first published London: John Maxwell, 1885, 3 vols.; note IA metadata erroneously records “Bulman, Alfred” whereas the title page prints “By ALBERT BULMAN” and At the Circulating Library confirms Albert Robinson Bulman). Zero pagination gaps, zero duplicates, and zero Delete leaves across Contents (Chapters I–XXIII) and numbered pp. 1–383, ending cleanly “THE END.” before rear John & Robert Maxwell advertisements. Rule 2: original English novel, 1886 (first ed. 1885; middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Online Books Page, or quoted-phrase Google searches (“aroused a demon of sullen anger and savage vengeance at her heart” / “Commissioner of Beshuckabad”: 0 hits). Rule 4: Open Library, Victoria Research Web, and Google searches show only the 1885–1886 Maxwell editions (no post-1914 print edition). Rule 5: published before 1914 (1886).",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "slug": "legend-and-romance-le-mottee",

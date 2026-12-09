@@ -1,5 +1,0 @@
-judge gemini-pro: 9 spots on 9 pages: {'draft': 3, 'verified': 6}
-p0007 #1 [draft, sure: high] draft 'opened</sc>—<sc>a</sc> P<sc>ainful' | verified 'opened</sc>—A P<sc>ainful' | judge reads 'opened</sc>—<sc>a</sc> P<sc>ainful'
-p0107 #1 [draft, sure: high] draft 'that I had dropped it at all,' | verified 'that I had it at all,' | judge reads 'that I had dropped it at all,'
-p0322 #1 [verified, sure: medium] draft 'o her mother must have' | verified 'o her mother, must have' | judge reads 'o her mother, must have'
-p0359 #1 [draft, sure: high] draft 'rown down by one of the fugitiv' | verified 'rown down by the fugitiv' | judge reads 'rown down by one of the fugitiv'
