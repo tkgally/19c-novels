@@ -1,0 +1,24 @@
+{
+ "p0099": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Tain’t blue,”",
+   "replace": "“’Tain’t blue,”",
+   "draft": "“Tain’t blue,",
+   "verified": "“’Tain’t blue,",
+   "context": "ou know who lives up there, far, far beyond the blue sky?” ⏎  ⏎ “Tain’t blue,” said Jimmie. ⏎  ⏎ The missionary glanced up, “Bless me, it isn’"
+  }
+ ],
+ "p0259": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "being condemnned to death",
+   "replace": "being condemned to death",
+   "draft": "eing condemnned to death",
+   "verified": "eing condemned to death",
+   "context": "” wailed Jimmie in genuine alarm. He had heard of criminals being condemnned to death and the idea that perhaps he might be slated for the same f"
+  }
+ ]
+}
