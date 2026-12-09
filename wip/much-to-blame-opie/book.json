@@ -1,0 +1,129 @@
+{
+ "id": "much-to-blame-opie",
+ "version": 1,
+ "date": "2026-12-09",
+ "title": "Much to Blame: A Tale",
+ "subtitle": "",
+ "short_title": "Much to Blame",
+ "authors": [
+  {
+   "name": "Amelia Opie",
+   "sort": "Opie, Amelia",
+   "born": 1769,
+   "died": 1853
+  }
+ ],
+ "place": "London",
+ "publisher": "John Templeman",
+ "year": 1824,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "London, English country estates (Laurel Grove and Green Hills), Norfolk, and Clifton",
+ "period": "1820s",
+ "subjects": [
+  "courtship",
+  "family life",
+  "governesses",
+  "English society"
+ ],
+ "summary": "Published anonymously in three volumes in 1824 as “By a Celebrated Author” by Amelia Opie (1769–1853), this domestic novel follows two young cousins in Regency and Georgian English society: Julia Villeroy, the gentle daughter of Sir George Villeroy raised under a harsh stepmother and devoted governess Sophia Brightwen, and Lady Helena Fortescue, the spirited and proud daughter of the Earl and Countess of Erpingham. Through letters and visits between London, country estates, Norfolk, and Clifton, the story traces the misunderstandings, pride, and social intrigues that separate Lady Helena from Lord Restormel and Julia from Helena’s brother, Captain Marcus Fortescue.",
+ "source": {
+  "ia_identifier": "muchtoblametale01lond",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   309,
+   310,
+   311,
+   312,
+   313
+  ],
+  "items": [
+   {
+    "ia_identifier": "muchtoblametale01lond",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     309,
+     310,
+     311,
+     312,
+     313
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "muchtoblametale02lond",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     130,
+     131,
+     313,
+     314,
+     315,
+     316,
+     317
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "muchtoblametale03lond",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     349,
+     350,
+     351,
+     352,
+     353
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages and printer’s versos of Volumes II and III are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously in three volumes in 1824 (“By a Celebrated Author”) by Amelia Opie (1769–1853); combined here into a single digital volume while keeping the original continuous chapter numbering (Chapters I–XXIII) grouped under Volumes I, II, and III.",
+  "Two uncropped duplicate retake leaves in the Volume II scan (leaves 130–131, duplicating clean pp. 120–121 on leaves 128–129) are excluded."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-09",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2007",
+   "title": "Volume III"
+  }
+ ]
+}

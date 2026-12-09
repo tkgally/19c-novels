@@ -2003,8 +2003,9 @@
    "images": 978,
    "setting": "London, Edinburgh, and English country estates",
    "period": "1820s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-06: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (_jp2.zip in all 3 volumes; London: John Templeman, 1824, published anonymously “By a Celebrated Author”; vol. 1: 312 images, pp. [1]–294 ending “END OF VOL. I.”, zero internal Deletes or gaps; vol. 2: 314 images, pp. [1]–295 ending “END OF VOL. II.”, leaves 130–131 confirmed Delete retakes between continuous pp. 121 and 122, zero gaps; vol. 3: 352 images, pp. [1]–336 ending “THE END.”, zero internal Deletes or gaps). Rule 2: original English novel, 1824 (attributed to Amelia Alderson Opie, 1769–1853). Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google search (“forced to turn away from him, to hide the arch smile”). Rule 4: Open Library and Google show only the 1824 London edition (no post-1914 print edition). Rule 5: Amelia Opie (1769–1853) died over 70 years ago."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-06: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (_jp2.zip in all 3 volumes; London: John Templeman, 1824, published anonymously “By a Celebrated Author”; vol. 1: 312 images, pp. [1]–294 ending “END OF VOL. I.”, zero internal Deletes or gaps; vol. 2: 314 images, pp. [1]–295 ending “END OF VOL. II.”, leaves 130–131 confirmed Delete retakes between continuous pp. 121 and 122, zero gaps; vol. 3: 352 images, pp. [1]–336 ending “THE END.”, zero internal Deletes or gaps). Rule 2: original English novel, 1824 (attributed to Amelia Alderson Opie, 1769–1853). Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google search (“forced to turn away from him, to hide the arch smile”). Rule 4: Open Library and Google show only the 1824 London edition (no post-1914 print edition). Rule 5: Amelia Opie (1769–1853) died over 70 years ago.",
+   "started": "2026-12-09"
   },
   {
    "slug": "grace-cassidy-blessington",
