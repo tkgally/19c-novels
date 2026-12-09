@@ -2754,6 +2754,222 @@
    "started": "2026-12-08",
    "version": 1,
    "published": "2026-12-08"
+  },
+  {
+   "slug": "german-atalantis-anon",
+   "title": "The German Atalantis",
+   "author": "Anonymous",
+   "year": 1715,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_the-german-atalantis-be_lady_1715",
+   "images": 147,
+   "setting": "Fictionalized German and continental European courts",
+   "period": "Early 18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 800 ppi IA Eighteenth-Century BIM scan (147 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Printed in the Year 1715, “Written by a Lady”; later reissued as Hanover Tales by E. Curll and A. Bettesworth in 1715 and 1721). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 23–143 (leaves 26–146); continuous prose novel (“The History of Fradonia and Baritia”) ending cleanly with “FINIS.” on p. 143. Rule 2: original English prose novel, 1715 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“guide me into the House, where I pass'd all the Night”: 0 hits; only subscription ECCO/Gale records). Rule 4: Open Library and Google searches show no post-1914 trade or scholarly print edition. Rule 5: published before 1914 (1715)."
+  },
+  {
+   "slug": "celenia-and-adrastes-zelis",
+   "title": "Celenia and Adrastes; with the Delightful History of Hyempsal, King of Numidia",
+   "author": "Zelis, the Persian [pseud.]",
+   "year": 1742,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_celenia-and-adrastes-wi_zelis-the-persian_1742_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_celenia-and-adrastes-wi_zelis-the-persian_1742_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_celenia-and-adrastes-wi_zelis-the-persian_1742_2"
+    }
+   ],
+   "images": 568,
+   "setting": "Numidia (North Africa), Sicily, Sardinia, and Corinth",
+   "period": "Classical antiquity (allegorical romance)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 800 ppi IA Eighteenth-Century BIM scans (292 + 276 = 568 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; Dublin: Printed for Cor. Wynne, 1742; first published London, 1736 as Celenia: or, The History of Hyempsal, King of Numidia, and 1740 as Celenia and Adrastus). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–276 (leaves 17–291) ends “The End of the First Volume.”; Vol. II pp. 3–271 (leaves 4–272) ends “The End of the sixth and last Book of CELENIA.” Rule 2: original English allegorical prose romance, 1742 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“could never have been devis'd by human wisdom, nor in the power”: 0 hits; only subscription ECCO/library catalogue entries). Rule 4: Open Library and Google searches show only 1736, 1740, and 1742 editions (no post-1914 print edition). Rule 5: published before 1914 (1742)."
+  },
+  {
+   "slug": "history-of-lavinia-rawlins-gd",
+   "title": "The History of Lavinia Rawlins",
+   "author": "G. D.",
+   "year": 1756,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-history-of-lavinia-r_g-d_1756_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-history-of-lavinia-r_g-d_1756_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-history-of-lavinia-r_g-d_1756_2"
+    }
+   ],
+   "images": 386,
+   "setting": "Yorkshire, Lancashire, and London, England",
+   "period": "Mid-18th century (1730s–1740s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 800 ppi IA Eighteenth-Century BIM scans (201 + 185 = 386 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Printed for the Editor; and Sold by W. Owen, at Temple-Bar, 1756; catalogued under G. D.). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–192 (leaves 9–199) ends “The End of the FIRST VOLUME.”; Vol. II pp. 2–180 (leaves 5–183) ends cleanly with Letter LXXXV signed “LAV. WILLOUGHBY.” followed by tailpiece and blank rear leaf 184. Rule 2: original English epistolary novel, 1756 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“it is palpable to me, the Delay cannot lie on Gatty's Side”: 0 hits). Rule 4: Open Library and Google searches show only the 1756 London edition (no post-1914 print edition). Rule 5: published before 1914 (1756)."
+  },
+  {
+   "slug": "mask-of-fashion-anon",
+   "title": "The Mask of Fashion: A Plain Tale; with Anecdotes Foreign and Domestic",
+   "author": "Anonymous",
+   "year": 1807,
+   "volumes": 2,
+   "ia": "maskoffashionpla01surr",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "maskoffashionpla01surr"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "maskoffashionpla02surr"
+    }
+   ],
+   "images": 536,
+   "setting": "London, English country estates, and Continental Europe",
+   "period": "Late 18th and early 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (292 + 244 = 536 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Printed for J. F. Hughes, 1807; published anonymously and traditionally attributed in UIUC/NUC catalogues to Thomas Skinner Surr, though Garside notes the attribution is uncertain). Zero pagination gaps in text and zero duplicates in both volumes: Vol. I pp. 2–252 ends “END OF VOL. I.” (internal Delete pair at leaves 120–121 between pp. 89–90 verified in _djvu.txt as camera-retake pair with continuous prose); Vol. II pp. 2–230 ends “THE END.” with zero internal Deletes (original 1807 printer misnumbering skips 217–226 between leaf 230 p. 216 and leaf 231 p. 227 across the unbroken hyphenated word “stran- / ger”). Rule 2: original English novel, 1807 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“bosom undulated the envious” and “ever to be silent on the subject, till her cousin chose”: 0 hits). Rule 4: Open Library and Google searches show only the 1807 London edition and modern POD scan replicas (Forgotten Books, Gyan Books; no post-1914 trade or scholarly print edition). Rule 5: published before 1914 (1807)."
+  },
+  {
+   "slug": "confessions-of-sir-henry-longueville-gillies",
+   "title": "The Confessions of Sir Henry Longueville: A Novel",
+   "author": "Robert Pearse Gillies",
+   "year": 1814,
+   "volumes": 2,
+   "ia": "confessionsofsir01gill",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "confessionsofsir01gill"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "confessionsofsir02gill"
+    }
+   ],
+   "images": 468,
+   "setting": "Scotland (Edinburgh and rural estates) and London",
+   "period": "Early 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (242 + 226 = 468 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; Edinburgh: Printed by James Ballantyne and Co. for Longman, Hurst, Rees, Orme, and Brown, London, 1814; published anonymously, by R. P. Gillies). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–220 (leaves 14–232) ends “END OF VOLUME FIRST.”; Vol. II pp. 2–204 (leaves 14–216) ends “THE END.” Rule 2: original English novel, 1814 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv (PG hosts only Gillies’s German translations), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page (lists only HathiTrust page images for this novel), or quoted-phrase Google search (“experiences in rapidity of motion, through a civilized and beautiful country”: 0 hits). Rule 4: Open Library and Google searches show only the 1814 edition and modern POD scan replicas (no post-1914 trade or scholarly print edition). Rule 5: Robert Pearse Gillies (1788–1858) died over 70 years ago."
+  },
+  {
+   "slug": "lovers-grave-rowlatt",
+   "title": "The Lover’s Grave; or, The Tragedy of Marshend",
+   "author": "R. Rowlatt",
+   "year": 1840,
+   "volumes": 2,
+   "ia": "loversgraveortra01rowl",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "loversgraveortra01rowl"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "loversgraveortra02rowl"
+    }
+   ],
+   "images": 632,
+   "setting": "Marshend and rural England",
+   "period": "Early 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (332 + 300 = 632 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: G. Berger and G. Odell, 1840). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–300 (leaves 26–324) ends “END OF THE FIRST VOLUME”; Vol. II pp. 4–288 (leaves 8–292) ends “FINIS.” Rule 2: original English domestic novel, 1840 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page (lists only HathiTrust page images), or quoted-phrase Google search (“we must act in such an upright manner, that the consciousness may live”: 0 hits). Rule 4: Open Library and Google searches show only the 1840 London edition and modern POD scan replicas (Forgotten Books, Kessinger; no post-1914 trade or scholarly print edition). Rule 5: published before 1914 (1840)."
+  },
+  {
+   "slug": "charles-vernon-senior",
+   "title": "Charles Vernon: A Transatlantic Tale",
+   "author": "Henry Senior",
+   "year": 1849,
+   "volumes": 2,
+   "ia": "charlesvernontra01seni",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "charlesvernontra01seni"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "charlesvernontra02seni"
+    }
+   ],
+   "images": 684,
+   "setting": "England, the Atlantic Ocean, Jamaica, and Central America",
+   "period": "Early 19th century (War of 1812 era)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (312 + 372 = 684 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Longman, Brown, Green, & Longmans, 1849; by Lieut.-Col. Henry Senior). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–292 (leaves 14–304) ends “END OF THE FIRST VOLUME.”; Vol. II pp. 2–353 (leaves 12–363) ends “THE END.” followed by publisher catalogue. Rule 2: original English transatlantic adventure novel, 1849 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“how five years have altered you, Captain Vernon”: 0 hits). Rule 4: Open Library and Google searches show only the 1849 London edition and modern POD scan replicas (Elibron/Adegi, Kessinger, Forgotten Books; no post-1914 trade or scholarly print edition). Rule 5: published before 1914 (1849)."
+  },
+  {
+   "slug": "oer-moor-and-fen-walsingham",
+   "title": "O’er Moor and Fen: A Novel",
+   "author": "Charlotte Walsingham",
+   "year": 1876,
+   "volumes": 1,
+   "ia": "oermoorfennovel00wals",
+   "images": 434,
+   "setting": "New York City, country estates, and France",
+   "period": "1870s (including the Franco-Prussian War)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (434 images; _jp2.zip, _scandata.xml, _djvu.txt; Philadelphia: Claxton, Remsen & Haffelfinger, 1876, copyright 1875). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 13–427 (leaves 17–431); body ends cleanly with “FINIS.” Rule 2: original English (American) novel, 1876 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“You must pay the forfeit of your sins” “ladder” “Bob”: 0 hits). Rule 4: Open Library shows only the 1876 first edition and a 1970 Wright American Fiction microfilm (Research Publications, reel W-4, no. 5733); Google searches confirm no post-1914 print edition. Rule 5: published before 1914 (1876)."
+  },
+  {
+   "slug": "at-swords-points-thomas",
+   "title": "At Swords’ Points: A Novel",
+   "author": "Edward A. Thomas",
+   "year": 1877,
+   "volumes": 1,
+   "ia": "atswordspointsno00thom",
+   "images": 338,
+   "setting": "Chicago and the village of Glen Lynn, Illinois",
+   "period": "1850s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (338 images; _jp2.zip, _scandata.xml, _djvu.txt; Philadelphia: Claxton, Remsen & Haffelfinger, 1877). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 13–333 (leaves 15–335); body ends cleanly with “THE END.” Rule 2: original English (American) novel, 1877 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“delight as her husband at seeing Miss Rivers and Mr. Grafton”: 0 hits). Rule 4: Open Library shows only the 1877 first edition and a 1970 Wright American Fiction microfilm (Research Publications, reel T-12, no. 5431); Google searches confirm no post-1914 print edition. Rule 5: published before 1914 (1877)."
+  },
+  {
+   "slug": "was-he-justified-wills",
+   "title": "Was He Justified? A Novel",
+   "author": "C. J. Wills",
+   "year": 1891,
+   "volumes": 1,
+   "ia": "washejustifiedno00will",
+   "images": 250,
+   "setting": "London and the English countryside",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 650 ppi UIUC scan on IA (250 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Spencer Blackett, 1891; by Charles James Wills). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 2–228 (leaves 14–240); body ends cleanly on p. 228 with “Was he justified? THE END.” followed by publisher advertisements. Rule 2: original English mystery novel, 1891 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“it has been one of the dreams of my life to be present at a Sixteenth Century”: 0 hits). Rule 4: Open Library and Google searches show only the 1891 London edition and British Library Historical Print Editions POD scan replica (no post-1914 trade or scholarly print edition). Rule 5: Charles James Wills (1842–1912) died over 70 years ago."
+  },
+  {
+   "slug": "chun-ti-kung-rees",
+   "title": "Chun Ti-kung: His Life and Adventures",
+   "author": "Claude A. Rees",
+   "year": 1896,
+   "volumes": 1,
+   "ia": "chuntikunghislif00rees",
+   "images": 270,
+   "setting": "China (Shanghai, Hoochow, and northern and southern provinces) and England",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (270 images; _jp2.zip, _scandata.xml, _djvu.txt; New York: Dodd, Mead and Company, 1896). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 3–257 (leaves 13–267); body ends cleanly on p. 254 with “THE END.” Rule 2: original English novel, 1896 (contents and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“endure with smiling indifference much talk from obvious flatterers”: 0 hits). Rule 4: Open Library and Google searches show only the 1896/1897 Dodd, Mead edition and modern POD scan replicas (no post-1914 trade or scholarly print edition). Rule 5: published before 1914 (1896)."
+  },
+  {
+   "slug": "little-people-of-the-dust-egan",
+   "title": "Little People of the Dust: A Novel",
+   "author": "Joseph B. Egan",
+   "year": 1913,
+   "volumes": 1,
+   "ia": "littlepeopleofdu00egan",
+   "images": 308,
+   "setting": "Beaver Creek, an American industrial city tenement and dump district",
+   "period": "Early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (308 images; _jp2.zip, _scandata.xml, _djvu.txt; Boston, New York, Chicago: The Pilgrim Press, copyright 1913; includes frontispiece and 2 tipped-in illustration plates). Zero missing pages, zero duplicates, and zero internal Delete leaves across numbered pp. 3–287; the two +2 leaf offset shifts in _scandata.xml (leaves 101–102 after p. 86 and leaves 145–146 after p. 128) were verified in _djvu.txt as the two tipped-in plates listed in Illustrations (“facing page 86” and “facing page 128”) and their blank versos; body ends cleanly on p. 287 with “THE END”. Rule 2: original English (American) novel, 1913 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“Did he hit you, Mary?” “Black Peter” “dump” OR “money home”: 0 hits). Rule 4: Open Library and Google searches show only the 1913 Pilgrim Press edition (no post-1914 print edition). Rule 5: published before 1914 (1913)."
   }
  ],
  "rejected": [
@@ -3504,6 +3720,48 @@
    "year": 1785,
    "ia": "bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_1",
    "why": "Rule 1 (incomplete scan caught in Stage 1 contact-sheet inspection 2026-12-08): Vol. II (bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_2) has a balanced +2/-2 microfilm defect — duplicate opening pp. 106–107 (p1109–p1110) masking missing printed pp. 232–233 between p1234 (p. 231) and p1235 (p. 234), with no alternate IA scan of the 1785 Barker edition."
+  },
+  {
+   "title": "The Lieutenant-Governor: A Novel",
+   "author": "Guy Wetmore Carryl",
+   "year": 1903,
+   "ia": "lieutenantgovern00carr",
+   "why": "Rule 3 (digital reading edition exists): available on Project Gutenberg (eBook #30448) and English Wikisource."
+  },
+  {
+   "title": "The Oppressed Captive",
+   "author": "Robert Nugent",
+   "year": 1757,
+   "ia": "bim_eighteenth-century_the-oppressed-captive-b_nugent-robert_1757",
+   "why": "Rule 2 (not a novel): sensational autobiographical account and debtor’s complaint written by Robert Nugent in the Fleet Prison, thinly veiled behind classical pseudonyms rather than a work of fiction."
+  },
+  {
+   "title": "The Fair Adulteress: A Novel",
+   "author": "Anonymous",
+   "year": 1744,
+   "ia": "bim_eighteenth-century_the-fair-adulteress-a-n_1744",
+   "why": "Rule 1 (defective/degraded scan): IA BIM microfilm scan has severely degraded text/OCR and broken pagination in _scandata.xml (only 11 numbered pages recognized with gaps and duplicates)."
+  },
+  {
+   "title": "Heroic Virtue: or, The Noble Sufferers",
+   "author": "Anonymous",
+   "year": 1749,
+   "ia": "bim_eighteenth-century_heroic-virtue-or-the-n_author-of-_1749",
+   "why": "Rule 1 (defective scan): IA BIM microfilm scan has two pagination gaps/offset jumps in _scandata.xml (leaves 8–9 pp. 5→2 and leaves 144–145 pp. 137→132) and degraded pages."
+  },
+  {
+   "title": "The Happy-Unfortunate; or, The Female-Page",
+   "author": "Elizabeth Boyd",
+   "year": 1732,
+   "ia": "bim_eighteenth-century_the-happy-unfortunate-o_boyd-elizabeth_1732",
+   "why": "Rule 1 (pagination defect): IA BIM microfilm scan has an internal gap/offset jump in _scandata.xml between leaf 253 (p. 236) and leaf 261 (p. 240), shifting leaf offset by +4."
+  },
+  {
+   "title": "Forest of Arden: A Tale Illustrative of the English Reformation",
+   "author": "William Gresley",
+   "year": 1841,
+   "ia": "forestofardental00gres",
+   "why": "Rule 1 (pagination defects): UIUC scan has three internal pagination gaps/offset jumps in _scandata.xml (leaves 74–78 pp. 58→60, leaves 150–153 pp. 132→133, leaves 184–188 pp. 164→166)."
   }
  ]
 }
