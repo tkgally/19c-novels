@@ -1,7 +1,7 @@
 {
  "id": "female-gamester-anon",
- "version": 1,
- "date": "2026-12-08",
+ "version": 2,
+ "date": "2026-12-09",
  "title": "The Female Gamester",
  "subtitle": "or, The Pupil of Fashion",
  "short_title": "The Female Gamester",
@@ -50,7 +50,7 @@
   "Published anonymously in two volumes in London in 1796, printed for the author and sold by Vernor and Hood, Birchin-Lane; combined here into a single digital volume with Volumes I and II as parts.",
   "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, running heads (“THE FEMALE GAMESTER.” and “DEDICATION.”), drop-head titles (“THE FEMALE GAMESTER: OR, THE PUPIL OF FASHION.”) at the opening of each volume, printer’s signatures, and Bodleian Library acquisition stamps (“BODLEIAN LIBRARY 27 SEP 1935” and circular Bodleian stamp) have been omitted.",
   "Two duplicate microfilm camera captures in the Internet Archive scans (Volume I leaves p0007–p0008 duplicating p0005–p0006, and Volume II leaves p1029–p1030 duplicating pp. 26–27 at p1027–p1028) are omitted. A small inkblot between “for” and “devil” on Volume I p. 21 (p0028, labeled “Blot” in pencil on the copy) obscures no text.",
-  "Eighteenth-century spellings (such as “Dutchess”, “neice”, “shew”, “curtesied”, “ideot”, “steril”, “langor”, “auxilary”, and “symphathy”) and punctuation are preserved as printed. Modern multi-paragraph quotation marks are applied on Volume I p. 129 (p0136) and Volume II p. 180 (p1183). Seventy-four unmistakable printer’s errors (dropped, doubled, transposed, or wrong-sort letters, repeated words, missing or stray quotation marks, a repeated letter numeral “Letter XL.” for “Letter XLI.”, and stray periods in letter headings) are corrected and recorded in the corrections table."
+  "Eighteenth-century spellings (such as “Dutchess”, “neice”, “shew”, “curtesied”, “ideot”, “steril”, “langor”, “auxilary”, and “symphathy”) and punctuation are preserved as printed. Modern multi-paragraph quotation marks are applied on Volume I p. 129 (p0136) and Volume II p. 180 (p1183). Seventy-nine unmistakable printer’s errors (dropped, doubled, transposed, or wrong-sort letters, repeated words, missing or stray quotation marks, a repeated letter numeral “Letter XL.” for “Letter XLI.”, and stray periods in letter headings) are corrected and recorded in the corrections table."
  ],
  "keep_hyphens": [
   "p1146"
@@ -60,6 +60,11 @@
    "version": 1,
    "date": "2026-12-08",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-09",
+   "note": "Quality audit #5 fixes: marked five original 1796 printer’s errors (“situation.’”, “amsoul-sick”, “Ch,”, “Ch!”, and “eyery”) on Vol. I pp. 113, 169, and 187 (p0120, p0176, p0194)."
   }
  ],
  "waivers": [

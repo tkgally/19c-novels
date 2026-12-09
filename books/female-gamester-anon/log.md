@@ -54,3 +54,4 @@ Scan check: all 12 contact sheets (`sheet-01.jpg`–`sheet-12.jpg`), PIL width/h
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | v1 | 2026-12-08 | `preflight PASS: female-gamester-anon v1 — 0 to fix, 4 waived; to look at: hyphen-joins 8, folios 1, accents 3, rare-forms 2, serial-commas 3, lowercase-after-stop 3, catchwords 1 — tools@168681a4 2026-12-08` | Corpus sampled audits (`data/audits.json`) | 95th published novel; 2 vols. combined; 472 active leaves (72,809 reading words); 74 `[[corr]]` marks; 4 duplicate-retake waivers; title-page carousel (`--kind title`). |
+| 2 | 2026-12-09 | preflight PASS: female-gamester-anon v2 — 0 to fix, 4 waived — tools@4142f46a 2026-12-09 | audit-005 | Marked 5 original 1796 typos [[corr]] on p0120, p0176 (x3), p0194 |

@@ -41,8 +41,8 @@
             - a: a (p0009, p0011, p0012, p0013, p0014, p0015…); à (p1026, p1104, p1126)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p1145: “fater” — “after” is common (8842; a letter dropped or transposed?)
-            - p1145: “moter” — “mother” is common (4899; a letter dropped or transposed?)
+            - p1145: “fater” — “after” is common (11767; a letter dropped or transposed?)
+            - p1145: “moter” — “mother” is common (6425; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -55,4 +55,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: hermit-minifie v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, quote-balance 1, accents 1, rare-forms 2, serial-commas 1 — tools@8a88514b 2026-12-07
+preflight PASS: hermit-minifie v3 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 1, quote-balance 1, accents 1, rare-forms 2, serial-commas 1 — tools@4142f46a 2026-12-09

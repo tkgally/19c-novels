@@ -10,6 +10,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-002` | 2026-12-06 | `audit-002-2026-12-06` | 80 | 60 pp. (12 books × 5) | 10,347 | 5 (0 word/letter; 4 2-em dashes, 1 `<sc>` possessive) | 3 | **0.48** (0.00–1.26) | Pro (60 pp.) |
 | `audit-003` | 2026-12-08 | `audit-003-2026-12-08` | 91 | 60 pp. (12 books × 5) | 9,930 | 1 (1 reading-text dialect letter) | 1 | **0.10** (0.00–0.56) | Pro (60 pp.) |
 | `audit-004` | 2026-12-08 | `audit-004-2026-12-08` | 101 | 60 pp. (12 books × 5) | 13,624 | 3 (1 reading-text dialect letter, 1 unmarked `[[corr]]` quote, 1 2-em dash) | 4 | **0.22** (0.00–0.64) | Pro (60 pp.) |
+| `audit-005` | 2026-12-09 | `audit-005-2026-12-09` | 111 | 60 pp. (12 books × 5) | 14,302 | 10 (2 reading-text words, 6 unmarked `[[corr]]`, 2 styling) | 8 | **0.70** (0.09–1.56) | Pro (60 pp.) + Flash paired (60 pp.) |
 
 ---
 
@@ -193,3 +194,60 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 3 confirmed errors fixed and republished (`onslow-oliver` v3, `undercurrents-kimball` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-004`): **14 confirmed errors** across 276 pages (**56,221 words**) = **0.25 / 1,000 words** (only **3** reader-visible word/letter errors across 56,221 audited words = **0.053 / 1,000 words**; **0** errors across all 21 clean-scan books / 21,151 words). Next audit (`audit-005`, 60 pp.) due at **110 published novels** (and next paired multi-model comparison due at `audit-006`).
+
+---
+
+## Audit #5 (`audit-005`, 2026-12-09 — paired Pro + Flash comparison)
+
+- **Seed:** `audit-005-2026-12-09` (reproducible via `tools/quality_audit.py sample --id audit-005 --seed audit-005-2026-12-09 --date 2026-12-09 --books-per-stratum 2 --pages-per-book 5 --flash-pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 111 published books (**14,302 words**), 100% paired across both **Gemini Pro** (`53/60` direct, `7/60` = `11.7%` routed cleanly through `ocr_fallback.py` with `0` skipped patches; `47/60` = `78.3%` exact full-markup match pages) and **Gemini Flash** (`59/60` direct, `1/60` = `1.7%` routed cleanly through `ocr_fallback.py` with `0` skipped patches; `49/60` = `81.7%` exact full-markup match pages), spanning 6 IA contributor libraries (UIUC, Library of Congress, Boston Public Library, Internet Archive, UCal, Fisher - UofT; visual scan quality: 5 `clean`, 5 `moderate`, 2 `rough`).
+- **Headline result:** **10 confirmed published errors** in 14,302 words = **0.70 errors per 1,000 words** (95% CI **0.09–1.56**; exact Poisson `0.34–1.29`, book-level cluster bootstrap `0.09–1.56`).
+  - **Reader-visible reading-edition word/letter errors:** **2** (`0.14` per 1,000 words), both in rough double-column 1844 `onslow-oliver`: `p0020` (`on` for printed `upon`) and `p0070` (`prognosticaters` for printed `prognosticators`).
+  - **Unmarked original-print compositor typos silently normalized in JSON (0 reader-visible text change):** **6** — five in rough 1796 microfilm `female-gamester-anon` (`p0120` `situation.’` for `situation.”`; `p0176` `amsoul-sick` missing space and two wrong-sort capital `C`s `Ch,` / `Ch!` for `Oh,` / `Oh!`; `p0194` `eyery` for `every`) plus one in `onslow-oliver` (`p0152` stray closing quote `chastisement.”` on indirect speech).
+  - **Minor styling/markup errors:** **2** — `hermit-minifie` `p1047` (`A<sc>h</sc>` for full-cap `AH`) and `tremaine-ward` `p2275` (`<i>lucky</i>;` for slanted italic `<i>lucky;</i>`).
+- **Ambiguous spots:** 8 (`female-gamester-anon` `p1115` repeating stock wavy rule intentionally omitted per `log.md` and `dell’` vs `Dell’` title-case; `tremaine-ward` `p1300` ×2 single newline vs blank line inside `<blockquote>` which `compile_book.py` compiles identically; `tremaine-ward` `p2275` `p0019#3` paired diff half of the single semicolon counted at `p0019#2`; plus 3 minor spacing/normalization spots).
+- **Errors by scan quality:** `clean` (5 books, 4,478 words): **0** (`0.00`/1k); `moderate` (5 books, 4,881 words): **2** (`0.41`/1k); `rough` (2 books, 4,943 words): **8** (`1.62`/1k). **Errors across all 4 fallback-pipeline books (3,763 words): 0 (`0.00`/1k).**
+- **Adjudication verification:** All 20 items in `to_verify.json` independently verified on magnified crops and full scans; 7 overrides applied (`hermit-minifie` `p0123` full page `p0014.jpg` confirms Caslon small caps `“Y<sc>ou</sc>` matching `T<sc>he</sc>`/`W<sc>hen</sc>` above; `female-gamester-anon` `p1115` `DEAREST` and `p0176` `WHICH` crops confirm full cap height matching adjacent capitals; `female-gamester-anon` `p1115` wavy rule → `ambiguous`; `tremaine-ward` `p1300` ×2 single-newline `<blockquote>` → `ambiguous`; `tremaine-ward` `p2275` `p0019#3` paired diff half → `ambiguous`).
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `misread-letter` | 4 | 40% | `onslow-oliver` `p0070` (`prognosticaters`→`prognosticators`); `female-gamester-anon` `p0176` (`Ch,`, `Ch!`) & `p0194` (`eyery`) |
+| `punctuation` | 2 | 20% | `female-gamester-anon` `p0120` (unmarked single quote `situation.’`); `onslow-oliver` `p0152` (silently dropped stray quote `chastisement.”`) |
+| `italics-or-sc` | 2 | 20% | `hermit-minifie` `p1047` (`A<sc>h</sc>`→`AH`); `tremaine-ward` `p2275` (`<i>lucky</i>;`→`<i>lucky;</i>`) |
+| `wrong-word` | 1 | 10% | `onslow-oliver` `p0020` (`on`→`upon`) |
+| `hyphenation` | 1 | 10% | `female-gamester-anon` `p0176` (unmarked missing space `amsoul-sick`) |
+
+### Per-book results
+
+| Book | Stratum | Scan quality | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---|---:|---:|---:|---:|---|---|
+| `hermit-minifie` (1769, v2) | `older:early` | moderate | 5 | 526 | 1 | 1.90 | 0.05–10.59 | v3 |
+| `story-of-a-life-sherer` (1825, v1) | `older:early` | moderate | 5 | 941 | 0 | 0.00 | 0.00–3.92 | — |
+| `professions-tayleure` (1852, v1) | `older:modern_direct` | clean | 5 | 721 | 0 | 0.00 | 0.00–5.12 | — |
+| `onslow-oliver` (1844, v3) | `older:modern_direct` | rough | 5 | 4,094 | 3 | 0.73 | 0.15–2.14 | v4 |
+| `poor-people-friedman` (1900, v1) | `older:modern_fallback` | clean | 5 | 1,106 | 0 | 0.00 | 0.00–3.33 | — |
+| `by-the-cornish-sea-isabell` (1885, v1) | `older:modern_fallback` | moderate | 5 | 672 | 0 | 0.00 | 0.00–5.49 | — |
+| `tremaine-ward` (1825, v1) | `newer:early` | moderate | 5 | 1,186 | 1 | 0.84 | 0.02–4.70 | v2 |
+| `female-gamester-anon` (1796, v1) | `newer:early` | rough | 5 | 849 | 5 | 5.89 | 1.91–13.74 | v2 |
+| `nelly-armstrong-whitehead` (1853, v1) | `newer:modern_direct` | clean | 5 | 666 | 0 | 0.00 | 0.00–5.54 | — |
+| `david-dumps-bayly` (1838, v1) | `newer:modern_direct` | moderate | 5 | 1,556 | 0 | 0.00 | 0.00–2.37 | — |
+| `last-of-the-knickerbockers-viele` (1901, v1) | `newer:modern_fallback` | clean | 5 | 985 | 0 | 0.00 | 0.00–3.75 | — |
+| `canadian-jack-mackie` (1913, v1) | `newer:modern_fallback` | clean | 5 | 1,000 | 0 | 0.00 | 0.00–3.69 | — |
+
+### Paired model comparison: Gemini Pro vs. Gemini Flash (60 paired pages, 14,302 words)
+
+| Metric | Gemini Pro | Gemini Flash |
+|---|---|---|
+| Pages re-transcribed | 60 paired | 60 paired |
+| Recitation-filter blocks (routed to `ocr_fallback.py`) | 7 / 60 (11.7%) | 1 / 60 (1.7%) |
+| Exact full-markup match pages | 47 / 60 (78.3%) | 49 / 60 (81.7%) |
+| Confirmed published errors caught (of 10) | **9 / 10** (5 shared + 4 Pro-only: `<i>lucky;</i>`, `amsoul-sick`, `Ch,`, `Ch!`) | **6 / 10** (5 shared + **1 Flash-only**: `situation.’`) |
+| Re-transcription errors (false alarms) | **8** (5 Pro-only + 3 shared; 0.56 / 1k words) | **6** (3 Flash-only + 3 shared; 0.42 / 1k words) |
+
+**Decision:** Keep **Gemini Pro** as the primary audit re-transcriber (caught 9/10 confirmed errors including subtle wrong-sort `C`/`O`, missing metal space, and italic semicolon slant that Flash missed), while continuing our two-model Pro + Flash production pipeline (Flash again ran faster with far fewer blocks and caught 1 genuine single-vs-double-quote typo that Pro missed). Next paired multi-model comparison due at `audit-010` (or upon relevant new model releases).
+
+### Follow-through
+- All 10 confirmed errors fixed and republished (`onslow-oliver` v4, `female-gamester-anon` v2, `hermit-minifie` v3, `tremaine-ward` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-005`): **24 confirmed errors** across 336 pages (**70,523 words**) = **0.34 / 1,000 words** (only **5** reader-visible word/letter errors across 70,523 audited words = **0.071 / 1,000 words**; **0** errors across all 26 clean-scan books / 25,629 words). Next audit (`audit-006`, 60 pp.) due at **120 published novels**.

@@ -100,23 +100,24 @@
             - ou: ou (p1144, p1359); où (p0260)
             - voila: voila (p1277, p1278); voilà (p0134, p0243)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0133: “passons” — “passions” is common (249; a letter dropped or transposed?)
-            - p0242: “ministre” — “minister” is common (509; a letter dropped or transposed?)
-            - p0243: “combien” — “combine” is common (40; a letter dropped or transposed?)
-            - p0243: “touche” — “touched” is common (628; a letter dropped or transposed?)
-            - p0275: “eut” — “cut” is common (941)
-            - p0301: “minster” — “minister” is common (509; a letter dropped or transposed?)
-            - p0351: “diing” — “dining” is common (318; a letter dropped or transposed?)
-            - p0352: “begar” — “beggar” is common (91; a letter dropped or transposed?)
-            - p0352: “lettre” — “letter” is common (3059; a letter dropped or transposed?)
-            - p1065: “neices” — “nieces” is common (53; a letter dropped or transposed?)
-            - p2021: “genera” — “general” is common (1287; a letter dropped or transposed?)
-            - p2031: “bis” — “his” is common (87835)
-            - p2033: “linge” — “linger” is common (70; a letter dropped or transposed?)
-            - p2216: “savours” — “favours” is common (77)
-            - p2243: “fuit” — “suit” is common (528)
-            - p2354: “philosophes” — “philosophers” is common (43; a letter dropped or transposed?)
+[look (17)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0133: “passons” — “passions” is common (343; a letter dropped or transposed?)
+            - p0242: “ministre” — “minister” is common (529; a letter dropped or transposed?)
+            - p0243: “combien” — “combine” is common (47; a letter dropped or transposed?)
+            - p0243: “touche” — “touched” is common (772; a letter dropped or transposed?)
+            - p0275: “eut” — “cut” is common (1152)
+            - p0301: “minster” — “minister” is common (529; a letter dropped or transposed?)
+            - p0351: “diing” — “dining” is common (376; a letter dropped or transposed?)
+            - p0352: “begar” — “beggar” is common (121; a letter dropped or transposed?)
+            - p0352: “lettre” — “letter” is common (3704; a letter dropped or transposed?)
+            - p1065: “neices” — “nieces” is common (60; a letter dropped or transposed?)
+            - p2031: “bis” — “his” is common (106393)
+            - p2033: “linge” — “linger” is common (82; a letter dropped or transposed?)
+            - p2190: “tills” — “fills” is common (49)
+            - p2216: “savours” — “favours” is common (102)
+            - p2243: “fuit” — “suit” is common (647)
+            - p2280: “conducing” — “conducting” is common (54; a letter dropped or transposed?)
+            - p2354: “philosophes” — “philosophers” is common (47; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -130,4 +131,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: tremaine-ward v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, joins 1, folios 2, quote-balance 35, note-tail 1, verse-joins 2, accents 20, rare-forms 16, serial-commas 1, catchwords 1 — tools@f364f548 2026-12-07
+preflight PASS: tremaine-ward v2 — 0 to fix, 0 waived; to look at: hyphen-joins 10, joins 1, folios 2, quote-balance 35, note-tail 1, verse-joins 2, accents 20, rare-forms 17, serial-commas 1, catchwords 1 — tools@4142f46a 2026-12-09

@@ -42,13 +42,12 @@
             - a: a (p0005, p0007, p0008, p0009, p0010, p0011…); à (p0048)
             - protege: protege (p0108, p0140, p0220); protégé (p0005)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0021: “particlar” — “particular” is common (1319; a letter dropped or transposed?)
-            - p0065: “hase” — “base” is common (285)
-            - p0067: “mongst” — “amongst” is common (761; a letter dropped or transposed?)
-            - p0126: “dives” — “drives” is common (66; a letter dropped or transposed?)
-            - p0158: “relit” — “relict” is common (65; a letter dropped or transposed?)
-            - p0190: “harming” — “charming” is common (896; a letter dropped or transposed?)
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0021: “particlar” — “particular” is common (1477; a letter dropped or transposed?)
+            - p0065: “hase” — “base” is common (317)
+            - p0067: “mongst” — “amongst” is common (869; a letter dropped or transposed?)
+            - p0126: “dives” — “drives” is common (70; a letter dropped or transposed?)
+            - p0158: “relit” — “relict” is common (66; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -61,4 +60,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: onslow-oliver v3 — 0 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 5, accents 2, rare-forms 6, serial-commas 1 — tools@2f4aba4f 2026-12-08
+preflight PASS: onslow-oliver v4 — 0 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 5, accents 2, rare-forms 5, serial-commas 1 — tools@4142f46a 2026-12-09

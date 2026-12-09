@@ -6390,6 +6390,1632 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-005",
+   "date": "2026-12-09",
+   "seed": "audit-005-2026-12-09",
+   "corpus_books": 111,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 14302,
+    "published_errors": 10,
+    "ambiguous": 8,
+    "retrans_errors": 11,
+    "rate_per_1000": 0.699,
+    "ci95_low": 0.09,
+    "ci95_high": 1.561,
+    "poisson_ci95": [
+     0.335,
+     1.286
+    ],
+    "bootstrap_ci95": [
+     0.09,
+     1.561
+    ],
+    "by_category": {
+     "misread-letter": 4,
+     "wrong-word": 1,
+     "punctuation": 2,
+     "hyphenation": 1,
+     "italics-or-sc": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 2035,
+      "errors": 6,
+      "rate_per_1000": 2.948,
+      "ci95": [
+       1.082,
+       6.417
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2222,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.66
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 1985,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.858
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1467,
+      "errors": 1,
+      "rate_per_1000": 0.682,
+      "ci95": [
+       0.017,
+       3.798
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 4815,
+      "errors": 3,
+      "rate_per_1000": 0.623,
+      "ci95": [
+       0.128,
+       1.821
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1778,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.075
+      ]
+     }
+    }
+   },
+   "model_comparison": {
+    "paired_pages": 60,
+    "paired_words": 14302,
+    "pub_err_both": 5,
+    "pub_err_pro_only": 4,
+    "pub_err_flash_only": 1,
+    "retrans_err_pro": 5,
+    "retrans_err_flash": 3,
+    "retrans_err_both": 3,
+    "ambiguous_paired": 8
+   },
+   "by_book": [
+    {
+     "slug": "hermit-minifie",
+     "version": 2,
+     "year": 1769,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 526,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.901,
+     "ci95_low": 0.048,
+     "ci95_high": 10.592
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "year": 1825,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 941,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.92
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "year": 1852,
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 721,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.116
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 3,
+     "year": 1844,
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 4094,
+     "published_errors": 3,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.733,
+     "ci95_low": 0.151,
+     "ci95_high": 2.141
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "year": 1900,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 1106,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.335
+    },
+    {
+     "slug": "by-the-cornish-sea-isabell",
+     "version": 1,
+     "year": 1885,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 672,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.489
+    },
+    {
+     "slug": "tremaine-ward",
+     "version": 1,
+     "year": 1825,
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 1186,
+     "published_errors": 1,
+     "ambiguous": 3,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.843,
+     "ci95_low": 0.021,
+     "ci95_high": 4.698
+    },
+    {
+     "slug": "female-gamester-anon",
+     "version": 1,
+     "year": 1796,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 849,
+     "published_errors": 5,
+     "ambiguous": 4,
+     "retrans_errors": 3,
+     "rate_per_1000": 5.889,
+     "ci95_low": 1.912,
+     "ci95_high": 13.744
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "year": 1853,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 666,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.539
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "year": 1838,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 1556,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.371
+    },
+    {
+     "slug": "last-of-the-knickerbockers-viele",
+     "version": 1,
+     "year": 1901,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 985,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.745
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "year": 1913,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 1000,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.689
+    }
+   ],
+   "errors": [
+    {
+     "slug": "onslow-oliver",
+     "page": "p0020",
+     "stratum": "older:modern_direct",
+     "category": "wrong-word",
+     "published": "on",
+     "print": "upon",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Scan clearly prints 'he light upon his feet'."
+    },
+    {
+     "slug": "female-gamester-anon",
+     "page": "p0194",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "every",
+     "print": "eyery",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printer's misprint 'eyery': second letter clearly has a curved descender matching final 'y' (unlike 'v' in 'even' and 'over' on same page)."
+    },
+    {
+     "slug": "tremaine-ward",
+     "page": "p2275",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": ";",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Semicolon after 'lucky' tilts rightward parallel to the italic letters (contrasting with vertical 'I' right beside it and upright roman semicolons on the same page), so it belongs inside <i>...</i>."
+    },
+    {
+     "slug": "onslow-oliver",
+     "page": "p0070",
+     "stratum": "older:modern_direct",
+     "category": "misread-letter",
+     "published": "prognosticaters",
+     "print": "prognosticators",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clearly printed 'prognosticators' with an open 'o' (no crossbar) before 'rs'."
+    },
+    {
+     "slug": "hermit-minifie",
+     "page": "p1047",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "<sc>Ah</sc>",
+     "print": "AH",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Both 'A' and 'H' are full capital height (matching 'I' on the same line, unlike actual small caps on p0014), so plain 'AH'."
+    },
+    {
+     "slug": "female-gamester-anon",
+     "page": "p0120",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": "\"",
+     "print": "'",
+     "caught_by": [
+      "flash"
+     ],
+     "outcome": "published_error",
+     "note": "Only a single closing quote mark ’ is printed after 'situation.' before '—' (compare double ” in 'pardon,”' on the same line)."
+    },
+    {
+     "slug": "onslow-oliver",
+     "page": "p0152",
+     "stratum": "older:modern_direct",
+     "category": "punctuation",
+     "published": "",
+     "print": "\"",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Closing double quotation mark ” clearly printed after 'ment.' at end of paragraph."
+    },
+    {
+     "slug": "female-gamester-anon",
+     "page": "p0176",
+     "stratum": "newer:early",
+     "category": "hyphenation",
+     "published": "am soul-sick",
+     "print": "amsoul-sick",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed 'I amſoul-ſick,' with no word space between 'am' and 'ſoul-ſick' (only normal inter-letter spacing between m and long s)"
+    },
+    {
+     "slug": "female-gamester-anon",
+     "page": "p0176",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "Oh",
+     "print": "Ch",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed 'Ch,' with an unmistakably open capital C (wrong-sort misprint for Oh)"
+    },
+    {
+     "slug": "female-gamester-anon",
+     "page": "p0176",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "Oh",
+     "print": "Ch",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed 'Ch!' with an unmistakably open capital C (second wrong-sort misprint for Oh on this page)"
+    }
+   ],
+   "sample": [
+    {
+     "slug": "by-the-cornish-sea-isabell",
+     "version": 1,
+     "page": "p0142",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 128,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p0171",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 155,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1251",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 185,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 3,
+     "page": "p0020",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 838,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0076",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 324,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 2,
+     "page": "p1054",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 61,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0069",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 279,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "by-the-cornish-sea-isabell",
+     "version": 1,
+     "page": "p1314",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 135,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "by-the-cornish-sea-isabell",
+     "version": 1,
+     "page": "p0150",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 135,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tremaine-ward",
+     "version": 1,
+     "page": "p2193",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 243,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0173",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 235,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "female-gamester-anon",
+     "version": 1,
+     "page": "p0194",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 191,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p1020",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 148,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 2,
+     "page": "p0123",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 113,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0121",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 204,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p0065",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p1133",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0038",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 194,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tremaine-ward",
+     "version": 1,
+     "page": "p2275",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 229,
+     "diffs": 3,
+     "published_errors": 1,
+     "retrans_errors": 1,
+     "ambiguous": 1
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0205",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 261,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 3,
+     "page": "p0070",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 831,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p1167",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 129,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "female-gamester-anon",
+     "version": 1,
+     "page": "p1115",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 138,
+     "diffs": 5,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 3
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 2,
+     "page": "p1052",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 108,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "last-of-the-knickerbockers-viele",
+     "version": 1,
+     "page": "p0301",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 189,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 3,
+     "page": "p0187",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 849,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "female-gamester-anon",
+     "version": 1,
+     "page": "p0180",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 177,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0150",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 179,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "last-of-the-knickerbockers-viele",
+     "version": 1,
+     "page": "p0053",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 173,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "last-of-the-knickerbockers-viele",
+     "version": 1,
+     "page": "p0130",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 227,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 2,
+     "page": "p1047",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 126,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "by-the-cornish-sea-isabell",
+     "version": 1,
+     "page": "p0221",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 135,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0013",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 324,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0097",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 264,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0239",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 179,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tremaine-ward",
+     "version": 1,
+     "page": "p1300",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 227,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p1229",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 133,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p1170",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 80,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "by-the-cornish-sea-isabell",
+     "version": 1,
+     "page": "p0250",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 139,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tremaine-ward",
+     "version": 1,
+     "page": "p1361",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 249,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0049",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 202,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "nelly-armstrong-whitehead",
+     "version": 1,
+     "page": "p1172",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 101,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "female-gamester-anon",
+     "version": 1,
+     "page": "p0120",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 193,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0144",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 365,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "last-of-the-knickerbockers-viele",
+     "version": 1,
+     "page": "p0248",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 204,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1250",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 187,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 3,
+     "page": "p0152",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 813,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0120",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tremaine-ward",
+     "version": 1,
+     "page": "p2277",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 238,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "onslow-oliver",
+     "version": 3,
+     "page": "p0097",
+     "stratum": "older:modern_direct",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 763,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p2163",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 164,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0119",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 194,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0079",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 250,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p1142",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 171,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0207",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 196,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "female-gamester-anon",
+     "version": 1,
+     "page": "p0176",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 150,
+     "diffs": 4,
+     "published_errors": 3,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0112",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 216,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "last-of-the-knickerbockers-viele",
+     "version": 1,
+     "page": "p0249",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 2,
+     "page": "p0138",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 118,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "canadian-jack-mackie",
+     "version": 1,
+     "page": "p0245",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 207,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

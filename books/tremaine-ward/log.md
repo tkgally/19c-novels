@@ -50,3 +50,4 @@ Scan check: all 30 contact sheets (`sheet-01.jpg`–`sheet-30.jpg`), 20+ full-si
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-07 | `preflight PASS: tremaine-ward v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, joins 1, folios 2, quote-balance 35, note-tail 1, verse-joins 2, accents 20, rare-forms 16, serial-commas 1, catchwords 1 — tools@f364f548 2026-12-07` | — | First publication; 1,126 transcribed pages across 3 volumes (240,193 reading words, 111 reading divisions); 9 `[[corr]]`, 2 `keep_hyphens`; Drive cache `18QRe4GNoM4eKGw7b1RkJSuXd_GYt7AD-` (39 parts). |
+| 2 | 2026-12-09 | preflight PASS: tremaine-ward v2 — 0 to fix, 0 waived — tools@4142f46a 2026-12-09 | audit-005 | Moved italic semicolon inside <i>lucky;</i> on Vol. III p. 267 (p2275) |

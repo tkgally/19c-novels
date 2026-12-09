@@ -1,7 +1,7 @@
 {
  "id": "tremaine-ward",
- "version": 1,
- "date": "2026-12-07",
+ "version": 2,
+ "date": "2026-12-09",
  "title": "Tremaine",
  "subtitle": "Or, The Man of Refinement",
  "short_title": "Tremaine",
@@ -30,24 +30,84 @@
  "source": {
   "ia_identifier": "tremaineormanofr01war",
   "contributor": "University of Illinois Urbana-Champaign",
-  "hidden_leaves": [0, 4, 5, 100, 101, 122, 123, 316, 317, 344, 345, 346, 347, 362, 363, 385, 386, 387, 388, 389],
+  "hidden_leaves": [
+   0,
+   4,
+   5,
+   100,
+   101,
+   122,
+   123,
+   316,
+   317,
+   344,
+   345,
+   346,
+   347,
+   362,
+   363,
+   385,
+   386,
+   387,
+   388,
+   389
+  ],
   "items": [
    {
     "ia_identifier": "tremaineormanofr01war",
     "first_leaf": "p0000",
-    "hidden_leaves": [0, 4, 5, 100, 101, 122, 123, 316, 317, 344, 345, 346, 347, 362, 363, 385, 386, 387, 388, 389],
+    "hidden_leaves": [
+     0,
+     4,
+     5,
+     100,
+     101,
+     122,
+     123,
+     316,
+     317,
+     344,
+     345,
+     346,
+     347,
+     362,
+     363,
+     385,
+     386,
+     387,
+     388,
+     389
+    ],
     "label": "Volume I"
    },
    {
     "ia_identifier": "tremaineormanofr02ward",
     "first_leaf": "p1000",
-    "hidden_leaves": [0, 134, 135, 146, 147, 403, 404, 405, 406, 407],
+    "hidden_leaves": [
+     0,
+     134,
+     135,
+     146,
+     147,
+     403,
+     404,
+     405,
+     406,
+     407
+    ],
     "label": "Volume II"
    },
    {
     "ia_identifier": "tremaineormanofr03ward",
     "first_leaf": "p2000",
-    "hidden_leaves": [0, 397, 398, 399, 400, 401],
+    "hidden_leaves": [
+     0,
+     397,
+     398,
+     399,
+     400,
+     401
+    ],
     "label": "Volume III"
    }
   ]
@@ -68,6 +128,11 @@
    "version": 1,
    "date": "2026-12-07",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-09",
+   "note": "Quality audit #5 fix on Vol. III p. 267 (p2275): moved italic semicolon inside “<i>lucky;</i>” as printed."
   }
  ],
  "divisions": [

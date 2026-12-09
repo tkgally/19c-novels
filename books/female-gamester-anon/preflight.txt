@@ -42,8 +42,8 @@
             - entree: entree (p0215); entreé (p0093, p0154)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0084: “enrapture” — “enraptured” is common (40; a letter dropped or transposed?)
-            - p0211: “langor” — “languor” is common (64; a letter dropped or transposed?)
+            - p0084: “enrapture” — “enraptured” is common (53; a letter dropped or transposed?)
+            - p0211: “langor” — “languor” is common (71; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -62,4 +62,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: female-gamester-anon v1 — 0 to fix, 4 waived; to look at: hyphen-joins 8, folios 1, accents 3, rare-forms 2, serial-commas 3, lowercase-after-stop 3, catchwords 1 — tools@168681a4 2026-12-08
+preflight PASS: female-gamester-anon v2 — 0 to fix, 4 waived; to look at: hyphen-joins 8, folios 1, accents 3, rare-forms 2, serial-commas 3, lowercase-after-stop 3, catchwords 1 — tools@4142f46a 2026-12-09
