@@ -1,0 +1,34 @@
+# Second-Pass Verification Batch 10 (25 pages)
+
+1. Read `/home/antigravity/tkgally/19c-novels/prompts/verify.md` carefully.
+2. For each page below, view the scan image (`view_file`) AND view the draft `.txt` file (`view_file`), comparing every word, letter, punctuation mark, italic/small-caps tag, heading, paragraph join (`[[cont]]`), and footnote against the scan.
+3. Write ONLY the corrections output to the `.corr` file: either the single word `NONE` if the draft matches the scan under the rules, or one JSON object per line: `{"find": "exact unique substring from draft", "replace": "corrected text"}`.
+4. Never modernize old spellings (`shew`, `connexion`, `to-day`), and never pull roman brackets/parentheses inside `<i>…</i>`.
+
+## Pages in this batch
+
+- `p0234`: image `/tmp/novels/mountain-chief-anon/pages/p0234.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0234.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0234.corr`
+- `p0235`: image `/tmp/novels/mountain-chief-anon/pages/p0235.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0235.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0235.corr`
+- `p0236`: image `/tmp/novels/mountain-chief-anon/pages/p0236.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0236.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0236.corr`
+- `p0237`: image `/tmp/novels/mountain-chief-anon/pages/p0237.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0237.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0237.corr`
+- `p0238`: image `/tmp/novels/mountain-chief-anon/pages/p0238.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0238.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0238.corr`
+- `p0239`: image `/tmp/novels/mountain-chief-anon/pages/p0239.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0239.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0239.corr`
+- `p0240`: image `/tmp/novels/mountain-chief-anon/pages/p0240.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0240.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0240.corr`
+- `p0241`: image `/tmp/novels/mountain-chief-anon/pages/p0241.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0241.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0241.corr`
+- `p0242`: image `/tmp/novels/mountain-chief-anon/pages/p0242.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0242.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0242.corr`
+- `p0243`: image `/tmp/novels/mountain-chief-anon/pages/p0243.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0243.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0243.corr`
+- `p0244`: image `/tmp/novels/mountain-chief-anon/pages/p0244.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0244.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0244.corr`
+- `p0245`: image `/tmp/novels/mountain-chief-anon/pages/p0245.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0245.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0245.corr`
+- `p0246`: image `/tmp/novels/mountain-chief-anon/pages/p0246.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0246.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0246.corr`
+- `p0247`: image `/tmp/novels/mountain-chief-anon/pages/p0247.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0247.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0247.corr`
+- `p0248`: image `/tmp/novels/mountain-chief-anon/pages/p0248.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0248.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0248.corr`
+- `p0249`: image `/tmp/novels/mountain-chief-anon/pages/p0249.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0249.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0249.corr`
+- `p0250`: image `/tmp/novels/mountain-chief-anon/pages/p0250.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p0250.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p0250.corr`
+- `p1005`: image `/tmp/novels/mountain-chief-anon/pages/p1005.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p1005.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p1005.corr`
+- `p1006`: image `/tmp/novels/mountain-chief-anon/pages/p1006.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p1006.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p1006.corr`
+- `p1007`: image `/tmp/novels/mountain-chief-anon/pages/p1007.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p1007.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p1007.corr`
+- `p1008`: image `/tmp/novels/mountain-chief-anon/pages/p1008.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p1008.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p1008.corr`
+- `p1009`: image `/tmp/novels/mountain-chief-anon/pages/p1009.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p1009.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p1009.corr`
+- `p1010`: image `/tmp/novels/mountain-chief-anon/pages/p1010.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p1010.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p1010.corr`
+- `p1011`: image `/tmp/novels/mountain-chief-anon/pages/p1011.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p1011.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p1011.corr`
+- `p1012`: image `/tmp/novels/mountain-chief-anon/pages/p1012.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/draft/p1012.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mountain-chief-anon/verify/p1012.corr`
