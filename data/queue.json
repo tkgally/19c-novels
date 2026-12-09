@@ -2767,8 +2767,9 @@
    "images": 147,
    "setting": "Fictionalized German and continental European courts",
    "period": "Early 18th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 800 ppi IA Eighteenth-Century BIM scan (147 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Printed in the Year 1715, “Written by a Lady”; later reissued as Hanover Tales by E. Curll and A. Bettesworth in 1715 and 1721). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 23–143 (leaves 26–146); continuous prose novel (“The History of Fradonia and Baritia”) ending cleanly with “FINIS.” on p. 143. Rule 2: original English prose novel, 1715 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“guide me into the House, where I pass'd all the Night”: 0 hits; only subscription ECCO/Gale records). Rule 4: Open Library and Google searches show no post-1914 trade or scholarly print edition. Rule 5: published before 1914 (1715)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 800 ppi IA Eighteenth-Century BIM scan (147 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Printed in the Year 1715, “Written by a Lady”; later reissued as Hanover Tales by E. Curll and A. Bettesworth in 1715 and 1721). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 23–143 (leaves 26–146); continuous prose novel (“The History of Fradonia and Baritia”) ending cleanly with “FINIS.” on p. 143. Rule 2: original English prose novel, 1715 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“guide me into the House, where I pass'd all the Night”: 0 hits; only subscription ECCO/Gale records). Rule 4: Open Library and Google searches show no post-1914 trade or scholarly print edition. Rule 5: published before 1914 (1715).",
+   "started": "2026-12-09"
   },
   {
    "slug": "celenia-and-adrastes-zelis",
