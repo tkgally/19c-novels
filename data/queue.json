@@ -583,8 +583,8 @@
    "status": "published",
    "eligibility": "Checked 2026-11-29: original English novel published anonymously (“By a Lady”; 1770 Dublin ed. adds “By Miss Minifie, author of Barford-Abbey, The Cottage, &c.”) in 1769 (London: Printed for H. Gardner, J. Walter, and G. Pearch, 2 vols., first ed.). Complete, crisp 500 ppi UIUC scans on Internet Archive (hermitnovel01lond: 212 images, pp. [1]–192 “END of the FIRST VOLUME.”; hermitnovel02lond: 204 images, pp. [1]–184 “FINIS.”; 416 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in PG (/tmp/pg_catalog_ia.csv and site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or Penn Online Books Page. Open Library (OL10322161W / OL24547276W) and Google Search (incl. quoted-phrase, Garland, Broadview, Chawton, Pickering & Chatto checks) show only 1769–1771 editions and Gale ECCO POD scan replicas (noting that modern scholarly reprints edited another Minifie novel, Barford Abbey, not The Hermit). Margaret Minifie (1734–1803) died >70 years ago (Rule 5 met).",
    "started": "2026-11-29",
-   "version": 2,
-   "published": "2026-12-06"
+   "version": 3,
+   "published": "2026-12-09"
   },
   {
    "slug": "history-of-miss-greville-keir",
@@ -1064,8 +1064,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans of the 1825 Second Edition (500 ppi; 374+402+400=1176 images; Henry Colburn 1825; Vol. I–III verified in order, ending cleanly at pp. 344, 383, and 380 plus author’s postscript Note, with “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.”; internal leaves marked Delete in _scandata.xml—Vol. I 4–5 [library slip/blank], 100–101, 122–123, 316–317, 344–347, 362–363 [including final pp. 343–344]; Vol. II 134–135, 146–147—are all confirmed present in _jp2.zip and continuous in _djvu.xml). Rule 2: English novel, 1825. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google searches. Rule 4: Open Library & Google show only 1825–1836 editions (Colburn, Littell) and modern POD scan reprints (Kessinger, Forgotten Books, Franklin Classics, HardPress, Creative Media Partners, Gale NCCO Print Editions); no post-1914 non-POD print edition found. Rule 5: Robert Plumer Ward (1765–1846) died over 70 years ago.",
    "started": "2026-12-07",
-   "version": 1,
-   "published": "2026-12-07"
+   "version": 2,
+   "published": "2026-12-09"
   },
   {
    "slug": "castaway-yates",
@@ -1362,8 +1362,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-03: complete 300 ppi Library of Congress scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By a Gentleman of Alabama' and body text visually verified). English novel (1844; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, or Online Books Page; Open Library and Google Search quoted phrase/edition checks found no free reading edition or post-1914 print edition.",
    "started": "2026-12-03",
-   "version": 3,
-   "published": "2026-12-08"
+   "version": 4,
+   "published": "2026-12-09"
   },
   {
    "slug": "old-house-by-the-boyne-sadlier",
@@ -2298,8 +2298,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-07: Rule 1: complete 2-volume 800 ppi IA BIM scans (225 + 253 = 478 images; _jp2.zip, _scandata.xml, _djvu.txt for both; London: Printed for the Author, and sold by Vernor and Hood, Birchin-Lane, 1796; dedication dated London, March 28, 1795). Zero Delete leaves and zero missing pages across both volumes: Vol. I pp. [1]–217 (“END OF VOL. I.”, zero scandata gaps); Vol. II pp. [1]–247 (clean final letter signed “T. M. LEXINGTON.”; scandata leaves 28–29 and 30–31 verified in _djvu.txt to be a duplicate camera capture of pp. 27–28 with full textual continuity into p. 29). Rule 2: original English epistolary novel, 1796. Rule 3: not in local pg_catalog.csv (PG #7840 is Gorges Edmond Howard’s unrelated 1778 tragedy of the same name), Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“With an anxiety wherein the heart was”: 0 hits). Rule 4: Open Library (OL38604987W) and Google show only the 1796 Vernor and Hood edition and no post-1914 non-POD print edition. Rule 5: published before 1914 (1796).",
    "started": "2026-12-08",
-   "version": 1,
-   "published": "2026-12-08"
+   "version": 2,
+   "published": "2026-12-09"
   },
   {
    "slug": "eve-of-san-pietro-neri",
@@ -2767,9 +2767,11 @@
    "images": 147,
    "setting": "Fictionalized German and continental European courts",
    "period": "Early 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 800 ppi IA Eighteenth-Century BIM scan (147 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Printed in the Year 1715, “Written by a Lady”; later reissued as Hanover Tales by E. Curll and A. Bettesworth in 1715 and 1721). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 23–143 (leaves 26–146); continuous prose novel (“The History of Fradonia and Baritia”) ending cleanly with “FINIS.” on p. 143. Rule 2: original English prose novel, 1715 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“guide me into the House, where I pass'd all the Night”: 0 hits; only subscription ECCO/Gale records). Rule 4: Open Library and Google searches show no post-1914 trade or scholarly print edition. Rule 5: published before 1914 (1715).",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "slug": "celenia-and-adrastes-zelis",
