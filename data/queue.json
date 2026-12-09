@@ -2512,9 +2512,11 @@
    "images": 922,
    "setting": "Switzerland (Mont Blanc, Chamouny, Zurich, and Lucerne)",
    "period": "14th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 4-volume 500 ppi UIUC scans on IA (254 + 230 + 204 + 234 = 922 images; _jp2.zip, _scandata.xml, _djvu.txt in all 4 volumes; London: Printed by John Dean for George Hughes, 1811). Zero pagination gaps and zero duplicates across all 4 volumes; all 6 internal Delete leaf pairs (Vol. I leaves 12–13 between pp. 5–6 and 150–151 between pp. 141–142; Vol. II leaves 50–51 between pp. 43–44; Vol. III leaves 188–189 between pp. 181–182; Vol. IV leaves 216–217 between pp. 209–210 and 228–229 between pp. 219–220) verified as UIUC camera-retake pairs with unbroken textual continuity in _djvu.txt. Vol. I ends “END OF VOL. I.” (p. 240), Vol. II ends “END OF VOL. II.” (p. 216), Vol. III ends “END OF VOL. III.” (p. 190), and Vol. IV ends “THE END.” (p. 220). Rule 2: original English historical romance novel, 1811. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Chawton House Novels Online, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google search (“unsuccessfully pursuing the dangerous” “chamois” “Ulric”: 0 hits; HathiTrust and NDLI host only page-scan PDFs). Rule 4: Open Library and Google show only the 1811 edition (unrelated 1851 Thomas Peckett Prest / Harry Hazel novel The Brigand, or The Mountain Chief is a distinct work). Rule 5: published before 1914 (1811).",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "slug": "marston-st-clair",
