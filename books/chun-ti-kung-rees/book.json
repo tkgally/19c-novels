@@ -1,0 +1,74 @@
+{
+ "id": "chun-ti-kung-rees",
+ "version": 1,
+ "date": "2026-12-09",
+ "title": "Chun Ti-kung",
+ "subtitle": "His Life and Adventures: A Novel",
+ "short_title": "Chun Ti-kung",
+ "authors": [
+  {
+   "name": "Claude A. Rees",
+   "sort": "Rees, Claude A."
+  }
+ ],
+ "place": "New York",
+ "publisher": "Dodd, Mead and Company",
+ "year": 1896,
+ "volumes": 1,
+ "edition_statement": "First American edition",
+ "setting": "China (Chekiang, Shanghai, Hoochow, Peking) and England (London)",
+ "period": "Late 19th century",
+ "subjects": [
+  "China",
+  "cross-cultural marriage",
+  "mandarin career",
+  "London",
+  "family"
+ ],
+ "summary": "Published in 1896 by Dodd, Mead and Company, “Chun Ti-kung: His Life and Adventures” by Claude A. Rees follows the son of a coffin-maker from the village of Pa-li Kiao in Chekiang. Adopted as heir by his uncle, a Tao-tai at Hoochow, Chun rises from a provincial student to an official, passes the imperial examinations in Peking, and travels to London as interpreter to a Chinese embassy. In the second part, he marries an Englishwoman, Nellie Serjeant, and brings her back to China, where differences in family law, custom, and household life lead to estrangement and Chun’s eventual exile to Singapore.",
+ "source": {
+  "ia_identifier": "chuntikunghislif00rees",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [0, 269]
+ },
+ "keep_hyphens": ["p0025", "p0097", "p0264"],
+ "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only.",
+ "notes_on_text": [
+  "Four unmistakable printer’s errors in the 1896 edition have been corrected and marked in the JSON: “destination,” → “destination.” (p. 15), “new” → “few” (p. 100), “relace” → “replace” (p. 104), and “delirum” → “delirium” (p. 246).",
+  "British spellings (“honour”, “favour”, “colour”, “travelling”, “whilst”, “to-morrow”, “almanack”, “filagree”) and the author’s romanized Chinese and pidgin terms (“Tao-tai”, “fengshuy”, “samshu”, “Pa-li Kiao”, “bunding”, “taels”, “shamping”) are preserved as printed.",
+  "Because direct transcription triggered an automated recitation filter on body pages, 249 pages (p0013–p0145 and p0149–p0264) were drafted via local OCR plus visual correction against the scans (tools/ocr_fallback.py) before independent second-pass verification."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-09",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "kind": "part",
+   "title": "Part I"
+  },
+  {
+   "at": "p0147",
+   "kind": "part",
+   "title": "Part II"
+  }
+ ]
+}

@@ -2960,9 +2960,11 @@
    "images": 270,
    "setting": "China (Shanghai, Hoochow, and northern and southern provinces) and England",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (270 images; _jp2.zip, _scandata.xml, _djvu.txt; New York: Dodd, Mead and Company, 1896). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 3–257 (leaves 13–267); body ends cleanly on p. 254 with “THE END.” Rule 2: original English novel, 1896 (contents and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“endure with smiling indifference much talk from obvious flatterers”: 0 hits). Rule 4: Open Library and Google searches show only the 1896/1897 Dodd, Mead edition and modern POD scan replicas (no post-1914 trade or scholarly print edition). Rule 5: published before 1914 (1896).",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "slug": "little-people-of-the-dust-egan",
