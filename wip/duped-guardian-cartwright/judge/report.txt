@@ -1,0 +1,9 @@
+judge gemini-pro: 18 spots on 18 pages: {'verified': 13, 'draft': 5}
+p0111 #1 [verified, sure: medium] draft 'Your unalterable friend' | verified 'Your unaltérable friend' | judge reads 'Your unaltérable friend'
+p0112 #1 [verified, sure: medium] draft 'heart, behold me at len' | verified 'heart, behóld me at len' | judge reads 'heart, behóld me at len'
+p0188 #1 [draft, sure: high] draft ' became necessary, which s' | verified ' became neceffary, which s' | judge reads ' became necessary, which s'
+p0227 #1 [draft, sure: high] draft 'i>, <i>malgré</i>' | verified 'i>, <i>malgrè</i>' | judge reads 'i>, <i>malgré</i>'
+p1026 #1 [draft, sure: high] draft 'My firm care was' | verified 'My first care was' | judge reads 'My firm care was'
+p1030 #1 [draft, sure: high] draft 'wledge of these virtues' | verified 'wledge of those virtues' | judge reads 'wledge of these virtues'
+p1032 #1 [verified, sure: medium] draft 'nsington</i> Gardens,' | verified 'nsington</i>, Gardens,' | judge reads 'nsington</i>, Gardens,'
+p1205 #1 [draft, sure: high] draft 'be best not to see her;' | verified 'be beft not to fee her;' | judge reads 'be best not to see her;'
