@@ -1,0 +1,5 @@
+judge gemini-pro: 6 spots on 6 pages: {'verified': 2, 'draft': 4}
+p0160 #1 [draft, sure: high] draft 'still——amused' | verified 'still—amused' | judge reads 'still——amused'
+p0227 #1 [draft, sure: high] draft ' indefinite and delicate une' | verified ' indefinite delicate une' | judge reads ' indefinite and delicate une'
+p0343 #1 [draft, sure: high] draft 'from the ““Midsummer' | verified 'from the “Midsummer' | judge reads 'from the ““Midsummer'
+p0413 #1 [draft, sure: high] draft '[[center]] T<sc>he</sc> E<sc>nd</sc>.' | verified '[[center]] THE END.' | judge reads '[[center]] T<sc>he</sc> E<sc>nd</sc>.'

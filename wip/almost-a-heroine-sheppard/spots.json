@@ -1,0 +1,68 @@
+{
+ "p0111": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "The secret which not her own",
+   "replace": "The secret which was not her own",
+   "draft": "ecret which not her own",
+   "verified": "ecret which was not her own",
+   "context": "]mentaries of a woman eloquent in a <i>single</i> presence. The secret which not her own she kept—until a day! Job cursed not his day of birth so bi"
+  }
+ ],
+ "p0160": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "still——amused",
+   "replace": "still—amused",
+   "draft": "still——amused",
+   "verified": "still—amused",
+   "context": "Philippa was at home, and defied me perpetually to make her still——amused—or sorry. The boy read, according to his fashion, all day l"
+  }
+ ],
+ "p0227": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "trace an indefinite and delicate uneasiness",
+   "replace": "trace an indefinite delicate uneasiness",
+   "draft": " indefinite and delicate une",
+   "verified": " indefinite delicate une",
+   "context": "d it into the monkey’s mouth. ⏎  ⏎ “Now,” said she, but I could trace an indefinite and delicate uneasiness in her <i>ease</i>, “we will go and see all the little fish"
+  }
+ ],
+ "p0242": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "taste-pampered nobility?",
+   "replace": "taste-pampered nobity?",
+   "draft": "ampered nobility?",
+   "verified": "ampered nobity?",
+   "context": "ho shall <i>now</i> see such a thing out of the trained and taste-pampered nobility? ⏎  ⏎ “Major Standish deserved every epithet of appreciation lav"
+  }
+ ],
+ "p0343": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "from the ““Midsummer",
+   "replace": "from the “Midsummer",
+   "draft": "from the ““Midsummer",
+   "verified": "from the “Midsummer",
+   "context": "g to have?” ⏎  ⏎ “A tableau (I hate the term) a <i>picture</i>, from the ““Midsummer Night’s Dream—” ⏎  ⏎ “Oh, please, no—it will be so awfully flat"
+  }
+ ],
+ "p0413": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] T<sc>he</sc> E<sc>nd</sc>.",
+   "replace": "[[center]] THE END.",
+   "draft": "[[center]] T<sc>he</sc> E<sc>nd</sc>.",
+   "verified": "[[center]] THE END.",
+   "context": "ough space,—or of the eternal truth—that Love is patience. ⏎  ⏎ [[center]] T<sc>he</sc> E<sc>nd</sc>. ⏎ "
+  }
+ ]
+}
