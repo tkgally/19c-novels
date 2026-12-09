@@ -2478,9 +2478,11 @@
    "images": 462,
    "setting": "England and northern France (a convent at St. Omer and Calais)",
    "period": "Late 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 2-volume 800 ppi IA BIM scans (235 + 227 = 462 images; _jp2.zip, _scandata.xml, _djvu.txt for both; London: Printed for W. Cass, Lamb’s Conduit-Street, Holborn, 1785). Zero pagination gaps, zero duplicates, and zero Delete leaves in scandata.xml across both volumes; Vol. I pp. [1]–230 ends “END OF THE FIRST VOLUME.” and Vol. II pp. [1]–221 ends cleanly (“Yours, Harriot Pelham.”). Rule 2: original English epistolary novel, 1785. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Chawton House Novels Online, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google search (“I bethought me of becoming a boarder in a convent”: 0 hits). Rule 4: Open Library and Google show only the 1785 edition (no post-1914 non-POD print edition). Rule 5: published before 1914 (1785).",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "slug": "mountain-chief-anon",
