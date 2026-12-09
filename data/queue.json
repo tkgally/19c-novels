@@ -2974,9 +2974,11 @@
    "images": 308,
    "setting": "Beaver Creek, an American industrial city tenement and dump district",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (308 images; _jp2.zip, _scandata.xml, _djvu.txt; Boston, New York, Chicago: The Pilgrim Press, copyright 1913; includes frontispiece and 2 tipped-in illustration plates). Zero missing pages, zero duplicates, and zero internal Delete leaves across numbered pp. 3–287; the two +2 leaf offset shifts in _scandata.xml (leaves 101–102 after p. 86 and leaves 145–146 after p. 128) were verified in _djvu.txt as the two tipped-in plates listed in Illustrations (“facing page 86” and “facing page 128”) and their blank versos; body ends cleanly on p. 287 with “THE END”. Rule 2: original English (American) novel, 1913 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“Did he hit you, Mary?” “Black Peter” “dump” OR “money home”: 0 hits). Rule 4: Open Library and Google searches show only the 1913 Pilgrim Press edition (no post-1914 print edition). Rule 5: published before 1914 (1913).",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   }
  ],
  "rejected": [
