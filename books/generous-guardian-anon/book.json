@@ -1,0 +1,111 @@
+{
+ "id": "generous-guardian-anon",
+ "version": 1,
+ "date": "2026-12-08",
+ "title": "The Generous Guardian: Or, The History of Horatio Saville, Esq., and Miss Louisa C****",
+ "subtitle": "",
+ "short_title": "The Generous Guardian",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Vernor and J. Chater",
+ "year": 1767,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "England (the West of England, London, and country estates), aboard ship via St. Helena, and India",
+ "period": "Mid-18th century",
+ "subjects": [
+  "18th-century fiction",
+  "courtship",
+  "guardianship",
+  "sea voyages",
+  "India"
+ ],
+ "summary": "Published anonymously in 1767 in two volumes by T. Vernor and J. Chater of Ludgate-Hill, London, The Generous Guardian follows Horatio Saville, an orphan raised in the West of England by his father’s friend Acasto, and Louisa, Acasto’s daughter. Their attachment is disrupted by Acasto’s jealous nephew Bransley, whose intrigues drive Horatio from the estate to London, where he falls among sharper companions, fights a duel with his friend Captain Belmont, and eventually sails for India via St. Helena. While Acasto is away in the West Indies, Bransley plots to force Louisa into marriage before the scattered characters reunite in England.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-generous-guardianbo_1767_1",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-generous-guardianbo_1767_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-generous-guardianbo_1767_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0012-1",
+  "p1006-1"
+ ],
+ "keep_hyphens": [
+  "p0151"
+ ],
+ "omitted_from_reading": "The printed tables of contents of both volumes and the title page of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Published originally in two volumes (London: Printed for T. Vernor and J. Chater, 1767), combined here into one digital volume; both original title pages print four asterisks (“Miss Louisa C****”).",
+  "Long s (ſ) is transcribed as s; bottom-right catchwords and printer’s signatures are omitted; and running opening quotation marks printed down the left margin of speeches and letters are removed on continuation lines. Volume I prints single quotation marks and Volume II prints double quotation marks, each kept as printed.",
+  "In Volume II of the 1767 printing, the verso of the unnumbered opening page (sig. B1v, leaf p1007) is misnumbered page 4 instead of 2, and subsequent pages run continuously 5–202 without any missing text. The original chapter numbering is kept as printed: Volume I prints two chapters numbered Chap. V. (pp. 29 and 33) and two numbered Chap. IX. (pp. 81 and 101), while Volume II skips from Chap. XXV. (p. 179) directly to Chap. XXVII. (p. 185) and opens the Conclusion (p. 196, listed in the Volume II Contents) without a printed body heading.",
+  "Twenty-four pages in Volume II (p1039–p1062, printed pp. 36–59) were drafted via local OCR with Gemini Pro scan-verified corrections after an automated recitation filter blocked direct drafting; all 468 leaves received an independent second-pass verification against the scans.",
+  "On Volume I page 108 (p0119), roughly one and a half lines describing Mariamne are heavily obliterated in dark pen ink on the filmed copy and are marked as an unrecoverable gap ([…]).",
+  "Thirty-nine unmistakable 1767 printer’s errors (including “incraased” for “increased”, “easi’y” for “easily”, “tirement” for “retirement”, “recompeneed” for “recompensed”, “blopdy” for “bloody”, “sympatliy” for “sympathy”, “daugter” for “daughter”, “repea’ed” for “repeated”, “cenfidence” for “confidence”, “contiually” for “continually”, “mame” for “name”, “inteterest” for “interest”, “ofren” for “often”, “naturnal” for “natural”, “smother-” for “smothered”, “fiom” for “from”, “inistress” for “mistress”, dropped catchword-turn words on p0125 and p1047, doubled words, and stray or missing quotation marks and stops) are corrected and recorded in the JSON; period spellings such as “shew”, “surprize”, “chuse”, “reflexions”, “ecchoed”, “cotemporary”, “seperation”, “amasement”, “goal” (for gaol), “commedian”, and “eant” are preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-08",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "The Preface"
+  },
+  {
+   "at": "p0006",
+   "kind": "contents"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1002",
+   "kind": "contents"
+  },
+  {
+   "at": "p1199",
+   "kind": "chapter",
+   "title": "Conclusion"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0012",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1006",
+   "title": "Volume II"
+  }
+ ]
+}
