@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n356 MARCIA\n\n", "replace": "[[page 356]]\n\n"}
+{"find": "““My idea about", "replace": "“My idea about"}
+{"find": "Paul. ‘“‘Some are", "replace": "Paul. “Some are"}
+{"find": "irremediable.”’", "replace": "irremediable.”"}

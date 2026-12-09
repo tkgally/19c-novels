@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n322 MARCIA\n\njust the same", "replace": "[[page 322]]\n\n[[cont]]just the same"}
+{"find": "silent, —that of", "replace": "silent,—that of"}
+{"find": "to say, —\n\n“No motion has she now, no force; She neither hears nor sees, Rolled round in Earth’s diurnal course\n\nWith rocks, and stones, and trees,” — here Paul", "replace": "to say,—\n\n<verse>\n“No motion has she now, no force;\nShe neither hears nor sees,\nRolled round in Earth’s diurnal course\nWith rocks, and stones, and trees,”—\n</verse>\n\nhere Paul"}

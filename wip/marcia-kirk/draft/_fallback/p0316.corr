@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n300° MARCIA\n\n", "replace": "[[page 300]]\n\n"}
+{"find": "feel, enjoy, possess,", "replace": "[[cont]]feel, enjoy, possess,"}
+{"find": "“Man is born a slave;\n\nA slave he dies. Will even Death reveal to him\n\nWhy thus he labor’d in this vale of tears;\n\nWhy thus he suffered, wept, endured, then vanished?” The day was passing,", "replace": "<verse>\n“Man is born a slave;\nA slave he dies. Will even Death reveal to him\nWhy thus he labor’d in this vale of tears;\nWhy thus he suffered, wept, endured, then vanished?”\n</verse>\n\nThe day was passing,"}
+{"find": "“Tt is of no use,”", "replace": "“It is of no use,”"}
+{"find": "my equipoise. ‘Tides of warm", "replace": "my equipoise. Tides of warm"}
+{"find": "“So is ours,’’ answered", "replace": "“So is ours,” answered"}
+{"find": "to let us iD", "replace": "to let us in.”"}

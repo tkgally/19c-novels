@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n366 MARCIA\n\nkept barred", "replace": "[[page 366]]\n\n[[cont]]kept barred"}
+{"find": "““When I looked", "replace": "“When I looked"}
+{"find": "added, “‘That is like Jem,", "replace": "added, “That is like Jem,"}
+{"find": "‘Of course it may be like Jem,” I remarked, «but what", "replace": "“Of course it may be like Jem,” I remarked, “but what"}
+{"find": "“T know a great", "replace": "“I know a great"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nYOUTH AND ART 123\n\n", "replace": "[[page 123]]\n\n"}
+{"find": "“T do not believe you wish really to be im- . pertinent.”", "replace": "“I do not believe you wish really to be impertinent.”"}
+{"find": "“T long to ask", "replace": "“I long to ask"}
+{"find": "accept or refuse?”” he", "replace": "accept or refuse?” he"}
+{"find": "‘What do you suppose?”’ I", "replace": "“What do you suppose?” I"}
+{"find": "Are you engaged?”’ the", "replace": "Are you engaged?” the"}
+{"find": "times since ?— That I was not to fall in love with\n\nou.”: ‘Well, you haven’t", "replace": "times since?—<i>That I was not to fall in love with you</i>.”\n\n“Well, you haven’t"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n166 MARCIA\n\nsomething", "replace": "[[page 166]]\n\n[[cont]]something"}
+{"find": "*“You never believed", "replace": "“You never believed"}
+{"find": "conviction. ‘“‘Now Dorothy", "replace": "conviction. “Now Dorothy"}
+{"find": "I said. ‘“‘It is a pity", "replace": "I said. “It is a pity"}
+{"find": "disarmed me. I went on, —\n\n“Jean", "replace": "disarmed me. I went on,—\n\n“Jean"}

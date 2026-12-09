@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nA BOLD WAY WITH A LADY 343\n\n", "replace": "[[page 343]]\n\n"}
+{"find": "to myself, —", "replace": "to myself,—"}
+{"find": "“Tt was a beauteous lady richly dressed, Around her neck a chain of jewels rare.”", "replace": "<verse>\n“It was a beauteous lady richly dressed,\nAround her neck a chain of jewels rare.”\n</verse>"}
+{"find": "came to the river: —", "replace": "came to the river:—"}
+{"find": "“Though a proud earl be father to my child, Yet on the sward my blessed babe shall lie.”", "replace": "<verse>\n“Though a proud earl be father to my child,\nYet on the sward my blessed babe shall lie.”\n</verse>"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nANOTHER KIND OF LOVER 293\n\n", "replace": "[[page 293]]\n\n"}
+{"find": "ness, “she appealed", "replace": "[[cont]]ness, “she appealed"}
+{"find": "myself, “This woman who makes", "replace": "myself, ‘This woman who makes"}
+{"find": "Marcia. She has felt sure", "replace": "Marcia. <i>She</i> has felt sure"}
+{"find": "that I spoke of” —", "replace": "that I spoke of”—"}
+{"find": "**Oh, no, indeed,", "replace": "“Oh, no, indeed,"}

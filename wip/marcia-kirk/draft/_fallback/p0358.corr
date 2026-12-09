@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n342 MARCIA\n\nmy chair half", "replace": "[[page 342]]\n\n[[cont]]my chair half"}
+{"find": "arbor. ‘Transparent", "replace": "arbor. Transparent"}
+{"find": "stream, “‘Dorothy", "replace": "stream, “Dorothy"}
+{"find": "«He has to be back at his work early tomorrow,”", "replace": "“He has to be back at his work early to-morrow,”"}
+{"find": "I said, “‘but", "replace": "I said, “but"}
