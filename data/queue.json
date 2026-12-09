@@ -2611,29 +2611,6 @@
    "eligibility": "Checked 2026-12-08: Rule 1: complete 2-volume 800 ppi Internet Archive / Eighteenth Century Collection scans on IA (262 + 206 = 468 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Printed for T. Vernor and J. Chater, at their Circulating Library, on Ludgate-Hill, 1767). Zero pagination gaps, zero duplicates, and zero Delete leaves across Vol. I numbered pp. 3–250 (ending “END of the FIRST VOLUME.”) and Vol. II numbered pp. 4–201 plus final p. 202 (ending cleanly “SACRED TO THE MEMORY OF A TENDER FATHER AND GENEROUS GUARDIAN.”). Note: 18th-century long ſ and catchwords present. Rule 2: original English novel, 1767 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“had received a slight wound in the breast” “Bransley” / “erected for him an elegant monument” “Acasto”: 0 hits). Rule 4: Open Library and Google searches show only the 1767 London edition (no Garland, Broadview, Chawton, or post-1914 non-POD print edition). Rule 5: published before 1914 (1767)."
   },
   {
-   "slug": "false-friends-anon",
-   "title": "The False Friends: A Novel",
-   "author": "Anonymous",
-   "year": 1785,
-   "volumes": 2,
-   "ia": "bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_1",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_1"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_2"
-    }
-   ],
-   "images": 538,
-   "setting": "England (London, Southampton, and country estates)",
-   "period": "Late 18th century (c. 1780s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-08: Rule 1: complete 2-volume 800 ppi Internet Archive / Eighteenth Century Collection scans on IA (262 + 276 = 538 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Printed for J. Barker, near the Pit-Door, in Russell-Court, Drury-Lane, 1785; published “In a Series of Letters. By the Author of The Ring.”). Zero pagination gaps, zero duplicates, and zero Delete leaves across Vol. I numbered pp. 8–262 (ending “EDWARD WESTON. / End of the First Volume.”) and Vol. II numbered pp. 2–274 (ending cleanly “Farewel and believe me / Your sincere friend, / HENRY WIMBLETON.”). Note: 18th-century long ſ and catchwords present. Rule 2: original English epistolary novel, 1785 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv (PG#14543 False Friends, and The Sailor’s Resolve is an unrelated later tract), Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“horrid one at describing a love scene” / “dismissed Sir Henry Fortescue, and is gone to Southampton”: 0 hits). Rule 4: Open Library and Google searches show only the 1785 London edition (no Garland, Broadview, Chawton, or post-1914 non-POD print edition). Rule 5: published before 1914 (1785)."
-  },
-  {
    "slug": "our-first-families-anon",
    "title": "Our “First Families”: A Novel of Philadelphia Good Society",
    "author": "Anonymous",
@@ -3498,6 +3475,13 @@
    "year": 1787,
    "ia": "bim_eighteenth-century_the-sorrows-of-the-heart_heriot-j-john_1787_1",
    "why": "Rule 1 (incomplete scan): Volume II (bim_eighteenth-century_the-sorrows-of-the-heart_heriot-j-john_1787_2) breaks off mid-sentence at the bottom of p. 205 (“have seldom been the Portion of the most wretched”) directly before J. Murray’s rear book catalogue, missing the final leaf (p. 206+)."
+  },
+  {
+   "title": "The False Friends: A Novel",
+   "author": "Anonymous",
+   "year": 1785,
+   "ia": "bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_1",
+   "why": "Rule 1 (incomplete scan caught in Stage 1 contact-sheet inspection 2026-12-08): Vol. II (bim_eighteenth-century_the-false-friends-a-nov_author-of-the-ring_1785_2) has a balanced +2/-2 microfilm defect — duplicate opening pp. 106–107 (p1109–p1110) masking missing printed pp. 232–233 between p1234 (p. 231) and p1235 (p. 234), with no alternate IA scan of the 1785 Barker edition."
   }
  ]
 }
