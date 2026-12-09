@@ -1,0 +1,13 @@
+judge gemini-pro: 39 spots on 38 pages: {'draft': 11, 'verified': 28}
+p0005 #1 [draft, sure: high] draft 'FOR GEORGE HUGHES, 221, TOTTENHAM-COURT ROAD.' | verified 'F<sc>or</sc> G<sc>eorge</sc> H<sc>ughes</sc>, 221, T<sc>ottenham</sc>-C<sc>ourt</sc> R<sc>oad</sc>.' | judge reads 'FOR GEORGE HUGHES, 221, TOTTENHAM-COURT ROAD.'
+p0152 #1 [draft, sure: high] draft ' devastation: The flames' | verified ' devastation. The flames' | judge reads ' devastation: The flames'
+p0176 #1 [draft, sure: high] draft ' his countenance, added' | verified ' his countenence, added' | judge reads ' his countenance, added'
+p0215 #1 [draft, sure: high] draft 'ing enterprize. Nothing' | verified 'ing enterprise. Nothing' | judge reads 'ing enterprize. Nothing'
+p1036 #1 [draft, sure: high] draft 't any surprize. They coul' | verified 't any surprise. They coul' | judge reads 't any surprize. They coul'
+p2128 #1 [draft, sure: high] draft 'aped or not?”' | verified 'aped or not?’' | judge reads 'aped or not?”'
+p2135 #1 [verified, sure: medium] draft ' more gifted' | verified ' more gifted.' | judge reads ' more gifted.'
+p3005 #1 [draft, sure: high] draft '[center]] A ROMANCE.' | verified '[center]] A <sc>romance</sc>.' | judge reads '[center]] A ROMANCE.'
+p3050 #1 [draft, sure: high] draft 'f contumacy. They have' | verified 'f contumacy.” They have' | judge reads 'f contumacy. They have'
+p3102 #1 [draft, sure: high] draft 'r his surprize and' | verified 'r his surprise and' | judge reads 'r his surprize and'
+p3198 #1 [draft, sure: high] draft ' implacable!”' | verified ' implacable!’”' | judge reads ' implacable!”'
+p3230 #1 [draft, sure: high] draft '<i>THE END.</i>' | verified '<i>T<sc>he</sc> E<sc>nd</sc>.</i>' | judge reads '<i>THE END.</i>'
