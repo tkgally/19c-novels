@@ -4,7 +4,7 @@ IA: `ourfirstfamilies00phil` (University of California Libraries [UCLA]; 426 sca
 Eligibility: re-checked 2026-12-08: complete 1-vol. UCLA scan with `_jp2.zip`, `_scandata.xml`, and `_djvu.txt`; original American English satirical novel published in 1855 by Whilt & Yost, Philadelphia (“By a Descendant of the ‘Pens’”); no free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, or Online Books Page; no real post-1914 print edition (only 1855–1857 editions and modern POD scan reprints); pre-1914 public domain.
 
 ## Status
-Stage reached: Stage 1 (scan inspection, Drive cache, cover crop, draft batches prepared) | Next step: Stage 2 (Pro drafting of `draft/batches/batch-01.md`–`batch-17.md` for `p0007`–`p0410`).
+Stage reached: Stage 2 (Pro drafting complete, normalized, continuity checked; Flash verify batches prepared) | Next step: Stage 3 (Gemini Flash second-pass verification of `verify/batches/batch-01.md`–`batch-17.md`).
 
 ## Page map
 - `p0000`: Delete / blank dark scan (`hidden_leaves`)
@@ -80,6 +80,7 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`), full-volume
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (IA fetch, prep, inspection, Drive cache, cover crop, draft prep) | 2026-12-08 | book4 | p0007–p0410 (404 leaves) | Scan passed 100%; 17 draft batches (`batch-01.md`–`batch-17.md`, batch size 25) prepared. |
+| Stage 2 (Pro draft, check-draft, normalize, verify prep) | 2026-12-08 | pro | p0007–p0410 (404 leaves) | 404/404 drafted directly (0 recitation blocks); `normalize.py` updated 194 files; 0 bad folios, 0 `〓`, 0 leftover running heads/signatures, all 41 `# ` headings (4 front + 37 chapters) & 16 batch joins verified; 17 Flash verify batches prepared. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
