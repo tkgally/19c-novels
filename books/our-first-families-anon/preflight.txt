@@ -1,0 +1,75 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0028: …and some subor-|dinates that I … (hyphen removed; check)
+            - hyphen join at p0038: … cotton breast-|works—whispered… (hyphen removed; check)
+            - hyphen join at p0085: …eripatetic sam-|ple of Laurel H… (hyphen removed; check)
+            - hyphen join at p0115: …ning, in readi-|ness for the th… (hyphen removed; check)
+            - hyphen join at p0118: …e, and chaffer-|ing for the cha… (hyphen removed; check)
+            - hyphen join at p0160: … for the perse-|vering kindness… (hyphen removed; check)
+            - hyphen join at p0254: …t at all misin-|terpreted her s… (hyphen removed; check)
+            - hyphen join at p0364: … the unreasona-|ble Arthur grew… (hyphen removed; check)
+            - hyphen join at p0372: …make up a dele-|gation of the t… (hyphen removed; check)
+            - (and 30 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0204: closing ” with no opening “: '“Thank you, sir!” said my incomparable wife, with another co'
+            - p0328: unclosed “ (next block does not continue quotation): '“My dear Madame:—Thanks to that living evening paper, called'
+            - p0335: closing ” with no opening “: '“What is that to you, sir? I say she is a ——” But we shall n'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (4)] contents: entries of the printed contents with no matching heading
+            - p0015: 'The Introductions, 24'
+            - p0015: 'The game of the Honest Quaker, 52'
+            - p0015: 'The gay Quaker and her Music Master, 70'
+            - p0018: 'Husband and Happiness, 395'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0014: verse continued from p0013: stanzas before [9, 9, 3] | here [6] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0011, p0014, p0016, p0017…); à (p0039, p0111, p0286, p0332)
+            - mere: mere (p0095, p0203, p0304, p0370, p0391, p0392); mère (p0238)
+            - protege: protége (p0031); protégé (p0035, p0103, p0160)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0041: “muffed” — “muffled” is common (50; a letter dropped or transposed?)
+            - p0133: “eave” — “cave” is common (132)
+            - p0201: “fainly” — “faintly” is common (195; a letter dropped or transposed?)
+            - p0333: “ruffed” — “ruffled” is common (70; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …(Arthur, a struggling musician, and his sisters Helen and Kate), the French si…
+            - book.json notes_on_text: … “connexion,” and “denœument”), minor printed discrepancies between the table of contents and chapter subtitles, a…
+            - book.json notes_on_text: …contents and chapter subtitles, and the mixed arabic and roman numbering of t…
+[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0310: “exhausted His” in …g to him its object, has exhausted His creative power of…
+            - p0310: “even He” in …endowment: nothing that even He could give can…
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0031: “scan. magnitude” in …ice to that ominous scan. magnitude at which a cha…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: our-first-families-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, quote-balance 3, contents 4, verse-joins 1, accents 3, rare-forms 4, serial-commas 3, missing-stop 2, lowercase-after-stop 1 — tools@c985b2ae 2026-12-09

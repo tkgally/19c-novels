@@ -1,0 +1,75 @@
+{
+  "id": "our-first-families-anon",
+  "version": 1,
+  "date": "2026-12-08",
+  "title": "Our “First Families”",
+  "subtitle": "A Novel of Philadelphia Good Society",
+  "short_title": "Our “First Families”",
+  "authors": [
+    {
+      "name": "Anonymous",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "Whilt & Yost",
+  "year": 1855,
+  "edition_statement": "First edition (“By a Descendant of the ‘Pens’”)",
+  "setting": "Philadelphia, Pennsylvania, and Genoa, Italy",
+  "period": "Mid-19th century (c. 1850s)",
+  "subjects": [
+    "Philadelphia",
+    "Quakers",
+    "high society",
+    "satire",
+    "inheritance",
+    "crime",
+    "Genoa"
+  ],
+  "summary": "Published anonymously in Philadelphia in 1855 “by a Descendant of the ‘Pens,’” this satirical novel depicts fashionable and Quaker society in mid-nineteenth-century Philadelphia before moving to Genoa, Italy. The plot follows the wealthy merchant Ira Henderson, his nephew Edward Ingraham, the impoverished Wilmar family (Arthur, a struggling musician, and his sisters Helen and Kate), the French singer Madame de Saintlieu, and the actress Mrs. Attarby through social rivalry, financial ruin, and a murder investigation.",
+  "source": {
+    "ia_identifier": "ourfirstfamilies00phil",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": [0, 421, 422, 423, 424, 425]
+  },
+  "keep_hyphens": [],
+  "omitted_from_reading": "The publisher’s notice for the first edition preceding the title page and the printed table of contents are in the JSON only; the four trailing pages of publisher’s advertisements at the end of the volume were not transcribed.",
+  "notes_on_text": [
+    "The book was published anonymously under the pseudonym “a Descendant of the ‘Pens.’”",
+    "Thirty-six unmistakable printer’s errors (such as “acording” for “according,” “ou side” for “outside,” “depnd” for “depend,” “them them” for “them,” “tne” for “the,” “furicusly” for “furiously,” “bccause” for “because,” and misplaced quotation marks) have been corrected in the reading editions and marked in the JSON.",
+    "Nineteenth-century and authorial spellings (including “visiter,” “trowsers,” “boddice,” “gayety,” “stupified,” “duetts,” “despatch,” “billetted,” “connexion,” and “denœument”), minor printed discrepancies between the table of contents and chapter subtitles, and the mixed arabic and roman numbering of the front matter (pp. 7–9, x–xii) are kept as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-08",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "front",
+      "reading": false,
+      "title": "Notice for First Edition"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0011",
+      "kind": "preface",
+      "title": "Special Notice"
+    },
+    {
+      "at": "p0013",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p0015",
+      "kind": "contents"
+    }
+  ]
+}
