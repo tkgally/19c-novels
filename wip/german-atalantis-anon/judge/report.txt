@@ -1,0 +1,6 @@
+judge gemini-pro: 10 spots on 10 pages: {'verified': 7, 'neither': 1, 'draft': 2}
+p0012 #1 [verified, sure: medium] draft ' accepted of; but, alas!' | verified ' accepted of.; but, alas!' | judge reads ' accepted of.; but, alas!'
+p0040 #1 [verified, sure: medium] draft 'allow’d me only the Pl' | verified 'allow’d me. only the Pl' | judge reads 'allow’d me. only the Pl'
+p0051 #1 [neither, sure: high] draft 'H<i>AD I dared' | verified 'H<sc>ad</sc> <i>I dared' | judge reads 'HAD <i>I dared'
+p0066 #1 [draft, sure: high] draft 'W<i>HY should</i>' | verified 'W<sc>hy</sc> <i>should</i>' | judge reads 'W<i>HY should</i>'
+p0079 #1 [draft, sure: high] draft 'THO’ <i>Brisant' | verified 'T<sc>ho</sc>’ <i>Brisant' | judge reads 'THO’ <i>Brisant'
