@@ -1,0 +1,94 @@
+{
+ "id": "marcia-kirk",
+ "version": 1,
+ "date": "2026-12-09",
+ "title": "Marcia: A Novel",
+ "subtitle": "",
+ "short_title": "Marcia",
+ "authors": [
+  {
+   "name": "Ellen Olney Kirk",
+   "sort": "Kirk, Ellen Olney",
+   "born": 1842,
+   "died": 1928
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1907,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New England, New York City, and Long Island Sound",
+ "period": "Early 1900s",
+ "subjects": [
+  "young women",
+  "independence",
+  "New York City",
+  "theatre",
+  "courtship"
+ ],
+ "summary": "Published in 1907 by American novelist Ellen Olney Kirk (1842–1928), Marcia is narrated in the first person by Marcia Dundas, a twenty-one-year-old college graduate who inherits a debt-encumbered country estate called Swallowfield. Refusing to sell the family house, she moves to New York City to catalogue the late Nicholas Keogh’s large collection of antiques and curiosities for his reclusive sister, Winifred Keogh. Through her work and her New York connections, Marcia enters a circle of lawyers, philanthropists, playwrights, and actors, collaborating on a play with her cousin Paul Chauncey while weighing literary ambition, financial independence, and competing proposals of marriage from Chauncey and her childhood friend Gaynor Lee.",
+ "source": {
+  "ia_identifier": "marcianovel00kirk",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   417
+  ]
+ },
+ "ornaments": [
+  "p0011-1",
+  "p0409-1",
+  "p0410-1"
+ ],
+ "keep_hyphens": [
+  "p0091",
+  "p0149"
+ ],
+ "omitted_from_reading": "The front list of works by Ellen Olney Kirk, the half-title, the printed table of contents, the Riverside Press printer’s colophon, and the two pages of Houghton Mifflin publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the first edition (Boston and New York: Houghton, Mifflin and Company, The Riverside Press, Cambridge, March 1907).",
+  "Leaves p0017–p0410 (394 pages) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py); all 403 transcribed leaves went through independent Gemini Flash second-pass proofreading, blind Gemini Pro judging, and magnified scan-crop verification.",
+  "Spaced contractions printed in the original (such as “is n’t” and “do n’t”) are closed up according to the edition’s modern-spacing policy, while original American spellings, period forms (such as “to-day,” “to-night,” “fledgeling,” “homey,” and “labor’d”), and foreign accents (such as “Théâtre Comique,” “Brünnhilda,” and “Hörnli”) are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-09",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Works by Ellen Olney Kirk and Half-Title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0408",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  },
+  {
+   "at": "p0409",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisements"
+  }
+ ]
+}

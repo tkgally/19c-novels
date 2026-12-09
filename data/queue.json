@@ -2729,9 +2729,11 @@
    "images": 418,
    "setting": "New England (Massachusetts) and England",
    "period": "Early 20th century (c. 1900s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 500 ppi Boston Public Library scan on IA (418 images; _jp2.zip, _scandata.xml, _djvu.txt; Boston and New York: Houghton, Mifflin and Company / The Riverside Press, Cambridge, 1907). Zero pagination gaps, zero duplicates, and zero Delete leaves across numbered pp. 2–400, ending cleanly on p. 391 (Chapter XXVII: ““She will,” I promised him.”). Rule 2: original English (American) novel, 1907 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“eating his dinner in a quiet absorbed fashion” “Jean Darcy”: 0 hits). Rule 4: Open Library and Google searches show only the 1907 Houghton Mifflin edition (no post-1914 trade/scholarly print edition). Rule 5: Ellen Olney Kirk (1842–1928) died over 70 years ago.",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-09"
   },
   {
    "slug": "delinquency-of-john-meredith-edwards",
