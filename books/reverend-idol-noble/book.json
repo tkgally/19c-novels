@@ -1,6 +1,6 @@
 {
  "id": "reverend-idol-noble",
- "version": 1,
+ "version": 2,
  "date": "2026-12-10",
  "title": "A Reverend Idol",
  "subtitle": "A Novel",
@@ -59,6 +59,11 @@
    "version": 1,
    "date": "2026-12-10",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-10",
+   "note": "Restored printed “upon her” (for “on her”) on p. 178 (p0186), applying a blind-judge decision that had been missed when copying pages from verify/ instead of judge/."
   }
  ],
  "divisions": [

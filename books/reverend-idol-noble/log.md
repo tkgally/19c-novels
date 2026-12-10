@@ -4,7 +4,7 @@ IA: `reverendidolnove00nobl` (Boston Public Library; 466 leaves, 360 ppi), with 
 Eligibility: re-checked 2026-12-09 (originally vetted 2026-12-08): original English (American) novel published in 1882 (copyright 1882 by James R. Osgood and Company); no free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Online Books Page, or A Celebration of Women Writers (listed only in the 1893 Woman’s Building Library catalogue, no e-text); no post-1914 trade or scholarly print edition (only modern POD scan replicas such as Hansebooks / Classic Reprint).
 
 ## Status
-Stage reached: Published v1 | Next step: —
+Stage reached: Published v2 | Next step: —
 
 ## Page map
 - `p0000` colour card (`hidden_leaves`)
@@ -52,3 +52,4 @@ Scan check: all 12 contact sheets (`sheet-01.jpg`–`sheet-12.jpg`), 16+ full-si
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-10 | `preflight PASS: reverend-idol-noble v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, contents 30, accents 2, rare-forms 6, serial-commas 2, catchwords 1 — tools@c90d5144 2026-12-10` | — | First publication (`epubcheck` 0/0/0, ODT PASS, `worddiff.py` 0 drops, carousel `cover` 268×450) |
+| 2 | 2026-12-10 | `preflight PASS: reverend-idol-noble v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, contents 30, accents 2, rare-forms 1, serial-commas 2, catchwords 1 — tools@abcd94ef 2026-12-10` | — | Restored printed `upon her` (for `on her`) on `p0186` (p. 178), verified on magnified scan crop |
