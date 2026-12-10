@@ -1,0 +1,92 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0031: …to bound incon-|tinently away b… (hyphen removed; check)
+            - hyphen join at p0098: …nd on the phan-|tom light, had … (hyphen removed; check)
+            - hyphen join at p0251: …s. Thus, trans-|mitted from the… (hyphen removed; check)
+            - hyphen join at p0255: …pocket-handker-|chief for her a… (hyphen removed; check)
+            - hyphen join at p0335: …ate never over-|looked any leas… (hyphen removed; check) — the book hyphenates other “over-” words: keep_hyphens?
+            - hyphen join at p0374: …ity. Her griev-|ance there is a… (hyphen removed; check)
+            - (and 28 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (30)] contents: entries of the printed contents with no matching heading
+            - p0007: 'I.—An Unwelcome Encounter 1'
+            - p0007: 'II.—Miss Monny settles the Minister 18'
+            - p0007: 'III.—The Artist. 34'
+            - p0007: 'IV.—The Minister does not stay settled 50'
+            - p0007: 'V.—The Holy Fathers. 68'
+            - p0007: 'VI.—Man contending with the Elements. 87'
+            - p0007: 'VII.—Woman dismissed to the Kitchen 101'
+            - p0007: 'VIII.—Woman’s Sphere 121'
+            - p0007: 'IX.—The Visit of “the Golden Fleece”. 132'
+            - p0007: 'X.—Woman’s Sphere mysteriously disturbed by Man’s. 142'
+            - p0007: 'XI.—A Great Discovery. 162'
+            - p0007: 'XII.—The Heroine’s Back Hair 185'
+            - p0007: 'XIII.—How Tertullian bought a Love of a Bonnet, and Another Wise Man m'
+            - p0007: 'XIV.—Tertullian presents the Bonnet 227'
+            - p0007: 'XV.—The New-York Widow appears on the Scene 235'
+            - p0007: 'XVI.—The Small Beginning of a Great Woe 250'
+            - p0007: 'XVII.—The Lovers in the Studio 267'
+            - p0007: 'XVIII.—Mr. Leigh preaches, and the Widow plots, 279'
+            - p0007: 'XIX.—Betrothal. 289'
+            - p0007: 'XX.—Monny confides to Aunt Persy a Secret Adventure of Her Schooldays '
+            - p0008: 'XXI.—Conclusion of Monny’s Story to Aunt Persy 313'
+            - p0008: 'XXII.—Lovers’ Talk 337'
+            - p0008: 'XXIII.—The Widow makes Her First Stab at Monny 356'
+            - p0008: 'XXIV.—She follows up the Attack. 375'
+            - p0008: 'XXV.—Double Game of the Widow 387'
+            - p0008: 'XXVI.—How a Truthful Girl may appear to a Man to be a Liar 398'
+            - p0008: 'XXVII.—Masculine and Feminine Points of View. 410'
+            - p0008: 'XXVIII.—Monny makes a Last Terrible Study of the Woman-Question 417'
+            - p0008: 'XXIX.—A Midnight Interview 428'
+            - p0008: 'XXX.—Conclusion. 437'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0005a, p0007, p0008, p0009, p0010, p0011…); à (p0137)
+            - naive: naive (p0033, p0075); naïve (p0209, p0301, p0354)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0019: “overflowin” — “overflowing” is common (88; a letter dropped or transposed?)
+            - p0057: “bequeathe” — “bequeathed” is common (77; a letter dropped or transposed?)
+            - p0131: “hank” — “bank” is common (643)
+            - p0270: “streamin” — “streaming” is common (105; a letter dropped or transposed?)
+            - p0273: “aving” — “having” is common (6006; a letter dropped or transposed?)
+            - p0363: “hearin” — “hearing” is common (904; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ributed to Lucretia Gray Noble, A Reverend Idol takes place on Cape Cod and in Boston during the…
+            - book.json notes_on_text: …an automated recitation filter, then independently verified page by page by Gemini Flash and adjudicated against …
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0105→p0106: …were in the | In the annihilating…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: reverend-idol-noble v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, contents 30, accents 2, rare-forms 6, serial-commas 2, catchwords 1 — tools@c90d5144 2026-12-10
