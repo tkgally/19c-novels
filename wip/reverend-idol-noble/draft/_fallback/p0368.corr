@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n860 A REVEREND IDOL.\n\nfrom any", "replace": "[[page 360]]\n\n[[cont]]from any"}
+{"find": "‘Talkative!’’ to describe", "replace": "“Talkative!” to describe"}
+{"find": "question, ‘‘What is the name of the girl you speak of?”’", "replace": "question, “What is the name of the girl you speak of?”"}
+{"find": "‘¢ She is at your own lodgings: she is that Miss Rivers whom ’’ —", "replace": "“She is at your own lodgings: she is that Miss Rivers whom”—"}
+{"find": "‘‘Miss Rivers is to be my wife!’’", "replace": "“Miss Rivers is to be my wife!”"}
+{"find": "Still her selfpossession did not", "replace": "Still her self-possession did not"}
+{"find": "She answered firmly, —", "replace": "She answered firmly,—"}
+{"find": "‘¢ There is only the more reason, then, for me to repeat that she is a ruined ’’ —", "replace": "“There is only the more reason, then, for me to repeat that she is a ruined”—"}
+{"find": "‘¢ Madam!’ imperiously interrupted the man, ‘‘have you not understood me, that, when you speak ta me of", "replace": "“Madam!” imperiously interrupted the man, “have you not understood me, that, when you speak to me of"}

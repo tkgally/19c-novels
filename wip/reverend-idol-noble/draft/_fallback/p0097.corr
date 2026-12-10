@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nA REVEREND IDOL. 89\n\nwhatsoever", "replace": "[[page 89]]\n\n[[cont]]whatsoever"}
+{"find": "‘“*You’m going", "replace": "“You’m going"}
+{"find": "I’ve gota good", "replace": "I’ve got a good"}
+{"find": "ship’s-light here;’’ and", "replace": "ship’s-light here;” and"}
+{"find": "tighter, with, ‘‘Stand fast now, my young lady, and ‘look off. There she is!”’", "replace": "tighter, with, “Stand fast now, my young lady, and look off. There she is!”"}
+{"find": "say, ‘‘Ther: she strikes!’’ while", "replace": "say, “There she strikes!” while"}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nA REVEREND IDOL. 345\n\ntouched", "replace": "[[page 345]]\n\n[[cont]]touched"}
+{"find": "great show and magnifience: *", "replace": "great show and magnificence.”"}
+{"find": "“¢ Indeed I do not:", "replace": "“Indeed I do not:"}
+{"find": "develop into then,’’ said Monny,", "replace": "develop into then,” said Monny,"}
+{"find": "little boast. ‘‘I could dress", "replace": "little boast. “I could dress"}
+{"find": "old surplices,’’ exclaimed the girl merrily. ‘¢ The white robes", "replace": "old surplices,” exclaimed the girl merrily. “The white robes"}
+{"find": "How big do you look in your preaching gowns?’’", "replace": "How big <i>do</i> you look in your preaching gowns?”"}
+{"find": "the laughing reply, ‘‘Big enough,", "replace": "the laughing reply, “Big enough,"}
+{"find": "‘¢ Seriously again, Ana,", "replace": "“Seriously again, Ana,"}

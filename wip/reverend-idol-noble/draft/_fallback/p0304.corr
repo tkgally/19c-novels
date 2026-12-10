@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n296 A REVEREND IDOL.\n\n", "replace": "[[page 296]]\n\n"}
+{"find": "she said at once, —", "replace": "she said at once,—"}
+{"find": "what is the matter.’’", "replace": "what is the matter.”"}
+{"find": "‘¢Oh, the matter is that I have been engaged before!” eried Monny", "replace": "“Oh, the matter is that I have been engaged <i>before!</i>” cried Monny"}
+{"find": "widow said, ‘‘Have you? Well", "replace": "widow said, “<i>Have</i> you? Well"}
+{"find": "there was none je all your beaux that you took a truly serious fancy to.’", "replace": "there was none of all your beaux that you took a truly serious fancy to.”"}
+{"find": "‘* No more there wasn’t,’’ declared", "replace": "“No more there wasn’t,” declared"}
+{"find": "like a dream, —like something", "replace": "like a dream,—like something"}
+{"find": "and so it nas come over me to-day that perhaps I ought to tell Mr. Leigh. And how can I tell him?’’ cried", "replace": "and so it [[corr nas|has]] come over me to-day that perhaps I ought to tell Mr. Leigh. And how <i>can</i> I tell him?” cried"}
+{"find": "‘¢ Certain, dear, Mr. Leigh is not the man to be hard with you about such a thing, — only a passing fancy, as you say.’”", "replace": "“Certain, dear, Mr. Leigh is not the man to be hard with you about such a thing,—only a passing fancy, as you say.”"}
+{"find": "‘* But it will seem as if", "replace": "“But it will <i>seem</i> as if"}
