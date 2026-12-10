@@ -2003,9 +2003,11 @@
    "images": 978,
    "setting": "London, Edinburgh, and English country estates",
    "period": "1820s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-06: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (_jp2.zip in all 3 volumes; London: John Templeman, 1824, published anonymously “By a Celebrated Author”; vol. 1: 312 images, pp. [1]–294 ending “END OF VOL. I.”, zero internal Deletes or gaps; vol. 2: 314 images, pp. [1]–295 ending “END OF VOL. II.”, leaves 130–131 confirmed Delete retakes between continuous pp. 121 and 122, zero gaps; vol. 3: 352 images, pp. [1]–336 ending “THE END.”, zero internal Deletes or gaps). Rule 2: original English novel, 1824 (attributed to Amelia Alderson Opie, 1769–1853). Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google search (“forced to turn away from him, to hide the arch smile”). Rule 4: Open Library and Google show only the 1824 London edition (no post-1914 print edition). Rule 5: Amelia Opie (1769–1853) died over 70 years ago.",
-   "started": "2026-12-09"
+   "started": "2026-12-09",
+   "version": 1,
+   "published": "2026-12-10"
   },
   {
    "slug": "grace-cassidy-blessington",
@@ -2692,7 +2694,7 @@
    "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 360 ppi Boston Public Library scan on IA (466 images; _jp2.zip, _scandata.xml, _djvu.txt; copyright 1882 by James R. Osgood and Company, Boston; later Houghton, Mifflin / Riverside Press issue from same plates). Zero pagination gaps, zero duplicates, and zero Delete leaves across numbered pp. 1–456 (body ends cleanly on p. 450: “it will be seen that the parish was satisfied. That is enough.”). Rule 2: original English (American) novel, 1882 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers (listed only in the 1893 Woman’s Building Library catalogue, no e-text), Online Books Page, or quoted-phrase Google searches (“quiet fixing-up of things down there in the Cape-Cod desert” / “speculations to come out of a bandbox”: 0 hits). Rule 4: Open Library and Google searches show only 1882–1880s editions and modern POD scan replicas (Hansebooks, Classic Reprint; no post-1914 trade/scholarly print edition). Rule 5: published before 1914 (1882).",
    "started": "2026-12-09",
-   "version": 1,
+   "version": 2,
    "published": "2026-12-10"
   },
   {
