@@ -1,0 +1,101 @@
+{
+ "id": "history-of-lavinia-rawlins-gd",
+ "version": 1,
+ "date": "2026-12-10",
+ "title": "The History of Lavinia Rawlins",
+ "subtitle": "",
+ "short_title": "The History of Lavinia Rawlins",
+ "authors": [
+  {
+   "name": "G. D.",
+   "sort": "D., G."
+  }
+ ],
+ "place": "London",
+ "publisher": "W. Owen",
+ "year": 1756,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "Yorkshire, Lancashire, and London, England",
+ "period": "Mid-18th century (1730s–1740s)",
+ "subjects": [
+  "epistolary novel",
+  "eighteenth-century fiction",
+  "London society",
+  "domestic service",
+  "courtship and marriage"
+ ],
+ "summary": "Published in London in 1756 in two volumes with an editor’s preface signed “G. D.”, this epistolary novel opens with a first-person narrative by Lavinia Rawlins, the youngest daughter of a poorly paid Yorkshire clergyman, followed by eighty-five letters dated from 1740 to 1742. After her companions Sarah Morris and Gertrude Coningsby leave Yorkshire for London in search of employment, their correspondence with Lavinia contrasts her steady conduct in country service—and eventual marriage to George Willoughby—with Gertrude’s deception by Jasper Smith and Sarah’s slide into debt, theft, imprisonment in Newgate, and transportation. The two original volumes are combined here into a single digital edition.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-history-of-lavinia-r_g-d_1756_1",
+  "contributor": "Harvard College Library",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-history-of-lavinia-r_g-d_1756_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-history-of-lavinia-r_g-d_1756_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0000-1",
+  "p0002-1",
+  "p0007-1",
+  "p0008-1",
+  "p0199-1",
+  "p1002-1",
+  "p1004-1",
+  "p1183-1"
+ ],
+ "keep_hyphens": [
+  "p1080"
+ ],
+ "omitted_from_reading": "The half-title and title page of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, running titles, printer’s signatures, press figures, 1-line printer’s-flower letter dividers, and the Volume II drop-head title have been omitted.",
+  "Eight decorative ornaments (title-page woodcuts, printer’s-flower headpieces, and woodcut tailpieces) are cropped from the scans and included.",
+  "Eighteenth-century spellings (such as “Subsistance,” “Perswasions,” “compleat,” “Dutchess,” “Extasy,” “Tryal,” “Visiters,” “shew,” “chusing,” “sollicitor,” “reccommend,” “unascriptable,” and “misley”) are retained as printed. Twenty-six unmistakable 1756 printer’s errors (including wrong-sort f-for-ſ in “fit,” “fix,” “beft,” “alfo,” “diftempered,” and “Caufe,” duplicated words, turned or dropped letters, and stray punctuation) have been corrected in the reading editions and recorded in the JSON; three erased letters in the subtitle of Letter XXI on Volume I page 132 (leaf p0139, “Raw[lin]s”) have been supplied from context."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-10",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "The Editor’s Preface"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0008",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1004",
+   "title": "Volume II"
+  }
+ ]
+}
