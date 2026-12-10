@@ -1,0 +1,5 @@
+judge gemini-pro: 23 spots on 21 pages: {'verified': 20, 'draft': 1, 'neither': 2}
+p0067 #1 [verified, sure: high] draft '# Letter V.' | verified '# Letter. V.' | judge reads '# Letter. V.'
+p1081 #1 [draft, sure: high] draft 'you.——Yourself' | verified 'you.—Yourself' | judge reads 'you.——Yourself'
+p1113 #1 [neither, sure: medium] draft 'at Mrs. <i>W—’s</i>.' | verified 'at Mrs. <i>W</i>——’s.' | judge reads 'at Mrs. <i>W</i>—’s.'
+p1121 #1 [neither, sure: high] draft 'od Mrs. <i>W—’s</i> Pleasure.' | verified 'od Mrs. <i>W</i>——’s Pleasure.' | judge reads 'od Mrs. <i>W</i>—’s Pleasure.'
