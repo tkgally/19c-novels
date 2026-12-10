@@ -1,7 +1,0 @@
-judge gemini-pro: 17 spots on 16 pages: {'verified': 11, 'neither': 2, 'draft (could not undo: edit by hand)': 1, 'draft': 3}
-p0284 #1 [neither, sure: high] draft 'G. SIDNEY, Printer' | verified 'G. S<sc>idney</sc>, Printer' | judge reads 'G. <sc>sidney</sc>, Printer'
-p1008 #1 [neither, sure: high] draft 'G. SIDNEY, Printer' | verified 'G. S<sc>idney</sc>, Printer' | judge reads 'G. <sc>sidney</sc>, Printer'
-p1009 #1 [draft (could not undo: edit by hand), sure: high] draft 'WITH, ANECDOTES FOREIGN AND DOMESTIC,' | verified 'WITH, A<sc>necdotes</sc> F<sc>oreign</sc> <sc>and</sc> D<sc>omestic</sc>,' | judge reads 'WITH, ANECDOTES FOREIGN AND DOMESTIC,'
-p1111 #1 [draft, sure: high] draft 'ndeah’s</i> officer—whom' | verified 'ndeah’s</i> [[corr officer|officers]]—whom' | judge reads 'ndeah’s</i> officer—whom'
-p1123 #1 [draft, sure: high] draft 'two brother’s should' | verified 'two [[corr brother’s|brothers]] should' | judge reads 'two brother’s should'
-p1218 #1 [draft, sure: high] draft '<sc>Draw no blood</sc>' | verified '<sc>Draw No Blood</sc>' | judge reads '<sc>Draw no blood</sc>'

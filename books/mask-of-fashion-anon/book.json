@@ -1,0 +1,152 @@
+{
+ "id": "mask-of-fashion-anon",
+ "version": 1,
+ "date": "2026-12-10",
+ "title": "The Mask of Fashion: A Plain Tale; with Anecdotes Foreign and Domestic",
+ "subtitle": "",
+ "short_title": "The Mask of Fashion",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "J. F. Hughes",
+ "year": 1807,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "London, Bath, Devonshire, English country estates, and Paris",
+ "period": "Early 1800s",
+ "subjects": [
+  "English society",
+  "courtship",
+  "debt",
+  "disguise",
+  "satire"
+ ],
+ "summary": "Published anonymously in two volumes in 1807 (sometimes attributed in library catalogues to Thomas Skinner Surr), this satirical novel follows the Manly family after a chancery suit and a banker’s failure drive Mr. Manly from Portman-square into the Fleet prison. His daughter Laura and her lively cousin Emily move through Bath society, a Devonshire cottage, and London high life—accompanied by Emily’s letters from Paris under the Consulate and news from India—while the fashionable libertine Augustus Dormer pursues Laura under a mask of respectability. The two original volumes and the concluding Postscript are combined here into a single digital edition.",
+ "source": {
+  "ia_identifier": "maskoffashionpla01surr",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   120,
+   121,
+   291,
+   292,
+   293,
+   294,
+   295
+  ],
+  "items": [
+   {
+    "ia_identifier": "maskoffashionpla01surr",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     120,
+     121,
+     291,
+     292,
+     293,
+     294,
+     295
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "maskoffashionpla02surr",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     241,
+     242,
+     243,
+     244,
+     245
+    ],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the title page of Volume II, the printed lists of incidents, and the printed errata leaf are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously in two volumes in 1807 (traditionally attributed in some catalogues to Thomas Skinner Surr, though attribution remains uncertain); combined here into a single digital volume. The printed novel has no chapter divisions; each volume appears as a single division, followed by the author’s Postscript.",
+  "Two blurry uncropped camera-retake leaves in the Volume I scan (leaves 120–121, duplicating crisp pages 90–91 on leaves 122–123) are excluded.",
+  "In Volume II’s Postscript, the original 1807 pagination jumps from page 216 to page 227 across an unbroken hyphenated word (“stran- / ger”); no text is missing.",
+  "Running quotation marks printed down the left margin of dialogue and letters have been removed in accordance with modern convention. Period spellings, variants, and printed French forms (such as “shew,” “controuled,” “priviledge,” “croud,” “chearful,” “spunging,” “sponging,” “Edgeware,” “Edgware,” “embarrasment,” “embarassment,” “inseperable,” “Hobling,” “chrystal,” “unlimitted,” “entrèe,” “entree,” and “Honorè”) are preserved as printed.",
+  "Fifty-four unmistakable 1807 printer’s errors (including all three entries on the Volume I errata leaf—two of which misprint their own page references as 44 for 144 and 183 for 173—plus turned, dropped, or transposed letters, run-together words, and missing or misplaced quotation marks) are corrected and listed below. Two omitted end-of-page hyphens—Volume I, pages 102–103 (“ex / terior”) and pages 236–237 (“ener / vates”)—are supplied so the words join cleanly."
+ ],
+ "keep_hyphens": [
+  "p1109"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-10",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-Title (Volume I)"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0025",
+   "kind": "contents",
+   "reading": false,
+   "title": "Incidents (Volume I)"
+  },
+  {
+   "at": "p0029",
+   "kind": "errata",
+   "reading": false,
+   "title": "Errata"
+  },
+  {
+   "at": "p0031",
+   "kind": "chapter",
+   "title": "Volume I"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p1011",
+   "kind": "contents",
+   "reading": false,
+   "title": "Incidents (Volume II)"
+  },
+  {
+   "at": "p1015",
+   "kind": "chapter",
+   "title": "Volume II"
+  },
+  {
+   "at": "p1227",
+   "kind": "appendix",
+   "title": "Postscript"
+  }
+ ]
+}
