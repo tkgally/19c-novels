@@ -2942,9 +2942,11 @@
    "images": 338,
    "setting": "Chicago and the village of Glen Lynn, Illinois",
    "period": "1850s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (338 images; _jp2.zip, _scandata.xml, _djvu.txt; Philadelphia: Claxton, Remsen & Haffelfinger, 1877). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 13–333 (leaves 15–335); body ends cleanly with “THE END.” Rule 2: original English (American) novel, 1877 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“delight as her husband at seeing Miss Rivers and Mr. Grafton”: 0 hits). Rule 4: Open Library shows only the 1877 first edition and a 1970 Wright American Fiction microfilm (Research Publications, reel T-12, no. 5431); Google searches confirm no post-1914 print edition. Rule 5: published before 1914 (1877).",
-   "started": "2026-12-10"
+   "started": "2026-12-10",
+   "version": 1,
+   "published": "2026-12-10"
   },
   {
    "slug": "was-he-justified-wills",
