@@ -1,0 +1,82 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0022: …ul to the unvi-|tiated sense of… (hyphen removed; check)
+            - hyphen join at p0024: …ered with wild-|wood, which eve… (hyphen removed; check) — the book hyphenates other “wild-” words: keep_hyphens?
+            - hyphen join at p0025: …k, placed edge-|wise along the … (hyphen removed; check)
+            - hyphen join at p0029: …s book. I pick-|ed up one, and … (hyphen removed; check)
+            - hyphen join at p0032: …dward’s prepos-|session, now ta… (hyphen removed; check)
+            - hyphen join at p1021: …honoured, unpi-|tied, and unkno… (hyphen removed; check)
+            - hyphen join at p1040: …kindness to as-|sist us with yo… (hyphen removed; check)
+            - hyphen join at p1068: … weather clear-|ed up; and the … (hyphen removed; check)
+            - hyphen join at p1137: …gular construc-|tion, you would… (hyphen removed; check)
+            - hyphen join at p1155: …osity and inte-|[[corr terest|r… (hyphen removed; check)
+            - (and 53 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0082: no [[cont]] but the page before ends …'scene of joy and sorrow,”' and this one starts 'was unspeakable transport'
+[ look (1)] folios: printed page numbers that break the sequence
+            - p1014: page 2 after page 220 (p0232)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[       ok] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[look (21)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0058: verse continued from p0057: stanzas before [7] | here [7] (a stanza ending at the page foot needs no [[cont]])
+            - p0093: verse continued from p0092: stanzas before [13] | here [8] (a stanza ending at the page foot needs no [[cont]])
+            - p0094: verse continued from p0093: stanzas before [9] | here [8] (a stanza ending at the page foot needs no [[cont]])
+            - p0100: verse continued from p0099: stanzas before [16] | here [22] (a stanza ending at the page foot needs no [[cont]])
+            - p0101: verse continued from p0100: stanzas before [22] | here [20] (a stanza ending at the page foot needs no [[cont]])
+            - p0119: verse continued from p0118: stanzas before [2] | here [2] (a stanza ending at the page foot needs no [[cont]])
+            - p0165: verse continued from p0164: stanzas before [18] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0174: verse continued from p0173: stanzas before [2] | here [2, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0176: verse continued from p0175: stanzas before [4, 4, 2] | here [2] (a stanza ending at the page foot needs no [[cont]])
+            - p0184: verse continued from p0183: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0185: verse continued from p0184: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0186: verse continued from p0185: stanzas before [2] | here [6] (a stanza ending at the page foot needs no [[cont]])
+            - p0216: verse continued from p0215: stanzas before [4, 4, 2] | here [3, 4, 7] (a stanza ending at the page foot needs no [[cont]])
+            - p0221: verse continued from p0220: stanzas before [5] | here [5, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0223: verse continued from p0222: stanzas before [9, 10] | here [3, 13, 2] (a stanza ending at the page foot needs no [[cont]])
+            - p0224: verse continued from p0223: stanzas before [3, 13, 2] | here [20] (a stanza ending at the page foot needs no [[cont]])
+            - p0227: verse continued from p0226: stanzas before [6, 4, 4] | here [2, 4, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p1181: verse continued from p1180: stanzas before [10] | here [6] (a stanza ending at the page foot needs no [[cont]])
+            - p1182: verse continued from p1181: stanzas before [6] | here [10, 9] (a stanza ending at the page foot needs no [[cont]])
+            - p1183: verse continued from p1182: stanzas before [10, 9] | here [9, 10] (a stanza ending at the page foot needs no [[cont]])
+            - p1184: verse continued from p1183: stanzas before [9, 10] | here [6] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0072: “wafting” — “wasting” is common (88)
+            - p0215: “miserie” — “miseries” is common (97; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json notes_on_text: …Period spellings, Scottish and ballad forms, and pr…
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0221: “hear The” in …It was a pleasure but to hear The bridles ringing s…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: confessions-of-sir-henry-longueville-gillies v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, joins 1, folios 1, verse-joins 21, rare-forms 2, serial-commas 1, missing-stop 1 — tools@4d48e3be1 2026-12-10

@@ -2869,9 +2869,11 @@
    "images": 468,
    "setting": "Scotland (Edinburgh and rural estates) and London",
    "period": "Early 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (242 + 226 = 468 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; Edinburgh: Printed by James Ballantyne and Co. for Longman, Hurst, Rees, Orme, and Brown, London, 1814; published anonymously, by R. P. Gillies). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–220 (leaves 14–232) ends “END OF VOLUME FIRST.”; Vol. II pp. 2–204 (leaves 14–216) ends “THE END.” Rule 2: original English novel, 1814 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv (PG hosts only Gillies’s German translations), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page (lists only HathiTrust page images for this novel), or quoted-phrase Google search (“experiences in rapidity of motion, through a civilized and beautiful country”: 0 hits). Rule 4: Open Library and Google searches show only the 1814 edition and modern POD scan replicas (no post-1914 trade or scholarly print edition). Rule 5: Robert Pearse Gillies (1788–1858) died over 70 years ago.",
-   "started": "2026-12-10"
+   "started": "2026-12-10",
+   "version": 1,
+   "published": "2026-12-10"
   },
   {
    "slug": "lovers-grave-rowlatt",
