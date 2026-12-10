@@ -1,0 +1,125 @@
+{
+ "id": "celenia-and-adrastes-zelis",
+ "version": 1,
+ "date": "2026-12-10",
+ "title": "Celenia and Adrastes; with the Delightful History of Hyempsal, King of Numidia",
+ "subtitle": "An Allegorical Romance.",
+ "short_title": "Celenia and Adrastes",
+ "authors": [
+  {
+   "name": "Zelis, the Persian",
+   "sort": "Zelis, the Persian"
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "Cor. Wynne",
+ "year": 1742,
+ "volumes": 2,
+ "edition_statement": "Dublin edition, in two volumes (first published in 1736 as Celenia: or, The History of Hyempsal)",
+ "setting": "Sicionia (the Peloponnese), Numidia, Sicily, and Sardinia",
+ "period": "Late antiquity (allegorical)",
+ "subjects": [
+  "allegorical romance",
+  "political allegory",
+  "Numidia and Greece",
+  "shipwreck and exile",
+  "dynastic restoration"
+ ],
+ "summary": "Published in Dublin in 1742 in two volumes under the pseudonym “Zelis, the Persian” (earlier issued in London in 1736 as Celenia: or, The History of Hyempsal, after the first book appeared in The Persian Letters Continued in 1735), this six-book allegorical romance opens on the coast of Sicionia in the Peloponnese, where the Numidian admiral Merobanes recounts the usurpation of Numidia by the regent Vorolandes and the secret preservation of the young prince Hyempsal. Disguised as Aristogenes alongside his companion Achates, Hyempsal courts the Sicionian princess Celenia while embedded narratives recount political upheaval, exile, religious controversy, and the fortunes of Antemora, Roxana, Rosalinda, and King Adrastes. The two original volumes are combined here into a single digital edition.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_celenia-and-adrastes-wi_zelis-the-persian_1742_1",
+  "contributor": "British Library",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_celenia-and-adrastes-wi_zelis-the-persian_1742_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_celenia-and-adrastes-wi_zelis-the-persian_1742_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The list of subscribers’ names and the title page of Volume II are in the JSON only.",
+ "ornaments": [
+  "p0002-1",
+  "p0004-1",
+  "p0011-1",
+  "p0012-1",
+  "p0014-1",
+  "p0016-1",
+  "p0121-1",
+  "p0122-1",
+  "p0220-1",
+  "p0221-1",
+  "p0291-1",
+  "p1002-1",
+  "p1009-1",
+  "p1044-1",
+  "p1075-1",
+  "p1114-1",
+  "p1163-1"
+ ],
+ "keep_hyphens": [
+  "p0203",
+  "p0267",
+  "p1034",
+  "p1140"
+ ],
+ "notes_on_text": [
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, running titles, drop-head titles above Book headings, and printer’s signatures have been omitted.",
+  "Running single opening quotation marks repeated down the left margin of direct speeches and letters have been removed, and multi-paragraph quotations follow modern convention.",
+  "Volume I page 142 (leaf p0157) is misnumbered 242 in the original printing.",
+  "Eighteenth-century spellings and name variants (such as “shew,” “publick,” “rhetorick,” “surpriz’d,” “falshood,” “croud,” “drest,” “staid,” “plaid,” “harrass’d,” “wandring,” “intirely,” “villany,” “eccho’s,” “heighth,” “skreen’d,” “risque,” “enterprize,” “pyrates,” “atchieve,” “downfal,” “Artemora”/“Antemora,” and “Silvio”/“Sylvio”) are retained as printed. In the reading editions, 149 unmistakable 1742 printer’s errors have been corrected and recorded in the JSON; six short words or letters obscured by a tight gutter or ink blot (Volume I, p. 41 [leaf p0056] and p. 243 [leaf p0258]; Volume II, p. 26 [leaf p1027]) have been supplied from context and marked in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-10",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0004",
+   "kind": "preface",
+   "title": "The Preface"
+  },
+  {
+   "at": "p0012",
+   "kind": "front",
+   "reading": false,
+   "title": "Subscribers’ Names"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0016",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ]
+}
