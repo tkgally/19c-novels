@@ -1,0 +1,57 @@
+{
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] E<sc>dward</sc> A. T<sc>homas</sc>.",
+   "replace": "[[center]] EDWARD A. THOMAS.",
+   "draft": "[[center]] E<sc>dward</sc> A. T<sc>homas</sc>.",
+   "verified": "[[center]] EDWARD A. THOMAS.",
+   "context": "/sc>’ P<sc>oints</sc>. ⏎  ⏎ [[center]] A Novel. ⏎  ⏎ [[center]] BY ⏎  ⏎ [[center]] E<sc>dward</sc> A. T<sc>homas</sc>. ⏎  ⏎ [[image: Claxton, Remsen & Haffelfinger publisher’s device"
+  }
+ ],
+ "p0010": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] C<sc>ollins</sc>, P<sc>rinter</sc>.",
+   "replace": "[[center]] COLLINS, PRINTER.",
+   "draft": "[[center]] C<sc>ollins</sc>, P<sc>rinter</sc>.",
+   "verified": "[[center]] COLLINS, PRINTER.",
+   "context": "& S<sc>on</sc>, E<sc>lectrotypers</sc>, P<sc>hilad’a</sc>. ⏎  ⏎ [[center]] C<sc>ollins</sc>, P<sc>rinter</sc>. ⏎ "
+  }
+ ],
+ "p0026": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "and wife alayed any feelings",
+   "replace": "and wife allayed any feelings",
+   "draft": "and wife alayed any fe",
+   "verified": "and wife allayed any fe",
+   "context": " slighted; and the cordial and unaffected manner of himself and wife alayed any feelings of jealousy or prejudice that might have been excited. ⏎  ⏎ He "
+  }
+ ],
+ "p0089": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "neighborhood again.”",
+   "replace": "neighborhood again.”.",
+   "draft": "hood again.”",
+   "verified": "hood again.”.",
+   "context": "I never expected, after what’s happened, to see you in this neighborhood again.” ⏎  ⏎ “How could I obtain the reward of my labors if I were to s"
+  }
+ ],
+ "p0286": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "wearied countenence that he was",
+   "replace": "wearied countenance that he was",
+   "draft": "ried countenence that he ",
+   "verified": "ried countenance that he ",
+   "context": "to several of his friends it was apparent from his worn and wearied countenence that he was either overworking himself or was contending with some ment"
+  }
+ ]
+}
