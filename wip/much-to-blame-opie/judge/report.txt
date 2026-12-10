@@ -1,0 +1,7 @@
+judge gemini-pro: 31 spots on 31 pages: {'verified': 26, 'draft': 5}
+p0050 #1 [draft, sure: high] draft 'rity, for variety was in he' | verified 'rity, for vanity was in he' | judge reads 'rity, for variety was in he'
+p1110 #1 [verified, sure: medium] draft 'a profligate, Lady' | verified 'a profligate; Lady' | judge reads 'a profligate; Lady'
+p1164 #1 [draft, sure: high] draft 'Lord Restomel was' | verified 'Lord Restormel was' | judge reads 'Lord Restomel was'
+p2011 #1 [draft, sure: high] draft 'e, therefore.' | verified 'e, therefore,' | judge reads 'e, therefore.'
+p2086 #1 [draft, sure: high] draft 'i>petit succès</i>' | verified 'i>petit succés</i>' | judge reads 'i>petit succès</i>'
+p2309 #1 [draft, sure: high] draft 'Tibbs said—' | verified 'Tibbs said——' | judge reads 'Tibbs said—'
