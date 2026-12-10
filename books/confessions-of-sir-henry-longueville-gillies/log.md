@@ -4,7 +4,7 @@ IA: `confessionsofsir01gill`, `confessionsofsir02gill` (University of Illinois U
 Eligibility: re-checked 2026-12-09 (from `data/queue.json`) — original 1814 English novel published anonymously (Edinburgh: Printed by James Ballantyne and Co. for Longman, Hurst, Rees, Orme, and Brown, London, 2 vols., first ed.; by Robert Pearse Gillies, 1788–1858). Complete 500 ppi UIUC scans with `_jp2.zip` for both volumes; no free digital reading edition elsewhere; no post-1914 trade or scholarly print edition; author died in 1858 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 4 complete (`preflight.py --skip-epubcheck --skip-odt`: 0 to fix, 0 waived; `worddiff.py`: 0 drops across both volumes; HTML preview verified) | Next step: Full `preflight.py` (with `epubcheck` + LibreOffice ODT) and publication by coordinator.
+Stage reached: Published v1 (2026-12-10, 118th novel).
 
 ## Page map
 - **Volume I (`confessionsofsir01gill`, offset 0, `p0000`–`p0243`, 244 leaves, 500 ppi; `hidden_leaves`: `[0, 239, 240, 241, 242, 243]`):**
