@@ -4,7 +4,7 @@ IA: `washejustifiedno00will` (University of Illinois Urbana-Champaign, 650 ppi; 
 Eligibility: re-checked 2026-12-11 via web search: only the 1891 London edition (Spencer Blackett; printed by Cowan & Co., Limited, Perth) and modern POD scan reprints (British Library Historical Print Editions); no free digital reading edition elsewhere; no post-1914 trade or scholarly print edition; published before 1914 (Rule 5 met; Charles James Wills, 1842–1912). Queue-row checks of 2026-12-09 (PG `pg_catalog.csv`, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, quoted-phrase Google search, Open Library) stand.
 
 ## Status
-Stage reached: Stage 1 complete (2026-12-11) — IA scan verified, cached in Google Drive, cover cropped, Pro draft batches prepared (`p0005-p0240`, 236 leaves, 10 batches). | Next step: Stage 2 Pro drafting waves.
+Stage reached: Stage 4 complete (2026-12-11) — all judge spots, unjudged inline-markup edits, preflight observe items, rare-word anomalies, full-volume `worddiff.py`, and front-matter/footnote/verse/letter/closing spot-reads verified on scan crops; `book.json` finalized; `preflight.py --skip-epubcheck --skip-odt` passes with 0 to fix. | Next step: Stage 5 full `preflight.py` (with epubcheck + LibreOffice ODT), rendered HTML visual inspection, and publication.
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -51,12 +51,18 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), full-volume 
 ## Decisions
 - Illustrated yellowback front cover (`p0001`) has a clearly readable title and is cropped to `images/cover.jpg`.
 - Half-title (`p0005`), front publisher’s advertisement (`p0006`), and printed contents (`p0011`) are kept in the JSON only; rear 4 pages of publisher’s press-opinion advertisements (`p0241`–`p0244`) are omitted.
-- Note for Stage 4: verify whether the drop-title `WAS HE JUSTIFIED?` above `PROLOGUE.` on `p0013` should be kept or omitted (consistent with `loves-old-sweet-song-bingham`), and note the Dedication’s `1891.` date since the title page itself is undated.
+- Drop-head title `WAS HE JUSTIFIED?` above `PROLOGUE.` on `p0013` is omitted (consistent with `loves-old-sweet-song-bingham`); dedication’s `Oriental Club, 1891.` date is recorded in `notes_on_text` since the title page is undated.
+- All 13 page-break hyphens resolve to solid words (`broadcloth`, `lighting`, `dissatisfaction`, `silversmith`, etc.), so `keep_hyphens` is not needed.
+- Magnified scan-crop checks resolved 6 transcription/markup fixes (`p0007` grave accent `Dorèmi` — judge read `Dorèmi` but selected `draft`; `p0011` small-cap initials `<sc>in</sc>`, `<sc>and</sc>`, `<sc>the</sc>`, `<sc>of</sc>`; `p0031` full-cap `E` in `R<sc>obert</sc> L’E<sc>strange</sc>`; `p0161` roman opening parenthesis outside `<i>` reverting Flash’s unjudged inline edit; `p0181` `S<sc>ophie</sc> D<sc>ale</sc>`; `p0195` `A<sc>ngus</sc> F<sc>razer</sc>`) and confirmed 7 unmistakable printer’s errors marked with `[[corr]]`: `p0058` (`religions` → `religious`), `p0085` (`it` → `its` before `effects`), `p0094` (`Tintock s` → `Tintock’s`), `p0127` (`spendour` → `splendour`), `p0175` (`’` → `”` after `TINTOCK.`), `p0216` (`devil s` → `devil’s`), and `p0230` (`Magadalene` → `Magdalene`).
+- Checked on magnified crops and kept unmarked as printed: `p0015` `Lenan`, `p0044` `skited` (Scots), `p0067` `Henessey` and `Muria`, `p0078` `than He` and `p0190` `since He` (divine pronoun), `p0083` `Where too?`, `p0087` `fries` and `Barnecide’s`, `p0099` `get maudlin.”`, `p0128` `out of his golden cloud`, `p0132` `Au révoir`, `p0217` prose closing quote `Robert?”` paired with `<verse>` opening quote, `p0235` `martyrise`, `p0239` `latest additions`, and `p0240` `THE END.`.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep & scan check | 2026-12-11 | main (`stage1-ab`) | 250 leaves | All 7 contact sheets, pixel-extent scan, 14 full-size leaves clean; cover cropped; Drive cached; 10 draft batches prepared (`p0005-p0240`) |
+| Stage 2 Draft | 2026-12-11 | Gemini Pro | `p0005`–`p0240` (236) | 236/236 drafted, 0 recitation blocks |
+| Stage 3 Second pass & blind judge | 2026-12-11 | Gemini Flash + Gemini Pro | 236 / 5 spots | 6 Flash edits (4 words, 1 punctuation, 1 markup), 0 unapplied; 5 spots judged blindly (`draft: 3, verified: 2`) |
+| Stage 4 Structure, crops & preflight | 2026-12-11 | `stage4-wills` | 236 (28 zoomed crops + 17 full scans) | `worddiff.py` 0 dropped lines/words (default & `--min-net 3`); 6 markup/accent fixes, 7 `[[corr]]`; `book.json` finalized; `preflight.py --skip-epubcheck --skip-odt` 0 to fix |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

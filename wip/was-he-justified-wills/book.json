@@ -23,11 +23,11 @@
  "subjects": [
   "heredity",
   "London life",
-  "bohemian society",
   "marriage",
+  "bohemian society",
   "revenge"
  ],
- "summary": "Draft summary to be completed after transcription: C. J. Wills’s 1891 novel Was He Justified? opens with a prologue on Lynden Heath and follows Robert L’Estrange in King’s Bench Walk, London, his acquaintance with the eccentric Scottish ex-postman Angus Fraser, his rivalry with Lord Tintock, and his marriage to Sophie Dale.",
+ "summary": "Published in 1891 by English physician, travel writer, and novelist Charles James Wills (1842–1912), and dedicated to Henrik Ibsen, Was He Justified? opens with a prologue on Lynden Heath in Wellingshire in which a betrayed husband kills his wife and himself. Generations later, his descendant Robert L’Estrange lives in King’s Bench Walk, London, where he prevents a suicide attempt by Angus Frazer, a left-handed Scottish former postman who holds a grudge against Lord Tintock over his daughter’s ruin. After meeting Sophie Dale at a London garden-party, L’Estrange marries her hastily and takes her to Folkestone. On the morning after their wedding, a letter from Tintock encloses Sophie’s earlier love-letters, forcing L’Estrange and Frazer toward fatal reckonings on the Kent coast.",
  "source": {
   "ia_identifier": "washejustifiedno00will",
   "contributor": "University of Illinois Urbana-Champaign",
@@ -37,7 +37,11 @@
   ]
  },
  "omitted_from_reading": "The half-title, the front publisher’s advertisement facing the title page, and the printed table of contents are in the JSON only; the four pages of publisher’s advertisements bound at the rear are omitted.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Transcribed from the 1891 first edition (London: Spencer Blackett; printed by Cowan & Co., Limited, Perth). The title page is undated; the dedication to Henrik Ibsen is dated “Oriental Club, 1891.”",
+  "The drop-head title (“WAS HE JUSTIFIED?”) above the Prologue on p. 1, running heads, and printer’s signatures have been omitted.",
+  "Nineteenth-century British spellings, Scots dialect (including the author’s footnotes on pp. 34 and 61), and printed variants (such as “Lenan,” “Barnecide’s,” “Au révoir,” and “martyrise”) are kept as printed. Seven unmistakable printer’s errors (dropped letters, a turned letter, two dropped apostrophes, an inserted letter in “Magadalene,” and a wrong closing quotation mark on p. 163) are marked in the JSON and corrected in the reading editions."
+ ],
  "history": [
   {
    "version": 1,
@@ -63,7 +67,8 @@
   },
   {
    "at": "p0009",
-   "kind": "dedication"
+   "kind": "dedication",
+   "title": "Dedication"
   },
   {
    "at": "p0011",
