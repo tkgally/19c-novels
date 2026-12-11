@@ -1,0 +1,79 @@
+{
+ "p0161": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "trap laid for another has, on",
+   "replace": "trap laid for another, has, on",
+   "draft": " for another has, on",
+   "verified": " for another, has, on",
+   "context": "n make allowance for the disappointment of finding that the trap laid for another has, on the contrary, ensnared the lady who had the advantage of yo"
+  }
+ ],
+ "p1007": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[center]] Chapter II.",
+   "replace": "[[center]] Chapter II,",
+   "draft": "] Chapter II.",
+   "verified": "] Chapter II,",
+   "context": "center]] F<sc>rancesca</sc> V<sc>arani</sc> <pref>3</pref> ⏎  ⏎ [[center]] Chapter II. ⏎  ⏎ [[center]] T<sc>he</sc> P<sc>rofessor’s</sc> S<sc>upper</s"
+  }
+ ],
+ "p1197": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to her home, and, above",
+   "replace": "to her house, and, above",
+   "draft": "to her home, and, abov",
+   "verified": "to her house, and, abov",
+   "context": "r than ever. The efforts she made to attract the new comers to her home, and, above all, to induce a few among them to attend a “<i>roovelly</i"
+  }
+ ],
+ "p1272": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "chastened tongue!—",
+   "replace": "chastened tongue!——",
+   "draft": "ned tongue!—",
+   "verified": "ned tongue!——",
+   "context": "for you have such an excellent heart, so mild and gentle, a chastened tongue!— ⏎ "
+  }
+ ],
+ "p2050": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] END OF BOOK IV.",
+   "replace": "[[center]] E<sc>nd of</sc> B<sc>ook</sc> IV.",
+   "draft": "[[center]] END OF BOOK IV.",
+   "verified": "[[center]] E<sc>nd of</sc> B<sc>ook</sc> IV.",
+   "context": "rther delay occurred before it arrived at its destination. ⏎  ⏎ [[center]] END OF BOOK IV. ⏎ "
+  }
+ ],
+ "p2307": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“Idle talk”—nonsense!",
+   "replace": "“Idle talk”—nonsenso!",
+   "draft": "alk”—nonsense!",
+   "verified": "alk”—nonsenso!",
+   "context": "ho knows but what, directly her guardians declare ⏎  ⏎ [[fn *]] “Idle talk”—nonsense! ⏎ "
+  }
+ ],
+ "p2327": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Mademoiselle Zélie!",
+   "replace": "Mademoiselle Zélie.",
+   "draft": "iselle Zélie!",
+   "verified": "iselle Zélie.",
+   "context": "rt! c’est une infamie!</i> I saw it with my eyes!” screamed Mademoiselle Zélie! ⏎  ⏎ “Mademoiselle, I beg, and if I may be permitted the use of"
+  }
+ ]
+}
