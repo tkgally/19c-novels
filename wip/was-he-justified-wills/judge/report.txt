@@ -1,0 +1,4 @@
+judge gemini-pro: 5 spots on 5 pages: {'draft': 3, 'verified': 2}
+p0007 #1 [draft, sure: high] draft 'he Great Dorémi' | verified 'he Great Dorèmi' | judge reads 'he Great Dorèmi'
+p0031 #1 [draft, sure: high] draft 'bert</sc> L’<sc>estrange</sc>' | verified 'bert</sc> L’E<sc>strange</sc>' | judge reads 'bert</sc> L’<sc>estrange</sc>'
+p0240 #1 [draft, sure: high] draft '[[center]] THE END.' | verified '[[center]] T<sc>he</sc> E<sc>nd</sc>.' | judge reads '[[center]] THE END.'
