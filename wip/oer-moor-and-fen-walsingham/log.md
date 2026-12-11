@@ -4,7 +4,7 @@ IA: `oermoorfennovel00wals` (The Library of Congress, 300 ppi; 434 leaves).
 Eligibility: re-checked 2026-12-11 via web search: only the 1876 first edition (Philadelphia: Claxton, Remsen & Haffelfinger, copyright 1875; stereotyped by J. Fagan & Son, printed by Selheimer & Moore) and 1970 Wright American Fiction microfilm; no free digital reading edition elsewhere; no post-1914 trade or scholarly print edition; published before 1914 (Rule 5 met). Queue-row checks of 2026-12-09 (PG `pg_catalog.csv`, Standard Ebooks, Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, quoted-phrase Google search, Open Library) stand.
 
 ## Status
-Stage reached: Stage 1 complete (2026-12-11) — IA scan verified, cached in Google Drive, cover cropped from title page, Pro draft batches prepared (`p0007-p0426`, 420 leaves, 17 batches). | Next step: Stage 2 Pro drafting waves.
+Stage reached: Stage 4 complete (2026-12-11) — all 420 leaves drafted (Pro), proofread (Flash), blind-judged (Pro, 11 spots), verified on magnified scan crops (3 unjudged Flash markup edits, 11 judge spots, all preflight observe items, and drafter notes), checked against IA `_djvu.txt` (`worddiff.py`, 0 dropped lines), and passing `preflight.py --skip-epubcheck --skip-odt` with 0 to fix / 0 waived. | Next step: Coordinator serialized full `preflight.py` (epubcheck + LibreOffice ODT), HTML visual inspection, and `publish.py`.
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -41,15 +41,25 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`), full-volume
 
 ## Decisions
 - Front cover (`p0001`) is a plain unlettered library rebinding, so the title page (`p0009`) is cropped in colour to `images/cover.jpg`.
-- The four printed part half-titles (`BOOK FIRST.`, `BOOK SECOND.`, `BOOK THIRD.`, `BOOK FOURTH.`) are configured as `kind: "part"` divisions in `book.json`.
-- Chapter openings use a drop initial followed by full capitals (`IT`, `THE`, `ROBERTA STEVENSON`), which should be transcribed in full capitals (not `X<sc>…</sc>`) per `notes/lessons.md`.
-- Note for Stage 4: verify whether the drop-title `O’ER MOOR AND FEN.` above `CHAPTER I.` on `p0017` should be kept or omitted, and note the LC scan’s faint copyright stamp and pencil marks on `p0009`–`p0010` are not transcribed.
+- The four printed part half-titles (`BOOK FIRST.`, `BOOK SECOND.`, `BOOK THIRD.`, `BOOK FOURTH.`) are configured as `kind: "part"` divisions in `book.json`, grouping the 48 chapters (53 reading divisions total including title page; 3 non-reading JSON-only divisions: half-title, copyright/imprint leaf, printed contents).
+- Chapter openings use a drop initial followed by full capitals (`IT`, `THE`, `ROBERTA STEVENSON`), transcribed in full capitals (not `X<sc>…</sc>`) per `notes/lessons.md`. Five chapter openings with 2-line drop initials omit an opening quotation mark in print (`p0034` `ROY!”`, `p0158` `AH!`, `p0169` `LETTERS!`, `p0297` `I NEVER`, `p0331` `WHAT`); retained as printed.
+- Drop-head title `O’ER MOOR AND FEN.` above `CHAPTER I.` on `p0017` omitted; LC copyright stamp and pencil marks on `p0009`–`p0010` omitted.
+- All 3 unjudged Flash inline-markup edits (`p0090` `‘wife,’`, `p0097` `<i>Trifles</i>`, `p0174` `<i>Yours truly,</i>`) were refuted on magnified scan crops and reverted to the printed typography (`‘<i>wife</i>,’`, roman `Trifles`, roman `Yours truly,`).
+- Two judge verdicts were overridden on magnified scan crops: `p0010` (`STEREOTYPERS, PHILAD’A.` is uniform capitals, not `<sc>`) and `p0281` (scan prints `portress`, not `fortress`); also `p0009` `AUTHOR OF “ANNETTE, OR THE CHRONICLES OF BELLEVUE.”` corrected from `<sc>` to uniform capitals, `p0114` restored omitted printed opening `“` (`[[cont]]“or deliberately`), `p0232` wrapped Eleanor’s continued letter in `<blockquote>…</blockquote>`, and `p0411` removed a paper fleck misread as a period (`sullenly,.` → `sullenly,`).
+- Twenty-two unmistakable printer’s errors confirmed on magnified scan crops are marked `[[corr]]` across 17 leaves: `p0031` (`half-hour.’`→`half-hour.”`), `p0112` (`do.’`→`do.”`), `p0130` (`be’`→`be`), `p0136` (`It’s`→`“It’s`), `p0153` (`s berly`→`soberly`, `afternoon`→`afternoon.`, `d sguise`→`disguise`, `himself;,`→`himself;`), `p0166` (`burden?’`→`burden?”`), `p0184` (`murmurmed`→`murmured`), `p0302` (`well”`→`well.”`, `nd`→`and`), `p0350` (`punishment”`→`punishment.”`), `p0353` (`a’l`→`all`), `p0361` (`mad?’`→`mad?”`), `p0365` (`‘we`→`“we`), `p0378` (`grave?”`→`grave?`), `p0382` (`herself,”`→`herself,’`), `p0383` (`‘Man`→`“Man`), `p0418` (`‘I`→`“I`), `p0424` (`confusion`→`confusion.`, `pocket,,`→`pocket,`).
+- One initial letter obscured by the inner gutter/paper edge on `p0405` (p. 401) is supplied from context as `[[supplied t]]han`.
+- Retained as printed after crop checks: `p0125` `had became`, `p0375` `childrens’`, `p0299` `<i>chere oncle</i>`, `p0171` `<i>tables d’hotes</i>`, `p0321` Scots `wilfu`, `p0390` Irish `hurryin’`, `p0157` `droned`, and `p0104` post-verse dialogue continuations.
+- All 25 page-break hyphen joins (including `p0234` `unfore-|seen`, `p0254` `un-|wisely`, `p0342` `school-|boy`) close cleanly to single words (`keep_hyphens` empty).
+- Fixed character name in `book.json` summary (`Annida De Luce`, 261 occurrences vs. 0 `Armida`).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep & scan check | 2026-12-11 | main (`stage1-ab`) | 434 leaves | All 11 contact sheets, pixel-extent scan, 14 full-size leaves clean; title page cropped for cover; Drive cached; 17 draft batches prepared (`p0007-p0426`) |
+| Stage 2–3 draft, verify & judge | 2026-12-11 | Pro + Flash + Pro judge | 420 leaves | All 420 leaves drafted directly (0 fallback), Flash second pass, blind Pro judge (11 spots on 11 leaves: 7 draft / 4 verified) |
+| Stage 4 crops, worddiff & preflight | 2026-12-11 | `stage4-walsingham` | 420 leaves | Checked all 3 unjudged Flash markup edits (all 3 reverted), all 11 judge spots (2 overridden on crops), 38+ magnified scan crops, front matter/parts/letters/verse/French/closing spot-reads, `worddiff.py` default & `--min-net 3` (0 dropped lines across 118,908 reading words); 22 `[[corr]]` + 1 `[[supplied]]`; `preflight.py --skip-epubcheck --skip-odt` 0 to fix / 0 waived |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+

@@ -16,8 +16,8 @@
  "year": 1876,
  "volumes": 1,
  "edition_statement": "First edition",
- "setting": "New York City, Staten Island, and France (Paris)",
- "period": "1869–1870s (including the Franco-Prussian War)",
+ "setting": "New York City, Staten Island, and Paris",
+ "period": "1869–1870s",
  "subjects": [
   "New York society",
   "courtship",
@@ -25,7 +25,7 @@
   "Franco-Prussian War",
   "Paris"
  ],
- "summary": "Draft summary to be completed after transcription: Charlotte Walsingham’s 1876 novel O’er Moor and Fen, divided into four books, opens in New York City in August 1869 and follows Roy Weston, his cousin Elsie Von Decker, Jack and Roberta Stevenson, and the scheming Armida De Luce across Staten Island, New York, and Paris during the Franco-Prussian War.",
+ "summary": "Published in Philadelphia in 1876 by Charlotte Walsingham, author of “Annette, or the Chronicles of Bellevue,” O’er Moor and Fen is divided into four books and opens in August 1869 in New York City and on Staten Island. At Beechcroft, Elsie Von Decker, her cousin Roy Weston, her cousin Annida De Luce, her brother Jack, and their neighbors are drawn into courtship and rivalry. After Elsie exposes Annida’s double-dealing to Arthur Leighton, Annida marries Leonard Strathmore. In revenge, she persuades Elsie’s sister Maude to intercept Roy’s reply to Elsie. Sent to school in Paris, Elsie loses her father during the Franco-Prussian War, enters a protective marriage with the widower Colonel St. Evremond, and returns to New York, where hidden letters, family disputes, and a boating accident bring matters to a close.",
  "source": {
   "ia_identifier": "oermoorfennovel00wals",
   "contributor": "The Library of Congress",
@@ -34,8 +34,13 @@
    433
   ]
  },
- "omitted_from_reading": "The half-title, the copyright and printer’s imprint leaf, and the printed table of contents are in the JSON only.",
- "notes_on_text": [],
+ "omitted_from_reading": "The half-title, the verso copyright leaf, and the printed table of contents are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1876 first edition (Philadelphia: Claxton, Remsen & Haffelfinger; copyright 1875; stereotyped by J. Fagan & Son; printed by Selheimer & Moore).",
+  "The drop-head title (“O’ER MOOR AND FEN.”) above Chapter I on p. 13, running heads, printer’s signatures, and the Library of Congress copyright stamp and pencil marks on leaves p0009–p0010 have been omitted.",
+  "Nineteenth-century American spellings, Scots and Irish dialect, French phrases (including printed unaccented forms such as “tables d’hotes” and “chere oncle”), period usages (“had became” on p. 121; “childrens’” on p. 371), and five chapter openings whose drop capitals omit an opening quotation mark (pp. 30, 154, 165, 293, and 327) are retained as printed.",
+  "Twenty-two unmistakable printer’s errors (dropped or doubled letters, misplaced or missing quotation marks, missing paragraph-end stops, and doubled punctuation on pp. 27, 108, 126, 132, 149, 162, 180, 298, 346, 349, 357, 361, 374, 378, 379, 414, and 420) are corrected in the reading editions and recorded with their printed readings in the JSON. One letter obscured at the left gutter on p. 401 (leaf p0405, “than”) is supplied from context and marked in the JSON."
+ ],
  "history": [
   {
    "version": 1,
