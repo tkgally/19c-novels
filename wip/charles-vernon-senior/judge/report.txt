@@ -1,0 +1,3 @@
+judge gemini-pro: 6 spots on 5 pages: {'draft': 2, 'verified': 4}
+p0009 #1 [draft, sure: high] draft '[[center]] LIEUT.-COL. HENRY SENIOR.' | verified '[[center]] <sc>Lieut.-Col. Henry Senior.</sc>' | judge reads '[[center]] LIEUT.-COL. HENRY SENIOR.'
+p0111 #1 [draft, sure: high] draft 'Vernon rose through' | verified 'Vernon rode through' | judge reads 'Vernon rose through'
