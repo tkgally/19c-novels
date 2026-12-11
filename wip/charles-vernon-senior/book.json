@@ -47,10 +47,15 @@
    }
   ]
  },
- "omitted_from_reading": "The half-titles, the printer’s imprints, the title page of Volume II, and the publisher’s advertisements at the end of Volume II are in the JSON only.",
+ "omitted_from_reading": "The half-titles, the standalone printer’s imprint leaves, the title page of Volume II, and the publisher’s advertisements at the end of Volume II are in the JSON only.",
  "notes_on_text": [
   "Published originally in two volumes (London: Longman, Brown, Green, & Longmans, 1849), combined here into a single digital edition with Volumes I and II presented as parts keeping each volume’s own chapter numbering.",
-  "Two motion-blurred duplicate scanner leaves in Volume II (leaves 8–9, duplicating the half-title verso and Volume II title page and marked Delete in IA scandata) are excluded."
+  "Two motion-blurred duplicate scanner leaves in Volume II (leaves 8–9, duplicating the half-title verso and Volume II title page and marked Delete in IA scandata) are excluded.",
+  "The author’s nineteenth-century spellings, Jamaican dialect, foreign phrases, and punctuation are kept as printed. Thirteen unmistakable printer’s errors (dropped or wrong letters, repeated words, and missing or stray quotation marks) are corrected and marked."
+ ],
+ "keep_hyphens": [
+  "p0073",
+  "p0117"
  ],
  "history": [
   {
