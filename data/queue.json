@@ -2681,9 +2681,11 @@
    "images": 1008,
    "setting": "Italy (Bologna, Fermo, Florence, Curtatone, Montepulciano, and Foligno)",
    "period": "1828–1849 (Italian Risorgimento and Revolutions of 1848)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete matched 3-volume 500 ppi UIUC scans on IA (344 + 328 + 336 = 1,008 images; _jp2.zip, _scandata.xml, _djvu.txt in all 3 volumes; London: Chapman and Hall, 193, Piccadilly, 1863, Second Edition). Note IA identifier swap verified on title pages and volume endings: Vol. I = giuliomalatestan03trol (Books I–II, pp. [1]–327, “END OF BOOK II. AND OF VOL. I.”, zero gaps/dups/body Deletes), Vol. II = giuliomalatestan02trol (Books III–IV, pp. [1]–312, “END OF VOL. II.”, zero gaps/dups/body Deletes), Vol. III = giuliomalatestan01trol (Book IV cont.–Book VI, pp. [1]–319, “THE END.”, zero gaps/dups; 3 internal Delete pairs at leaves 36–37 between pp. 27–28, leaves 158–159 between pp. 147–148, and leaves 164–165 between pp. 151–152 verified in _scandata.xml as camera-retake pairs with unbroken page numbering). Rule 2: original English historical novel, 1863 (middle prose sampled in all 3 volumes). Rule 3: not in local pg_catalog.csv (PG hosts only T. A. Trollope’s A Siren), Standard Ebooks, English Wikisource (DNB/Atlantic references only), Faded Page, Online Books Page (lists only A Siren on PG and HathiTrust page images for other works), or quoted-phrase Google searches (“There is only one thing, Francesca” “happy to die for the cause of Italy” / “Professor Pietro Varani”: 0 hits). Rule 4: Open Library and Google searches show only 1863–1884 editions and modern POD scan replicas (British Library Historical Print Editions, Hansebooks; no post-1914 reset or scholarly print edition). Rule 5: Thomas Adolphus Trollope (1810–1892) died over 70 years ago.",
-   "started": "2026-12-11"
+   "started": "2026-12-11",
+   "version": 1,
+   "published": "2026-12-11"
   },
   {
    "slug": "reverend-idol-noble",
