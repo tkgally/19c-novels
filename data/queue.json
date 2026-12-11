@@ -2970,9 +2970,11 @@
    "images": 250,
    "setting": "London and the English countryside",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 650 ppi UIUC scan on IA (250 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Spencer Blackett, 1891; by Charles James Wills). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 2–228 (leaves 14–240); body ends cleanly on p. 228 with “Was he justified? THE END.” followed by publisher advertisements. Rule 2: original English mystery novel, 1891 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“it has been one of the dreams of my life to be present at a Sixteenth Century”: 0 hits). Rule 4: Open Library and Google searches show only the 1891 London edition and British Library Historical Print Editions POD scan replica (no post-1914 trade or scholarly print edition). Rule 5: Charles James Wills (1842–1912) died over 70 years ago.",
-   "started": "2026-12-11"
+   "started": "2026-12-11",
+   "version": 1,
+   "published": "2026-12-11"
   },
   {
    "slug": "chun-ti-kung-rees",
