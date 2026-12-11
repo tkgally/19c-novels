@@ -1,0 +1,123 @@
+{
+ "p0010": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "J. FAGAN & SON, <sc>stereotypers, Philad’a.</sc>",
+   "replace": "J. FAGAN & SON, STEREOTYPERS, PHILAD’A.",
+   "draft": "AGAN & SON, <sc>stereotypers, Philad’a.</sc>",
+   "verified": "AGAN & SON, STEREOTYPERS, PHILAD’A.",
+   "context": "ice of the Librarian of Congress at Washington. ⏎  ⏎ [[center]] J. FAGAN & SON, <sc>stereotypers, Philad’a.</sc> ⏎  ⏎ [[center]] Selheimer & Moore, Printers. ⏎  ⏎ [[center]] 501 Ch"
+  }
+ ],
+ "p0045": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "eyes of the world upon her by every",
+   "replace": "eyes of the world her by every",
+   "draft": "f the world upon her by every",
+   "verified": "f the world her by every",
+   "context": " or four-in-hand with equal ease, and, in fact, drawing the eyes of the world upon her by every word and action?” ⏎  ⏎ As Maude delivered this eloquent address"
+  }
+ ],
+ "p0125": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "this continual strife had became so wearying",
+   "replace": "this continual strife had become so wearying",
+   "draft": "rife had became so wearyi",
+   "verified": "rife had become so wearyi",
+   "context": "for Maude and himself never met without a war of words, and this continual strife had became so wearying that he no longer remained at home, but passed his days eit"
+  }
+ ],
+ "p0171": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>only you were with me.</i>",
+   "replace": "<i>only you were with me.</i>”",
+   "draft": "with me.</i>",
+   "verified": "with me.</i>”",
+   "context": "arling, you must allow to pass, as I would say, “<i>if</i>” <i>only you were with me.</i> ⏎  ⏎ I feel lonely and dispirited already, and I have not yet e"
+  }
+ ],
+ "p0184": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "she murmured some inarticulate",
+   "replace": "she murmurmed some inarticulate",
+   "draft": "she murmured some inar",
+   "verified": "she murmurmed some inar",
+   "context": "she determined to beat a retreat, so, rising from her seat, she murmured some inarticulate excuses, and, with a hasty farewell, left the room, betakin"
+  }
+ ],
+ "p0231": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "M<sc>y</sc> D<sc>ear</sc> E<sc>lsie</sc>",
+   "replace": "M<sc>y</sc> <sc>dear</sc> E<sc>lsie</sc>",
+   "draft": "M<sc>y</sc> D<sc>ear</sc> E<s",
+   "verified": "M<sc>y</sc> <sc>dear</sc> E<s",
+   "context": " letter, which bore Eleanor’s superscription: ⏎  ⏎ <blockquote> ⏎ M<sc>y</sc> D<sc>ear</sc> E<sc>lsie</sc> (thus it ran), I am so weary to-night that I can scarcely h"
+  }
+ ],
+ "p0256": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“And sat upon a rock and bobbed for whale.”",
+   "replace": "“And sat on a rock and bobbed for whale.”",
+   "draft": "“And sat upon a rock an",
+   "verified": "“And sat on a rock an",
+   "context": "ce versâ</i>. ⏎  ⏎ # Chapter V. ⏎  ⏎ [[subtitle]] “Bobby.” ⏎  ⏎ <verse> ⏎ “And sat upon a rock and bobbed for whale.” ⏎ </verse> ⏎  ⏎ WHILST Nellie sat and wept, another lonely damsel"
+  }
+ ],
+ "p0281": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the portress opened",
+   "replace": "the fortress opened",
+   "draft": "the portress open",
+   "verified": "the fortress open",
+   "context": "l was not, to Paris, but to life. ⏎  ⏎ At the sound of the bell the portress opened the gate, and her cry of alarm soon brought the sisters flo"
+  }
+ ],
+ "p0331": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "WHAT time will",
+   "replace": "“WHAT time will",
+   "draft": "WHAT time wi",
+   "verified": "“WHAT time wi",
+   "context": "s my heart with joy ⏎ To see my friends once more.” ⏎ </verse> ⏎  ⏎ WHAT time will they arrive?” inquired Roberta Stevenson of Jack Von Decker"
+  }
+ ],
+ "p0361": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "that I am mad?”",
+   "replace": "that I am mad?’",
+   "draft": "at I am mad?”",
+   "verified": "at I am mad?’",
+   "context": "whispered, eagerly: ⏎  ⏎ “I am mad, am I not? Oh! won’t you say that I am mad?” ⏎  ⏎ # Chapter V. ⏎  ⏎ [[subtitle]] “O’er Crag and Torrent.” ⏎  ⏎ <vers"
+  }
+ ],
+ "p0411": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to go upon the river",
+   "replace": "to go the river",
+   "draft": "to go upon the river",
+   "verified": "to go the river",
+   "context": " came. Lorraine had been positively forbidden by his father to go upon the river without permission, nevertheless, he frequently crept off, "
+  }
+ ]
+}

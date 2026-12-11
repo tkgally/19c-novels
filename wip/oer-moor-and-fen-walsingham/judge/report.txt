@@ -1,0 +1,8 @@
+judge gemini-pro: 11 spots on 11 pages: {'draft': 7, 'verified': 4}
+p0010 #1 [draft, sure: high] draft 'AGAN & SON, <sc>stereotypers, Philad’a.</sc>' | verified 'AGAN & SON, STEREOTYPERS, PHILAD’A.' | judge reads 'AGAN & SON, <sc>stereotypers, Philad’a.</sc>'
+p0045 #1 [draft, sure: high] draft 'f the world upon her by every' | verified 'f the world her by every' | judge reads 'f the world upon her by every'
+p0125 #1 [draft, sure: high] draft 'rife had became so wearyi' | verified 'rife had become so wearyi' | judge reads 'rife had became so wearyi'
+p0171 #1 [draft, sure: high] draft 'with me.</i>' | verified 'with me.</i>”' | judge reads 'with me.</i>'
+p0256 #1 [draft, sure: high] draft '“And sat upon a rock an' | verified '“And sat on a rock an' | judge reads '“And sat upon a rock an'
+p0331 #1 [draft, sure: high] draft 'WHAT time wi' | verified '“WHAT time wi' | judge reads 'WHAT time wi'
+p0411 #1 [draft, sure: high] draft 'to go upon the river' | verified 'to go the river' | judge reads 'to go upon the river'
