@@ -1,0 +1,154 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0098: …quired; and ar-|guing from his … (hyphen removed; check)
+            - hyphen join at p0132: …f view, any de-|viation from wh… (hyphen removed; check)
+            - hyphen join at p0136: …ting of his do-|cility to the v… (hyphen removed; check)
+            - hyphen join at p1282: …we were expect-|ing to make the… (hyphen removed; check)
+            - hyphen join at p2022: …ut of which un-|inspired moveme… (hyphen removed; check)
+            - hyphen join at p2030: …anquished oppo-|nent, who lay b… (hyphen removed; check)
+            - hyphen join at p2035: …ldings, is uni-|versally felt a… (hyphen removed; check)
+            - hyphen join at p2058: …leness are por-|trayed in her c… (hyphen removed; check)
+            - hyphen join at p2063: …and fall of em-|pires. Yonder w… (hyphen removed; check)
+            - hyphen join at p2080: …gs at right an-|gles with it, t… (hyphen removed; check)
+            - hyphen join at p2195: … to vanity, un-|swayed by pleas… (hyphen removed; check)
+            - (and 112 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p1014: page 2 after page 307 (p0319)
+            - p1042: page 20 after page 29 (p1041)
+            - p1043: page 31 after page 20 (p1042)
+            - p2010: page 2 after page 292 (p1304)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (4)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0219: unclosed “ (next block does not continue quotation): '“When all was hushed in the cabin, and excess of intoxicatio'
+            - p1155: unclosed “ (next block does not continue quotation): 'Confined in the same ward with Norris was a young artist, wh'
+            - p1287: unclosed “ (next block does not continue quotation): '“‘It is only because there is still something remaining of t'
+            - p2180: unclosed “ (next block does not continue quotation): '“Madame Gellert entered: she discerned the truth at the firs'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (6)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p1303: verse continued from p1302: stanzas before [8] | here [4, 12, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p1304: verse continued from p1303: stanzas before [4, 12, 8] | here [4, 12] (a stanza ending at the page foot needs no [[cont]])
+            - p2245: verse continued from p2244: stanzas before [9] | here [11] (a stanza ending at the page foot needs no [[cont]])
+            - p2296: verse continued from p2295: stanzas before [8, 2] | here [6, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p2304: verse continued from p2303: stanzas before [8, 5] | here [2, 9, 9] (a stanza ending at the page foot needs no [[cont]])
+            - p2305: verse continued from p2304: stanzas before [9, 9, 5] | here [4, 7] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (39)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0028, p0029, p1301, p2094, p2235, p2244…)
+            - addo: addo (p1021); addò (p1021); addó (p1021)
+            - apres: apres (p0276); après (p2049)
+            - arrive: arrive (p0030, p0276, p1141, p1158, p1298, p2037…); arrivé (p2295)
+            - auto: auto (p1026); autò (p1018)
+            - aye: aye (p0184, p0192, p0199, p0257, p1076, p1270…); ayé (p1128)
+            - chateau: chateau (p2253, p2295, p2296); château (p2046)
+            - che: che (p1018, p1020, p1021, p1025, p1026, p1037…); chè (p1021)
+            - cherche: cherche (p2304); cherché (p0029)
+            - cite: cite (p2305); cité (p0277)
+            - dependent: dependent (p1042, p2141); dépendent (p0030)
+            - desire: desire (p0105, p0110, p0177, p0254, p0285, p1084…); désire (p2244)
+            - di: di (p1016, p1026, p1043, p1052, p1054, p1055…); dí (p1018)
+            - doje: doje (p1019, p1021); dojè (p1025)
+            - du: du (p0028, p0029, p0030, p1301, p2253, p2296…); dû (p0029)
+            - e: e (p0104, p0226, p0286, p1018, p1019, p1020…); è (p1019, p1020, p1021, p1025, p1199)
+            - eruption: eruption (p1197, p1210, p1217, p1301); éruption (p1301)
+            - etre: etre (p2245); être (p2304)
+            - experience: experience (p0018, p0039, p0102, p0121, p0123, p0254…); expêrience (p0029)
+            - hair: hair (p0013, p0069, p0147, p0222, p0270, p0309…); haïr (p2244)
+            - i: i (p0007, p0009, p0010, p0013, p0019, p0020…); ì (p1021)
+            - infinite: infinite (p2011, p2119); infinité (p0030)
+            - la: la (p0028, p0029, p0030, p0276, p0277, p1018…); là (p1020)
+            - le: le (p0028, p0029, p0030, p0277, p0278, p1018…); lé (p1026)
+            - mere: mere (p0154, p0234, p1169, p2048, p2091, p2125…); mère (p2298, p2303, p2304, p2305)
+            - ou: ou (p1301, p2049, p2050, p2298, p2304, p2305); où (p0029, p0030)
+            - pava: pava (p1021); pavà (p1025)
+            - perigord: perigord (p2294); périgord (p2296)
+            - place: place (p0032, p0061, p0129, p0150, p0153, p0154…); placé (p0028)
+            - present: present (p0011, p0012, p0017, p0024, p0038, p0046…); présent (p0028)
+            - re: re (p0097, p0159, p0189, p0254, p1022, p1030…); rè (p1018)
+            - signo: signò (p1025); signó (p1128)
+            - sta: sta (p1019, p1021); stà (p1019)
+            - tene: tene (p1021); tenè (p1025)
+            - trouve: trouve (p0030, p2296); trouvé (p2304)
+            - va: va (p1019, p1191); và (p1025)
+            - ve: ve (p0263); vé (p1025)
+            - vo: vo (p0319, p1018); vò (p1021)
+            - volite: volite (p1025); volité (p1026)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (34)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0028: “presse” — “pressed” is common (839; a letter dropped or transposed?)
+            - p0029: “cours” — “course” is common (5655; a letter dropped or transposed?)
+            - p0030: “rendre” — “render” is common (751; a letter dropped or transposed?)
+            - p0030: “patiens” — “patients” is common (132; a letter dropped or transposed?)
+            - p0063: “accorde” — “accorded” is common (72; a letter dropped or transposed?)
+            - p0068: “creatur” — “creature” is common (1345; a letter dropped or transposed?)
+            - p0314: “wherin” — “wherein” is common (194; a letter dropped or transposed?)
+            - p0314: “libertie” — “liberties” is common (84; a letter dropped or transposed?)
+            - p0314: “principall” — “principally” is common (75; a letter dropped or transposed?)
+            - p0315: “persuing” — “perusing” is common (68; a letter dropped or transposed?)
+            - p0315: “carying” — “carrying” is common (483; a letter dropped or transposed?)
+            - p0316: “majestie” — “majestic” is common (99)
+            - p0317: “lenth” — “length” is common (2192; a letter dropped or transposed?)
+            - p0317: “qualitie” — “qualities” is common (412; a letter dropped or transposed?)
+            - p0317: “returne” — “returned” is common (3879; a letter dropped or transposed?)
+            - p0318: “soe” — “foe” is common (196)
+            - p0318: “wholl” — “wholly” is common (603; a letter dropped or transposed?)
+            - p0318: “greatnes” — “greatness” is common (133; a letter dropped or transposed?)
+            - p0318: “goodnes” — “goodness” is common (566; a letter dropped or transposed?)
+            - p1018: “dimme” — “dimmed” is common (66; a letter dropped or transposed?)
+            - p1025: “chille” — “chilled” is common (101; a letter dropped or transposed?)
+            - p1025: “batte” — “battle” is common (653; a letter dropped or transposed?)
+            - p1025: “parte” — “parted” is common (633; a letter dropped or transposed?)
+            - p1196: “tamburine” — “tambourine” is common (42; a letter dropped or transposed?)
+            - p2068: “copes” — “copies” is common (65; a letter dropped or transposed?)
+            - p2094: “ventre” — “venture” is common (485; a letter dropped or transposed?)
+            - p2235: “attachent” — “attachment” is common (697; a letter dropped or transposed?)
+            - p2235: “veut” — “vent” is common (182)
+            - p2235: “sympathie” — “sympathies” is common (156; a letter dropped or transposed?)
+            - p2293: “boit” — “bolt” is common (90)
+            - p2295: “tentes” — “tenets” is common (41; a letter dropped or transposed?)
+            - p2303: “portait” — “portrait” is common (306; a letter dropped or transposed?)
+            - p2304: “errans” — “errands” is common (43; a letter dropped or transposed?)
+            - p2304: “asile” — “aisle” is common (61; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json notes_on_text: …d into a single digital volume, preserving each volume’s own chapter numbering and end-of-volume notes.…
+            - book.json notes_on_text: … 19th-century, dialect, French, and Neapolitan spellings and accents are preserve…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (6)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p2296: “Com. de” in …Com. de Périgord, (née…
+            - p2298: “Com. de” in …Com. de Kesselstadt.…
+            - p2298: “Com. de” in …Com. Aponyi, (née Com. de Nogarola).…
+            - p2298: “Com. de” in …Com. Aponyi, (née Com. de Nogarola).…
+            - p2299: “Com. de” in …. Jablonowska, (née Com. de Woyna).…
+            - p2299: “Com. de” in …om. Esterhazy, (née Com. de Weissenwolf).…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (3)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p2177→p2178: …have interrupted her, | her joy and…
+            - p2301→p2302: …of the Emperor. | Emperor of Russia…
+            - p2302→p2303: …of the Prince. | Prince of Hesse…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: marston-st-clair v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 4, quote-balance 4, verse-joins 6, accents 39, rare-forms 34, serial-commas 2, lowercase-after-stop 6, catchwords 3 — tools@efa4a5f61 2026-12-11

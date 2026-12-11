@@ -2545,9 +2545,11 @@
    "images": 958,
    "setting": "England, Scotland, Italy (Florence and Naples), France, and Vienna",
    "period": "Early 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (330 + 312 + 316 = 958 images; _jp2.zip, _scandata.xml, _djvu.txt in all 3 volumes; London: Thomas Hookham, Old Bond Street, 1835; published “By a Lady” and attributed to Rosalia St. Clair, pseud.). Zero pagination gaps, zero duplicates, and zero internal body Delete leaves across all 3 volumes (Vol. II leaves 8–9 are front-matter retakes between Title leaf 7 and Copyright leaf 10). Vol. I pp. [1]–307 ends with author’s historical Notes, Vol. II pp. [1]–292 ends “END OF VOL. II.” followed by Notes, and Vol. III pp. [1]–297 ends “THE END.” on p. 281 followed by Notes through p. 297. Rule 2: original English novel, 1835. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Chawton House Novels Online, Penn Early Novels Digital Collection, Online Books Page, or quoted-phrase Google searches (“my carriage was overturned at a short distance from Florence” and “the protecting charge of you confided to me”: 0 hits; HathiTrust hosts only the UIUC scans). Rule 4: Open Library and Google show only the 1835 London edition (no post-1914 print edition). Rule 5: published before 1914 (1835).",
-   "started": "2026-12-11"
+   "started": "2026-12-11",
+   "version": 1,
+   "published": "2026-12-11"
   },
   {
    "slug": "undercurrents-kimball",
