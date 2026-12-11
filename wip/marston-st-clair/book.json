@@ -1,0 +1,158 @@
+{
+  "id": "marston-st-clair",
+  "version": 1,
+  "date": "2026-12-11",
+  "title": "Marston",
+  "subtitle": "A Novel",
+  "short_title": "Marston",
+  "authors": [
+    {
+      "name": "Rosalia St. Clair",
+      "sort": "St. Clair, Rosalia"
+    }
+  ],
+  "place": "London",
+  "publisher": "Thomas Hookham",
+  "year": 1835,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "England, Scotland, Italy (Florence and Naples), France, and Vienna",
+  "period": "Early 19th century",
+  "subjects": [
+    "England",
+    "Italy",
+    "Naples",
+    "Vienna",
+    "family secrets",
+    "historical fiction"
+  ],
+  "summary": "A three-volume novel published in 1835 as “By a Lady” and attributed to Rosalia St. Clair (the pseudonym of Scottish writer Agnes C. Hall, c. 1775–1846). Framed by an English traveller’s accident near Florence, the narrative follows the recluse Marston—who has taken Catholic religious vows after his wife’s death—and the intertwined fortunes of Mrs. Howard, her son Harry, and Marston’s daughter Eleanor across Yorkshire, Naples during an eruption of Vesuvius, and Vienna during the Congress of 1814–1815, concluding with historical and literary notes at the end of each volume.",
+  "source": {
+    "ia_identifier": "marstonnovelinth01stcl",
+    "contributor": "University of Illinois Urbana-Champaign",
+    "hidden_leaves": [
+      0,
+      327,
+      328,
+      329,
+      330,
+      331
+    ],
+    "items": [
+      {
+        "ia_identifier": "marstonnovelinth01stcl",
+        "first_leaf": "p0000",
+        "hidden_leaves": [
+          0,
+          327,
+          328,
+          329,
+          330,
+          331
+        ],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "marstonnovelinth02stcl",
+        "first_leaf": "p1000",
+        "hidden_leaves": [
+          0,
+          8,
+          9,
+          311,
+          312,
+          313,
+          314,
+          315
+        ],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "marstonnovelinth03stcl",
+        "first_leaf": "p2000",
+        "hidden_leaves": [
+          0,
+          313,
+          314,
+          315,
+          316,
+          317
+        ],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The title pages and printer’s imprints of Volumes II and III, the tipped-in errata slip of Volume II (applied in the text), and the separate colophon leaf of Volume I are in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-11",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "preface",
+      "title": "Advertisement"
+    },
+    {
+      "at": "p0311",
+      "kind": "notes",
+      "title": "Notes (Volume I)"
+    },
+    {
+      "at": "p0320",
+      "kind": "back",
+      "reading": false,
+      "title": "Colophon (Volume I)"
+    },
+    {
+      "at": "p1007",
+      "kind": "front",
+      "reading": false,
+      "title": "Front Matter (Volume II)"
+    },
+    {
+      "at": "p1011",
+      "kind": "errata",
+      "reading": false,
+      "title": "Errata (Volume II)"
+    },
+    {
+      "at": "p1297",
+      "kind": "notes",
+      "title": "Notes (Volume II)"
+    },
+    {
+      "at": "p2007",
+      "kind": "front",
+      "reading": false,
+      "title": "Front Matter (Volume III)"
+    },
+    {
+      "at": "p2291",
+      "kind": "notes",
+      "title": "Notes (Volume III)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0013",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1013",
+      "title": "Volume II"
+    },
+    {
+      "before": "p2009",
+      "title": "Volume III"
+    }
+  ]
+}
