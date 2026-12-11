@@ -1,0 +1,84 @@
+{
+ "id": "giulio-malatesta-trollope",
+ "version": 1,
+ "date": "2026-12-11",
+ "title": "Giulio Malatesta",
+ "subtitle": "A Novel",
+ "short_title": "Giulio Malatesta",
+ "authors": [
+  {
+   "name": "Thomas Adolphus Trollope",
+   "sort": "Trollope, Thomas Adolphus",
+   "born": 1810,
+   "died": 1892
+  }
+ ],
+ "place": "London",
+ "publisher": "Chapman and Hall",
+ "year": 1863,
+ "volumes": 3,
+ "edition_statement": "Second edition, in three volumes",
+ "setting": "Italy (Bologna, Fermo, Florence, Curtatone, Montepulciano, and Foligno)",
+ "period": "1828–1851 (Italian Risorgimento)",
+ "subjects": [
+  "Italian Risorgimento",
+  "historical fiction",
+  "Bologna",
+  "Florence",
+  "convent life",
+  "inheritance"
+ ],
+ "summary": "Set across Papal and Tuscan Italy between 1828 and 1851, Thomas Adolphus Trollope’s three-volume historical novel opens in Bologna, where the young Marchese Cesare Malatesta contracts a secret marriage with Maddalena Tacca only for his family to have the union annulled on a legal technicality and confine her to a convent. Twenty years later, their son, Giulio Malatesta, raised in ignorance of his mother’s fate, falls in love with the Florentine heiress Stella Altamari during the Carnival of 1848, fights with the Tuscan university volunteers at the battle of Curtatone, and untangles the ecclesiastical intrigue keeping Stella in the Ursuline convent at Montepulciano while uncovering the truth of his own birth and inheritance.",
+ "source": {
+  "ia_identifier": "giuliomalatestan03trol",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 341, 342, 343, 344, 345],
+  "items": [
+   {
+    "ia_identifier": "giuliomalatestan03trol",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 341, 342, 343, 344, 345],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "giuliomalatestan02trol",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 325, 326, 327, 328, 329],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "giuliomalatestan01trol",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 36, 37, 158, 159, 164, 165, 339, 340, 341, 342, 343],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The printed tables of contents, the title pages of Volumes II and III, and the standalone printer’s colophons of Volumes I and III are in the JSON only.",
+ "notes_on_text": [
+  "Published in three volumes in London by Chapman and Hall in 1863 (Second Edition); combined here into a single digital volume, preserving both the three-volume sequence and the novel’s six-book structure.",
+  "Transcribed from the University of Illinois Urbana-Champaign copy at the Internet Archive (Volume I: giuliomalatestan03trol; Volume II: giuliomalatestan02trol; Volume III: giuliomalatestan01trol; Internet Archive’s catalogue reverses the Volume I and Volume III identifiers). In Volume III, three uncropped camera-retake pairs showing the scanner operator’s hand (leaves 36–37, 158–159, and 164–165, marked Delete in the archive metadata) are omitted in favour of the clean scans of pp. 26–27, 146–147, and 150–151 immediately preceding them."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-11",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "titlepage"},
+  {"at": "p0007", "kind": "contents", "reading": false, "title": "Contents of Vol. I"},
+  {"at": "p0009", "kind": "part", "title": "Volume I — Book I: At Bologna in 1828"},
+  {"at": "p0199", "kind": "part", "title": "Book II: The Carnival at Florence in 1848"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front matter (Volume II)"},
+  {"at": "p1007", "kind": "contents", "reading": false, "title": "Contents of Vol. II"},
+  {"at": "p1009", "kind": "part", "title": "Volume II — Book III: Curtatone"},
+  {"at": "p1193", "kind": "part", "title": "Book IV: The Ursulines at Montepulciano"},
+  {"at": "p2005", "kind": "front", "reading": false, "title": "Front matter (Volume III)"},
+  {"at": "p2007", "kind": "contents", "reading": false, "title": "Contents of Vol. III"},
+  {"at": "p2009", "kind": "part", "title": "Volume III — Book IV (continued): The Ursulines at Montepulciano"},
+  {"at": "p2051", "kind": "part", "title": "Book V: Santa Croce"},
+  {"at": "p2197", "kind": "part", "title": "Book VI: The Marchese Malatesta"}
+ ]
+}

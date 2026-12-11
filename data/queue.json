@@ -2679,8 +2679,9 @@
       "images": 1008,
       "setting": "Italy (Bologna, Fermo, Florence, Curtatone, Montepulciano, and Foligno)",
       "period": "1828–1849 (Italian Risorgimento and Revolutions of 1848)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-08: Rule 1: complete matched 3-volume 500 ppi UIUC scans on IA (344 + 328 + 336 = 1,008 images; _jp2.zip, _scandata.xml, _djvu.txt in all 3 volumes; London: Chapman and Hall, 193, Piccadilly, 1863, Second Edition). Note IA identifier swap verified on title pages and volume endings: Vol. I = giuliomalatestan03trol (Books I–II, pp. [1]–327, “END OF BOOK II. AND OF VOL. I.”, zero gaps/dups/body Deletes), Vol. II = giuliomalatestan02trol (Books III–IV, pp. [1]–312, “END OF VOL. II.”, zero gaps/dups/body Deletes), Vol. III = giuliomalatestan01trol (Book IV cont.–Book VI, pp. [1]–319, “THE END.”, zero gaps/dups; 3 internal Delete pairs at leaves 36–37 between pp. 27–28, leaves 158–159 between pp. 147–148, and leaves 164–165 between pp. 151–152 verified in _scandata.xml as camera-retake pairs with unbroken page numbering). Rule 2: original English historical novel, 1863 (middle prose sampled in all 3 volumes). Rule 3: not in local pg_catalog.csv (PG hosts only T. A. Trollope’s A Siren), Standard Ebooks, English Wikisource (DNB/Atlantic references only), Faded Page, Online Books Page (lists only A Siren on PG and HathiTrust page images for other works), or quoted-phrase Google searches (“There is only one thing, Francesca” “happy to die for the cause of Italy” / “Professor Pietro Varani”: 0 hits). Rule 4: Open Library and Google searches show only 1863–1884 editions and modern POD scan replicas (British Library Historical Print Editions, Hansebooks; no post-1914 reset or scholarly print edition). Rule 5: Thomas Adolphus Trollope (1810–1892) died over 70 years ago."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-08: Rule 1: complete matched 3-volume 500 ppi UIUC scans on IA (344 + 328 + 336 = 1,008 images; _jp2.zip, _scandata.xml, _djvu.txt in all 3 volumes; London: Chapman and Hall, 193, Piccadilly, 1863, Second Edition). Note IA identifier swap verified on title pages and volume endings: Vol. I = giuliomalatestan03trol (Books I–II, pp. [1]–327, “END OF BOOK II. AND OF VOL. I.”, zero gaps/dups/body Deletes), Vol. II = giuliomalatestan02trol (Books III–IV, pp. [1]–312, “END OF VOL. II.”, zero gaps/dups/body Deletes), Vol. III = giuliomalatestan01trol (Book IV cont.–Book VI, pp. [1]–319, “THE END.”, zero gaps/dups; 3 internal Delete pairs at leaves 36–37 between pp. 27–28, leaves 158–159 between pp. 147–148, and leaves 164–165 between pp. 151–152 verified in _scandata.xml as camera-retake pairs with unbroken page numbering). Rule 2: original English historical novel, 1863 (middle prose sampled in all 3 volumes). Rule 3: not in local pg_catalog.csv (PG hosts only T. A. Trollope’s A Siren), Standard Ebooks, English Wikisource (DNB/Atlantic references only), Faded Page, Online Books Page (lists only A Siren on PG and HathiTrust page images for other works), or quoted-phrase Google searches (“There is only one thing, Francesca” “happy to die for the cause of Italy” / “Professor Pietro Varani”: 0 hits). Rule 4: Open Library and Google searches show only 1863–1884 editions and modern POD scan replicas (British Library Historical Print Editions, Hansebooks; no post-1914 reset or scholarly print edition). Rule 5: Thomas Adolphus Trollope (1810–1892) died over 70 years ago.",
+      "started": "2026-12-11"
     },
     {
       "slug": "reverend-idol-noble",
@@ -3004,6 +3005,208 @@
       "started": "2026-12-09",
       "version": 1,
       "published": "2026-12-09"
+    },
+    {
+      "slug": "matchless-rogue-anon",
+      "title": "The Matchless Rogue: Or, An Account of the Contrivances, Cheats, Stratagems and Amours of Tom Merryman, Commonly Called Newgate Tom",
+      "author": "Anonymous",
+      "year": 1725,
+      "volumes": 1,
+      "ia": "bim_eighteenth-century_the-matchless-rogue-or-_1725",
+      "images": 101,
+      "setting": "London (Newgate, Holborn, the Mint, Hampton Court, and Tyburn) and Yorkshire",
+      "period": "Early 18th century (c. 1710s–1720s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English picaresque comic rogue novel published anonymously in 1725 (London: Printed for A. Moore, near St. Paul’s, 1 vol., first ed.). Complete, readable 800 ppi British Library / Eighteenth-Century BIM scan on Internet Archive (bim_eighteenth-century_the-matchless-rogue-or-_1725: 101 images, _jp2.zip present, title page + Preface + Ch. I–X pp. [1]–85 ending with Tom’s speech, epitaph, and “FINIS.” followed by rear Contents ending “THE END.”; zero pagination gaps and zero internal Delete leaves in _scandata.xml). Prose sampled from middle of _djvu.txt confirms lively original 18th-century English picaresque fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase and reprint-publisher checks for Garland, Routledge, Oxford, Cambridge) show only the 1725 London edition and Gale ECCO Print Editions POD scan replicas (2018), with no post-1914 trade/scholarly reset edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+    },
+    {
+      "slug": "sibyl-anon",
+      "title": "The Sibyl: A Novel",
+      "author": "Anonymous",
+      "year": 1769,
+      "volumes": 2,
+      "ia": "bim_eighteenth-century_the-sibyl-a-novel-by-a_lady_1769_1",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "bim_eighteenth-century_the-sibyl-a-novel-by-a_lady_1769_1"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "bim_eighteenth-century_the-sibyl-a-novel-by-a_lady_1769_2"
+        }
+      ],
+      "images": 366,
+      "setting": "English country estates (Ivy Castle and Summer-Hill) and London",
+      "period": "18th century (c. 1760s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English sentimental-comic novel published anonymously (“By a Lady”) in 1769 (London: Printed for J. Johnson and J. Payne, Paternoster-Row, 2 vols., first ed.). Complete 800 ppi Eighteenth-Century BIM scans of both volumes on Internet Archive with _jp2.zip (bim_eighteenth-century_the-sibyl-a-novel-by-a_lady_1769_1: 186 images, pp. [1]–180 “The End of the First Volume.”; _1769_2: 180 images, pp. [1]–175 “FINIS.”; 366 images total; zero pagination gaps and zero internal Delete leaves in _scandata.xml across both volumes). Prose sampled from middle of Vol. I _djvu.txt confirms readable, lively original English fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase checks and Garland/Broadview/Chawton/Pickering checks) show no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+    },
+    {
+      "slug": "mariamne-anon",
+      "title": "Mariamne: Or, Irish Anecdotes: A Novel",
+      "author": "Anonymous",
+      "year": 1794,
+      "volumes": 2,
+      "ia": "bim_eighteenth-century_mariamne-or-irish-anec_author-of-ashton-priory_1794_1",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "bim_eighteenth-century_mariamne-or-irish-anec_author-of-ashton-priory_1794_1"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "bim_eighteenth-century_mariamne-or-irish-anec_author-of-ashton-priory_1794_2"
+        }
+      ],
+      "images": 266,
+      "setting": "Ireland and Scotland",
+      "period": "Late 18th century (c. 1790s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English novel published anonymously (“By the Author of Ashton Priory, Benedicta, Powis Castle, &c.”) in 1794 (Dublin: Printed by B. Smith, No. 38 Mary-Street [Vol. II printed by P. Wogan], 2 vols., ESTC N34819). Complete 800 ppi Harvard / Eighteenth-Century BIM scans of both volumes on Internet Archive with _jp2.zip (bim_eighteenth-century_mariamne-or-irish-anec_author-of-ashton-priory_1794_1: 140 images, pp. [1]–139 “END OF VOL. I.”; _1794_2: 126 images, pp. [1]–123 concluding on p. 123; 266 images total; zero pagination gaps and zero internal Delete leaves in _scandata.xml across both volumes). Prose sampled from middle of Vol. I _djvu.txt confirms original English domestic novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase checks and modern reprint-series checks) confirm no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+    },
+    {
+      "slug": "lemira-of-lorraine-anon",
+      "title": "Lemira of Lorraine: A Romance",
+      "author": "Anonymous",
+      "year": 1822,
+      "volumes": 3,
+      "ia": "lemiraoflorraine01lond",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "lemiraoflorraine01lond"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "lemiraoflorraine02lond"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "lemiraoflorraine03lond"
+        }
+      ],
+      "images": 854,
+      "setting": "Lorraine, France (Paris and St. Maure), and the Low Countries",
+      "period": "16th–17th century (early modern Lorraine and France)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English historical romance published anonymously in 1822 (London: Printed for G. and W. B. Whittaker, Ave Maria Lane; printed by C. Whittingham, Chiswick, 3 vols., first ed.). Complete, crisp 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (lemiraoflorraine01lond: 294 images, pp. [1]–272 “END OF VOL. I.”; 02lond: 278 images, pp. [1]–255 “END OF VOL. II.”; 03lond: 282 images, pp. [1]–258 “FINIS.”; 854 images total; zero pagination gaps and zero internal Delete leaves in _scandata.xml across all 3 volumes). Prose sampled from middle of Vol. I _djvu.txt confirms clean, readable original English fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library (OL16759538W / OL32890851W) and Google Search (incl. quoted-phrase checks) show only the 1822 Whittaker edition and POD scan replicas (Gale NCCO Print Editions, Editions Recreasoft), with no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+    },
+    {
+      "slug": "husband-hunting-sljn",
+      "title": "Husband Hunting; Or, The Mother and Daughters: A Tale of Fashionable Life",
+      "author": "S——l J——n",
+      "year": 1825,
+      "volumes": 3,
+      "ia": "husbandhuntingor01sljn",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "husbandhuntingor01sljn"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "husbandhuntingor02sljn"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "husbandhuntingor03sljn"
+        }
+      ],
+      "images": 984,
+      "setting": "London fashionable society and English country estates (Halston-Hall)",
+      "period": "Early 19th century (late Regency / 1820s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English silver-fork satirical novel published in 1825 (London: Printed for G. B. Whittaker, Ave Maria Lane; printed by William Clowes, 3 vols., first ed.; attributed in contemporary catalogs to “S——l J——n, Esq.”). Complete, crisp 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (husbandhuntingor01sljn: 314 images, pp. [1]–288 “END OF VOL. I.”; 02sljn: 320 images, pp. [1]–298 “END OF THE SECOND VOLUME.”; 03sljn: 350 images, pp. [1]–326 “FINIS.”; 984 images total; zero pagination gaps and zero internal Delete leaves in _scandata.xml across all 3 volumes). Prose sampled from middle of Vol. I _djvu.txt confirms lively original English fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase checks) show only the 1825 edition (plus Corvey/Google raw scans), with no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+    },
+    {
+      "slug": "royalist-and-the-republican-anon",
+      "title": "The Royalist and the Republican: A Story of the Kentish Insurrection",
+      "author": "Anonymous",
+      "year": 1852,
+      "volumes": 3,
+      "ia": "royalistrepublic01lond",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "royalistrepublic01lond"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "royalistrepublic02lond"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "royalistrepublic03lond"
+        }
+      ],
+      "images": 942,
+      "setting": "Kent (Bellasa-house and the Downs) and London",
+      "period": "1648 (Second English Civil War and Kentish Insurrection, with Restoration coda)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English historical novel published anonymously in 1852 (London: Smith, Elder and Co.; printed by Stewart and Murray, 3 vols., first ed.; listed as Anonymous in Victoria Research Web ATCL). Complete, crisp 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (royalistrepublic01lond: 322 images, pp. [1]–303 “END OF VOL. I.”; 02lond: 338 images, pp. [1]–320 “END OF VOL. II.”; 03lond: 282 images, pp. [1]–246 “THE END.” followed by a separate 16-page Smith, Elder & Co. catalogue; 942 images total; zero pagination gaps and zero internal Delete leaves across the entire novel body in _scandata.xml). Prose sampled from middle of Vol. I _djvu.txt confirms vigorous original English historical fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library (OL16779367W) and Google Search (incl. quoted-phrase checks) show only the 1852 Smith, Elder edition and Creative Media Partners POD scan replicas (2018), with no post-1914 trade/scholarly reset edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+    },
+    {
+      "slug": "grisel-romney-fraser-tytler",
+      "title": "Grisel Romney: A Novel",
+      "author": "M. E. Fraser-Tytler",
+      "year": 1880,
+      "volumes": 2,
+      "ia": "griselromneynove01fras",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "griselromneynove01fras"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "griselromneynove02fras"
+        }
+      ],
+      "images": 480,
+      "setting": "English country estates (the Manor and Bramleigh), London, and the Swiss Alps",
+      "period": "Late 19th century (c. 1870s–1880s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English domestic/society novel published in 1880 (London: Marcus Ward & Co., 2 vols., first ed.; by Mary Elizabeth Fraser-Tytler). Complete, crisp 500 ppi UIUC scans of both volumes on Internet Archive with _jp2.zip (griselromneynove01fras: 244 images, pp. [1]–232; 02fras: 236 images, pp. [1]–223 “CONCLUSION.”; 480 images total; Vol. I has zero pagination gaps and zero Delete leaves in _scandata.xml; Vol. II has one benign 2-leaf camera-retake Delete pair at leaves 200–201 [addToAccessFormats=false] between p. 195 and p. 196, verified word-for-word continuous in _djvu.txt with zero missing text). Prose sampled from middle of Vol. I _djvu.txt confirms polished original English fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase checks) show only the 1880 Marcus Ward edition and POD scan replicas (Forgotten Books 2016, Hansebooks 2017, Kessinger), with no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+    },
+    {
+      "slug": "haunted-bridal-chamber-augustin",
+      "title": "The Haunted Bridal Chamber: A Romance of Old-Time New Orleans",
+      "author": "George Augustin",
+      "year": 1902,
+      "volumes": 1,
+      "ia": "hauntedbridalcha00augu",
+      "images": 286,
+      "setting": "New Orleans (French Quarter, Basin Street, Milneburg on Lake Pontchartrain) and Paris",
+      "period": "Mid-to-late 19th century (old-time New Orleans)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English gothic/historical romance published in 1902 (New Orleans, La.: Copyrighted and Published by the Author, for sale by Thos. F. Gessner, 1 vol., first ed.; by George Augustin, 1866–1935). Complete 300 ppi Library of Congress scan on Internet Archive with _jp2.zip (hauntedbridalcha00augu: 286 images, front matter + Prologue + Ch. I–XLII pp. [9]–249 “THE END.” followed by rear local New Orleans advertisements pp. 250–275; zero pagination gaps and zero internal Delete leaves in _scandata.xml). Prose sampled from middle of _djvu.txt confirms lively original English romance set in New Orleans. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7753474W) and Google Search (incl. quoted-phrase checks) show only the 1902 edition (plus Wikimedia Commons mirror of the IA PDF) and no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5 (George Augustin, 1866–1935, also died >70 years ago)."
+    },
+    {
+      "slug": "manitoban-bashford",
+      "title": "The Manitoban: A Romance",
+      "author": "H. H. Bashford",
+      "year": 1904,
+      "volumes": 1,
+      "ia": "manitobanromance00bash",
+      "images": 322,
+      "setting": "Manitoba, Canada (prairie settlements and farms)",
+      "period": "Late 19th to early 20th century",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English prairie romance published in 1904 (New York and London: John Lane, 1 vol., first ed.; by Sir Henry Howarth Bashford, 1880–1961). Complete 300 ppi Library of Congress scan on Internet Archive with _jp2.zip (manitobanromance00bash: 322 images, front matter + text pp. [1]–304 “THE END” followed by trailing John Lane ads through p. 307; zero pagination gaps and zero internal Delete leaves in _scandata.xml; alternate Robarts UofT scan manitobanromance00bashuoft also exists on IA). Prose sampled from middle of _djvu.txt confirms engaging original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7886887W / OL17656203W) and Google Search (incl. quoted-phrase checks) show only the 1904 John Lane edition and POD scan replicas (Kessinger, Forgotten Books), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1904 (before 1914), satisfying Rule 5."
+    },
+    {
+      "slug": "sita-baldwin",
+      "title": "Sita: A Story of Child-Marriage Fetters",
+      "author": "Olivia Artemisia Baldwin",
+      "year": 1911,
+      "volumes": 1,
+      "ia": "sitastoryofchild00bald",
+      "images": 362,
+      "setting": "Northern India (rural towns and Calcutta)",
+      "period": "Late 19th to early 20th century",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-11: original English social-reform novel published in 1911 (New York, Chicago, Toronto, London, and Edinburgh: Fleming H. Revell Company, 1 vol., first ed.; by Dr. Olivia Artemisia Baldwin, 1858–1931). Complete 300 ppi Library of Congress scan on Internet Archive with _jp2.zip (sitastoryofchild00bald: 362 images, front matter + Contents + Book I–II text + authorial Glossary of Hindustani Terms, continuous pp. [11]–359; zero pagination gaps and zero internal Delete leaves in _scandata.xml). Prose sampled from middle of _djvu.txt confirms original English fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase checks) show only the 1911 Fleming H. Revell edition and Gyan Publishing House POD scan replicas, with no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5 (Olivia Artemisia Baldwin, 1858–1931, also died >70 years ago)."
     }
   ],
   "rejected": [
@@ -3796,6 +3999,97 @@
       "year": 1841,
       "ia": "forestofardental00gres",
       "why": "Rule 1 (pagination defects): UIUC scan has three internal pagination gaps/offset jumps in _scandata.xml (leaves 74–78 pp. 58→60, leaves 150–153 pp. 132→133, leaves 184–188 pp. 164→166)."
+    },
+    {
+      "title": "The Generous Rivals: Or, Love Triumphant",
+      "author": "Anonymous",
+      "year": 1711,
+      "ia": "bim_eighteenth-century_the-generous-rivals-or-_1711",
+      "why": "Rule 4 (post-1914 scholarly reprint) and Rule 1 (pagination defects): reprinted by Garland Publishing in 1973 (Foundations of the Novel series, checked via Open Library); 1711 and 1713 BIM scans also show pagination gaps in _scandata.xml."
+    },
+    {
+      "title": "The Voyages, Dangerous Adventures and Imminent Escapes of Captain Richard Falconer",
+      "author": "William Rufus Chetwood",
+      "year": 1720,
+      "ia": "bim_eighteenth-century_the-voyages-dangerous-a_chetwood-w-r-william_1720",
+      "why": "Rule 4 (post-1914 scholarly reprint): reprinted by Garland Publishing in 1973 (Foundations of the Novel series, OL6610245W / OL10518347W)."
+    },
+    {
+      "title": "The Distress’d Fair, or Happy Unfortunate [Luck at Last]",
+      "author": "Arthur Blackamore",
+      "year": 1737,
+      "ia": "bim_eighteenth-century_the-distressd-fair-or-_1737",
+      "why": "Rule 4 (post-1914 scholarly reprint): running headers identify this as a 1737 reissue of Arthur Blackamore’s 1723 Luck at Last; or, The Happy Unfortunate, reprinted by Garland Publishing in 1972 (Foundations of the Novel series)."
+    },
+    {
+      "title": "The Quaker: A Novel",
+      "author": "Anonymous",
+      "year": 1785,
+      "ia": "bim_eighteenth-century_the-quaker-a-novel-in-_lady_1785_1",
+      "why": "Rule 1 (defective scan): Vol. II BIM scan (bim_eighteenth-century_the-quaker-a-novel-in-_lady_1785_2) has three pagination jumps/defects in _scandata.xml (leaves 113–134 pp. 114→229, leaves 137–138 pp. 232→133, leaves 168–169 pp. 163→162)."
+    },
+    {
+      "title": "Elvira; Or, The World as It Goes",
+      "author": "Anonymous",
+      "year": 1796,
+      "ia": "bim_eighteenth-century_elvira-or-the-world-as_author-of-sempronia_1796_1",
+      "why": "Rule 1 (defective scan): both BIM volumes have pagination offset defects in _scandata.xml (Vol. I leaves 121–127 pp. 114→118; Vol. II leaves 30–32 pp. 27→27 and leaves 131–133 pp. 126→126)."
+    },
+    {
+      "title": "Rank and Talent: A Novel",
+      "author": "William Pitt Scargill",
+      "year": 1829,
+      "ia": "ranktalentnovel01scar",
+      "why": "Rule 3 (free digital reading edition elsewhere): on Project Gutenberg (PG #53455 Vol. 1, #44996 Vol. 2, #54864 Vol. 3)."
+    },
+    {
+      "title": "Ticonderoga; Or, The Black Eagle",
+      "author": "G. P. R. James",
+      "year": 1854,
+      "ia": "ticonderogaorbla01jame",
+      "why": "Rule 3 (free digital reading edition elsewhere): on Project Gutenberg (PG #50493 The Black Eagle; or, Ticonderoga and PG #50853 Ticonderoga)."
+    },
+    {
+      "title": "Playing with Fire: A Story of the Soudan War",
+      "author": "James Grant",
+      "year": 1887,
+      "ia": "playingwithfires00gran",
+      "why": "Rule 3 (free digital reading edition elsewhere): on Project Gutenberg (PG #65773)."
+    },
+    {
+      "title": "Robert Tournay: A Romance of the French Revolution",
+      "author": "William Sage",
+      "year": 1900,
+      "ia": "roberttournayrom00sage",
+      "why": "Rule 3 (free digital reading edition elsewhere): on Project Gutenberg (PG #34846)."
+    },
+    {
+      "title": "Predestined: A Novel of New York Life",
+      "author": "Stephen French Whitman",
+      "year": 1910,
+      "ia": "predestinednovel00whit",
+      "why": "Rule 4 (post-1914 print edition): reset scholarly print edition published by Southern Illinois University Press in 1974 (OL7005023W)."
+    },
+    {
+      "title": "The Yellow Pearl: A Story of the East and the West",
+      "author": "Adeline M. Teskey",
+      "year": 1911,
+      "ia": "yellowpearlstory00tesk",
+      "why": "Rule 3 (free digital reading edition elsewhere): on Project Gutenberg (PG #57473)."
+    },
+    {
+      "title": "The Prison-Flower: A Romance of the Consulate and Empire",
+      "author": "Romaine Callender",
+      "year": 1912,
+      "ia": "prisonflowerroma00call",
+      "why": "Rule 2 (adapted from French): title-page verso states the work is “partly founded on incidents in a tale from the French of X. B. Saintine” (Picciola); excluded in favor of strictly original English novels."
+    },
+    {
+      "title": "The Princess Athura: A Romance of Iran",
+      "author": "Samuel W. Odell",
+      "year": 1913,
+      "ia": "princessathuraro00odel",
+      "why": "Rule 3 (free digital reading edition elsewhere): on Project Gutenberg (PG #68174)."
     }
   ]
 }
