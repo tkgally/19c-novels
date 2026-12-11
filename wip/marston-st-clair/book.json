@@ -26,7 +26,7 @@
     "family secrets",
     "historical fiction"
   ],
-  "summary": "A three-volume novel published in 1835 as “By a Lady” and attributed to Rosalia St. Clair (the pseudonym of Scottish writer Agnes C. Hall, c. 1775–1846). Framed by an English traveller’s accident near Florence, the narrative follows the recluse Marston—who has taken Catholic religious vows after his wife’s death—and the intertwined fortunes of Mrs. Howard, her son Harry, and Marston’s daughter Eleanor across Yorkshire, Naples during an eruption of Vesuvius, and Vienna during the Congress of 1814–1815, concluding with historical and literary notes at the end of each volume.",
+  "summary": "A three-volume novel published in 1835 as “By a Lady” and attributed to Rosalia St. Clair (the pseudonym of Scottish writer Agnes C. Hall, c. 1775–1846). Framed by an English traveller’s accident near Florence, the narrative follows the recluse Marston—who has taken Catholic religious vows after his wife’s death—and the intertwined fortunes of Mrs. Howard, her son Harry, and Marston’s daughter Eleanor across Yorkshire, Naples during an eruption of Vesuvius, and Vienna during the Congress of 1814–1815. Each volume ends with the author’s notes.",
   "source": {
     "ia_identifier": "marstonnovelinth01stcl",
     "contributor": "University of Illinois Urbana-Champaign",
@@ -83,7 +83,19 @@
     ]
   },
   "omitted_from_reading": "The title pages and printer’s imprints of Volumes II and III, the tipped-in errata slip of Volume II (applied in the text), and the separate colophon leaf of Volume I are in the JSON only.",
-  "notes_on_text": [],
+  "notes_on_text": [
+    "The three volumes of the 1835 first edition are combined into a single digital volume, preserving each volume’s own chapter numbering and end-of-volume notes.",
+    "All four corrections listed on the tipped-in errata slip of Volume II (Mole to Molo, San Carlos to San Carlo on p. 16, Piazzo to Piazza, and seaches this recluded to reaches this secluded) have been applied and recorded in the JSON.",
+    "Page 30 of Volume II is misnumbered 20 in the original print; the printed folio is preserved in the page metadata.",
+    "Twenty-one additional unmistakable printer’s errors (turned or wrong letters, periods printed for commas, and missing, stray, or mismatched quotation marks) have been corrected and recorded in the JSON. The author’s 19th-century, dialect, French, and Neapolitan spellings and accents are preserved as printed."
+  ],
+  "keep_hyphens": [
+    "p0145",
+    "p0232",
+    "p0297",
+    "p1157",
+    "p2088"
+  ],
   "history": [
     {
       "version": 1,

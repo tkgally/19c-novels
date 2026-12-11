@@ -10,7 +10,7 @@ Eligibility: re-checked 2026-12-11 — qualifies under all 5 rules:
 5. Published before 1914 (author Agnes C. Hall died 1846).
 
 ## Status
-Stage reached: Stage 1 complete (scans verified, Drive cache uploaded, cover cropped, draft batches prepared) | Next step: Stage 2 Gemini Pro drafting waves (`wip/marston-st-clair/draft/batches/batch-01.md`..`batch-37.md`).
+Stage reached: Stage 4 complete (structure, scan-crop checks, corrections, `book.json`, `worddiff`, fast preflight: 0 to fix, 0 waived) | Next step: Final full `preflight.py` (with `epubcheck` and LibreOffice ODT), rendered HTML visual check, and `publish.py`.
 
 ## Page map
 
@@ -52,15 +52,34 @@ Stage reached: Stage 1 complete (scans verified, Drive cache uploaded, cover cro
 Scan check: all 25 contact sheets (`sheet-01.jpg`–`sheet-25.jpg`), full PIL dimension/corner/adaptive ink-extent scan across all 966 leaves (width 1029–1200 px, height 1800 px), and 25 full-size leaves across all 3 volumes (`p0001`, `p0007`, `p0009`, `p0013`, `p0150`, `p0310`, `p0311`, `p0320`, `p1001`, `p1007`, `p1008`, `p1009`, `p1010`, `p1011`, `p1012`, `p1013`, `p1100`, `p1295`, `p1296`, `p1297`, `p1298`, `p1304`, `p2007`, `p2009`, `p2010`, `p2150`, `p2289`, `p2291`, `p2305`) inspected on 2026-12-11; problems: none.
 
 ## Decisions
-- Front covers of all three volumes are marbled library boards without printed titles; `images/cover.jpg` is cropped from Volume I’s full-colour title page (`p0007`). No internal illustrations or decorative ornaments in any volume.
-- Volume II has a tipped-in printed `ERRATA IN VOL. II.` slip (`p1011`, 4 items) to be applied via `[[corr printed|corrected]]` during Stage 4 and noted in `notes_on_text`.
-- Chapter openings use small capitals after an initial capital (`THE`, `IT`, `WHEN`, `TWENTY` in small caps after a large initial capital — inspect on scan when transcribing, e.g. `I<sc>t</sc>`, `T<sc>he</sc>`, `W<sc>hen</sc>`, `T<sc>wenty</sc>`). Each volume opens with a drop-head title `MARSTON.` above `CHAPTER I.` (omit drop-head title on `p0013`, `p1013`, `p2009` per `preflight.py` `drop-head-title`).
-- Significant Italian, French, and German dialogue/verse passages appear in the body and endnotes (`NOTES.` at end of each volume).
+- Front covers of all three volumes are marbled library boards without printed titles; `images/cover.jpg` is cropped from Volume I’s full-colour title page (`p0007`) and visually verified clean. No internal illustrations or decorative ornaments in any volume.
+- Multi-volume structure: 39 divisions total (35 reading: Vol. I Title Page, Advertisement, Volume I part + Ch. I–IX + Notes, Volume II part + Ch. I–VIII + Notes, Volume III part + Ch. I–X + Notes; 4 JSON-only non-reading: Vol. I Colophon `p0320`, Vol. II Front Matter `p1007`–`p1010`, Vol. II Errata `p1011`–`p1012`, Vol. III Front Matter `p2007`–`p2008`). Every note marker pairs 1-to-1 across all three volumes (Vol. I `(a)`–`(b)`, Vol. II `(a)`–`(u)`, Vol. III `(a)`–`(p)`).
+- Chapter openings use small capitals after an initial capital (`I<sc>t</sc>`, `T<sc>he</sc>`, `W<sc>hen</sc>`, etc.). Drop-head titles `MARSTON.` above `CHAPTER I.` on `p0013`, `p1013`, `p2009` omitted.
+- **Unjudged Flash edits verified on scan crops (12 total):**
+  - `[[cont]]` (2): `p0240` restored `[[cont]]` (flush-left continuation after full bottom line on `p0239`; Flash removal reverted); `p1135` kept `[[cont]]` (flush-left continuation of Howard’s speech).
+  - Inline markup (10): `p0011` kept `“<i>conveying</i>”`; `p2136` reverted `<i>Undoubtedly</i>` to roman `Undoubtedly`; `p2255` kept `succeeded(<i>m</i>).` (no space on scan); `p2270` restored space in `unavailing” (<i>o</i>).`; all 6 Flash `<i>(b)</i>`..`<i>(g)</i>` edits (`p1020`, `p1025`, `p1026`, `p1033`, `p1034`, `p1043`) plus 6 other `italic-brackets` hits (`p0311`, `p0319`, `p1018`, `p1055`, `p2231`, `p2234`) normalized to roman parentheses outside `<i>…</i>`.
+- **Blind judge spots (12 spots on 11 pages: 7 verified, 5 draft) — all 12 checked on zoomed scan crops:**
+  - Confirmed judge picks: `p0055` (`expressing it.”——`), `p0155` (`praiseworthy`), `p0206` (`you warn’t`, ink fleck above `y`), `p1140` (`negociation`, 19th-c. spelling), `p2142` (`developes`, 19th-c. spelling).
+  - Judge errors overridden to printed reading (no `[[corr]]`): `p0264` (`and——”`, double closing quote clearly visible), `p0314` (`rebellious`, clear `u`), `p1013` (`“run its race”`, single opening double quote), `p2075` ×2 (`portress` ×2, clear `p` in both), `p2100` (`countenance`, clear `a`).
+  - Confirmed missing quote: `p1299` (`Gragnano wine.` → `[[corr wine.|wine.”]]`).
+- **Special items & structural fixes verified on scans:**
+  - `p0208`: `s〓〓med` resolved directly to `seemed` (both `e` sorts printed and legible on zoomed crop, vertically slipped on the press; 0 `〓`, 0 `[[supplied]]`).
+  - `p1042`: misnumbered folio `[[page 20]]` (for `30`) preserved as printed and noted in `notes_on_text`.
+  - `p1107` & `p1203`: added `[[cont]]` (both flush-left continuations on scan).
+  - `p2033` & `p2292`: removed `[[cont]]` (each opens a new quoted stanza after a complete stanza at the preceding page foot).
+  - `keep_hyphens` in `book.json`: `["p0145", "p0232", "p0297", "p1157", "p2088"]` (`tea-table`, `well-assorted`, `wintry-nights`, `never-performing`, `large-headed`).
+  - Verified French verse (`p2235`, `p2244`–`p2245`, `p2303`–`p2305`), Neapolitan dialogue (`p1018`–`p1026`, `p1128`), and pipe table (`p2294`) on scans.
+- **All 26 `[[corr printed|corrected]]` entries (all verified on zoomed scan crops):**
+  - Vol. II Errata slip (`p1011`, 4 items = 5 tags): `p1016` `[[corr Mole|Molo]]`; `p1028` `[[corr San Carlos|San Carlo]]`; `p1144` `[[corr Piazzo|Piazza]]`; `p1159` `[[corr seaches|reaches]]` and `[[corr recluded|secluded]]`.
+  - Printer’s errors (21 tags): `p0090` `[[corr him,”|him,’]]` (wrong closing quote inside single-quoted speech); `p0129` `[[corr answer.”|answer.]]` (stray closing quote); `p0146` `[[corr but|“but]]` (missing opening quote); `p0222` `[[corr learned|“learned]]` (missing opening quote); `p0223` `[[corr sir,’|sir,”]]` (single for double closing quote); `p0231` `[[corr “there|there]]` (stray opening quote mid-speech); `p0244` `[[corr you|“you]]` (missing opening quote); `p0248` `[[corr suppose?”|suppose?]]` (stray closing quote mid-speech); `p0259` `[[corr aud|and]]` (turned `n`); `p0275` `[[corr channel?”|channel?]]` (stray closing quote on indirect speech); `p0305` `[[corr soou|soon]]` (turned `n`); `p1075` `[[corr draging|dragging]]` (dropped `g` at line break `drag-/ing`); `p1076` `[[corr escapè|escape]]` (wrong accented sort in English word); `p1288` `[[corr .|.”]]` after `January(<i>u</i>)` (missing closing quote at end of tale); `p1299` `[[corr wine.|wine.”]]` (missing closing quote before speaker change); `p1300` `[[corr ‘giouco|“giouco]]` (mismatched single/double quote); `p2084` `[[corr that|“that]]` (missing opening quote); `p2139` `[[corr me.|me,]]` (period for comma mid-sentence); `p2203` `[[corr mind.|mind,]]` (period for comma mid-sentence); `p2207` `[[corr but|“but]]` (missing opening quote); `p2249` `[[corr tbeir|their]]` (wrong sort `b` for `h`).
+- **Full-volume `_djvu.txt` completeness (`worddiff.py`, `--min-net 3` and default `--min-net 5`):** 0 dropped lines or paragraphs across all 3 volumes (every flagged token is an IA digitization banner, UIUC library stamp, running header `MARSTON`/`NOTES`, or printer’s signature).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-11 | stage1-d | 966 fetched / 909 queued | All 25 contact sheets + pixel-extent scan + 29 full-size leaves clean; 37 draft batches prepared |
+| Stage 2–3 draft, verify, judge | 2026-12-11 | Pro + Flash + Pro judge | 909 | `review.py`: 24 changes (12 markup, 4 punctuation, 8 words), 0 unapplied, 0 length outliers; blind judge 12 spots on 11 pages (7 verified, 5 draft) |
+| Stage 4 verification & structure | 2026-12-11 | stage4-marston | 909 | 12 unjudged Flash edits + 12 judge spots + observe lists checked on zoomed crops; `p0208` resolved (0 `〓`); 26 `[[corr]]` (5 Vol. II Errata + 21 typos); 5 `keep_hyphens`; `worddiff.py` clean across Vols. I–III; fast preflight `0 to fix, 0 waived` (skipped epubcheck/odt) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
