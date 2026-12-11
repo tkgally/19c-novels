@@ -2937,8 +2937,9 @@
       "images": 434,
       "setting": "New York City, country estates, and France",
       "period": "1870s (including the Franco-Prussian War)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (434 images; _jp2.zip, _scandata.xml, _djvu.txt; Philadelphia: Claxton, Remsen & Haffelfinger, 1876, copyright 1875). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 13–427 (leaves 17–431); body ends cleanly with “FINIS.” Rule 2: original English (American) novel, 1876 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“You must pay the forfeit of your sins” “ladder” “Bob”: 0 hits). Rule 4: Open Library shows only the 1876 first edition and a 1970 Wright American Fiction microfilm (Research Publications, reel W-4, no. 5733); Google searches confirm no post-1914 print edition. Rule 5: published before 1914 (1876)."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 300 ppi Library of Congress scan on IA (434 images; _jp2.zip, _scandata.xml, _djvu.txt; Philadelphia: Claxton, Remsen & Haffelfinger, 1876, copyright 1875). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 13–427 (leaves 17–431); body ends cleanly with “FINIS.” Rule 2: original English (American) novel, 1876 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“You must pay the forfeit of your sins” “ladder” “Bob”: 0 hits). Rule 4: Open Library shows only the 1876 first edition and a 1970 Wright American Fiction microfilm (Research Publications, reel W-4, no. 5733); Google searches confirm no post-1914 print edition. Rule 5: published before 1914 (1876).",
+      "started": "2026-12-11"
     },
     {
       "slug": "at-swords-points-thomas",
