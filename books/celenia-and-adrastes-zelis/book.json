@@ -1,7 +1,7 @@
 {
  "id": "celenia-and-adrastes-zelis",
- "version": 1,
- "date": "2026-12-10",
+ "version": 2,
+ "date": "2026-12-11",
  "title": "Celenia and Adrastes; with the Delightful History of Hyempsal, King of Numidia",
  "subtitle": "An Allegorical Romance.",
  "short_title": "Celenia and Adrastes",
@@ -82,6 +82,11 @@
    "version": 1,
    "date": "2026-12-10",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-11",
+   "note": "Fixed italic placement on Vol. II p. 256 (p1257), found in Quality Audit #6."
   }
  ],
  "divisions": [

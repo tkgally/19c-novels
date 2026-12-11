@@ -8016,6 +8016,1469 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-006",
+   "date": "2026-12-11",
+   "seed": "audit-006-2026-12-11",
+   "corpus_books": 121,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 11631,
+    "published_errors": 8,
+    "ambiguous": 10,
+    "retrans_errors": 14,
+    "rate_per_1000": 0.688,
+    "ci95_low": 0.282,
+    "ci95_high": 1.355,
+    "poisson_ci95": [
+     0.297,
+     1.355
+    ],
+    "bootstrap_ci95": [
+     0.282,
+     1.131
+    ],
+    "by_category": {
+     "punctuation": 2,
+     "italics-or-sc": 2,
+     "structure-or-markup": 4
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 2481,
+      "errors": 3,
+      "rate_per_1000": 1.209,
+      "ci95": [
+       0.249,
+       3.534
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 1893,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.949
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2336,
+      "errors": 1,
+      "rate_per_1000": 0.428,
+      "ci95": [
+       0.011,
+       2.385
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1348,
+      "errors": 2,
+      "rate_per_1000": 1.484,
+      "ci95": [
+       0.18,
+       5.36
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1592,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.317
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1981,
+      "errors": 2,
+      "rate_per_1000": 1.01,
+      "ci95": [
+       0.122,
+       3.647
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "corasmin-murray",
+     "version": 1,
+     "year": 1814,
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 630,
+     "published_errors": 0,
+     "ambiguous": 2,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.855
+    },
+    {
+     "slug": "history-of-miss-greville-keir",
+     "version": 1,
+     "year": 1787,
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 718,
+     "published_errors": 2,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 2.786,
+     "ci95_low": 0.337,
+     "ci95_high": 10.062
+    },
+    {
+     "slug": "browns-and-the-smiths-davies",
+     "version": 4,
+     "year": 1863,
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 682,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.409
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "year": 1841,
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 910,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.054
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 1,
+     "year": 1880,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 732,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 1.366,
+     "ci95_low": 0.035,
+     "ci95_high": 7.612
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 1,
+     "year": 1884,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 1249,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.801,
+     "ci95_low": 0.02,
+     "ci95_high": 4.461
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 1,
+     "year": 1804,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 646,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.548,
+     "ci95_low": 0.039,
+     "ci95_high": 8.625
+    },
+    {
+     "slug": "celenia-and-adrastes-zelis",
+     "version": 1,
+     "year": 1742,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 1835,
+     "published_errors": 2,
+     "ambiguous": 4,
+     "retrans_errors": 9,
+     "rate_per_1000": 1.09,
+     "ci95_low": 0.132,
+     "ci95_high": 3.937
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "year": 1833,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 750,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.919
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "year": 1855,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 1143,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.227
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "year": 1912,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 1240,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.975
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "year": 1890,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 1096,
+     "published_errors": 1,
+     "ambiguous": 4,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.912,
+     "ci95_low": 0.023,
+     "ci95_high": 5.084
+    }
+   ],
+   "errors": [
+    {
+     "slug": "dimplethorpe-tabor",
+     "page": "p2198",
+     "stratum": "older:modern_fallback",
+     "category": "punctuation",
+     "published": ".",
+     "print": ":",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Two round vertically aligned dots (colon) are clearly printed after 'elsewhere'."
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "page": "p0077",
+     "stratum": "newer:modern_fallback",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[cont]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The first line ('And, indeed,') is set flush left with no paragraph indent, continuing the previous page."
+    },
+    {
+     "slug": "celenia-and-adrastes-zelis",
+     "page": "p1257",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "<i>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'said he,' is upright roman and 'you have done me...' is italic, so <i> opens before 'you'."
+    },
+    {
+     "slug": "celenia-and-adrastes-zelis",
+     "page": "p1257",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'If the unlucky' is printed in upright roman, not italics."
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "page": "p0281",
+     "stratum": "older:modern_fallback",
+     "category": "punctuation",
+     "published": "",
+     "print": "—",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Visibly double-length 2-em dash (two adjacent em-dash pieces) printed after 'clothing', twice as long as the em-dash after 'made'."
+    },
+    {
+     "slug": "history-of-miss-greville-keir",
+     "page": "p1194",
+     "stratum": "older:early",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[cont]]—",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "First line is flush left without paragraph indent (needs [[cont]]) and opens with a double-length 2-em dash (twice the width of M) before 'Maria!'."
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "page": "p2209",
+     "stratum": "newer:early",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[break]] ⏎",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Full page p0044.jpg shows a wide (~2-line) blank vertical gap after 'Albenza.' before small-caps 'THE guilty Morano', marking a printed scene/section break."
+    },
+    {
+     "slug": "history-of-miss-greville-keir",
+     "page": "p0138",
+     "stratum": "older:early",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[cont]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Full page p0057.jpg shows 'At parting' flush left at the main margin (aligned with 'a low voice'), unlike the three indented paragraphs below it ('The servant', 'The inquietude', 'The next')."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 1,
+     "page": "p2198",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 156,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p2318",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 146,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "corasmin-murray",
+     "version": 1,
+     "page": "p1109",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 97,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "celenia-and-adrastes-zelis",
+     "version": 1,
+     "page": "p1041",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 386,
+     "diffs": 4,
+     "published_errors": 0,
+     "retrans_errors": 4,
+     "ambiguous": 0
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 1,
+     "page": "p1048",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 125,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "corasmin-murray",
+     "version": 1,
+     "page": "p2046",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 127,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0077",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 224,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 1,
+     "page": "p0194",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 254,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "celenia-and-adrastes-zelis",
+     "version": 1,
+     "page": "p1257",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 360,
+     "diffs": 10,
+     "published_errors": 2,
+     "retrans_errors": 4,
+     "ambiguous": 4
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p1021",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "browns-and-the-smiths-davies",
+     "version": 4,
+     "page": "p0264",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 1,
+     "page": "p0235",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 151,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 1,
+     "page": "p0281",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 261,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0070",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 274,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p0064",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 185,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0052",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 213,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-miss-greville-keir",
+     "version": 1,
+     "page": "p1194",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 146,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-miss-greville-keir",
+     "version": 1,
+     "page": "p0145",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0266",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 264,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p0291",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 159,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0093",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 225,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-miss-greville-keir",
+     "version": 1,
+     "page": "p2159",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 128,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0378",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 257,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "browns-and-the-smiths-davies",
+     "version": 4,
+     "page": "p0075",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 1,
+     "page": "p2035",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 169,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 1,
+     "page": "p0172",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 233,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0102",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 258,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0167",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 255,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 1,
+     "page": "p1262",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 112,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p0099",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 135,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0228",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 195,
+     "diffs": 5,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 4
+    },
+    {
+     "slug": "history-of-miss-greville-keir",
+     "version": 1,
+     "page": "p1147",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 148,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "celenia-and-adrastes-zelis",
+     "version": 1,
+     "page": "p1089",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 373,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p2305",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 161,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "browns-and-the-smiths-davies",
+     "version": 4,
+     "page": "p1155",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 130,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0238",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 253,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0037",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 209,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 1,
+     "page": "p0043",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "corasmin-murray",
+     "version": 1,
+     "page": "p2103",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 154,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "corasmin-murray",
+     "version": 1,
+     "page": "p1225",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 99,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "browns-and-the-smiths-davies",
+     "version": 4,
+     "page": "p1180",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 141,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "celenia-and-adrastes-zelis",
+     "version": 1,
+     "page": "p1064",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 354,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0011",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 134,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 1,
+     "page": "p2209",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 135,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 1,
+     "page": "p0018",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 260,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p0202",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 198,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p0304",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p1281",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 190,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "browns-and-the-smiths-davies",
+     "version": 4,
+     "page": "p0201",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 149,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0296",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 265,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p2291",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0203",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 243,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 1,
+     "page": "p1167",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 1,
+     "page": "p2242",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 1,
+     "page": "p0023",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 241,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "corasmin-murray",
+     "version": 1,
+     "page": "p2119",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 153,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-miss-greville-keir",
+     "version": 1,
+     "page": "p0138",
+     "stratum": "older:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 1,
+     "page": "p2193",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 109,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "celenia-and-adrastes-zelis",
+     "version": 1,
+     "page": "p1115",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 362,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-crimes-disguise-milford",
+     "version": 1,
+     "page": "p0133",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 210,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

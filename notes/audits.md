@@ -11,6 +11,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-003` | 2026-12-08 | `audit-003-2026-12-08` | 91 | 60 pp. (12 books × 5) | 9,930 | 1 (1 reading-text dialect letter) | 1 | **0.10** (0.00–0.56) | Pro (60 pp.) |
 | `audit-004` | 2026-12-08 | `audit-004-2026-12-08` | 101 | 60 pp. (12 books × 5) | 13,624 | 3 (1 reading-text dialect letter, 1 unmarked `[[corr]]` quote, 1 2-em dash) | 4 | **0.22** (0.00–0.64) | Pro (60 pp.) |
 | `audit-005` | 2026-12-09 | `audit-005-2026-12-09` | 111 | 60 pp. (12 books × 5) | 14,302 | 10 (2 reading-text words, 6 unmarked `[[corr]]`, 2 styling) | 8 | **0.70** (0.09–1.56) | Pro (60 pp.) + Flash paired (60 pp.) |
+| `audit-006` | 2026-12-11 | `audit-006-2026-12-11` | 121 | 60 pp. (12 books × 5) | 11,631 | 8 (0 word/letter; 2 punctuation, 2 italics, 4 break/`[[cont]]`) | 10 | **0.69** (0.28–1.35) | Pro (60 pp.) |
 
 ---
 
@@ -251,3 +252,47 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 10 confirmed errors fixed and republished (`onslow-oliver` v4, `female-gamester-anon` v2, `hermit-minifie` v3, `tremaine-ward` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-005`): **24 confirmed errors** across 336 pages (**70,523 words**) = **0.34 / 1,000 words** (only **5** reader-visible word/letter errors across 70,523 audited words = **0.071 / 1,000 words**; **0** errors across all 26 clean-scan books / 25,629 words). Next audit (`audit-006`, 60 pp.) due at **120 published novels**.
+
+---
+
+## Audit #6 (`audit-006`, 2026-12-11)
+
+- **Seed:** `audit-006-2026-12-11` (reproducible via `tools/quality_audit.py sample --id audit-006 --seed audit-006-2026-12-11 --date 2026-12-11 --books-per-stratum 2 --pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 121 published books (**11,631 words**), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`) and across scan-noise quantiles (5 IA contributor libraries: UIUC, Boston Public Library, British Library, University of California, Thomas Fisher - UofT; visual scan quality: 5 `clean`, 5 `moderate`, 2 `rough`). Re-transcription: Gemini Pro (`58/60` direct, `2/60` = `3.3%` recitation-blocked routed cleanly through `ocr_fallback.py` with `0` skipped patches; `46/60` = `76.7%` exact full-markup match pages; 32 diff spots across 14 pages).
+- **Headline result:** **8 confirmed published errors** in 11,631 words = **0.69 errors per 1,000 words** (95% CI **0.28–1.35**; exact Poisson `0.30–1.36`, book-level cluster bootstrap `0.28–1.13`).
+  - **Word, letter, spelling, dropped/doubled-word, unmarked-misprint, or spurious-`[[corr]]` errors:** **0** across all 11,631 words.
+  - **Paragraph continuation / section-break markup (`structure-or-markup`):** **4** — missing `[[cont]]` on flush-left page tops (`in-crimes-disguise-milford` `p0077`, `history-of-miss-greville-keir` `p0138` and `p1194` [the latter also flattening a 2-em dash]) and 1 missing blank section break `[[break]]` (`eve-of-san-pietro-neri` `p2209`).
+  - **Punctuation (`punctuation`):** **2** — `dimplethorpe-tabor` `p2198` (`.` for printed `:`) and `at-daybreak-kimball` `p0281` (2-em dash `——` flattened to `—`).
+  - **Italics placement (`italics-or-sc`):** **2** — both on rough 1742 `celenia-and-adrastes-zelis` `p1257` (`said he,` erroneously included inside `<i>…</i>`, and an inverted italic speech span `If the unlucky <i>Iridarchus</i> had not been … prisoners.`).
+- **Ambiguous spots:** 10 (2 paired tokens for harmonized letter heading `# Corasmin <i>to</i> Actemad.` on `corasmin-murray` `p1109` per `style.md` §12; 4 paired diff halves of the two physical italic errors on `celenia-and-adrastes-zelis` `p1257`; 4 `<sc>` comma-grouping tokens on `in-crimes-disguise-milford` `p0228`).
+- **Errors by scan quality:** `clean` (5 books, 4,034 words): **1** (`0.25`/1k); `moderate` (5 books, 5,116 words): **4** (`0.78`/1k); `rough` (2 books, 2,481 words): **3** (`1.21`/1k). **Errors across both `modern_direct` strata (4 books, 3,485 words): 0 (`0.00`/1k).**
+- **Adjudication verification:** All 20 items in `to_verify.json` independently verified on crops and full-page scans (including preceding pages `p0076`, `p0137`, and `p1193` for all three `[[cont]]` checks); 6 overrides applied (`p0003#1`–`#2` harmonized `corasmin-murray` letter heading → `ambiguous`; `p0009#2`, `#7`, `#8`, `#9` paired diff halves on `celenia-and-adrastes-zelis` `p1257` → `ambiguous`).
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `structure-or-markup` | 4 | 50% | `in-crimes-disguise-milford` `p0077` & `history-of-miss-greville-keir` `p0138`, `p1194` (missing `[[cont]]`); `eve-of-san-pietro-neri` `p2209` (missing `[[break]]`) |
+| `punctuation` | 2 | 25% | `dimplethorpe-tabor` `p2198` (`.`→`:`); `at-daybreak-kimball` `p0281` (`—`→`——`) |
+| `italics-or-sc` | 2 | 25% | `celenia-and-adrastes-zelis` `p1257` (`said he,` roman; `If the unlucky <i>Iridarchus</i>…` roman) |
+
+### Per-book results
+
+| Book | Stratum | Scan quality | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---|---:|---:|---:|---:|---|---|
+| `corasmin-murray` (1814, v1) | `older:early` | clean | 5 | 630 | 0 | 0.00 | 0.00–5.86 | — |
+| `history-of-miss-greville-keir` (1787, v1) | `older:early` | moderate | 5 | 718 | 2 | 2.79 | 0.34–10.06 | v2 |
+| `browns-and-the-smiths-davies` (1863, v4) | `older:modern_direct` | clean | 5 | 682 | 0 | 0.00 | 0.00–5.41 | — |
+| `stanley-thorn-cockton` (1841, v2) | `older:modern_direct` | moderate | 5 | 910 | 0 | 0.00 | 0.00–4.05 | — |
+| `dimplethorpe-tabor` (1880, v1) | `older:modern_fallback` | clean | 5 | 732 | 1 | 1.37 | 0.04–7.61 | v2 |
+| `at-daybreak-kimball` (1884, v1) | `older:modern_fallback` | moderate | 5 | 1,249 | 1 | 0.80 | 0.02–4.46 | v2 |
+| `eve-of-san-pietro-neri` (1804, v1) | `newer:early` | rough | 5 | 646 | 1 | 1.55 | 0.04–8.63 | v2 |
+| `celenia-and-adrastes-zelis` (1742, v1) | `newer:early` | rough | 5 | 1,835 | 2 | 1.09 | 0.13–3.94 | v2 |
+| `grace-cassidy-blessington` (1833, v1) | `newer:modern_direct` | clean | 5 | 750 | 0 | 0.00 | 0.00–4.92 | — |
+| `our-first-families-anon` (1855, v1) | `newer:modern_direct` | moderate | 5 | 1,143 | 0 | 0.00 | 0.00–3.23 | — |
+| `heart-of-us-sullivan` (1912, v1) | `newer:modern_fallback` | clean | 5 | 1,240 | 0 | 0.00 | 0.00–2.98 | — |
+| `in-crimes-disguise-milford` (1890, v1) | `newer:modern_fallback` | moderate | 5 | 1,096 | 1 | 0.91 | 0.02–5.08 | v2 |
+
+### Follow-through
+- All 8 confirmed errors fixed and republished across all 6 books (`dimplethorpe-tabor` v2, `in-crimes-disguise-milford` v2, `celenia-and-adrastes-zelis` v2, `at-daybreak-kimball` v2, `history-of-miss-greville-keir` v2, `eve-of-san-pietro-neri` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-006`): **32 confirmed errors** across 396 pages (**82,154 words**) = **0.39 / 1,000 words** (only **5** reader-visible word/letter errors across 82,154 audited words = **0.061 / 1,000 words**). Next audit (`audit-007`, 60 pp.) due at **130 published novels** (next paired multi-model comparison due at `audit-010`).

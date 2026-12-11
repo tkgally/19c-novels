@@ -69,4 +69,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: celenia-and-adrastes-zelis v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 3, accents 1, rare-forms 21, serial-commas 1 — tools@52334f8b0 2026-12-10
+preflight PASS: celenia-and-adrastes-zelis v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 3, accents 1, rare-forms 21, serial-commas 1 — tools@ae8af12f3 2026-12-11

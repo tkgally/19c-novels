@@ -1,7 +1,7 @@
 {
  "id": "in-crimes-disguise-milford",
- "version": 1,
- "date": "2026-12-08",
+ "version": 2,
+ "date": "2026-12-11",
  "title": "In Crime’s Disguise: A Novel",
  "subtitle": "",
  "short_title": "In Crime’s Disguise",
@@ -50,6 +50,11 @@
    "version": 1,
    "date": "2026-12-08",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-11",
+   "note": "Added missing paragraph continuation on p. 73 (p0077), found in Quality Audit #6."
   }
  ],
  "divisions": [

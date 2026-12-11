@@ -1,7 +1,7 @@
 {
  "id": "dimplethorpe-tabor",
- "version": 1,
- "date": "2026-12-02",
+ "version": 2,
+ "date": "2026-12-11",
  "title": "Dimplethorpe",
  "subtitle": "",
  "short_title": "Dimplethorpe",
@@ -30,24 +30,32 @@
  "source": {
   "ia_identifier": "dimplethorpe01tabo",
   "contributor": "University of Illinois Urbana-Champaign",
-  "hidden_leaves": [0],
+  "hidden_leaves": [
+   0
+  ],
   "items": [
    {
     "ia_identifier": "dimplethorpe01tabo",
     "first_leaf": "p0000",
-    "hidden_leaves": [0],
+    "hidden_leaves": [
+     0
+    ],
     "label": "Volume I"
    },
    {
     "ia_identifier": "dimplethorpe02tabo",
     "first_leaf": "p1000",
-    "hidden_leaves": [0],
+    "hidden_leaves": [
+     0
+    ],
     "label": "Volume II"
    },
    {
     "ia_identifier": "dimplethorpe03tabo",
     "first_leaf": "p2000",
-    "hidden_leaves": [0],
+    "hidden_leaves": [
+     0
+    ],
     "label": "Volume III"
    }
   ]
@@ -73,6 +81,11 @@
    "version": 1,
    "date": "2026-12-02",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-11",
+   "note": "Restored printed colon after “elsewhere” on Vol. III p. 188 (p2198), found in Quality Audit #6."
   }
  ],
  "audit": {

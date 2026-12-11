@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0164: … friend’s “dis-|coursing voice.… (hyphen removed; check)
             - hyphen join at p0182: …s, like a fore-|runner of that … (hyphen removed; check)
@@ -30,6 +29,7 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
@@ -38,14 +38,14 @@
             - cesar: cesar (p0154); césar (p0138)
             - opera: opera (p0085); opéra (p0209)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0064: “rayed” — “prayed” is common (92; a letter dropped or transposed?)
-            - p0072: “therefor” — “therefore” is common (1191; a letter dropped or transposed?)
-            - p0078: “buildin” — “building” is common (248; a letter dropped or transposed?)
-            - p0109: “caved” — “carved” is common (67; a letter dropped or transposed?)
-            - p0274: “diffrence” — “difference” is common (309; a letter dropped or transposed?)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0051: “flipping” — “slipping” is common (78)
+            - p0109: “caved” — “carved” is common (119; a letter dropped or transposed?)
+            - p0274: “diffrence” — “difference” is common (705; a letter dropped or transposed?)
+            - p0274: “pologize” — “apologize” is common (70; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …by Annie Lydia McPhail Kimball, At Daybreak follows Betty Karlsen and her neighbor Axel Br…
             - book.json summary: …rgyman James Crafts. Meanwhile, Axel settles in Europe and marries Fredrika Eks…
@@ -58,4 +58,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: at-daybreak-kimball v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 2, accents 3, rare-forms 5, serial-commas 3, lowercase-after-stop 1 — tools@7d88a81f 2026-12-03
+preflight PASS: at-daybreak-kimball v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 2, accents 3, rare-forms 4, serial-commas 3, lowercase-after-stop 1 — tools@ae8af12f3 2026-12-11

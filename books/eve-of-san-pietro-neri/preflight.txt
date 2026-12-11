@@ -48,10 +48,10 @@
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0226: “ounded” — “wounded” is common (547; a letter dropped or transposed?)
-            - p0226: “mpatience” — “impatience” is common (308; a letter dropped or transposed?)
-            - p0268: “oined” — “joined” is common (765; a letter dropped or transposed?)
-            - p2174: “shard” — “shared” is common (156; a letter dropped or transposed?)
+            - p0226: “ounded” — “wounded” is common (651; a letter dropped or transposed?)
+            - p0226: “mpatience” — “impatience” is common (375; a letter dropped or transposed?)
+            - p0268: “oined” — “joined” is common (902; a letter dropped or transposed?)
+            - p2174: “shard” — “shared” is common (184; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -67,4 +67,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: eve-of-san-pietro-neri v1 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 2, quote-balance 3, rare-forms 4, serial-commas 4 — tools@75f9c1e9 2026-12-08
+preflight PASS: eve-of-san-pietro-neri v2 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 2, quote-balance 3, rare-forms 4, serial-commas 4 — tools@ae8af12f3 2026-12-11

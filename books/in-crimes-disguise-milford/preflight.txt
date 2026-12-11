@@ -39,9 +39,9 @@
             - hotel: hotel (p0046, p0091, p0100, p0136, p0138, p0143…); hôtel (p0151, p0226)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0045: “bailed” — “hailed” is common (116)
-            - p0172: “fides” — “sides” is common (400)
-            - p0210: “gassy” — “grassy” is common (48; a letter dropped or transposed?)
+            - p0045: “bailed” — “hailed” is common (135)
+            - p0172: “fides” — “sides” is common (503)
+            - p0210: “gassy” — “grassy” is common (51; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -55,4 +55,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: in-crimes-disguise-milford v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, accents 3, rare-forms 3, serial-commas 2 — tools@d91e9727 2026-12-08
+preflight PASS: in-crimes-disguise-milford v2 — 0 to fix, 0 waived; to look at: hyphen-joins 6, accents 3, rare-forms 3, serial-commas 2 — tools@ae8af12f3 2026-12-11

@@ -1,7 +1,7 @@
 {
  "id": "history-of-miss-greville-keir",
- "version": 1,
- "date": "2026-11-30",
+ "version": 2,
+ "date": "2026-12-11",
  "title": "The History of Miss Greville",
  "subtitle": "",
  "short_title": "The History of Miss Greville",
@@ -88,6 +88,11 @@
    "version": 1,
    "date": "2026-11-30",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-11",
+   "note": "Added missing paragraph continuations on Vol. I p. 126 (p0138) and Vol. II p. 184 (p1194) and restored printed 2-em dash on p1194, found in Quality Audit #6."
   }
  ],
  "audit": {

@@ -1,7 +1,7 @@
 {
  "id": "eve-of-san-pietro-neri",
- "version": 1,
- "date": "2026-12-08",
+ "version": 2,
+ "date": "2026-12-11",
  "title": "The Eve of San-Pietro",
  "subtitle": "A Tale",
  "short_title": "The Eve of San-Pietro",
@@ -92,6 +92,11 @@
    "version": 1,
    "date": "2026-12-08",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-11",
+   "note": "Added printed section break before “The guilty Morano” on Vol. III p. 201 (p2209), found in Quality Audit #6."
   }
  ],
  "divisions": [
