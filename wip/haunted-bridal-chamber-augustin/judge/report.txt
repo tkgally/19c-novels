@@ -1,0 +1,4 @@
+judge gemini-pro: 8 spots on 7 pages: {'verified': 7, 'draft': 1}
+p0043 #1 [verified, sure: medium] draft 'use of cards.' | verified 'use of cards,' | judge reads 'use of cards,'
+p0124 #1 [draft, sure: medium] draft ' a businesss, just like' | verified ' a businesss. just like' | judge reads ' a businesss, just like'
+p0225 #1 [verified, sure: medium] draft '[[right]] <i>In My Den, March 12, 1831.</i>' | verified '[[right]] ‘<i>In My Den, March</i> 12, 1831.' | judge reads '[[right]] ‘<i>In My Den, March</i> 12, 1831.'

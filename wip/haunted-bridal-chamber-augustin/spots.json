@@ -1,0 +1,88 @@
+{
+ "p0043": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "house of cards.",
+   "replace": "house of cards,",
+   "draft": "use of cards.",
+   "verified": "use of cards,",
+   "context": "ng, Dumont’s romance came very near going to pieces, like a house of cards. ⏎ "
+  }
+ ],
+ "p0069": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "wake up mother. Let",
+   "replace": "wake up motner. Let",
+   "draft": "wake up mother. Let",
+   "verified": "wake up motner. Let",
+   "context": "n, we would have been spared this scene. I’m glad we didn’t wake up mother. Let me see if she is comfortable.” ⏎ "
+  }
+ ],
+ "p0098": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "be friends, at all events,”",
+   "replace": "be friends. at all events,”",
+   "draft": "be friends, at all even",
+   "verified": "be friends. at all even",
+   "context": "nsieur.” ⏎  ⏎ Her simplicity charmed and amused him. ⏎  ⏎ “We could be friends, at all events,” he said, softly. “Pierre might be cruel to you, tyrannize y"
+  }
+ ],
+ "p0124": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "It’s a businesss, just like",
+   "replace": "It’s a businesss. just like",
+   "draft": " a businesss, just like",
+   "verified": " a businesss. just like",
+   "context": "very day.” ⏎  ⏎ “Tut, tut, you are old-fahsioned, Papa Oujatte. It’s a businesss, just like selling calico or hawking onions. A girl can’t starve for t"
+  }
+ ],
+ "p0163": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "temples throbbing irregularly",
+   "replace": "temples throbbed irregularly",
+   "draft": "mples throbbing irregularly",
+   "verified": "mples throbbed irregularly",
+   "context": "to the semi-gloom which surrounded us, and our eyes met, my temples throbbing irregularly, and a vague feeling of wonderment possessed me. I had cert"
+  }
+ ],
+ "p0225": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[right]] <i>In My Den, March 12, 1831.</i>",
+   "replace": "[[right]] ‘<i>In My Den, March</i> 12, 1831.",
+   "draft": "[[right]] <i>In My Den, March 12, 1831.</i>",
+   "verified": "[[right]] ‘<i>In My Den, March</i> 12, 1831.",
+   "context": "le communication from the erratic Guoneuille: ⏎  ⏎ <blockquote> ⏎ [[right]] <i>In My Den, March 12, 1831.</i> ⏎  ⏎ D<sc>earest</sc> M<sc>arianne</sc>: The Mississippi River "
+  }
+ ],
+ "p0256": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "D<sc>ied</sc> N<sc>ovember</sc> 26, 1830",
+   "replace": "DIED NOVEMBER 26, 1830",
+   "draft": "D<sc>ied</sc> N<sc>ovember</sc> 26, 1830",
+   "verified": "DIED NOVEMBER 26, 1830",
+   "context": "lowing inscription: ⏎  ⏎ [[center]] LITTLE LOLOTTE. ⏎  ⏎ [[center]] D<sc>ied</sc> N<sc>ovember</sc> 26, 1830, ⏎  ⏎ [[center]] Aged 20 Years. ⏎  ⏎ [[center]] PIERRE LATOUR. ⏎  ⏎ [[c"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "D<sc>ied</sc> N<sc>ovember</sc> 26, 1890",
+   "replace": "DIED NOVEMBER 26, 1890",
+   "draft": "D<sc>ied</sc> N<sc>ovember</sc> 26, 1890",
+   "verified": "DIED NOVEMBER 26, 1890",
+   "context": "ter]] Aged 20 Years. ⏎  ⏎ [[center]] PIERRE LATOUR. ⏎  ⏎ [[center]] D<sc>ied</sc> N<sc>ovember</sc> 26, 1890, ⏎  ⏎ [[center]] Aged 82 Years. ⏎  ⏎ [[center]] “F<sc>or</sc> A<sc>"
+  }
+ ]
+}
