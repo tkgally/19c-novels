@@ -3198,9 +3198,11 @@
    "images": 286,
    "setting": "New Orleans (French Quarter, Basin Street, Milneburg on Lake Pontchartrain) and Paris",
    "period": "Mid-to-late 19th century (old-time New Orleans)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-11: original English gothic/historical romance published in 1902 (New Orleans, La.: Copyrighted and Published by the Author, for sale by Thos. F. Gessner, 1 vol., first ed.; by George Augustin, 1866–1935). Complete 300 ppi Library of Congress scan on Internet Archive with _jp2.zip (hauntedbridalcha00augu: 286 images, front matter + Prologue + Ch. I–XLII pp. [9]–249 “THE END.” followed by rear local New Orleans advertisements pp. 250–275; zero pagination gaps and zero internal Delete leaves in _scandata.xml). Prose sampled from middle of _djvu.txt confirms lively original English romance set in New Orleans. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7753474W) and Google Search (incl. quoted-phrase checks) show only the 1902 edition (plus Wikimedia Commons mirror of the IA PDF) and no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5 (George Augustin, 1866–1935, also died >70 years ago).",
-   "started": "2026-12-12"
+   "started": "2026-12-12",
+   "version": 1,
+   "published": "2026-12-12"
   },
   {
    "slug": "manitoban-bashford",

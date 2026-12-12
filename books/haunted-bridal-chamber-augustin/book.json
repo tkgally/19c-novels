@@ -1,0 +1,87 @@
+{
+ "id": "haunted-bridal-chamber-augustin",
+ "version": 1,
+ "date": "2026-12-12",
+ "title": "The Haunted Bridal Chamber",
+ "subtitle": "A Romance of Old-Time New Orleans",
+ "short_title": "The Haunted Bridal Chamber",
+ "authors": [
+  {
+   "name": "George Augustin",
+   "sort": "Augustin, George",
+   "born": 1866,
+   "died": 1935
+  }
+ ],
+ "place": "New Orleans, La.",
+ "publisher": "Copyrighted and Published by the Author",
+ "year": 1902,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New Orleans (French Quarter, Basin Street, and Milneburg on Lake Pontchartrain) and Paris",
+ "period": "1826–1831 (with a late-19th-century frame)",
+ "subjects": [
+  "New Orleans",
+  "Creole society",
+  "French Quarter",
+  "mystery",
+  "revenge",
+  "historical romance"
+ ],
+ "summary": "Published in New Orleans in 1902 by the Louisiana writer and journalist George Augustin (1866–1935), The Haunted Bridal Chamber is set mainly in the French Quarter of New Orleans between 1826 and 1831, framed by a late-nineteenth-century narrator’s visit to a Canal Street millinery shop. The story follows Lucien Dumont, a wealthy young Creole artist who wins the affection of Lolotte, a poor milliner’s apprentice engaged to the laborer Pierre Latour, and later abandons her to marry another woman. On Lucien’s wedding night his bride and his sister are found strangled in the bridal chamber; a murder trial follows, and years later a confession in old St. Louis Cemetery reveals what happened.",
+ "source": {
+  "ia_identifier": "hauntedbridalcha00augu",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   285
+  ]
+ },
+ "keep_hyphens": [
+  "p0211"
+ ],
+ "omitted_from_reading": "The printed table of contents and the internal half-title before Chapter I are in the JSON only; the rear local advertisements, the bound-in paperback wrapper (used for the cover image), and a rear upside-down copy of the original front half-title leaf are not transcribed.",
+ "notes_on_text": [
+  "First published in New Orleans in 1902 (“Copyrighted and Published by the Author”; “For sale by Thos. F. Gessner, 611 Canal Street, New Orleans, La.”). The cover image is cropped from the original pictorial paperback front wrapper bound at the back of the Library of Congress copy (leaf p0269).",
+  "French phrases, local dialect, unaccented French borrowings (“Vieux Carre”, “Mere Jiguette”, “cafe-noir”, “fiance”, “debris”, “facade”), and the Louisiana Creole song “Quand Lise Courri L’Eglise” (page 107) are kept as printed.",
+  "This self-published edition contains numerous compositor errors (turned letters, dropped letters, doubled letters, misplaced periods, and misset quotation marks); 347 unmistakable printer’s errors have been verified on magnified scan crops and marked in the JSON (such as “Chater XV.” → “Chapter XV.”, “flve” → “five”, “ɥis” → “his”, “underminep” → “undermined”, “school ?boy” → “school-boy”, and “wili” → “will”). On page 236 (leaf p0244), both the uncorrected slug (“It was the wili of God.”) and the reset line (“It was the will of God.”) were printed consecutively; both lines are retained with “wili” corrected.",
+  "Chapter XIX (page 111, leaf p0119) is misnumbered “CHAPTER XVII.” in the original heading (correctly listed as Chapter XIX in the printed Contents) and is kept as printed. Chapter X (page 75, leaf p0083) ends mid-sentence (“and had not even heard”) in the original book.",
+  "Forty-two pages (p0164, p0166, p0168–p0184, p0210, and p0213–p0234) hit an automated recitation filter during direct drafting and were drafted via the local Tesseract OCR fallback with Gemini Pro corrections against the scan, then independently verified by Gemini Flash."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter",
+   "title": "Prologue: At Milneburg"
+  },
+  {
+   "at": "p0027",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  }
+ ]
+}
