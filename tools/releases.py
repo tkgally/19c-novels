@@ -9,7 +9,7 @@ import argparse, glob, hashlib, json, os, re, sys, time, urllib.error, urllib.pa
 
 TAG_PREFIX = "book-"
 TYPES = {".epub": "application/epub+zip", ".odt": "application/vnd.oasis.opendocument.text"}
-SITE_URL = "https://tkgally.github.io/19c-novels"
+SITE_URL = "https://www.gally.net/forgotten-novels"
 MARK = re.compile(r"<!-- files: (\{.*?\}) -->", re.S)
 PAUSE = 1.0
 
