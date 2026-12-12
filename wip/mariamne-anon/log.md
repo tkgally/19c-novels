@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_mariamne-or-irish-anec_author-of-ashton-priory_1794_
 Eligibility: checked 2026-12-11 (`data/queue.json`): original English novel published anonymously (“By the Author of Ashton Priory, Benedicta, Powis Castle, &c.”) in 1794 (Dublin: Vol. I printed by B. Smith, No. 38. Mary-Street; Vol. II printed by P. Wogan, P. Byrne, and B. Smith; 2 vols., ESTC N34819); complete readable 800 ppi `_jp2.zip` scans for both volumes; not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page; no post-1914 non-POD print edition; published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete, Stage 2 in progress | Next step: complete Pro drafting batches, normalize, and run Flash verification.
+Stage reached: Stage 2 (Pro draft 263/263 complete, 0 blocks, normalized) | Next step: Stage 3 Flash verify + blind Pro judge # complete, Stage 2 in progress | Next step: complete Pro drafting batches, normalize, and run Flash verification.
 
 ## Page map
 - **Volume I (`p0000`–`p0139`, 140 leaves, `hidden_leaves: []`):**
