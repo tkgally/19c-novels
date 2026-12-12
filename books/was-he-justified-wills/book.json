@@ -1,7 +1,7 @@
 {
  "id": "was-he-justified-wills",
- "version": 1,
- "date": "2026-12-11",
+ "version": 2,
+ "date": "2026-12-12",
  "title": "Was He Justified?",
  "subtitle": "A Novel",
  "short_title": "Was He Justified?",
@@ -47,6 +47,11 @@
    "version": 1,
    "date": "2026-12-11",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-12",
+   "note": "Inserted missing [[break]] scene break before the embedded letter on p. 162 (p0174), caught by Quality Audit #7."
   }
  ],
  "divisions": [

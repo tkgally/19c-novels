@@ -1,7 +1,7 @@
 {
  "id": "mr-warrenne-wallace",
- "version": 1,
- "date": "2026-12-03",
+ "version": 2,
+ "date": "2026-12-12",
  "title": "Mr. Warrenne, the Medical Practitioner",
  "subtitle": "A Novel",
  "short_title": "Mr. Warrenne",
@@ -29,29 +29,68 @@
  "source": {
   "ia_identifier": "mrwarrennemedica01wall",
   "contributor": "University of Illinois Urbana-Champaign",
-  "hidden_leaves": [0, 313, 314, 315, 316, 317],
+  "hidden_leaves": [
+   0,
+   313,
+   314,
+   315,
+   316,
+   317
+  ],
   "items": [
    {
     "ia_identifier": "mrwarrennemedica01wall",
     "first_leaf": "p0000",
-    "hidden_leaves": [0, 313, 314, 315, 316, 317],
+    "hidden_leaves": [
+     0,
+     313,
+     314,
+     315,
+     316,
+     317
+    ],
     "label": "Volume I"
    },
    {
     "ia_identifier": "mrwarrennemedica02wall",
     "first_leaf": "p1000",
-    "hidden_leaves": [0, 184, 185, 325, 326, 327, 328, 329],
+    "hidden_leaves": [
+     0,
+     184,
+     185,
+     325,
+     326,
+     327,
+     328,
+     329
+    ],
     "label": "Volume II"
    },
    {
     "ia_identifier": "mrwarrennemedica03wall",
     "first_leaf": "p2000",
-    "hidden_leaves": [0, 108, 109, 116, 117, 327, 328, 329, 330, 331],
+    "hidden_leaves": [
+     0,
+     108,
+     109,
+     116,
+     117,
+     327,
+     328,
+     329,
+     330,
+     331
+    ],
     "label": "Volume III"
    }
   ]
  },
- "keep_hyphens": ["p1036", "p1105", "p1308", "p2030"],
+ "keep_hyphens": [
+  "p1036",
+  "p1105",
+  "p1308",
+  "p2030"
+ ],
  "omitted_from_reading": "The half-titles and the title pages of Volumes II and III are in the JSON only.",
  "notes_on_text": [
   "First published anonymously in three volumes in 1848 (“By the Author of ‘Constance D’Oyley,’ ‘Margaret Capel,’ &c.”); combined here into a single digital volume.",
@@ -63,18 +102,50 @@
    "version": 1,
    "date": "2026-12-03",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-12",
+   "note": "Marked original wrong-sort “bc” for “be” with [[corr bc|be]] on Vol. I p. 206 (p0216), caught by Quality Audit #7."
   }
  ],
  "divisions": [
-  {"at": "p0007", "kind": "front", "reading": false, "title": "Half-Title (Volume I)"},
-  {"at": "p0009", "kind": "titlepage"},
-  {"at": "p1007", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
-  {"at": "p2007", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"}
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-Title (Volume I)"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p2007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume III)"
+  }
  ],
  "parts": [
-  {"before": "p0011", "title": "Volume I"},
-  {"before": "p1011", "title": "Volume II"},
-  {"before": "p2011", "title": "Volume III"}
+  {
+   "before": "p0011",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2011",
+   "title": "Volume III"
+  }
  ],
  "audit": {
   "version": 1,

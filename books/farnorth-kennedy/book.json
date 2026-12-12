@@ -1,7 +1,7 @@
 {
  "id": "farnorth-kennedy",
- "version": 1,
- "date": "2026-12-02",
+ "version": 2,
+ "date": "2026-12-12",
  "title": "Farnorth",
  "subtitle": "",
  "short_title": "Farnorth",
@@ -30,24 +30,34 @@
  "source": {
   "ia_identifier": "farnorth01kenn",
   "contributor": "University of Illinois Urbana-Champaign",
-  "hidden_leaves": [0],
+  "hidden_leaves": [
+   0
+  ],
   "items": [
    {
     "ia_identifier": "farnorth01kenn",
     "first_leaf": "p0000",
-    "hidden_leaves": [0],
+    "hidden_leaves": [
+     0
+    ],
     "label": "Volume I"
    },
    {
     "ia_identifier": "farnorth02kenn",
     "first_leaf": "p1000",
-    "hidden_leaves": [0],
+    "hidden_leaves": [
+     0
+    ],
     "label": "Volume II"
    },
    {
     "ia_identifier": "farnorth03kenn",
     "first_leaf": "p2000",
-    "hidden_leaves": [0, 54, 55],
+    "hidden_leaves": [
+     0,
+     54,
+     55
+    ],
     "label": "Volume III"
    }
   ]
@@ -77,6 +87,11 @@
    "version": 1,
    "date": "2026-12-02",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-12",
+   "note": "Inserted two missing blank-line [[break]] scene breaks on Vol. II pp. 73 and 273 (p1079, p1279), caught by Quality Audit #7."
   }
  ],
  "audit": {

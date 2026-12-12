@@ -9479,6 +9479,1599 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-007",
+   "date": "2026-12-12",
+   "seed": "audit-007-2026-12-12",
+   "corpus_books": 130,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 10451,
+    "published_errors": 18,
+    "ambiguous": 16,
+    "retrans_errors": 51,
+    "rate_per_1000": 1.722,
+    "ci95_low": 0.337,
+    "ci95_high": 4.336,
+    "poisson_ci95": [
+     1.021,
+     2.722
+    ],
+    "bootstrap_ci95": [
+     0.337,
+     4.336
+    ],
+    "by_category": {
+     "misread-letter": 3,
+     "italics-or-sc": 12,
+     "structure-or-markup": 3
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1891,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.951
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2080,
+      "errors": 2,
+      "rate_per_1000": 0.962,
+      "ci95": [
+       0.116,
+       3.473
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 1737,
+      "errors": 1,
+      "rate_per_1000": 0.576,
+      "ci95": [
+       0.015,
+       3.208
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1370,
+      "errors": 12,
+      "rate_per_1000": 8.759,
+      "ci95": [
+       4.526,
+       15.3
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1300,
+      "errors": 1,
+      "rate_per_1000": 0.769,
+      "ci95": [
+       0.019,
+       4.286
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2073,
+      "errors": 2,
+      "rate_per_1000": 0.965,
+      "ci95": [
+       0.117,
+       3.485
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "year": 1822,
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 569,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.483
+    },
+    {
+     "slug": "daughter-cooper",
+     "version": 1,
+     "year": 1775,
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 801,
+     "published_errors": 12,
+     "ambiguous": 8,
+     "retrans_errors": 46,
+     "rate_per_1000": 14.981,
+     "ci95_low": 7.741,
+     "ci95_high": 26.169
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "year": 1852,
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 634,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.818
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 1,
+     "year": 1848,
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 666,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.502,
+     "ci95_low": 0.038,
+     "ci95_high": 8.366
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "year": 1900,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 1215,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.036
+    },
+    {
+     "slug": "farnorth-kennedy",
+     "version": 1,
+     "year": 1866,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 858,
+     "published_errors": 2,
+     "ambiguous": 6,
+     "retrans_errors": 0,
+     "rate_per_1000": 2.331,
+     "ci95_low": 0.282,
+     "ci95_high": 8.42
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "year": 1820,
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 813,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.537
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "year": 1794,
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "pages": 5,
+     "words": 1078,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.422
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 1,
+     "year": 1891,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 796,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 1.256,
+     "ci95_low": 0.032,
+     "ci95_high": 7.0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "year": 1855,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 1284,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.779,
+     "ci95_low": 0.02,
+     "ci95_high": 4.339
+    },
+    {
+     "slug": "heart-of-the-doctor-foster",
+     "version": 1,
+     "year": 1902,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "pages": 5,
+     "words": 915,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.032
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 1,
+     "year": 1902,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "pages": 5,
+     "words": 822,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 1.217,
+     "ci95_low": 0.031,
+     "ci95_high": 6.778
+    }
+   ],
+   "errors": [
+    {
+     "slug": "was-he-justified-wills",
+     "page": "p0174",
+     "stratum": "newer:modern_direct",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[break]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Blank vertical space of roughly two lines separates 'mad.' from the quoted letter opening below."
+    },
+    {
+     "slug": "our-first-families-anon",
+     "page": "p0085",
+     "stratum": "newer:modern_direct",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "!",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Exclamation mark is visibly slanted right at the italic angle of 'musicale', unlike upright roman '!' elsewhere on the page; belongs inside <i>...</i>."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0236",
+     "stratum": "older:early",
+     "category": "misread-letter",
+     "published": "Oh",
+     "print": "Ch",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Scan unmistakably prints 'Ch!' with an open capital C matching 'Could' on line 3, a printer's misprint for 'Oh!'."
+    },
+    {
+     "slug": "farnorth-kennedy",
+     "page": "p1279",
+     "stratum": "older:modern_fallback",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[break]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Full blank line separates 'belle.”' from 'Farnorth is turning up...' (contrast normal paragraph spacing between 'fine feelings.' and 'I must lose...' above)."
+    },
+    {
+     "slug": "farnorth-kennedy",
+     "page": "p1079",
+     "stratum": "older:modern_fallback",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[break]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Full blank line separates 'satisfaction.' from 'Horace Snowe called...' (contrast normal paragraph spacing between 'successful.' and 'Mademoiselle's...' above)."
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "page": "p0216",
+     "stratum": "older:modern_direct",
+     "category": "misread-letter",
+     "published": "be",
+     "print": "bc",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clearly prints 'bc' with an open 'c' matching 'c' in 'matched' on the same line (no crossbar or upper loop of 'e')."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'hurt,' in line 2 is printed in italics (slanted h, u, r, t), continuous with 'Who must be'; no </i> before 'hurt,'."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "<i>",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'real' in line 3 ('Can any real joy result') has slanted letters and single-story italic 'a'; no <i> needed before 'joy'."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "<i>Surely,</i> my dear, <i>a gen'rous</i>",
+     "print": "<i>Surely, my dear, a gen'rous",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "All of line 5 ('Surely, my dear, a gen'rous mind') is printed in italics (slanted S, l, d, single-story 'a', italic long-s in 'gen'rous'); neither A nor B italicizes the whole phrase (and 'mind' is italic too)."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'art,' in line 6 is printed in italics (single-story italic 'a', slanted r, t), continuous with 'lively'; no </i> before 'art,'."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "heart",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'heart.' in line 8 is printed in italics (slanted h, t, single-story italic 'a'), inside <i>...troubled heart</i>."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "insult her</i> grief, <i>And</i> wit <i>usurp'd the place of</i>",
+     "print": "insult her grief,</i> <i>And</i> wit <i>usurp'd the place of</i>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "On p0040_26.png, 'insult her grief,', 'And', and 'usurp'd the place of' are italic, while 'wit' and 'sense.' are upright roman. Option A drops italics on 'her'/'And' and leaves 'sense.' open; Option B wrongly sets 'grief,' in roman."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "On p0040_28.png, 'Clara's' is printed in italic (slanted C, l, a, r, a, s matching 'on' and 'dress?'), not roman, so no </i> belongs before 'Clara's' (paired with #29)."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "<i>And why to</i> Delia <i>so",
+     "print": "<i>And why to Delia so",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "On p0040_31.png, the entire line 'And why to Delia so unkind?' is italic, including 'Delia' (slanted italic D, e, l, i, a). Option A puts 'to Delia' and 'unkind?' in roman and splits 'And why' into #30; Option B wrongly sets 'Delia' in roman."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "<i>Tho '</i> Laura <i>boasts",
+     "print": "<i>Tho' Laura boasts",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "On p0040_41.png, 'Tho' Laura boasts no graceful mien,' is entirely italic, including 'Tho'' and 'Laura' (slanted italic L, a, u, r, a). Option A sets 'Laura' in roman; Option B sets 'Tho' Laura' in roman and closes </i> after 'boasts'."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "4x vertical-grid zoom confirms 'my dear,' in line 19 is slanted Caslon italic (matching 'my dear,' in line 5; only 'wit', 'sense.', 'witty', 'wise.' are upright roman on p0128); published wrongly closed </i> before 'my dear,'."
+    },
+    {
+     "slug": "daughter-cooper",
+     "page": "p0128",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "4x vertical-grid zoom confirms 'pity,' in line 20 is slanted Caslon italic (compare upright roman 'witty' below); published wrongly closed </i> before 'pity,' while blind Pro closed </i> earlier before 'our'."
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "page": "p0211",
+     "stratum": "newer:modern_fallback",
+     "category": "misread-letter",
+     "published": "\" We",
+     "print": "〓 e",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "No opening quote '\"' is printed (horizontal indent matches 'W' alone), and the initial capital before 'e' failed to print, leaving only two faint baseline dots ('.. e'); 'W' is inferable only from context, not legible on the scan."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p1243",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 150,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p1194",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 129,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 1,
+     "page": "p0174",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 155,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "daughter-cooper",
+     "version": 1,
+     "page": "p0040",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 138,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "heart-of-the-doctor-foster",
+     "version": 1,
+     "page": "p0217",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 221,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 256,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 1,
+     "page": "p0115",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 155,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p0248",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 76,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 1,
+     "page": "p1095",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "daughter-cooper",
+     "version": 1,
+     "page": "p0188",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 154,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 2
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 1,
+     "page": "p2206",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0085",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 253,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "daughter-cooper",
+     "version": 1,
+     "page": "p0236",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 4,
+     "published_errors": 1,
+     "retrans_errors": 2,
+     "ambiguous": 1
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p0171",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 44,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "daughter-cooper",
+     "version": 1,
+     "page": "p0046",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 166,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0181",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 231,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p0043",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 164,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "farnorth-kennedy",
+     "version": 1,
+     "page": "p1225",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 200,
+     "diffs": 4,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 4
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 1,
+     "page": "p0094",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 243,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p1053",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "farnorth-kennedy",
+     "version": 1,
+     "page": "p1279",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 3,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p1109",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 216,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p0061",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 236,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "farnorth-kennedy",
+     "version": 1,
+     "page": "p1079",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 203,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 1,
+     "page": "p0074",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 161,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 1,
+     "page": "p0075",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 65,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p1025",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 228,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 1,
+     "page": "p0065",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 156,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 1,
+     "page": "p0216",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 119,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-the-doctor-foster",
+     "version": 1,
+     "page": "p0040",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 213,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p1220",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0074",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 274,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p1054",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 172,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p1110",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 172,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 1,
+     "page": "p0015",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 159,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p0279",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 173,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0142",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 210,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "professions-tayleure",
+     "version": 1,
+     "page": "p1097",
+     "stratum": "older:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 76,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p2236",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 161,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "daughter-cooper",
+     "version": 1,
+     "page": "p0128",
+     "stratum": "older:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 149,
+     "diffs": 57,
+     "published_errors": 11,
+     "retrans_errors": 42,
+     "ambiguous": 4
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 1,
+     "page": "p2144",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 134,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0274",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 258,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "farnorth-kennedy",
+     "version": 1,
+     "page": "p2083",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 50,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 1,
+     "page": "p2040",
+     "stratum": "older:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 139,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0249",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 258,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-the-doctor-foster",
+     "version": 1,
+     "page": "p0187",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 170,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-the-doctor-foster",
+     "version": 1,
+     "page": "p0226",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 220,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p2247",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 126,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p2248",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0081",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 225,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "our-first-families-anon",
+     "version": 1,
+     "page": "p0071",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 259,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-the-doctor-foster",
+     "version": 1,
+     "page": "p0028",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 91,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "farnorth-kennedy",
+     "version": 1,
+     "page": "p0133",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 211,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0138",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 275,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 1,
+     "page": "p0124",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 165,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p0013",
+     "stratum": "older:early",
+     "scan_quality": "clean",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 126,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p1042",
+     "stratum": "newer:early",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 152,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 1,
+     "page": "p0118",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 69,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p0107",
+     "stratum": "newer:early",
+     "scan_quality": "rough",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 226,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 1,
+     "page": "p0211",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "moderate",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 290,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

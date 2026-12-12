@@ -12,6 +12,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-004` | 2026-12-08 | `audit-004-2026-12-08` | 101 | 60 pp. (12 books × 5) | 13,624 | 3 (1 reading-text dialect letter, 1 unmarked `[[corr]]` quote, 1 2-em dash) | 4 | **0.22** (0.00–0.64) | Pro (60 pp.) |
 | `audit-005` | 2026-12-09 | `audit-005-2026-12-09` | 111 | 60 pp. (12 books × 5) | 14,302 | 10 (2 reading-text words, 6 unmarked `[[corr]]`, 2 styling) | 8 | **0.70** (0.09–1.56) | Pro (60 pp.) + Flash paired (60 pp.) |
 | `audit-006` | 2026-12-11 | `audit-006-2026-12-11` | 121 | 60 pp. (12 books × 5) | 11,631 | 8 (0 word/letter; 2 punctuation, 2 italics, 4 break/`[[cont]]`) | 10 | **0.69** (0.28–1.35) | Pro (60 pp.) |
+| `audit-007` | 2026-12-12 | `audit-007-2026-12-12` | 130 | 60 pp. (12 books × 5) | 10,451 | 18 (0 reader-visible word/letter/punct; 12 italics [11 on 1 verse p.], 3 `[[break]]`, 3 JSON-only `[[corr]]`/`[[supplied]]`) | 16 | **1.72** (0.34–4.34) | Pro (60 pp.) |
 
 ---
 
@@ -296,3 +297,47 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 8 confirmed errors fixed and republished across all 6 books (`dimplethorpe-tabor` v2, `in-crimes-disguise-milford` v2, `celenia-and-adrastes-zelis` v2, `at-daybreak-kimball` v2, `history-of-miss-greville-keir` v2, `eve-of-san-pietro-neri` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-006`): **32 confirmed errors** across 396 pages (**82,154 words**) = **0.39 / 1,000 words** (only **5** reader-visible word/letter errors across 82,154 audited words = **0.061 / 1,000 words**). Next audit (`audit-007`, 60 pp.) due at **130 published novels** (next paired multi-model comparison due at `audit-010`).
+
+---
+
+## Audit #7 (`audit-007`, 2026-12-12)
+
+- **Seed:** `audit-007-2026-12-12` (reproducible via `tools/quality_audit.py sample --id audit-007 --seed audit-007-2026-12-12 --date 2026-12-12 --books-per-stratum 2 --pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 130 published books (**10,451 words**), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`) and across scan-noise quantiles (6 IA contributor libraries: UIUC, British Library, Boston Public Library, Internet Archive, University of California Libraries, Library of Congress; visual scan quality: 6 `clean`, 4 `moderate`, 2 `rough`). Re-transcription: Gemini Pro (`59/60` direct, `1/60` = `1.7%` recitation-blocked routed cleanly through `ocr_fallback.py` on `p0047` with `0` skipped patches; `44/60` = `73.3%` exact full-markup match pages; 85 merged diff spots across 16 pages, of which 57 came from one 1775 italic verse poem on `daughter-cooper` `p0128`).
+- **Headline result:** **18 confirmed published errors** in 10,451 words = **1.72 errors per 1,000 words** (95% CI **0.34–4.34**; exact Poisson `1.02–2.72`, book-level cluster bootstrap `0.34–4.34`).
+  - **Reader-visible word, letter, spelling, dropped/doubled-word, or punctuation errors:** **0** across all 10,451 words.
+  - **Italics placement (`italics-or-sc`):** **12** — 11 spurious roman breaks inside a single 6-stanza 1775 Caslon italic verse poem (`daughter-cooper` `p0128`, verified on 4× vertical-grid crops; only `wit`, `sense.`, `witty`, and `wise.` are upright roman) + 1 slanted italic exclamation mark placed outside `</i>` (`our-first-families-anon` `p0085`).
+  - **Missing scene breaks (`structure-or-markup`):** **3** — omitted blank-line `[[break]]` dividers on `was-he-justified-wills` `p0174` (before embedded letter) and `farnorth-kennedy` `p1079` & `p1279`.
+  - **Unmarked JSON-only `[[corr]]` / `[[supplied]]` (`misread-letter`, 0 reader-visible change):** **3** — `daughter-cooper` `p0236` (`Ch!` for `Oh!`), `mr-warrenne-wallace` `p0216` (`bc` for `be`), and `haunted-bridal-chamber-augustin` `p0211` (`[[supplied “W]]e` press-dropout).
+- **Ambiguous spots:** 16 (including 4 paired split-tag halves on `daughter-cooper` `p0128`, 1 paired half on `our-first-families-anon` `p0085`, `daughter-cooper` `p0040` omitted decorative fleuron rule, `p0188` book-wide `[[center]]` convention, and `p0236` makeshift `--` dash).
+- **Errors by scan quality:** `clean` (6 books, 4,987 words): **3** (`0.60`/1k); `moderate` (4 books, 3,585 words): **3** (`0.84`/1k); `rough` (2 books, 1,879 words): **12** (`6.39`/1k, all in `daughter-cooper`).
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `italics-or-sc` | 12 | 67% | `daughter-cooper` `p0128` (×11 spurious roman breaks in Caslon italic verse); `our-first-families-anon` `p0085` (`<i>matinée musicale!</i>`) |
+| `structure-or-markup` | 3 | 17% | `was-he-justified-wills` `p0174` & `farnorth-kennedy` `p1079`, `p1279` (missing `[[break]]`) |
+| `misread-letter` | 3 | 17% | `daughter-cooper` `p0236` (`[[corr Ch!|Oh!]]`); `mr-warrenne-wallace` `p0216` (`[[corr bc|be]]`); `haunted-bridal-chamber-augustin` `p0211` (`[[supplied “W]]e`) |
+
+### Per-book results
+
+| Book | Stratum | Scan quality | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---|---:|---:|---:|---:|---|---|
+| `vargas-dallas` (1822, v1) | `older:early` | clean | 5 | 569 | 0 | 0.00 | 0.00–6.48 | — |
+| `daughter-cooper` (1775, v1) | `older:early` | rough | 5 | 801 | 12 | 14.98 | 7.74–26.17 | v2 |
+| `professions-tayleure` (1852, v1) | `older:modern_direct` | clean | 5 | 634 | 0 | 0.00 | 0.00–5.82 | — |
+| `mr-warrenne-wallace` (1848, v1) | `older:modern_direct` | moderate | 5 | 666 | 1 | 1.50 | 0.04–8.37 | v2 |
+| `poor-people-friedman` (1900, v1) | `older:modern_fallback` | clean | 5 | 1,215 | 0 | 0.00 | 0.00–3.04 | — |
+| `farnorth-kennedy` (1866, v1) | `older:modern_fallback` | clean | 5 | 858 | 2 | 2.33 | 0.28–8.42 | v2 |
+| `smugglers-anon` (1820, v1) | `newer:early` | moderate | 5 | 813 | 0 | 0.00 | 0.00–4.54 | — |
+| `mariamne-anon` (1794, v1) | `newer:early` | rough | 5 | 1,078 | 0 | 0.00 | 0.00–3.42 | — |
+| `was-he-justified-wills` (1891, v1) | `newer:modern_direct` | clean | 5 | 796 | 1 | 1.26 | 0.03–7.00 | v2 |
+| `our-first-families-anon` (1855, v1) | `newer:modern_direct` | moderate | 5 | 1,284 | 1 | 0.78 | 0.02–4.34 | v2 |
+| `heart-of-the-doctor-foster` (1902, v1) | `newer:modern_fallback` | clean | 5 | 915 | 0 | 0.00 | 0.00–4.03 | — |
+| `haunted-bridal-chamber-augustin` (1902, v1) | `newer:modern_fallback` | moderate | 5 | 822 | 1 | 1.22 | 0.03–6.78 | v2 |
+
+### Follow-through
+- All 18 confirmed errors (plus 4 adjacent italic words spotted on the same 4× crop of `daughter-cooper` `p0128`) fixed and republished as v2 across all 6 books (`was-he-justified-wills`, `our-first-families-anon`, `mr-warrenne-wallace`, `farnorth-kennedy`, `haunted-bridal-chamber-augustin`, `daughter-cooper`; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-007`): **50 confirmed errors** across 456 pages (**92,605 words**) = **0.54 / 1,000 words** (still only **5** reader-visible word/letter errors across 92,605 audited words = **0.054 / 1,000 words**). Next audit (`audit-008`, 60 pp.) due at **140 published novels** (next paired multi-model comparison due at `audit-010`).
+

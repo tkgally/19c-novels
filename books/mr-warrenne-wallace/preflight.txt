@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0039: …lute and so un-|presuming. But … (hyphen removed; check)
             - hyphen join at p0053: …turb you, roam-|ing about?” sai… (hyphen removed; check)
@@ -39,6 +38,7 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
@@ -47,15 +47,19 @@
             - scene: scene (p0242, p0269, p1025, p1028, p1142, p1269…); scène (p1200)
             - tete: téte (p2199); tête (p1200, p2199)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0201: “wetch” — “wretch” is common (153; a letter dropped or transposed?)
-            - p0266: “tic” — “tie” is common (100)
-            - p2024: “paradis” — “paradise” is common (53; a letter dropped or transposed?)
-            - p2048: “tonge” — “tongue” is common (278; a letter dropped or transposed?)
-            - p2093: “peaking” — “speaking” is common (569; a letter dropped or transposed?)
-            - p2302: “delicat” — “delicate” is common (390; a letter dropped or transposed?)
+[ look (9)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0063: “paine” — “pained” is common (117; a letter dropped or transposed?)
+            - p0186: “voi” — “vol” is common (53)
+            - p0201: “wetch” — “wretch” is common (466; a letter dropped or transposed?)
+            - p0266: “tic” — “tie” is common (252)
+            - p2024: “paradis” — “paradise” is common (131; a letter dropped or transposed?)
+            - p2048: “tonge” — “tongue” is common (689; a letter dropped or transposed?)
+            - p2073: “poner” — “ponder” is common (53; a letter dropped or transposed?)
+            - p2093: “peaking” — “speaking” is common (1461; a letter dropped or transposed?)
+            - p2302: “delicat” — “delicate” is common (928; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …nd the wealthy Reynolds family, alongside the young heir Sir Frederic Manning and the local clergyman …
             - book.json summary: …cal evenings, and London stays, Leonard’s pursuit of a legal career and the sisters’ courtsh…
@@ -71,4 +75,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: mr-warrenne-wallace v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, quote-balance 1, accents 3, rare-forms 6, serial-commas 4, catchwords 3 — tools@53dd11de 2026-12-03
+preflight PASS: mr-warrenne-wallace v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, quote-balance 1, accents 3, rare-forms 9, serial-commas 4, catchwords 3 — tools@cd4e28622 2026-12-12

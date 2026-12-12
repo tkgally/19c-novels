@@ -931,8 +931,8 @@
    "status": "published",
    "started": "2026-12-02",
    "eligibility": "Checked 2026-12-01 (re-checked 2026-12-02): Rule 1: complete 3-volume UIUC scans (500 ppi; 1,004 prepared leaves: 346+332+326; Chapman and Hall 1866; Vol. I–III title pages verified in order, ending cleanly at pp. 328, 315, and 307 with “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.”; all 26 contact sheets and 50+ full-size leaves visually verified 2026-12-02 with zero missing pages; Vol. III Delete pair p2054–p2055 confirmed as uncropped duplicate retakes of clean pp. 46–47 at p2052–p2053, omitted). Rule 2: English novel, 1866. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, or quoted-phrase Google searches. Rule 4: Open Library & Google show only the 1866 Chapman & Hall edition and modern POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Theo. Kennedy (Theodora Kennedy, later Colquhoun, 1826–1894, per ATCL) died over 70 years ago.",
-   "version": 1,
-   "published": "2026-12-02"
+   "version": 2,
+   "published": "2026-12-12"
   },
   {
    "slug": "microcosm-lewis",
@@ -1182,8 +1182,8 @@
    "status": "published",
    "started": "2026-12-03",
    "eligibility": "Checked 2026-12-02 (re-checked 2026-12-03): Rule 1: UIUC 500 ppi scans on IA with _jp2.zip for all 3 volumes (980 prepared leaves: 318 + 330 + 332; Vol. 1 pp. [1]-295 'END OF VOL I.', zero internal deletes; Vol. 2 pp. [1]-305 'END OF VOL. II.', internal Delete leaves p1184-p1185 visually verified 2026-12-03 as hand-obscured captures of clean pp. 174-175 on p1186-p1187, omitted; Vol. 3 pp. [1]-305 'THE END.', internal Delete leaves p2108-p2109 and p2116-p2117 visually verified 2026-12-03 as uncropped/mid-turn bad captures of clean pp. 98-99 on p2110-p2111 and pp. 104-105 on p2118-p2119, omitted; all 25 contact sheets and 50+ full-size leaves visually verified 2026-12-03 with zero missing pages). Rule 2: Original English novel (published anonymously 'By the Author of \"Constance D’Oyley,\" \"Margaret Capel,\" &c.', attributed to Ellen Wallace; London: Richard Bentley, 1848; serialized uncredited in The Argosy in 1893). Rule 3: Not in PG, Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, CWW, Chawton House, or Roy Glashan; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1848 Bentley and Forgotten Books Classic Reprint POD. Rule 5: 1848 <= 1913.",
-   "version": 1,
-   "published": "2026-12-03"
+   "version": 2,
+   "published": "2026-12-12"
   },
   {
    "slug": "first-of-the-knickerbockers-myers",
@@ -1320,8 +1320,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-03: complete 800 ppi BL Eighteenth-Century scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page visually verified; pp. [1]-280 ending 'FINIS.'). English epistolary novel (1775; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free digital reading edition and only Gale ECCO Print Editions POD.",
    "started": "2026-12-04",
-   "version": 1,
-   "published": "2026-12-04"
+   "version": 2,
+   "published": "2026-12-12"
   },
   {
    "slug": "contrast-gooch",
@@ -2638,8 +2638,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 500 ppi University of California Libraries (UCLA) scan on IA (424 images; _jp2.zip, _scandata.xml, _djvu.txt; Philadelphia: Whilt & Yost, 309 Market Street, 1855; published “By a Descendant of the ‘Pens’”). Zero pagination gaps, zero duplicates, and zero internal body Delete leaves (only outer cover/endpaper leaves 0 and 421) across numbered pp. 13–407, opening with Publisher’s Notice, Title Page, Preface, verse Dedication (June 1855), and Contents, and ending cleanly “THE END.” before rear Whilt & Yost advertisements. Rule 2: original English (American) satirical novel, 1855 (middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource (New Brunswick Magazine articles of the same title are unrelated), Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“dainty historians of scollops and corsages”: 0 hits). Rule 4: Open Library and Google searches show only the 1855–1857 editions and modern POD facsimile reprints (no post-1914 trade/scholarly print edition). Rule 5: published before 1914 (1855).",
    "started": "2026-12-08",
-   "version": 1,
-   "published": "2026-12-08"
+   "version": 2,
+   "published": "2026-12-12"
   },
   {
    "slug": "almost-a-heroine-sheppard",
@@ -2984,8 +2984,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-09: Rule 1: complete 1-volume 650 ppi UIUC scan on IA (250 images; _jp2.zip, _scandata.xml, _djvu.txt; London: Spencer Blackett, 1891; by Charles James Wills). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves across numbered pp. 2–228 (leaves 14–240); body ends cleanly on p. 228 with “Was he justified? THE END.” followed by publisher advertisements. Rule 2: original English mystery novel, 1891 (opening and middle prose sampled). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“it has been one of the dreams of my life to be present at a Sixteenth Century”: 0 hits). Rule 4: Open Library and Google searches show only the 1891 London edition and British Library Historical Print Editions POD scan replica (no post-1914 trade or scholarly print edition). Rule 5: Charles James Wills (1842–1912) died over 70 years ago.",
    "started": "2026-12-11",
-   "version": 1,
-   "published": "2026-12-11"
+   "version": 2,
+   "published": "2026-12-12"
   },
   {
    "slug": "chun-ti-kung-rees",
@@ -3203,7 +3203,7 @@
    "status": "published",
    "eligibility": "Checked 2026-12-11: original English gothic/historical romance published in 1902 (New Orleans, La.: Copyrighted and Published by the Author, for sale by Thos. F. Gessner, 1 vol., first ed.; by George Augustin, 1866–1935). Complete 300 ppi Library of Congress scan on Internet Archive with _jp2.zip (hauntedbridalcha00augu: 286 images, front matter + Prologue + Ch. I–XLII pp. [9]–249 “THE END.” followed by rear local New Orleans advertisements pp. 250–275; zero pagination gaps and zero internal Delete leaves in _scandata.xml). Prose sampled from middle of _djvu.txt confirms lively original English romance set in New Orleans. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7753474W) and Google Search (incl. quoted-phrase checks) show only the 1902 edition (plus Wikimedia Commons mirror of the IA PDF) and no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5 (George Augustin, 1866–1935, also died >70 years ago).",
    "started": "2026-12-12",
-   "version": 1,
+   "version": 2,
    "published": "2026-12-12"
   },
   {

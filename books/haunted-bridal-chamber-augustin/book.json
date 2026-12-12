@@ -1,6 +1,6 @@
 {
  "id": "haunted-bridal-chamber-augustin",
- "version": 1,
+ "version": 2,
  "date": "2026-12-12",
  "title": "The Haunted Bridal Chamber",
  "subtitle": "A Romance of Old-Time New Orleans",
@@ -53,6 +53,11 @@
    "version": 1,
    "date": "2026-12-12",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-12",
+   "note": "Marked press-dropout opening “W” with [[supplied “W]]e on p. 203 (p0211), caught by Quality Audit #7."
   }
  ],
  "divisions": [

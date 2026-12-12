@@ -35,8 +35,8 @@
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0044: “skited” — “skirted” is common (41; a letter dropped or transposed?)
-            - p0087: “fries” — “fires” is common (176; a letter dropped or transposed?)
+            - p0044: “skited” — “skirted” is common (42; a letter dropped or transposed?)
+            - p0087: “fries” — “fires” is common (192; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -52,4 +52,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: was-he-justified-wills v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 1, rare-forms 2, serial-commas 2, missing-stop 2 — tools@bd0a80105 2026-12-11
+preflight PASS: was-he-justified-wills v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 1, rare-forms 2, serial-commas 2, missing-stop 2 — tools@cd4e28622 2026-12-12

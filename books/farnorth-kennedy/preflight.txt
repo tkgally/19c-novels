@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0075: …tes an idle an-|cestry, for so … (hyphen removed; check)
             - hyphen join at p0167: …f Sancta Magda-|lena, whose abb… (hyphen removed; check)
@@ -32,6 +31,7 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
@@ -53,16 +53,18 @@
             - war: war (p0030, p0032, p0083, p0100, p0102, p0193…); wär (p2225)
             - zoe: zoe (p2051); zoé (p0031, p0041, p0042, p0043, p0044, p0046…)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0037: “yoursel” — “yourself” is common (880; a letter dropped or transposed?)
-            - p0038: “tit” — “fit” is common (395)
-            - p0041: “conduced” — “conducted” is common (99; a letter dropped or transposed?)
-            - p0205: “prating” — “parting” is common (168; a letter dropped or transposed?)
-            - p2052: “cites” — “cities” is common (46; a letter dropped or transposed?)
-            - p2208: “littering” — “glittering” is common (77; a letter dropped or transposed?)
-            - p2226: “woking” — “working” is common (223; a letter dropped or transposed?)
-            - p2247: “teed” — “feed” is common (54)
+[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0028: “borers” — “borders” is common (67; a letter dropped or transposed?)
+            - p1053: “detects” — “defects” is common (69)
+            - p2012: “tokes” — “tokens” is common (59; a letter dropped or transposed?)
+            - p2052: “cites” — “cities” is common (150; a letter dropped or transposed?)
+            - p2208: “littering” — “glittering” is common (203; a letter dropped or transposed?)
+            - p2226: “woking” — “working” is common (604; a letter dropped or transposed?)
+            - p2246: “flang” — “slang” is common (46)
+            - p2247: “teed” — “feed” is common (169)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …iron-mining town in Blankshire, with later scenes in London and a North Devon coasta…
             - book.json summary: …ound their inheritance dispute, the novel follows the maiden sisters Alathea and Mary Snowe, their so…
@@ -76,4 +78,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: farnorth-kennedy v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, folios 3, accents 16, rare-forms 8, serial-commas 3, catchwords 2 — tools@1d6b5e4b 2026-12-02
+preflight PASS: farnorth-kennedy v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, folios 3, accents 16, rare-forms 8, serial-commas 3, catchwords 2 — tools@cd4e28622 2026-12-12

@@ -67,4 +67,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: haunted-bridal-chamber-augustin v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, contents 1, accents 6, rare-forms 5, missing-stop 1, lowercase-after-stop 5 — tools@40a661cb0 2026-12-12
+preflight PASS: haunted-bridal-chamber-augustin v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, contents 1, accents 6, rare-forms 5, missing-stop 1, lowercase-after-stop 5 — tools@cd4e28622 2026-12-12

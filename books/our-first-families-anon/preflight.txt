@@ -51,10 +51,10 @@
             - protege: protége (p0031); protégé (p0035, p0103, p0160)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0041: “muffed” — “muffled” is common (50; a letter dropped or transposed?)
-            - p0133: “eave” — “cave” is common (132)
-            - p0201: “fainly” — “faintly” is common (195; a letter dropped or transposed?)
-            - p0333: “ruffed” — “ruffled” is common (70; a letter dropped or transposed?)
+            - p0041: “muffed” — “muffled” is common (64; a letter dropped or transposed?)
+            - p0133: “eave” — “cave” is common (239)
+            - p0201: “fainly” — “faintly” is common (227; a letter dropped or transposed?)
+            - p0333: “ruffed” — “ruffled” is common (86; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -72,4 +72,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: our-first-families-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, quote-balance 3, contents 4, verse-joins 1, accents 3, rare-forms 4, serial-commas 3, missing-stop 2, lowercase-after-stop 1 — tools@c985b2ae 2026-12-09
+preflight PASS: our-first-families-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 10, quote-balance 3, contents 4, verse-joins 1, accents 3, rare-forms 4, serial-commas 3, missing-stop 2, lowercase-after-stop 1 — tools@cd4e28622 2026-12-12

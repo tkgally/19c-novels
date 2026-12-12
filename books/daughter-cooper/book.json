@@ -1,7 +1,7 @@
 {
  "id": "daughter-cooper",
- "version": 1,
- "date": "2026-12-04",
+ "version": 2,
+ "date": "2026-12-12",
  "title": "The Daughter: Or, The History of Miss Emilia Royston, and Miss Harriet Ayres",
  "subtitle": "In a Series of Letters",
  "short_title": "The Daughter",
@@ -43,6 +43,11 @@
    "version": 1,
    "date": "2026-12-04",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-12",
+   "note": "Restored continuous Caslon italics across the six-stanza verse on p. 121 (p0128) and marked original wrong-sort “Ch!” with [[corr Ch!|Oh!]] on p. 229 (p0236), caught by Quality Audit #7."
   }
  ],
  "divisions": [
