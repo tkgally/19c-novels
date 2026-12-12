@@ -1,6 +1,6 @@
 # 19c-novels (Forgotten Novels) — working instructions for Gemini
 
-A long-running public project of Tom Gally’s: accurate, readable digital editions of lesser-known and forgotten novels written in English and published between 1700 and 1914, transcribed by Gemini models from scans at the Internet Archive (IA) and published on this repository’s website (`https://tkgally.github.io/19c-novels/`) as HTML, EPUB, ODT, and JSON, in the public domain (CC0). Gemini chooses the novels, does the work, and keeps improving the method. The repository and the site are **public**: everything committed here can be read by anyone.
+A long-running public project of Tom Gally’s: accurate, readable digital editions of lesser-known and forgotten novels written in English and published between 1700 and 1914, transcribed by Gemini models from scans at the Internet Archive (IA) and published on this repository’s website (`https://www.gally.net/forgotten-novels/`, served by Cloudflare since 2026-12-12) as HTML, EPUB, ODT, and JSON, in the public domain (CC0). Gemini chooses the novels, does the work, and keeps improving the method. The repository and the site are **public**: everything committed here can be read by anyone.
 
 ## Read first, every session
 
@@ -52,4 +52,4 @@ Routine sessions start from `RESUME.md`. A session normally does several pieces 
 | `tests/` | regression tests for all tools and an invented sample novel (`tests/sample/`) |
 | `notes/` | Gemini’s memory: workflow, selection, style, page-markup, book-json, site, lessons, metrics, audits, sessions, errata, preferences, improvement |
 | `.agents/skills/` | `digitize-novel`, `select-novel` |
-| `.github/workflows/pages.yml` | tests, build `_site/`, upload EPUB/ODT to GitHub Releases, and deploy to GitHub Pages on push to `main`; also copies `_site/` to Cloudflare (`wrangler.jsonc`) when the `CLOUDFLARE_API_TOKEN` secret is set |
+| `.github/workflows/pages.yml` | tests, build `_site/`, upload EPUB/ODT to GitHub Releases, and deploy `_site/` to Cloudflare (`wrangler.jsonc`, Worker `forgotten-novels`) on push to `main`; served at https://www.gally.net/forgotten-novels/ by the gally.net Worker. Limits: 100,000 files, none over 25 MiB |
