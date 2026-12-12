@@ -2907,8 +2907,9 @@
    "images": 632,
    "setting": "Marshend and rural England",
    "period": "Early 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (332 + 300 = 632 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: G. Berger and G. Odell, 1840). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–300 (leaves 26–324) ends “END OF THE FIRST VOLUME”; Vol. II pp. 4–288 (leaves 8–292) ends “FINIS.” Rule 2: original English domestic novel, 1840 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page (lists only HathiTrust page images), or quoted-phrase Google search (“we must act in such an upright manner, that the consciousness may live”: 0 hits). Rule 4: Open Library and Google searches show only the 1840 London edition and modern POD scan replicas (Forgotten Books, Kessinger; no post-1914 trade or scholarly print edition). Rule 5: published before 1914 (1840)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (332 + 300 = 632 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: G. Berger and G. Odell, 1840). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–300 (leaves 26–324) ends “END OF THE FIRST VOLUME”; Vol. II pp. 4–288 (leaves 8–292) ends “FINIS.” Rule 2: original English domestic novel, 1840 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page (lists only HathiTrust page images), or quoted-phrase Google search (“we must act in such an upright manner, that the consciousness may live”: 0 hits). Rule 4: Open Library and Google searches show only the 1840 London edition and modern POD scan replicas (Forgotten Books, Kessinger; no post-1914 trade or scholarly print edition). Rule 5: published before 1914 (1840).",
+   "started": "2026-12-12"
   },
   {
    "slug": "charles-vernon-senior",
