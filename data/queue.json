@@ -3214,8 +3214,9 @@
    "images": 322,
    "setting": "Manitoba, Canada (prairie settlements and farms)",
    "period": "Late 19th to early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-11: original English prairie romance published in 1904 (New York and London: John Lane, 1 vol., first ed.; by Sir Henry Howarth Bashford, 1880–1961). Complete 300 ppi Library of Congress scan on Internet Archive with _jp2.zip (manitobanromance00bash: 322 images, front matter + text pp. [1]–304 “THE END” followed by trailing John Lane ads through p. 307; zero pagination gaps and zero internal Delete leaves in _scandata.xml; alternate Robarts UofT scan manitobanromance00bashuoft also exists on IA). Prose sampled from middle of _djvu.txt confirms engaging original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7886887W / OL17656203W) and Google Search (incl. quoted-phrase checks) show only the 1904 John Lane edition and POD scan replicas (Kessinger, Forgotten Books), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1904 (before 1914), satisfying Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-11: original English prairie romance published in 1904 (New York and London: John Lane, 1 vol., first ed.; by Sir Henry Howarth Bashford, 1880–1961). Complete 300 ppi Library of Congress scan on Internet Archive with _jp2.zip (manitobanromance00bash: 322 images, front matter + text pp. [1]–304 “THE END” followed by trailing John Lane ads through p. 307; zero pagination gaps and zero internal Delete leaves in _scandata.xml; alternate Robarts UofT scan manitobanromance00bashuoft also exists on IA). Prose sampled from middle of _djvu.txt confirms engaging original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7886887W / OL17656203W) and Google Search (incl. quoted-phrase checks) show only the 1904 John Lane edition and POD scan replicas (Kessinger, Forgotten Books), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1904 (before 1914), satisfying Rule 5.",
+   "started": "2026-12-12"
   }
  ],
  "rejected": [
