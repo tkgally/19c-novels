@@ -37,7 +37,7 @@ Scan check: all 3 contact sheets (`sheet-01.jpg`–`sheet-03.jpg`, 101 leaves), 
 - Transcribed leaf range: `0-99` (100 leaves, 4 draft batches of 25: `batch-01.md`–`batch-04.md`); excludes trailing blank `p0100`. `source.hidden_leaves` stays `[]` matching `_scandata.xml` so IA leaf numbers align 1:1.
 - Images cropped from `--full` leaves (`crop_image.py --gray`) and visually verified with `view_file`:
   - `images/cover.jpg` (525×1000 px, title page `p0000`)
-  - 13 decorative ornaments (`--max 600`): `p0002-1.jpg` (portrait medallion & putti), `p0008-1.jpg` (Mercury & two lions), `p0011-1.jpg` & `p0024-1.jpg` (foliate face-mask bar), `p0016-1.jpg` & `p0064-1.jpg` (dove & scrollwork bar), `p0029-1.jpg`, `p0054-1.jpg`, & `p0083-1.jpg` (framed sunburst-medallion bar), `p0040-1.jpg` & `p0077-1.jpg` (lion-mask & scrollwork bar), `p0096-1.jpg` (fruit basket & two parrots), `p0099-1.jpg` (two seated cherubs holding hearts tailpiece).
+  - 14 decorative ornaments (`--max 600`): `p0002-1.jpg` (portrait medallion & putti), `p0008-1.jpg` (Mercury & two lions), `p0011-1.jpg` & `p0024-1.jpg` (foliate face-mask bar), `p0016-1.jpg` & `p0064-1.jpg` (dove & scrollwork bar), `p0029-1.jpg`, `p0054-1.jpg`, & `p0083-1.jpg` (framed sunburst-medallion bar), `p0040-1.jpg` & `p0077-1.jpg` (lion-mask & scrollwork bar), `p0076-1.jpg` (Ch. VIII Triton/sea-putto blowing conch shell tailpiece), `p0096-1.jpg` (fruit basket & two parrots), `p0099-1.jpg` (two seated cherubs holding hearts tailpiece).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
