@@ -4,7 +4,7 @@ IA: `manitobanromance00bash` (The Library of Congress; 322 leaves, 300 ppi; New 
 Eligibility: re-checked 2026-12-12: original English-language novel by Sir Henry Howarth Bashford (1880–1961), first published November 1904 (pre-1914, Rule 5 satisfied); complete 300 ppi Library of Congress scan with `_jp2.zip`; not in Project Gutenberg, Standard Ebooks, English Wikisource (only a war poem by Bashford), Faded Page, Gutenberg Canada/Australia, or The Online Books Page; only 1904 John Lane edition and modern POD scan reprints (Kessinger, Forgotten Books) exist, with no post-1914 reset/trade/scholarly print edition.
 
 ## Status
-Stage reached: Stage 1 complete (scan check passed, cached to Google Drive, crops verified, draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`wip/manitoban-bashford/draft/batches/batch-01.md`–`batch-13.md`).
+Stage reached: Stage 2 complete (312/312 drafted and normalized; 65 direct Pro + 247 `ocr_fallback.py`, 0 skipped patches); Stage 3 verify batches prepared (`batch-01.md`–`batch-13.md`) | Next step: Gemini Flash second-pass verification (`wip/manitoban-bashford/verify/batches/batch-01.md`–`batch-13.md`).
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves: [0, 321]`)
@@ -60,6 +60,7 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`), 21 full-size
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Scan check & prep | 2026-12-12 | Gemini | 322 leaves (9 sheets + 21 full + pixel-extent scan) | 100% pass; 0 gaps/dups/defects; Drive cached (8 parts); 312 leaves prepared in 13 draft batches (`p0005`–`p0316`) |
+| Draft | 2026-12-12 | Gemini Pro | 65 direct + 247 `ocr_fallback.py` (`312/312`) | Direct B01–B03 (`65` pp.), fast-bailed on B04 recitation blocks; 247 fallback pp. via `OMP_THREAD_LIMIT=1` Tesseract + 8 Pro JSONL chunks; fixed 2 skipped patches (`p0121`, `p0122`) -> `0` skipped; converted 5 `[[page —]]` -> `[[page ?]]`; normalized clean (`312/312`); 13 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

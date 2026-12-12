@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nThe Book of His Kingdom\n\n“T say, Mr. Blackett,", "replace": "[[page 237]]\n\n“I say, Mr. Blackett,"}
+{"find": "“Why, no,’ he said.", "replace": "“Why, no,” he said."}
+{"find": "“T don’t know.”", "replace": "“I don’t know.”"}
+{"find": "“T don’t think so,”", "replace": "“I don’t think so,”"}
+{"find": "the place for him.”\n\n237\n", "replace": "the place for him.”\n"}
