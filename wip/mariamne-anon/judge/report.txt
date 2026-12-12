@@ -1,9 +1,0 @@
-judge gemini-pro: 18 spots on 17 pages: {'draft': 8, 'verified': 10}
-p0004 #1 [draft, sure: high] draft 'they favour more' | verified 'they savour more' | judge reads 'they favour more'
-p0024 #1 [draft, sure: high] draft 'could falsely be urged' | verified 'could safely be urged' | judge reads 'could falsely be urged'
-p0041 #1 [draft, sure: high] draft 'LADY DERRICK,' | verified 'L<sc>ady derrick</sc>,' | judge reads 'LADY DERRICK,'
-p0109 #1 [draft, sure: high] draft 'erine Macaulcy is by birt' | verified 'erine Macauley is by birt' | judge reads 'erine Macaulcy is by birt'
-p1013 #1 [draft, sure: high] draft '[[right]] ‘Your ever affectionate,' | verified '[[right]] <i>Your ever affectionate,</i>' | judge reads '[[right]] ‘Your ever affectionate,'
-p1013 #2 [draft, sure: high] draft '[[right]] ‘H<sc>ubert</' | verified '[[right]] H<sc>ubert</' | judge reads '[[right]] ‘H<sc>ubert</'
-p1057 #1 [draft, sure: high] draft '[[right]] ‘M<sc>ariamne' | verified '[[right]] M<sc>ariamne' | judge reads '[[right]] ‘M<sc>ariamne'
-p1088 #1 [draft, sure: medium] draft 'ien were too, much astoni' | verified 'ien were too much astoni' | judge reads 'ien were too, much astoni'
