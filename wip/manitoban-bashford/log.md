@@ -4,7 +4,7 @@ IA: `manitobanromance00bash` (The Library of Congress; 322 leaves, 300 ppi; New 
 Eligibility: re-checked 2026-12-12: original English-language novel by Sir Henry Howarth Bashford (1880–1961), first published November 1904 (pre-1914, Rule 5 satisfied); complete 300 ppi Library of Congress scan with `_jp2.zip`; not in Project Gutenberg, Standard Ebooks, English Wikisource (only a war poem by Bashford), Faded Page, Gutenberg Canada/Australia, or The Online Books Page; only 1904 John Lane edition and modern POD scan reprints (Kessinger, Forgotten Books) exist, with no post-1914 reset/trade/scholarly print edition.
 
 ## Status
-Stage reached: Stage 2 complete (312/312 drafted and normalized; 65 direct Pro + 247 `ocr_fallback.py`, 0 skipped patches); Stage 3 verify batches prepared (`batch-01.md`–`batch-13.md`) | Next step: Gemini Flash second-pass verification (`wip/manitoban-bashford/verify/batches/batch-01.md`–`batch-13.md`).
+Stage reached: Stage 4 complete (`pages/` populated from `judge/`, `worddiff.py` 0 dropped lines, all observe lists & crops verified, `book.json` finalized, `preflight.py --skip-epubcheck --skip-odt` = `0 to fix, 0 waived`) | Next step: full `preflight.py` (with `epubcheck` + LibreOffice ODT), HTML visual check, and publication by `@coordinator`.
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves: [0, 321]`)
@@ -51,9 +51,12 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`), 21 full-size
 
 ## Decisions
 - Front cover `p0001` is plain untitled library cloth, so framed Bodley Head title page `p0007` (full-size colour leaf) was cropped for `images/cover.jpg` (609×1000 px).
-- Dedication fleuron printer’s ornament on `p0009` cropped as `images/p0009-1.jpg` (128×170 px, `--gray --max 600`).
+- Dedication fleuron printer’s ornament on `p0009` cropped as `images/p0009-1.jpg` (128×170 px, `--gray --max 600`; listed in `book.json` `"ornaments": ["p0009-1"]`).
 - Transcribe `p0005`–`p0316` (312 leaves, including internal chapter fly-titles and blank versos; `p0317`–`p0319` confirmed blank rear endpapers with no ads).
-- Note for Stage 4: Book II Ch. V (`p0179` fly-title and `p0181` opening) is misprinted `IV` in the 1904 printing; printed Contents lists Book II on p. 114 (actual fly-title leaf `p0125` is p. [113], blank verso `p0126` is [114], text opens p. 115). Also confirm how separate chapter-number fly-title leaves (`II`, `III`, etc.) should be marked in `divisions` / `pages/` so headings aren't duplicated in reading editions.
+- Twenty-two standalone Roman-numeral chapter fly-title leaves (`p0023`…`p0313`) marked `kind: "front", reading: false` in `book.json` so they remain verbatim in JSON while preventing stray Roman numerals at chapter ends in HTML/EPUB/ODT. All three Book Part fly-title leaves (`p0013`, `p0125`, `p0231`) use consistent `#` / `[[subtitle]]` title-case headings and nest all 25 chapters cleanly under Books I–III.
+- `keep_hyphens`: `["p0052", "p0200"]` (`half-breed`, `hitching-post`).
+- 10 crop-verified printer’s errors marked `[[corr printed|corrected]]`: `p0018` (`sometimes[[corr .?|?]]”`), `p0028` (`complacently.[[corr ”|]]`), `p0108` (`bathe his face.[[corr |”]]`), `p0120` (`without any trouble.[[corr |”]]`), `p0156` (`[[corr |“]]Well, no,`), `p0177` (`Mrs. Luke.[[corr |”]]`), `p0179`/`p0181` (`[[corr IV|V]]`, Book II Ch. V misnumbered `IV`), `p0210` (`[[corr tosssed|tossed]]`), `p0237` (`[[corr masses|messes]]`).
+- Verified and kept as printed on magnified scan crops: `debonnair` (`p0017`) vs `débonnair` (`p0151`, `p0266`), `bizzarre` (`p0184`), `adance` (`p0204`), dialect (`saycrament`, `swearin’s`, `doubtin’`, `mendin’`, `trottin’`), and unstyled `So` opening on `p0255`.
 - Google Drive cache: subfolder `manitoban-bashford` (`1ZxsWTtc7S9HuE9JsDdF3_3-jI-uYXJ7y`), 8 parts (`pages-001.zip`–`pages-008.zip`, 59.9 MB).
 
 ## Runs
@@ -61,6 +64,9 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`), 21 full-size
 |---|---|---|---|---|
 | Scan check & prep | 2026-12-12 | Gemini | 322 leaves (9 sheets + 21 full + pixel-extent scan) | 100% pass; 0 gaps/dups/defects; Drive cached (8 parts); 312 leaves prepared in 13 draft batches (`p0005`–`p0316`) |
 | Draft | 2026-12-12 | Gemini Pro | 65 direct + 247 `ocr_fallback.py` (`312/312`) | Direct B01–B03 (`65` pp.), fast-bailed on B04 recitation blocks; 247 fallback pp. via `OMP_THREAD_LIMIT=1` Tesseract + 8 Pro JSONL chunks; fixed 2 skipped patches (`p0121`, `p0122`) -> `0` skipped; converted 5 `[[page —]]` -> `[[page ?]]`; normalized clean (`312/312`); 13 verify batches prepared |
+| Verify | 2026-12-12 | Gemini Flash | 312 (`13` batches) | `7` corrections applied (`4` markup, `1` word, `2` punct), `0` skipped; scan-checked all 4 unjudged markup diffs (`p0008` `C<sc>o</sc>.` & `p0176` line-join confirmed; reverted Flash’s spurious paragraph split on `p0104`) |
+| Judge | 2026-12-12 | Gemini Pro (blind) | 3 spots on 3 pp (`p0073`, `p0177`, `p0237`) | `2` draft (`p0073`, `p0177`) / `1` verified (`p0237` period); all 3 confirmed on full scans (`p0177` missing `”` marked `[[corr |”]]`; `p0237` also caught printed `masses` -> `[[corr masses|messes]]`) |
+| Spot checks & worddiff | 2026-12-12 | Gemini | `worddiff.py` across 47,939 words + 17 magnified crops + special pages | `0` dropped lines/words; `10` crop-verified `[[corr]]` marks; `22` chapter fly-titles marked `reading: false`; `preflight.py --skip-epubcheck --skip-odt` = `0 to fix, 0 waived` (`quote-balance`: 0, `serial-commas`: 0, `misprints`: 0) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

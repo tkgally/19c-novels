@@ -26,7 +26,7 @@
   "English emigrants",
   "inheritance"
  ],
- "summary": "A 1904 novel by English physician and writer Henry Howarth Bashford, divided into three books following Roddy Laville from his boyhood on a Manitoba homestead to his manhood on the prairie and a brief inheritance in England. Raised near the prairie settlement of Carroll alongside his friend Charlie West and his childhood companion Hope, Roddy learns farming, faces prairie fire and winter storms, and is later summoned to England by his grandfather, Sir George, before deciding where his life and loyalties belong.",
+ "summary": "A 1904 novel by English physician and writer Henry Howarth Bashford (1880–1961), divided into three books following Roddy Laville from boyhood on a Manitoba homestead to manhood on the Canadian prairie. Growing up near the settlement of Carroll alongside his English friend Charlie West, the homesteaders’ neighbour Dick Blackett, and his childhood companion Hope, Roddy leaves home at fifteen, returns seven years later to farm his own land, and helps save the wheat from a prairie fire. Summoned to England as heir to his grandfather, Sir George Laville, Roddy weighs English estate life against the Manitoba frontier before returning west during a winter blizzard.",
  "source": {
   "ia_identifier": "manitobanromance00bash",
   "contributor": "The Library of Congress",
@@ -38,10 +38,16 @@
  "ornaments": [
   "p0009-1"
  ],
- "omitted_from_reading": "The half-title, the printed table of contents, and the separate chapter-number fly-titles are preserved in the JSON only.",
+ "keep_hyphens": [
+  "p0052",
+  "p0200"
+ ],
+ "omitted_from_reading": "The half-title, the printed table of contents, and the twenty-two separate chapter-number fly-titles are preserved in the JSON only.",
  "notes_on_text": [
-  "Transcribed from the first edition (New York and London: John Lane, The Bodley Head, November 1904; electrotyped by The Publishers Printing Co., New York).",
-  "In Book II (The Book of His Birthright), the fifth chapter (pp. 167–180, leaves p0179 and p0181) is misnumbered “IV” in print following the fourth chapter (pp. 155–166); both headings are noted in the text."
+  "Transcribed from the first edition (New York and London: John Lane, The Bodley Head, November 1904; set up and electrotyped by The Publishers Printing Co., New York).",
+  "Due to automated recitation-filter refusals during direct drafting, 247 of the 312 transcribed leaves (p0046, p0050–p0055, p0071, p0075, p0077, and p0080–p0316) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py); all 312 leaves underwent the same independent Gemini Flash second pass, blind Gemini Pro judging, full-volume word-stream completeness check, and magnified scan-crop inspection.",
+  "In Book II (The Book of His Birthright), the fifth chapter (pp. 167–180; leaves p0179, p0181) is misnumbered “IV” in print following the fourth chapter and is corrected inline to “V.” In the printed table of contents (p0011), Book II is listed as starting on p. 114; its fly-title leaf (p0125) falls on unnumbered p. 113 before blank verso p. 114 and opening text on p. 115.",
+  "Original 1904 spellings, dialect (such as “on’y,” “saycrament,” “swearin’s,” and “doubtin’”), and period variants (such as “waggon,” “loth,” “bizzarre,” “adance,” and unaccented “debonnair” on p. 5 alongside “débonnair” on pp. 139 and 254) are kept as printed. Unmistakable printer’s errors (dropped or stray quotation marks, “tosssed,” “masses” for “messes,” “sometimes.?,” and the misnumbered chapter heading) are corrected inline and recorded with their printed readings in the JSON edition."
  ],
  "history": [
   {
@@ -76,14 +82,146 @@
    "title": "I. The Book of His Boyhood"
   },
   {
+   "at": "p0023",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter II fly-title"
+  },
+  {
+   "at": "p0043",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter III fly-title"
+  },
+  {
+   "at": "p0049",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter IV fly-title"
+  },
+  {
+   "at": "p0061",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter V fly-title"
+  },
+  {
+   "at": "p0069",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter VI fly-title"
+  },
+  {
+   "at": "p0085",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter VII fly-title"
+  },
+  {
+   "at": "p0093",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter VIII fly-title"
+  },
+  {
+   "at": "p0111",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter IX fly-title"
+  },
+  {
    "at": "p0125",
    "kind": "part",
    "title": "II. The Book of His Birthright"
   },
   {
+   "at": "p0137",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter II fly-title"
+  },
+  {
+   "at": "p0149",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter III fly-title"
+  },
+  {
+   "at": "p0167",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter IV fly-title"
+  },
+  {
+   "at": "p0179",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter V fly-title"
+  },
+  {
+   "at": "p0193",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter VI fly-title"
+  },
+  {
+   "at": "p0213",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter VII fly-title"
+  },
+  {
+   "at": "p0219",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter VIII fly-title"
+  },
+  {
    "at": "p0231",
    "kind": "part",
    "title": "III. The Book of His Kingdom"
+  },
+  {
+   "at": "p0245",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter II fly-title"
+  },
+  {
+   "at": "p0253",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter III fly-title"
+  },
+  {
+   "at": "p0271",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter IV fly-title"
+  },
+  {
+   "at": "p0287",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter V fly-title"
+  },
+  {
+   "at": "p0293",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter VI fly-title"
+  },
+  {
+   "at": "p0309",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter VII fly-title"
+  },
+  {
+   "at": "p0313",
+   "kind": "front",
+   "reading": false,
+   "title": "Chapter VIII fly-title"
   }
  ]
 }

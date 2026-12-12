@@ -1,0 +1,35 @@
+{
+ "p0073": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "coloured, more at the tone than",
+   "replace": "coloured, more the tone than",
+   "draft": "oured, more at the tone tha",
+   "verified": "oured, more the tone tha",
+   "context": "’s shoulder. ⏎  ⏎ “Had good dreams?” they asked again. ⏎  ⏎ Charlie coloured, more at the tone than the question. ⏎  ⏎ “What’s that matter to you?” he said. ⏎  ⏎ They "
+  }
+ ],
+ "p0177": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "of it, Mrs. Luke.",
+   "replace": "of it, Mrs. Luke.”",
+   "draft": ", Mrs. Luke.",
+   "verified": ", Mrs. Luke.”",
+   "context": "’ you won’t be givin’ up the farm after all?” ⏎  ⏎ “Devil a bit of it, Mrs. Luke. ⏎  ⏎ Presently she twinkled. ⏎  ⏎ “You’ll be goin’ home likely in t"
+  }
+ ],
+ "p0237": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "weeks on the Riviera,",
+   "replace": "weeks on the Riviera.",
+   "draft": " the Riviera,",
+   "verified": " the Riviera.",
+   "context": ". ⏎  ⏎ They had dawdled down the Mediterranean and spent golden weeks on the Riviera, ⏎ "
+  }
+ ]
+}
