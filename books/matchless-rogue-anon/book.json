@@ -1,0 +1,89 @@
+{
+ "id": "matchless-rogue-anon",
+ "version": 1,
+ "date": "2026-12-12",
+ "title": "The Matchless Rogue",
+ "subtitle": "Or, An Account of the Contrivances, Cheats, Stratagems and Amours of Tom Merryman, Commonly Called, Newgate Tom",
+ "short_title": "The Matchless Rogue",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "A. Moore",
+ "year": 1725,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "London (Newgate, Holborn, the Mint, Hampton Court, and Tyburn) and Yorkshire",
+ "period": "Early 18th century",
+ "subjects": [
+  "eighteenth-century fiction",
+  "picaresque novel",
+  "rogue biography",
+  "London",
+  "satire"
+ ],
+ "summary": "Published anonymously in London in 1725, The Matchless Rogue is an early eighteenth-century English comic picaresque novel recounting the life and stratagems of Tom Merryman, known as Newgate Tom. Born in Newgate Prison to an executed shoplifter, raised by the parish, and apprenticed to a Ludgate Hill mercer, Tom moves through London as a seducer, counterfeit-note sharper, mock captain, Mint brandy-shop keeper, and courtroom disputant. Across ten chapters combining third-person narration with letters, speeches, a criminal trial, and an embedded autobiography told by his wife, the story follows his schemes to his final arrest and execution at Tyburn.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-matchless-rogue-or-_1725",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "ornaments": [
+  "p0002-1",
+  "p0008-1",
+  "p0011-1",
+  "p0016-1",
+  "p0024-1",
+  "p0029-1",
+  "p0040-1",
+  "p0054-1",
+  "p0064-1",
+  "p0076-1",
+  "p0077-1",
+  "p0083-1",
+  "p0096-1",
+  "p0099-1"
+ ],
+ "keep_hyphens": [
+  "p0023",
+  "p0078"
+ ],
+ "omitted_from_reading": "The blank title-page verso, the blank leaf following the text, and the printed table of contents at the end are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1725 London first edition printed for A. Moore, near St. Paul’s (British Museum copy via Internet Archive Eighteenth Century microfilm).",
+  "Fifty-two pages blocked by an automated recitation filter during direct drafting (p0006, p0009, p0019–p0024, p0026–p0049, and p0080–p0099) were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, then independently proofread by Gemini Flash and verified like the rest of the volume.",
+  "Long s (ſ) has been normalized to modern s. Bottom-of-page catchwords, printer’s signatures, running headers, the drop-head title above Chapter I, and British Museum stamps have been omitted. Running left-margin single quotation marks on the wife’s narrative (pp. 41–46) have been converted to modern paragraph-opening quotation marks. Original 1725 spellings (such as “Merryman”/“Merriman,” “shew,” “chuse,” “intire,” “injoy,” “joyn,” “payed,” “Cloaths,” “Tryal,” “publick,” “chimæra,” “Oeconomist,” “Accompts,” “sollicitation,” “compleat,” “heighth,” “hidious,” “commited,” “acquited,” “limitted,” “matter’s,” and “’till”) are preserved as printed.",
+  "Seventeen unmistakable 1725 printer’s errors have been corrected in the reading editions and recorded with their printed forms in the JSON: “p’ay” → “play” (p. 19), “Godsmith’s” → “Goldsmith’s” (p. 26), “to to” → “to” (p. 28), “forget” → “forgot” (p. 33), “Persu2sion” → “Persuasion” (p. 42), “every every” → “every” (p. 43), missing closing quotation mark “spend.” → “spend.’” (p. 46), “Producs” → “Products” (p. 52), “Bridegoom” → “Bridegroom” (p. 54), “abuundance” → “abundance” (p. 55), “and.” → “and,” (p. 58), “bold” → “hold” (p. 63), “be be” → “be,” “that that” → “that,” and “Prisoner” → “the Prisoner” (p. 66), “oue” → “one” (p. 68), and “Motropolitan” → “Metropolitan” (p. 77).",
+  "Seventy-six edge letters or short fragments clipped by the tight binding gutter across twelve leaves (p0008, p0014, p0016–p0019, p0025–p0026, p0043, p0090–p0091, and p0097) are restored from context and marked as supplied in the JSON.",
+  "Fourteen decorative woodcut headpieces and tailpieces have been cropped from the scan and included (twelve in the reading editions and two in the JSON-only printed table of contents)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-12",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "The Preface"
+  },
+  {
+   "at": "p0008",
+   "kind": "chapter"
+  },
+  {
+   "at": "p0096",
+   "kind": "contents"
+  }
+ ]
+}

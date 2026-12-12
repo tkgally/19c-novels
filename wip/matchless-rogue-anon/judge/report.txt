@@ -1,4 +1,0 @@
-judge gemini-pro: 10 spots on 10 pages: {'draft': 3, 'verified': 7}
-p0009 #1 [draft, sure: high] draft 'uch Treasure; but having ' | verified 'uch Treasure, but having ' | judge reads 'uch Treasure; but having '
-p0027 #1 [draft, sure: medium] draft 'Window; when, rally' | verified 'Window, when, rally' | judge reads 'Window; when, rally'
-p0039 #1 [draft, sure: medium] draft 'ey ran into .the Chamber,' | verified 'ey ran into the Chamber,' | judge reads 'ey ran into .the Chamber,'
