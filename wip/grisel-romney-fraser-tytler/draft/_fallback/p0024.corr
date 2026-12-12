@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n20 GRISEL ROMNEY.\n\ngain a certain", "replace": "[[page 20]]\n\n[[cont]]gain a certain"}
+{"find": "I want to-day’s Tzmes.", "replace": "I want to-day’s <i>Times</i>."}
+{"find": "get the Graphic or Illustrated; it’s", "replace": "get the <i>Graphic</i> or <i>Illustrated</i>; it’s"}
+{"find": "reviling Saturday 2”", "replace": "reviling <i>Saturday</i>?”"}

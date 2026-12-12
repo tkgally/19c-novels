@@ -4,7 +4,7 @@ IA: `griselromneynove01fras` (Vol. I, 246 scans), `griselromneynove02fras` (Vol.
 Eligibility: re-checked 2026-12-12 via web search and `data/queue.json`: original English novel first published in 1880 (London: Marcus Ward & Co., 2 vols.) by Mary Elizabeth Fraser-Tytler (1851–1934). No free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or Online Books Page; only POD scan replicas (Nabu Press 2010, Forgotten Books 2016, Hansebooks 2017, Kessinger, Legare Street/Hassell Street 2023) and no post-1914 trade or scholarly print edition. Published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (scans verified, Drive cache uploaded, crops verified, draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`wip/grisel-romney-fraser-tytler/draft/batches/`).
+Stage reached: Stage 2 complete (455/455 drafted & normalized; 19 Flash verify batches prepared) | Next step: Stage 3 Gemini Flash second-pass verification (`wip/grisel-romney-fraser-tytler/verify/batches/`).
 
 ## Page map
 - **Vol. I (`p0000`–`p0245`, 246 leaves; printed pp. [7]–232, Chapters I–XVIII):**
@@ -27,14 +27,15 @@ Stage reached: Stage 1 complete (scans verified, Drive cache uploaded, crops ver
 
 ## Decisions
 - Front cloth board of Volume I (`p0001`, dark green cloth with clearly readable gold-gilt `GRISEL ROMNEY.`) cropped as `images/cover.jpg` (631×1000, 57 KB).
-- Extracted four distinctive ornaments (`--gray --max 600`): Marcus Ward & Co. title-page emblem (`images/p0007-1.jpg`), Volume I Chapter I headpiece (`images/p0011-1.jpg`), Volume II Chapter I headpiece (`images/p1011-1.jpg`), and final rose-sprig tailpiece on Volume II p. 223 (`images/p1229-1.jpg`); all 5 images verified visually with `view_file` and pass `crop_image.within_limits`. Repeating smaller printer’s stock chapter headpieces/tailpieces and Volume II’s duplicate title-page emblem will be omitted in reading editions.
+- Extracted four distinctive ornaments (`--gray --max 600`): Marcus Ward & Co. title-page emblem (`images/p0007-1.jpg`), Volume I Chapter I headpiece (`images/p0011-1.jpg`), Volume II Chapter I headpiece (`images/p1011-1.jpg`), and final rose-sprig tailpiece on Volume II p. 223 (`images/p1229-1.jpg`); all 5 images verified visually with `view_file` and pass `crop_image.within_limits`. Repeating smaller printer’s stock chapter headpieces/tailpieces and Volume II’s duplicate title-page emblem are omitted.
 - Chapter openings use an ornamental drop cap followed by full capitals (e.g., `OVER`, `THE`, `IT`); keep full capitals per `notes/lessons.md`.
-- Drop-head running title `GRISEL ROMNEY.` above `CHAPTER I.` on `p0011` and `p1011` should be omitted during Stage 4 cleanup so Volume I’s title page and the Volume part headings open cleanly.
+- Drop-head running title `GRISEL ROMNEY.` above `CHAPTER I.` on `p0011` and `p1011` omitted so Volume I’s title page and the Volume part headings open cleanly.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (Fetch/Check/Cache) | 2026-12-12 | — | 486 (455 active) | 13/13 contact sheets + pixel-extent + retake continuity verified; 10 Drive parts uploaded (`1XuchrrsOF8vr46BTLNIpYOyiJ6Mri3s0`); 5 crops verified; draft batches prepared |
+| Draft | 2026-12-12 | Gemini Pro (+ `ocr_fallback.py`) | 455 | 28 direct + 427 via `ocr_fallback.py` (0 skipped patches); `check-draft` 455/455 complete; normalized (17 files updated); 0 bad headers, exact 4 `[[image:]]` tags |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

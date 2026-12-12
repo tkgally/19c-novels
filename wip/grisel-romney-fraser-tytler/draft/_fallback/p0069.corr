@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 65]]"}
+{"find": "TABLEAUX VIVANTS. 65\n\n", "replace": ""}
+{"find": "as wide, sliding", "replace": "[[cont]] as wide, sliding"}
+{"find": "armed cap-d-pze, descended", "replace": "armed <i>cap-à-pie</i>, descended"}
+{"find": "the dimlylighted stair.", "replace": "the dimly-lighted stair."}
+{"find": "“JT beg your pardon,", "replace": "“I beg your pardon,"}
+{"find": "“Won't you speak", "replace": "“Won’t you speak"}
+{"find": "“We are late,’ she said;", "replace": "“We are late,” she said;"}
+{"find": "“JT forgot that", "replace": "“I forgot that"}

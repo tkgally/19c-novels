@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nEASILY SOLVED, 123\n\nMr. Harvey", "replace": "[[page 123]]\n\n[[cont]]Mr. Harvey"}
+{"find": "you would say.\n\n”\n\nAre you aware", "replace": "you would say. Are you aware——”"}
+{"find": "“T am aware of", "replace": "“I am aware of"}
+{"find": "it isnot much.", "replace": "it is not much."}
+{"find": "good oldfashioned securities. Iam satisfied", "replace": "good old-fashioned securities. I am satisfied"}
+{"find": "“Tt is not all", "replace": "“It is not all"}

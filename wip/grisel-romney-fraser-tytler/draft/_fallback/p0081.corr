@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 77]]"}
+{"find": "ALMOST TOLD. 77\n\n", "replace": ""}
+{"find": "“T will come", "replace": "“I will come"}
+{"find": "to know. Will you be glad", "replace": "to know. Will <i>you</i> be glad"}
+{"find": "in the future.”:", "replace": "in the future.”"}

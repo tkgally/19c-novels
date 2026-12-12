@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 72]]"}
+{"find": "72 GRISEL ROMNEY.\n\n", "replace": ""}
+{"find": "said, “and I was sorry", "replace": "[[cont]] said, “and I was sorry"}
+{"find": "you again; because 7.", "replace": "you again; because——”"}
+{"find": "I am very\n\ngrateful.”", "replace": "I am very <i>grateful</i>.”"}
+{"find": "“Do you think,’ he answered", "replace": "“Do you think,” he answered"}
+{"find": "thousand times, no !—but because", "replace": "thousand times, no!—but because"}

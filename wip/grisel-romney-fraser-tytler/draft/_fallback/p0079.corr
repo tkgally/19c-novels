@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 75]]"}
+{"find": "ALMOST TOLD. 75\n\n", "replace": ""}
+{"find": "was here five minutes", "replace": "[[cont]] was here five minutes"}
+{"find": "“Tf you had come", "replace": "“If you had come"}
+{"find": "in the breakfastroom, Mr. Hunt.", "replace": "in the breakfast-room, Mr. Hunt."}
+{"find": "to find their hostess,", "replace": "to find their hostess."}

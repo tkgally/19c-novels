@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nNOT AS A WOMAN. 125\n\nand harmonies", "replace": "[[page 125]]\n\n[[cont]]and harmonies"}
+{"find": "“Fen though it be a cross that raiseth me, Still all my song shall be, nearer, my God, to Thee! Nearer to Thee!”", "replace": "<verse>\n“E’en though it be a cross that raiseth me,\nStill all my song shall be, nearer, my God, to Thee!\nNearer to Thee!”\n</verse>"}
+{"find": "something\n\nnew to him.", "replace": "something new to him."}
