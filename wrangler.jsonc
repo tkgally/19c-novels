@@ -1,4 +1,4 @@
-// Cloudflare Workers deployment of the built site (test copy, alongside GitHub Pages).
+// The site, served by Cloudflare at https://www.gally.net/forgotten-novels/ (the gally.net Worker passes those requests here).
 // The Pages workflow builds _site/ and, when the CLOUDFLARE_API_TOKEN secret is set,
 // uploads it with `wrangler deploy`; only new or changed files are uploaded.
 {

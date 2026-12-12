@@ -1,6 +1,6 @@
 # The site as it grows
 
-Built by `tools/build_site.py` into `_site/` and deployed to `https://tkgally.github.io/19c-novels/` by `.github/workflows/pages.yml`.
+Built by `tools/build_site.py` into `_site/` and deployed to Cloudflare by `.github/workflows/pages.yml`, and served at `https://www.gally.net/forgotten-novels/` (since 2026-12-12; GitHub Pages before).
 
 ## Pages
 
@@ -12,6 +12,6 @@ Built by `tools/build_site.py` into `_site/` and deployed to `https://tkgally.gi
 | `authors.html` | novels grouped alphabetically by author surname (written once more than 30 novels are published) | `authors[0].sort` |
 | `about.html`, `json-format.html` | project explanation, editorial rules, Display settings, and JSON schema | `site/about.md`, `site/json-format.md` |
 | `books/<id>/…` | novel index page (`index.html`), reading pages (`01.html`…), `<id>.json`, `images/` | `books/<id>/` |
-| GitHub Releases (`book-<id>`) | `<id>-v<N>.epub` and `<id>-v<N>.odt` uploaded and removed from `_site/` by `tools/releases.py` so GitHub Pages stays well under 1 GB | `_site/` during Actions build |
+| GitHub Releases (`book-<id>`) | `<id>-v<N>.epub` and `<id>-v<N>.odt` uploaded and removed from `_site/` by `tools/releases.py` so the site stays small (Cloudflare: 100,000 files, none over 25 MiB) | `_site/` during Actions build |
 
 Each novel line in the lists shows `<cite>Short Title</cite>, Author (Year)` and on the second line `<span class="meta">Setting · Period</span>`.
