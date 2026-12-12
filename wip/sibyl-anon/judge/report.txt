@@ -1,7 +1,0 @@
-judge gemini-pro: 15 spots on 14 pages: {'verified': 13, 'draft': 2}
-p0004 #1 [verified, sure: high] draft 'eadpiece]]\n\nHENRIETTA' | verified 'eadpiece]]\n\n# The Sibyl.\n\nHENRIETTA' | judge reads 'eadpiece]]\n\n# The Sibyl.\n\nHENRIETTA'
-p0014 #1 [draft, sure: high] draft 'man abroad.——' | verified 'man abroad.—' | judge reads 'man abroad.——'
-p0016 #1 [draft, sure: high] draft 'ur husband.——' | verified 'ur husband.—' | judge reads 'ur husband.——'
-p1000 #1 [verified, sure: high] draft '[[page ?]]\n\n[[center' | verified '[[page ?]]\n\n[[image: decorative fleuron headpiece]]\n\n[[center' | judge reads '[[page ?]]\n\n[[image: decorative fleuron headpiece]]\n\n[[center'
-p1000 #2 [verified, sure: high] draft 'r]] A NOVEL.' | verified 'r]] A NOVEL.\n\n[[image: decorative fleuron tailpiece]]' | judge reads 'r]] A NOVEL.\n\n[[image: decorative fleuron tailpiece]]'
-p1076 #1 [verified, sure: medium] draft 'tinguish <i>〓in</i>?' | verified 'tinguish <i>kin</i>?' | judge reads 'tinguish <i>kin</i>?'
