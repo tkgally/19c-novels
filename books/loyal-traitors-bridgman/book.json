@@ -1,7 +1,7 @@
 {
  "id": "loyal-traitors-bridgman",
- "version": 1,
- "date": "2026-11-28",
+ "version": 2,
+ "date": "2026-12-13",
  "title": "Loyal Traitors",
  "subtitle": "A Story of Friendship for the Filipinos",
  "short_title": "Loyal Traitors",
@@ -45,6 +45,11 @@
    "version": 1,
    "date": "2026-11-28",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-13",
+   "note": "Inserted omitted blank-line scene break ([[break]]) on p. 244 (p0254) caught by Corpus Quality Audit #8."
   }
  ],
  "audit": {

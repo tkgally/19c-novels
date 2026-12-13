@@ -13,6 +13,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-005` | 2026-12-09 | `audit-005-2026-12-09` | 111 | 60 pp. (12 books × 5) | 14,302 | 10 (2 reading-text words, 6 unmarked `[[corr]]`, 2 styling) | 8 | **0.70** (0.09–1.56) | Pro (60 pp.) + Flash paired (60 pp.) |
 | `audit-006` | 2026-12-11 | `audit-006-2026-12-11` | 121 | 60 pp. (12 books × 5) | 11,631 | 8 (0 word/letter; 2 punctuation, 2 italics, 4 break/`[[cont]]`) | 10 | **0.69** (0.28–1.35) | Pro (60 pp.) |
 | `audit-007` | 2026-12-12 | `audit-007-2026-12-12` | 130 | 60 pp. (12 books × 5) | 10,451 | 18 (0 reader-visible word/letter/punct; 12 italics [11 on 1 verse p.], 3 `[[break]]`, 3 JSON-only `[[corr]]`/`[[supplied]]`) | 16 | **1.72** (0.34–4.34) | Pro (60 pp.) |
+| `audit-008` | 2026-12-13 | `audit-008-2026-12-13` | 140 | 60 pp. (12 books × 5) | 11,364 | 1 (0 reader-visible word/letter/punct/italics; 1 missing `[[break]]`) | 5 | **0.09** (0.00–0.49) | Pro (60 pp.) |
 
 ---
 
@@ -340,4 +341,43 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 18 confirmed errors (plus 4 adjacent italic words spotted on the same 4× crop of `daughter-cooper` `p0128`) fixed and republished as v2 across all 6 books (`was-he-justified-wills`, `our-first-families-anon`, `mr-warrenne-wallace`, `farnorth-kennedy`, `haunted-bridal-chamber-augustin`, `daughter-cooper`; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-007`): **50 confirmed errors** across 456 pages (**92,605 words**) = **0.54 / 1,000 words** (still only **5** reader-visible word/letter errors across 92,605 audited words = **0.054 / 1,000 words**). Next audit (`audit-008`, 60 pp.) due at **140 published novels** (next paired multi-model comparison due at `audit-010`).
+
+---
+
+## Audit #8 (`audit-008`, 2026-12-13)
+
+- **Seed:** `audit-008-2026-12-13` (reproducible via `tools/quality_audit.py sample --id audit-008 --seed audit-008-2026-12-13 --books-per-stratum 2 --pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 140 published books (**11,364 words**), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`). Gemini Pro re-transcribed `53/60` pages directly and routed `7/60` (`11.7%`) recitation-blocked pages cleanly through `ocr_fallback.py` (`0` skipped patches); **`50/60` (`83.3%`)** were exact full-markup matches.
+- **Headline result:** **1 confirmed published error** in 11,364 words = **0.09 errors per 1,000 words** (95% CI **0.00–0.49**; exact Poisson `0.002–0.490`, book-level cluster bootstrap `0.000–0.281`).
+  - **Reader-visible word, letter, spelling, punctuation, italics/small-caps, or unmarked-`[[corr]]` errors:** **0** across all 11,364 words.
+  - **Structure/markup errors:** **1**: `loyal-traitors-bridgman` `p0254` (omitted blank-line scene break `[[break]]` on p. 244).
+- **Ambiguous spots:** 5 (4 physical spots: repeating stock floral headpiece intentionally stripped on `netherton-on-sea-alford` `p0140`; worn `:` vs. `.` on `charles-and-teresa-white` `p0045`; line-end `such- / like` matching book-wide `suchlike` on `current-repentance-bulman` `p0234`; paired halves of `<i>F——</i>` vs. `<i>F</i>——` on `anne-sherwood-aikin-kortright` `p1121`).
+- **Re-transcription errors (false alarms):** 7.
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `structure-or-markup` | 1 | 100% | `loyal-traitors-bridgman` `p0254` (missing `[[break]]`) |
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `vargas-dallas` (1822, v1) | `older:early` | 5 | 564 | 0 | 0.00 | 0.00–6.54 | — |
+| `davenels-anon` (1829, v1) | `older:early` | 5 | 721 | 0 | 0.00 | 0.00–5.12 | — |
+| `anne-sherwood-aikin-kortright` (1857, v1) | `older:modern_direct` | 5 | 981 | 0 | 0.00 | 0.00–3.76 | — |
+| `loyal-traitors-bridgman` (1903, v1) | `older:modern_direct` | 5 | 1,085 | 1 | 0.92 | 0.02–5.14 | v2 |
+| `netherton-on-sea-alford` (1869, v1) | `older:modern_fallback` | 5 | 670 | 0 | 0.00 | 0.00–5.51 | — |
+| `bush-girls-romance-nisbet` (1895, v1) | `older:modern_fallback` | 5 | 1,396 | 0 | 0.00 | 0.00–2.64 | — |
+| `colonel-ormsby-anon` (1781, v1) | `newer:early` | 5 | 339 | 0 | 0.00 | 0.00–10.88 | — |
+| `charles-and-teresa-white` (1774, v1) | `newer:early` | 5 | 701 | 0 | 0.00 | 0.00–5.26 | — |
+| `charles-vernon-senior` (1849, v1) | `newer:modern_direct` | 5 | 918 | 0 | 0.00 | 0.00–4.02 | — |
+| `our-first-families-anon` (1855, v2) | `newer:modern_direct` | 5 | 1,112 | 0 | 0.00 | 0.00–3.32 | — |
+| `heart-of-us-sullivan` (1912, v1) | `newer:modern_fallback` | 5 | 1,118 | 0 | 0.00 | 0.00–3.30 | — |
+| `current-repentance-bulman` (1886, v1) | `newer:modern_fallback` | 5 | 1,759 | 0 | 0.00 | 0.00–2.10 | — |
+
+### Follow-through
+- Confirmed error fixed in `books/loyal-traitors-bridgman/pages/p0254.txt`, republished as v2 (`preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), and logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-008`): **51 confirmed errors** across 516 pages (**103,969 words**) = **0.49 / 1,000 words** (only **5** reader-visible word/letter errors across 103,969 audited words = **0.048 / 1,000 words**). Next audit (`audit-009`, 60 pp.) due at **150 published novels** (next paired multi-model comparison due at `audit-010`).
 
