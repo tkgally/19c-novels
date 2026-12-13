@@ -1,0 +1,58 @@
+{
+ "id": "loves-of-carmi-and-iphis-anon",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "The Loves of Carmi and Iphis",
+ "subtitle": "A Novel Founded on the Story of Jephtha’s Vow",
+ "short_title": "The Loves of Carmi and Iphis",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "J. Denham; T. Field",
+ "year": 1762,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Gilead and ancient Israel",
+ "period": "Biblical antiquity (era of the Judges)",
+ "subjects": [
+  "biblical fiction",
+  "Jephtha’s vow",
+  "ancient Israel",
+  "pastoral romance"
+ ],
+ "summary": "Published anonymously in London in 1762, this prose romance in three books recasts the biblical story of Jephtha’s vow (Judges 11) around the courtship of Iphis, daughter of Jephtha, and Carmi, a young warrior of the tribe of Reuben. In the first two books, the lovers meet on the hills of Gilead and discourse on the natural world and sacred history, from the war in heaven, the creation, and the Fall to Cain and Abel, the Flood, and Moses at Mount Horeb. In the third book, Jephtha leads Israel against the Ammonites and vows to sacrifice whatever first greets his victorious return; when Iphis comes out to meet him, she spends two months on the mountains with choruses of virgins, bids farewell to Carmi, and submits to the vow.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-loves-of-carmi-and-i_1762",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The printed errata leaf is in the JSON only; its remaining uncorrected entries have been applied in the text.",
+ "notes_on_text": [
+  "Long s (ſ) has been transcribed as modern s, and quotation marks repeated down the left margin of speeches (pp. 121–123 and 142–143) have been removed.",
+  "The printed errata leaf at the end of the volume is preserved in the JSON only; of its twenty-three entries, eleven had already been corrected in press in the scanned copy, and the remaining twelve have been applied in the text and marked with their original readings (including p. [3]2, l. 24, where the tens digit dropped out on the errata leaf, and p. 58, l. 11, where the errata leaf prints ‘not’ for ‘nor’).",
+  "Unmistakable compositor’s errors confirmed on magnified page scans have likewise been corrected and marked with their printed readings; eighteenth-century spellings (such as ‘knowlege’, ‘landskip’, ‘chearful’, ‘injoy’, ‘hight’, ‘sooth’, and ‘exhilerating’) are preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0145",
+   "kind": "errata",
+   "reading": false,
+   "title": "Errata"
+  }
+ ]
+}
