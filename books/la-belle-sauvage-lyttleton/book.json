@@ -1,0 +1,110 @@
+{
+ "id": "la-belle-sauvage-lyttleton",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "La Belle Sauvage, or A Progress through the Beau-Monde",
+ "subtitle": "A Novel",
+ "short_title": "La Belle Sauvage",
+ "authors": [
+  {
+   "name": "Mr. Lyttleton",
+   "sort": "Lyttleton, Mr."
+  }
+ ],
+ "place": "London",
+ "publisher": "Printed at the Minerva-Press, for Lane and Newman",
+ "year": 1803,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "London and the English countryside",
+ "period": "Early nineteenth century",
+ "subjects": [
+  "epistolary fiction",
+  "satire",
+  "fashionable society",
+  "London",
+  "Minerva Press"
+ ],
+ "summary": "Published in two volumes by the Minerva-Press in 1803 under the pseudonym Mr. Lyttleton, La Belle Sauvage, or A Progress through the Beau-Monde is an epistolary satire of fashionable London society. After a mock-scholarly prologue defining the “beau-monde,” Lady Varnish brings her husband’s sheltered country cousin, Rachael, from Clarebrook to London to instruct her in town manners. Through letters to her cousin Jenny, Rachael records operas, auctions, card parties, the Pic-Nic Theatre, and her rapid adoption of fashionable indifference, while her uncle Sir Hilary and rejected suitor Squire Robert protest from the country. Meanwhile, Lord Varnish arranges a collusive divorce so Lady Varnish can reunite with her former secret husband, Lord Winlove, and Lord Varnish can marry Rachael for her fortune.",
+ "source": {
+  "ia_identifier": "labellesauvageor01lytt",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   295,
+   296,
+   297,
+   298,
+   299
+  ],
+  "items": [
+   {
+    "ia_identifier": "labellesauvageor01lytt",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     295,
+     296,
+     297,
+     298,
+     299
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "labellesauvageor02lytt",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     265,
+     266,
+     267,
+     268,
+     269
+    ],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title page of Volume II is in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1803 Minerva-Press first edition in two volumes (London: Lane and Newman), combined into a single digital volume with Volumes I and II as parts.",
+  "Long s (ſ) is transcribed as s. Bottom-right catchwords, running heads, printer’s signatures, drop-head titles (“LA BELLE SAUVAGE.”) on p. 1 of each volume, library stamps, and a handwritten 1827 note on the final page of Volume II have been omitted. Running quotation marks repeated along the left margin of quoted verse on pp. xi–xii of the Prologue have been removed.",
+  "Original 1803 spellings (such as “shew,” “chuse,” “expence,” “your’s,” “recal,” “patrole,” “probat,” “Belisé,” and “eléve” / “elêve”) and the original printer’s letter-numbering irregularities (Volume I repeats Letters III and IV on pp. 51 and 71 before Letter V; Volume II prints “Letter XII.” twice on pp. 118 and 131 and “Letter XIII.” for XXIII on p. 199, and prints a period after “Letter.” on four headings) are kept as printed.",
+  "Twenty-four unmistakable printer’s errors (dropped, transposed, or wrong-sort letters, a duplicated line at the top of Volume I p. 246, a doubled “a” across a line break on Volume II p. 117, a misplaced comma, and nine missing, stray, or mismatched quotation marks) are corrected in the reading editions and recorded with their printed readings in the JSON. A stray opening square bracket before “Sir,” on Volume II p. 238 has been omitted."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Prologue"
+  },
+  {
+   "at": "p1009",
+   "kind": "front",
+   "reading": false,
+   "title": "Title Page (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0027",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  }
+ ]
+}

@@ -188,3 +188,4 @@
 | 2026-12-13 | `some-little-of-the-angel-still-left-clay` | 1 | 242 | 56,232 | Pro+Fallback+Flash | 10 | 38 | 25 (12 verified, 12 draft, 1 neither; 2 crop fixes) | 33 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `loves-of-carmi-and-iphis-anon` | 1 | 146 | 25,003 | Pro+Flash | 0 | 93 | 87 (45 verified, 40 draft, 2 neither; 17 crop fixes) | 95 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `bread-and-wine-king` | 1 | 202 | 32,278 | Pro+Fallback+Flash | 191 | 13 | 2 (2 verified; both reverted on 500 ppi crops) | 0 | PASS (0 fix, 0 waived) |
+| 2026-12-13 | `la-belle-sauvage-lyttleton` | 1 | 526 | 65,572 | Pro+Flash | 0 | 78 | 53 (26 verified, 27 draft; 27 crop fixes) | 24 | PASS (0 fix, 0 waived) |
