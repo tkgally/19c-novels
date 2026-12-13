@@ -4,7 +4,7 @@ IA: `largerfaithnovel00coul` (The Library of Congress; 298 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-13: complete 300 ppi Library of Congress scan on IA (`_jp2.zip` present, 112.7 MB; 298 leaves; continuous printed pagination pp. `[11]`–`285` ending `THE END.`, zero scandata gaps, zero internal Delete leaves); original English novel published 1898 (Chicago: Charles H. Kerr & Company, 56 Fifth Avenue; Copyright 1898 by James W. Coulter; 1 vol., first edition); no free digital reading edition elsewhere; no post-1914 non-POD print edition; published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 2 complete (283/283 drafted, normalized, sanity-checked; Stage 3 verify batches prepared) | Next step: Stage 3 Flash verification (`p0007`–`p0289`, 12 batches)
+Stage reached: Stage 4 complete (preflight --skip-epubcheck --skip-odt: 0 to fix, 0 waived; worddiff: 0 dropped words) | Next step: Ready for coordinator final preflight + HTML check + publish
 
 ## Page map
 - `p0000` colour card (`hidden_leaves`, omitted)
@@ -59,12 +59,23 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`), full pixel-e
   - Western/cowboy dialect in dialogue (`’nd`, `tradin’`, `cow-boys`, etc.) — preserve verbatim.
 - Cached working pages (8 zip parts, 60.6 MB) in Google Drive folder `larger-faith-coulter` (`169EZBCy1e1bwZ8yV1GyMj6EiVGUmNGUX`).
 - Recitation filter fallback: direct Pro drafting drafted 12 leaves (`p0007`–`p0014`, `p0032`–`p0035`) before hitting recitation blocks on body text; all 271 remaining leaves (`p0015`–`p0031`, `p0036`–`p0289`) were drafted via `tools/ocr_fallback.py` (local `tesseract` OCR + 9 parallel Gemini Pro JSONL correction batches against the scans, `0` skipped patches) and recorded in `draft/fallback.json`.
+- Stage 3–4 magnified 3× scan-crop checks & `[[corr]]` (4 confirmed printer’s errors, 0 waivers):
+  - `p0030` (p. 26): `[[corr time.”|time,”]]` before lowercase `said` (confirmed crisp period sort on 3× full scan).
+  - `p0079` (p. 75): judge spot `afraid to die; and` confirmed clear semicolon `;` on 3× full scan (kept unmarked).
+  - `p0090` (p. 86): judge spot `[[corr lcnely|lonely]]` confirmed unmistakable wrong-sort `c` on 3× full scan.
+  - `p0279` (p. 275): `[[corr self-defense.|self-defense,]]` before lowercase `and` (confirmed crisp period sort on 3× full scan).
+  - `p0283` (p. 279): `[[corr Infinite.|Infinite.”]]` (confirmed missing closing quotation mark at end of Gazette reply on 3× full scan).
+  - `p0289` (p. 285): wrapped Frank Horton’s closing telegram in `<blockquote>…</blockquote>` matching Corinne’s telegram on `p0257` (p. 253); `p0139` (p. 135) keeps Flash’s scan-faithful line break for `Yours very truly,` ahead of `[[right]] W<sc>m</sc>. Y<sc>oung</sc>.”`.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
-| Draft | 2026-12-13 | Gemini Pro + `ocr_fallback.py` | 283 (`p0007`–`p0289`) | 12 Pro direct (`p0007`–`p0014`, `p0032`–`p0035`) + 271 `ocr_fallback.py` (`p0015`–`p0031`, `p0036`–`p0289`, 9 Pro batches `fb-01`–`fb-09`, `0` skipped patches); `check-draft` 283/283 complete; `normalize.py` changed 3 files; 0 folio issues, 0 illegibles, 0 leftover running heads, all 25 chapters + subtitles intact |
+| Draft | 2026-12-13 | Gemini Pro + `ocr_fallback.py` | 283 (`p0007`–`p0289`) | 12 Pro direct (`p0007`–`p0014`, `p0032`–`p0035`) + 271 `ocr_fallback.py` (`p0015`–`p0031`, `p0036`–`p0289`, 9 Pro batches `fb-01`–`fb-09`, `0` skipped patches); `check-draft` 283/283 complete; `normalize.py` changed 3 files |
+| Second pass | 2026-12-13 | Gemini Flash | 283 | 3 corrections applied (`p0079`, `p0090`, `p0139`), 0 skipped, 0 length outliers, 0 `[[cont]]` changes, 0 inline-markup edits; `p0139` layout edit verified on scan |
+| Blind judge | 2026-12-13 | Gemini Pro | 2 (2 spots) | `verified: 1` (`p0079` `die; and`), `draft: 1` (`p0090` `lcnely`) — both confirmed on 3× full-scan crops |
+| Stage 4 checks | 2026-12-13 | Worker + tools | 283 | `worddiff.py`: 64,598 words ours vs 66,784 `_djvu.txt`, 8 flagged (all LC stamps/Contents leader dots/rear flyleaf noise), **0 dropped words**; 4 `[[corr]]` confirmed on 3× full crops (`p0030`, `p0090`, `p0279`, `p0283`); title page, copyright, Dedication, Contents, all 25 chapter openings, letters/telegrams, asterisk rows, and all 9 `<verse>` blocks spot-read; `preflight.py --skip-epubcheck --skip-odt`: `0 to fix, 0 waived` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-13 | `preflight PASS: larger-faith-coulter v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, quote-balance 3, rare-forms 5, serial-commas 1, missing-stop 2 — tools@510a0428e 2026-12-13` | periodic corpus audit | First publication (147th novel); 64,598 words, 271 fallback pages (0 skipped), 4 `[[corr]]`, carousel cover added, HTML preview verified |

@@ -182,3 +182,4 @@
 | 2026-12-13 | `stoner-family-fulton` | 1 | 273 | 70,331 | Pro+Flash | 0 | 9 | 6 (3 verified, 3 draft) | 25 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `daughter-of-st-peters-conger` | 1 | 200 | 43,874 | Pro+Flash | 0 | 22 | 20 (18 verified, 2 neither; 18 reverted on 3x crops) | 18 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `sidney-elliott-nauman` | 1 | 235 | 61,682 | Pro+Flash | 0 | 8 | 5 (4 verified, 1 draft; 1 speck reverted on 2.5x crop) | 3 | PASS (0 fix, 0 waived) |
+| 2026-12-13 | `larger-faith-coulter` | 1 | 283 | 64,598 | Pro+Fallback+Flash | 271 | 3 | 2 (1 verified, 1 draft) | 4 | PASS (0 fix, 0 waived) |
