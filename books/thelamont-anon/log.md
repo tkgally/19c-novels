@@ -1,7 +1,10 @@
 # Thelamont; or, Perfect Generosity: A Novel (1744)
 
 ## Status
-- Stage: Contact sheets inspected (complete, zero gaps/deletes); cover extracted; Drive cache uploading; draft batches prepared.
+- Stage: **Published v1 (2026-12-13)**.
+- Preflight: `preflight PASS: thelamont-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, rare-forms 2, serial-commas 1 — tools@50c19c13b 2026-12-13`.
+- Worddiff: full `_djvu.txt` comparison checked (0 dropped lines); `f↔s` rare-word sweep clean.
+- Verification: Pro draft (117 pp., 0 blocks) -> Flash verify (5 edits) -> blind Pro judge (4/4 verified) -> scan-crop review (fixed `p0108` italic `cried`, marked 5 printer's errors).
 
 ## Leaf / page map
 - `p0000`–`p0003`: flyleaves / provenance inscriptions (omitted).
