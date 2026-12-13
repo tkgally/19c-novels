@@ -61,4 +61,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: sibyl-anon v1 — 0 to fix, 2 waived; to look at: hyphen-joins 9, folios 3, quote-balance 6, serial-commas 2 — tools@5f0c0c4f3 2026-12-12
+preflight PASS: sibyl-anon v2 — 0 to fix, 2 waived; to look at: hyphen-joins 9, folios 3, quote-balance 6, serial-commas 2 — tools@39f042f07 2026-12-13

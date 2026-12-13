@@ -1,7 +1,7 @@
 {
  "id": "sibyl-anon",
- "version": 1,
- "date": "2026-12-12",
+ "version": 2,
+ "date": "2026-12-13",
  "title": "The Sibyl",
  "subtitle": "A Novel",
  "short_title": "The Sibyl",
@@ -64,6 +64,11 @@
    "version": 1,
    "date": "2026-12-12",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-13",
+   "note": "Fixed erroneous italics on “La-” at the foot of Volume I p. 2 (p0005), which is printed roman before “dies,” on p. 3 (GitHub issue #8)."
   }
  ],
  "divisions": [
