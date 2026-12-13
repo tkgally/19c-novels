@@ -185,3 +185,4 @@
 | 2026-12-13 | `larger-faith-coulter` | 1 | 283 | 64,598 | Pro+Fallback+Flash | 271 | 3 | 2 (1 verified, 1 draft) | 4 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `juliet-grenville-brooke` | 1 | 569 | 103,221 | Pro+Fallback+Flash | 24 | 30 | 18 (14 verified, 4 draft; 1 overturn on 3x crop) | 54 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `broken-bonds-stafford` | 1 | 262 | 59,356 | Pro+Fallback+Flash | 237 | 17 | 13 (6 verified, 7 draft; 1 overturn on crop) | 21 | PASS (0 fix, 0 waived) |
+| 2026-12-13 | `some-little-of-the-angel-still-left-clay` | 1 | 242 | 56,232 | Pro+Fallback+Flash | 10 | 38 | 25 (12 verified, 12 draft, 1 neither; 2 crop fixes) | 33 | PASS (0 fix, 0 waived) |
