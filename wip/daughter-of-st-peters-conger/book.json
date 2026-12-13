@@ -1,0 +1,65 @@
+{
+ "id": "daughter-of-st-peters-conger",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "A Daughter of St. Peter’s",
+ "subtitle": "",
+ "short_title": "A Daughter of St. Peter’s",
+ "authors": [
+  {
+   "name": "Janet C. Conger",
+   "sort": "Conger, Janet C."
+  }
+ ],
+ "place": "Montreal",
+ "publisher": "John Lovell & Son",
+ "year": 1889,
+ "volumes": 1,
+ "edition_statement": "Montreal edition (1889)",
+ "setting": "Rome (St. Peter’s Basilica and the Sabine Hills), New York, and Catania",
+ "period": "Late 1880s",
+ "subjects": [
+  "Rome",
+  "St. Peter’s Basilica",
+  "American artists abroad",
+  "Italian clergy",
+  "secret parentage"
+ ],
+ "summary": "A first novel by Canadian writer Janet C. Conger, set chiefly in Rome in the late 1880s. Young American artist Vane Hamilton leaves New York to study painting in Rome, where he encounters Merlina, a sheltered young woman raised secretly among the San Pietrini workmen on the roof of St. Peter’s Basilica under the care of her foster-mother Natalia and the patronage of Cardinal Eugenio Grantini. After an attack leaves Vane injured and presumed dead by the American colony in Rome, he is nursed back to health at the basilica, uncovering Merlina’s secret parentage while his friend George Fairfax pursues a romance with an American visitor.",
+ "source": {
+  "ia_identifier": "daughterofstpete00cong",
+  "contributor": "Fisher - University of Toronto",
+  "hidden_leaves": [
+   0,
+   209
+  ]
+ },
+ "notes_on_text": [
+  "Transcribed from the 1889 Montreal edition printed by John Lovell & Son (dated on the copyright verso and in the Preface, “Windsor Hotel, Montreal, Sept. 3rd, 1889”; also issued in New York by J. W. Lovell in 1889 as A Daughter of St. Peter’s: A Novel).",
+  "A handwritten presentation inscription by the author at the top of the Dedication leaf (p0007) is omitted from the text.",
+  "Original 1889 spellings, punctuation, and italicization are retained as printed; unmistakable printer’s errors are corrected inline and recorded with their printed readings in the JSON edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface",
+   "title": "Preface"
+  }
+ ]
+}
