@@ -4,7 +4,7 @@ IA: `daughterofstpete00cong` (Fisher - University of Toronto; 210 leaves, 500 pp
 Eligibility: re-checked 2026-12-13 via `ia.py meta daughterofstpete00cong` and `data/queue.json`: original English novel published in 1889 (Montreal: John Lovell & Son, 1 vol.; also issued in New York by J. W. Lovell in 1889); complete 500 ppi scan with `_jp2.zip` (120.5 MB), `_djvu.txt`, and `_scandata.xml`; no free digital reading edition elsewhere; no post-1914 print edition (only 1889 editions and a 1981 CIHM microform record); published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cache uploaded, crops verified, draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`p0005-p0204`, 8 batches of 25 leaves)
+Stage reached: Stage 2 complete (200/200 Pro drafts checked & normalized; Stage 3 Flash verify batches prepared) | Next step: Stage 3 Gemini Flash second pass (`batch-01.md`–`batch-08.md`)
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -19,10 +19,10 @@ Stage reached: Stage 1 complete (scan verified, Drive cache uploaded, crops veri
 - `p0009`: Preface (`PREFACE.`, signed `WINDSOR HOTEL, MONTREAL, Sept. 3rd, 1889.`)
 - `p0010`: blank verso of Preface
 - `p0011`–`p0204`: body text, pp. [3]–196 (`printed_page = leaf - 8`, 194 leaves, 30 chapters, `THE END.` on `p0204` / p. 196):
-  - Ch. I `p0011` (p. [3]) · Ch. II `p0021` (p. 13) · Ch. III `p0025` (p. 17) · Ch. IV `p0035` (p. 27) · Ch. V `p0044` (p. 36)
-  - Ch. VI `p0050` (p. 42) · Ch. VII `p0056` (p. 48) · Ch. VIII `p0064` (p. 56) · Ch. IX `p0072` (p. 64) · Ch. X `p0079` (p. 71)
+  - Ch. I `p0011` (p. [3]) · Ch. II `p0020` (p. 12) · Ch. III `p0025` (p. 17) · Ch. IV `p0034` (p. 26) · Ch. V `p0044` (p. 36)
+  - Ch. VI `p0050` (p. 42) · Ch. VII `p0056` (p. 48) · Ch. VIII `p0064` (p. 56) · Ch. IX `p0072` (p. 64) · Ch. X `p0078` (p. 70)
   - Ch. XI `p0081` (p. 73) · Ch. XII `p0085` (p. 77) · Ch. XIII `p0092` (p. 84) · Ch. XIV `p0097` (p. 89) · Ch. XV `p0101` (p. 93)
-  - Ch. XVI `p0107` (p. 99) · Ch. XVII `p0115` (p. 107) · Ch. XVIII `p0118` (p. 110) · Ch. XIX `p0123` (p. 115) · Ch. XX `p0131` (p. 123)
+  - Ch. XVI `p0107` (p. 99) · Ch. XVII `p0115` (p. 107) · Ch. XVIII `p0118` (p. 110) · Ch. XIX `p0127` (p. 119) · Ch. XX `p0131` (p. 123)
   - Ch. XXI `p0135` (p. 127) · Ch. XXII `p0143` (p. 135) · Ch. XXIII `p0151` (p. 143) · Ch. XXIV `p0156` (p. 148) · Ch. XXV `p0167` (p. 159)
   - Ch. XXVI `p0169` (p. 161) · Ch. XXVII `p0173` (p. 165) · Ch. XXVIII `p0187` (p. 179) · Ch. XXIX `p0189` (p. 181) · Ch. XXX `p0199` (p. 191)
 - `p0205`: blank rear flyleaf
@@ -48,6 +48,7 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`), automated pi
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, prep, check, cache, crops, batch prep) | 2026-12-13 | main (`st-peters`) | p0000–p0209 (210 leaves; transcribe p0005–p0204) | 200 transcription leaves -> 8 draft batches (`batch-01.md`–`batch-08.md`, 25 leaves each) |
+| Stage 2 (draft, check, normalize) | 2026-12-13 | Gemini Pro (`pro`) | p0005–p0204 (200 leaves) | 200/200 complete, 0 missing, 0 recitation blocks; `normalize.py` updated 65 files; 0 folio/illegible issues; 8 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
