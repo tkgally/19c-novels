@@ -1,0 +1,4 @@
+{"find": "you are <i>not</i> singular;", "replace": "you are not singular;"}
+{"find": "dare say <i>my</i> friends", "replace": "dare say my friends"}
+{"find": "I <sc>must</sc> have", "replace": "I MUST have"}
+{"find": "<i>heaven!</i>”", "replace": "<i>heaven</i>!”"}

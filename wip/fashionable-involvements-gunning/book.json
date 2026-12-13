@@ -47,7 +47,9 @@
  },
  "omitted_from_reading": "The half-titles of both volumes and the title page of Volume II are in the JSON only.",
  "notes_on_text": [
-  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords and printer’s signatures have been omitted."
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords and printer’s signatures have been omitted.",
+  "In Volume I, a misimposed spread transposes printed pp. 166 and 167 (with p. 167 misnumbered 165 on leaf p0176); the reading order has been restored to p. 165 (p0175), p. 166 (p0177), p. 167 (p0176), and p. 168 (p0178) via leaf_order.",
+  "Running opening quotation marks repeated down the left margin of quoted letters have been normalized to modern multi-paragraph quotation conventions."
  ],
  "history": [
   {
@@ -55,6 +57,9 @@
    "date": "2026-12-13",
    "note": "First publication."
   }
+ ],
+ "leaf_order": [
+  ["p0177", "p0176"]
  ],
  "divisions": [
   {"at": "p0011", "kind": "front", "reading": false, "title": "Half-title (Volume I)"},

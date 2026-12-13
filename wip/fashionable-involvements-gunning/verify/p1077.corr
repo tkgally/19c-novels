@@ -1,0 +1,3 @@
+{"find": "expect <i>this!</i>” said", "replace": "expect <i>this</i>!” said"}
+{"find": "is my <i>own!</i>—between", "replace": "is my <i>own</i>!—between"}
+{"find": "at variance.", "replace": "at variance.."}

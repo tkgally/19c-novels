@@ -1,0 +1,3 @@
+{"find": "<sc>serious</sc>", "replace": "SERIOUS"}
+{"find": "fix it in <i>my</i> family,”", "replace": "fix it in my family,”"}
+{"find": "driving <i>furiously!</i>”", "replace": "driving <i>furiously</i>!”"}
