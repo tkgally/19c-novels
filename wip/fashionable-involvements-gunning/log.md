@@ -4,7 +4,7 @@ IA: `bib_fict_6722378_1` (Vol. I, 268 leaves) and `bib_fict_6722378_2` (Vol. II,
 Eligibility: re-checked 2026-12-13 (see `data/queue.json`): 1800 Dublin two-volume edition by Mrs. Susannah Gunning (c. 1740–1800), complete 360 ppi IA scans with `_jp2.zip`, no free digital reading edition elsewhere, no post-1914 non-POD print edition.
 
 ## Status
-Stage reached: Stage 1 complete | Next step: Stage 2 (Pro drafting)
+Stage reached: Stage 2 complete | Next step: Stage 3 (Flash second-pass verification + blind Pro judge)
 
 ## Page map
 Volume I (`bib_fict_6722378_1`, offset 0, `p0000`–`p0267`):
@@ -16,7 +16,7 @@ Volume I (`bib_fict_6722378_1`, offset 0, `p0000`–`p0267`):
 - `p0012`: blank verso
 - `p0013`: Vol. I title page ("... VOL. I. DUBLIN: PRINTED BY D. GRAISBERRY, FOR P. WOGAN, P. BYRNE, W. PORTER, J. RICE, AND G. FOLINGSBY. 1800.")
 - `p0014`: blank verso
-- `p0015`–`p0261`: body text, Chap. I (unnumbered p. [5]) through p. 251 ("END OF THE FIRST VOLUME."), continuous pagination with zero gaps
+- `p0015`–`p0261`: body text, Chap. I (unnumbered p. [5]) through p. 251 ("END OF THE FIRST VOLUME."), continuous pagination with zero gaps (note: misimposed/transposed spread at `p0176`–`p0177` noted during Stage 2 drafting — to be verified and ordered via `leaf_order` in Stage 4)
 - `p0262`–`p0266`: blank endpapers and back cover
 - `p0267`: colour card
 
@@ -44,6 +44,7 @@ Scan check: all 13 contact sheets (`sheet-01.jpg`–`sheet-13.jpg`), paper-exten
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch/prep/sheets/Drive/cover) | 2026-12-13 | — | 514 leaves | 15 parts (112.0 MB) uploaded to Drive folder `1xG80rZxX40ehhmuhNEr2tO--FEH8wo26`; `images/cover.jpg` (543×1000) verified |
+| Stage 2 (Pro draft + normalize) | 2026-12-13 | `gemini-4-neon-medium` | 479 | 479/479 complete, 0 recitation blocks; `normalize.py` changed 110 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
