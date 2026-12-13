@@ -26,7 +26,7 @@
   "Music",
   "Courtship"
  ],
- "summary": "Mary Dummett Nauman (1839–1920) published this first-person domestic novel in Philadelphia in 1869, noting in her preface that it grew from a short magazine story begun nearly three years earlier. Set in the American town of Fairfield, it follows Sidney Elliott after her physician father’s bank failure and sudden death leave her and her mother in straitened circumstances. Supporting the household by teaching music, Sidney enters local society, forms friendships and rivalries around Will Cameron and Meta Gray, and navigates courtship, misunderstanding, and authorship before reaching a settled life with Dr. Hugh Ralston.",
+ "summary": "Mary Dummett Nauman (1839–1920) published this first-person domestic novel in Philadelphia in 1869, noting in her preface that it grew from a short magazine story begun nearly three years earlier. Set in the inland American town of Fairfield, it follows Sidney Elliott after her physician father’s bank failure and sudden death leave her and her mother in straitened circumstances. Supporting the household by teaching music, Sidney enters local society, navigates friendships and rivalries involving Will Cameron and Meta Gray, and turns to authorship before reaching a settled life with Dr. Hugh Ralston.",
  "source": {
   "ia_identifier": "sidneyelliottnov00naum",
   "contributor": "The Library of Congress",
@@ -36,7 +36,10 @@
   "p0011-1"
  ],
  "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "In the Preface (p. vii) and three chapters opening with dialogue (Chapters VII, XII, and XX), the 1869 printer’s omission of an opening quotation mark before the two-line drop capital is retained as printed.",
+  "In the printed table of contents (preserved in the JSON only), Chapter X is titled “Friendly Discussions” (printed as “Friendly Discussion” in the chapter heading on p. 60) and Chapter XI is listed at p. 65 (it begins on p. 66)."
+ ],
  "history": [
   {
    "version": 1,

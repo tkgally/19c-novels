@@ -3431,9 +3431,11 @@
    "images": 252,
    "setting": "Mid-Atlantic United States",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English novel published in 1869 (Philadelphia: Claxton, Remsen & Haffelfinger, 1 vol., first ed.; Mary Dummett Nauman, 1839–1920). Complete 300 ppi Library of Congress scan on Internet Archive (sidneyelliottnov00naum: 252 images, Preface + text pp. [1]–235 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv holds only Eva’s Adventures in Shadow-Land), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search (“It is a wonder you acknowledge I know a little of the game”). Open Library (OL17641697W / OL7859664W) and Google Search (incl. scholarly reprint checks) show only the 1869 edition and a 1970 Lost Cause Press microform record, no post-1914 print edition or free digital reading text. Published 1869 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-13"
+   "started": "2026-12-13",
+   "version": 1,
+   "published": "2026-12-13"
   },
   {
    "slug": "broken-bonds-stafford",
