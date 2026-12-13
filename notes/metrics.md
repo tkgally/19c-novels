@@ -178,3 +178,4 @@
 | 2026-12-13 | `empress-bennett` | 1 | 666 | 93,940 | Pro+Flash | 0 | 103 | 66 (19 verified, 47 draft) | 27 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `stumbling-block-harper` | 1 | 272 | 57,556 | Pro+Fallback+Flash | 240 | 114 | 90 (1 verified, 89 draft) | 4 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `fashionable-involvements-gunning` | 1 | 514 | 87,247 | Pro+Flash | 0 | 479 verified (0 skipped) | 96 (19 verified, 77 draft) | 44 | PASS (0 fix, 0 waived) |
+| 2026-12-13 | `college-chums-lister` | 1 | 612 | 84,269 | Pro+Flash | 0 | 41 | 32 (14 verified, 18 draft) | 35 | PASS (0 fix, 0 waived) |

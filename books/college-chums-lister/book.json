@@ -1,0 +1,91 @@
+{
+ "id": "college-chums-lister",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "The College Chums",
+ "subtitle": "A Novel",
+ "short_title": "The College Chums",
+ "authors": [
+  {
+   "name": "Charles Lister",
+   "sort": "Lister, Charles"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. C. Newby",
+ "year": 1845,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "England (Oxford, country estates, and London)",
+ "period": "Mid-nineteenth century",
+ "subjects": [
+  "Oxford University",
+  "friendship",
+  "English gentry",
+  "courtship"
+ ],
+ "summary": "First published in two volumes in 1845, Charles Lister’s novel follows two former Eton schoolfellows, George Saville—heir presumptive to the Earldom of Glencurry—and Henry Dormer, from their undergraduate days at Oxford through country-house visits, hunting meets, Ascot races, and London society. At Oxford, Dormer falls into gambling under the influence of an older acquaintance, Smith, threatening his engagement to Lady Emily Graham, while Saville becomes attached to Dormer’s sister Edith. In the second volume, a hunting accident brings Saville into the household of the widowed Mr. Woodville and his daughter Emily, leading to an elopement, a duel, a criminal trial, and lasting consequences for both families.",
+ "source": {
+  "ia_identifier": "collegechumsnove01list",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [0, 305, 306, 307, 308, 309],
+  "items": [
+   {
+    "ia_identifier": "collegechumsnove01list",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 305, 306, 307, 308, 309],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "collegechumsnove02list",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 297, 298, 299, 300, 301],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "keep_hyphens": [
+  "p0079",
+  "p0081"
+ ],
+ "omitted_from_reading": "The Volume II title page and printer’s colophon are in the JSON only.",
+ "notes_on_text": [
+  "The two volumes of the 1845 first edition are presented here as a single digital volume divided into Volume I and Volume II, retaining each volume’s own chapter numbering. In Volume II, the printed chapter numbering skips Chapters X and XIII, running from Chapter IX to Chapter XI and from Chapter XII to Chapter XIV; the printed numbers are retained.",
+  "Unmistakable printer’s errors (turned or dropped letters, repeated words at line or page breaks, missing full stops, and plainly missing or stray quotation marks) are corrected and recorded in the JSON; nineteenth-century spellings and punctuation are otherwise preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1290",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  }
+ ]
+}
