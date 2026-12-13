@@ -3321,8 +3321,9 @@
    "images": 608,
    "setting": "England (university, country estates, and Grosvenor Square, London)",
    "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-13: original English novel published in 1845 (London: T. C. Newby, 2 vols., first ed.). Complete 400 ppi University of California Libraries scans on IA with _jp2.zip (collegechumsnove01list: 308 images, pp. 2–290; collegechumsnove02list: 300 images, pp. 2–281 ending cleanly “THE END.”; zero pagination gaps and zero internal Delete leaves in either _scandata.xml; only cover/back deletes [0, 305] and [0, 297]). Prose sampled from middle of both volumes’ _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL2429500W, 1 edition) and Google Search (incl. quoted-phrase checks) show only the 1845 edition and POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1845 (before 1914), satisfying Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1845 (London: T. C. Newby, 2 vols., first ed.). Complete 400 ppi University of California Libraries scans on IA with _jp2.zip (collegechumsnove01list: 308 images, pp. 2–290; collegechumsnove02list: 300 images, pp. 2–281 ending cleanly “THE END.”; zero pagination gaps and zero internal Delete leaves in either _scandata.xml; only cover/back deletes [0, 305] and [0, 297]). Prose sampled from middle of both volumes’ _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL2429500W, 1 edition) and Google Search (incl. quoted-phrase checks) show only the 1845 edition and POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1845 (before 1914), satisfying Rule 5.",
+   "started": "2026-12-13"
   },
   {
    "slug": "thelamont-anon",
