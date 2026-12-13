@@ -3530,6 +3530,186 @@
    "started": "2026-12-13",
    "version": 1,
    "published": "2026-12-13"
+  },
+  {
+   "slug": "loves-of-carmi-and-iphis-anon",
+   "title": "The Loves of Carmi and Iphis: A Novel, Founded on the Story of Jephtha’s Vow",
+   "author": "Anonymous",
+   "year": 1762,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_the-loves-of-carmi-and-i_1762",
+   "images": 146,
+   "setting": "Gilead and ancient Israel",
+   "period": "Biblical antiquity (era of the Judges)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published anonymously in 1762 (London: Printed for J. Denham, and sold by T. Field, Pater-noster Row, 1 vol.). Complete 800 ppi Internet Archive Eighteenth-Century scan (bim_eighteenth-century_the-loves-of-carmi-and-i_1762: 146 images, continuous pagination pp. [1]–143 ‘FINIS.’ plus Errata leaf; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Chawton House, Penn Online Books Page, or Google quoted-phrase search (“valleys inchant with a serene aspect”, “precariousness of all human possessions” “Carmi”). Open Library and Google Search show only the 1762 London edition, with no post-1914 print edition or free digital reading text. Published 1762 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "fine-lady-briscoe",
+   "title": "The Fine Lady: A Novel",
+   "author": "Sophia Briscoe",
+   "year": 1772,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_2"
+    }
+   ],
+   "images": 542,
+   "setting": "Cornwall, English country estates (Herbert Hall and Woodley Park), and London",
+   "period": "Late 18th century (c. 1770s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English epistolary novel published anonymously (“By the Author of Miss Melmoth”) in 1772 (London: Printed for T. Lowndes, No. 77, Fleet-Street, 2 vols., first ed.; by Sophia Briscoe, fl. 1771–1772). Complete 800 ppi Internet Archive Eighteenth-Century scans of both volumes (bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_1: 267 images, pp. [1]–264; 1772_2: 275 images, pp. [1]–264 ending “Your’s only, CHARLES SOMERVILLE.” followed by T. Lowndes’s 3-leaf book catalogue matching ESTC collation; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Chawton House, Penn Online Books Page, or Google quoted-phrase search (“may you never entertain a passion” “Briscoe”). Open Library (OL12013507W) and Google Search show only the 1772 Lowndes edition and Gale ECCO POD scan replicas (2010, 2018), no post-1914 reset print edition or free digital reading text. Published 1772 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "history-of-tom-weston-brewer",
+   "title": "The History of Tom Weston: A Novel, After the Manner of Tom Jones",
+   "author": "George Brewer",
+   "year": 1791,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-history-of-tom-westo_brewer-george_1791_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-history-of-tom-westo_brewer-george_1791_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-history-of-tom-westo_brewer-george_1791_2"
+    }
+   ],
+   "images": 509,
+   "setting": "Rural England and London",
+   "period": "Late 18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English comic novel published in 1791 (London: Printed for the Author, and published by T. Hookham, No. 147, New Bond Street, 2 vols., first ed.; by George Brewer, Esq., of the Royal Navy, b. 1766). Complete 800 ppi Internet Archive Eighteenth-Century scans of both volumes (bim_eighteenth-century_the-history-of-tom-westo_brewer-george_1791_1: 242 images, pp. [1]–228 ‘FINIS.’; 1791_2: 267 images, pp. [1]–261 ‘FINIS.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“knight errantry fled” “Tom Weston”). Open Library (OL3714330W) and Google Search show only the 1791 Hookham edition and Gale ECCO / Creative Media Partners POD scan replicas (2018), no post-1914 reset print edition or free digital reading text. Published 1791 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "la-belle-sauvage-lyttleton",
+   "title": "La Belle Sauvage, or A Progress through the Beau-Monde",
+   "author": "Mr. Lyttleton",
+   "year": 1803,
+   "volumes": 2,
+   "ia": "labellesauvageor01lytt",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "labellesauvageor01lytt"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "labellesauvageor02lytt"
+    }
+   ],
+   "images": 566,
+   "setting": "London and English spa towns",
+   "period": "Early 19th century (c. 1800s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English epistolary satirical novel published in 1803 (London: Printed at the Minerva-Press, for Lane and Newman, Leadenhall-Street, 2 vols., first ed.; by “Mr. Lyttleton, Author of The Follies of Fashion, Lottery of Life, &c.”, catalogued as M. Lyttleton). Complete 500 ppi UIUC scans of both volumes on Internet Archive (labellesauvageor01lytt: 298 images, pp. [1]–260 ‘END OF VOL. I.’; labellesauvageor02lytt: 268 images, pp. [1]–246 ‘FINIS.’ + Minerva-Press colophon; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Chawton House, Penn Online Books Page, or Google quoted-phrase search (“progress through the beau-monde” “Lyttleton”). Open Library (OL15312495W / OL32890270W) and Google Search show only the 1803 Minerva-Press edition and Forgotten Books / Gale NCCO / Creative Media Partners POD scan replicas (2015–2018), no post-1914 reset print edition or free digital reading text. Published 1803 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "like-master-like-man-palmer",
+   "title": "Like Master Like Man: A Novel",
+   "author": "John Palmer, Jun.",
+   "year": 1811,
+   "volumes": 2,
+   "ia": "likemasterlikema01palm",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "likemasterlikema01palm"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "likemasterlikema02palm"
+    }
+   ],
+   "images": 550,
+   "setting": "Rural England and London",
+   "period": "Early 19th century (Regency England)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published posthumously in 1811 with a preface by George Colman, the Younger (London: Printed for the relief of the author’s widow, and sold by W. Earle, 2 vols., first ed.; by “the late John Palmer, of the Theatre Royal, in the Haymarket” — John Palmer, Jun., 1776–1809; note IA metadata erroneously links his father’s dates 1742?–1798). Complete 500 ppi UIUC scans of both volumes on Internet Archive (likemasterlikema01palm: 312 images, pp. [1]–261 ‘End of vol. I.’; likemasterlikema02palm: 238 images, pp. [1]–213 ‘THE END.’; zero scandata pagination gaps, _jp2.zip present for both; Vol. II scandata Delete leaves 60–61 verified to fall cleanly between numbered pp. 47 and 48 with zero skipped pages). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Chawton House, Penn Online Books Page, or Google quoted-phrase search (“filial obedience is engender'd by affection”, “Stanley became a rational being” “Palmer”). Open Library (OL15605862W / OL10506300W) and Google Search (incl. site:valancourtbooks.com, which reprinted only his 1796 gothic novel The Mystery of the Black Tower) show only the 1811 Earle edition and Forgotten Books / Creative Media Partners POD scan replicas, no post-1914 reset print edition or free digital reading text. John Palmer, Jun. (1776–1809) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "state-prisoner-boyle",
+   "title": "The State Prisoner: A Tale of the French Regency",
+   "author": "Mary Louisa Boyle",
+   "year": 1837,
+   "volumes": 2,
+   "ia": "stateprisonertal01boyl",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "stateprisonertal01boyl"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "stateprisonertal02boyl"
+    }
+   ],
+   "images": 644,
+   "setting": "Périgueux, Bordeaux, Paris, and Normandy, France",
+   "period": "1718 (French Regency under Philippe d’Orléans)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English historical novel published in 1837 (London: Saunders and Otley, Conduit Street, 2 vols., first ed.; by Mary Louisa Boyle, 1810–1890; also issued Philadelphia: Carey, Lea & Blanchard, 1838). Complete 500 ppi UIUC scans of both volumes on Internet Archive (stateprisonertal01boyl: 324 images, pp. [1]–302 ‘END OF VOL. I.’; stateprisonertal02boyl: 320 images, pp. [1]–304 ‘FINIS.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Chawton House, Penn Online Books Page, or Google quoted-phrase search (“you will gain intelligence of every one's proceedings”, “finish the sentence, noble Chatelaine”). Open Library (OL6718805W) and Google Search show only the 1837–1838 editions and Arkose Press / Creative Media Partners POD scan replicas (2010–2016), no post-1914 reset print edition or free digital reading text. Mary Louisa Boyle (1810–1890) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "constance-brown",
+   "title": "Constance; or, The Merchant’s Daughter: A Tale of Our Times",
+   "author": "John Walker Brown",
+   "year": 1841,
+   "volumes": 1,
+   "ia": "constanceormerch00browiala",
+   "images": 172,
+   "setting": "New York City and the Hudson Valley",
+   "period": "Early 1840s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English domestic novel published anonymously in 1841 (copyright 1840; New York: Gould, Newman, and Saxton; Boston: Ives and Dennet, 1 vol., first ed.; by Rev. John Walker Brown, 1814–1849). Complete 400 ppi University of California (UCLA) scan on Internet Archive (constanceormerch00browiala: 172 images, continuous pagination pp. [9]–160 concluding cleanly with “the green pastures and the still waters.”; _page_numbers.json shows zero gaps, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“seeking true rest and finding none” “Constance” “Brown”, “bird of Paradise may be beautiful and lustrous in the desert”). Open Library (OL15939829W) and Google Search show only the 1841 edition and Kessinger / HardPress / Creative Media Partners POD scan replicas (2007–2023), no post-1914 reset print edition or free digital reading text. John Walker Brown (1814–1849) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "berenice-de-lesdernier",
+   "title": "Berenice: A Novel",
+   "author": "Emily Pierpont De Lesdernier",
+   "year": 1856,
+   "volumes": 1,
+   "ia": "berenicenovel00delerich",
+   "images": 348,
+   "setting": "Passamaquoddy Bay, Maine and New England",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English first-person novel published anonymously in 1856 (Boston: Phillips, Sampson & Company, 1 vol., first ed.; by Emily Pierpont De Lesdernier). Complete 500 ppi University of California (UC Davis) scan on Internet Archive (berenicenovel00delerich: 348 images, continuous pagination pp. [7]–332 concluding cleanly with “for whom this eventful story has been written.”; _page_numbers.json shows zero gaps, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page; Google quoted-phrase search (“Passamaquoddy cradles its friendly waters”) finds only a raw IA Google-scan PDF mirrored on Wikimedia Commons (not a formatted reading edition). Open Library (OL7724888W / OL13135768W) and Google Search show only the 1856 Phillips, Sampson edition and Kessinger / Buchanan Press / Forgotten Books POD scan replicas (2007–2018), no post-1914 reset print edition or free digital reading text. Published 1856 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "bread-and-wine-king",
+   "title": "Bread and Wine: A Story of Graubünden",
+   "author": "Maude Egerton King",
+   "year": 1902,
+   "volumes": 1,
+   "ia": "breadwinestoryof00king",
+   "images": 220,
+   "setting": "Sertig Dörfli, Frauenkirch, and Davos, Graubünden, Switzerland",
+   "period": "Late 19th / early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1902 (Boston and New York: Houghton, Mifflin and Company / The Riverside Press, 1 vol., first ed.; by Maude Egerton King, 1867–1927). Complete 500 ppi Boston Public Library scan on Internet Archive (breadwinestoryof00king: 220 images, continuous pagination pp. [1]–191 ending “came down upon Sertig Dörfli.” followed by Riverside Press colophon and Houghton Mifflin ads; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv holds only her translations/appreciation in Peter Rosegger’s The Forest Farm), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search (“while the neighbors were carrying Andres”, “just as I hurt Uschi with bread and wine”). Open Library (OL7838461W / OL19803375W) and Google Search show only the 1902 edition and Kessinger / Read Books POD scan replicas (2010–2011), no post-1914 reset print edition or free digital reading text. Maude Egerton King (1867–1927) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "ten-thousand-on-a-life-caldwell",
+   "title": "Ten Thousand on a Life: A Novel",
+   "author": "William A. Caldwell",
+   "year": 1905,
+   "volumes": 1,
+   "ia": "tenthousandonlif00cald",
+   "images": 202,
+   "setting": "Chicago, Ohio, Boston, and Washington, D.C.",
+   "period": "Early 20th century (c. 1900s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1905 (New York and Washington: The Neale Publishing Company, 1 vol., first ed.; by William Alexander Caldwell, M.D., copyright 1905 by L. Kate Caldwell). Complete 300 ppi Library of Congress copyright-deposit scan on Internet Archive (tenthousandonlif00cald: 202 images, continuous pagination pp. [7]–193 concluding cleanly with “which is Ten Thousand on a Life, paid in advance.”; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“company has authorized me to give you one thousand dollars” “Downing”). Open Library (OL12189264W) and Google Search show only the 1905 Neale Publishing Company edition, no post-1914 print edition or free digital reading text. Published 1905 (before 1914) -> Rule 5 met."
   }
  ],
  "rejected": [
@@ -4441,6 +4621,34 @@
    "year": 1911,
    "ia": "wayofwomannovel00ramsiala",
    "why": "US title of Rina Ramsay’s Barnaby, which already has a free digital reading edition on Project Gutenberg (eBook #36699, confirmed via quoted-phrase match)."
+  },
+  {
+   "title": "The Modern Fine Gentleman: A Novel",
+   "author": "Anonymous",
+   "year": 1774,
+   "ia": "bim_eighteenth-century_the-modern-fine-gentlema_1774_1",
+   "why": "Rule 4 (checked 2026-12-13): scholarly facsimile edition published post-1914 by Garland Publishing (1974; Open Library OL19137776W)."
+  },
+  {
+   "title": "Caroline; or, The Diversities of Fortune: A Novel",
+   "author": "Anne Hughes",
+   "year": 1787,
+   "ia": "bim_eighteenth-century_caroline-or-the-divers_hughes-mrs-anne_1787_1",
+   "why": "Rule 3 (checked 2026-12-13): free formatted digital reading edition hosted by Chawton House Library Novels Online (chawtonhouse.org/wp-content/uploads/2012/06/Caroline-or-the-Diversities-of-Fortune.pdf)."
+  },
+  {
+   "title": "Cynthia; with the Tragical Account of the Unfortunate Loves of Almerin and Desdemona",
+   "author": "Anonymous [An English Hand]",
+   "year": 1750,
+   "ia": "bim_eighteenth-century_cynthia-with-the-tragic_english-hand_1750",
+   "why": "Rule 2 (checked 2026-12-13): 1750 reprint of a novel first published in London in 1687 (Printed by R. Holt for T. Passinger and R. Fenner, ESTC R30287 / Open Library OL17776293W), prior to the 1700–1913 eligibility window."
+  },
+  {
+   "title": "Robergia: A Story of Old England",
+   "author": "Richard Yerkes Cook",
+   "year": 1905,
+   "ia": "robergiastoryofo00cook",
+   "why": "Rule 1 (checked 2026-12-13): Library of Congress scan on Internet Archive lacks a _jp2.zip or _jp2.tar page-image archive."
   }
  ]
 }
