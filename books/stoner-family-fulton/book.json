@@ -1,0 +1,53 @@
+{
+ "id": "stoner-family-fulton",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "The Stoner Family",
+ "subtitle": "",
+ "short_title": "The Stoner Family",
+ "authors": [
+  {
+   "name": "Samuel Fulton",
+   "sort": "Fulton, Samuel"
+  }
+ ],
+ "place": "New York, London, and Montreal",
+ "publisher": "The Abbey Press",
+ "year": 1901,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Boston, Chicago, and Oakland, Oregon",
+ "period": "Late nineteenth century",
+ "subjects": [
+  "American fiction",
+  "Oregon",
+  "Family life",
+  "Courtship"
+ ],
+ "summary": "Samuel Fulton published this domestic novel with the Abbey Press in 1901. Opening in Boston, where young Edward Stoner is ruined by the collapse of his father’s firm and separates from his cousin Helen, the narrative moves west to Oakland, Oregon. There his wealthy uncle, Farmer Stoner, keeps house with his twin daughters, Alice and Lucy, and his outspoken servant Charity. The arrival of Edward and Helen, the widow Pepper’s designs on Farmer Stoner, and the rival courtships of Jacob Pepper, Doctor Little, and a newcomer named Devine entangle the extended household in scheming, elopement, and reconciliation.",
+ "source": {
+  "ia_identifier": "stonerfamilyanov00fult",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   283
+  ]
+ },
+ "notes_on_text": [
+  "The eighth chapter (p. 78) is misnumbered “VII.” in the original print, duplicating the preceding chapter; it is corrected to “VIII.” here, while the single chapter headed “Chapter XIV.” (p. 139) is kept as printed alongside the bare Roman numerals of the other chapters.",
+  "Twenty-five unmistakable printer’s errors (dropped or wrong-sort letters, missing or stray quotation marks, and line-end periods set for commas) are corrected and recorded in the JSON; the novel’s rural and German-American dialect spellings are kept exactly as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  }
+ ]
+}
