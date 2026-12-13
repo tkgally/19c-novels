@@ -4,7 +4,7 @@ IA: `stumblingblockno00harpiala` (University of California Libraries; 272 leaves
 Eligibility: re-checked 2026-12-13 (see `data/queue.json`): original English novel published in 1912 (Boston: privately printed by the author in a limited edition, 1 vol., first ed.; Henry Howard Harper, 1871–1953). Complete 400 ppi UC Libraries scan (`_jp2.zip` present), no free digital reading edition elsewhere, no post-1914 print edition (POD scan replicas only), published before 1914.
 
 ## Status
-Stage reached: Stage 2 complete (252/252 pages drafted & normalized: 11 direct Pro + 1 frontispiece plate + 240 Tesseract/Pro OCR fallback, 0 folio mismatches) | Next step: Stage 3 Flash verification (`gemini-3.8-flash-tiered`).
+Stage reached: Stage 3 complete (252/252 Flash verified, 90 spots on 44 pages blind-judged by Pro, all 24 unjudged Flash `[[cont]]`/italic edits checked on scans and reverted) | Next step: Stage 4 `preflight.py`, `observe` crop checks, `worddiff.py`, `book.json` summary, and visual HTML check.
 
 ## Page map
 - `p0001`: front cover (dark cloth, no readable title)
@@ -35,6 +35,7 @@ Scan check: all 7 contact sheets, pixel-extent height scan across all 272 leaves
 |---|---|---|---|---|
 | Stage 1 (scan & cache) | 2026-12-13 | — | 272 | Drive folder `1ll3OnvWvJHdsuoPa87W-YTial68KxpZz` (7 parts, 48.3 MB); `cover.jpg` + `p0010-1.jpg` verified |
 | Stage 2 (draft + fallback) | 2026-12-13 | `gemini-4-neon-medium` + Tesseract fallback | 252 | 11 direct Pro (`p0007`, `p0013`–`p0015`, `p0069`–`p0075`), 1 plate (`p0010`), 240 OCR fallback (`p0017`–`p0068`, `p0076`–`p0263`); 252/252 complete, 0 folio mismatches |
+| Stage 3 (verify + blind judge) | 2026-12-13 | `gemini-3.8-flash-tiered` + `gemini-4-neon-medium` judge | 252 | 114 Flash corr applied (0 skipped, 0 length outliers); 90 spots on 44 pages judged (`draft: 89, verified: 1`); all 24 unjudged Flash `[[cont]]`/italic edits checked on scans and reverted |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
