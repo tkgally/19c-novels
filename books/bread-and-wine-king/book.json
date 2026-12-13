@@ -1,0 +1,80 @@
+{
+ "id": "bread-and-wine-king",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "Bread and Wine",
+ "subtitle": "A Story of Graubünden",
+ "short_title": "Bread and Wine",
+ "authors": [
+  {
+   "name": "Maude Egerton King",
+   "sort": "King, Maude Egerton",
+   "born": 1867,
+   "died": 1927
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1902,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Sertig Dörfli, Frauenkirch, and Davos, Graubünden, Switzerland",
+ "period": "Late 19th century",
+ "subjects": [
+  "Graubünden",
+  "Swiss village life",
+  "marriage",
+  "reconciliation",
+  "mountain farming"
+ ],
+ "summary": "Maude Egerton King (1867–1927), an English writer, set this short novel in the Swiss canton of Graubünden. Christian Valär, a burgher of Frauenkirch who drives visitors along the mountain roads near Davos, marries Ursula Engi after his first sweetheart, Barbara Bandlin, weds a wealthier neighbor. Years later, when Barbara’s husband is killed in a fall just as she bears a daughter, Ursula’s sharp words about Christian’s old attachment spark a bitter estrangement as she and their children move to the summer pastures of Sertig Dörfli. While Ursula learns to care for Barbara and her infant and bakes a fruit cake as a peace-offering, Christian broods at the Davos inn until their young son Peterli’s solitary journey brings husband and wife toward reconciliation.",
+ "source": {
+  "ia_identifier": "breadwinestoryof00king",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   219
+  ]
+ },
+ "ornaments": [
+  "p0009-1"
+ ],
+ "omitted_from_reading": "The front dust jacket, front cloth cover, endpapers, printed table of contents, printer’s colophon, and rear dust jacket advertisement are omitted from the reading editions (the printed table of contents and colophon are preserved in the JSON).",
+ "notes_on_text": [
+  "The title page prints “Graubunden” without an umlaut in blackletter type, while the introduction and narrative print “Graubünden”.",
+  "Direct Gemini Pro drafting completed 11 leaves (p0009–p0014, p0034–p0038) before encountering platform recitation blocks; the remaining 191 leaves (p0015–p0033, p0039–p0210) were drafted via the local Tesseract and Gemini Pro JSONL correction fallback (0 skipped patches) and then verified independently across all 202 leaves by Gemini Flash and blind Gemini Pro judging."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface",
+   "title": "Introduction"
+  },
+  {
+   "at": "p0210",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  }
+ ]
+}
