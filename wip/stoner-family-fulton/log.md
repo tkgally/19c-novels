@@ -4,7 +4,7 @@ IA: `stonerfamilyanov00fult` (The Library of Congress; 284 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-13 (`data/queue.json`, `ia.py meta`, Google Search): original English novel published in 1901 (New York, London, and Montreal: The Abbey Press, 1 vol., first ed.; copyright May 16, 1901). Complete 300 ppi Library of Congress scan (`_jp2.zip` present, 284 leaves, continuous printed pagination pp. 5–275 ending `THE END.`), no free digital reading edition elsewhere (Gutenberg, Standard Ebooks, Wikisource, Faded Page, Penn Online Books Page), no post-1914 print edition (1978 microfilm only), published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cached, cover cropped, Stage 2 draft batches prepared) | Next step: Stage 2 Pro drafting batches (`p0005-p0277`, 11 batches).
+Stage reached: Stage 2 complete & normalized (`273/273`, 0 blocks, 0 folio issues); Stage 3 verify batches prepared | Next step: Stage 3 Flash verify batches (`batch-01.md`–`batch-11.md`).
 
 ## Page map
 - `p0000`: colour card (`hidden` in scandata)
@@ -57,6 +57,7 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`), pure-PIL pix
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (scan & cache) | 2026-12-13 | — | 284 | Drive folder `15r3UdFL6JJZv2D4K6dx4YM8EsOQPUkKP` (8 parts, 58.0 MB); `cover.jpg` verified; 11 draft batches prepared (`p0005-p0277`) |
+| Stage 2 (draft) | 2026-12-13 | Pro (`Model: "pro"`) | 273 | 273/273 complete, 0 recitation blocks, 100 normalized, 0 folio issues, 0 `〓`, all 22 chapter headings intact; 11 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
