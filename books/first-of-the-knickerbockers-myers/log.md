@@ -31,3 +31,4 @@ Stage reached: Published v1 (2026-12-02) | 32nd novel on shelf; carousel thumbna
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | v1 | 2026-12-02 | `preflight PASS: first-of-the-knickerbockers-myers v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, accents 1, rare-forms 6, serial-commas 3 — tools@67b51e45 2026-12-02` | 6 pp, `30/30` (`100%`), `0` real errors | First publication (24 reading divisions: Title Page, Dedication, Preface, Chapters I–XXI; 8 `[[corr]]` marks; rendered HTML & carousel thumbnail verified) |
+| 2 | 2026-12-13 | `preflight PASS: first-of-the-knickerbockers-myers v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, accents 1, rare-forms 6, serial-commas 3 — tools@742d7ab6a 2026-12-13` | Audit #9 | Restored 2-em dash `boats——”` on `p0123` |

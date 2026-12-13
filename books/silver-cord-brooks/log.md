@@ -59,3 +59,4 @@ Scan check: all 28 contact sheets (`sheet-01.jpg`–`sheet-28.jpg`), PIL pixel-e
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-06 | `preflight PASS: silver-cord-brooks v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 2, quote-balance 11, accents 2, rare-forms 5, lowercase-after-stop 1, catchwords 2 — tools@e01adb14 2026-12-06` | Corpus quality audit (`quality_audit.py`) | First publication (3 vols. combined into 1 digital volume; `epubcheck` 0/0/0, ODT OK) |
+| 2 | 2026-12-13 | `preflight PASS: silver-cord-brooks v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 2, quote-balance 11, accents 2, rare-forms 6, lowercase-after-stop 1, catchwords 2 — tools@742d7ab6a 2026-12-13` | Audit #9 | Restored 2-em dash `mean——”` on `p0347` |

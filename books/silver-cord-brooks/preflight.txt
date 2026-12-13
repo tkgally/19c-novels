@@ -46,12 +46,13 @@
             - a: a (p0007, p0011, p0012, p0013, p0014, p0015…); à (p2124)
             - deshabille: deshabille (p1320); déshabille (p2339)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0023: “spirts” — “spirits” is common (940; a letter dropped or transposed?)
-            - p0043: “tierce” — “fierce” is common (297)
-            - p0178: “wite” — “wife” is common (3477)
-            - p0245: “denyin” — “denying” is common (43; a letter dropped or transposed?)
-            - p0298: “lunging” — “lounging” is common (63; a letter dropped or transposed?)
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0023: “spirts” — “spirits” is common (1692; a letter dropped or transposed?)
+            - p0043: “tierce” — “fierce” is common (424)
+            - p0178: “wite” — “wife” is common (6353)
+            - p0245: “denyin” — “denying” is common (78; a letter dropped or transposed?)
+            - p0357: “referable” — “preferable” is common (71; a letter dropped or transposed?)
+            - p1013: “sharpe” — “sharper” is common (42; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -66,4 +67,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: silver-cord-brooks v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 2, quote-balance 11, accents 2, rare-forms 5, lowercase-after-stop 1, catchwords 2 — tools@e01adb14 2026-12-06
+preflight PASS: silver-cord-brooks v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 2, quote-balance 11, accents 2, rare-forms 6, lowercase-after-stop 1, catchwords 2 — tools@742d7ab6a 2026-12-13

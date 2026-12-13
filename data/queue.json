@@ -899,8 +899,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-01: Rule 1: complete 3-volume UIUC scans (400 ppi; 372+358+378=1108 images; Bradbury & Evans 1861; Vol. I–III numbered continuously through pp. 348, 340, and 359 ending “END OF VOL. I.”, “END OF VOL. II.”, and “THE END.” with zero internal Delete leaves or pagination anomalies). Rule 2: English novel, 1861. Rule 3: not in Project Gutenberg (pg_catalog.csv & web search), Standard Ebooks, Faded Page, CWW, OBP reading editions, or quoted-phrase Google searches. English Wikisource has an {{incomplete}} hub page (“The silver cord”) indexing the Once a Week serialization (Nov 1860–Aug 1861, 43 parts), of which 83 of 297 Page: files (all of Parts 22–27 and 29–33, plus 6 of 7 pages in Part 28) are missing/empty and most of Parts 1–7 and 13–21 remain unproofread level-1 OCR, so no complete free digital reading edition exists. Rule 4: Open Library & Google show only 1861–62 editions (Bradbury & Evans, Harper, Tauchnitz) and POD scan/OCR reprints (Kessinger, British Library Historical Print Editions, Forgotten Books, Palala, BoD, and General Books LLC ISBN 9781458935762 mislabeled as Cambridge Scholars Publishing on Google Books). Rule 5: Charles William Shirley Brooks (1816–1874) died over 70 years ago.",
    "started": "2026-12-06",
-   "version": 1,
-   "published": "2026-12-06"
+   "version": 2,
+   "published": "2026-12-13"
   },
   {
    "slug": "farnorth-kennedy",
@@ -1198,8 +1198,8 @@
    "status": "published",
    "started": "2026-12-02",
    "eligibility": "Checked 2026-12-02: Rule 1: UC Berkeley (CDL) 500 ppi scan on IA with _jp2.zip (252 prepared leaves; 2nd edition, New York: George P. Putnam, 1849, c. 1848; pp. [9]-222 'THE END.'; zero arabic_gaps; all 7 contact sheets and 35+ full-size leaves visually verified 2026-12-02 with zero missing, duplicated, clipped, or obscured pages; internal Delete leaves 242-243 confirmed as rear operator hands/circulation slip after 'THE END.'). Rule 2: Original American historical novel in English by Peter Hamilton Myers (1812-1878). Rule 3: Not in PG, Standard Ebooks, English Wikisource (redlink Index only, 0 pages), Faded Page, Penn Online Books Page, or Wright American Fiction; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1848-1867 editions and modern POD replicas (Kessinger, Nabu, Hansebooks, Sabin Americana). Rule 5: 1849 <= 1913.",
-   "version": 1,
-   "published": "2026-12-02"
+   "version": 2,
+   "published": "2026-12-13"
   },
   {
    "slug": "bush-girls-romance-nisbet",
@@ -1804,8 +1804,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 500 ppi UIUC scans on IA (_jp2.zip in both volumes; Henry Colburn, London, 1829; vol. 1: 342 images, pp. [1]–320 continuous ending “END OF THE FIRST VOLUME.”, zero gaps or internal Deletes; vol. 2: 286 images, pp. [1]–271 continuous ending “THE END.”, with three internal scandata Delete retake pairs at leaves 146–147, 214–215, and 248–249 verified to sit cleanly between continuous printed pp. 139–140, 205–206, and 237–238); zero page_numbers.json gaps in either volume. Rule 2: original English novel, 1829 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, CWW, or quoted-phrase Google Search (“an utter stranger in Dublin, and seated with a handsome and agreeable family” = 0 hits). Rule 4: Open Library (OL16743729W / OL24406397W) and Google show only the 1829 H. Colburn edition and 2018 Franklin Classics POD scan reprint; no post-1914 non-POD print edition found. Rule 5: published 1829 (< 1914).",
    "started": "2026-12-05",
-   "version": 1,
-   "published": "2026-12-05"
+   "version": 2,
+   "published": "2026-12-13"
   },
   {
    "slug": "paul-redding-read",
@@ -2200,8 +2200,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-07: Rule 1: complete 1-volume University of California Libraries scan (412 images; _jp2.zip, _scandata.xml, _djvu.txt; New York: Sheldon & Company, 1864, published anonymously; 0 pagination gaps across numbered pp. 6–392; only 2 Delete leaves at cover/endpaper leaves 0 and 409; title page and clean ending on p. 392 verified before publisher’s ads). Rule 2: original American novel in English, 1864. Rule 3: not in local pg_catalog.csv, Standard Ebooks, Wikisource (only an 1864 Knickerbocker review notice), Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“neither they nor mankind would have been satisfied until”: 0 hits). Rule 4: Open Library and Google show only the 1864 edition and POD scan reprints (Palala Press, Nabu Press, Forgotten Books, Wentworth Press); no post-1914 non-POD print edition found. Rule 5: Henry Sedley (1835–1899) died over 70 years ago.",
    "started": "2026-12-07",
-   "version": 1,
-   "published": "2026-12-07"
+   "version": 2,
+   "published": "2026-12-13"
   },
   {
    "slug": "romance-of-a-jesuit-mission-sanford",

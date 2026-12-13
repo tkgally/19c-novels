@@ -1,7 +1,7 @@
 {
  "id": "silver-cord-brooks",
- "version": 1,
- "date": "2026-12-06",
+ "version": 2,
+ "date": "2026-12-13",
  "title": "The Silver Cord",
  "subtitle": "A Story",
  "short_title": "The Silver Cord",
@@ -97,6 +97,11 @@
    "version": 1,
    "date": "2026-12-06",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-13",
+   "note": "Restored 2-em dash (‘mean——”’) on p. 333 (p0347), caught by Quality Audit #9."
   }
  ],
  "divisions": [

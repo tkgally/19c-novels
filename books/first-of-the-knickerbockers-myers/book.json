@@ -1,7 +1,7 @@
 {
  "id": "first-of-the-knickerbockers-myers",
- "version": 1,
- "date": "2026-12-02",
+ "version": 2,
+ "date": "2026-12-13",
  "title": "The First of the Knickerbockers",
  "subtitle": "A Tale of 1673",
  "short_title": "The First of the Knickerbockers",
@@ -30,7 +30,9 @@
  "source": {
   "ia_identifier": "firstofknickerbo00myerrich",
   "contributor": "University of California Libraries",
-  "hidden_leaves": [0]
+  "hidden_leaves": [
+   0
+  ]
  },
  "omitted_from_reading": "",
  "notes_on_text": [
@@ -42,6 +44,11 @@
    "version": 1,
    "date": "2026-12-02",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-13",
+   "note": "Restored 2-em dash (‘boats——”’) on p. 113 (p0123), caught by Quality Audit #9."
   }
  ],
  "audit": {

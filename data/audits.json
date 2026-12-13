@@ -12442,6 +12442,1444 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-009",
+   "date": "2026-12-13",
+   "seed": "audit-009-2026-12-13",
+   "corpus_books": 150,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 11682,
+    "published_errors": 6,
+    "ambiguous": 0,
+    "retrans_errors": 8,
+    "rate_per_1000": 0.514,
+    "ci95_low": 0.093,
+    "ci95_high": 1.118,
+    "poisson_ci95": [
+     0.188,
+     1.118
+    ],
+    "bootstrap_ci95": [
+     0.093,
+     1.099
+    ],
+    "by_category": {
+     "misread-letter": 1,
+     "modernized-spelling": 1,
+     "punctuation": 2,
+     "structure-or-markup": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1404,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.627
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2570,
+      "errors": 1,
+      "rate_per_1000": 0.389,
+      "ci95": [
+       0.01,
+       2.168
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2761,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.336
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1309,
+      "errors": 3,
+      "rate_per_1000": 2.292,
+      "ci95": [
+       0.473,
+       6.698
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1739,
+      "errors": 1,
+      "rate_per_1000": 0.575,
+      "ci95": [
+       0.015,
+       3.204
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1899,
+      "errors": 1,
+      "rate_per_1000": 0.527,
+      "ci95": [
+       0.013,
+       2.934
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "summer-at-brighton-young",
+     "version": 1,
+     "year": 1807,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 461,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 8.002
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 1,
+     "year": 1829,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 848,
+     "published_errors": 3,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 3.538,
+     "ci95_low": 0.73,
+     "ci95_high": 10.339
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "year": 1862,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 592,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.231
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "year": 1849,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1147,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.872,
+     "ci95_low": 0.022,
+     "ci95_high": 4.858
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "year": 1871,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 705,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.232
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 1,
+     "year": 1861,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1194,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.838,
+     "ci95_low": 0.021,
+     "ci95_high": 4.666
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "year": 1824,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 795,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.64
+    },
+    {
+     "slug": "german-atalantis-anon",
+     "version": 1,
+     "year": 1715,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 609,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 4,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.057
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "year": 1891,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 785,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.699
+    },
+    {
+     "slug": "dangerfields-rest-sedley",
+     "version": 1,
+     "year": 1864,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1785,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.56,
+     "ci95_low": 0.014,
+     "ci95_high": 3.121
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "year": 1887,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1086,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.397
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "year": 1882,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1675,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.202
+    }
+   ],
+   "errors": [
+    {
+     "slug": "davenels-anon",
+     "page": "p0199",
+     "stratum": "older:early",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[cont]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "First line begins completely flush left aligned with wrapped lines below, whereas new paragraphs on the page are clearly indented."
+    },
+    {
+     "slug": "dangerfields-rest-sedley",
+     "page": "p0269",
+     "stratum": "newer:modern_direct",
+     "category": "modernized-spelling",
+     "published": "haven't",
+     "print": "havn't",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Scan clearly prints 'havn't' without an 'e'."
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "page": "p0123",
+     "stratum": "older:modern_direct",
+     "category": "punctuation",
+     "published": "",
+     "print": "——",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Visibly double-length 2-em dash after 'boats', twice the width of the standard 1-em dashes elsewhere on the same page."
+    },
+    {
+     "slug": "davenels-anon",
+     "page": "p0166",
+     "stratum": "older:early",
+     "category": "structure-or-markup",
+     "published": "⏎",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Line ending 'the—' fills the full right margin and the next line '\" honour or pleasure?\" said George.' starts flush left with no paragraph indent, matching line 6."
+    },
+    {
+     "slug": "davenels-anon",
+     "page": "p0166",
+     "stratum": "older:early",
+     "category": "misread-letter",
+     "published": "certainly",
+     "print": "certailny",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Scan unmistakably prints transposed letters 'certailny' (tall 'l' before 'n')."
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "page": "p0347",
+     "stratum": "older:modern_fallback",
+     "category": "punctuation",
+     "published": "",
+     "print": "——",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Visibly double-length 2-em dash after 'mean' (roughly twice the width of capital 'M'), indicating an interrupted speech / omitted name."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p1140",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 1,
+     "page": "p0199",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 175,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 1,
+     "page": "p2047",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 248,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0127",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 336,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dangerfields-rest-sedley",
+     "version": 1,
+     "page": "p0269",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 336,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 1,
+     "page": "p0138",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 207,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0048",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 206,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dangerfields-rest-sedley",
+     "version": 1,
+     "page": "p0151",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 372,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0069",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 134,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0033",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 228,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 1,
+     "page": "p2034",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 206,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p0233",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 76,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p0284",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 137,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0021",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 240,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0126",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 227,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p1053",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 128,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0232",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 201,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p1279",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 124,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "german-atalantis-anon",
+     "version": 1,
+     "page": "p0081",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 147,
+     "diffs": 4,
+     "published_errors": 0,
+     "retrans_errors": 4,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0184",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 342,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 1,
+     "page": "p1115",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 174,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0167",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 341,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p2203",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 141,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0072",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 164,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "german-atalantis-anon",
+     "version": 1,
+     "page": "p0003",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 34,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 1,
+     "page": "p1044",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 175,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0419",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 233,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dangerfields-rest-sedley",
+     "version": 1,
+     "page": "p0243",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 347,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 1,
+     "page": "p2129",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 294,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p1014",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0155",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 237,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "summer-at-brighton-young",
+     "version": 1,
+     "page": "p2150",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 115,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "german-atalantis-anon",
+     "version": 1,
+     "page": "p0139",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 140,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0186",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 323,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0063",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 235,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "first-of-the-knickerbockers-myers",
+     "version": 1,
+     "page": "p0123",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 220,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0110",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0018",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 333,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 1,
+     "page": "p0262",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 155,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 1,
+     "page": "p0166",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 169,
+     "diffs": 2,
+     "published_errors": 2,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "summer-at-brighton-young",
+     "version": 1,
+     "page": "p2206",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 79,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dangerfields-rest-sedley",
+     "version": 1,
+     "page": "p0283",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 377,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "german-atalantis-anon",
+     "version": 1,
+     "page": "p0009",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0125",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 206,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p2018",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 136,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p1226",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "summer-at-brighton-young",
+     "version": 1,
+     "page": "p1189",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 86,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 1,
+     "page": "p0347",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 239,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "summer-at-brighton-young",
+     "version": 1,
+     "page": "p2097",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 78,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p1137",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 147,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0216",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 169,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p2206",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "summer-at-brighton-young",
+     "version": 1,
+     "page": "p2049",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 103,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p0092",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 140,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0149",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 155,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p1319",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 130,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dangerfields-rest-sedley",
+     "version": 1,
+     "page": "p0361",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 353,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "german-atalantis-anon",
+     "version": 1,
+     "page": "p0057",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p2011",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 128,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p0061",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 152,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

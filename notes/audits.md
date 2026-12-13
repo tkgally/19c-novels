@@ -14,6 +14,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-006` | 2026-12-11 | `audit-006-2026-12-11` | 121 | 60 pp. (12 books × 5) | 11,631 | 8 (0 word/letter; 2 punctuation, 2 italics, 4 break/`[[cont]]`) | 10 | **0.69** (0.28–1.35) | Pro (60 pp.) |
 | `audit-007` | 2026-12-12 | `audit-007-2026-12-12` | 130 | 60 pp. (12 books × 5) | 10,451 | 18 (0 reader-visible word/letter/punct; 12 italics [11 on 1 verse p.], 3 `[[break]]`, 3 JSON-only `[[corr]]`/`[[supplied]]`) | 16 | **1.72** (0.34–4.34) | Pro (60 pp.) |
 | `audit-008` | 2026-12-13 | `audit-008-2026-12-13` | 140 | 60 pp. (12 books × 5) | 11,364 | 1 (0 reader-visible word/letter/punct/italics; 1 missing `[[break]]`) | 5 | **0.09** (0.00–0.49) | Pro (60 pp.) |
+| `audit-009` | 2026-12-13 | `audit-009-2026-12-13` | 150 | 60 pp. (12 books × 5) | 11,682 | 6 (1 modernized spelling, 1 JSON-only `[[corr]]`, 2 2-em dashes, 2 para breaks) | 0 | **0.51** (0.09–1.12) | Pro (60 pp.) |
 
 ---
 
@@ -380,4 +381,50 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - Confirmed error fixed in `books/loyal-traitors-bridgman/pages/p0254.txt`, republished as v2 (`preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), and logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-008`): **51 confirmed errors** across 516 pages (**103,969 words**) = **0.49 / 1,000 words** (only **5** reader-visible word/letter errors across 103,969 audited words = **0.048 / 1,000 words**). Next audit (`audit-009`, 60 pp.) due at **150 published novels** (next paired multi-model comparison due at `audit-010`).
+
+---
+
+## Audit #9 (`audit-009`, 2026-12-13)
+
+- **Seed:** `audit-009-2026-12-13` (reproducible via `tools/quality_audit.py sample --id audit-009 --seed audit-009-2026-12-13 --date 2026-12-13 --books-per-stratum 2 --pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 150 published books (**11,682 words**), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`). Gemini Pro re-transcribed `47/60` pages directly and routed `13/60` (`21.7%`) recitation-blocked pages cleanly through `ocr_fallback.py` (`0` skipped patches); **`51/60` (`85.0%`)** were exact full-markup matches.
+- **Headline result:** **6 confirmed published errors** in 11,682 words = **0.51 errors per 1,000 words** (95% CI **0.09–1.12**; exact Poisson `0.188–1.118`, book-level cluster bootstrap `0.093–1.099`).
+  - **Reader-visible word/spelling error (`modernized-spelling`):** **1** (`0.086` / 1,000 words): `dangerfields-rest-sedley` `p0269` (`haven’t` for printed `havn’t`).
+  - **JSON-only unmarked `[[corr]]` (`misread-letter`, 0 reader-visible change):** **1**: `davenels-anon` `p0166` (original-print transposition `certailny` silently normalized to `certainly`).
+  - **2-em dashes flattened to `—` (`punctuation`):** **2**: `first-of-the-knickerbockers-myers` `p0123` (`boats——”`) and `silver-cord-brooks` `p0347` (`You mean——”`).
+  - **Paragraph structure (`structure-or-markup`):** **2**, both in `davenels-anon`: `p0166` (spurious paragraph break after `<i>Is much concerned that he cannot have the</i>—`) and `p0199` (missing `[[cont]]` on flush-left page top).
+  - **Dropped/added/wrong words, italics/small-caps errors, or spurious `[[corr]]` marks:** **0** across all 11,682 words.
+- **Ambiguous spots:** **0**.
+- **Re-transcription errors (false alarms):** 8 diff tokens (5 physical spots across 4 pages), all verified on magnified crops (`0` adjudicator overrides needed across all 14 diff spots).
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `punctuation` | 2 | 33% | `first-of-the-knickerbockers-myers` `p0123` (`boats——”`); `silver-cord-brooks` `p0347` (`mean——”`) |
+| `structure-or-markup` | 2 | 33% | `davenels-anon` `p0166` (spurious para break) & `p0199` (missing `[[cont]]`) |
+| `modernized-spelling` | 1 | 17% | `dangerfields-rest-sedley` `p0269` (`haven’t`→`havn’t`) |
+| `misread-letter` | 1 | 17% | `davenels-anon` `p0166` (`certainly`→`[[corr certailny|certainly]]`) |
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `summer-at-brighton-young` (1807, v1) | `older:early` | 5 | 461 | 0 | 0.00 | 0.00–8.00 | — |
+| `davenels-anon` (1829, v1) | `older:early` | 5 | 848 | 3 | 3.54 | 0.73–10.34 | v2 |
+| `john-and-i-betham-edwards` (1862, v1) | `older:modern_direct` | 5 | 592 | 0 | 0.00 | 0.00–6.23 | — |
+| `first-of-the-knickerbockers-myers` (1849, v1) | `older:modern_direct` | 5 | 1,147 | 1 | 0.87 | 0.02–4.86 | v2 |
+| `marquis-and-merchant-collins` (1871, v1) | `older:modern_fallback` | 5 | 705 | 0 | 0.00 | 0.00–5.23 | — |
+| `silver-cord-brooks` (1861, v1) | `older:modern_fallback` | 5 | 1,194 | 1 | 0.84 | 0.02–4.67 | v2 |
+| `much-to-blame-opie` (1824, v1) | `newer:early` | 5 | 795 | 0 | 0.00 | 0.00–4.64 | — |
+| `german-atalantis-anon` (1715, v1) | `newer:early` | 5 | 609 | 0 | 0.00 | 0.00–6.06 | — |
+| `was-he-justified-wills` (1891, v2) | `newer:modern_direct` | 5 | 785 | 0 | 0.00 | 0.00–4.70 | — |
+| `dangerfields-rest-sedley` (1864, v1) | `newer:modern_direct` | 5 | 1,785 | 1 | 0.56 | 0.01–3.12 | v2 |
+| `rachel-armstrong-woolley` (1887, v1) | `newer:modern_fallback` | 5 | 1,086 | 0 | 0.00 | 0.00–3.40 | — |
+| `reverend-idol-noble` (1882, v2) | `newer:modern_fallback` | 5 | 1,675 | 0 | 0.00 | 0.00–2.20 | — |
+
+### Follow-through
+- All 6 confirmed errors fixed and republished as v2 across all 4 books (`davenels-anon`, `dangerfields-rest-sedley`, `first-of-the-knickerbockers-myers`, `silver-cord-brooks`; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-009`): **57 confirmed errors** across 576 pages (**115,651 words**) = **0.49 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 115,651 audited words = **0.052 / 1,000 words**). Next audit (`audit-010`, 60 pp., **with periodic paired Pro + Flash multi-model comparison**) due at **160 published novels**.
+
 

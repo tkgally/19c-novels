@@ -57,3 +57,4 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`), 17 full-siz
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-07 | `preflight PASS: dangerfields-rest-sedley v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, quote-balance 1, accents 7, misprints 2, rare-forms 24, serial-commas 3, missing-stop 4, catchwords 1 — tools@f9e0a7fd 2026-12-07` | Corpus sampled audits (`data/audits.json`) | First publication (89th novel) |
+| 2 | 2026-12-13 | `preflight PASS: dangerfields-rest-sedley v2 — 0 to fix, 0 waived; to look at: hyphen-joins 11, quote-balance 1, accents 7, misprints 2, rare-forms 21, serial-commas 3, missing-stop 4, catchwords 1 — tools@742d7ab6a 2026-12-13` | Audit #9 | Restored printed 19c contraction `havn’t` on `p0269` |

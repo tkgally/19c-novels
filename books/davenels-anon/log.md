@@ -98,3 +98,4 @@ Scan check: all 16 contact sheets (`sheet-01.jpg`–`sheet-16.jpg`) and 38 full-
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-05 | `preflight PASS: davenels-anon v1 — 0 to fix, 2 waived; to look at: hyphen-joins 13, joins 1, folios 1, accents 4, rare-forms 6 — tools@30f2d978 2026-12-05` | 6 pp., recall 30/30 (100%), 0 real errors, 0 fixed | First publication (2 vols. combined into 1; 601 leaves; 45 `[[corr]]` incl. all 15 printed errata; 1 `[[supplied]]`; 2 `leaves` waived for duplicate Vol. II scans `p1246`–`p1247`) |
+| 2 | 2026-12-13 | `preflight PASS: davenels-anon v2 — 0 to fix, 2 waived; to look at: hyphen-joins 13, joins 1, folios 1, accents 4, rare-forms 5 — tools@742d7ab6a 2026-12-13` | Audit #9 | Fixed 3 Audit #9 errors (`p0166` spurious paragraph break & `[[corr certailny|certainly]]`, `p0199` missing `[[cont]]`) |

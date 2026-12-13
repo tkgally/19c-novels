@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [look (13)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0032: …t by your lazi-|ness:” and foll… (hyphen removed; check)
             - hyphen join at p0048: …ortunity of ex-|ploding some of… (hyphen removed; check)
@@ -49,13 +48,12 @@
             - lie: lie (p0096, p0317, p1016, p1030, p1095); lié (p0055)
             - the: the (p0007, p0009, p0011, p0012, p0013, p0014…); thé (p1085)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0014: “amable” — “amiable” is common (603; a letter dropped or transposed?)
-            - p0294: “praty” — “party” is common (1815; a letter dropped or transposed?)
-            - p0316: “bates” — “hates” is common (45)
-            - p1110: “mann” — “maun” is common (44)
-            - p1161: “moder” — “modern” is common (282; a letter dropped or transposed?)
-            - p1206: “onc” — “one” is common (20051)
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0014: “amable” — “amiable” is common (1214; a letter dropped or transposed?)
+            - p0294: “praty” — “party” is common (3306; a letter dropped or transposed?)
+            - p0316: “bates” — “hates” is common (98)
+            - p1096: “suc” — “sue” is common (48)
+            - p1161: “moder” — “modern” is common (521; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -67,4 +65,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: davenels-anon v1 — 0 to fix, 2 waived; to look at: hyphen-joins 13, joins 1, folios 1, accents 4, rare-forms 6 — tools@30f2d978 2026-12-05
+preflight PASS: davenels-anon v2 — 0 to fix, 2 waived; to look at: hyphen-joins 13, joins 1, folios 1, accents 4, rare-forms 5 — tools@742d7ab6a 2026-12-13

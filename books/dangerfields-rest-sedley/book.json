@@ -1,7 +1,7 @@
 {
  "id": "dangerfields-rest-sedley",
- "version": 1,
- "date": "2026-12-07",
+ "version": 2,
+ "date": "2026-12-13",
  "title": "Dangerfield’s Rest; or, Before the Storm",
  "subtitle": "A Novel of American Life and Manners",
  "short_title": "Dangerfield’s Rest",
@@ -55,6 +55,11 @@
    "version": 1,
    "date": "2026-12-07",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-13",
+   "note": "Restored printed spelling ‘havn’t’ on p. 263 (p0269), caught by Quality Audit #9."
   }
  ],
  "divisions": [
