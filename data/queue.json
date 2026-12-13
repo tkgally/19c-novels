@@ -3360,9 +3360,11 @@
    "images": 361,
    "setting": "England (Myrtle-Hall and London)",
    "period": "Late 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English epistolary novel published in 1773 (London: Printed for F. and J. Noble, 2 vols., first ed.). Complete 800 ppi British Library microfilm scans on IA with _jp2.zip (bim_eighteenth-century_the-explanation-or-agr_young-lady_1773_1: 208 images, pp. 4–205; bim_eighteenth-century_the-explanation-or-agr_young-lady_1773_2: 153 images, pp. 2–149 ending cleanly “HARRIET RAYMOND. / THE END.” followed by Noble’s catalogue; zero Delete leaves and zero pagination gaps in either _scandata.xml). Prose sampled from middle of _djvu.txt confirms lively original English epistolary novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Oxford Great Writers Inspire, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase checks) show no post-1914 print edition and no free digital reading text. Published in 1773 (before 1914), satisfying Rule 5.",
-   "started": "2026-12-13"
+   "started": "2026-12-13",
+   "version": 1,
+   "published": "2026-12-13"
   },
   {
    "slug": "empress-bennett",
