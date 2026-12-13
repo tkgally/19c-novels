@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 16]]"}
-{"find": "CHAPTER TWO\n\nfigure", "replace": "[[cont]] figure"}
-{"find": "to her husband, —", "replace": "to her husband,—"}
-{"find": "his lap, ‘“‘you are none", "replace": "his lap, “you are none"}
-{"find": "You're ‘out’ now.", "replace": "You’re ‘out’ now."}
-{"find": "“Yes, that’s it;’’ she said", "replace": "“Yes, that’s it;” she said"}
-{"find": "she made a\n\n16", "replace": "she made a"}

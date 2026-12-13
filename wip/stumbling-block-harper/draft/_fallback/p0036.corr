@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 26]]"}
-{"find": "CHAPTER THREE\n\nspeaking,", "replace": "[[cont]] speaking,"}
-{"find": "kind-hearted ‘“‘Master", "replace": "kind-hearted “Master"}
-{"find": "‘What is the matter, Simpson?”", "replace": "“What <i>is</i> the matter, Simpson?”"}
-{"find": "“T understood you", "replace": "“I understood you"}
-{"find": "bloodshot eyes.\n\n26", "replace": "bloodshot eyes."}

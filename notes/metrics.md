@@ -176,3 +176,4 @@
 | 2026-12-13 | `aureola-mackenzie` | 1 | 259 | 49,910 | Pro+Fallback+Flash | 79 | 11 | 6 | 1 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `explanation-anon` | 1 | 361 | 37,393 | Pro+Fallback+Flash | 1 | 65 | 54 (12 verified, 41 draft, 1 neither) | 15 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `empress-bennett` | 1 | 666 | 93,940 | Pro+Flash | 0 | 103 | 66 (19 verified, 47 draft) | 27 | PASS (0 fix, 0 waived) |
+| 2026-12-13 | `stumbling-block-harper` | 1 | 272 | 57,556 | Pro+Fallback+Flash | 240 | 114 | 90 (1 verified, 89 draft) | 4 | PASS (0 fix, 0 waived) |
