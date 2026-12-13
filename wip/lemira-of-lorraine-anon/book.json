@@ -1,0 +1,78 @@
+{
+  "slug": "lemira-of-lorraine-anon",
+  "title": "Lemira of Lorraine: A Romance",
+  "author": "Anonymous",
+  "year": 1822,
+  "volumes": 3,
+  "language": "en",
+  "setting": "Lorraine, France (Paris and St. Maure), and the Low Countries",
+  "period": "16th–17th century (early modern Lorraine and France)",
+  "version": 1,
+  "date": "2026-12-13",
+  "source": {
+    "ia_identifier": "lemiraoflorraine01lond",
+    "ia_url": "https://archive.org/details/lemiraoflorraine01lond",
+    "items": [
+      {
+        "label": "vol. 1",
+        "ia_identifier": "lemiraoflorraine01lond",
+        "ia_url": "https://archive.org/details/lemiraoflorraine01lond",
+        "offset": 0
+      },
+      {
+        "label": "vol. 2",
+        "ia_identifier": "lemiraoflorraine02lond",
+        "ia_url": "https://archive.org/details/lemiraoflorraine02lond",
+        "offset": 1000
+      },
+      {
+        "label": "vol. 3",
+        "ia_identifier": "lemiraoflorraine03lond",
+        "ia_url": "https://archive.org/details/lemiraoflorraine03lond",
+        "offset": 2000
+      }
+    ],
+    "edition": "London: Printed for G. and W. B. Whittaker, Ave Maria Lane, 1822 (3 vols.; printed by C. Whittingham, Chiswick)"
+  },
+  "cover": "images/cover.jpg",
+  "divisions": [
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p1009",
+      "kind": "front",
+      "reading": false
+    },
+    {
+      "at": "p2009",
+      "kind": "front",
+      "reading": false
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0011",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1011",
+      "title": "Volume II"
+    },
+    {
+      "before": "p2011",
+      "title": "Volume III"
+    }
+  ],
+  "summary": "An anonymous 1822 historical romance in three volumes set in Lorraine, France, and the Low Countries.",
+  "omitted_from_reading": "The Volume II and Volume III title pages and printer versos are preserved in the JSON edition and omitted from the reading editions.",
+  "notes_on_text": "Transcribed from the University of Illinois Urbana-Champaign scans of the 1822 first edition (G. and W. B. Whittaker, 3 vols.) at the Internet Archive. In Volume III, the printer numbered two successive chapters “CHAP. VI.” (pp. 139 and 151); the original numbering is preserved.",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-13",
+      "note": "First digital edition."
+    }
+  ]
+}
