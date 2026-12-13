@@ -3297,9 +3297,11 @@
    "images": 514,
    "setting": "London and Enfield, England (aristocratic and merchant society)",
    "period": "Late 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English novel by Mrs. Susannah Gunning published in 1800 (Dublin: Printed by D. Graisberry, for P. Wogan et al., 2 vols., first Irish ed.). Complete 360 ppi Johns Hopkins University Sheridan Libraries scans on IA with _jp2.zip (bib_fict_6722378_1: 268 images, pp. 6–256; bib_fict_6722378_2: 246 images, pp. 6–234, ending cleanly on p. 228; zero Delete leaves and zero pagination gaps in either _scandata.xml). Prose sampled from middle of both volumes’ _djvu.txt confirms lively original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library (OL43011377W / OL3211256W) and Google Search (incl. quoted-phrase checks) show only 1800 editions and POD scan replicas (Gale NCCO Print Editions 2017), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1800 (before 1914), satisfying Rule 5.",
-   "started": "2026-12-13"
+   "started": "2026-12-13",
+   "version": 1,
+   "published": "2026-12-13"
   },
   {
    "slug": "college-chums-lister",
