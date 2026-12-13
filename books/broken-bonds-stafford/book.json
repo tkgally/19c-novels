@@ -1,0 +1,61 @@
+{
+  "id": "broken-bonds-stafford",
+  "version": 1,
+  "date": "2026-12-13",
+  "title": "Broken Bonds: A Novel",
+  "subtitle": "",
+  "short_title": "Broken Bonds",
+  "authors": [
+    {
+      "name": "William A. H. Stafford",
+      "sort": "Stafford, William A. H."
+    }
+  ],
+  "place": "New York",
+  "publisher": "Andrew F. Underhill & Co.",
+  "year": 1885,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Saratoga Springs, New York City, Philadelphia, and Europe (Paris, Nice, Stuttgart, and Lucerne)",
+  "period": "1880s",
+  "subjects": [
+    "New York society",
+    "secret marriage",
+    "blackmail",
+    "Americans in Europe"
+  ],
+  "summary": "William A. H. Stafford’s 1885 novel is narrated by Van, a New York lawyer who recounts the courtship and separation of his friend Arthur Wardwell and Alice Brainard. After meeting at Saratoga Springs and resuming their acquaintance in New York City, Arthur and Alice are driven apart by Philo D. Purvie, a rival suitor who uses a forged letter and a false newspaper announcement to convince each that the other has broken faith. Alice marries Purvie, discovers the deception on her wedding day, and leaves for Europe with her mother and cousin Jack Elmer. Van traces the conspiracy to Philadelphia and follows the parties across France, Germany, and Switzerland.",
+  "source": {
+    "ia_identifier": "brokenbondsnovel00staf",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [
+      0,
+      277
+    ]
+  },
+  "omitted_from_reading": "The front and back covers, library bookplates, and blank endpapers are omitted from the reading editions.",
+  "notes_on_text": [
+    "The author’s American spellings, period forms (such as “to-day,” “to-morrow,” “to-night,” “trowsers,” “can not,” “any thing,” “every thing,” and “staid”), and French expressions (including “coryphèes,” “Nom du Theâtre,” and “Café Americaine”) are kept as printed.",
+    "Twenty-one unmistakable printer’s errors are corrected and marked, including foul-case accented letters (“thé,” p. 50; “unliké,” p. 100; “nót,” p. 153; “sít,” p. 233; “tō,” p. 254), misprints (“wass erious,” p. 122; “J” for “I,” p. 170; “uaaccountable,” p. 179; “tegether,” p. 182; “fcr,” p. 211; “voluntered,” p. 217; “sitution,” p. 249), and misprinted punctuation or quotation marks (pp. 71, 97, 111, 130, 145, 163, 173, 182, and 258).",
+    "The book title printed above Chapter I on p. [1] is omitted so that the reading editions open with the title page.",
+    "Two hundred thirty-seven pages that an automated output filter blocked during direct drafting were transcribed from local Tesseract OCR and proofread against the page scans with JSONL corrections (leaves p0011–p0056, p0062–p0066, p0072–p0081, p0087–p0106, p0112, and p0114–p0268), followed by independent second-pass verification across all 262 leaves, blind judging of disagreements, magnified scan-crop checks, and a full-book word-stream comparison against Internet Archive OCR."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-13",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "dedication",
+      "title": "Dedication"
+    }
+  ]
+}

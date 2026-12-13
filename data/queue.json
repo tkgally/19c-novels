@@ -3449,9 +3449,11 @@
    "images": 278,
    "setting": "New York and American society",
    "period": "1880s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English novel published in 1885 (New York: Andrew F. Underhill & Co., 1 vol., first ed.; Wright III 5149). Complete 300 ppi Library of Congress scan on Internet Archive (brokenbondsnovel00staf: 278 images, pp. [1]–258 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“register himself and her, at various hotels, as man and wife”). Open Library (OL237444W) and Google Search show only the 1885 edition and a 1970 Research Publications microfilm record, no post-1914 print edition or free digital reading text. Published 1885 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-13"
+   "started": "2026-12-13",
+   "version": 1,
+   "published": "2026-12-13"
   },
   {
    "slug": "daughter-of-st-peters-conger",
