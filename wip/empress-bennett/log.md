@@ -4,7 +4,7 @@ IA: `empressnovel00benn` (Vol. I, 338 leaves), `empressnovel00benn_0` (Vol. II, 
 Eligibility: re-checked 2026-12-13: original English historical novel published in 1835 (London: Smith, Elder and Co., 2 vols., first edition; G. J. Bennett, 1800–1879). Complete 360 ppi scans with `_jp2.zip` on IA; no free digital reading edition elsewhere; no post-1914 print edition; pre-1914 public domain.
 
 ## Status
-Stage reached: Stage 1 (fetch, prep, scan inspection, Drive cache, cover crop) | Next step: Stage 2 (Pro draft)
+Stage reached: Stage 2 (Pro draft complete, 649/649, 0 recitation) | Next step: Stage 3 (Flash verify + Pro blind judge)
 
 ## Page map
 - Volume I (`p0000`–`p0337`): `p0000` colour card · `p0001` plain front cover · `p0002` IA digitization stamp · `p0003` title page · `p0004` title verso (printer imprint: “Newby, Printer, 11, Litttle Queen Street.”) · `p0005`–`p0008` Preface (pp. [iii], iv–vi) · `p0009`–`p0331` Volume I text, Chapters I–XVI (pp. [1], 2–323; ends “END OF VOL. I.”) · `p0332` printer colophon · `p0333`–`p0335` blank endpapers (pencil note on `p0334`) · `p0336` plain back cover · `p0337` colour card.
@@ -19,6 +19,7 @@ Scan check: all 17 contact sheets, pixel-extent height scan (0 short/narrow leav
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-13 | `gemini-4-neon-medium` | 649 | 26 batches, 0 recitation blocks; `check-draft` 649/649; `normalize.py` changed 103 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
