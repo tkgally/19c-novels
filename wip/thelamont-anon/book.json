@@ -1,0 +1,45 @@
+{
+  "slug": "thelamont-anon",
+  "title": "Thelamont; or, Perfect Generosity: A Novel",
+  "author": "Anonymous [Editor of Clidanor and Cecilia]",
+  "year": 1744,
+  "volumes": 1,
+  "language": "en",
+  "setting": "France (Tours and aristocratic estates)",
+  "period": "18th century",
+  "version": 1,
+  "date": "2026-12-13",
+  "source": {
+    "ia_identifier": "bim_eighteenth-century_thelamont-or-perfect-g_editor-of-clidanor_1744",
+    "ia_url": "https://archive.org/details/bim_eighteenth-century_thelamont-or-perfect-g_editor-of-clidanor_1744",
+    "edition": "London: Printed for M. Cooper, at the Globe in Pater-noster-Row, 1744"
+  },
+  "cover": "images/cover.jpg",
+  "divisions": [
+    {
+      "at": "p0004",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0006",
+      "kind": "preface"
+    },
+    {
+      "at": "p0008",
+      "kind": "chapter"
+    },
+    {
+      "at": "p0122",
+      "kind": "advertisements"
+    }
+  ],
+  "summary": "An anonymous 1744 novel set in France by the editor of Clidanor and Cecilia.",
+  "notes_on_text": "Transcribed from the British Library scan of the 1744 first edition at the Internet Archive. Long s (ſ) is modernized to s, catchwords and printer’s signatures are omitted, and running marginal quotation marks are normalized to standard opening and closing marks.",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-13",
+      "note": "First digital edition."
+    }
+  ]
+}

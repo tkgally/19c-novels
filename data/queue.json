@@ -3250,8 +3250,9 @@
       "images": 218,
       "setting": "United States (Eastern town and the American West)",
       "period": "Early 20th century",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-13: original English novel published in 1910 (New York: Broadway Publishing Co., 1 vol., first ed.). Complete 300 ppi Library of Congress scan on IA with _jp2.zip (elizabethcraneno00curt: 218 images, pp. 5–204 ending cleanly “THE END.”; zero Delete leaves and zero pagination gaps in _scandata.xml). Prose sampled from middle of _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7704679W, 1 edition) and Google Search (incl. quoted-phrase checks) show no post-1914 print edition and no free digital reading text. Published in 1910 (before 1914), satisfying Rule 5."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-13: original English novel published in 1910 (New York: Broadway Publishing Co., 1 vol., first ed.). Complete 300 ppi Library of Congress scan on IA with _jp2.zip (elizabethcraneno00curt: 218 images, pp. 5–204 ending cleanly “THE END.”; zero Delete leaves and zero pagination gaps in _scandata.xml). Prose sampled from middle of _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7704679W, 1 edition) and Google Search (incl. quoted-phrase checks) show no post-1914 print edition and no free digital reading text. Published in 1910 (before 1914), satisfying Rule 5.",
+      "started": "2026-12-13"
     },
     {
       "slug": "aureola-mackenzie",
@@ -3263,8 +3264,9 @@
       "images": 274,
       "setting": "Germany (provincial town and domestic society)",
       "period": "Mid-19th century",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-13: original English novel published in 1871 (Philadelphia: Claxton, Remsen & Haffelfinger, 1 vol., first ed.). Complete 300 ppi Library of Congress scan on IA with _jp2.zip (aureolaorblacksh00mack: 274 images, pp. 13–269; zero Delete leaves and zero pagination gaps in _scandata.xml; clean closing dialogue on p. 263–264). Prose sampled from middle of _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7858479W / OL7859105W) and Google Search (incl. quoted-phrase checks) show only the 1871 edition and POD scan replicas (Forgotten Books, Kessinger), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1871 (before 1914), satisfying Rule 5."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-13: original English novel published in 1871 (Philadelphia: Claxton, Remsen & Haffelfinger, 1 vol., first ed.). Complete 300 ppi Library of Congress scan on IA with _jp2.zip (aureolaorblacksh00mack: 274 images, pp. 13–269; zero Delete leaves and zero pagination gaps in _scandata.xml; clean closing dialogue on p. 263–264). Prose sampled from middle of _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7858479W / OL7859105W) and Google Search (incl. quoted-phrase checks) show only the 1871 edition and POD scan replicas (Forgotten Books, Kessinger), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1871 (before 1914), satisfying Rule 5.",
+      "started": "2026-12-13"
     },
     {
       "slug": "fashionable-involvements-gunning",
@@ -3322,8 +3324,9 @@
       "images": 123,
       "setting": "France (Tours and aristocratic estates)",
       "period": "18th century",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-13: original English novel published in 1744 (London: M. Cooper / E. Nutt, 1 vol., first ed.; preface confirms original authorship by the editor of Clidanor and Cecilia, not a translation). Complete 800 ppi British Library microfilm scan on IA with _jp2.zip (bim_eighteenth-century_thelamont-or-perfect-g_editor-of-clidanor_1744: 123 images, pp. 2–110 ending cleanly “THE END.” followed by publisher ad; zero Delete leaves and zero pagination gaps in _scandata.xml). Prose sampled from middle of _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Oxford Great Writers Inspire, or The Online Books Page. Open Library (OL12006186W / OL27045868W) and Google Search (incl. quoted-phrase checks) show only the 1744 edition and 2018 POD scan replica, with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1744 (before 1914), satisfying Rule 5."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-13: original English novel published in 1744 (London: M. Cooper / E. Nutt, 1 vol., first ed.; preface confirms original authorship by the editor of Clidanor and Cecilia, not a translation). Complete 800 ppi British Library microfilm scan on IA with _jp2.zip (bim_eighteenth-century_thelamont-or-perfect-g_editor-of-clidanor_1744: 123 images, pp. 2–110 ending cleanly “THE END.” followed by publisher ad; zero Delete leaves and zero pagination gaps in _scandata.xml). Prose sampled from middle of _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Oxford Great Writers Inspire, or The Online Books Page. Open Library (OL12006186W / OL27045868W) and Google Search (incl. quoted-phrase checks) show only the 1744 edition and 2018 POD scan replica, with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1744 (before 1914), satisfying Rule 5.",
+      "started": "2026-12-13"
     },
     {
       "slug": "explanation-anon",
