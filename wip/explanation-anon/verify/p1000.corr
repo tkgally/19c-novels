@@ -1,0 +1,2 @@
+{"find": "near <i>Middle Row, Holborn</i>,", "replace": "near <i>Middle Row, Holborn,</i>"}
+{"find": "and <i>Saint Martin’s Court</i>, near <i>Leicester Square</i>.", "replace": "and <i>Saint Martin’s Court,</i> near <i>Leicester Square.</i>"}
