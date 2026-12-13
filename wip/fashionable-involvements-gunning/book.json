@@ -1,0 +1,68 @@
+{
+ "id": "fashionable-involvements-gunning",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "Fashionable Involvements: A Novel",
+ "subtitle": "",
+ "short_title": "Fashionable Involvements",
+ "authors": [
+  {
+   "name": "Susannah Gunning",
+   "sort": "Gunning, Susannah",
+   "born": 1740,
+   "died": 1800
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "D. Graisberry, for P. Wogan, P. Byrne, W. Porter, J. Rice, and G. Folingsby",
+ "year": 1800,
+ "volumes": 2,
+ "edition_statement": "First Irish edition, in two volumes",
+ "setting": "London and Enfield, England",
+ "period": "Late 18th century",
+ "subjects": [
+  "English society",
+  "marriage and family",
+  "debt and extravagance"
+ ],
+ "summary": "Published in 1800 by Susannah Gunning (c. 1740–1800), this two-volume novel of manners contrasts the fashionable extravagance of Sir Frederick and Lady Isleworth in London with the domestic life of their daughter Clarissa, who was raised away from her parents by an elderly merchant, Mr. Curry, and his family. As Sir Frederick’s debts mount and Lady Isleworth schemes to secure advantageous matches for her daughters, Clarissa is drawn back into the Isleworth household and faces the unwanted courtship of Lord Clarence before the family’s financial and romantic entanglements are resolved.",
+ "source": {
+  "ia_identifier": "bib_fict_6722378_1",
+  "contributor": "Johns Hopkins University Sheridan Libraries",
+  "hidden_leaves": [0, 267],
+  "items": [
+   {
+    "ia_identifier": "bib_fict_6722378_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 267],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bib_fict_6722378_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 245],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles of both volumes and the title page of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords and printer’s signatures have been omitted."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0011", "kind": "front", "reading": false, "title": "Half-title (Volume I)"},
+  {"at": "p0013", "kind": "titlepage"},
+  {"at": "p1011", "kind": "front", "reading": false, "title": "Front matter (Volume II)"}
+ ],
+ "parts": [
+  {"before": "p0015", "title": "Volume I"},
+  {"before": "p1015", "title": "Volume II"}
+ ]
+}

@@ -3297,8 +3297,9 @@
    "images": 514,
    "setting": "London and Enfield, England (aristocratic and merchant society)",
    "period": "Late 18th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-13: original English novel by Mrs. Susannah Gunning published in 1800 (Dublin: Printed by D. Graisberry, for P. Wogan et al., 2 vols., first Irish ed.). Complete 360 ppi Johns Hopkins University Sheridan Libraries scans on IA with _jp2.zip (bib_fict_6722378_1: 268 images, pp. 6–256; bib_fict_6722378_2: 246 images, pp. 6–234, ending cleanly on p. 228; zero Delete leaves and zero pagination gaps in either _scandata.xml). Prose sampled from middle of both volumes’ _djvu.txt confirms lively original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library (OL43011377W / OL3211256W) and Google Search (incl. quoted-phrase checks) show only 1800 editions and POD scan replicas (Gale NCCO Print Editions 2017), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1800 (before 1914), satisfying Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-13: original English novel by Mrs. Susannah Gunning published in 1800 (Dublin: Printed by D. Graisberry, for P. Wogan et al., 2 vols., first Irish ed.). Complete 360 ppi Johns Hopkins University Sheridan Libraries scans on IA with _jp2.zip (bib_fict_6722378_1: 268 images, pp. 6–256; bib_fict_6722378_2: 246 images, pp. 6–234, ending cleanly on p. 228; zero Delete leaves and zero pagination gaps in either _scandata.xml). Prose sampled from middle of both volumes’ _djvu.txt confirms lively original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library (OL43011377W / OL3211256W) and Google Search (incl. quoted-phrase checks) show only 1800 editions and POD scan replicas (Gale NCCO Print Editions 2017), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1800 (before 1914), satisfying Rule 5.",
+   "started": "2026-12-13"
   },
   {
    "slug": "college-chums-lister",
@@ -3359,8 +3360,9 @@
    "images": 361,
    "setting": "England (Myrtle-Hall and London)",
    "period": "Late 18th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-13: original English epistolary novel published in 1773 (London: Printed for F. and J. Noble, 2 vols., first ed.). Complete 800 ppi British Library microfilm scans on IA with _jp2.zip (bim_eighteenth-century_the-explanation-or-agr_young-lady_1773_1: 208 images, pp. 4–205; bim_eighteenth-century_the-explanation-or-agr_young-lady_1773_2: 153 images, pp. 2–149 ending cleanly “HARRIET RAYMOND. / THE END.” followed by Noble’s catalogue; zero Delete leaves and zero pagination gaps in either _scandata.xml). Prose sampled from middle of _djvu.txt confirms lively original English epistolary novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Oxford Great Writers Inspire, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase checks) show no post-1914 print edition and no free digital reading text. Published in 1773 (before 1914), satisfying Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-13: original English epistolary novel published in 1773 (London: Printed for F. and J. Noble, 2 vols., first ed.). Complete 800 ppi British Library microfilm scans on IA with _jp2.zip (bim_eighteenth-century_the-explanation-or-agr_young-lady_1773_1: 208 images, pp. 4–205; bim_eighteenth-century_the-explanation-or-agr_young-lady_1773_2: 153 images, pp. 2–149 ending cleanly “HARRIET RAYMOND. / THE END.” followed by Noble’s catalogue; zero Delete leaves and zero pagination gaps in either _scandata.xml). Prose sampled from middle of _djvu.txt confirms lively original English epistolary novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Oxford Great Writers Inspire, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase checks) show no post-1914 print edition and no free digital reading text. Published in 1773 (before 1914), satisfying Rule 5.",
+   "started": "2026-12-13"
   },
   {
    "slug": "empress-bennett",
@@ -3385,6 +3387,120 @@
    "status": "in progress",
    "eligibility": "Checked 2026-12-13: original English historical novel published in 1835 (London: Smith, Elder and Co., 2 vols., first ed.; by G. J. Bennett, 1800–1879). Complete 360 ppi Harry Ransom Center (University of Texas at Austin) scans on IA with _jp2.zip (empressnovel00benn: Vol. I, 338 images, pp. 2–327; empressnovel00benn_0: Vol. II, 328 images, pp. 2–319, text ending cleanly on p. 315 “FINIS.”; zero Delete leaves and zero pagination gaps in either _scandata.xml). Prose sampled from middle of both volumes’ _djvu.txt confirms vivid original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL43896272W, 1 edition) and Google Search (incl. quoted-phrase checks) show no post-1914 print edition and no free digital reading text. Published in 1835 (before 1914), satisfying Rule 5.",
    "started": "2026-12-13"
+  },
+  {
+   "slug": "juliet-grenville-brooke",
+   "title": "Juliet Grenville: Or, The History of the Human Heart",
+   "author": "Henry Brooke",
+   "year": 1774,
+   "volumes": 2,
+   "ia": "julietgrenvilleo01broo",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "julietgrenvilleo01broo"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "julietgrenvilleo02broo"
+    }
+   ],
+   "images": 596,
+   "setting": "England (country estates and London)",
+   "period": "18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel first published in 1774 (London: G. Robinson, 3 vols.; here the 1774 Philadelphia two-volume edition, ‘Three Volumes in Two’, printed for John Sparhawk and John Dunlap; Evans 13178; Henry Brooke, 1703?–1783). Complete 300 ppi John Carter Brown Library scans on Internet Archive (julietgrenvilleo01broo: 308 images, pp. [1]–299 ‘The End of the First Volume.’; julietgrenvilleo02broo: 288 images, pp. [1]–279 ‘THE END.’; 596 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv holds only Brooke’s Essay on Ireland and Fables for the Female Sex), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“thus happily fathered and fathering”). Open Library (OL638805W / OL24796049W) and Google Search (incl. Garland, Broadview, Oxford, Penguin, Routledge, Arno, AMS, Cambridge Library Collection checks) show only 1774 editions, microforms (1960/1986), and Gale ECCO / Creative Media Partners POD scan replicas, no post-1914 print edition or free digital reading text. Published 1774 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "sidney-elliott-nauman",
+   "title": "Sidney Elliott: A Novel",
+   "author": "Mary D. Nauman",
+   "year": 1869,
+   "volumes": 1,
+   "ia": "sidneyelliottnov00naum",
+   "images": 252,
+   "setting": "Mid-Atlantic United States",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1869 (Philadelphia: Claxton, Remsen & Haffelfinger, 1 vol., first ed.; Mary Dummett Nauman, 1839–1920). Complete 300 ppi Library of Congress scan on Internet Archive (sidneyelliottnov00naum: 252 images, Preface + text pp. [1]–235 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv holds only Eva’s Adventures in Shadow-Land), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search (“It is a wonder you acknowledge I know a little of the game”). Open Library (OL17641697W / OL7859664W) and Google Search (incl. scholarly reprint checks) show only the 1869 edition and a 1970 Lost Cause Press microform record, no post-1914 print edition or free digital reading text. Published 1869 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "broken-bonds-stafford",
+   "title": "Broken Bonds: A Novel",
+   "author": "William A. H. Stafford",
+   "year": 1885,
+   "volumes": 1,
+   "ia": "brokenbondsnovel00staf",
+   "images": 278,
+   "setting": "New York and American society",
+   "period": "1880s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1885 (New York: Andrew F. Underhill & Co., 1 vol., first ed.; Wright III 5149). Complete 300 ppi Library of Congress scan on Internet Archive (brokenbondsnovel00staf: 278 images, pp. [1]–258 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“register himself and her, at various hotels, as man and wife”). Open Library (OL237444W) and Google Search show only the 1885 edition and a 1970 Research Publications microfilm record, no post-1914 print edition or free digital reading text. Published 1885 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "daughter-of-st-peters-conger",
+   "title": "A Daughter of St. Peter’s: A Novel",
+   "author": "Janet C. Conger",
+   "year": 1889,
+   "volumes": 1,
+   "ia": "daughterofstpete00cong",
+   "images": 210,
+   "setting": "Rome (Trinità dei Monti and St. Peter’s)",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1889 (Montreal: John Lovell & Son, 1 vol.; first ed. New York: J. W. Lovell, 1889). Complete 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (daughterofstpete00cong: 210 images, pp. [5]–192 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search (“enveloped in the bright, silvery clouds of hope, happiness, and love”). Open Library (OL12576284W) and Google Search show only the 1889 editions and a 1981 CIHM microform record, no post-1914 print edition or free digital reading text. Published 1889 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "some-little-of-the-angel-still-left-clay",
+   "title": "Some Little of the Angel Still Left: A Novel",
+   "author": "Mrs. John M. Clay [Josephine Russell Erwin Clay]",
+   "year": 1893,
+   "volumes": 1,
+   "ia": "somelittleofange00clay",
+   "images": 256,
+   "setting": "Kentucky and Europe (Paris and England)",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1893 (Cincinnati: Robert Clarke & Co., 1 vol., first ed.; by Josephine Russell Erwin Clay, Mrs. John M. Clay). Complete 300 ppi Library of Congress scan on Internet Archive (somelittleofange00clay: 256 images, pp. [8]–242 ‘FINIS.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search (“Thousands of field-glasses were leveled at Don Juan”). Open Library (OL11125603W) and Google Search show only the 1893 edition and a microfiche copy, no post-1914 print edition or free digital reading text. Published 1893 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "larger-faith-coulter",
+   "title": "The Larger Faith: A Novel",
+   "author": "James W. Coulter",
+   "year": 1898,
+   "volumes": 1,
+   "ia": "largerfaithnovel00coul",
+   "images": 298,
+   "setting": "Tres Piedras, New Mexico and the American West",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1898 (Chicago: Charles H. Kerr & Company / H. S. Winans, 1 vol., first ed.). Complete 300 ppi Library of Congress scan on Internet Archive (largerfaithnovel00coul: 298 images, pp. [12]–285 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“what my mother would want me to do and not to do” “Coulter”). Open Library (OL253514W) and Google Search show only 1898 editions, a 1970s Research Publications microfilm record, and Palala Press POD scan replicas, no post-1914 print edition or free digital reading text. Published 1898 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "stoner-family-fulton",
+   "title": "The Stoner Family",
+   "author": "Samuel Fulton",
+   "year": 1901,
+   "volumes": 1,
+   "ia": "stonerfamilyanov00fult",
+   "images": 284,
+   "setting": "Oakland, Oregon",
+   "period": "Late 19th / early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1901 (New York and London: The Abbey Press, 1 vol., first ed.; Samuel Peter Fulton). Complete 300 ppi Library of Congress scan on Internet Archive (stonerfamilyanov00fult: 284 images, pp. [6]–275 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“did not take many moments to rouse the house, and have Lucy carried in”). Open Library (OL7835167W / OL12199293W) and Google Search show only the 1901 edition and a 1978 Research Publications microfilm record, no post-1914 print edition or free digital reading text. Published 1901 (before 1914) -> Rule 5 met."
+  },
+  {
+   "slug": "stumbling-block-harper",
+   "title": "The Stumbling Block: A Novel",
+   "author": "Henry H. Harper",
+   "year": 1912,
+   "volumes": 1,
+   "ia": "stumblingblockno00harpiala",
+   "images": 272,
+   "setting": "New York, Boston, and Colorado",
+   "period": "Early 20th century (c. 1910s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1912 (Boston: privately printed in a limited edition by the author, 1 vol., first ed.; Henry Howard Harper, 1871–1953). Complete 400 ppi University of California Libraries scan on Internet Archive (stumblingblockno00harpiala: 272 images, Contents + Ch. I–XXIV pp. [7]–253; _page_numbers.json shows continuous pages 7–253 with zero gaps, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv holds only Harper’s nonfiction/speculation works), Standard Ebooks, English Wikisource, Faded Page, or Google quoted-phrase searches (“up to the point where I crawled out from under the ledge”, “throwing her arms about Belle’s neck she hugged and kissed her repeatedly”); Penn Online Books Page links only to HathiTrust page images (Record 002104427). Open Library (OL6664984W) and Google Search show only the 1912 edition and Kessinger / Palala Press POD scan replicas, no post-1914 print edition or free digital reading text. Published 1912 (before 1914) -> Rule 5 met."
   }
  ],
  "rejected": [
@@ -4282,6 +4398,20 @@
    "year": 1775,
    "ia": "bim_eighteenth-century_village-memoirs-in-a-se_cradock-joseph_1775_1",
    "why": "Rule 3 (checked 2026-12-13): free CC BY-NC-SA digital reading edition hosted by Oxford Great Writers Inspire / Oxford Text Archive (writersinspire.org, ota.ox.ac.uk/id/5145)."
+  },
+  {
+   "title": "The Opal: A Novel",
+   "author": "Anonymous",
+   "year": 1905,
+   "ia": "opalnovel00gard",
+   "why": "Has a free digital reading edition on Project Gutenberg (eBook #78640, released May 9, 2026)."
+  },
+  {
+   "title": "The Way of a Woman: A Novel",
+   "author": "Rina Ramsay",
+   "year": 1911,
+   "ia": "wayofwomannovel00ramsiala",
+   "why": "US title of Rina Ramsay’s Barnaby, which already has a free digital reading edition on Project Gutenberg (eBook #36699, confirmed via quoted-phrase match)."
   }
  ]
 }
