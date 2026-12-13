@@ -1,0 +1,73 @@
+{
+ "id": "sidney-elliott-nauman",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "Sidney Elliott",
+ "subtitle": "A Novel",
+ "short_title": "Sidney Elliott",
+ "authors": [
+  {
+   "name": "Mary D. Nauman",
+   "sort": "Nauman, Mary D.",
+   "born": 1839,
+   "died": 1920
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "Claxton, Remsen & Haffelfinger",
+ "year": 1869,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Fairfield, United States",
+ "period": "Mid-nineteenth century",
+ "subjects": [
+  "American fiction",
+  "Domestic life",
+  "Music",
+  "Courtship"
+ ],
+ "summary": "Mary Dummett Nauman (1839–1920) published this first-person domestic novel in Philadelphia in 1869, noting in her preface that it grew from a short magazine story begun nearly three years earlier. Set in the American town of Fairfield, it follows Sidney Elliott after her physician father’s bank failure and sudden death leave her and her mother in straitened circumstances. Supporting the household by teaching music, Sidney enters local society, forms friendships and rivalries around Will Cameron and Meta Gray, and navigates courtship, misunderstanding, and authorship before reaching a settled life with Dr. Hugh Ralston.",
+ "source": {
+  "ia_identifier": "sidneyelliottnov00naum",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [0, 251]
+ },
+ "ornaments": [
+  "p0011-1"
+ ],
+ "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0017",
+   "kind": "contents"
+  }
+ ]
+}
