@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 14]]"}
+{"find": "CHAPTER II SOCIAL AMBITIONS", "replace": "# Chapter II\n[[subtitle]] Social Ambitions"}
+{"find": "had remarked :“‘I tell you,", "replace": "had remarked: “I tell you,"}
+{"find": "These hasty\n\n14", "replace": "These hasty"}

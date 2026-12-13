@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 30]]"}
+{"find": "CHAPTER THREE\n\nIn searching", "replace": "In searching"}
+{"find": "addressed ‘Dear Dad,”", "replace": "addressed “Dear Dad,”"}
+{"find": "with the remark, —", "replace": "with the remark,—"}
+{"find": "“T found these", "replace": "“I found these"}
+{"find": "see them, sir,’? he", "replace": "see them, sir,” he"}
+{"find": "all what is\n\n30", "replace": "all what is"}

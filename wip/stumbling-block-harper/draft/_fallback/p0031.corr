@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "SOCIAL AMBITIONS\n\nMargaret was", "replace": "[[cont]] Margaret was"}
+{"find": "“Hello, what is it, Dalney?”", "replace": "“Hello, what <i>is</i> it, Dalney?”"}
+{"find": "“Oh, nothing!” he said", "replace": "“Oh, <i>nothing!</i>” he said"}
+{"find": "of his father as\n\n21", "replace": "of his father as"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nCHAPTER IX TOM MAKES A DISCOVERY", "replace": "[[page 91]]\n\n# Chapter IX\n[[subtitle]] Tom Makes a Discovery"}
+{"find": "ran as follows :—\n\nMy dear Farnsworth:", "replace": "ran as follows:—\n\n<blockquote>\nMy dear Farnsworth:"}
+{"find": "WILLIAM J. BENSON.", "replace": "[[right]] WILLIAM J. BENSON.\n</blockquote>"}
+{"find": "“For heaven’s sake!’ exclaimed Tom; “that’s my mother’s maiden name!’ He", "replace": "“For heaven’s sake!” exclaimed Tom; “that’s my mother’s maiden name!” He"}
+{"find": "was never paid —” he", "replace": "was never paid—” he"}
+{"find": "twenty years, sir.”\n\n91", "replace": "twenty years, sir.”"}

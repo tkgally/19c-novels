@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nTHE MYSTERIOUS LETTER\n\npeople a message", "replace": "[[page 185]]\n\n[[cont]] people a message"}
+{"find": "We're doing", "replace": "We’re doing"}
+{"find": "addressed to “‘Miss Kate", "replace": "addressed to “Miss Kate"}
+{"find": "was unsigned, It ran as follows: —", "replace": "was unsigned. It ran as follows:—"}
+{"find": "Dear Miss Bellinger:\n\nYou are carrying on a highly improper relationship with\n\namarried man. You had better take a friend’s advice and discontinue it at once. Exposure would mean ruination to you.\n\n185", "replace": "<blockquote>\nDear Miss Bellinger:\n\nYou are carrying on a highly improper relationship with a married man. You had better take a friend’s advice and discontinue it at once. Exposure would mean ruination to you.\n</blockquote>"}

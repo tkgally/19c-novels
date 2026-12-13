@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nTHINGS LOOK SUSPICIOUS TO TOM\n\n", "replace": "[[page 219]]\n\n"}
+{"find": "“Oh, do you suppose", "replace": "“Oh, <i>do</i> you suppose"}
+{"find": "“J should be so much obliged if you would —I wonder", "replace": "“I should be <i>so</i> much obliged if you would—I wonder"}
+{"find": "still there—I hope she is.", "replace": "still there—I <i>hope</i> she is."}
+{"find": "could qualify asa private detective —”", "replace": "could qualify as a private detective—”"}
+{"find": "first assistant,’? she added", "replace": "first assistant,” she added"}
+{"find": "“My assistant! My manager,", "replace": "“My <i>assistant!</i> My manager,"}
+{"find": "‘Well, you’d better", "replace": "“Well, you’d better"}
+{"find": "\n\n219\n", "replace": "\n"}

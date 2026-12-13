@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nTHE HAUNTED CAVES\n\nacross the path", "replace": "[[page 161]]\n\n[[cont]] across the path"}
+{"find": "\nNO TRESPASSING.\n", "replace": "\n[[center]] NO TRESPASSING.\n"}
+{"find": "Kitty remarked, —", "replace": "Kitty remarked,—"}
+{"find": "band of outlaws,’’ he", "replace": "band of outlaws,” he"}
+{"find": "\n\n161\n", "replace": "\n"}

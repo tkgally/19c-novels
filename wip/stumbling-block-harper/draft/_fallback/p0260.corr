@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nCHAPTER TWENTY-THREE\n\nShortly after", "replace": "[[page 250]]\n\nShortly after"}
+{"find": "news item: —", "replace": "news item:—"}
+{"find": "\n\nIt is rumored that", "replace": "\n\n<blockquote>\nIt is rumored that"}
+{"find": "survives the other.\n\n250\n", "replace": "survives the other.\n</blockquote>\n"}

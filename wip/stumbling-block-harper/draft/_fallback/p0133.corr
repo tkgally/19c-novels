@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nCHAPTER XII THE TURNING POINT", "replace": "[[page 123]]\n\n# Chapter XII\n[[subtitle]] The Turning Point"}
+{"find": "recommended ‘“‘a complete", "replace": "recommended “a complete"}
+{"find": "patient; ‘‘I’ve", "replace": "patient; “I’ve"}
+{"find": "comment. At\n\n123", "replace": "comment. At"}

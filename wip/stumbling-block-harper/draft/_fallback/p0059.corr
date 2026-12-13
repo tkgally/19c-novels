@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nTHE PANIC\n\nmoney uninvested", "replace": "[[page 49]]\n\n[[cont]] money uninvested"}
+{"find": "You must let me have it! he said", "replace": "You <i>must</i> let me have it!” he said"}
+{"find": "wouldn’t give me the million dollars,", "replace": "wouldn’t give <i>me</i> the million dollars,"}
+{"find": "my old age,”’ she said", "replace": "my old age,” she said"}
+{"find": "Midge, you can’t sit there", "replace": "Midge, you <i>can’t</i> sit there"}
+{"find": "not heartless—you must. Think", "replace": "not heartless—you <i>must</i>. Think"}
+{"find": "family name! — our future", "replace": "family name!—our future"}
+{"find": "for nearly twenty\n\n49\n", "replace": "for nearly twenty\n"}

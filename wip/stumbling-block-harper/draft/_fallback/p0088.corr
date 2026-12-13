@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nCHAPTER EIGHT\n\nbe worth", "replace": "[[page 78]]\n\n[[cont]] be worth"}
+{"find": "I'll just ask her", "replace": "I’ll just ask her"}
+{"find": "“Yes,’”? she said,", "replace": "“Yes,” she said,"}
+{"find": "a little more prodigal", "replace": "a little <i>more</i> prodigal"}
+{"find": "“Oh, please, please, Tom!", "replace": "“Oh, please, <i>please</i>, Tom!"}
+{"find": "‘There, there, mother,’”’ he said,\n\n78", "replace": "“There, there, mother,” he said,"}

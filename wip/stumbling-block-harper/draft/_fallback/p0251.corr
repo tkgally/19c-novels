@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nTHE PRICE OF A FRENCH COUNT\n\nShe stared", "replace": "[[page 241]]\n\nShe stared"}
+{"find": "helplessly. ‘Do you really", "replace": "helplessly. “Do you really"}
+{"find": "imposter, Tom?”’", "replace": "imposter, Tom?”"}
+{"find": "“Yes, he could be,", "replace": "“Yes, he <i>could</i> be,"}
+{"find": "That’s what I'll do.", "replace": "That’s what I’ll do."}
+{"find": "\n\n241\n", "replace": "\n"}

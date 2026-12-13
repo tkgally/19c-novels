@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 10]]"}
+{"find": "CHAPTER ONE\n\nGrayson-Howells,", "replace": "[[cont]] Grayson-Howells,"}
+{"find": "beauty of ‘Miss Benson,”", "replace": "beauty of “Miss Benson,”"}
+{"find": "of hers,’’ he said.", "replace": "of hers,” he said."}
+{"find": "scarcely out of her teens", "replace": "scarcely <i>out</i> of her teens"}
+{"find": "Margaret’s defence.\n\n10", "replace": "Margaret’s defence."}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 12]]"}
+{"find": "CHAPTER ONE\n\nadvantage of it.", "replace": "[[cont]] advantage of it."}
+{"find": "further discussion, ‘‘and even", "replace": "further discussion, “and even"}
+{"find": "generous deed.”\n\nFive years passed.", "replace": "generous deed.”\n\n[[break]]\n\nFive years passed."}
+{"find": "following june, was\n\n12", "replace": "following June, was"}

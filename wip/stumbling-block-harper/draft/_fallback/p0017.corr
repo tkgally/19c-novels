@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 7]]"}
+{"find": "CHAPTER I THE WEDDING", "replace": "# Chapter I\n[[subtitle]] The Wedding"}
+{"find": "her mother’s\n\na", "replace": "her mother’s"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nTHE PRICE OF A FRENCH COUNT\n\nanimated and carefree", "replace": "[[page 239]]\n\n[[cont]] animated and carefree"}
+{"find": "“How can she do it?”? he queried.", "replace": "“How <i>can</i> she do it?” he queried."}
+{"find": "“Mother,’”’ said Tom,", "replace": "“Mother,” said Tom,"}
+{"find": "a little secret,’’ she said.", "replace": "a little secret,” she said."}
+{"find": "‘What's this?’ he asked", "replace": "“What’s this?” he asked"}
+{"find": "exclaimed aghast — “A million", "replace": "exclaimed aghast—“A million"}
+{"find": "“Yes,”? she replied", "replace": "“Yes,” she replied"}
+{"find": "\n\n239\n", "replace": "\n"}

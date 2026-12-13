@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nTHE MYSTERIOUS LETTER\n\n“Then how", "replace": "[[page 181]]\n\n“Then how"}
+{"find": "Kitty’s heart,’’ he said jokingly, “T’ll", "replace": "Kitty’s heart,” he said jokingly, “I’ll"}
+{"find": "it takes forty years.”", "replace": "it takes <i>forty</i> years.”"}
+{"find": "“Tt’ll be lots", "replace": "“It’ll be lots"}
+{"find": "into the fire —", "replace": "into the fire—"}
+{"find": "“Yes, perhaps.”\n\n181", "replace": "“Yes, perhaps.”"}

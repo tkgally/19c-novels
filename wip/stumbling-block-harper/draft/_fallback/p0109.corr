@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nTOM MAKES A DISCOVERY\n\n“Yes,", "replace": "[[page 99]]\n\n“Yes,"}
+{"find": "cried Tom, ‘‘Why did", "replace": "cried Tom, “Why did"}
+{"find": "she had hauled you\n\n99", "replace": "she had hauled <i>you</i>"}

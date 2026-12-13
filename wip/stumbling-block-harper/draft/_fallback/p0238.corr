@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nCHAPTER TWENTY-ONE\n\n", "replace": "[[page 228]]\n\n"}
+{"find": "Why no! I am delighted", "replace": "Why <i>no!</i> I am delighted"}
+{"find": "“Why, Belle! He would never think of marrying", "replace": "“Why, <i>Belle!</i> He would never <i>think</i> of marrying"}
+{"find": "without youwhen you marry?”", "replace": "without you when you marry?”"}
+{"find": "“T don’t know", "replace": "“I don’t know"}
+{"find": "she said. “P’m so afraid", "replace": "she said. “I’m so afraid"}
+{"find": "he’s had so many disappointments", "replace": "he’s had so <i>many</i> disappointments"}
+{"find": "\n\n228\n", "replace": "\n"}

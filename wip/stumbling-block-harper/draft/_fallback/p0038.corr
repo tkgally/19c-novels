@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 28]]"}
+{"find": "CHAPTER THREE\n\nto do is", "replace": "[[cont]] to do is"}
+{"find": "“Mind you,’ said he,", "replace": "“Mind you,” said he,"}
+{"find": "she held, ‘“‘not a dollar", "replace": "she held, “not a dollar"}
+{"find": "enough of him —I wouldn’t", "replace": "enough of him—I wouldn’t"}
+{"find": "it all as his, and try", "replace": "it all as <i>his</i>, and try"}
+{"find": "penny to him—swear it! — not a penny—hear", "replace": "penny to him—<i>swear</i> it!—not a <i>penny</i>—hear"}
+{"find": "He went on —", "replace": "He went on—"}
+{"find": "“Pll write you,” he whispered hoarsely, ‘‘when I", "replace": "“I’ll write you,” he whispered hoarsely, “when I"}
+{"find": "husband about —”\n\n28", "replace": "husband about—”"}

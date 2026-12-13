@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nTHE TURNING POINT\n\n“Oh!", "replace": "[[page 127]]\n\n“<i>Oh!</i>"}
+{"find": "“You're perfectly", "replace": "“You’re perfectly"}
+{"find": "won’t —I promise", "replace": "won’t—I promise"}
+{"find": "“And please forgive", "replace": "“And <i>please</i> forgive"}
+{"find": "really, it\n\n127", "replace": "really, it"}
