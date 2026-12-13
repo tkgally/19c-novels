@@ -3271,9 +3271,11 @@
    "images": 274,
    "setting": "Germany (provincial town and domestic society)",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English novel published in 1871 (Philadelphia: Claxton, Remsen & Haffelfinger, 1 vol., first ed.). Complete 300 ppi Library of Congress scan on IA with _jp2.zip (aureolaorblacksh00mack: 274 images, pp. 13–269; zero Delete leaves and zero pagination gaps in _scandata.xml; clean closing dialogue on p. 263–264). Prose sampled from middle of _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7858479W / OL7859105W) and Google Search (incl. quoted-phrase checks) show only the 1871 edition and POD scan replicas (Forgotten Books, Kessinger), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1871 (before 1914), satisfying Rule 5.",
-   "started": "2026-12-13"
+   "started": "2026-12-13",
+   "version": 1,
+   "published": "2026-12-13"
   },
   {
    "slug": "fashionable-involvements-gunning",

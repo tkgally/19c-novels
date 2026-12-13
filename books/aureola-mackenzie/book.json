@@ -1,0 +1,66 @@
+{
+ "id": "aureola-mackenzie",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "Aureola; or, The Black Sheep",
+ "subtitle": "A Story of German Social Life",
+ "short_title": "Aureola",
+ "authors": [
+  {
+   "name": "Adelheid Shelton-Mackenzie",
+   "sort": "Shelton-Mackenzie, Adelheid"
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "Claxton, Remsen & Haffelfinger",
+ "year": 1871,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Germany (provincial town, country estates, and domestic society) and Switzerland",
+ "period": "Mid-19th century",
+ "subjects": [
+  "German social life",
+  "domestic novel",
+  "family",
+  "courtship",
+  "marriage"
+ ],
+ "summary": "Published in Philadelphia in 1871 by Adelheid Shelton-Mackenzie, Aureola; or, The Black Sheep is a novel of nineteenth-century German domestic and provincial life. Following the spirited Aureola Gutmann—nicknamed the “black sheep” of her respectable family—and her relations with the Waldheim household, Wilhelm Waldheim, and Mr. Herder across twenty-six chapters, the story moves between German provincial towns and Switzerland as family secrets, misunderstandings, and a father’s confession test Aureola’s loyalty and affection.",
+ "source": {
+  "ia_identifier": "aureolaorblacksh00mack",
+  "contributor": "Library of Congress",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The half-title leaf, blank versos, and printed table of contents are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1871 Philadelphia first edition (Claxton, Remsen & Haffelfinger; Library of Congress copy via Internet Archive).",
+  "Seventy-nine pages routed around an automated recitation filter during direct drafting (p0167–p0188, p0195, p0197, p0200–p0240, p0251, and p0253–p0265) were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, then independently proofread by Gemini Flash and verified like the rest of the volume.",
+  "Running headers, printer’s signatures, decorative chapter headpieces and tailpieces, and Library of Congress stamps and shelfmarks have been omitted. Original 1871 spellings (such as “Stadtshultheissin,” “cosey,” “trowsers,” “despatched,” “good-by,” and “meagre”) are preserved as printed.",
+  "One 1871 wrong-sort accent (“recommencèd” → “recommenced” on p. 124) has been corrected in the reading editions and recorded with its printed form in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ],
+ "keep_hyphens": [
+  "p0048"
+ ]
+}
