@@ -4,7 +4,7 @@ IA: `largerfaithnovel00coul` (The Library of Congress; 298 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-13: complete 300 ppi Library of Congress scan on IA (`_jp2.zip` present, 112.7 MB; 298 leaves; continuous printed pagination pp. `[11]`–`285` ending `THE END.`, zero scandata gaps, zero internal Delete leaves); original English novel published 1898 (Chicago: Charles H. Kerr & Company, 56 Fifth Avenue; Copyright 1898 by James W. Coulter; 1 vol., first edition); no free digital reading edition elsewhere; no post-1914 non-POD print edition; published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cached, cover cropped, draft batches prepared) | Next step: Stage 2 Pro drafting (`p0007-p0289`, 12 batches)
+Stage reached: Stage 2 complete (283/283 drafted, normalized, sanity-checked; Stage 3 verify batches prepared) | Next step: Stage 3 Flash verification (`p0007`–`p0289`, 12 batches)
 
 ## Page map
 - `p0000` colour card (`hidden_leaves`, omitted)
@@ -58,10 +58,12 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`), full pixel-e
   - Copyright verso (`p0010`) has Library of Congress stamps and handwritten accession/call numbers to omit; keep only printed `Copyright 1898 / By JAMES W. COULTER`.
   - Western/cowboy dialect in dialogue (`’nd`, `tradin’`, `cow-boys`, etc.) — preserve verbatim.
 - Cached working pages (8 zip parts, 60.6 MB) in Google Drive folder `larger-faith-coulter` (`169EZBCy1e1bwZ8yV1GyMj6EiVGUmNGUX`).
+- Recitation filter fallback: direct Pro drafting drafted 12 leaves (`p0007`–`p0014`, `p0032`–`p0035`) before hitting recitation blocks on body text; all 271 remaining leaves (`p0015`–`p0031`, `p0036`–`p0289`) were drafted via `tools/ocr_fallback.py` (local `tesseract` OCR + 9 parallel Gemini Pro JSONL correction batches against the scans, `0` skipped patches) and recorded in `draft/fallback.json`.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-13 | Gemini Pro + `ocr_fallback.py` | 283 (`p0007`–`p0289`) | 12 Pro direct (`p0007`–`p0014`, `p0032`–`p0035`) + 271 `ocr_fallback.py` (`p0015`–`p0031`, `p0036`–`p0289`, 9 Pro batches `fb-01`–`fb-09`, `0` skipped patches); `check-draft` 283/283 complete; `normalize.py` changed 3 files; 0 folio issues, 0 illegibles, 0 leftover running heads, all 25 chapters + subtitles intact |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
