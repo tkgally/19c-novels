@@ -4,7 +4,7 @@ IA: `sidneyelliottnov00naum` (The Library of Congress; 252 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-13 (see `data/queue.json`): original English novel published in 1869 (Philadelphia: Claxton, Remsen & Haffelfinger, 1 vol., first ed.; Mary Dummett Nauman, 1839–1920). Complete 300 ppi Library of Congress scan (`_jp2.zip` present), no free digital reading edition elsewhere, no post-1914 print edition (only a 1970 Lost Cause Press microform record), published before 1914.
 
 ## Status
-Stage reached: Stage 1 complete (cached in Drive, crops verified, 10 draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`p0009,p0011-p0013,p0015,p0017-p0019,p0021-p0243`, 231 pages across `draft/batches/batch-01.md`–`batch-10.md`).
+Stage reached: Stage 2 complete (231/231 Pro drafts verified & normalized, 0 recitation blocks; 10 Stage 3 Flash verify batches prepared) | Next step: Stage 3 Flash verification (`verify/batches/batch-01.md`–`batch-10.md`).
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`, `addToAccessFormats=false`)
@@ -44,6 +44,7 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), adaptive pix
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (scan & cache) | 2026-12-13 | — | 252 | Drive folder `1HEf_4E1nIE3MAr4zQ7aQMo_mG-DV_37b` (6 parts, 46.7 MB); `cover.jpg` + `p0011-1.jpg` verified; 10 draft batches prepared (`231` text pages) |
+| Stage 2 (draft) | 2026-12-13 | Gemini Pro (`pro`) | 231 | `231/231` complete, 0 recitation blocks, 0 folio issues, 0 `〓`, all 29 headings intact; `normalize.py` updated 62 files; 10 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
