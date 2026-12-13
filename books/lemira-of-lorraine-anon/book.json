@@ -1,0 +1,102 @@
+{
+ "id": "lemira-of-lorraine-anon",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "Lemira of Lorraine",
+ "subtitle": "A Romance",
+ "short_title": "Lemira of Lorraine",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "G. and W. B. Whittaker",
+ "year": 1822,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Lorraine, France (Paris, St. Maure, and St. Cloud), and the Low Countries",
+ "period": "16th–17th century (early modern Lorraine and France)",
+ "subjects": [
+  "historical romance",
+  "Lorraine",
+  "France",
+  "court intrigue",
+  "convent life"
+ ],
+ "summary": "Published anonymously in three volumes in 1822, Lemira of Lorraine is a historical romance set in early modern Lorraine, France, and the Low Countries. Opening at the convent of St. Maure, where Rosalie and Mellidor are drawn into the fortunes of Lemira, Princess of Lorraine, the narrative moves across convents, country châteaux, the French court at Paris and St. Cloud, and political and religious rivalries involving the House of Guise. Across three volumes, Lemira and Mellidor navigate family conspiracies, exile, imprisonment, and disputed inheritance before reaching their resolution.",
+ "source": {
+  "ia_identifier": "lemiraoflorraine01lond",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "lemiraoflorraine01lond",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "lemiraoflorraine02lond",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "lemiraoflorraine03lond",
+    "first_leaf": "p2000",
+    "hidden_leaves": [],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The Volume II and Volume III title pages and printer versos are preserved in the JSON edition and omitted from the reading editions.",
+ "notes_on_text": [
+  "Transcribed from the University of Illinois Urbana-Champaign scans of the 1822 first edition (London: G. and W. B. Whittaker, 3 vols.; printed by C. Whittingham, Chiswick) at the Internet Archive.",
+  "Running headers, printer’s signatures, and library bookplates and stamps have been omitted. Original 1822 spellings (such as “seise,” “controll,” “inchanting,” “pannel,” “villany,” “antient,” “honor,” and “favor”) are preserved as printed.",
+  "In Volume III, the original printer numbered two successive chapters “Chap. VI.” (pp. 139 and 151); the original chapter numbering is preserved.",
+  "Ten unmistakable 1822 printer’s errors have been corrected in the reading editions and recorded with their printed forms in the JSON: “derjved” → “derived” (Vol. I p. 11), “to an fro” → “to and fro” (Vol. II p. 16), “sō” → “so” (Vol. II p. 36), “per- | perform” → “perform” (Vol. II pp. 57–58), “becòme” → “become” (Vol. II p. 78), “of of” → “of” (Vol. II p. 123), “Cravates,.” → “Cravates,” (Vol. II p. 180), “Guise..” → “Guise.” (Vol. III p. 4), “morn. the” → “morn, the” (Vol. III p. 154), and “Lemira’a” → “Lemira’s” (Vol. III p. 171)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1009",
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p2009",
+   "kind": "front",
+   "reading": false
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0011",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2011",
+   "title": "Volume III"
+  }
+ ],
+ "keep_hyphens": [
+  "p1139",
+  "p2166"
+ ]
+}
