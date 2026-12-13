@@ -3495,8 +3495,9 @@
    "images": 284,
    "setting": "Oakland, Oregon",
    "period": "Late 19th / early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-13: original English novel published in 1901 (New York and London: The Abbey Press, 1 vol., first ed.; Samuel Peter Fulton). Complete 300 ppi Library of Congress scan on Internet Archive (stonerfamilyanov00fult: 284 images, pp. [6]–275 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“did not take many moments to rouse the house, and have Lucy carried in”). Open Library (OL7835167W / OL12199293W) and Google Search show only the 1901 edition and a 1978 Research Publications microfilm record, no post-1914 print edition or free digital reading text. Published 1901 (before 1914) -> Rule 5 met."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-13: original English novel published in 1901 (New York and London: The Abbey Press, 1 vol., first ed.; Samuel Peter Fulton). Complete 300 ppi Library of Congress scan on Internet Archive (stonerfamilyanov00fult: 284 images, pp. [6]–275 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“did not take many moments to rouse the house, and have Lucy carried in”). Open Library (OL7835167W / OL12199293W) and Google Search show only the 1901 edition and a 1978 Research Publications microfilm record, no post-1914 print edition or free digital reading text. Published 1901 (before 1914) -> Rule 5 met.",
+   "started": "2026-12-13"
   },
   {
    "slug": "stumbling-block-harper",

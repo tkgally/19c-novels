@@ -1,0 +1,50 @@
+{
+ "id": "stoner-family-fulton",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "The Stoner Family",
+ "subtitle": "",
+ "short_title": "The Stoner Family",
+ "authors": [
+  {
+   "name": "Samuel Fulton",
+   "sort": "Fulton, Samuel"
+  }
+ ],
+ "place": "New York, London, and Montreal",
+ "publisher": "The Abbey Press",
+ "year": 1901,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Boston, Chicago, and Oakland, Oregon",
+ "period": "Late nineteenth century",
+ "subjects": [
+  "American fiction",
+  "Oregon",
+  "Family life",
+  "Courtship"
+ ],
+ "summary": "Samuel Fulton published this domestic novel with the Abbey Press in 1901. Opening in Boston, where young Edward Stoner is ruined by the collapse of his father’s firm and separates from his cousin Helen, the narrative moves west to Oakland, Oregon, where his wealthy uncle, Farmer Stoner, lives with his twin daughters Alice and Lucy and his outspoken housekeeper Charity. The arrival of Edward and Helen, the widow Pepper’s designs on Farmer Stoner, and the rival courtships of Jacob Pepper, Doctor Little, and a mysterious newcomer named Devine entangle the extended household in scheming, elopement, and reconciliation.",
+ "source": {
+  "ia_identifier": "stonerfamilyanov00fult",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   283
+  ]
+ },
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  }
+ ]
+}
