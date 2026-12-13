@@ -3458,9 +3458,11 @@
    "images": 210,
    "setting": "Rome (Trinità dei Monti and St. Peter’s)",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English novel published in 1889 (Montreal: John Lovell & Son, 1 vol.; first ed. New York: J. W. Lovell, 1889). Complete 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (daughterofstpete00cong: 210 images, pp. [5]–192 ‘THE END.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search (“enveloped in the bright, silvery clouds of hope, happiness, and love”). Open Library (OL12576284W) and Google Search show only the 1889 editions and a 1981 CIHM microform record, no post-1914 print edition or free digital reading text. Published 1889 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-13"
+   "started": "2026-12-13",
+   "version": 1,
+   "published": "2026-12-13"
   },
   {
    "slug": "some-little-of-the-angel-still-left-clay",

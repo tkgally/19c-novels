@@ -25,7 +25,7 @@
   "Italian clergy",
   "secret parentage"
  ],
- "summary": "A first novel by Canadian writer Janet C. Conger, set chiefly in Rome in the late 1880s. Young American artist Vane Hamilton leaves New York to study painting in Rome, where he encounters Merlina, a sheltered young woman raised secretly among the San Pietrini workmen on the roof of St. Peter’s Basilica under the care of her foster-mother Natalia and the patronage of Cardinal Eugenio Grantini. After an attack leaves Vane injured and presumed dead by the American colony in Rome, he is nursed back to health at the basilica, uncovering Merlina’s secret parentage while his friend George Fairfax pursues a romance with an American visitor.",
+ "summary": "A first novel by Canadian writer Janet C. Conger, set chiefly in Rome in the late 1880s. Young American artist Vane Hamilton leaves New York to study painting in Rome, where he falls in love with Merlina, a sheltered young woman raised secretly among the San Pietrini workmen on the roof of St. Peter’s Basilica by her foster-mother Natalia under the protection of Cardinal Eugenio Grantini. After Vane is knocked unconscious on the basilica’s dome staircase and presumed dead by the American colony in Rome, he is nursed to recovery at the basilica, uncovering Merlina’s secret parentage while his friend George Fairfax pursues Ada Lindon to Sicily.",
  "source": {
   "ia_identifier": "daughterofstpete00cong",
   "contributor": "Fisher - University of Toronto",
@@ -37,7 +37,7 @@
  "notes_on_text": [
   "Transcribed from the 1889 Montreal edition printed by John Lovell & Son (dated on the copyright verso and in the Preface, “Windsor Hotel, Montreal, Sept. 3rd, 1889”; also issued in New York by J. W. Lovell in 1889 as A Daughter of St. Peter’s: A Novel).",
   "A handwritten presentation inscription by the author at the top of the Dedication leaf (p0007) is omitted from the text.",
-  "Original 1889 spellings, punctuation, and italicization are retained as printed; unmistakable printer’s errors are corrected inline and recorded with their printed readings in the JSON edition."
+  "Original 1889 spellings, dialect, variant accents (“Trinitâ” on p. 18 alongside “Trinità” on p. 192), and authorial name variants (“Gratiani” on p. 195 alongside “Grantini” elsewhere) are retained as printed. Eighteen unmistakable printer’s errors (wrong sorts, dropped letters, turned letters, a missing word space, a missing full stop, misprinted quotation marks, and periods set for commas before lower-case continuations) are corrected inline and recorded with their printed readings in the JSON edition."
  ],
  "history": [
   {
