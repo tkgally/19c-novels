@@ -175,3 +175,4 @@
 | 2026-12-13 | `donnington-hall-odonoghue` | 1 | 312 | 55,766 | Pro+Flash | 0 | 2 | 1 (1 verified) | 1 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `aureola-mackenzie` | 1 | 259 | 49,910 | Pro+Fallback+Flash | 79 | 11 | 6 | 1 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `explanation-anon` | 1 | 361 | 37,393 | Pro+Fallback+Flash | 1 | 65 | 54 (12 verified, 41 draft, 1 neither) | 15 | PASS (0 fix, 0 waived) |
+| 2026-12-13 | `empress-bennett` | 1 | 666 | 93,940 | Pro+Flash | 0 | 103 | 66 (19 verified, 47 draft) | 27 | PASS (0 fix, 0 waived) |

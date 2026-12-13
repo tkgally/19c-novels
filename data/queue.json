@@ -3386,9 +3386,11 @@
    "images": 666,
    "setting": "Ancient Rome (imperial court of Claudius, Agrippina, and Nero)",
    "period": "1st century AD",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English historical novel published in 1835 (London: Smith, Elder and Co., 2 vols., first ed.; by G. J. Bennett, 1800–1879). Complete 360 ppi Harry Ransom Center (University of Texas at Austin) scans on IA with _jp2.zip (empressnovel00benn: Vol. I, 338 images, pp. 2–327; empressnovel00benn_0: Vol. II, 328 images, pp. 2–319, text ending cleanly on p. 315 “FINIS.”; zero Delete leaves and zero pagination gaps in either _scandata.xml). Prose sampled from middle of both volumes’ _djvu.txt confirms vivid original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL43896272W, 1 edition) and Google Search (incl. quoted-phrase checks) show no post-1914 print edition and no free digital reading text. Published in 1835 (before 1914), satisfying Rule 5.",
-   "started": "2026-12-13"
+   "started": "2026-12-13",
+   "version": 1,
+   "published": "2026-12-13"
   },
   {
    "slug": "juliet-grenville-brooke",
