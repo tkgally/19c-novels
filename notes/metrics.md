@@ -172,3 +172,4 @@
 | 2026-12-13 | `thelamont-anon` | 1 | 119 | 16,377 | Pro+Flash | 0 | 5 | 4 (4 verified) | 5 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `elizabeth-crane-curtis` | 1 | 206 | 54,732 | Pro+Flash | 0 | 2 | 1 (1 verified) | 9 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `lemira-of-lorraine-anon` | 1 | 793 | 107,143 | Pro+Flash | 0 | 29 | 26 (20 verified, 6 draft) | 10 | PASS (0 fix, 0 waived) |
+| 2026-12-13 | `donnington-hall-odonoghue` | 1 | 312 | 55,766 | Pro+Flash | 0 | 2 | 1 (1 verified) | 1 | PASS (0 fix, 0 waived) |

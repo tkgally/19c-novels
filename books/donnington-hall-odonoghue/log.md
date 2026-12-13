@@ -1,7 +1,10 @@
 # Donnington Hall: A Novel (1865)
 
 ## Status
-- Stage: Contact sheets inspected (complete, zero gaps/deletes; misbound frontispiece `p0006` omitted); cover extracted; Drive cache uploading; draft batches prepared.
+- Stage: **Published v1 (2026-12-13)**.
+- Preflight: `preflight PASS: donnington-hall-odonoghue v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, serial-commas 2, missing-stop 1, lowercase-after-stop 1, catchwords 1 — tools@d0abf682a 2026-12-13`.
+- Worddiff: full `_djvu.txt` comparison checked (0 dropped lines across 55,766 words).
+- Verification: Pro draft (311 pp., 0 blocks) -> Flash verify (2 edits) -> blind Pro judge (1/1 verified) -> scan-crop review (1 printer's error, 2 edge-supplied fragments).
 
 ## Leaf / page map
 - `p0000`–`p0005`: outer cover, front board, library pastedown, inscribed endpaper, blank plate recto (omitted).

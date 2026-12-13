@@ -1,0 +1,68 @@
+{
+ "id": "donnington-hall-odonoghue",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "Donnington Hall",
+ "subtitle": "A Novel",
+ "short_title": "Donnington Hall",
+ "authors": [
+  {
+   "name": "F. Talbot O’Donoghue",
+   "sort": "O’Donoghue, F. Talbot"
+  }
+ ],
+ "place": "London",
+ "publisher": "Saunders, Otley, and Co.",
+ "year": 1865,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Cheshire, England (country house, parish, and provincial borough)",
+ "period": "Mid-19th century",
+ "subjects": [
+  "English fiction",
+  "country house novel",
+  "religious controversy",
+  "Cheshire",
+  "politics"
+ ],
+ "summary": "Published in London in 1865 by the Rev. F. Talbot O’Donoghue, Donnington Hall is a Victorian novel of English country-house and parish life. Centered on Lady De Marbury, the household at Donnington Hall, and the surrounding clergy and gentry, the story follows religious rivalries between Anglicanism, Tractarianism, and Roman Catholicism alongside courtship, family disputes, and a contested parliamentary election across twenty-two chapters.",
+ "source": {
+  "ia_identifier": "donningtonhallno00odonrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The blank verso following the dedication leaf is in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1865 London first edition (Saunders, Otley, and Co.; University of California Libraries copy via Internet Archive).",
+  "A frontispiece plate bound into the scanned copy (“The Italian Girl Watching in the Abbey Garden for Caroline & Vivian”) belongs to an unrelated work and is omitted.",
+  "Running headers, printer’s signatures, and library stamps and shelfmarks have been omitted. Original 1865 British spellings and punctuation are preserved as printed.",
+  "One unmistakable 1865 printer’s error (“Mr,” → “Mr.” on p. 30) has been corrected in the reading editions and recorded with its printed form in the JSON; two edge-clipped fragments on pp. 288–289 (“husba[nd]” and “[Th]ere”) are restored and marked as supplied in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0320",
+   "kind": "advertisements",
+   "title": "Publisher’s Advertisement"
+  }
+ ],
+ "keep_hyphens": [
+  "p0143",
+  "p0277"
+ ]
+}
