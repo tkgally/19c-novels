@@ -4,7 +4,7 @@ IA: `collegechumsnove01list` (Vol. I, 310 leaves), `collegechumsnove02list` (Vol
 Eligibility: re-checked 2026-12-13 (`data/queue.json`): original English novel published in 1845 (London: T. C. Newby, 2 vols., first ed.); complete 400 ppi University of California Libraries scans with `_jp2.zip`; no free digital reading edition elsewhere; no post-1914 trade/scholarly print edition; published before 1914.
 
 ## Status
-Stage reached: Stage 1 (scan check, Drive cache, cover crop) | Next step: Stage 2 (Pro drafting)
+Stage reached: Stage 2 (Pro drafting complete & normalized) | Next step: Stage 3 (Flash verification, review, blind Pro judge)
 
 ## Page map
 - Volume I (`collegechumsnove01list`, offset 0, 310 leaves `p0000`–`p0309`):
@@ -29,6 +29,7 @@ Stage reached: Stage 1 (scan check, Drive cache, cover crop) | Next step: Stage 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-13 | `gemini-4-neon-medium` | 574/574 | 23 batches across 8 helpers (`cdraft-1..8`), 0 recitation blocks; `check-draft` clean; `normalize.py` changed 283 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
