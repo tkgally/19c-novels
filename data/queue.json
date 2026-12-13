@@ -3251,9 +3251,11 @@
    "images": 218,
    "setting": "United States (Eastern town and the American West)",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English novel published in 1910 (New York: Broadway Publishing Co., 1 vol., first ed.). Complete 300 ppi Library of Congress scan on IA with _jp2.zip (elizabethcraneno00curt: 218 images, pp. 5–204 ending cleanly “THE END.”; zero Delete leaves and zero pagination gaps in _scandata.xml). Prose sampled from middle of _djvu.txt confirms readable original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7704679W, 1 edition) and Google Search (incl. quoted-phrase checks) show no post-1914 print edition and no free digital reading text. Published in 1910 (before 1914), satisfying Rule 5.",
-   "started": "2026-12-13"
+   "started": "2026-12-13",
+   "version": 1,
+   "published": "2026-12-13"
   },
   {
    "slug": "aureola-mackenzie",

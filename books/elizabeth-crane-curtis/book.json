@@ -1,0 +1,65 @@
+{
+ "id": "elizabeth-crane-curtis",
+ "version": 1,
+ "date": "2026-12-13",
+ "title": "Elizabeth Crane",
+ "subtitle": "A Novel",
+ "short_title": "Elizabeth Crane",
+ "authors": [
+  {
+   "name": "Henry Ellsworth Curtis",
+   "sort": "Curtis, Henry Ellsworth"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Broadway Publishing Co.",
+ "year": 1910,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "United States (Illinois and the American West)",
+ "period": "Early 20th century",
+ "subjects": [
+  "American fiction",
+  "domestic novel",
+  "Western life",
+  "fraud",
+  "family"
+ ],
+ "summary": "Published in New York in 1910 by Henry Ellsworth Curtis, Elizabeth Crane follows the fortunes of a young woman whose father’s estate is threatened by fraudulent land deeds and the schemes of Weston Sibley. Across twenty-seven chapters moving between an Illinois community and a primitive Western ranch, Elizabeth and her allies uncover the plot, weather separation and loss, and work toward reconciliation and reunion.",
+ "source": {
+  "ia_identifier": "elizabethcraneno00curt",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The blank versos following the dedication and contents pages, and the printed table of contents, are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1910 first edition (New York: Broadway Publishing Co.; Library of Congress copy via Internet Archive).",
+  "Running headers and Library of Congress stamps and shelfmarks have been omitted. Original 1910 American spellings and punctuation are preserved as printed.",
+  "Nine unmistakable 1910 printer’s errors have been corrected in the reading editions and recorded with their printed forms in the JSON: “the.” → “the” and “usefulness,.” → “usefulness.” (p. 6), “vsitor” → “visitor” (p. 23), “Willam” → “William” (p. 36), “fiece” → “piece” (p. 93), “Yo” → “You” and “Anges,” → “Agnes,” (p. 129), “Droppng” → “Dropping” (p. 141), and “your” → “you” (p. 174)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-13",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ],
+ "keep_hyphens": [
+  "p0097"
+ ]
+}
