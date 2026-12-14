@@ -1,0 +1,133 @@
+{
+ "id": "history-of-tom-weston-brewer",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "The History of Tom Weston",
+ "subtitle": "A Novel, After the Manner of Tom Jones",
+ "short_title": "The History of Tom Weston",
+ "authors": [
+  {
+   "name": "George Brewer",
+   "sort": "Brewer, George",
+   "born": 1766
+  }
+ ],
+ "place": "London",
+ "publisher": "Printed for the Author; and published by T. Hookham",
+ "year": 1791,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "Northamptonshire and London",
+ "period": "Late 18th century",
+ "subjects": [
+  "comic novel",
+  "picaresque fiction",
+  "18th-century England",
+  "London society",
+  "courtship"
+ ],
+ "summary": "Written by George Brewer (b. 1766), an officer of the Royal Navy, “The History of Tom Weston” is a two-volume comic novel published in London in 1791 after the manner of Henry Fielding’s “Tom Jones.” Born in a village in Northamptonshire to a widow left in straitened circumstances, Tom grows up under the care of the country clergyman Mr. Bowden and in the shadow of his miserly uncle Mr. Weston. Leaving home to seek his fortune in London with his faithful dog Keeper, Tom encounters country eccentrics, town sharpers, theatre folk, and debtors’ prisons before winning back his friends and marrying Charlotte Acton.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-history-of-tom-westo_brewer-george_1791_1",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-history-of-tom-westo_brewer-george_1791_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-history-of-tom-westo_brewer-george_1791_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-title, the list of subscribers, and the title page of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the two-volume 1791 London first edition (Printed for the Author; and published by T. Hookham, No. 147, New Bond Street), combined here into a single digital volume with Volume I and Volume II as parts.",
+  "Long s (ſ) is transcribed as modern s; bottom-right catchwords, printer’s signatures, and drop-head titles above Chapters I and XIII are omitted. Left-margin running opening quotation marks are replaced by modern opening and closing quotation marks.",
+  "The original 1791 chapter numbering in Volume II is preserved as printed: Chapter XV appears twice (on pp. 48 and 65), followed by Chapters XVI and XVII (pp. 91 and 108), after which Chapters XVI and XVII appear a second time (pp. 156 and 178) before continuing through Chapter XXIV."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0004",
+   "kind": "introduction",
+   "title": "Introduction"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "List of Subscribers"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0012",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0163: no page file",
+   "why": "Duplicate microfilm retake of Volume I p. 150 (already cleanly transcribed at p0161)."
+  },
+  {
+   "check": "leaves",
+   "match": "p0164: no page file",
+   "why": "Duplicate microfilm retake of Volume I p. 151 (already cleanly transcribed at p0162)."
+  },
+  {
+   "check": "leaves",
+   "match": "p1247: no page file",
+   "why": "Initial microfilm capture of Volume II p. 246 with paper crease; superseded by the retake at p1249."
+  },
+  {
+   "check": "leaves",
+   "match": "p1248: no page file",
+   "why": "Initial microfilm capture of Volume II p. 247 with paper fold obscuring text; superseded by the unfolded retake at p1250."
+  },
+  {
+   "check": "leaves",
+   "match": "p1259: no page file",
+   "why": "Initial microfilm capture of Volume II p. 256; superseded by the retake spread at p1261."
+  },
+  {
+   "check": "leaves",
+   "match": "p1260: no page file",
+   "why": "Initial microfilm capture of Volume II p. 257 with paper fold obscuring one line; superseded by the unfolded retake at p1262."
+  }
+ ]
+}
