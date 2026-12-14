@@ -4,7 +4,7 @@ IA: `tenthousandonlif00cald` (The Library of Congress; 202 leaves, 300 ppi).
 Eligibility: checked 2026-12-13 (re-confirmed 2026-12-14): original English novel published in 1905 (New York and Washington: The Neale Publishing Company, 1 vol., first edition; by William Alexander Caldwell, M.D., 1862–1903, copyright 1905 by L. Kate Caldwell). Complete 300 ppi Library of Congress copyright-deposit scan on Internet Archive (`_jp2.zip`; continuous printed pagination pp. `[7]`–`187`, zero gaps, zero `Delete` leaves). Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page; no post-1914 non-POD print edition. Published 1905 (before 1914).
 
 ## Status
-Stage reached: Stage 1 complete, Stage 2 batches prepared | Next step: Pro drafting (`wip/ten-thousand-on-a-life-caldwell/draft/batches/batch-01.md`–`batch-08.md`)
+Stage reached: Stage 2 Pro draft complete & normalized (`187/187`), Stage 3 verify batches prepared | Next step: Flash second-pass verification (`wip/ten-thousand-on-a-life-caldwell/verify/batches/batch-01.md`–`batch-08.md`)
 
 ## Page map
 - `p0000` colour card (`hidden_leaves`, omitted)
@@ -35,6 +35,7 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`), full-leaf pi
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-14 | Gemini Pro | 187 (`p0007`–`p0193`) | 8 batches (`batch-01`–`batch-08`), `187/187` complete, `0` recitation blocks, `0` `〓`/`[[gap]]`, 34 chapter openings + 147 continuous numbered folios (`8`–`187`), `normalize.py` updated 68 files, `running_quotes.py` 0 hits |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
