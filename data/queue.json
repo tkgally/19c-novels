@@ -3697,9 +3697,11 @@
    "images": 348,
    "setting": "Passamaquoddy Bay, Maine and New England",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English first-person novel published anonymously in 1856 (Boston: Phillips, Sampson & Company, 1 vol., first ed.; by Emily Pierpont De Lesdernier). Complete 500 ppi University of California (UC Davis) scan on Internet Archive (berenicenovel00delerich: 348 images, continuous pagination pp. [7]–332 concluding cleanly with “for whom this eventful story has been written.”; _page_numbers.json shows zero gaps, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page; Google quoted-phrase search (“Passamaquoddy cradles its friendly waters”) finds only a raw IA Google-scan PDF mirrored on Wikimedia Commons (not a formatted reading edition). Open Library (OL7724888W / OL13135768W) and Google Search show only the 1856 Phillips, Sampson edition and Kessinger / Buchanan Press / Forgotten Books POD scan replicas (2007–2018), no post-1914 reset print edition or free digital reading text. Published 1856 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "slug": "bread-and-wine-king",
