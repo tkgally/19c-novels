@@ -1,0 +1,88 @@
+{
+ "id": "fine-lady-briscoe",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "The Fine Lady: A Novel",
+ "subtitle": "",
+ "short_title": "The Fine Lady",
+ "authors": [
+  {
+   "name": "Sophia Briscoe",
+   "sort": "Briscoe, Sophia"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Lowndes",
+ "year": 1772,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes (published anonymously as “By the Author of Miss Melmoth”)",
+ "setting": "English country estates and London",
+ "period": "1770s",
+ "subjects": [
+  "epistolary novel",
+  "English society",
+  "courtship and marriage"
+ ],
+ "summary": "Published anonymously in 1772 by Sophia Briscoe (fl. 1771–1772), this two-volume epistolary novel unfolds through letters exchanged among Louisa Somerville, her friend Emily Herbert, the fashionable Harriet Denby, Henry Montague, George Lenox, and Charles Somerville across English country houses and London. When Harriet Denby is introduced into the Somerville household, Montague’s infatuation with her fashionable manners draws him away from the quiet affection of Louisa and into a series of social intrigues, rivalries, and elopements that test friendship, family duty, and marriage.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_1",
+  "contributor": "British Library",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0000-1",
+  "p1000-1"
+ ],
+ "omitted_from_reading": "The title page of Volume II and the publisher’s book catalogue at the end of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, volume and gathering signatures, and press figures have been omitted; and running opening quotation marks down the left margin of quoted passages have been replaced with modern quotation marks."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  },
+  {
+   "at": "p1268",
+   "kind": "advertisements",
+   "title": "Advertisements (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0002",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ]
+}
