@@ -4,7 +4,7 @@ IA: `constanceormerch00browiala` (University of California Libraries [UCLA]; 172
 Eligibility: re-checked 2026-12-13 (see `data/queue.json`): original English domestic novel published anonymously in 1841 (copyright 1840; New York: Gould, Newman, and Saxton; Boston: Ives and Dennet, 1 vol., first ed.; by Rev. John Walker Brown, 1814–1849). Complete 400 ppi UCLA scan (`_jp2.zip` present), no free digital reading edition elsewhere, no post-1914 reset print edition (POD scan replicas only), published before 1914.
 
 ## Status
-Stage reached: Stage 1 complete, Stage 2 draft batches prepared | Next step: Gemini Pro drafting on `wip/constance-brown/draft/batches/batch-01.md`..`batch-07.md`.
+Stage reached: Stage 2 complete (`draft/` normalized, `verify/` batches prepared) | Next step: Gemini Flash verification on `wip/constance-brown/verify/batches/batch-01.md`..`batch-07.md`.
 
 ## Page map
 - `p0001`: front cover (dark ribbed cloth, gilt-stamped “MERCHANT’S / DAUGHTER.”, UCLA barcode sticker top-left)
@@ -52,6 +52,7 @@ Scan check: all 5 contact sheets (`sheet-01.jpg`–`sheet-05.jpg`), row-wise Pil
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (scan & cache) | 2026-12-14 | — | 172 | Scan 100% clean; Drive folder `1rrayZi6Dx6TVqKBEuP8LmpCSn8Ivy7t2` (5 parts, 38.5 MB); `images/cover.jpg` verified; 7 draft batches prepared (`p0005-p0164`) |
+| Stage 2 (draft) | 2026-12-14 | Gemini Pro | 160 | 7/7 batches complete (`0` recitation blocks); `check-draft` 160/160, 0 folio mismatches, 0 `〓`; `normalize.py` updated 42 files; 7 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
