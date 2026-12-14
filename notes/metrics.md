@@ -197,3 +197,4 @@
 | 2026-12-14 | `within-an-ace-eastwood` | 1 | 212 | 70,783 | Pro+Fallback+Flash | 108 | 14 | 7 (5 verified, 2 draft; 3 crop overturns on `p0213`/`p0216` + 3 `worddiff` 1-to-1 catches) | 11 | PASS (0 fix, 0 waived) |
 | 2026-12-14 | `prophets-landing-dix` | 1 | 260 | 47,410 | Pro+Fallback+Flash | 224 | 9 | 7 (6 verified, 1 draft; `p0089` overridden to `sub-contract`) | 9 | PASS (0 fix, 0 waived) |
 | 2026-12-14 | `state-prisoner-boyle` | 1 | 616 | 113,626 | Pro+Flash | 0 | 4 | 5 (5 verified; `p0106` reverted on 2x crop; `worddiff` 1-to-1 caught `p0194` `countenance`) | 30 | PASS (0 fix, 0 waived) |
+| 2026-12-14 | `fine-lady-briscoe` | 1 | 540 | 80,226 | Pro+Flash | 0 | 22 | 17 (14 verified, 3 draft; 2 bogus Flash italics reverted + 2 judge overrides on zoomed crops) | 30 | PASS (0 fix, 0 waived) |

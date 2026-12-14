@@ -1,0 +1,92 @@
+{
+ "id": "fine-lady-briscoe",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "The Fine Lady: A Novel",
+ "subtitle": "",
+ "short_title": "The Fine Lady",
+ "authors": [
+  {
+   "name": "Sophia Briscoe",
+   "sort": "Briscoe, Sophia"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Lowndes",
+ "year": 1772,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes (published anonymously as “By the Author of Miss Melmoth”)",
+ "setting": "English country estates and London",
+ "period": "1770s",
+ "subjects": [
+  "epistolary novel",
+  "English society",
+  "courtship and marriage"
+ ],
+ "summary": "Published anonymously in 1772 by Sophia Briscoe (fl. 1771–1772), this two-volume epistolary novel unfolds through letters exchanged among Louisa Somerville, Emily Herbert, Harriet Denby, Henry Montague, George Lenox, Charles Somerville, and their circle across English country estates and London. When the fashionable coquette Harriet Denby enters the Somerville household, Montague’s attachment to her eclipses his regard for the quiet Louisa, even after Harriet elopes with Lord Hilton. Montague eventually marries Louisa, and their domestic happiness seems secure until a chance meeting with Lady Hilton in London draws him back into an affair, precipitating a duel with Hilton and a tragic conclusion for both husband and wife.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_1",
+  "contributor": "British Library",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0000-1",
+  "p1000-1"
+ ],
+ "keep_hyphens": [
+  "p1166"
+ ],
+ "omitted_from_reading": "The title page of Volume II and the publisher’s book catalogue at the end of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, printer’s signatures, and press figures have been omitted; and running opening quotation marks down the left margin of quoted passages have been replaced with modern quotation marks.",
+  "Thirty unmistakable printer’s errors in the 1772 edition (wrong letters, dropped characters, doubled words, missing closing quotation marks, and misnumbered letter headings) have been corrected in the reading editions and recorded in the JSON. In Volume II, the original heading “Letter XLXIX.” between Letters XLIX and L, the skipped “Letter XXXVIII.” (explained by a printed footnote), and three misprinted page numbers (4 for 84, 131 for 139, and 321 for 213) are preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  },
+  {
+   "at": "p1268",
+   "kind": "advertisements",
+   "title": "Advertisements (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0002",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ]
+}
