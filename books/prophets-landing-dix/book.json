@@ -1,0 +1,82 @@
+{
+ "id": "prophets-landing-dix",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "Prophet’s Landing",
+ "subtitle": "A Novel",
+ "short_title": "Prophet’s Landing",
+ "authors": [
+  {
+   "name": "Edwin Asa Dix",
+   "sort": "Dix, Edwin Asa",
+   "born": 1860,
+   "died": 1911
+  }
+ ],
+ "place": "New York",
+ "publisher": "Charles Scribner’s Sons",
+ "year": 1907,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Prophet’s Landing, a village on the Connecticut River in New England",
+ "period": "1870s",
+ "subjects": [
+  "New England",
+  "Connecticut River Valley",
+  "small-town business",
+  "railroad speculation",
+  "village life"
+ ],
+ "summary": "A novel by American writer Edwin Asa Dix (1860–1911), set in the small Connecticut River village of Prophet’s Landing during the 1870s. Country storekeeper Joel Harney expands his father’s modest general store into a regional enterprise, forcing out neighboring tradesmen such as shoemaker George Burroughs, holding builder Martin Cass strictly to a ruinous house contract, and promoting a speculative branch railroad from Wollaston with his head clerk Albert Thornton. As the venture threatens young merchant Stephen Baird and village investors, Harney’s daughter Olive resists her father’s preference for Thornton, and the reclusive patriarch Elder Potter confronts the town’s shifting commercial standards.",
+ "source": {
+  "ia_identifier": "prophetslandingn00dixe",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   269,
+   270,
+   271,
+   272,
+   273
+  ]
+ },
+ "omitted_from_reading": "The half-titles and the printed table of contents are preserved in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the first edition (New York: Charles Scribner’s Sons, April 1907; printed by the De Vinne Press) held by the Boston Public Library.",
+  "Pages 31–254 (224 leaves, p0041–p0264) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py) after an automated recitation filter blocked direct drafting on leaves p0041–p0042; all 260 transcribed leaves went through the same independent Gemini Flash second pass, blind Gemini Pro judging, magnified scan-crop checks, and full-text word-stream verification.",
+  "Four bars of piano accompaniment for “My Grandfather’s Clock” on p. 46 (leaf p0056) are reproduced as an inline image.",
+  "Original 1907 spellings and New England dialect forms (such as “heerd,” “reelly,” “jedge,” “terbacker,” “wa’n’t,” “know ’s,” and “to ’ve”) are kept as printed; De Vinne Press spaced standard contractions (“I ’m,” “did n’t”) are closed up to modern spacing. Nine unmistakable printer’s errors (one doubled letter across a line break, five misprinted or omitted quotation marks, and three stray or misplaced periods) are corrected inline and recorded with their printed readings in the JSON edition."
+ ],
+ "keep_hyphens": [
+  "p0221"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0011",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  }
+ ]
+}

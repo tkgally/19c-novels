@@ -3794,9 +3794,11 @@
    "images": 272,
    "setting": "Prophet’s Landing, Connecticut River Valley, New England",
    "period": "Early 20th century (c. 1900s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-14: original English novel published in 1907 (New York: Charles Scribner’s Sons, printed by the De Vinne Press, 1 vol., first ed.; by Edwin Asa Dix, 1860–1911). Complete, crisp 500 ppi Boston Public Library scan on Internet Archive (prophetslandingn00dixe: 272 images, _jp2.zip present, Contents + Ch. I–XIX continuous through p. 254 concluding cleanly with “THE END”; zero scandata pagination gaps, zero internal Delete leaves — the 2 Delete leaves are post-cover end-cards). Not in Project Gutenberg (/tmp/pg_catalog.csv holds only his Pyrenees travelogue), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“There flashed into his mind many things” “Thornton” “Prophet’s Landing”, “Steve has a pretty independent spirit”). Google Search and Wikipedia confirm only the 1907 Scribner edition, with no post-1914 print edition or free digital reading text. Edwin Asa Dix (1860–1911) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "slug": "worshippers-berman",

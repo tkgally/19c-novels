@@ -195,3 +195,4 @@
 | 2026-12-14 | `like-master-like-man-palmer` | 1 | 509 | 81,353 | Pro+Flash | 0 | 35 | 12 (7 verified, 5 draft; 3 crop adjustments + 2 `worddiff` catches) | 39 | PASS (0 fix, 0 waived) |
 | 2026-12-14 | `history-of-tom-weston-brewer` | 1 | 503 | 59,648 | Pro+Flash | 0 | 8 | 7 (5 verified, 2 draft; 3 crop refinements) | 33 | PASS (0 fix, 6 waived) |
 | 2026-12-14 | `within-an-ace-eastwood` | 1 | 212 | 70,783 | Pro+Fallback+Flash | 108 | 14 | 7 (5 verified, 2 draft; 3 crop overturns on `p0213`/`p0216` + 3 `worddiff` 1-to-1 catches) | 11 | PASS (0 fix, 0 waived) |
+| 2026-12-14 | `prophets-landing-dix` | 1 | 260 | 47,410 | Pro+Fallback+Flash | 224 | 9 | 7 (6 verified, 1 draft; `p0089` overridden to `sub-contract`) | 9 | PASS (0 fix, 0 waived) |

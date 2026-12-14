@@ -4,7 +4,7 @@ IA: `prophetslandingn00dixe` (Boston Public Library; 274 leaves in `_jp2.zip` / 
 Eligibility: checked 2026-12-14: original English novel by Edwin Asa Dix (1860–1911), first published April 1907 (Rule 2 & Rule 5 met); complete 500 ppi BPL scan with `_jp2.zip` (Rule 1 met); not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page, and no post-1914 trade/scholarly print edition or free digital reading text found (Rules 3 & 4 met).
 
 ## Status
-Stage reached: Stage 2 complete (260/260 drafted & normalized; 11 Flash verify batches prepared) | Next step: Gemini Flash second-pass verification (`wip/prophets-landing-dix/verify/batches/batch-01.md`–`batch-11.md`).
+Stage reached: Published v1 (2026-12-14) | Next step: none.
 
 ## Page map
 - `p0000`: dark/delete card (`hidden_leaves: [0, 269, 270, 271, 272, 273]`)
@@ -45,18 +45,24 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), full Pillow 
 ## Decisions
 - Front cover `p0001` (olive-green cloth with landscape illustration and crisp gold title/author) cropped cleanly inside the hinge to `images/cover.jpg` (641×1000, 152 KB).
 - Inline piano sheet music on `p0056` (p. 46, opening bars of “My Grandfather’s Clock”) cropped cleanly in greyscale to `images/p0056-1.jpg` (1000×586, 78 KB); no other illustrations or decorative ornaments in book.
-- Chapter openings use a drop initial followed by FULL CAPITALS (`JOEL HARNEY’S`, `IT`, `GEORGE BURROUGHS`, `THE`), to be transcribed in full capitals per `notes/lessons.md`.
+- Chapter openings use a drop initial followed by FULL CAPITALS (`JOEL HARNEY’S`, `IT`, `GEORGE BURROUGHS`, `THE`), transcribed in full capitals per `notes/lessons.md`.
 - Note on period: Chapter IV programme (`p0050`, p. 40) is explicitly dated `Thursday Evening, November 26, 1874`; setting period set to `1870s`.
 - Transcribe `p0005`–`p0264` (260 leaves, including 3 internal blank versos `p0006`, `p0010`, `p0012`).
 - Drive cache uploaded to folder `1Y6fOE_F92JAwH9ORxTD1CjZZcxuuZ77I` (`prophets-landing-dix`, 8 zip parts).
-- Stage 4 check item: `normalize.py` closed two-word dialect `know ’s` (“know as”) to `know’s` on `p0090` (lines 3 & 11; check for any other `’s` = “as” dialect contractions across the book in Stage 4).
+- `keep_hyphens`: `["p0221"]` (`speech-makin’`). Kept `sub-contract` on `p0089` matching mid-line `sub-contractors`/`sub-contracts` on `p0094`.
+- Restored spaced two-word dialect forms over-closed by `normalize.py`: `Ef ’s` (`p0054`), `know ’s` (`p0090` ×2), `say ’s` (`p0194`), `to ’ve` (`p0196` ×2, `p0223`).
+- Nine printer’s errors confirmed on zoomed crops/scans and marked `[[corr]]`: `p0054` (`cannonnaded`→`cannonaded`), `p0055` (`”`→`“`), `p0073` (`’`→`”`), `p0083` (`Maybe`→`“Maybe`), `p0102` (`about`→`“about`), `p0117` (`‘`→`“`), `p0151` (`mine.`→`mine,`), `p0217` (`could.`→`could`), `p0228` (`influences.`→`influences,`).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Scan check & prep | 2026-12-14 | book5-dix | 274 leaves (7 sheets + 19 full) | 0 gaps, 0 defects; Drive folder `1Y6fOE_F92JAwH9ORxTD1CjZZcxuuZ77I` (8 parts); `cover.jpg` & `p0056-1.jpg` cropped and verified; 11 Pro draft batches prepared (`p0005`–`p0264`) |
 | Draft | 2026-12-14 | Gemini Pro | 36 direct (`p0005`–`p0040`) + 224 `ocr_fallback.py` (`p0041`–`p0264`) | Fixed 5 skipped `.corr` patches on 4 pp (`p0105`, `p0122`, `p0152`, `p0196`) against `.raw.txt` + scans → 0 skipped; `check-draft` 260/260 complete; normalized clean; 11 Flash verify batches prepared |
+| Verify | 2026-12-14 | Gemini Flash | 260 (`11` batches) | 9 corrections applied (`2` markup, `7` punctuation), `0` skipped; `p0056` `[[cont]]` confirmed on scan; `p0055` wrong-direction quote marked `[[corr ”|“]]` |
+| Judge | 2026-12-14 | Gemini Pro (blind) | 7 spots on 7 pp | `6` verified / `1` draft (`p0089` low-sure `subcontract` overridden to `sub-contract` matching `p0094`; `p0151`/`p0217`/`p0228` printed periods confirmed on zoomed crops and marked `[[corr]]`) |
+| Spot checks & worddiff | 2026-12-14 | book5-dix | `worddiff.py` + 1-to-1 word diff (47,274 words) + crops + spot-reads | 0 dropped lines/words; restored 7 spaced dialect `’s`/`’ve` forms; added `[[cont]]` on `p0243`; 9 `[[corr]]` total; Python-only `preflight.py` `0 to fix, 0 waived` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-14 | `preflight PASS: prophets-landing-dix v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, quote-balance 1, verse-joins 1, rare-forms 4, serial-commas 2, catchwords 1 — tools@ef3980e66 2026-12-14` | — (periodic corpus audit) | First publication (160th novel; 260 transcribed leaves, 47,410 reading words, 36 Pro direct + 224 `ocr_fallback.py`, 9 `[[corr]]`, inline sheet music `p0056-1.jpg`, rendered HTML inspected). |
