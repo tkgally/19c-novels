@@ -4,7 +4,7 @@ IA: Vol. I `likemasterlikema01palm` (University of Illinois Urbana-Champaign; 31
 Eligibility: checked 2026-12-13 (see `data/queue.json`) and scan-verified 2026-12-14: complete 500 ppi UIUC scans of both volumes (`_jp2.zip`), original 1811 English novel published posthumously for the relief of the author’s widow with a preface by George Colman, the Younger (John Palmer, Jun., 1776–1809; IA catalogue erroneously links his father’s dates 1742?–1798), no free digital reading edition elsewhere, no post-1914 reset print edition.
 
 ## Status
-Stage reached: Stage 1 complete, Stage 2 draft batches prepared | Next step: Stage 2 Pro drafting (`batch-01.md`..`batch-21.md`).
+Stage reached: Stage 2 complete (509/509 Pro draft normalized), Stage 3 verify batches prepared | Next step: Stage 3 Flash verification (`batch-01.md`..`batch-21.md`).
 
 ## Page map
 
@@ -80,6 +80,7 @@ Scan check: all 14 contact sheets (`sheet-01.jpg`..`sheet-14.jpg`), a Pillow asp
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-14 | — | 556 scanned / 509 queued | IA fetch, prep_pages, 14 contact sheets, pixel-extent check, Drive cache upload, cover crop, 21 draft batches prepared |
+| Stage 2 draft | 2026-12-14 | Gemini Pro (`pro`) | 509/509 (`p0009`–`p0299`, `p1009`–`p1059`, `p1062`–`p1228`) | 21 batches (`0` recitation blocks); `check-draft` 509/509 complete (`0` folio mismatches across Roman and Arabic folios); `normalize.py` changed 68 files; no running quotes; 21 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
