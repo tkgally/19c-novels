@@ -1,0 +1,82 @@
+{
+ "id": "scandinavian-ring-pomeroy",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "The Scandinavian Ring",
+ "subtitle": "A Novel",
+ "short_title": "The Scandinavian Ring",
+ "authors": [
+  {
+   "name": "John Pomeroy [Anne Denn Pollard]",
+   "sort": "Pollard, Anne Denn",
+   "born": 1831,
+   "died": 1893
+  }
+ ],
+ "place": "London",
+ "publisher": "Tinsley Brothers",
+ "year": 1871,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "England (Dunston, Dover, Canterbury, London, Oxford), France (St. Omer, Amiens, Paris), Ireland (Dublin, Newbridge), and Copenhagen",
+ "period": "Mid-19th century (1850s–1870)",
+ "subjects": [
+  "Danish-English family",
+  "Irish society",
+  "Victorian courtship",
+  "family fortune",
+  "European travel"
+ ],
+ "summary": "Written by Anne Denn Pollard (1831–1893) under the pseudonym “John Pomeroy” and published in three volumes in 1871, The Scandinavian Ring follows the fortunes of the Beaumont family after the disappearance of a gold Scandinavian ring that Truda Beaumont brought from Denmark to her English home. Narrated in part by Donald McLaughlan, an Irish sailor and man of business, the story traces Truda’s sons, Robert and Rudolf, and the Danish-born governess Bessie Brinkmann across Dunston, Dover, London, Oxford, Dublin, Paris, and Copenhagen, through fires, bank failures, military service, and tangled courtships, until the lost ring is recovered and the family’s affairs are settled.",
+ "source": {
+  "ia_identifier": "scandinavianring01pome",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 295, 296, 297, 298, 299],
+  "items": [
+   {
+    "ia_identifier": "scandinavianring01pome",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 295, 296, 297, 298, 299],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "scandinavianring02pome",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 278, 279, 295, 296, 297, 298, 299],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "scandinavianring03pome",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 307, 308, 309, 310, 311],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the title pages of Volumes II and III, and the printed tables of contents of all three volumes are in the JSON only.",
+ "notes_on_text": [
+  "First published in three volumes in 1871 under the pseudonym “John Pomeroy” (Anne Denn Pollard); combined here into a single digital volume.",
+  "Transcribed from the University of Illinois Urbana-Champaign copy at the Internet Archive (scandinavianring01pome, scandinavianring02pome, and scandinavianring03pome). Two uncropped duplicate scan leaves marked Delete in Volume II’s archive metadata (p1278–p1279, duplicating pp. 266–267) are omitted in favour of the clean scans (p1276–p1277)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "front", "reading": false, "title": "Half-Title (Volume I)"},
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0009", "kind": "contents"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+  {"at": "p1009", "kind": "contents"},
+  {"at": "p2005", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"},
+  {"at": "p2009", "kind": "contents"}
+ ],
+ "parts": [
+  {"before": "p0011", "title": "Volume I"},
+  {"before": "p1011", "title": "Volume II"},
+  {"before": "p2011", "title": "Volume III"}
+ ]
+}
