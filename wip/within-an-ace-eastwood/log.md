@@ -5,7 +5,7 @@ Drive cache: folder `within-an-ace-eastwood` (`1jNgk_KbseWJQrbElUrdYKepCCOgbozZE
 Eligibility: vetted 2026-12-14: original English novel first published 1889 (London: Digby, Long) and reprinted here in the undated third edition (catalogued 1891 by UofT, Digby & Long’s Albion Library, Vol. III); complete 360 ppi scan with `_jp2.zip`; not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or Penn Online Books; no post-1914 trade/scholarly print edition; published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (scan fetched, checked, cached to Drive, cover cropped, draft batches prepared) | Next step: Pro drafting (`batch-01.md`–`batch-09.md`).
+Stage reached: Stage 2 complete (212/212 drafted & normalized; 9 verify batches prepared) | Next step: Flash second-pass verification (`verify/batches/batch-01.md`–`batch-09.md`).
 
 ## Page map
 - `p0000` colour card (`hidden_leaves`, `addToAccessFormats=false`)
@@ -34,6 +34,8 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`), full-corpus 
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-14 | — | p0000–p0221 | IA fetch, prep, 6 sheets, Drive cache (8 parts), cover.jpg, 9 draft batches (`5-216`) |
+| Stage 2 direct draft | 2026-12-14 | Gemini Pro | 104/212 | 9 batches (`batch-01`–`batch-09`); 108 pages hit recitation filter / routed to fallback |
+| Stage 2 OCR fallback | 2026-12-14 | Tesseract + Gemini Pro | 108/212 | `p0026`, `p0030`–`p0079`, `p0100`, `p0102`, `p0130`–`p0154`, `p0174`–`p0180`, `p0186`–`p0204`, `p0213`–`p0216`; 3 batches (`fb-01`–`fb-03`); 1 skipped find string fixed on `p0066` → 0 skipped; 212/212 complete & normalized (44 files normalized); 9 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
