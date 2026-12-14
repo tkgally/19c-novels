@@ -38,7 +38,7 @@
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
             - p0075: “lumbers” — “slumbers” is common (111; a letter dropped or transposed?)
-            - p0078: “bung” — “hung” is common (925)
+            - p0078: “bung” — “hung” is common (953)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -55,4 +55,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: within-an-ace-eastwood v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, accents 3, rare-forms 2, serial-commas 3, missing-stop 2 — tools@9d6b4a857 2026-12-14
+preflight PASS: within-an-ace-eastwood v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, accents 3, rare-forms 2, serial-commas 3, missing-stop 2 — tools@e4fbc3ace 2026-12-14

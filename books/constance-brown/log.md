@@ -70,3 +70,4 @@ Scan check: all 5 contact sheets (`sheet-01.jpg`–`sheet-05.jpg`), row-wise Pil
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-14 | `preflight PASS: constance-brown v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, joins 1, contents 1, serial-commas 2, missing-stop 1, catchwords 1 — tools@3786ab6ba 2026-12-14` | periodic corpus audit | First publication (154th novel; 160 pp., 26,892 reading words; headless Chrome visual review of `index.html`, `01.html`, `05.html`, `09.html` clean; carousel `--kind title` added). |
+| 2 | 2026-12-14 | `preflight PASS: constance-brown v2 — 0 to fix, 0 waived; to look at: hyphen-joins 6, joins 1, contents 1, serial-commas 2, missing-stop 1, catchwords 1 — tools@e4fbc3ace 2026-12-14` | Quality audit #10 (`data/audits.json`) | Quality audit #10 (`audit-010`): marked printed stray single quote `[[corr ’|]]our poverty` on `p0061` (p. 57). |

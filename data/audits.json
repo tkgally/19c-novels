@@ -13880,6 +13880,1547 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-010",
+   "date": "2026-12-14",
+   "seed": "audit-010-2026-12-14",
+   "corpus_books": 160,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 12201,
+    "published_errors": 4,
+    "ambiguous": 3,
+    "retrans_errors": 13,
+    "rate_per_1000": 0.328,
+    "ci95_low": 0.082,
+    "ci95_high": 0.839,
+    "poisson_ci95": [
+     0.089,
+     0.839
+    ],
+    "bootstrap_ci95": [
+     0.082,
+     0.592
+    ],
+    "by_category": {
+     "punctuation": 2,
+     "italics-or-sc": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1732,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.13
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 1767,
+      "errors": 1,
+      "rate_per_1000": 0.566,
+      "ci95": [
+       0.014,
+       3.153
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2985,
+      "errors": 1,
+      "rate_per_1000": 0.335,
+      "ci95": [
+       0.008,
+       1.867
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1433,
+      "errors": 1,
+      "rate_per_1000": 0.698,
+      "ci95": [
+       0.018,
+       3.888
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 2137,
+      "errors": 1,
+      "rate_per_1000": 0.468,
+      "ci95": [
+       0.012,
+       2.607
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2147,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.718
+      ]
+     }
+    }
+   },
+   "model_comparison": {
+    "paired_pages": 60,
+    "paired_words": 12201,
+    "pub_err_both": 1,
+    "pub_err_pro_only": 3,
+    "pub_err_flash_only": 0,
+    "retrans_err_pro": 2,
+    "retrans_err_flash": 10,
+    "retrans_err_both": 1,
+    "ambiguous_paired": 3
+   },
+   "by_book": [
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "year": 1822,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 645,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.719
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 2,
+     "year": 1755,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 788,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 3,
+     "rate_per_1000": 1.269,
+     "ci95_low": 0.032,
+     "ci95_high": 7.071
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "year": 1858,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 940,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.064,
+     "ci95_low": 0.027,
+     "ci95_high": 5.927
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "year": 1903,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1197,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.082
+    },
+    {
+     "slug": "dailys-of-sodden-fen-venn",
+     "version": 1,
+     "year": 1884,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 795,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.64
+    },
+    {
+     "slug": "crowned-at-elim-asling",
+     "version": 1,
+     "year": 1903,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1352,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.728
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "year": 1824,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 882,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.182
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "year": 1774,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 850,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.34
+    },
+    {
+     "slug": "berenice-de-lesdernier",
+     "version": 1,
+     "year": 1856,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 827,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.461
+    },
+    {
+     "slug": "constance-brown",
+     "version": 1,
+     "year": 1841,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 940,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.064,
+     "ci95_low": 0.027,
+     "ci95_high": 5.927
+    },
+    {
+     "slug": "marcia-kirk",
+     "version": 1,
+     "year": 1907,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1275,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.893
+    },
+    {
+     "slug": "within-an-ace-eastwood",
+     "version": 1,
+     "year": 1891,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1710,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.585,
+     "ci95_low": 0.015,
+     "ci95_high": 3.258
+    }
+   ],
+   "errors": [
+    {
+     "slug": "within-an-ace-eastwood",
+     "page": "p0084",
+     "stratum": "newer:modern_fallback",
+     "category": "punctuation",
+     "published": "\"",
+     "print": "'",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "A single closing quotation mark (’) is printed after 'Eh ?', unlike the double quotes elsewhere on the page."
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "page": "p0212",
+     "stratum": "older:modern_direct",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "?",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The question mark after 'Specola' is printed in italic (slanted right matching 'Specola', unlike the upright roman '?' in 'to-day?' and 'it?'), so it belongs inside <i>...</i>."
+    },
+    {
+     "slug": "constance-brown",
+     "page": "p0061",
+     "stratum": "newer:modern_direct",
+     "category": "punctuation",
+     "published": "",
+     "print": "'",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "A sharp, solid-black printed apostrophe/single quote (’) appears directly before 'our' (stray printed mark matching '’' in 'word.’' below, not smudge or show-through)."
+    },
+    {
+     "slug": "chit-chat-collet",
+     "page": "p0109",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "<sc>To</sc>",
+     "print": "To",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'To' is set in normal Roman mixed case (matching 'Sir' and 'Bart.'), not small caps; only 'GEORGE AYRES' uses small caps."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "berenice-de-lesdernier",
+     "version": 1,
+     "page": "p0319",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 134,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "crowned-at-elim-asling",
+     "version": 1,
+     "page": "p0259",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 261,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dailys-of-sodden-fen-venn",
+     "version": 1,
+     "page": "p0110",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 2,
+     "page": "p0126",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 174,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p2337",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 111,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "within-an-ace-eastwood",
+     "version": 1,
+     "page": "p0084",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 332,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 2,
+     "page": "p0068",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 168,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 2,
+     "page": "p0095",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p2105",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 130,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "within-an-ace-eastwood",
+     "version": 1,
+     "page": "p0209",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 347,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p2341",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 168,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p0274",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 164,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p1294",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 142,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "crowned-at-elim-asling",
+     "version": 1,
+     "page": "p0077",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 292,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p1163",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 129,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0082",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 264,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dailys-of-sodden-fen-venn",
+     "version": 1,
+     "page": "p2054",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 155,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcia-kirk",
+     "version": 1,
+     "page": "p0195",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 268,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "berenice-de-lesdernier",
+     "version": 1,
+     "page": "p0143",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 188,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0212",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 152,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p1173",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 174,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dailys-of-sodden-fen-venn",
+     "version": 1,
+     "page": "p0302",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0195",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 197,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p1108",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "berenice-de-lesdernier",
+     "version": 1,
+     "page": "p0305",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 118,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0114",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 201,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcia-kirk",
+     "version": 1,
+     "page": "p0303",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 259,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcia-kirk",
+     "version": 1,
+     "page": "p0381",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 255,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0321",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 186,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "constance-brown",
+     "version": 1,
+     "page": "p0061",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 195,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "within-an-ace-eastwood",
+     "version": 1,
+     "page": "p0174",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 349,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "within-an-ace-eastwood",
+     "version": 1,
+     "page": "p0109",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 364,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 2,
+     "page": "p1157",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dailys-of-sodden-fen-venn",
+     "version": 1,
+     "page": "p0204",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 157,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "crowned-at-elim-asling",
+     "version": 1,
+     "page": "p0264",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 322,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "constance-brown",
+     "version": 1,
+     "page": "p0029",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 183,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ernest-carroll-greenough",
+     "version": 1,
+     "page": "p0228",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 204,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p0216",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcia-kirk",
+     "version": 1,
+     "page": "p0066",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 249,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0111",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 257,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p1010",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 181,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 2,
+     "page": "p0109",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 137,
+     "diffs": 4,
+     "published_errors": 1,
+     "retrans_errors": 2,
+     "ambiguous": 1
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p2117",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 133,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "much-to-blame-opie",
+     "version": 1,
+     "page": "p1207",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 181,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "berenice-de-lesdernier",
+     "version": 1,
+     "page": "p0139",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 186,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p0138",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 185,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0079",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 179,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 1
+    },
+    {
+     "slug": "within-an-ace-eastwood",
+     "version": 1,
+     "page": "p0086",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 318,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0062",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 258,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0091",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 239,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "constance-brown",
+     "version": 1,
+     "page": "p0015",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 185,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "berenice-de-lesdernier",
+     "version": 1,
+     "page": "p0012",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 201,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "constance-brown",
+     "version": 1,
+     "page": "p0087",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 185,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "constance-brown",
+     "version": 1,
+     "page": "p0033",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dailys-of-sodden-fen-venn",
+     "version": 1,
+     "page": "p1031",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 172,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p0278",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 164,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "crowned-at-elim-asling",
+     "version": 1,
+     "page": "p0210",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 195,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcia-kirk",
+     "version": 1,
+     "page": "p0157",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 244,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "crowned-at-elim-asling",
+     "version": 1,
+     "page": "p0252",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 282,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p1056",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 174,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

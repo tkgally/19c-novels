@@ -53,4 +53,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: constance-brown v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, joins 1, contents 1, serial-commas 2, missing-stop 1, catchwords 1 — tools@3786ab6ba 2026-12-14
+preflight PASS: constance-brown v2 — 0 to fix, 0 waived; to look at: hyphen-joins 6, joins 1, contents 1, serial-commas 2, missing-stop 1, catchwords 1 — tools@e4fbc3ace 2026-12-14

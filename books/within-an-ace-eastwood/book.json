@@ -1,6 +1,6 @@
 {
   "id": "within-an-ace-eastwood",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-14",
   "title": "Within an Ace: A Story of Russia and Nihilism",
   "subtitle": "",
@@ -50,6 +50,11 @@
       "version": 1,
       "date": "2026-12-14",
       "note": "First publication."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-14",
+      "note": "Quality audit #10 fix: recorded the original printed single closing quotation mark in “Kovno? Eh?’” as a marked printer’s correction on p. 80 (p0084)."
     }
   ],
   "divisions": [

@@ -1,6 +1,6 @@
 {
  "id": "constance-brown",
- "version": 1,
+ "version": 2,
  "date": "2026-12-14",
  "title": "Constance; or, The Merchant’s Daughter",
  "subtitle": "A Tale of Our Times",
@@ -53,6 +53,11 @@
    "version": 1,
    "date": "2026-12-14",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-14",
+   "note": "Quality audit #10 fix: recorded the original printed stray single quotation mark before “our poverty” as a marked printer’s correction on p. 57 (p0061)."
   }
  ],
  "divisions": [

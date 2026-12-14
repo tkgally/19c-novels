@@ -1,7 +1,7 @@
 {
  "id": "ernest-carroll-greenough",
- "version": 1,
- "date": "2026-12-05",
+ "version": 2,
+ "date": "2026-12-14",
  "title": "Ernest Carroll: Or, Artist-Life in Italy",
  "subtitle": "A Novel. In Three Parts.",
  "short_title": "Ernest Carroll",
@@ -46,6 +46,11 @@
    "version": 1,
    "date": "2026-12-05",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-14",
+   "note": "Quality audit #10 fix: moved the printed italic question mark inside italics in “Specola?” on p. 206 (p0212)."
   }
  ],
  "audit": {

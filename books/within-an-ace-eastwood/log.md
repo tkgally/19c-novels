@@ -58,3 +58,4 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`), full-corpus 
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-14 | `preflight PASS: within-an-ace-eastwood v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, accents 3, rare-forms 2, serial-commas 3, missing-stop 2 — tools@9d6b4a857 2026-12-14` | — (periodic corpus audit) | First publication (159th novel; 212 transcribed leaves, 70,783 reading words, 104 Pro direct + 108 `ocr_fallback.py`, 11 `[[corr]]`, 1 `[[supplied]]`, rendered HTML inspected). |
+| 2 | 2026-12-14 | `preflight PASS: within-an-ace-eastwood v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, accents 3, serial-commas 3, missing-stop 2 — tools@e4fbc3ace 2026-12-14` | Quality audit #10 (`data/audits.json`) | Quality audit #10 (`audit-010`): marked printed single closing quote `Eh?[[corr ’|”]]` on `p0084` (p. 80). |

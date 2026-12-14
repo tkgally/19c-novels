@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0045: …ladly have sup-|pressed and des… (hyphen removed; check)
             - hyphen join at p0073: …iculing the un-|due reputation … (hyphen removed; check)
@@ -58,15 +57,12 @@
             - recherche: recherchè (p0086); recherché (p0270)
             - sara: sara (p0033); sarà (p0054)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0067: “dic” — “die” is common (785)
-            - p0071: “piu” — “pin” is common (62)
-            - p0076: “casing” — “casting” is common (97; a letter dropped or transposed?)
-            - p0084: “arriva” — “arrival” is common (606; a letter dropped or transposed?)
-            - p0126: “gallo” — “gallop” is common (83; a letter dropped or transposed?)
-            - p0127: “sott” — “soft” is common (775)
-            - p0271: “orang” — “orange” is common (99; a letter dropped or transposed?)
-            - p0354: “elaborat” — “elaborate” is common (48; a letter dropped or transposed?)
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0067: “dic” — “die” is common (1664)
+            - p0126: “gallo” — “gallop” is common (153; a letter dropped or transposed?)
+            - p0127: “sott” — “soft” is common (1512)
+            - p0271: “orang” — “orange” is common (177; a letter dropped or transposed?)
+            - p0354: “elaborat” — “elaborate” is common (103; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -81,4 +77,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: ernest-carroll-greenough v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, quote-balance 8, contents 1, accents 11, rare-forms 8, serial-commas 3 — tools@d4c0db08 2026-12-05
+preflight PASS: ernest-carroll-greenough v2 — 0 to fix, 0 waived; to look at: hyphen-joins 8, quote-balance 8, contents 1, accents 11, rare-forms 5, serial-commas 3 — tools@e4fbc3ace 2026-12-14

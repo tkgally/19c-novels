@@ -89,23 +89,8 @@
             - a: a (p0000, p0002, p0004, p0005, p0006, p0007…); à (p1225)
             - tete: tete (p0016); tête (p1225)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0179: “silenc” — “silence” is common (1175; a letter dropped or transposed?)
-            - p0223: “injures” — “injuries” is common (41; a letter dropped or transposed?)
-            - p1019: “fatigu” — “fatigue” is common (190; a letter dropped or transposed?)
-            - p1028: “acquir” — “acquire” is common (69; a letter dropped or transposed?)
-            - p1034: “releas” — “release” is common (117; a letter dropped or transposed?)
-            - p1037: “remov” — “remove” is common (193; a letter dropped or transposed?)
-            - p1039: “lett” — “left” is common (4489)
-            - p1048: “reviv” — “revive” is common (59; a letter dropped or transposed?)
-            - p1089: “conceiv” — “conceive” is common (154; a letter dropped or transposed?)
-            - p1106: “advis” — “advise” is common (180; a letter dropped or transposed?)
-            - p1117: “experienc” — “experience” is common (579; a letter dropped or transposed?)
-            - p1123: “dispos” — “dispose” is common (75; a letter dropped or transposed?)
-            - p1131: “reliev” — “relieve” is common (168; a letter dropped or transposed?)
-            - p1132: “secur” — “secure” is common (410; a letter dropped or transposed?)
-            - p1203: “commenc” — “commence” is common (70; a letter dropped or transposed?)
-            - p1204: “endur” — “endure” is common (230; a letter dropped or transposed?)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p1131: “reliev” — “relieve” is common (381; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -119,4 +104,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: chit-chat-collet v2 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 5, quote-balance 48, openings 1, accents 2, rare-forms 16, lowercase-after-stop 1, catchwords 1 — tools@91d8c5d5 2026-12-06
+preflight PASS: chit-chat-collet v3 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 5, quote-balance 48, openings 1, accents 2, rare-forms 1, lowercase-after-stop 1, catchwords 1 — tools@e4fbc3ace 2026-12-14

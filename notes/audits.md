@@ -15,6 +15,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-007` | 2026-12-12 | `audit-007-2026-12-12` | 130 | 60 pp. (12 books × 5) | 10,451 | 18 (0 reader-visible word/letter/punct; 12 italics [11 on 1 verse p.], 3 `[[break]]`, 3 JSON-only `[[corr]]`/`[[supplied]]`) | 16 | **1.72** (0.34–4.34) | Pro (60 pp.) |
 | `audit-008` | 2026-12-13 | `audit-008-2026-12-13` | 140 | 60 pp. (12 books × 5) | 11,364 | 1 (0 reader-visible word/letter/punct/italics; 1 missing `[[break]]`) | 5 | **0.09** (0.00–0.49) | Pro (60 pp.) |
 | `audit-009` | 2026-12-13 | `audit-009-2026-12-13` | 150 | 60 pp. (12 books × 5) | 11,682 | 6 (1 modernized spelling, 1 JSON-only `[[corr]]`, 2 2-em dashes, 2 para breaks) | 0 | **0.51** (0.09–1.12) | Pro (60 pp.) |
+| `audit-010` | 2026-12-14 | `audit-010-2026-12-14` | 160 | 60 pp. (12 books × 5) | 12,201 | 4 (0 word/letter; 2 JSON-only `[[corr]]`, 2 minor styling) | 3 | **0.33** (0.08–0.84) | Pro (60 pp.) + Flash paired (60 pp.) |
 
 ---
 
@@ -426,5 +427,59 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 6 confirmed errors fixed and republished as v2 across all 4 books (`davenels-anon`, `dangerfields-rest-sedley`, `first-of-the-knickerbockers-myers`, `silver-cord-brooks`; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-009`): **57 confirmed errors** across 576 pages (**115,651 words**) = **0.49 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 115,651 audited words = **0.052 / 1,000 words**). Next audit (`audit-010`, 60 pp., **with periodic paired Pro + Flash multi-model comparison**) due at **160 published novels**.
+
+---
+
+## Audit #10 (`audit-010`, 2026-12-14 — paired Pro + Flash comparison)
+
+- **Seed:** `audit-010-2026-12-14` (reproducible via `tools/quality_audit.py sample --id audit-010 --seed audit-010-2026-12-14 --date 2026-12-14 --books-per-stratum 2 --pages-per-book 5 --flash-pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 160 published books (**12,201 words**), 100% paired across both **Gemini Pro** (`57/60` direct, `3/60` = `5.0%` routed cleanly through `ocr_fallback.py` with `0` skipped patches; `53/60` = `88.3%` exact full-markup match pages) and **Gemini Flash** (`59/60` direct, `1/60` = `1.7%` routed cleanly through `ocr_fallback.py` with `0` skipped patches; `49/60` = `81.7%` exact full-markup match pages), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`).
+- **Headline result:** **4 confirmed published errors** in 12,201 words = **0.33 errors per 1,000 words** (95% CI **0.08–0.84**; exact Poisson `0.089–0.839`, book-level cluster bootstrap `0.082–0.592`).
+  - **Reader-visible word, letter, spelling, dropped/added-word, or substantive punctuation errors:** **0** across all 12,201 words.
+  - **Unmarked original-print compositor typos silently normalized in JSON (`punctuation`, 0 reader-visible change):** **2** — `within-an-ace-eastwood` `p0084` (printed single closing quote `Eh?’` in double-quoted dialogue) and `constance-brown` `p0061` (printed stray single quote `in—in ’our poverty;`).
+  - **Minor inline styling (`italics-or-sc`):** **2** — `ernest-carroll-greenough` `p0212` (slanted italic `?` placed outside `</i>` in `<i>Specola</i>?`) and `chit-chat-collet` `p0109` (erroneous small-caps markup `T<sc>o</sc>` where the scan prints normal lowercase `To`).
+- **Ambiguous spots:** **3** (`ernest-carroll-greenough` `p0212` paired diff half of `<i>Specola?</i>`; `chit-chat-collet` `p0109` multi-paragraph letter opening quote per `notes/style.md` §9; `loyal-traitors-bridgman` `p0079` intentional book-wide chapter leaf ornament `[[image]]`).
+- **Adjudication verification:** All non-trivial items independently verified on magnified crops, preceding pages, and pixel height measurements; 6 overrides applied (`juliet-grenville-brooke` `p0274` running-quote confirmed against `p0273` → Flash false alarm; `crowned-at-elim-asling` `p0210` `UPERBLY` measured at full cap height 74–80 px → Flash false alarm; `loyal-traitors-bridgman` `p0079` `ALFRED WHEELWRIGHT’S` full-cap check → Pro false alarm; plus 3 `ambiguous` rule/pairing overrides above).
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `punctuation` | 2 | 50% | `within-an-ace-eastwood` `p0084` (`Eh?[[corr ’|”]]`); `constance-brown` `p0061` (`[[corr ’|]]our poverty;`) |
+| `italics-or-sc` | 2 | 50% | `ernest-carroll-greenough` `p0212` (`<i>Specola?</i>`); `chit-chat-collet` `p0109` (`To Sir G<sc>eorge</sc> A<sc>yres</sc>, Bart.`) |
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `vargas-dallas` (1822, v1) | `older:early` | 5 | 645 | 0 | 0.00 | 0.00–5.72 | — |
+| `chit-chat-collet` (1755, v2) | `older:early` | 5 | 788 | 1 | 1.27 | 0.03–7.07 | v3 |
+| `ernest-carroll-greenough` (1858, v1) | `older:modern_direct` | 5 | 940 | 1 | 1.06 | 0.03–5.93 | v2 |
+| `loyal-traitors-bridgman` (1903, v2) | `older:modern_direct` | 5 | 1,197 | 0 | 0.00 | 0.00–3.08 | — |
+| `dailys-of-sodden-fen-venn` (1884, v1) | `older:modern_fallback` | 5 | 795 | 0 | 0.00 | 0.00–4.64 | — |
+| `crowned-at-elim-asling` (1903, v1) | `older:modern_fallback` | 5 | 1,352 | 0 | 0.00 | 0.00–2.73 | — |
+| `much-to-blame-opie` (1824, v1) | `newer:early` | 5 | 882 | 0 | 0.00 | 0.00–4.18 | — |
+| `juliet-grenville-brooke` (1774, v1) | `newer:early` | 5 | 850 | 0 | 0.00 | 0.00–4.34 | — |
+| `berenice-de-lesdernier` (1856, v1) | `newer:modern_direct` | 5 | 827 | 0 | 0.00 | 0.00–4.46 | — |
+| `constance-brown` (1841, v1) | `newer:modern_direct` | 5 | 940 | 1 | 1.06 | 0.03–5.93 | v2 |
+| `marcia-kirk` (1907, v1) | `newer:modern_fallback` | 5 | 1,275 | 0 | 0.00 | 0.00–2.89 | — |
+| `within-an-ace-eastwood` (1891, v1) | `newer:modern_fallback` | 5 | 1,710 | 1 | 0.58 | 0.01–3.26 | v2 |
+
+### Paired model comparison: Gemini Pro vs. Gemini Flash (60 paired pages, 12,201 words)
+
+| Metric | Gemini Pro | Gemini Flash |
+|---|---|---|
+| Pages re-transcribed | 60 paired | 60 paired |
+| Recitation-filter blocks (routed to `ocr_fallback.py`) | 3 / 60 (5.0%) | 1 / 60 (1.7%) |
+| Exact full-markup match pages | **53 / 60 (88.3%)** | **49 / 60 (81.7%)** |
+| Raw diff spots | 9 | 14 |
+| Confirmed published errors caught (of 4) | **4 / 4 (100%)** (1 shared + **3 Pro-only**) | **1 / 4 (25%)** (1 shared + **0 Flash-only**) |
+| Re-transcription errors (false alarms) | **3** (2 Pro-only + 1 shared; **0.25 / 1k** words) | **11** (10 Flash-only + 1 shared; **0.90 / 1k** words) |
+
+**Decision:** Strongly re-confirms **Gemini Pro** as the primary audit re-transcriber (100% recall on confirmed errors and 3.7× fewer false alarms than Flash), while keeping **Gemini Flash** as the fast, low-block independent second-pass verifier in production. Next paired multi-model comparison due at `audit-015` (210 published novels) or upon relevant new model releases.
+
+### Follow-through
+- All 4 confirmed errors fixed and republished across all 4 books (`within-an-ace-eastwood` v2, `constance-brown` v2, `ernest-carroll-greenough` v2, `chit-chat-collet` v3; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-010`): **61 confirmed errors** across 636 pages (**127,852 words**) = **0.48 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 127,852 audited words = **0.047 / 1,000 words**). Next audit (`audit-011`, 60 pp.) due at **170 published novels** (next paired multi-model comparison due at `audit-015`).
 
 
