@@ -1468,8 +1468,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-04: complete 800 ppi BL microfilm scans on IA with _jp2.zip in both volumes (vol. 1: 228 leaves, pp. 1-224 continuous, ends 'END of the Second Book'; vol. 2: 235 leaves, pp. 1-232 continuous, ends 'The END of the Fourth and Last Book', leaf 113 is blank verso between Books III and IV); 0 scandata Deletes; original 1755 English novel (London: R. and J. Dodsley; later catalogued as tentatively attributed to John Collet). Not in pg_catalog.csv, Standard Ebooks, Wikisource API, Faded Page, Online Books Page, or A Celebration of Women Writers. Not in Open Library or Garland reprints; Google Search ('Chit-Chat' 'Natural Characters' 1755, plus middle quote 'coquetted with all the English gentlemen at Paris' = 0 hits) found only a 2010 Kessinger POD facsimile (ISBN 9781165913855).",
    "started": "2026-12-04",
-   "version": 2,
-   "published": "2026-12-06"
+   "version": 3,
+   "published": "2026-12-14"
   },
   {
    "slug": "northern-memoirs-woodfin",
@@ -1620,8 +1620,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume LOC scan on IA (_jp2.zip; 300 ppi; 366 images; Ticknor and Fields, Boston, MDCCCLVIII “Author’s Edition”; IA date metadata lists 1859 due to a rear MDCCCLIX title leaf bound before the Ticknor & Fields catalog); text and concluding Note run continuously through pp. 9–345 (“Our little drama is ended” on p. 342; Note ending p. 345) with zero pagination gaps or Delete leaves. Rule 2: original English-language novel, 1858 (1700–1913). Rule 3: not in PG (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Online Books Page, Wright American Fiction (dlib.indiana.edu), CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1858–1859 Ticknor & Fields printings and 2020 HardPress/Palala POD scan reprints; no post-1914 non-POD print edition found. Rule 5: Henry Greenough (1807–1883) died more than 70 years ago (< 1914).",
    "started": "2026-12-05",
-   "version": 1,
-   "published": "2026-12-05"
+   "version": 2,
+   "published": "2026-12-14"
   },
   {
    "slug": "x-jewel-moncreiff",
@@ -2384,9 +2384,11 @@
    "images": 904,
    "setting": "England (Dover, Canterbury, London, Oxford), France (St. Omer, Amiens, Paris), and Copenhagen",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-07: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (298 + 296 + 310 = 904 images; _jp2.zip, _scandata.xml, _djvu.txt for all 3; London: Tinsley Brothers, 1871; published under pseudonym “John Pomeroy”, real name Anne Denn Pollard per At the Circulating Library). Zero pagination gaps across all three volumes: Vol. I Contents + pp. [1]–280 (“END OF VOL. I.”, 0 internal Deletes); Vol. II Contents + pp. [1]–278 (“END OF VOL. II.”; internal Delete pair leaves 278–279 sits cleanly between p. 267 and p. 268 with exact word-for-word continuity verified in _djvu.txt: “but he” → “made no demonstration”); Vol. III Contents + pp. [1]–292 (“THE END.”, 0 internal Deletes). Rule 2: original English novel, 1871. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“The parting from the old house took place so early”: 0 hits). Rule 4: Open Library (OL16779843W) and Google show only the 1871 Tinsley Brothers edition and modern POD scan reprints (Hansebooks, Anatiposi/BoD); no post-1914 non-POD print edition found. Rule 5: Anne Denn Pollard (1831–1893) died over 70 years ago.",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "slug": "perfect-path-glaister",
@@ -3695,7 +3697,7 @@
    "status": "published",
    "eligibility": "Checked 2026-12-13: original English domestic novel published anonymously in 1841 (copyright 1840; New York: Gould, Newman, and Saxton; Boston: Ives and Dennet, 1 vol., first ed.; by Rev. John Walker Brown, 1814–1849). Complete 400 ppi University of California (UCLA) scan on Internet Archive (constanceormerch00browiala: 172 images, continuous pagination pp. [9]–160 concluding cleanly with “the green pastures and the still waters.”; _page_numbers.json shows zero gaps, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“seeking true rest and finding none” “Constance” “Brown”, “bird of Paradise may be beautiful and lustrous in the desert”). Open Library (OL15939829W) and Google Search show only the 1841 edition and Kessinger / HardPress / Creative Media Partners POD scan replicas (2007–2023), no post-1914 reset print edition or free digital reading text. John Walker Brown (1814–1849) died >70 years ago (Rule 5 met).",
    "started": "2026-12-14",
-   "version": 1,
+   "version": 2,
    "published": "2026-12-14"
   },
   {
@@ -3772,7 +3774,7 @@
    "status": "published",
    "eligibility": "Checked 2026-12-14: original English thriller novel (first published 1889 in London by Digby, Long; also issued 1890 by P. F. Collier; here the 1891 London Digby & Long Albion Library fifth edition, 1 vol.). Complete, crisp 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (withinacestoryof00east: 222 images, _jp2.zip present, continuous pagination pp. 4–215 with novel ending cleanly with “THE END.” and Perry, Gardner & Co. colophon before Digby & Long ads; zero scandata pagination gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“The clock in the chapel tower of the prison tolls the hour of midnight” hits only a 1905 newspaper scan, not a digital reading edition). Victoria Research Web and Google Search show only 1889–1891 editions, with no post-1914 print edition or free digital reading text. Published 1891 (before 1914) -> Rule 5 met.",
    "started": "2026-12-14",
-   "version": 1,
+   "version": 2,
    "published": "2026-12-14"
   },
   {
