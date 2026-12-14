@@ -190,3 +190,4 @@
 | 2026-12-13 | `bread-and-wine-king` | 1 | 202 | 32,278 | Pro+Fallback+Flash | 191 | 13 | 2 (2 verified; both reverted on 500 ppi crops) | 0 | PASS (0 fix, 0 waived) |
 | 2026-12-13 | `la-belle-sauvage-lyttleton` | 1 | 526 | 65,572 | Pro+Flash | 0 | 78 | 53 (26 verified, 27 draft; 27 crop fixes) | 24 | PASS (0 fix, 0 waived) |
 | 2026-12-14 | `constance-brown` | 1 | 160 | 26,892 | Pro+Flash | 0 | 6 | 3 (2 verified, 1 draft; 2 uniform-cap crop fixes) | 20 | PASS (0 fix, 0 waived) |
+| 2026-12-14 | `ten-thousand-on-a-life-caldwell` | 1 | 187 | 36,098 | Pro+Flash | 0 | 1 | 0 (1 `[[cont]]` confirmed on scan; `worddiff` 1-to-1 caught `p0116` `intimating`) | 4 | PASS (0 fix, 0 waived) |

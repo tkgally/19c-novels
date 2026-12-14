@@ -3727,9 +3727,11 @@
    "images": 202,
    "setting": "Chicago, Ohio, Boston, and Washington, D.C.",
    "period": "Early 20th century (c. 1900s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English novel published in 1905 (New York and Washington: The Neale Publishing Company, 1 vol., first ed.; by William Alexander Caldwell, M.D., copyright 1905 by L. Kate Caldwell). Complete 300 ppi Library of Congress copyright-deposit scan on Internet Archive (tenthousandonlif00cald: 202 images, continuous pagination pp. [7]–193 concluding cleanly with “which is Ten Thousand on a Life, paid in advance.”; zero scandata gaps, zero internal Delete leaves, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“company has authorized me to give you one thousand dollars” “Downing”). Open Library (OL12189264W) and Google Search show only the 1905 Neale Publishing Company edition, no post-1914 print edition or free digital reading text. Published 1905 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   }
  ],
  "rejected": [
