@@ -4,7 +4,7 @@ IA: `berenicenovel00delerich` (University of California Libraries / UC Davis via
 Eligibility: checked 2026-12-13 (see `data/queue.json`): original English first-person novel published anonymously in 1856 (Boston: Phillips, Sampson & Company, 1 vol., first edition; by Emily Pierpont De Lesdernier, 1819–1875); complete 500 ppi UC Davis scan on Internet Archive with `_jp2.zip`; no free digital reading edition elsewhere; no post-1914 non-POD print edition.
 
 ## Status
-Stage reached: Stage 1 + Stage 2 prep complete (2026-12-14) | Next step: Pro draft transcription (`batch-01`–`batch-14`)
+Stage reached: Stage 2 draft complete & Stage 3 verify batches prepared (2026-12-14) | Next step: Flash second-pass verification (`verify/batches/batch-01`–`batch-14`)
 
 ## Page map
 - `p0001`: plain blind-stamped dark cloth front cover with UC-NRLF barcode (untitled; omitted).
@@ -33,6 +33,7 @@ Stage reached: Stage 1 + Stage 2 prep complete (2026-12-14) | Next step: Pro dra
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-14 | Gemini Pro | 332 direct (0 fallback) | 14 Pro batches (`batch-01`–`batch-14`), `0` recitation blocks, `check-draft` `332/332` complete, `normalize.py` updated 105 files, `running_quotes.py` 0 hits, all 39 chapters & folios continuous (`0` `〓`/`[[gap]]`/`[[unclear]]`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
