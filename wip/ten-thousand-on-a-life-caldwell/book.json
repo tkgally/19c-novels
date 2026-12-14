@@ -1,0 +1,67 @@
+{
+ "id": "ten-thousand-on-a-life-caldwell",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "Ten Thousand on a Life: A Novel",
+ "subtitle": "",
+ "short_title": "Ten Thousand on a Life",
+ "authors": [
+  {
+   "name": "William A. Caldwell",
+   "sort": "Caldwell, William A.",
+   "born": 1862,
+   "died": 1903
+  }
+ ],
+ "place": "New York and Washington",
+ "publisher": "The Neale Publishing Company",
+ "year": 1905,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Chicago, Ohio, Boston, and Washington, D.C.",
+ "period": "Late 19th century (1880s–1890s)",
+ "subjects": [
+  "life insurance",
+  "courtroom trial",
+  "medicine",
+  "Ohio",
+  "Boston politics",
+  "courtship"
+ ],
+ "summary": "Published posthumously in 1905 by physician William Alexander Caldwell (1862–1903), Ten Thousand on a Life follows Dr. Harold Wychoff, a young medical officer who meets Florence Somerville at a Chicago railroad station and later joins a Boston life-insurance company. After Florence marries Arthur Downing, a partner in her family’s Ohio business who insures his life for ten thousand dollars before dying suddenly of diabetes, the company contests the claim and accuses Harold, Florence, and her brother of fraud. The narrative moves through the resulting courtroom trial, a contested Boston congressional campaign, and a railroad wreck before reaching its resolution in Washington, D.C.",
+ "source": {
+  "ia_identifier": "tenthousandonlif00cald",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   201
+  ]
+ },
+ "ornaments": [
+  "p0007-1"
+ ],
+ "omitted_from_reading": "The printed table of contents is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ]
+}
