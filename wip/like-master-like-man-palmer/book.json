@@ -23,12 +23,12 @@
  "subjects": [
   "comic fiction",
   "master and servant",
-  "inheritance",
+  "foundlings",
   "Lancashire",
   "London",
   "Ireland"
  ],
- "summary": "Published posthumously in two volumes in 1811 for the benefit of the author’s widow, with a biographical preface by George Colman, the Younger, this novel by the actor and writer John Palmer, Jun. (1776–1809) follows Philip Travers, a foundling left in infancy with an elderly Lancashire cottager, Barnaby Treadaway, and his wife Susan. Educated under the patronage of Sir James Proby, Travers leaves Lancashire for London and later Ireland accompanied by his outspoken country servant Humphry Hawbuck, encountering scheming acquaintances, fashionable London society, and the mystery surrounding his own parentage.",
+ "summary": "Published posthumously in two volumes in 1811 for the relief of the author’s widow, with a biographical preface by George Colman, the Younger, this novel by the actor John Palmer, Jun. (1776–1809) follows Philip Travers, a foundling left in infancy with an elderly Lancashire cottager, Barnaby Treadaway, and his wife Susan. Educated under the patronage of Sir James Proby, Travers falls in love with Rachel Hardyman before leaving Oakendale for London after clashing with Proby’s son Elijah. Accompanied by his dialect-speaking country servant Humphry Hawbuck, Travers moves through London society, duels, and an Irish journey to Ravenglass Castle, where he uncovers his own parentage and the fate of his family.",
  "source": {
   "ia_identifier": "likemasterlikema01palm",
   "contributor": "University of Illinois Urbana-Champaign",
@@ -71,9 +71,17 @@
    }
   ]
  },
- "omitted_from_reading": "The half-titles and printer’s imprints of both volumes, the title page of Volume II, and the closing printer’s colophon are in the JSON only.",
+ "keep_hyphens": [
+  "p0186",
+  "p1051",
+  "p1142",
+  "p1184"
+ ],
+ "omitted_from_reading": "The half-titles and printer’s imprints of both volumes, the list of subscribers, the title page of Volume II, and the closing printer’s colophon are in the JSON only.",
  "notes_on_text": [
-  "Published posthumously in two volumes in 1811 by John Palmer, Jun. (1776–1809), with a preface by George Colman, the Younger; combined here into a single digital volume while keeping each volume’s own chapter numbering grouped under Volumes I and II."
+  "Published posthumously in two volumes in 1811 by John Palmer, Jun. (1776–1809), with a preface by George Colman, the Younger; combined here into a single digital volume while keeping each volume’s own chapter numbering grouped under Volumes I and II.",
+  "Period spellings, rural Lancashire and dialect forms, and printed conventions (such as “criticks,” “dramatick,” “it’s” for “its,” “offer’d,” “acknowlege,” “acknowlegement,” “desireable,” “gulph,” “mizen,” “perriwigs,” “phrensy,” “subpœna,” “teake,” “loike,” and “immeniately”) are preserved as printed.",
+  "Thirty-nine unmistakable 1811 printer’s errors (three letter typos—“cháracter” for “character,” “thongh” for “though,” and “mysterions” for “mysterious”—two stray periods in “Chapter. II.” and “Chapter. XI.” headings, and thirty-four missing, stray, or reversed quotation marks) are corrected and listed below. Two letters obscured by a paper flaw in “will” on Volume II, page 194 are supplied in brackets in the JSON."
  ],
  "history": [
   {
@@ -101,7 +109,7 @@
   {
    "at": "p0035",
    "kind": "front",
-   "reading": true,
+   "reading": false,
    "title": "List of Subscribers"
   },
   {

@@ -1,0 +1,134 @@
+{
+ "p0074": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "a character as ever",
+   "replace": "a cháracter as ever",
+   "draft": "a character as ev",
+   "verified": "a cháracter as ev",
+   "context": "anor, justice of the peace, and custos rotolorum; as worthy a character as ever gain’d the esteem of his fellow-creatures. By him, the need"
+  }
+ ],
+ "p0089": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "flutter ......”",
+   "replace": "flutter .....”",
+   "draft": "lutter ......”",
+   "verified": "lutter .....”",
+   "context": "en, and the youth who has put your little heart into such a flutter ......” ⏎  ⏎ “Nonsense, Betty!” interrupted Caroline. ⏎  ⏎ “Is about the sa"
+  }
+ ],
+ "p0091": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C<sc>olman</sc>, <sc>the younger</sc>.",
+   "replace": "COLMAN, THE YOUNGER.",
+   "draft": "C<sc>olman</sc>, <sc>the younger</sc>.",
+   "verified": "COLMAN, THE YOUNGER.",
+   "context": "quote> ⏎ Here’s a simple change in a man’s fortune! ⏎ [[right]] C<sc>olman</sc>, <sc>the younger</sc>. ⏎ </blockquote> ⏎  ⏎ <verse> ⏎ Her name was Envie, knowen well ther"
+  }
+ ],
+ "p0097": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "above lady seem’d to assure",
+   "replace": "above lady seemed to assure",
+   "draft": "ve lady seem’d to assure",
+   "verified": "ve lady seemed to assure",
+   "context": "y wish to detain you from her.” ⏎  ⏎ This second mention of the above lady seem’d to assure Philip, that there was some ⏎ "
+  }
+ ],
+ "p0148": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Saint Peter!</i>’ One of",
+   "replace": "Saint Peter!</i>” One of",
+   "draft": "t Peter!</i>’ One of",
+   "verified": "t Peter!</i>” One of",
+   "context": "ergy free from hair, on their asking it ‘<i>for the love of Saint Peter!</i>’ One of those gentry went into a barber’s shop, (for so the vulgars"
+  }
+ ],
+ "p0190": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "A L<sc>oud</sc> rap at his door",
+   "replace": "A <sc>loud</sc> rap at his door",
+   "draft": "A L<sc>oud</sc> rap",
+   "verified": "A <sc>loud</sc> rap",
+   "context": " see a clown. ⏎ [[right]] S<sc>hakspeare</sc>. ⏎ </blockquote> ⏎  ⏎ A L<sc>oud</sc> rap at his door awoke Travers, at an early hour; and, to his demand of who "
+  }
+ ],
+ "p0191": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "landlord, that, on his going",
+   "replace": "landlord, that; on his going",
+   "draft": "ndlord, that, on his goin",
+   "verified": "ndlord, that; on his goin",
+   "context": "e same liquid) secured by two men. ⏎  ⏎ Philip learn’d from his landlord, that, on his going into the field, he had heard a groan, and making for the sp"
+  }
+ ],
+ "p0219": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "* * * * * * * * * * *",
+   "replace": "* * * * * * * * * * * *",
+   "draft": " * * * * * *",
+   "verified": " * * * * * * *",
+   "context": "ives, and him that takes. ⏎ ’Tis mightiest in the mightiest!— ⏎ * * * * * * * * * * * ⏎ It is an attribute to God himself! ⏎ </verse> ⏎ [[right]] S<sc>"
+  }
+ ],
+ "p0220": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Crusoe</i>;”——“<i>Sweet",
+   "replace": "Crusoe</i>;”—“<i>Sweet",
+   "draft": "rusoe</i>;”——“<i>Sweet",
+   "verified": "rusoe</i>;”—“<i>Sweet",
+   "context": "be “<i>The Loife and</i> D<sc>ebentures</sc> <i>of Robinson Crusoe</i>;”——“<i>Sweet Polly of</i> B<sc>edlam</sc> <i>Green</i>;”— ⏎ "
+  }
+ ],
+ "p1033": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "p....a....rt",
+   "replace": "p.....a.....rt",
+   "draft": "p....a....rt",
+   "verified": "p.....a.....rt",
+   "context": "“What, sir!” cried Hawbuck, staring and gasping for breath—“p....a....rt with <i>I</i>?—Oh! Lord! Oh! Lord! Oh! Lord! what have I do"
+  }
+ ],
+ "p1171": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "malice on a woman!”",
+   "replace": "malice on a woman!’”",
+   "draft": " on a woman!”",
+   "verified": " on a woman!’”",
+   "context": "e man, how great soever his provocation, who would vent his malice on a woman!” ⏎  ⏎ “Be calm, my son, and seat yourself. I do not wish to woun"
+  }
+ ],
+ "p1197": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“‘His agitation",
+   "replace": "“His agitation",
+   "draft": "“‘His agitatio",
+   "verified": "“His agitatio",
+   "context": "t, name not life, nor let me think upon <i>hereafter</i>!’ ⏎  ⏎ “‘His agitation amounted to convulsions; when, fearful he should die in my "
+  }
+ ]
+}
