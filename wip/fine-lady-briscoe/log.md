@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_the-fine-lady-a-novel-by_briscoe-sophia_1772_1` (Vol
 Eligibility: re-checked 2026-12-14: PASS all 5 rules. Original English epistolary novel published anonymously (“By the Author of Miss Melmoth”) by T. Lowndes, London, 1772 (2 vols., first ed.). Not on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or A Celebration of Women Writers; Penn Online Books Page lists only HathiTrust page images. Google search confirms only the 1772 Lowndes edition and Gale ECCO print-on-demand scan replicas (2010, 2018), with no post-1914 reset print edition or free digital reading text. Published 1772 (< 1914) -> Rule 5 met.
 
 ## Status
-Stage reached: Stage 1 complete (eligibility re-checked, both IA volumes fetched, 542 working leaves prepared, all 14 contact sheets + pixel-extent defect scan + 20 full-size leaves inspected, cached to Drive in 15 parts, cover and title ornaments cropped and visually verified, `book.json` and `draft` batches prepared) | Next step: Pro drafting waves (`wip/fine-lady-briscoe/draft/batches/batch-01.md`–`batch-22.md`).
+Stage reached: Stage 2 complete (540/540 direct Pro draft, 0 recitation blocks, `check-draft` clean, `normalize.py` updated 32 files; 22 Flash verify batches prepared) | Next step: Flash second-pass verification waves (`wip/fine-lady-briscoe/verify/batches/batch-01.md`–`batch-22.md`).
 
 ## Page map
 Total leaves: 542 (267 Vol. I + 275 Vol. II). Transcribed leaves: **540** (`p0000`–`p0265`, `p1000`–`p1273`). Excluded blank rear endleaves: `p0266`, `p1274`. `hidden_leaves`: `[]` in both volumes (`_scandata.xml` has zero `addToAccessFormats=false` leaves and zero internal Delete leaves).
@@ -40,6 +40,7 @@ Scan check: All 14 contact sheets (`sheet-01.jpg`–`sheet-14.jpg`) visually ins
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, prep, inspect, Drive cache, crops, batch prep) | 2026-12-14 | main | 542 (540 to transcribe) | Clean 800-ppi BL scans; 15 Drive parts; 22 draft batches |
+| Stage 2 (Pro draft + check-draft + normalize) | 2026-12-14 | pro | 540/540 | 0 recitation blocks; 32 files normalized; 22 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
