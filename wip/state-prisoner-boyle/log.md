@@ -5,7 +5,7 @@ Drive cache folder: `1z3rAyWqKIcIPIjq9eudANSsB62vnIJ7t` (`19C Novels/state-priso
 Eligibility: re-checked 2026-12-14 — original English historical novel published in 1837 (`1700 <= 1837 <= 1913`), author Mary Louisa Boyle (1810–1890, died >70 years ago). Re-checked Project Gutenberg (author ID 52325 has only *Mary Boyle, Her Book* and 4 portrait catalogues; no *The State Prisoner*), Standard Ebooks, English Wikisource (0 hits), Faded Page, Penn Online Books Page, and Open Library (`OL6718805W`): only 1837/1838 editions and 2010–2016 POD scan reprints (Arkose Press / Creative Media Partners); no free digital reading edition and no post-1914 reset print edition.
 
 ## Status
-Stage reached: Stage 1 complete (IA fetch, full visual + pixel-extent scan check, Drive cache upload, cover crop, initial metadata, Pro draft batches prepared) | Next step: Pro drafting (`wip/state-prisoner-boyle/draft/batches/batch-01.md`–`batch-25.md`).
+Stage reached: Stage 2 complete (`616/616` direct Pro, 0 recitation blocks; normalized) and Stage 3 Flash verify batches prepared | Next step: Flash second-pass verification (`wip/state-prisoner-boyle/verify/batches/batch-01.md`–`batch-25.md`).
 
 ## Page map
 
@@ -43,6 +43,7 @@ All 17 contact sheets (`sheet-01.jpg`–`sheet-17.jpg`) and 21 full-size leaves 
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-14 | — | 648 scanned / 616 to transcribe | Clean UIUC scans; cached in Drive `1z3rAyWqKIcIPIjq9eudANSsB62vnIJ7t` (13 parts); 25 Pro draft batches ready |
+| Stage 2 draft | 2026-12-14 | Gemini Pro | 616/616 | 25/25 batches complete (`missing=[]`, `refused=[]`, 0 recitation blocks); `normalize.py` updated 77 files; 25 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
