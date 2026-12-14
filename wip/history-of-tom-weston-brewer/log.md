@@ -5,7 +5,7 @@ Drive cache: folder `history-of-tom-weston-brewer` (`1l0_LBNYeciATZhLtYv8u2dF_dX
 Eligibility: checked 2026-12-13 (see `data/queue.json`) and confirmed 2026-12-14 on title pages — original English comic novel published in 1791 (London: Printed for the Author; and published by T. Hookham, No. 147, New Bond Street, 2 vols., first edition) by George Brewer, Esq., of the Royal Navy (b. 1766); complete 800 ppi `_jp2.zip` scans for both volumes; no free digital reading edition elsewhere; no post-1914 non-POD print edition.
 
 ## Status
-Stage reached: Stage 2 complete + Stage 3 verify prep complete | Next step: `@coordinator` to commit/push `wip/history-of-tom-weston-brewer/` and run Flash verification on `verify/batches/batch-01.md`–`batch-21.md`.
+Stage reached: Stage 3 + Stage 4 complete (ready for serialized full `preflight.py` + `publish.py`) | Next step: `@coordinator` to run full `preflight.py wip/history-of-tom-weston-brewer`, HTML visual review, `publish.py history-of-tom-weston-brewer`, and `carousel.py add history-of-tom-weston-brewer --kind title`.
 
 ## Page map
 
@@ -66,12 +66,22 @@ Scan check: all 13 combined contact sheets (`sheet-01.jpg`–`sheet-13.jpg`), fu
   - Extensive left-margin running opening quotation marks (`“`) in speeches and letters (will run `running_quotes.py` / normalize in Stage 4).
   - Chapter openings use a large drop initial followed by full capitals for the rest of the opening word (`ANY`, `IT`, `TOM`, `A FEW`, `LITTLE`, `OUR`), transcribed in full capitals, not `<sc>`.
   - Six superseded/duplicate microfilm exposures (`p0163`, `p0164`, `p1247`, `p1248`, `p1259`, `p1260`) omitted from transcription and waived in `book.json` (`check: "leaves"`).
+- Stage 3–4 structure & scan-crop verification (2026-12-14):
+  - Verified all 7 judge spots (`p0018`, `p0062`, `p0133`, `p0197`, `p1087`, `p1209`, `p1242`) and the 1 unjudged Flash markup edit (`p1157`) on magnified 2×–4× crops: reverted `p0018` `danger——Walking` → `danger—Walking` (single em-dash), fixed `p0062` to `[[corr introdueing|introducing]]` (4× crop shows printed `intro- / dueing`, misread as `introduceing` by both Flash and the judge), kept `p0133` `TOM`, kept `p0197` `sought`, kept `p1087` `head-ach.` (matching mid-line `head-ach` on `p1035`), fixed `p1157` subtitle to italicize `Mr. Weston`, kept `p1209` `effect:——`, and reverted `p1242` `houfe` → `house` (crop shows regular long-`ſ` identical to `faſt` below).
+  - Harmonized drop-cap openings on `p0004` (`ANY`), `p0008` (`GENERAL`), `p0012` (`IT`), and `p0024` (`AFTER`) to full capitals matching all other chapters (`openings` `[ok]`), and corrected `p0012` Chap. I subtitle italics to `<i>The Birth of</i> Tom Weston, <i>with some account of the Family into which he is introduced.</i>`.
+  - Wrapped Admiral Graplin’s letter on `p1209` in `<blockquote>` to match its continuation on `p1210` (`compile` `[ok]`), and restored the printed opening quote on `p1235` (`[[cont]]“Remember the name of Harriet Wilkinson.”`).
+  - Full-book 1791 `f↔s` sweep (including capitalized names and real-word confusion pairs), 83k-word corpus-vocabulary typo sweep, doubled-word sweep, and preflight observe lists verified on magnified 2×–4× crops: marked **33** confirmed 1791 compositor errors with `[[corr]]` across 28 pages (`p0062` `introdueing`, `p0068` `fered`, `p0099` `a a`, `p0105` `consisider`, `p0108` `inclosedt het wenty`, `p0116` `astssiance`, `p0118` `aud`, `p0123` stray `“` & `”`, `p0157`/`p0170`/`p0227`/`p1004`/`p1062`/`p1132` `the the`, `p0161` `diplayed`, `p0199` `at at`, `p1021` `themusic` & `heiht`, `p1031` wrong-fount `found`→`sound`, `p1036` `nim`, `p1075` `of of`, `p1097` `causec omes` & `triai`, `p1100` missing `”`, `p1143` `a a`, `p1153` `peceived`, `p1161` ×2 missing `“`, `p1162` `disapponted`, `p1193` `dispointment`, `p1241` missing `”`, `p1256` `all all`).
+  - Preserved intentional/colloquial 18th-century spellings unmarked (`arnest` on `p0233`, `coudn’t` on `p1113`, `fascinateing` on `p1019`, `surpressed` on `p0114`, `Whatd’y’call’m` on `p1196`, `tête-á-tête` on `p1025`, `Tiſiphonè`/`Tiſiphone` on `p0020`/`p0138`). Set `keep_hyphens: ["p0240", "p1163"]` (`Weston-Hall`, `mal-à-propos`).
+  - Verified completeness across all 503 leaves via `worddiff.py` (`p0` ours=29,562; `p1` ours=32,539) plus body-page word-count outlier check (`p1057` 96 words checked against full scan — 0 dropped lines/sentences), and spot-read title pages (`p0002`, `p1000`), front matter, verse (`p0055`, `p0135`, `p0144`, `p1041`), and French passages (`p1185`, `p1186`, `p1190`).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 scan check & prep | 2026-12-14 | `tom-weston` | 509 images (503 unique) | 13 sheets + 31 full leaves + pixel-extent check: PASS; 17 Drive parts uploaded; `cover.jpg` verified; 21 Pro draft batches prepared |
 | Stage 2 Draft (direct) | 2026-12-14 | Gemini Pro | 503/503 | 21 batches (`batch-01`–`batch-21`), 0 recitation blocks; `check-draft` 503/503 (`missing=[]`, `refused=[]`), 0 long-`ſ`, folio continuity 100% (noting 1791 printed misprints `p0151` `401` and `p1090` `93`); `normalize.py` 236 files changed; `running_quotes.py` dry-run 7 hits on 6 pp. (all legitimate quotes / unclosed-quote spots for Stage 4, not stripped); 21 Flash verify batches prepared |
+| Stage 3 Verify (2nd pass) | 2026-12-14 | Gemini Flash | 503/503 | 21 batches (`batch-01`–`batch-21`); `apply-verify` 503/503 written, 8 corrections applied, 0 skipped, `normalize.py` 0 changed; 1 unjudged markup edit (`p1157`) + 7 spots on 7 pp. sent to blind judge |
+| Stage 3 Blind judge | 2026-12-14 | Gemini Pro (blind) | 7 pp. (7 spots) | `verified: 5`, `draft: 2`; 3 spots in `judge/report.txt` (`p0133`, `p1087`, `p1242`) |
+| Stage 4 verification | 2026-12-14 | `tom-weston` (scan crops + preflight) | 503/503 | 44 verified edits across 39 pp. (33 `[[corr]]` total, 4 drop-cap openings, `p0012`/`p1157` subtitle italics, `p1209` `<blockquote>`, `p1235` opening quote, 3 judge adjustments); `keep_hyphens: ["p0240", "p1163"]`; `worddiff.py` + body-length check 0 dropped lines; `preflight.py --skip-epubcheck --skip-odt` `0 to fix, 6 waived` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

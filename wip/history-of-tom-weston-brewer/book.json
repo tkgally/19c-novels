@@ -26,7 +26,7 @@
   "London society",
   "courtship"
  ],
- "summary": "Written by George Brewer (b. 1766), an officer of the Royal Navy, “The History of Tom Weston” is a two-volume comic novel published in London in 1791 after the manner of Henry Fielding’s “Tom Jones.” Born in a village in Northamptonshire to a widow left in straitened circumstances, Tom grows up under the care of the country clergyman Mr. Bowden and in the shadow of his miserly uncle Mr. Weston. Leaving home to seek his fortune in London with his faithful dog Keeper, Tom encounters country eccentrics, town sharpers, theatre folk, and debtors’ prisons before winning back his friends and marrying Charlotte Acton.",
+ "summary": "Written by George Brewer (b. 1766), an officer of the Royal Navy, “The History of Tom Weston” is a two-volume comic novel published in London in 1791 after the manner of Henry Fielding’s “Tom Jones.” Born in a Northamptonshire village to a widow left in straitened circumstances, Tom grows up under the care of the country clergyman Mr. Bowden and in the shadow of his miserly uncle Mr. Weston. Leaving home for London with his faithful dog Keeper, Tom encounters country eccentrics, town sharpers, theatre folk, and debtors’ prisons before reuniting with his friends and marrying Charlotte Acton.",
  "source": {
   "ia_identifier": "bim_eighteenth-century_the-history-of-tom-westo_brewer-george_1791_1",
   "contributor": "Internet Archive",
@@ -46,11 +46,17 @@
    }
   ]
  },
+ "keep_hyphens": [
+  "p0240",
+  "p1163"
+ ],
  "omitted_from_reading": "The half-title, the list of subscribers, and the title page of Volume II are in the JSON only.",
  "notes_on_text": [
-  "Transcribed from the two-volume 1791 London first edition (Printed for the Author; and published by T. Hookham, No. 147, New Bond Street), combined here into a single digital volume with Volume I and Volume II as parts.",
-  "Long s (ſ) is transcribed as modern s; bottom-right catchwords, printer’s signatures, and drop-head titles above Chapters I and XIII are omitted. Left-margin running opening quotation marks are replaced by modern opening and closing quotation marks.",
-  "The original 1791 chapter numbering in Volume II is preserved as printed: Chapter XV appears twice (on pp. 48 and 65), followed by Chapters XVI and XVII (pp. 91 and 108), after which Chapters XVI and XVII appear a second time (pp. 156 and 178) before continuing through Chapter XXIV."
+  "Transcribed from the two-volume 1791 London first edition (Printed for the Author; and published by T. Hookham, No. 147, New Bond Street), combined into a single digital volume with Volume I and Volume II as parts.",
+  "Long s (ſ) is modernized to s; bottom-right catchwords, printer’s signatures, and drop-head titles above Chapters I and XIII are omitted. Left-margin running opening quotation marks in speeches and letters are replaced by modern opening and closing quotation marks.",
+  "The original 1791 printer’s chapter numbering in Volume II is preserved as printed: Chapter XV appears twice (on pp. 48 and 65), followed by Chapters XVI and XVII (pp. 91 and 108), after which Chapters XVI and XVII appear a second time (pp. 156 and 178) before continuing through Chapter XXIV. Original mispaginations (Volume I p. 140 printed as 401; Volume II p. 89 printed as 93) and eighteenth-century spellings are preserved as printed.",
+  "Six duplicate or folded microfilm exposures (Volume I pp. 150–151 at p0163–p0164; Volume II pp. 246–247 at p1247–p1248; Volume II pp. 256–257 at p1259–p1260) are omitted in favour of the clean exposures of the same pages.",
+  "Thirty-three unmistakable 1791 compositor’s errors (dropped, wrong-fount, or turned letters, misplaced word spaces, repeated words across line breaks, and stray or omitted quotation marks) are corrected in the reading editions and recorded in the JSON."
  ],
  "history": [
   {
