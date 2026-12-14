@@ -4,7 +4,7 @@ IA: `scandinavianring01pome`, `scandinavianring02pome`, `scandinavianring03pome`
 Eligibility: re-checked 2026-12-14 — passes all 5 rules. No free digital reading edition on Project Gutenberg, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, The Online Books Page, or quoted-phrase web search (“The parting from the old house took place so early”: 0 hits). Only the 1871 Tinsley Brothers first edition and modern POD scan reprints (Hansebooks, Anatiposi) exist; no post-1914 non-POD print edition. Author Anne Denn Pollard (1831–1893, writing as “John Pomeroy” per *At the Circulating Library*) died more than 70 years ago.
 
 ## Status
-Stage reached: Stage 1 complete (IA fetch, full visual & pixel-extent scan check, Drive cache upload, cover crop, `book.json`, `log.md`, and Pro draft batch preparation) | Next step: Stage 2 Gemini Pro drafting (`batches/batch-01.md`–`batch-35.md`).
+Stage reached: Stage 2 complete (`868/868` drafted & normalized: 79 direct Pro + 3 verified blank versos + 786 OCR fallback via Pro JSONL, 0 skipped) and Stage 3 Flash verification prepared (`35` batches) | Next step: Stage 3 Gemini Flash second-pass verification (`verify/batches/batch-01.md`–`batch-35.md`).
 
 ## Page map
 - **Volume I (`scandinavianring01pome`, `p0000`–`p0299`, 300 leaves; `hidden_leaves`: `[0, 295, 296, 297, 298, 299]`):**
@@ -36,11 +36,13 @@ Scan check: all 23 contact sheets (`sheet-01.jpg`–`sheet-23.jpg`), automated p
 - **Chapter openings:** each chapter opens with a 2-line drop initial followed by FULL CAPITALS (`I AM`, `COMFORTED`, `LEAVING`), which are transcribed in full capitals (not `<sc>`) per `notes/lessons.md`.
 - **Printed house style:** John Childs and Son prints `Mr`, `Mrs`, `St` without periods, single quotation marks for speech, and numbered signatures (`VOL. I.   1`, `2`, …) at the foot of signature-opening pages (omitted from text; page 1 of each volume is unnumbered in the header → `[[page ?]]`).
 - **Transcribed `--pages` ranges (868 leaves, 35 batches of 25):** `p0005-p0290,p1005-p1277,p1280-p1290,p2005-p2302`.
+- **OCR fallback:** Direct Pro drafting hit frequent recitation blocks (5 of 8 probe batches), so 786 remaining non-blank pages were routed through `tools/ocr_fallback.py` (`tesseract` + Gemini Pro JSONL corrections, 15 batches `fb-01`–`fb-15`, 0 blocks, 0 skipped patches after fixing 2 find-string formatting typos on `p1150` and `p2078` verified against scans); recorded in `draft/fallback.json` and to be noted in `book.json` `notes_on_text`.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
-| Stage 1 prep | 2026-12-14 | — | 912 scanned / 868 to draft | All 23 contact sheets + pixel-extent check + 18 full leaves clean; Drive cache uploaded; 35 draft batches ready |
+| Stage 1 prep | 2026-12-14 | — | 912 scanned / 868 to draft | All 23 contact sheets + pixel-extent check + 18 full leaves clean; Drive cache uploaded (19 parts); 35 draft batches ready |
+| Stage 2 draft | 2026-12-14 | Gemini Pro + `ocr_fallback.py` | 868/868 | 79 direct Pro + 3 verified blank versos (`p1006`, `p2006`, `p2010`) + 786 Tesseract + Pro JSONL fallback (`fb-01`–`fb-15`, 0 skipped); `check-draft` 868/868 complete; `normalize.py` 25 files changed; 35 verify batches ready |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
