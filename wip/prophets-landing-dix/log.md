@@ -4,7 +4,7 @@ IA: `prophetslandingn00dixe` (Boston Public Library; 274 leaves in `_jp2.zip` / 
 Eligibility: checked 2026-12-14: original English novel by Edwin Asa Dix (1860–1911), first published April 1907 (Rule 2 & Rule 5 met); complete 500 ppi BPL scan with `_jp2.zip` (Rule 1 met); not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page, and no post-1914 trade/scholarly print edition or free digital reading text found (Rules 3 & 4 met).
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cached, images cropped, Pro draft batches prepared) | Next step: Pro draft transcription (`wip/prophets-landing-dix/draft/batches/batch-01.md`–`batch-11.md`).
+Stage reached: Stage 2 complete (260/260 drafted & normalized; 11 Flash verify batches prepared) | Next step: Gemini Flash second-pass verification (`wip/prophets-landing-dix/verify/batches/batch-01.md`–`batch-11.md`).
 
 ## Page map
 - `p0000`: dark/delete card (`hidden_leaves: [0, 269, 270, 271, 272, 273]`)
@@ -49,11 +49,13 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), full Pillow 
 - Note on period: Chapter IV programme (`p0050`, p. 40) is explicitly dated `Thursday Evening, November 26, 1874`; setting period set to `1870s`.
 - Transcribe `p0005`–`p0264` (260 leaves, including 3 internal blank versos `p0006`, `p0010`, `p0012`).
 - Drive cache uploaded to folder `1Y6fOE_F92JAwH9ORxTD1CjZZcxuuZ77I` (`prophets-landing-dix`, 8 zip parts).
+- Stage 4 check item: `normalize.py` closed two-word dialect `know ’s` (“know as”) to `know’s` on `p0090` (lines 3 & 11; check for any other `’s` = “as” dialect contractions across the book in Stage 4).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Scan check & prep | 2026-12-14 | book5-dix | 274 leaves (7 sheets + 19 full) | 0 gaps, 0 defects; Drive folder `1Y6fOE_F92JAwH9ORxTD1CjZZcxuuZ77I` (8 parts); `cover.jpg` & `p0056-1.jpg` cropped and verified; 11 Pro draft batches prepared (`p0005`–`p0264`) |
+| Draft | 2026-12-14 | Gemini Pro | 36 direct (`p0005`–`p0040`) + 224 `ocr_fallback.py` (`p0041`–`p0264`) | Fixed 5 skipped `.corr` patches on 4 pp (`p0105`, `p0122`, `p0152`, `p0196`) against `.raw.txt` + scans → 0 skipped; `check-draft` 260/260 complete; normalized clean; 11 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
