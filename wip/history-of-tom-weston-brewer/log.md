@@ -5,7 +5,7 @@ Drive cache: folder `history-of-tom-weston-brewer` (`1l0_LBNYeciATZhLtYv8u2dF_dX
 Eligibility: checked 2026-12-13 (see `data/queue.json`) and confirmed 2026-12-14 on title pages — original English comic novel published in 1791 (London: Printed for the Author; and published by T. Hookham, No. 147, New Bond Street, 2 vols., first edition) by George Brewer, Esq., of the Royal Navy (b. 1766); complete 800 ppi `_jp2.zip` scans for both volumes; no free digital reading edition elsewhere; no post-1914 non-POD print edition.
 
 ## Status
-Stage reached: Stage 1 + Stage 2 prep complete | Next step: `@coordinator` to commit/push `wip/history-of-tom-weston-brewer/` and run Pro drafting on `draft/batches/batch-01.md`–`batch-21.md`.
+Stage reached: Stage 2 complete + Stage 3 verify prep complete | Next step: `@coordinator` to commit/push `wip/history-of-tom-weston-brewer/` and run Flash verification on `verify/batches/batch-01.md`–`batch-21.md`.
 
 ## Page map
 
@@ -71,6 +71,7 @@ Scan check: all 13 combined contact sheets (`sheet-01.jpg`–`sheet-13.jpg`), fu
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 scan check & prep | 2026-12-14 | `tom-weston` | 509 images (503 unique) | 13 sheets + 31 full leaves + pixel-extent check: PASS; 17 Drive parts uploaded; `cover.jpg` verified; 21 Pro draft batches prepared |
+| Stage 2 Draft (direct) | 2026-12-14 | Gemini Pro | 503/503 | 21 batches (`batch-01`–`batch-21`), 0 recitation blocks; `check-draft` 503/503 (`missing=[]`, `refused=[]`), 0 long-`ſ`, folio continuity 100% (noting 1791 printed misprints `p0151` `401` and `p1090` `93`); `normalize.py` 236 files changed; `running_quotes.py` dry-run 7 hits on 6 pp. (all legitimate quotes / unclosed-quote spots for Stage 4, not stripped); 21 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
