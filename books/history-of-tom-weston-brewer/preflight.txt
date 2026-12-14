@@ -1,0 +1,89 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (15)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0029: …ston, his irre-|proachable cond… (hyphen removed; check)
+            - hyphen join at p0046: …ed, a fine Tur-|key carpet cove… (hyphen removed; check)
+            - hyphen join at p0060: …d not well dis-|pleased, which … (hyphen removed; check)
+            - hyphen join at p0076: …ing is so sick-|ening to a bad … (hyphen removed; check)
+            - hyphen join at p0082: …and more tumul-|tuous passions … (hyphen removed; check)
+            - hyphen join at p0090: …numerable bril-|liancies spring… (hyphen removed; check)
+            - hyphen join at p0098: …fraid of disco-|vering to Harri… (hyphen removed; check)
+            - hyphen join at p0108: … rose up, medi-|tated a moment,… (hyphen removed; check)
+            - hyphen join at p0148: …utiful arrange-|ment which reas… (hyphen removed; check)
+            - hyphen join at p0175: … confused clan-|gour he heard t… (hyphen removed; check)
+            - hyphen join at p1065: …reat, the poul-|terer was sent … (hyphen removed; check)
+            - hyphen join at p1096: …and a preposte-|rous pair of si… (hyphen removed; check)
+            - hyphen join at p1180: …sooner had Mor-|pheus, the gay … (hyphen removed; check)
+            - hyphen join at p1242: …how Heaven per-|verted all the … (hyphen removed; check)
+            - (and 45 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p0151: page 401 after page 139 (p0150)
+            - p0152: page 141 after page 401 (p0151)
+            - p1003: page 2 after page 228 (p0241)
+            - p1091: page 90 after page 93 (p1090)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (16)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0135: unclosed “ (next block does not continue quotation): 'Perhaps Tom at this moment thought, that virtue also appeare'
+            - p0155: unclosed “ (next block does not continue quotation): '1st. “Let religion, reason, and a love of peace rule in ever'
+            - p0155: unclosed “ (next block does not continue quotation): '2d. “Remember that if you persevere in virtue, the natural e'
+            - p0156: unclosed “ (next block does not continue quotation): '3d. “Occupy your hours with study. Leave the mind no time to'
+            - p0156: unclosed “ (next block does not continue quotation): '4th. “The way to conquer extravagant or sensual inclinations'
+            - p0156: unclosed “ (next block does not continue quotation): '5th. “The most certain step towards happiness is the love of'
+            - p0156: unclosed “ (next block does not continue quotation): '6th. “Overcome the first impulse of a dangerous or vicious i'
+            - p0156: unclosed “ (next block does not continue quotation): '7th. “Vice wears a pleasing mask till ruin, and the desertio'
+            - p0156: unclosed “ (next block does not continue quotation): '8th. “When you are inclined to become prodigal, remember the'
+            - p0157: unclosed “ (next block does not continue quotation): '9th. “Before you lay out any money, consider whether what yo'
+            - p0157: unclosed “ (next block does not continue quotation): '10th. “If on the point of being involved in a dangerous intr'
+            - p0158: unclosed “ (next block does not continue quotation): '11th. “Remember that every dissolute pleasure of the town is'
+            - p1203: unclosed “ (next block does not continue quotation): '“The many kind offers of friendship you have repeatedly made'
+            - p1203: closing ” with no opening “: 'Tom Weston.”'
+            - p1203: unclosed “ (next block does not continue quotation): '“I should certainly do any thing in my power to serve you; b'
+            - p1204: closing ” with no opening “: 'William Soapy.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0002, p0004, p0006, p0012, p0013, p0014…); à (p1074, p1162); á (p1025)
+            - tisiphone: tisiphone (p0138); tisiphonè (p0020)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0233: “arnest” — “earnest” is common (990; a letter dropped or transposed?)
+            - p1113: “coudn” — “couldn” is common (633; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …s, town sharpers, theatre folk, and debtors’ prisons before reuniting with his friends and marrying Charlotte A…
+            - book.json notes_on_text: …ham, No. 147, New Bond Street), combined into a single digital volume with Volume I and Volume II as parts.…
+            - book.json notes_on_text: …tchwords, printer’s signatures, and drop-head titles above Chapters I and XIII are omitted. Le…
+            - book.json notes_on_text: …pears twice (on pp. 48 and 65), followed by Chapters XVI and XVII (pp. 91 and 108…
+            - book.json notes_on_text: … XVI and XVII (pp. 91 and 108), after which Chapters XVI and XVII appear a second…
+            - book.json notes_on_text: …eated words across line breaks, and stray or omitted quotation ma…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: history-of-tom-weston-brewer v1 — 0 to fix, 6 waived; to look at: hyphen-joins 15, folios 4, quote-balance 16, accents 2, rare-forms 2, serial-commas 6 — tools@620013a4d 2026-12-14

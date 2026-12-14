@@ -1,4 +1,0 @@
-judge gemini-pro: 7 spots on 7 pages: {'verified': 5, 'draft': 2}
-p0133 #1 [draft, sure: high] draft 'TOM, who had' | verified 'T<sc>om</sc>, who had' | judge reads 'TOM, who had'
-p1087 #1 [draft, sure: medium] draft 'violent headach.' | verified 'violent head-ach.' | judge reads 'violent headach.'
-p1242 #1 [verified, sure: medium] draft 'Acton’s house, where' | verified 'Acton’s houfe, where' | judge reads 'Acton’s houfe, where'
