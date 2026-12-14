@@ -40,8 +40,14 @@
    173
   ]
  },
+ "keep_hyphens": [
+  "p0146"
+ ],
  "omitted_from_reading": "The printed table of contents is in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "The printed table of contents (p0011) titles Chapters V and X “The Announcement—Sorrow and Consolation” and “New Friends—Good and Bad,” while the chapter headings print “An Announcement—Sorrow and Consolation” (p0055) and “New Friends, Good and Bad” (p0100); both are retained as printed.",
+  "Two rising metal-space impressions in the letterpress (p0061 before “our poverty” and p0155 after “sensibility”) are omitted; twenty unmistakable compositor’s errors (dropped or wrong letters, dropped spaces, a line-end syllable repetition, and mismatched or omitted quotation marks) are corrected in place and recorded in the JSON."
+ ],
  "history": [
   {
    "version": 1,

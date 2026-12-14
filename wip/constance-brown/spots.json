@@ -1,0 +1,35 @@
+{
+ "p0005": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] N<sc>ew</sc> Y<sc>ork</sc>:",
+   "replace": "[[center]] NEW YORK:",
+   "draft": "[[center]] N<sc>ew</sc> Y<sc>ork</sc>:",
+   "verified": "[[center]] NEW YORK:",
+   "context": "irits are not finely touched ⏎ But to fine issues.” ⏎ </verse> ⏎  ⏎ [[center]] N<sc>ew</sc> Y<sc>ork</sc>: ⏎  ⏎ [[center]] GOULD, NEWMAN, AND SAXTON, ⏎  ⏎ [[center]] CORNER O"
+  }
+ ],
+ "p0007": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "WOMAN’S EDUCATION,",
+   "replace": "WOMAN’<sc>s</sc> EDUCATION,",
+   "draft": "WOMAN’S EDUCATION,",
+   "verified": "WOMAN’<sc>s</sc> EDUCATION,",
+   "context": "] WITH THE HIGH AND SACRED TRUST ⏎  ⏎ [[center]] OF ⏎  ⏎ [[center]] WOMAN’S EDUCATION, ⏎  ⏎ [[center]] THIS LITTLE VOLUME ⏎  ⏎ [[center]] IS RESPECTFULLY "
+  }
+ ],
+ "p0077": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "enjoyed, containing salutary",
+   "replace": "enjoyed, con-containing salutary",
+   "draft": "enjoyed, containing s",
+   "verified": "enjoyed, con-containing s",
+   "context": "[[page 73]] ⏎  ⏎ [[cont]]ment of the high advantages she enjoyed, containing salutary advice in regard to the formation of her character, and the"
+  }
+ ]
+}
