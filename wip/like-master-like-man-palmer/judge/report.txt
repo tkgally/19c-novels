@@ -1,8 +1,0 @@
-judge gemini-pro: 12 spots on 12 pages: {'verified': 7, 'draft': 5}
-p0074 #1 [verified, sure: medium] draft 'a character as ev' | verified 'a cháracter as ev' | judge reads 'a cháracter as ev'
-p0089 #1 [draft, sure: high] draft 'lutter ......”' | verified 'lutter .....”' | judge reads 'lutter ......”'
-p0091 #1 [draft, sure: high] draft 'C<sc>olman</sc>, <sc>the younger</sc>.' | verified 'COLMAN, THE YOUNGER.' | judge reads 'C<sc>olman</sc>, <sc>the younger</sc>.'
-p0190 #1 [draft, sure: high] draft 'A L<sc>oud</sc> rap' | verified 'A <sc>loud</sc> rap' | judge reads 'A L<sc>oud</sc> rap'
-p0219 #1 [verified, sure: low] draft ' * * * * * *' | verified ' * * * * * * *' | judge reads ' * * * * * * *'
-p1033 #1 [draft, sure: high] draft 'p....a....rt' | verified 'p.....a.....rt' | judge reads 'p....a....rt'
-p1171 #1 [draft, sure: high] draft ' on a woman!”' | verified ' on a woman!’”' | judge reads ' on a woman!”'

@@ -3644,9 +3644,11 @@
    "images": 550,
    "setting": "Rural England and London",
    "period": "Early 19th century (Regency England)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English novel published posthumously in 1811 with a preface by George Colman, the Younger (London: Printed for the relief of the author’s widow, and sold by W. Earle, 2 vols., first ed.; by “the late John Palmer, of the Theatre Royal, in the Haymarket” — John Palmer, Jun., 1776–1809; note IA metadata erroneously links his father’s dates 1742?–1798). Complete 500 ppi UIUC scans of both volumes on Internet Archive (likemasterlikema01palm: 312 images, pp. [1]–261 ‘End of vol. I.’; likemasterlikema02palm: 238 images, pp. [1]–213 ‘THE END.’; zero scandata pagination gaps, _jp2.zip present for both; Vol. II scandata Delete leaves 60–61 verified to fall cleanly between numbered pp. 47 and 48 with zero skipped pages). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Chawton House, Penn Online Books Page, or Google quoted-phrase search (“filial obedience is engender'd by affection”, “Stanley became a rational being” “Palmer”). Open Library (OL15605862W / OL10506300W) and Google Search (incl. site:valancourtbooks.com, which reprinted only his 1796 gothic novel The Mystery of the Black Tower) show only the 1811 Earle edition and Forgotten Books / Creative Media Partners POD scan replicas, no post-1914 reset print edition or free digital reading text. John Palmer, Jun. (1776–1809) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "slug": "state-prisoner-boyle",

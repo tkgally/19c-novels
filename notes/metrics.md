@@ -192,3 +192,4 @@
 | 2026-12-14 | `constance-brown` | 1 | 160 | 26,892 | Pro+Flash | 0 | 6 | 3 (2 verified, 1 draft; 2 uniform-cap crop fixes) | 20 | PASS (0 fix, 0 waived) |
 | 2026-12-14 | `ten-thousand-on-a-life-caldwell` | 1 | 187 | 36,098 | Pro+Flash | 0 | 1 | 0 (1 `[[cont]]` confirmed on scan; `worddiff` 1-to-1 caught `p0116` `intimating`) | 4 | PASS (0 fix, 0 waived) |
 | 2026-12-14 | `berenice-de-lesdernier` | 1 | 332 | 58,449 | Pro+Flash | 0 | 8 | 6 (6 verified; 2 reverted on 4x crops `p0046`/`p0175`) | 7 | PASS (0 fix, 0 waived) |
+| 2026-12-14 | `like-master-like-man-palmer` | 1 | 509 | 81,353 | Pro+Flash | 0 | 35 | 12 (7 verified, 5 draft; 3 crop adjustments + 2 `worddiff` catches) | 39 | PASS (0 fix, 0 waived) |
