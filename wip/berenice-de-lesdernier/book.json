@@ -1,0 +1,64 @@
+{
+ "id": "berenice-de-lesdernier",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "Berenice: A Novel",
+ "subtitle": "",
+ "short_title": "Berenice",
+ "authors": [
+  {
+   "name": "Emily Pierpont De Lesdernier",
+   "sort": "De Lesdernier, Emily Pierpont",
+   "born": 1819,
+   "died": 1875
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Phillips, Sampson & Company",
+ "year": 1856,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Passamaquoddy Bay, Maine, and New England",
+ "period": "Early to mid-nineteenth century",
+ "subjects": [
+  "Passamaquoddy Bay",
+  "Maine",
+  "New England",
+  "marriage",
+  "women’s lives"
+ ],
+ "summary": "Published anonymously in 1856 by American writer, poet, and dramatic reader Emily Pierpont De Lesdernier (1819–1875), “Berenice” is a first-person novel framed as a narrative addressed to a friend. Writing from her father’s old homestead on an island in Passamaquoddy Bay, Maine, Berenice De Thou recounts her childhood on the eastern coast, her youth in the household of her aunt and Dr. Gaston Wilberforce, her literary circle, her marriage to Ralph Greyson, and the hardships of supporting herself and her children in the city. The story follows her friendships, domestic trials, and eventual return to her island home.",
+ "source": {
+  "ia_identifier": "berenicenovel00delerich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   345,
+   346,
+   347,
+   348,
+   349
+  ]
+ },
+ "omitted_from_reading": "The half-title is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  }
+ ]
+}
