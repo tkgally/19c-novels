@@ -28,7 +28,7 @@
   "Boston politics",
   "courtship"
  ],
- "summary": "Published posthumously in 1905 by physician William Alexander Caldwell (1862–1903), Ten Thousand on a Life follows Dr. Harold Wychoff, a young medical officer who meets Florence Somerville at a Chicago railroad station and later joins a Boston life-insurance company. After Florence marries Arthur Downing, a partner in her family’s Ohio business who insures his life for ten thousand dollars before dying suddenly of diabetes, the company contests the claim and accuses Harold, Florence, and her brother of fraud. The narrative moves through the resulting courtroom trial, a contested Boston congressional campaign, and a railroad wreck before reaching its resolution in Washington, D.C.",
+ "summary": "Published posthumously in 1905 by physician William Alexander Caldwell (1862–1903), Ten Thousand on a Life follows Dr. Harold Wychoff, a young medical officer who meets Florence Somerville at a Chicago railroad station and later joins a Boston life-insurance company. After Florence marries Arthur Downing, a partner in her family’s Ohio business, Arthur insures his life for ten thousand dollars and dies suddenly of diabetes. Suspecting fraud, the insurance company contests the claim against Harold, Florence, and her brother Charlie. The story follows the courtroom trial in Ohio, a Boston congressional campaign, and a railroad wreck before ending in Washington, D.C.",
  "source": {
   "ia_identifier": "tenthousandonlif00cald",
   "contributor": "The Library of Congress",
@@ -41,7 +41,10 @@
   "p0007-1"
  ],
  "omitted_from_reading": "The printed table of contents is in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Four unmistakable printer’s errors (a missing period in “Mr Officer” on p. 61, two missing opening quotation marks on p. 73, and a missing closing quotation mark on p. 151) are corrected in the reading editions and recorded with the original readings in the JSON.",
+  "American spellings (such as “employes,” “gayly,” “honor,” “Pittsburg,” and “traveling”) and rural Ohio dialect are kept as printed."
+ ],
  "history": [
   {
    "version": 1,

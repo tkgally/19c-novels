@@ -4,7 +4,7 @@ IA: `tenthousandonlif00cald` (The Library of Congress; 202 leaves, 300 ppi).
 Eligibility: checked 2026-12-13 (re-confirmed 2026-12-14): original English novel published in 1905 (New York and Washington: The Neale Publishing Company, 1 vol., first edition; by William Alexander Caldwell, M.D., 1862–1903, copyright 1905 by L. Kate Caldwell). Complete 300 ppi Library of Congress copyright-deposit scan on Internet Archive (`_jp2.zip`; continuous printed pagination pp. `[7]`–`187`, zero gaps, zero `Delete` leaves). Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or Penn Online Books Page; no post-1914 non-POD print edition. Published 1905 (before 1914).
 
 ## Status
-Stage reached: Stage 2 Pro draft complete & normalized (`187/187`), Stage 3 verify batches prepared | Next step: Flash second-pass verification (`wip/ten-thousand-on-a-life-caldwell/verify/batches/batch-01.md`–`batch-08.md`)
+Stage reached: Stage 4 complete (`preflight --skip-epubcheck --skip-odt`: `0 to fix, 0 waived`) | Next step: coordinator serialized full `preflight.py`, HTML visual review, and `publish.py`
 
 ## Page map
 - `p0000` colour card (`hidden_leaves`, omitted)
@@ -31,11 +31,16 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`), full-leaf pi
 - Working leaves (202 greyscale JPEGs, 41.6 MB) cached in Google Drive subfolder `ten-thousand-on-a-life-caldwell` (`18D597meiDMUzuLm7YqqHmvYknSEXRTC-`, 6 zip parts).
 - Omit drop-head `TEN THOUSAND ON A LIFE` above `CHAPTER I` on `p0013`, and omit LC library markings (`L. of C.` stamp on `p0105`, copyright stamp on `p0008`, call number pencil marks).
 - Transcribe continuous interior range `p0007-p0193` (187 leaves, including blank versos `p0010` and `p0012` as `[[blank]]`).
+- Stage 3 Flash verification produced 1 edit (`p0193` `[[cont]]`, confirmed flush-left continuation after full bottom line on `p0192`) and `0` judge spots.
+- Stage 4 granular 1-to-1 `_djvu.txt` word diff caught 1 transcription error passed by both models (`p0116` `intimidating` → `intimating`, confirmed on scan); verified `Freebold` (`p0088`–`p0089`, `p0095`) and `substantials` (`p0182`) as printed.
+- Stage 4 magnified scan crops confirmed 4 unmistakable printer’s errors marked with `[[corr]]`: `p0067` `[[corr Mr|Mr.]]` (p. 61, 5 lines below `Mr. Officer`), `p0079` `[[corr Oh,|“Oh,]]` and `[[corr I|“I]]` (p. 73), and `p0157` `[[corr candidate.|candidate.”]]` (p. 151). Verified all `misprints`/`rare-forms` (`No’th Baltimo’`, `tew`, `bearin’`, `grinnin’`, `gavel`) and `hyphen-joins` (`trust-|worthy`, `suc-|cessful`, `pass-|ing`) as printed; spot-read front matter (`p0007`–`p0011`), Pullman letter (`p0144`–`p0145`), newspaper headline (`p0142`), `coupé` (`p0188`), and telegram (`p0189`).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft | 2026-12-14 | Gemini Pro | 187 (`p0007`–`p0193`) | 8 batches (`batch-01`–`batch-08`), `187/187` complete, `0` recitation blocks, `0` `〓`/`[[gap]]`, 34 chapter openings + 147 continuous numbered folios (`8`–`187`), `normalize.py` updated 68 files, `running_quotes.py` 0 hits |
+| Second pass | 2026-12-14 | Gemini Flash | 187 (`p0007`–`p0193`) | 8 batches, 1 correction applied (`p0193` `[[cont]]`, confirmed on scan), `0` skipped, `0` judge spots |
+| Stage 4 checks | 2026-12-14 | Worker + tools | 187 | `worddiff.py` 0 dropped words across 36,715 words; granular 1-to-1 diff caught & fixed `p0116` `intimating`; 4 `[[corr]]` printer’s errors confirmed on zoomed crops (`p0067`, `p0079` ×2, `p0157`); `preflight --skip-epubcheck --skip-odt`: `0 to fix, 0 waived` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
