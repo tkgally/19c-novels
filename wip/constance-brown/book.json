@@ -1,0 +1,76 @@
+{
+ "id": "constance-brown",
+ "version": 1,
+ "date": "2026-12-14",
+ "title": "Constance; or, The Merchant’s Daughter",
+ "subtitle": "A Tale of Our Times",
+ "short_title": "Constance",
+ "authors": [
+  {
+   "name": "John Walker Brown",
+   "sort": "Brown, John Walker",
+   "born": 1814,
+   "died": 1849
+  }
+ ],
+ "place": "New York and Boston",
+ "publisher": "Gould, Newman, and Saxton; Ives and Dennet",
+ "year": 1841,
+ "volumes": 1,
+ "edition_statement": "First edition (published anonymously)",
+ "setting": "New York City and the Hudson Valley",
+ "period": "Early 1840s",
+ "subjects": [
+  "American fiction",
+  "Domestic fiction",
+  "New York",
+  "Hudson Valley",
+  "Christian life"
+ ],
+ "summary": "John Walker Brown (1814–1849), an Episcopal clergyman, educator, and editor of New York, published this domestic novel anonymously in 1841. Set in New York City and on the banks of the Hudson River, the story follows Constance Barnwell, the eldest daughter of a principled merchant who loses his fortune in a commercial failure and retires with his family to a small country farm. Guided by her late mother’s counsel, Constance supports her father, her delicate brother Charles, and her young sister Josephine while testing the religious convictions of her suitor, Edward Seaman.",
+ "source": {
+  "ia_identifier": "constanceormerch00browiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   169,
+   170,
+   171,
+   172,
+   173
+  ]
+ },
+ "omitted_from_reading": "The printed table of contents is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-14",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": true,
+   "title": "Epigraph"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ]
+}
