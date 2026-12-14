@@ -3674,9 +3674,11 @@
    "images": 644,
    "setting": "Périgueux, Bordeaux, Paris, and Normandy, France",
    "period": "1718 (French Regency under Philippe d’Orléans)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-13: original English historical novel published in 1837 (London: Saunders and Otley, Conduit Street, 2 vols., first ed.; by Mary Louisa Boyle, 1810–1890; also issued Philadelphia: Carey, Lea & Blanchard, 1838). Complete 500 ppi UIUC scans of both volumes on Internet Archive (stateprisonertal01boyl: 324 images, pp. [1]–302 ‘END OF VOL. I.’; stateprisonertal02boyl: 320 images, pp. [1]–304 ‘FINIS.’; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Chawton House, Penn Online Books Page, or Google quoted-phrase search (“you will gain intelligence of every one's proceedings”, “finish the sentence, noble Chatelaine”). Open Library (OL6718805W) and Google Search show only the 1837–1838 editions and Arkose Press / Creative Media Partners POD scan replicas (2010–2016), no post-1914 reset print edition or free digital reading text. Mary Louisa Boyle (1810–1890) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-14"
+   "started": "2026-12-14",
+   "version": 1,
+   "published": "2026-12-14"
   },
   {
    "slug": "constance-brown",
