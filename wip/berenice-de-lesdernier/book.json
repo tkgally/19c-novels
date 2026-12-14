@@ -18,8 +18,8 @@
  "year": 1856,
  "volumes": 1,
  "edition_statement": "First edition",
- "setting": "Passamaquoddy Bay, Maine, and New England",
- "period": "Early to mid-nineteenth century",
+ "setting": "Passamaquoddy Bay, Maine, New England, New York City, and the Mohawk Valley",
+ "period": "1820s–1850s",
  "subjects": [
   "Passamaquoddy Bay",
   "Maine",
@@ -27,7 +27,7 @@
   "marriage",
   "women’s lives"
  ],
- "summary": "Published anonymously in 1856 by American writer, poet, and dramatic reader Emily Pierpont De Lesdernier (1819–1875), “Berenice” is a first-person novel framed as a narrative addressed to a friend. Writing from her father’s old homestead on an island in Passamaquoddy Bay, Maine, Berenice De Thou recounts her childhood on the eastern coast, her youth in the household of her aunt and Dr. Gaston Wilberforce, her literary circle, her marriage to Ralph Greyson, and the hardships of supporting herself and her children in the city. The story follows her friendships, domestic trials, and eventual return to her island home.",
+ "summary": "Published anonymously in 1856 by American writer, poet, and dramatic reader Emily Pierpont De Lesdernier (1819–1875), “Berenice” is a first-person novel addressed to a friend from an island homestead in Passamaquoddy Bay, Maine. Berenice De Thou recounts her early years on the eastern coast, her childhood under a harsh housekeeper, her youth with Aunt and Uncle Clare and Dr. Gaston Wilberforce at Lealands, her entry into a literary circle, and her unhappy marriage to Ralph Grayson. After leaving her husband to support herself in the city, she forms friendships with Ruth Nelby, Quaker hosts Mary and John Murray, and Berthold St. Cyr before returning to her island home.",
  "source": {
   "ia_identifier": "berenicenovel00delerich",
   "contributor": "University of California Libraries",
@@ -40,8 +40,15 @@
    349
   ]
  },
+ "keep_hyphens": [
+  "p0182"
+ ],
  "omitted_from_reading": "The half-title is in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Transcribed from the 1856 Boston first edition (Phillips, Sampson & Company; University of California, Davis copy via Internet Archive).",
+  "Seven unmistakable compositor’s errors verified on magnified scan crops are corrected in the reading editions and recorded with the original readings in the JSON: printed periods for commas on p. 39 (“window. then.”) and p. 273 (“her.”), a stray period before a semicolon on p. 46 (“farmer.;”), a stray period on p. 286 (“and.”), and single quotation marks printed for double quotation marks on p. 307 (“Too late!’”) and p. 324 (“‘Tell me,”).",
+  "Period American spellings, colloquial dialect (such as “a’n’t,” “goin’,” “crossin’,” “rheumatis,” and “burthensome”), and the edition’s typography are kept as printed. The drop-head title above Chapter I on p. [5] is omitted."
+ ],
  "history": [
   {
    "version": 1,
