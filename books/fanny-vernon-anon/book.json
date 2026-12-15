@@ -1,0 +1,81 @@
+{
+ "id": "fanny-vernon-anon",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "Fanny Vernon, or The Forlorn Hope; A Tale of Woe",
+ "subtitle": "Containing Scenes of Horror and Distress That Happened During the War in America",
+ "short_title": "Fanny Vernon",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Axtell",
+ "year": 1789,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Wales, England (Southampton, London, and Somersetshire), and America",
+ "period": "Late 18th century",
+ "subjects": [
+  "eighteenth-century fiction",
+  "sentimental novel",
+  "American Revolutionary War",
+  "Somersetshire"
+ ],
+ "summary": "Published anonymously in London in 1789 by T. Axtell, Fanny Vernon, or The Forlorn Hope; A Tale of Woe is an eighteenth-century volume containing two narratives. After a brief allegorical introduction on conscience, the title story follows Fanny Herbert, who leaves her father’s home in Wales to marry an army officer named Vernon and travels with him to America during the Revolutionary War. Abandoned by Vernon after his relatives arrange a wealthier match, she wanders with her two children through the American wilderness. The volume concludes with a second tale, The Somersetshire Story, in which Polly Delay runs away from her family’s country cottage, endures hardship on the road, and finds work as a farm servant in Somersetshire.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_fanny-vernon-or-the-for_1789",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "keep_hyphens": [
+  "p0073"
+ ],
+ "omitted_from_reading": "The blank title-page verso, the half-title and blank verso before The Somersetshire Story, and the final page of publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1789 London first edition printed for T. Axtell, Cornhill (Harvard College Library copy via Internet Archive Eighteenth Century microfilm).",
+  "Long s (ſ) has been normalized to modern s. Bottom-of-page catchwords, printer’s signatures, library stamps, and a reader’s manuscript ink mark on p. 25 have been omitted. Running left-margin quotation marks have been normalized to standard opening and closing marks. Original 1789 spellings (such as “brouse,” “bundleing,” “chuse,” “compleat,” “descernible,” “detatch,” “envelopped,” “expences,” “inrolled,” “linman,” “plyable,” “profest,” “rumage,” “serjeants,” “shew,” and “Welch”) and Somersetshire dialect forms are preserved as printed.",
+  "Twenty-nine unmistakable 1789 printer’s errors have been corrected in the reading editions and recorded with their printed forms in the JSON: “Not” → ““Not” (p. 3), “filently” → “silently” (p. 5), repeated “into” across the page break (pp. 19–20), “fruagalities” → “frugalities” (p. 37), “misery.”” → “misery.’” (p. 51), “filk” → “silk” (p. 63), “the the” → “the” (p. 64), “interruped” → “interrupted” (p. 73), “brerheren” → “bretheren” (p. 91), “ge-general” → “general,” “a.” → “a,” and stray ““” (p. 101), “dray” → “pray” (p. 118), “Ah!”” → ““Ah!”” (p. 130), “fought” → “sought” (p. 131), repeated “take us back to” across the page break (pp. 144–145), “experinced” → “experienced” (pp. 164 and 165), “thouhts” → “thoughts” (p. 166), “cruely” → “cruelly” (p. 168), “miscief” → “mischief” (p. 172), “foilage” → “foliage” (p. 173), “apetite” → “appetite” (p. 195), “witth” → “with” (p. 196), “suplicating” → “supplicating” (p. 214), “cuting” → “cutting” and “and and” → “and” (p. 215), “betryed” → “betrayed” (p. 231), and “No,” → ““No,” (p. 236)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "Introduction. An Allegory"
+  },
+  {
+   "at": "p0004",
+   "kind": "chapter",
+   "title": "Fanny Vernon, a Tale of Woe"
+  },
+  {
+   "at": "p0144",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (The Somersetshire Story)"
+  },
+  {
+   "at": "p0146",
+   "kind": "chapter",
+   "title": "The Somersetshire Story"
+  },
+  {
+   "at": "p0241",
+   "kind": "advertisements",
+   "title": "Publisher’s Advertisements"
+  }
+ ]
+}

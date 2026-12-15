@@ -3933,9 +3933,11 @@
    "images": 243,
    "setting": "Wales, England, and Revolutionary America",
    "period": "Late 18th century (American Revolutionary War)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-14: original English novel (“Containing Scenes of Horror and Distress that happened during the War in America”) published anonymously in 1789 (London: Printed for T. Axtell, Cornhill, 1 vol., first ed.; ESTC collation iv, 237, [1] p.). Complete 800 ppi Internet Archive Eighteenth-Century scan (bim_eighteenth-century_fanny-vernon-or-the-for_1789: 243 images, _jp2.zip present, zero scandata gaps, zero internal Delete leaves, concluding cleanly on p. 237 with “FINIS.” before publisher ads). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Chawton House Novels Online, Penn Online Books Page, or Google quoted-phrase search (“procure her mother a warmer coffin than the shell which the parish allowed”, “governed by the spirit of bravado, would laugh me to scorn”). Open Library (OL43976835W / OL28563951W) and Google Search show only the 1789 Axtell edition and Gale ECCO POD scan replicas (2010, 2018), with no post-1914 trade/scholarly print edition or free digital reading text. Published 1789 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-15"
+   "started": "2026-12-15",
+   "version": 1,
+   "published": "2026-12-15"
   }
  ],
  "rejected": [
