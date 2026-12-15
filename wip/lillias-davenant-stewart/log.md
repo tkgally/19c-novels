@@ -4,7 +4,7 @@ IA: `lilliasdavenantn00stew` (University of California Libraries / SRLF UCLA; 27
 Eligibility: checked 2026-12-14: original English novel published in 1852 (London: G. Routledge & Co., printed by Savill & Edwards, 1 vol., first edition; by Elizabeth M. Stewart, 1812–1882). Complete, crisp 400 ppi UCLA scan on Internet Archive (`_jp2.zip` present; continuous pagination pp. [1]–255 concluding cleanly with “THE END.” and printer colophon; zero scandata pagination gaps, zero internal Delete leaves). Not on Project Gutenberg, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page; no post-1914 non-POD print edition. Published 1852 (< 1914) → Rule 5 met.
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cached, cover cropped, draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`p0005`–`p0259`)
+Stage reached: Stage 2 complete (255/255 direct Pro drafts checked & normalized; 11 Flash verify batches prepared) | Next step: Stage 3 Flash verification (`p0005`–`p0259`)
 
 ## Page map
 - `p0000` scanner mesh (`Delete`, hidden)
@@ -28,11 +28,12 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), 20 full-size
   - Chapter openings print the first word with a full capital followed by small capitals (e.g., `T<sc>he</sc>`, `T<sc>hree</sc>`, `F<sc>ive</sc>`, `I<sc>n</sc>`, `A <sc>pitiable</sc>`).
   - Chapter epigraphs use `<verse>` with quotation marks and flush-right italic attribution (`[[right]] <i>Venice Preserved.</i>`, `[[right]] L. E. L.`).
   - Victorian comma-dash (`however,—harrowing…`) appears in prose; keep as printed.
-  - Printer colophon at foot of `p0259` (`Savill & Edwards, Printers, Chandos-street, Covent-garden.`) — check comma/spacing on crop and handle per house style.
+  - Printer colophon at foot of `p0259` (`Savill & Edwards, Printers, Chandos-street Covent-garden.`) — check comma/spacing on crop and handle per house style.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-15 | Gemini Pro | 255 (`p0005`–`p0259`) | 255/255 direct Pro (0 recitation blocks, 0 missing); `normalize.py` updated 137 files; 35/35 chapters (`I`–`XXXV`), 0 folio/continuity/header/`〓` issues |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
