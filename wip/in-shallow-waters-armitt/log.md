@@ -4,7 +4,7 @@ IA: `inshallowwatersn00armi` (The Library of Congress; 246 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-14 (from `data/queue.json`): original English novel (first published 1885 in London in 2 vols. by F. V. White & Co.; here the complete 1886 single-volume American edition, New York: Harper & Brothers, Harper’s Handy Series No. 64, March 26, 1886; by Annie Armitt, 1850–1933). Complete 300 ppi Library of Congress copyright-deposit scan on IA (`_jp2.zip` present, continuous pagination pp. `[1]`–`217` ending cleanly with “THE END.” before ads). Not on Project Gutenberg, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page (which links only to HathiTrust page images of the 1885 edition); no post-1914 non-POD print edition. Published 1886 (before 1914).
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cached, cover cropped, draft batches prepared) | Next step: Stage 2 Pro drafting
+Stage reached: Stage 2 complete (228/228 drafted & normalized; 10 Flash verify batches prepared) | Next step: Stage 3 Flash verification waves
 
 ## Page map
 - `p0000` Color card (`APRIL2013`, hidden)
@@ -38,6 +38,7 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`) and 18 full-s
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-15 | Gemini Pro + `ocr_fallback.py` | 228 (`p0009`–`p0236`) | 3 Pro direct (`p0009`, `p0034`, `p0035`) + 225 `ocr_fallback.py` (fixed 2 ad-page patch syntax/match typos on `p0010` & `p0230` -> `0` skipped patches); `normalize.py` changed 2 files; 0 folio/continuity errors |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
