@@ -4,7 +4,7 @@ IA: `ostentationliber01arguiala` (Vol. I; University of California Libraries / U
 Eligibility: re-checked 2026-12-14 (recorded in `data/queue.json`): original English domestic novel published in 1821 (London: William Darton, 58, Holborn Hill, 2 vols., first ed.; by Arabella Argus [pseud.]). Complete, crisp 600 ppi UCLA scans with `_jp2.zip` for both volumes. Not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page (which links only to HathiTrust images); no post-1914 trade/scholarly print edition or free digital reading text. Published 1821 (before 1914) -> Rule 5 met.
 
 ## Status
-Stage reached: Stage 1 (IA fetch, scan verification, Drive cache, crops, draft batch prep) | Next step: Stage 2 Pro drafting (`batch-01`..`batch-18`).
+Stage reached: Stage 2 complete (442/442 Pro draft normalized), Stage 3 Flash verify batches prepared | Next step: Stage 3 Flash verification waves (`batch-01`..`batch-18`).
 
 ## Page map
 
@@ -52,6 +52,7 @@ Scan check: all 12 contact sheets (`sheet-01.jpg`–`sheet-12.jpg`), 18 full-siz
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-15 | — | 466 leaves fetched, 442 queued (`p0006-p0226,p1004-p1224`) | IA fetch, 12 contact sheets + 22 full-size leaves + pixel-extent scan OK; Drive folder `1exwIdyykBl56_8iLG5Rg2CtaBDOIPiBV` (17 parts, 130.7 MB); 7 image crops verified; 18 draft batches prepared |
+| Stage 2 draft | 2026-12-15 | Pro | 442/442 (`p0006-p0226,p1004-p1224`) | 0 recitation blocks; `check-draft` 442/442; `normalize.py` 50 files changed; 0 folio/blank/plate/dup/sig/hyphen-cont issues; 1 `〓` (`p1205`); 18 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
