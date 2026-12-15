@@ -1,9 +1,0 @@
-judge gemini-pro: 33 spots on 29 pages: {'verified': 26, 'neither': 1, 'draft': 6}
-p0092 #1 [neither, sure: medium] draft 'nd was given which neith' | verified 'nd was given, which neith' | judge reads 'nd was given’ which neith'
-p0094 #1 [draft, sure: high] draft '# Letter III' | verified '## Letter III' | judge reads '# Letter III'
-p0139 #1 [draft, sure: high] draft 'od and sleep; totally' | verified 'od and sleep, totally' | judge reads 'od and sleep; totally'
-p0156 #1 [draft, sure: medium] draft 'night’s task.—My kind' | verified 'night’s task:—My kind' | judge reads 'night’s task.—My kind'
-p0177 #1 [draft, sure: medium] draft 'Henry, to-morrow, and' | verified 'Henry, to morrow, and' | judge reads 'Henry, to-morrow, and'
-p0183 #1 [draft, sure: high] draft ' him a paper, containing ' | verified ' him a paper containing ' | judge reads ' him a paper, containing '
-p0187 #1 [draft, sure: high] draft 'nother time—“but we must' | verified 'nother time—but we must' | judge reads 'nother time—“but we must'
-p0222 #1 [verified, sure: low] draft 'od behind us. Mrs.' | verified 'od behind us, Mrs.' | judge reads 'od behind us, Mrs.'

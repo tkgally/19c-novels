@@ -1,0 +1,67 @@
+{
+ "id": "ela-delusions-of-the-heart-burke",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "Ela: or, The Delusions of the Heart",
+ "subtitle": "A Tale, Founded on Facts",
+ "short_title": "Ela",
+ "authors": [
+  {
+   "name": "Anne Burke",
+   "sort": "Burke, Anne"
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "William Porter, for Mess. Chamberlaine, W. Watson, White, Byrne, Wogan, Jones, and Halpin",
+ "year": 1788,
+ "volumes": 1,
+ "edition_statement": "Dublin edition, in one volume (first published in London in 1787)",
+ "setting": "England (Plymouth, Southampton, London, and Cornwall) and British India",
+ "period": "Late 18th century",
+ "subjects": [
+  "eighteenth-century fiction",
+  "epistolary novel",
+  "sentimental novel",
+  "seduction",
+  "England",
+  "British India"
+ ],
+ "summary": "Published anonymously in London in 1787 and reprinted in Dublin in 1788, Ela: or, The Delusions of the Heart is an epistolary novel by the Irish writer Anne Burke. Through letters from Mortimer to his sister Caroline and an enclosed sequence of letters from Ela to Mortimer, the book relates Ela’s childhood in India under her father and guardian Granville Clifford, her elopement to England with the deceitful Henry Dormer, her abandonment and imprisonment for debt, and the fidelity of Dormer’s servant William Barlow. After Dormer’s ruin and suicide, Ela is reconciled with Clifford and his bride Augusta St. Clare shortly before her death.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_ela-or-the-delusions-of_burke-mrs_1788",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The half-title and blank title-page verso are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1788 Dublin single-volume edition printed by William Porter for Mess. Chamberlaine, W. Watson, White, Byrne, Wogan, Jones, and Halpin (Harvard College Library copy via Internet Archive Eighteenth-Century microfilm; first published in London in 1787).",
+  "Pages p0030–p0099 and p0110–p0236 (197 of 237 leaves) were drafted via OCR-assisted fallback (local Tesseract OCR corrected by Gemini Pro against the page images) after direct drafting encountered automated output-filter blocks, then independently proofread by Gemini Flash and verified against the scans.",
+  "Long s (ſ) has been normalized to modern s. Bottom-of-page catchwords, printer’s signatures, running headers, manuscript ownership marks (“Eliza Aglionby” on the title page, marginalia on pp. 6 and 222), and Harvard College Library stamps on the title-page verso have been omitted. Original 1788 spellings (such as “fabrick,” “chearful,” “extacy,” “tyger,” “cloaths,” “croud,” “reflexion,” “surprize,” “sooth,” “sate,” “rivetted,” “prophanation,” “wholsome,” “relicks,” “chesnut,” and “Indostan”) are preserved as printed.",
+  "In the enclosed sequence of letters from Ela to Mortimer, two consecutive letters are both printed as “Letter III.” (pp. 95 and 110); both headings are preserved as printed. On p. 24, the catchword “teaches” was not repeated at the top of p. 25, which is supplied with a printer’s-error correction.",
+  "Thirty-three unmistakable 1788 printer’s errors (dropped, turned, doubled, or transposed letters, shifted word spaces, doubled commas, missing or stray quotation marks, a stray period in a letter subtitle, and the omitted catchword “teaches” on p. 25) have been corrected in the reading editions and recorded with their printed forms in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0070",
+   "kind": "chapter",
+   "title": "Letters from Ela to Mortimer, Inclosed in the Foregoing — Letter I"
+  }
+ ]
+}
