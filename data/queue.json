@@ -3758,9 +3758,11 @@
    "images": 198,
    "setting": "London",
    "period": "Late 19th century (c. 1880s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-14: original English comic-supernatural novel published in 1889 (London: Ward & Downey, 1 vol., first ed.; printed by Colston and Company, Edinburgh; by Edward John Goodman, 1836–1921). Complete, crisp 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (hisotherselfstor00good: 198 images, _jp2.zip present, prelims pp. viii–ix and continuous body pagination pp. [1]–185 concluding cleanly with “THE END.” and printer colophon; zero scandata pagination gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/pg_catalog.csv lists only an unrelated W. W. Jacobs story of the same title), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (which lists only other Goodman works at HathiTrust), or Google quoted-phrase search (“whatever may be the identity between us physically”, “Such is the faith of women in those they love” “Albert Vane”). Open Library (OL12887750W) and Google Search show only the 1889 Ward & Downey edition, with no post-1914 trade/scholarly print edition or free digital reading text. Published 1889 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-15"
+   "started": "2026-12-15",
+   "version": 1,
+   "published": "2026-12-15"
   },
   {
    "slug": "within-an-ace-eastwood",
