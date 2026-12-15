@@ -4,7 +4,7 @@ IA: `worshippers00bermrich` (University of California Libraries / CDL; 300 leave
 Eligibility: checked 2026-12-14 (and re-verified 2026-12-15): original English novel published in 1906 (New York: The Grafton Press, 1 vol., first edition); complete 500 ppi scan with `_jp2.zip` on IA; no free digital reading edition elsewhere; no post-1914 trade/scholarly print edition (only modern POD scan replica); published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 (scan verified, Drive cached, images extracted, draft batches prepared) | Next step: Stage 2 Pro drafting (`p0011-p0284`, 11 batches).
+Stage reached: Stage 2 complete (274/274 normalized: 3 direct Pro + 3 blank versos + 268 Pro OCR-fallback, 0 skipped patches) & Stage 3 Flash verify batches prepared | Next step: Stage 3 Flash verification (`11` batches).
 
 ## Page map
 - `p0001`: front cover (plain black UC-NRLF library buckram rebinding with barcode `B 3 151 719`, no title) — excluded
@@ -14,15 +14,15 @@ Stage reached: Stage 1 (scan verified, Drive cached, images extracted, draft bat
 - `p0013`: Part I half-title (`PART I / WORSHIPPERS`; omit UC Berkeley pencil call number `961 / B516 / wor` and bottom library stamp `865`) — `kind: "part", title: "Part I"`
 - `p0014`: blank verso (`[[blank]]`)
 - `p0015`–`p0178`: Part I, Chapters I–XIV, printed pp. `3`–`166` (formula: `printed = leaf - 12`; p. `3` numbered at bottom right under drop-head `WORSHIPPERS` and `CHAPTER I`)
-  - Ch. I `p0015` (3) · Ch. II `p0030` (18) · Ch. III `p0045` (33) · Ch. IV `p0059` (47) · Ch. V `p0073` (61) · Ch. VI `p0088` (76) · Ch. VII `p0103` (91) · Ch. VIII `p0113` (101) · Ch. IX `p0121` (109) · Ch. X `p0131` (119) · Ch. XI `p0139` (127) · Ch. XII `p0148` (136) · Ch. XIII `p0164` (152) · Ch. XIV `p0171` (159)
+  - Ch. I `p0015` (3) · Ch. II `p0030` (18) · Ch. III `p0045` (33) · Ch. IV `p0059` (47) · Ch. V `p0073` (61) · Ch. VI `p0088` (76) · Ch. VII `p0102` (90) · Ch. VIII `p0113` (101) · Ch. IX `p0121` (109) · Ch. X `p0131` (119) · Ch. XI `p0139` (127) · Ch. XII `p0148` (136) · Ch. XIII `p0164` (152) · Ch. XIV `p0171` (159)
 - `p0179`: Part II half-title (`PART II / WORSHIPPERS`, unnumbered p. [167]) — `kind: "part", title: "Part II"`
 - `p0180`: blank verso (unnumbered p. [168], `[[blank]]`)
 - `p0181`–`p0248`: Part II, Chapters I–VIII, printed pp. `169`–`236`
-  - Ch. I `p0181` (169) · Ch. II `p0191` (179) · Ch. III `p0201` (189) · Ch. IV `p0212` (200) · Ch. V `p0217` (205) · Ch. VI `p0226` (214) · Ch. VII `p0232` (220) · Ch. VIII `p0243` (231)
+  - Ch. I `p0181` (169) · Ch. II `p0190` (178) · Ch. III `p0201` (189) · Ch. IV `p0212` (200) · Ch. V `p0218` (206) · Ch. VI `p0226` (214) · Ch. VII `p0232` (220) · Ch. VIII `p0243` (231)
 - `p0249`: Part III half-title (`PART III / WORSHIPPERS`, unnumbered p. [237]) — `kind: "part", title: "Part III"`
 - `p0250`: blank verso (unnumbered p. [238], `[[blank]]`)
 - `p0251`–`p0284`: Part III, Chapters I–V, printed pp. `239`–`272`, concluding with `THE END` on `p0284` (p. 272)
-  - Ch. I `p0251` (239) · Ch. II `p0257` (245) · Ch. III `p0264` (252) · Ch. IV `p0271` (259) · Ch. V `p0278` (266)
+  - Ch. I `p0251` (239) · Ch. II `p0257` (245) · Ch. III `p0264` (252) · Ch. IV `p0270` (258) · Ch. V `p0278` (266)
 - `p0285`–`p0294`: blank rear flyleaves/endpapers (`p0286` has faded library mark `5` at bottom right) — excluded
 - `p0295`: rear paste-down with UC Berkeley barcode `C065442355` — excluded
 - `p0296`: back cover — excluded
@@ -45,6 +45,7 @@ Scan check (2026-12-15):
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (prep + scan check + Drive cache + draft prep) | 2026-12-15 | — | `p0001`–`p0301` (300 leaves) | IA fetch, greyscale prep, contact sheets, full quality scan PASS; Drive `1VttA4RZoNG3OF23wTUosLydP59fVFY24` (10 parts); 11 draft batches (`p0011-p0284`, 274 leaves) |
+| Stage 2 (Pro direct + OCR fallback draft) | 2026-12-15 | Gemini Pro + Tesseract | `p0011`–`p0284` (274 leaves) | `p0011`–`p0013` Pro direct; `p0015`–`p0016` hit recitation filter -> 268 text leaves (`p0015`–`p0284` excl. blank versos `p0014`, `p0180`, `p0250`) routed through `ocr_fallback.py` (11 Pro sub-tasks, 0 blocks; 1 skipped patch on `p0243` fixed and re-applied -> 0 skipped). `check-draft` 274/274 complete; continuity check 0 errors; 11 Flash verify batches prepared. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
