@@ -3887,9 +3887,11 @@
    "images": 466,
    "setting": "London (Harley Street) and English country estates",
    "period": "Early 19th century (Regency)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-14: original English domestic novel published in 1821 (London: William Darton, 58, Holborn Hill, 2 vols., first ed.; by Arabella Argus [pseud.]). Complete, crisp 600 ppi University of California Libraries (UCLA / CDL) scans of both volumes on Internet Archive (ostentationliber01arguiala: 234 images, pp. [1]–216 ending “END OF VOL. I.”; ostentationliber02arguiala: 232 images, pp. [1]–216 ending “FINIS.”; _page_numbers.json shows zero gaps in both volumes, _jp2.zip present for both, with frontispieces and engraved plates). Not in Project Gutenberg (/tmp/pg_catalog.csv holds only her Adventures of a Donkey), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page (which links only to HathiTrust page images), or Google quoted-phrase search (“well, I have seen your paragon of excellence” “Frances Austen”, “without a particle of Ostentation, won you to imitate”). Open Library (OL242729W / OL37948519W) and Google Search show only the 1821 Darton edition and modern POD scan replicas (Forgotten Books / Legare Street), with no post-1914 trade/scholarly print edition or free digital reading text. Published 1821 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-15"
+   "started": "2026-12-15",
+   "version": 1,
+   "published": "2026-12-15"
   },
   {
    "slug": "ela-delusions-of-the-heart-burke",

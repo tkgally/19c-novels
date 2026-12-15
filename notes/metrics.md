@@ -203,3 +203,4 @@
 | 2026-12-15 | `fanny-vernon-anon` | 1 | 242 | 36,198 | Pro+Flash | 0 | 11 | 11 (8 verified, 3 draft; 2 crop refinements `p0028`/`p0048` + 3 wrong-sort `f` confirmed) | 29 | PASS (0 fix, 0 waived) |
 | 2026-12-15 | `in-shallow-waters-armitt` | 1 | 228 | 76,295 | Pro+Fallback+Flash | 225 | 22 | 8 (5 verified, 3 draft) | 10 | PASS (0 fix, 0 waived) |
 | 2026-12-15 | `worshippers-berman` | 1 | 274 | 68,630 | Pro+Fallback+Flash | 268 | 15 | 7 (5 verified, 2 draft; 1 hallucinated Flash italic reverted `p0143`) | 13 | PASS (0 fix, 0 waived) |
+| 2026-12-15 | `ostentation-and-liberality-argus` | 1 | 442 | 68,124 | Pro+Flash | 0 | 10 | 7 (7 verified, 0 draft; 1 hallucinated Flash italic reverted `p1027` + `p0226` `Holborn-Hill.` restored on 4x crop) | 56 | PASS (0 fix, 0 waived) |
