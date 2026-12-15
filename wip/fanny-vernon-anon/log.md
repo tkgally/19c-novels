@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_fanny-vernon-or-the-for_1789` (Internet Archive / Ha
 Eligibility: pre-1914 English novel (1789); complete, crisp 800 ppi scan on IA.
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cached `1V1jF_QC_WBJ-WmudEeJIQPmyHB7M5_gX`, `images/cover.jpg` cropped, 10 Pro draft batches prepared) | Next step: Stage 2 Pro drafting via `@coordinator`.
+Stage reached: Stage 2 complete (`240/240` Pro direct drafts normalized, 0 recitation blocks, 10 Flash verify batches prepared) | Next step: Stage 3 Flash verification via `@coordinator`.
 
 ## Page map
 - `p0000`: Title page (`[i]`: *FANNY VERNON, OR THE FORLORN HOPE; A TALE OF WOE: CONTAINING Scenes of Horror and Distress that happened during the War in America.* / epigraphs from Otway and *Othello* / *LONDON: Printed for T. AXTELL, Cornhill. M,DCC,LXXXIX.*).
@@ -38,6 +38,7 @@ Problems: **none**. All 237 printed pages run continuously with zero missing, du
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Stage 2 Draft | 2026-12-15 | Gemini Pro | 240 (`p0000,p0002-p0144,p0146-p0241`) | 10 batches, 0 recitation blocks; `check-draft` 240/240 OK; `normalize.py` changed 218 files; 0 folio mismatches, 0 `ſ`, 0 `〓`, 0 duplicates, 4 `[[corr]]` marks (`p0104`, `p0121`) to check in Stage 4. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
