@@ -199,3 +199,4 @@
 | 2026-12-14 | `state-prisoner-boyle` | 1 | 616 | 113,626 | Pro+Flash | 0 | 4 | 5 (5 verified; `p0106` reverted on 2x crop; `worddiff` 1-to-1 caught `p0194` `countenance`) | 30 | PASS (0 fix, 0 waived) |
 | 2026-12-14 | `fine-lady-briscoe` | 1 | 540 | 80,226 | Pro+Flash | 0 | 22 | 17 (14 verified, 3 draft; 2 bogus Flash italics reverted + 2 judge overrides on zoomed crops) | 30 | PASS (0 fix, 0 waived) |
 | 2026-12-14 | `scandinavian-ring-pomeroy` | 1 | 868 | 123,355 | Pro+Fallback+Flash | 786 | 52 | 26 (11 verified, 15 draft; 13/13 full-cap openings confirmed; `p1007`/`p2302`/`p2011` refined on crops) | 15 | PASS (0 fix, 0 waived) |
+| 2026-12-15 | `lillias-davenant-stewart` | 1 | 255 | 105,011 | Pro+Flash | 0 | 4 | 2 (2 verified, 0 draft) | 17 | PASS (0 fix, 0 waived) |

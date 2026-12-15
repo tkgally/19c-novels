@@ -1,0 +1,61 @@
+{
+ "id": "lillias-davenant-stewart",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "Lillias Davenant: A Novel",
+ "subtitle": "",
+ "short_title": "Lillias Davenant",
+ "authors": [
+  {
+   "name": "Elizabeth M. Stewart",
+   "sort": "Stewart, Elizabeth M.",
+   "born": 1812,
+   "died": 1882
+  }
+ ],
+ "place": "London",
+ "publisher": "G. Routledge & Co.",
+ "year": 1852,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Derbyshire and London",
+ "period": "Mid-19th century",
+ "subjects": [
+  "orphans",
+  "family secrets",
+  "inheritance",
+  "Derbyshire",
+  "London"
+ ],
+ "summary": "Published in 1852 by English novelist Elizabeth M. Stewart (1812–1882), Lillias Davenant opens in a Derbyshire valley where Lillias Davenant tends her dying father and her younger sister Alice. On a stormy autumn night she encounters a stranger known as Gerald Tracy at a deserted house, and soon afterward her father’s death leaves the sisters dependent on their wealthy London uncle, Sir Gabriel Millman. Moving between Derbyshire and London, the novel follows Lillias’s entanglement with the aristocratic Daylsford family, her cousin Genevieve, and the impoverished Vere family, alongside the fortunes of the working-class Corbett household and the gradual exposure of Sir Gabriel’s past crimes. London dialect and nineteenth-century spellings are retained as printed.",
+ "source": {
+  "ia_identifier": "lilliasdavenantn00stew",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   267,
+   268,
+   269,
+   270,
+   271
+  ]
+ },
+ "omitted_from_reading": "",
+ "notes_on_text": [
+  "Seventeen unmistakable printer’s errors (dropped, doubled, transposed, or wrong letters, missing spaces, and omitted or inverted quotation marks on pp. 73, 95, 98, 103, 108, 114, 115, 142, 153, 170, 178, 182, 194, 210, 242, and 247) are corrected in the reading editions and recorded with the printed readings in the JSON.",
+  "Nineteenth-century British spellings (such as “mimicing,” “tressels,” “beaufet,” “argumentive,” and “mal-apropos”/“mal-àpropos”), London dialect (such as “awoid,” “mollyested,” and “salwation”), and printed proper-name variants (“Glamoy” on p. 60, “Eastace” on p. 70, and “Doring” on p. 220) are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  }
+ ]
+}
