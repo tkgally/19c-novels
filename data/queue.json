@@ -3948,6 +3948,157 @@
    "started": "2026-12-15",
    "version": 1,
    "published": "2026-12-15"
+  },
+  {
+   "slug": "sisters-dodd",
+   "title": "The Sisters; or, The History of Lucy and Caroline Sanson, Entrusted to a False Friend",
+   "author": "William Dodd",
+   "year": 1754,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-sisters-or-the-hist_dodd-william_1754_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-sisters-or-the-hist_dodd-william_1754_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-sisters-or-the-hist_dodd-william_1754_2"
+    }
+   ],
+   "images": 582,
+   "setting": "London and rural England",
+   "period": "Mid-18th century (c. 1750s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-15: original English conduct novel published anonymously in 1754 (London: Printed for T. Waller, 2 vols., first ed.; by Rev. William Dodd, 1729–1777). Complete, crisp 800 ppi Internet Archive BIM microfilm scans of both volumes with _jp2.zip (bim_eighteenth-century_the-sisters-or-the-hist_dodd-william_1754_1: 275 leaves, Preface + pp. [1]–246 “The End of the First Volume.”; bim_eighteenth-century_the-sisters-or-the-hist_dodd-william_1754_2: 307 leaves, pp. [1]–310 ending cleanly with moral peroration; zero internal Delete leaves; Vol. I leaves 133–136 visually verified to contain a single duplicate microfilm exposure pair of pp. 108–109 with zero missing text; Vol. II leaf 221 p. 216 -> leaf 222 p. 227 verified continuous in _djvu.txt as an 18th-century printer signature folio skip with catchword CHAP. matching the next chapter heading; sample page images visually confirmed crisp and unclipped). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL1712073W, OL44499408W, OL32887298W) and Google Search (incl. quoted-phrase, Garland, Routledge, Broadview, Oxford, and Cambridge checks) show only 18th-century editions (1754, 1798 Cooke) and modern POD facsimile reprints, with no post-1914 reset print edition or free digital reading text. William Dodd (1729–1777) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "captain-in-love-anon",
+   "title": "The Captain in Love: A Tragi-Comical Novel",
+   "author": "Anonymous",
+   "year": 1768,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-captain-in-love-a-t_1768_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-captain-in-love-a-t_1768_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-captain-in-love-a-t_1768_2"
+    }
+   ],
+   "images": 252,
+   "setting": "London and English country houses",
+   "period": "Mid-18th century (c. 1760s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-15: original English epistolary novel published anonymously in 1768 (Dublin: Printed for J. Hoey, senior, J. Exshaw, H. Saunders, and W. Colles, 2 vols.). Complete, sharp 800 ppi Internet Archive BIM microfilm scans of both volumes with _jp2.zip (bim_eighteenth-century_the-captain-in-love-a-t_1768_1: 137 leaves, pp. [1]–132 “END OF VOL. I.”; bim_eighteenth-century_the-captain-in-love-a-t_1768_2: 115 leaves, pp. [1]–111 ending “Yours sincerely, EDMOND HERVEY. FINIS.”; zero scandata pagination gaps, zero internal Delete leaves; sample page images visually confirmed crisp and unclipped). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Chawton House, or Penn Online Books Page. Open Library (OL16830421M) and Google Search (incl. quoted-phrase, Garland, Chawton, and Routledge checks) show only the 1768 edition and no post-1914 print edition or free digital reading text. Published before 1914 (Rule 5 met)."
+  },
+  {
+   "slug": "freaks-of-fortune-anon",
+   "title": "The Freaks of Fortune; or, Memoirs of Captain Conyers: A Novel",
+   "author": "Anonymous",
+   "year": 1790,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_the-freaks-of-fortune-o_1790",
+   "images": 193,
+   "setting": "London (Marylebone and Kensington) and Essex",
+   "period": "Late 18th century (c. 1780s–1790)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-15: original English sentimental novel published anonymously in 1790 (London: Printed for C. Stalker, Stationers’ Court, Ludgate-Street, 1 vol.). Complete, crisp 800 ppi Internet Archive BIM microfilm scan with _jp2.zip (bim_eighteenth-century_the-freaks-of-fortune-o_1790: 193 leaves, half-title + title page + text pp. [1]–186 ending “FINIS.” followed by C. Stalker publisher ads; ~30,766 OCR words across 186 text pages with zero internal Delete leaves; middle and near-final page images visually confirmed crisp and unclipped). Not in Project Gutenberg (/tmp/pg_catalog.csv; PG #24631 is an unrelated Oliver Optic boys’ book), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page. Open Library and Google Search (incl. quoted-phrase and reprint publisher checks) show no post-1914 print edition or free digital reading text. Published before 1914 (Rule 5 met)."
+  },
+  {
+   "slug": "riches-and-poverty-barrell",
+   "title": "Riches and Poverty: A Tale",
+   "author": "P. Barrell",
+   "year": 1808,
+   "volumes": 1,
+   "ia": "richespovertytal00barr",
+   "images": 228,
+   "setting": "Glamorganshire (Wales) and London",
+   "period": "Early 19th century (c. 1800s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-15: original English epistolary novel published in 1808 (London: Printed for Samuel Tipper, Leadenhall Street, and Joseph Robins, Tooley Street; printed by Mercier and Co., 1 vol., with engraved frontispiece dated April 1, 1808). Complete, crisp 360 ppi Harry Ransom Center (University of Texas at Austin) 2025 scan on Internet Archive with _jp2.zip (richespovertytal00barr: 228 leaves, pp. [1]–217 ending cleanly “THE END.” plus printer colophon; zero scandata pagination gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/pg_catalog.csv; PG #64616 is an unrelated 1910 economics work by L. G. Chiozza Money), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Chawton House, or Penn Online Books Page. Open Library (OL43709335W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1808 London edition and no post-1914 print edition or free digital reading text. Published before 1914 (Rule 5 met)."
+  },
+  {
+   "slug": "waldemar-harrison",
+   "title": "Waldemar: A Tale of the Thirty Years’ War",
+   "author": "William Henry Harrison",
+   "year": 1833,
+   "volumes": 1,
+   "ia": "waldemartaleofth00harrrich",
+   "images": 348,
+   "setting": "Bohemia (Prague) and Germany",
+   "period": "1618–1648 (Thirty Years’ War)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-15: original English historical novel published in 1833 (London: Smith, Elder and Co., Library of Romance Vol. VIII edited by Leitch Ritchie, 1 vol.; by William Henry Harrison, 1795–1878, British author of Tales of a Physician). Complete 500 ppi UC Berkeley / CDL scan on Internet Archive with _jp2.zip (waldemartaleofth00harrrich: 348 images, _page_numbers.json shows continuous pp. 3–327 with zero gaps, ending cleanly “THE END.” followed by Stewart and Co. printer colophon). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL32883341W) and Google Search (incl. quoted-phrase, Garland, Routledge, Valancourt, and Oxford checks) show only the 1833 edition and Creative Media Partners POD scan replicas, with no post-1914 reset print edition or free digital reading text. William Henry Harrison (1795–1878) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "two-friends-blessington",
+   "title": "The Two Friends: A Novel",
+   "author": "Marguerite, Countess of Blessington",
+   "year": 1835,
+   "volumes": 3,
+   "ia": "twofriendsnovel00bles",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "twofriendsnovel00bles"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "twofriendsnovel00bles_0"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "twofriendsnovel00bles_1"
+    }
+   ],
+   "images": 866,
+   "setting": "London, Paris, Milan, and Florence",
+   "period": "Early 1830s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-15: original English silver-fork novel published in 1835 (London: Saunders and Otley, 3 vols., first ed.; by Marguerite Gardiner, Countess of Blessington, 1789–1849). Complete, crisp 360 ppi Harry Ransom Center (University of Texas at Austin) 2025 scans of all three volumes on Internet Archive with _jp2.zip (twofriendsnovel00bles: 302 leaves, 11-page Saunders & Otley prospectus bound at front + TP + pp. [1]–288 ending “END OF VOL. I.”; twofriendsnovel00bles_0: 274 leaves, TP + pp. [1]–258 ending “END OF VOL. II.” followed by 6 pp. publisher ads; twofriendsnovel00bles_1: 290 leaves, TP + pp. [1]–280 ending “THE END.”; zero body-text gaps and zero internal Delete leaves across all 3 vols.). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Chawton House, or Penn Online Books Page (NDLI hosts only a raw PDF scan of the 1835 Baudry Paris reprint). Open Library (OL13107139W, OL6633158W, OL37681943W) and Google Search (incl. quoted-phrase, Garland, Pickering, Routledge, Oxford, Virago, and Cambridge Library Collection checks) show only 1835 editions and modern POD scan replicas, with no post-1914 reset print edition or free digital reading text. Countess of Blessington (1789–1849) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "ned-fortescue-forrest",
+   "title": "Ned Fortescue: or, Roughing It Through Life: A Story Founded on Fact",
+   "author": "E. W. Forrest",
+   "year": 1869,
+   "volumes": 1,
+   "ia": "nedfortescueorro00forr",
+   "images": 252,
+   "setting": "England, British India, and Canada",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-15: original English military adventure novel published in 1869 (Ottawa and Toronto: Hunter, Rose & Company, 1 vol.; by Edmund William Forrest, d. 1880, late of Her Majesty’s Indian Army). Complete, crisp 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive with _jp2.zip (nedfortescueorro00forr: 252 leaves, TP + Preface + pp. [1]–232 ending cleanly with author’s closing paragraph; zero scandata pagination gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL250799W, OL245827W, OL18500587W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1869 edition and Salzwasser-Verlag / Hansebooks POD scan replicas, with no post-1914 reset print edition or free digital reading text. E. W. Forrest (d. 1880) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "out-of-the-foam-cooke",
+   "title": "Out of the Foam: A Novel",
+   "author": "John Esten Cooke",
+   "year": 1871,
+   "volumes": 1,
+   "ia": "outoffoamnovel00cookrich",
+   "images": 364,
+   "setting": "Pembrokeshire and Llangollen (Wales), England, and France",
+   "period": "19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-15: original English gothic mystery and adventure novel published in 1871 (New York: Carleton; London: Low, Son & Marston, 1 vol.; by John Esten Cooke, 1830–1886). Complete 500 ppi UC Berkeley / CDL scan on Internet Archive with _jp2.zip (outoffoamnovel00cookrich: 364 images, _page_numbers.json shows continuous pp. 11–339 with zero gaps, Contents + Parts I–III ending cleanly “THE END.” on p. 340 followed by Carleton catalogue). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL1236309W, OL17036073W) and Google Search (incl. quoted-phrase, Garland, AMS, Arno, and University Press checks) show only the 1871 edition and Palala Press POD scan replicas, with no post-1914 reset print edition or free digital reading text. John Esten Cooke (1830–1886) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "photograph-carmichael",
+   "title": "The Photograph: A Novel",
+   "author": "Winifred Carmichael",
+   "year": 1910,
+   "volumes": 1,
+   "ia": "photographnovel00carm",
+   "images": 196,
+   "setting": "At sea in the Great Australian Bight, Sydney (New South Wales), and England",
+   "period": "Early 20th century (c. 1900s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-15: original English Australian novel published in 1910 (Sydney: Published by the New South Wales Literary Institute; printed at the Builder Printing Works, 1 vol.). Complete 400 ppi UCLA Library scan on Internet Archive with _jp2.zip (photographnovel00carm: 196 images / 198 scandata leaves, TP + Contents + Prologue + Chapters I–XXXV pp. [1]–176 ending cleanly “(The End.)”; zero scandata pagination gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL12295726W) and Google Search (incl. quoted-phrase, Trove, AustLit, and reprint checks) show only the 1910 Sydney edition and Palala Press POD scan replicas, with no post-1914 reset print edition or free digital reading text. Published before 1914 (Rule 5 met)."
   }
  ],
  "rejected": [
@@ -4915,6 +5066,20 @@
    "year": 1733,
    "ia": "bim_eighteenth-century_modern-amours-or-a-sec_grainger-lydia_1733",
    "why": "Rule 2 (checked 2026-12-14): collection of nine separate short scandal histories (“First Part”) rather than a single continuous novel."
+  },
+  {
+   "title": "Ellen Rushford: A Novel",
+   "author": "Anonymous",
+   "year": 1794,
+   "ia": "bim_eighteenth-century_ellen-rushford-a-novel_1794_1",
+   "why": "Rule 1 (checked 2026-12-15): Internet Archive BIM Volume 2 scan (bim_eighteenth-century_ellen-rushford-a-novel_1794_2) has severely degraded/illegible microfilm OCR and unnumbered scandata."
+  },
+  {
+   "title": "Leopold Warndorf: A Novel",
+   "author": "Henry Summersett",
+   "year": 1800,
+   "ia": "leopoldwarndorfn01summ",
+   "why": "Rule 4 (checked 2026-12-15): modern critical edition edited by Steve Orman published by Valancourt Books (October 2013)."
   }
  ]
 }
