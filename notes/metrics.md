@@ -201,3 +201,4 @@
 | 2026-12-14 | `scandinavian-ring-pomeroy` | 1 | 868 | 123,355 | Pro+Fallback+Flash | 786 | 52 | 26 (11 verified, 15 draft; 13/13 full-cap openings confirmed; `p1007`/`p2302`/`p2011` refined on crops) | 15 | PASS (0 fix, 0 waived) |
 | 2026-12-15 | `lillias-davenant-stewart` | 1 | 255 | 105,011 | Pro+Flash | 0 | 4 | 2 (2 verified, 0 draft) | 17 | PASS (0 fix, 0 waived) |
 | 2026-12-15 | `fanny-vernon-anon` | 1 | 242 | 36,198 | Pro+Flash | 0 | 11 | 11 (8 verified, 3 draft; 2 crop refinements `p0028`/`p0048` + 3 wrong-sort `f` confirmed) | 29 | PASS (0 fix, 0 waived) |
+| 2026-12-15 | `in-shallow-waters-armitt` | 1 | 228 | 76,295 | Pro+Fallback+Flash | 225 | 22 | 8 (5 verified, 3 draft) | 10 | PASS (0 fix, 0 waived) |

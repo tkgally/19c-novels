@@ -1,0 +1,88 @@
+{
+ "id": "in-shallow-waters-armitt",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "In Shallow Waters: A Novel",
+ "subtitle": "",
+ "short_title": "In Shallow Waters",
+ "authors": [
+  {
+   "name": "Annie Armitt",
+   "sort": "Armitt, Annie",
+   "born": 1850,
+   "died": 1933
+  }
+ ],
+ "place": "New York",
+ "publisher": "Harper & Brothers",
+ "year": 1886,
+ "volumes": 1,
+ "edition_statement": "First American edition (Harper’s Handy Series, No. 64; first published in London in two volumes, 1885)",
+ "setting": "England (Elmdale) and Australia / Pacific voyage",
+ "period": "1880s",
+ "subjects": [
+  "English provincial life",
+  "shipwreck",
+  "marriage",
+  "father and daughter",
+  "Australia"
+ ],
+ "summary": "Published in 1886 in Harper’s Handy Series by English writer Annie Armitt (1850–1933), following its 1885 London debut in two volumes, In Shallow Waters tells the story of sheltered Agnes Leake and self-made naturalist Henry Dilworth. Bound for Australia with her sister Kate and brother-in-law Jack Langford, Agnes survives a shipwreck through Dilworth’s protection on a desolate island. She marries him out of gratitude and dependence, then returns with him to her family’s narrow provincial circle at Elmdale. After Agnes’s death, Dilworth leaves their young daughter Kate in her aunts’ care and returns to Australia, coming back years later as a stranger to learn whether his daughter can understand the father she has never known.",
+ "source": {
+  "ia_identifier": "inshallowwatersn00armi",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   245
+  ]
+ },
+ "omitted_from_reading": "The Harper’s Handy Series title list on the verso of the front wrapper and the eight pages of Harper & Brothers publisher’s advertisements at the end of the volume are in the JSON only.",
+ "notes_on_text": [
+  "Leaves p0010–p0033 and p0036–p0236 (225 pages) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, then proofread independently by Gemini Flash and verified by blind Gemini Pro judging and full-volume comparison against the Internet Archive OCR text.",
+  "Ten unmistakable printer’s errors (wrong-sort commas on pp. 40, 48, 75, and 99; “that” for “than” on p. 51; “murmer” on p. 54; “proceded” on p. 166; missing period in “Mrs Dodd’s” on p. 177; and “loftly” and “generatious” on p. 217) are corrected in the reading editions and recorded with the original printed readings in the JSON.",
+  "American Harper’s Handy Series spellings (such as “humored,” “favored,” “color,” “vigor,” “honor,” “gray,” “dulness,” and “in-doors”), the French spelling “necessité,” and Northern dialect forms (“theeself,” “mun”) are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Harper’s Handy Series List"
+  },
+  {
+   "at": "p0011",
+   "n": 1,
+   "kind": "part",
+   "title": "Part I. Less Than Friends"
+  },
+  {
+   "at": "p0059",
+   "n": 1,
+   "kind": "part",
+   "title": "Part II. Love Unrequited and Strength That Availed Not"
+  },
+  {
+   "at": "p0143",
+   "n": 1,
+   "kind": "part",
+   "title": "Part III. Father and Daughter"
+  },
+  {
+   "at": "p0229",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisements"
+  }
+ ]
+}
