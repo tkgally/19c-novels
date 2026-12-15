@@ -3849,8 +3849,9 @@
    "images": 174,
    "setting": "New York City (with Californian connections)",
    "period": "Late 19th century (c. 1870s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-14: original English comic-mystery novel published in 1879 (New York: The Authors’ Publishing Company, Satchel Series, 1 vol., first ed.; by Abraham Benrimo). Complete 300 ppi Library of Congress copyright-deposit scan on Internet Archive (vicnovel00benr: 174 images, _jp2.zip present, continuous pagination pp. 9–163 concluding cleanly with “THE END.” before the Authors’ Publishing Company descriptive list; zero scandata pagination gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“I shudder at the very sight of him, the base imposter”, “Slippery Dick or Tim Slapjack”). Open Library (OL12207646W / OL17716145W) and Google Search show only the 1879 and 1893 paperback editions, with no post-1914 print edition or free digital reading text. Published 1879 (before 1914) -> Rule 5 met."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-14: original English comic-mystery novel published in 1879 (New York: The Authors’ Publishing Company, Satchel Series, 1 vol., first ed.; by Abraham Benrimo). Complete 300 ppi Library of Congress copyright-deposit scan on Internet Archive (vicnovel00benr: 174 images, _jp2.zip present, continuous pagination pp. 9–163 concluding cleanly with “THE END.” before the Authors’ Publishing Company descriptive list; zero scandata pagination gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“I shudder at the very sight of him, the base imposter”, “Slippery Dick or Tim Slapjack”). Open Library (OL12207646W / OL17716145W) and Google Search show only the 1879 and 1893 paperback editions, with no post-1914 print edition or free digital reading text. Published 1879 (before 1914) -> Rule 5 met.",
+   "started": "2026-12-15"
   },
   {
    "slug": "lillias-davenant-stewart",
