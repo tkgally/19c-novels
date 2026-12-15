@@ -206,3 +206,4 @@
 | 2026-12-15 | `ostentation-and-liberality-argus` | 1 | 442 | 68,124 | Pro+Flash | 0 | 10 | 7 (7 verified, 0 draft; 1 hallucinated Flash italic reverted `p1027` + `p0226` `Holborn-Hill.` restored on 4x crop) | 56 | PASS (0 fix, 0 waived) |
 | 2026-12-15 | `vic-benrimo` | 1 | 150 | 34,233 | Pro+Flash | 0 | 7 | 6 (3 verified, 3 draft; `p0029` false italic & `p0033`/`p0137` reverted on crops; 1-to-1 `_djvu` restored `p0149` `marning`) | 12 | PASS (0 fix, 0 waived) |
 | 2026-12-15 | `his-other-self-goodman` | 1 | 192 | 57,575 | Pro+Fallback+Flash | 2 | 5 | 3 (3 verified; `p0006` colophon & 5 `<sc>` openings harmonized; 1-to-1 `_djvu` restored 6 dialect forms) | 21 | PASS (0 fix, 0 waived) |
+| 2026-12-15 | `frederic-or-the-libertine-potter` | 1 | 349 | 41,432 | Pro+Flash | 0 | 16 | 15 (12 verified, 3 draft; 32 full-cap openings harmonized; `p1021` `secucurity` & `p1165` `<sc>` refined on crops; 1-to-1 `_djvu` restored 3 forms) | 24 | PASS (0 fix, 0 waived) |
