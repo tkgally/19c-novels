@@ -1,5 +1,0 @@
-judge gemini-pro: 15 spots on 15 pages: {'verified': 13, 'draft': 2}
-p0138 #1 [draft, sure: high] draft '“<sc>My dear Guise</s' | verified '“<sc>My Dear Guise</s' | judge reads '“<sc>My dear Guise</s'
-p0142 #1 [draft, sure: high] draft 'Moreton had respectively fallen he di' | verified 'Moreton had fallen he di' | judge reads 'Moreton had respectively fallen he di'
-p0196 #1 [verified, sure: low] draft 'one is worth one is sail' | verified 'one is worth, one is sail' | judge reads 'one is worth, one is sail'
-p0234 #1 [verified, sure: low] draft 'iles Returns' | verified 'iles Returns.' | judge reads 'iles Returns.'

@@ -1,0 +1,62 @@
+{
+ "id": "baffled-conspirators-norris",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "The Baffled Conspirators: A Novel",
+ "subtitle": "",
+ "short_title": "The Baffled Conspirators",
+ "authors": [
+  {
+   "name": "W. E. Norris",
+   "sort": "Norris, W. E.",
+   "born": 1847,
+   "died": 1925
+  }
+ ],
+ "place": "New York",
+ "publisher": "John W. Lovell Company",
+ "year": 1890,
+ "volumes": 1,
+ "edition_statement": "First American edition (Lovell’s International Series, No. 93)",
+ "setting": "London and English country houses",
+ "period": "Late 19th century (c. 1890)",
+ "subjects": [
+  "society comedy",
+  "marriage",
+  "courtship",
+  "London",
+  "English country houses"
+ ],
+ "summary": "Written by English novelist William Edward Norris (1847–1925) and published in 1890, The Baffled Conspirators is a society comedy set in London, Westmoreland, and English country houses. Four bachelors—Lord Guise, young member of Parliament Percy Thorold, Eustace Moreton, and wealthy Mr. Schneider—form a “Bachelors’ Mutual Aid and Protection Society,” pledging not to propose marriage without consulting the other members and accepting a six-month silence if outvoted. Before the year is out, three of the four fall in love with either the widowed Lady Belvoir or her young friend Dorothy Leslie, triggering mutual vetoes, six-month exiles abroad, and a counter-plot by Lady Belvoir against the society’s founder.",
+ "source": {
+  "ia_identifier": "baffledconspirat00norr",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   301
+  ]
+ },
+ "keep_hyphens": [
+  "p0045"
+ ],
+ "omitted_from_reading": "The half-title and the preliminary Lovell’s International Series advertisement are in the JSON only; the separate trailing Lovell catalogue and rear-bound paper wrappers are omitted.",
+ "notes_on_text": [
+  "Leaves p0009–p0054, p0112–p0154, and p0158–p0286 (218 pages) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, proofread independently by Gemini Flash, and verified by blind Gemini Pro judging and scan-crop checks.",
+  "Twelve unmistakable printer’s errors (wrong letters, missing stops, and misplaced punctuation on pp. 73, 97, 100, 106, 114, 117, 120, 125, 147, 177, and 210) are corrected in the reading editions and recorded with the original printed readings in the JSON.",
+  "Four uninked stereotype-plate dropouts (pp. 78, 95, 106, and 243) are supplied from context in the reading editions and marked in the JSON.",
+  "British spellings from the authorised plates (such as “realisation,” “behaviour,” “neighbour,” “favour,” and “honour”), period forms (such as “to-day,” “to-morrow,” and “new comer”), foreign phrases (including “Les absens ont toujours tort”), and the unpunctuated heading “Chapter XII” (p. 246) are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  }
+ ]
+}
