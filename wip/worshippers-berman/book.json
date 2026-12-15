@@ -1,0 +1,67 @@
+{
+ "id": "worshippers-berman",
+ "version": 1,
+ "date": "2026-12-15",
+ "title": "Worshippers",
+ "subtitle": "A Novel",
+ "short_title": "Worshippers",
+ "authors": [
+  {
+   "name": "Henry Berman",
+   "sort": "Berman, Henry"
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Grafton Press",
+ "year": 1906,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Philadelphia and New York City",
+ "period": "Early 1900s",
+ "subjects": [
+  "Philadelphia",
+  "New York City",
+  "Jewish immigrant life",
+  "Yiddish literature",
+  "theatre",
+  "marriage"
+ ],
+ "summary": "Published in New York by The Grafton Press in 1906, Worshippers is a novel by Henry Berman set among Russian Jewish immigrants, writers, physicians, and radical intellectuals in Philadelphia and New York City at the turn of the twentieth century. In three parts, it follows Katherine Bronski, the restless wife of a Philadelphia apothecary who dreams of artistic distinction and the stage; Alexander Raman, a celebrated Yiddish poet visiting from New York; and Dr. Hindman, a skeptical physician observing their circle as Katherine leaves her husband for Raman and later pursues an acting career of her own.",
+ "source": {
+  "ia_identifier": "worshippers00bermrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "ornaments": [
+  "p0011-1"
+ ],
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-15",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "part",
+   "title": "Part I"
+  },
+  {
+   "at": "p0179",
+   "kind": "part",
+   "title": "Part II"
+  },
+  {
+   "at": "p0249",
+   "kind": "part",
+   "title": "Part III"
+  }
+ ]
+}
