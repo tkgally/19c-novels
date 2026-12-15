@@ -1,0 +1,35 @@
+{
+ "p0005": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“TOO CURIOUS,” “PAID IN HIS OWN COIN,” ETC.",
+   "replace": "“T<sc>oo</sc> C<sc>urious</sc>,” “P<sc>aid</sc> I<sc>n</sc> H<sc>is</sc> O<sc>wn</sc> C<sc>oin</sc>,” E<sc>tc</sc>.",
+   "draft": "“TOO CURIOUS,” “PAID IN HIS OWN COIN,” ETC.",
+   "verified": "“T<sc>oo</sc> C<sc>urious</sc>,” “P<sc>aid</sc> I<sc>n</sc> H<sc>is</sc> O<sc>wn</sc> C<sc>oin</sc>,” E<sc>tc</sc>.",
+   "context": "nter]] EDWARD J. GOODMAN, ⏎  ⏎ [[center]] AUTHOR OF ⏎  ⏎ [[center]] “TOO CURIOUS,” “PAID IN HIS OWN COIN,” ETC. ⏎  ⏎ [[center]] “Γνῶθι σεαυτὸν.” ⏎  ⏎ [[center]] LONDON: ⏎  ⏎ [[center]"
+  }
+ ],
+ "p0086": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "A<sc>lbert vane</sc>’s",
+   "replace": "A<sc>lbert Vane</sc>’s",
+   "draft": "A<sc>lbert vane</sc>’s",
+   "verified": "A<sc>lbert Vane</sc>’s",
+   "context": "[page 76]] ⏎  ⏎ # Chapter IX. ⏎ [[subtitle]] His Very—Very Self. ⏎  ⏎ A<sc>lbert vane</sc>’s perplexities and plans did not disturb his night’s rest. He"
+  }
+ ],
+ "p0194": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C<sc>olston</sc> A<sc>nd</sc> C<sc>ompany</sc>, P<sc>rinters</sc>, E<sc>dinburgh</sc>.",
+   "replace": "COLSTON AND COMPANY, PRINTERS, EDINBURGH.",
+   "draft": "C<sc>olston</sc> A<sc>nd</sc> C<sc>ompany</sc>, P<sc>rinters</sc>, E<sc>dinburgh</sc>.",
+   "verified": "COLSTON AND COMPANY, PRINTERS, EDINBURGH.",
+   "context": " women in those they love! ⏎  ⏎ [[center]] THE END. ⏎  ⏎ [[center]] C<sc>olston</sc> A<sc>nd</sc> C<sc>ompany</sc>, P<sc>rinters</sc>, E<sc>dinburgh</sc>. ⏎ "
+  }
+ ]
+}
