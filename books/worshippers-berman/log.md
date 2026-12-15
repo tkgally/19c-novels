@@ -4,7 +4,7 @@ IA: `worshippers00bermrich` (University of California Libraries / CDL; 300 leave
 Eligibility: checked 2026-12-14 (and re-verified 2026-12-15): original English novel published in 1906 (New York: The Grafton Press, 1 vol., first edition); complete 500 ppi scan with `_jp2.zip` on IA; no free digital reading edition elsewhere; no post-1914 trade/scholarly print edition (only modern POD scan replica); published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 2 complete (274/274 normalized: 3 direct Pro + 3 blank versos + 268 Pro OCR-fallback, 0 skipped patches) & Stage 3 Flash verify batches prepared | Next step: Stage 3 Flash verification (`11` batches).
+Stage reached: Published v1 (2026-12-15) | Next step: None.
 
 ## Page map
 - `p0001`: front cover (plain black UC-NRLF library buckram rebinding with barcode `B 3 151 719`, no title) — excluded
@@ -31,22 +31,27 @@ Stage reached: Stage 2 complete (274/274 normalized: 3 direct Pro + 3 blank vers
 Scan check (2026-12-15):
 - Inspected all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`), 21 full-size leaves (`p0001`, `p0010`, `p0011`, `p0012`, `p0013`, `p0015`, `p0030`, `p0047`, `p0073`, `p0113`, `p0154`, `p0155`, `p0156`, `p0179`, `p0181`, `p0220`, `p0249`, `p0251`, `p0283`, `p0284`, `p0286`), and ran a PIL pixel-extent / near-duplicate / edge-clipping scan across all 300 prepared leaves.
 - Verdict: PASS. Continuous pagination pp. 3–272 with zero missing or duplicated leaves, zero torn corners, zero margin clipping (all 266 body text leaves have uniform width 880–887 px at 1800 px leaf height; all 6 short-height pages are legitimate chapter endings).
-- Minor local note: `p0155` (p. 143) has a small pale paper smudge across 3 lines touching `N[a]st`, `[dir]ections`, and `[in]quired` (all clearly legible/inferable; adjacent `p0154` and `p0156` are spotless).
+- Minor local note: `p0155` (p. 143) has a small pale paper smudge across 3 lines touching `N[[supplied a]]st`, `[[supplied dir]]ections`, and `[[supplied in]]quired` (all clearly inferable; adjacent `p0154` and `p0156` are spotless).
 
 ## Decisions
 - `images/cover.jpg` (`611 × 1000` px, 64 KB, colour, JPEG q75, visually verified) cropped from rubricated red-and-black title page `p0011` because `p0001` is an untitled UC-NRLF library buckram rebinding.
-- Grafton Press rubricated publisher’s device (tree grafted on a barrel/tun with motto `SVSCIPITE INSITV VERBVM IACO 1`) cropped in colour from `p0011` as `images/p0011-1.jpg` (`ornaments: ["p0011-1"]`).
+- Grafton Press rubricated publisher’s device (tree grafted on a barrel/tun with motto `SVSCIPITE INSITV VERBVM IACO 1`) cropped in colour from `p0011` as `images/p0011-1.jpg` (`421 × 563` px, 48 KB, `ornaments: ["p0011-1"]`).
 - Google Drive cache: subfolder `worshippers-berman` = `1VttA4RZoNG3OF23wTUosLydP59fVFY24` (10 parts, `pages-001.zip`..`pages-010.zip`, 77.7 MB, all 10 `drive_id`s recorded in `source.json`).
-- Chapter openings use a large drop initial followed by FULL CAPITALS (`“THE`, `KATHERINE BRONSKI,`, `ON`, `MRS.`, `DR. ISFELD,`) — transcribe in full capitals, not `<sc>`.
+- Chapter openings use a large drop initial followed by FULL CAPITALS (`“THE`, `KATHERINE BRONSKI,`, `ON`, `MRS.`, `DR. ISFELD,`) — transcribed in full capitals, not `<sc>`.
 - Omit running heads (`WORSHIPPERS`), drop-head `WORSHIPPERS` above `CHAPTER I` on `p0015`, and UC library marks on `p0013` (`961 / B516 / wor` pencil call number and `865` bottom stamp).
-- Keep period American spellings (`parlor`, `humor`, `favor`, `to-day`, `to-night`, `new-comer`, `greyish`, `lack-lustre`, `theatre`, `rôle`, `café`, `Doppelgänger`) and Victorian comma/exclamation dashes (`,—`, `!—`) verbatim. Note visible printed hyphen typo `She-looked` on `p0113` (p. 101) to check on magnified crop in Stage 4.
+- All 5 set-off letters (`p0070`–`p0071`, `p0172`–`p0173`, `p0247`–`p0248`, `p0258`, and Hindman’s final letter `p0278`–`p0282`) are wrapped consistently in `<blockquote>`.
+- Thirteen zoomed-crop-verified unmistakable printer’s errors marked `[[corr printed|corrected]]`: `p0054` (`forword` → `forward`), `p0059` (`room,` → `room.`), `p0065` (`“I’ll` → `I’ll`), `p0071` (`your` → `you`), `p0074` (`dowry,` → `dowry.`), `p0075` (`individiual` → `individual`), `p0076` (`applause,` → `applause.`), `p0084` (`rythmically` → `rhythmically`), `p0085` (`himself,` → `himself.`), `p0113` (`She-looked` → `She looked`), `p0114` (`eh.?` → `eh?`), `p0117` (`mad?` → `mad?”`), and `p0184` (`Raman,” for` → `Raman, “for`).
+- Retained printed forms verified on zoomed crops: `docs.` (`p0050`, medical students), `quizz` (`p0060`), `believe his best` (`p0105`, author’s best story), `rhymsters` (`p0199`), `musn’t` (`p0216`), `expending well in business` (`p0240`), `Dusé` (`p0279`), `hate——!` (`p0282`, 2-em dash), and period American spellings/punctuation.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (prep + scan check + Drive cache + draft prep) | 2026-12-15 | — | `p0001`–`p0301` (300 leaves) | IA fetch, greyscale prep, contact sheets, full quality scan PASS; Drive `1VttA4RZoNG3OF23wTUosLydP59fVFY24` (10 parts); 11 draft batches (`p0011-p0284`, 274 leaves) |
 | Stage 2 (Pro direct + OCR fallback draft) | 2026-12-15 | Gemini Pro + Tesseract | `p0011`–`p0284` (274 leaves) | `p0011`–`p0013` Pro direct; `p0015`–`p0016` hit recitation filter -> 268 text leaves (`p0015`–`p0284` excl. blank versos `p0014`, `p0180`, `p0250`) routed through `ocr_fallback.py` (11 Pro sub-tasks, 0 blocks; 1 skipped patch on `p0243` fixed and re-applied -> 0 skipped). `check-draft` 274/274 complete; continuity check 0 errors; 11 Flash verify batches prepared. |
+| Stage 3 (Flash verify + blind Pro judge) | 2026-12-15 | Gemini Flash + Gemini Pro | `p0011`–`p0284` (274 leaves) | 11 Flash batches: 15 corrections applied, 0 skipped. Checked all 8 unjudged edits on scans (confirmed 3 added + 3 removed `[[break]]`s and 1 dash spacing; reverted Flash hallucinated `<i>irritably</i>` on `p0143`). Blind Pro judge: 7/7 spots (`draft: 2, verified: 5`), all verified on zoomed crops (`p0012` full caps, `p0139` `hap-pened` confirmed). |
+| Stage 4 (worddiff, crop audit, HTML check, full preflight) | 2026-12-15 | — | `p0011`–`p0284` (274 leaves, 71,194 words) | `worddiff.py` (`flagged=0`) + 1-to-1 `_djvu.txt` diff: 0 dropped words. Full-corpus spellcheck + 25 zoomed crops: 13 `[[corr]]` marks added; Hindman’s letter (`p0278`–`p0282`) wrapped in `<blockquote>`. Full `preflight.py` PASS (`0 to fix, 0 waived`, `epubcheck` 0/0/0, LibreOffice ODT OK). Headless Chrome screenshots of `index.html`, `01.html`, `03.html`, `31.html` visually verified. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-15 | `preflight PASS: worshippers-berman v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, rare-forms 1, serial-commas 1, catchwords 1 — tools@a5d2a7886 2026-12-15` | — | First publication (274 leaves, 71,194 reading words, 31 reading divisions, 13 `[[corr]]`, 3 `[[supplied]]` on `p0155`, 268 `ocr_fallback.py` leaves). |

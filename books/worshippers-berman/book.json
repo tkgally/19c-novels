@@ -35,7 +35,11 @@
  "ornaments": [
   "p0011-1"
  ],
- "notes_on_text": [],
+ "notes_on_text": [
+  "Transcribed from the 1906 first edition (New York: The Grafton Press).",
+  "Two hundred and sixty-eight leaves (p0015–p0179, p0181–p0249, and p0251–p0284) were drafted via local Tesseract OCR with scan-verified Gemini Pro corrections (ocr_fallback.py) after an automated recitation filter intervened during direct drafting; all 274 leaves were independently verified letter-by-letter against the scans by Gemini Flash, with disagreements adjudicated blindly by Gemini Pro.",
+  "Thirteen unmistakable printer’s errors (wrong or dropped letters, paragraph-end commas for full stops, a stray hyphen in “She-looked,” a doubled stop in “eh.?,” and three quotation-mark slips) are corrected and recorded in the JSON. On p. 143 (p0155), six letters across three lines (“Nast,” “directions,” and “inquired”) obscured by a small paper rub are supplied from context and marked in the JSON. Period American spellings (such as parlor, humor, favor, to-day, to-night, new-comer, theatre, greyish, lack-lustre, quizz, rhymsters, musn’t, rôle, café, mediæval, reënforced, reëcho, coöperation, Doppelgänger, and Dusé) and original punctuation are kept as printed."
+ ],
  "history": [
   {
    "version": 1,
