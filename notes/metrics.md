@@ -204,3 +204,4 @@
 | 2026-12-15 | `in-shallow-waters-armitt` | 1 | 228 | 76,295 | Pro+Fallback+Flash | 225 | 22 | 8 (5 verified, 3 draft) | 10 | PASS (0 fix, 0 waived) |
 | 2026-12-15 | `worshippers-berman` | 1 | 274 | 68,630 | Pro+Fallback+Flash | 268 | 15 | 7 (5 verified, 2 draft; 1 hallucinated Flash italic reverted `p0143`) | 13 | PASS (0 fix, 0 waived) |
 | 2026-12-15 | `ostentation-and-liberality-argus` | 1 | 442 | 68,124 | Pro+Flash | 0 | 10 | 7 (7 verified, 0 draft; 1 hallucinated Flash italic reverted `p1027` + `p0226` `Holborn-Hill.` restored on 4x crop) | 56 | PASS (0 fix, 0 waived) |
+| 2026-12-15 | `vic-benrimo` | 1 | 150 | 34,233 | Pro+Flash | 0 | 7 | 6 (3 verified, 3 draft; `p0029` false italic & `p0033`/`p0137` reverted on crops; 1-to-1 `_djvu` restored `p0149` `marning`) | 12 | PASS (0 fix, 0 waived) |
