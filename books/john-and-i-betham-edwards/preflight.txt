@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [look (12)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0024: …repeating “wun-|derschön!” (sup… (hyphen removed; check)
             - hyphen join at p0050: …udy of Substan-|tives, without,… (hyphen removed; check)
@@ -38,6 +37,7 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
@@ -46,11 +46,12 @@
             - piece: piece (p0046, p0098, p0316, p1077, p1258, p2113…); pièce (p0309)
             - prepare: prepare (p0244, p1012, p1298); prépare (p0288)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p1292: “rother” — “brother” is common (920; a letter dropped or transposed?)
-            - p2234: “pried” — “pride” is common (366; a letter dropped or transposed?)
-            - p2254: “eider” — “elder” is common (89)
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p1292: “rother” — “brother” is common (4707; a letter dropped or transposed?)
+            - p2101: “mediations” — “meditations” is common (118; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …ing off jealousy, estrangement, and debt that draw Henderson to Frankfurt and Homburg.…
             - book.json notes_on_text: …ellings, German, French, Latin, and Italian words and phrases (including S…
@@ -68,4 +69,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: john-and-i-betham-edwards v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, accents 3, rare-forms 3, serial-commas 4, missing-stop 1, catchwords 4 — tools@fb86d34d 2026-12-01
+preflight PASS: john-and-i-betham-edwards v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, accents 3, rare-forms 2, serial-commas 4, missing-stop 1, catchwords 4 — tools@aaf897d0c 2026-12-15

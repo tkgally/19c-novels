@@ -48,4 +48,4 @@ Scan check: all 10 contact sheets (`sheet-01.jpg`–`sheet-10.jpg`), 27 full-siz
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-10 | `preflight PASS: history-of-lavinia-rawlins-gd v1 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 1, rare-forms 7, serial-commas 1, catchwords 1 — tools@a5b746f20 2026-12-10` | Corpus sampled audits (`data/audits.json`) | First publication (119th novel; 2 vols. combined, 384 leaves, 53,673 reading words, 26 `[[corr]]` + 1 `[[supplied]]`, 8 ornaments, `keep_hyphens: ["p1080"]`, 90 reading divisions) |
-
+| 2 | 2026-12-15 | `preflight PASS: history-of-lavinia-rawlins-gd v2 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 1, rare-forms 6, serial-commas 1, catchwords 1 — tools@aaf897d0c 2026-12-15` | `audit-011` | Audit #11 (`audit-011`) fix: moved upright `’s` outside italics in `<i>Willoughby</i>’s` (`p1120`) |

@@ -45,3 +45,4 @@ Scan check: all 26 contact sheets (`sheet-01.jpg`–`sheet-26.jpg`) and 40+ full
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | v1 | 2026-12-01 | `preflight PASS: john-and-i-betham-edwards v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, accents 3, rare-forms 3, serial-commas 4, missing-stop 1, catchwords 4 — tools@fb86d34d 2026-12-01` | `30/30` (100%, 6 pp., 0 real errors) | First publication (975 leaves, 3 vols. combined into 56 reading divisions, 0 fallback pages, 22 `[[corr]]` marks) |
+| 2 | 2026-12-15 | `preflight PASS: john-and-i-betham-edwards v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, accents 3, rare-forms 2, serial-commas 4, missing-stop 1, catchwords 4 — tools@aaf897d0c 2026-12-15` | `audit-011` | Audit #11 (`audit-011`) fix: added `[[cont]]` across Vol. III pp. 230–231 (`p2237`) |

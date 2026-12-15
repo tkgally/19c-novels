@@ -15421,6 +15421,1430 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-011",
+   "date": "2026-12-15",
+   "seed": "audit-011-2026-12-15",
+   "corpus_books": 170,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 11164,
+    "published_errors": 5,
+    "ambiguous": 18,
+    "retrans_errors": 5,
+    "rate_per_1000": 0.448,
+    "ci95_low": 0.089,
+    "ci95_high": 1.045,
+    "poisson_ci95": [
+     0.145,
+     1.045
+    ],
+    "bootstrap_ci95": [
+     0.089,
+     0.906
+    ],
+    "by_category": {
+     "misread-letter": 1,
+     "italics-or-sc": 2,
+     "structure-or-markup": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1340,
+      "errors": 2,
+      "rate_per_1000": 1.493,
+      "ci95": [
+       0.181,
+       5.392
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2170,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.7
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2518,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.465
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1300,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.838
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1806,
+      "errors": 1,
+      "rate_per_1000": 0.554,
+      "ci95": [
+       0.014,
+       3.085
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2030,
+      "errors": 2,
+      "rate_per_1000": 0.985,
+      "ci95": [
+       0.119,
+       3.559
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "year": 1795,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 444,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 8.308
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 3,
+     "year": 1755,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 856,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.309
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "year": 1862,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 560,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.786,
+     "ci95_low": 0.045,
+     "ci95_high": 9.949
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "year": 1913,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1246,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.961
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "year": 1872,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 698,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.285
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 1,
+     "year": 1865,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1332,
+     "published_errors": 2,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.502,
+     "ci95_low": 0.182,
+     "ci95_high": 5.424
+    },
+    {
+     "slug": "mask-of-fashion-anon",
+     "version": 1,
+     "year": 1807,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 592,
+     "published_errors": 1,
+     "ambiguous": 15,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.689,
+     "ci95_low": 0.043,
+     "ci95_high": 9.412
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 1,
+     "year": 1756,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 748,
+     "published_errors": 1,
+     "ambiguous": 2,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.337,
+     "ci95_low": 0.034,
+     "ci95_high": 7.449
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "year": 1891,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 838,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.402
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 2,
+     "year": 1864,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1332,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.769
+    },
+    {
+     "slug": "scandinavian-ring-pomeroy",
+     "version": 1,
+     "year": 1871,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 762,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.841
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "year": 1886,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1756,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.101
+    }
+   ],
+   "errors": [
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "page": "p0078",
+     "stratum": "older:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "?",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Question mark after italic me is slanted right (matching italic me) unlike upright roman ? in ask ? above and Rose ? below, so it belongs inside <i>me?</i>."
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "page": "p2237",
+     "stratum": "older:modern_direct",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[cont]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "First line 'Whilst according...' starts flush left with the lines below it and has no paragraph indent, so [[cont]] is required."
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "page": "p1120",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "Willoughby's",
+     "print": "Willoughby",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Only Willoughby is italic; the possessive ’s is upright roman (compare upright s in his/as vs slanted italic s in His), giving <i>Willoughby</i>’s."
+    },
+    {
+     "slug": "mask-of-fashion-anon",
+     "page": "p0140",
+     "stratum": "newer:early",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[break]] ⏎",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Full blank line (~2x baseline spacing) between 'till her departure.' and 'On reaching home', visibly taller than the earlier paragraph break on the same page and marking a scene change."
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "page": "p0259",
+     "stratum": "older:modern_fallback",
+     "category": "misread-letter",
+     "published": "Who",
+     "print": "Whc",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Scan literally prints 'Whc' with a crisp lowercase 'c' (clear top-right ball terminal and open right side matching nearby 'c's, not a broken 'o'); obvious printer's misprint for 'Who'."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 233,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 3,
+     "page": "p1041",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 167,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p1205",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 93,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0205",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 257,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 2,
+     "page": "p0385",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 285,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 2,
+     "page": "p0383",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 191,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0046",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 252,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 2,
+     "page": "p0219",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 268,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0145",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 260,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p1034",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 95,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p1248",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 146,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p0269",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 111,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "scandinavian-ring-pomeroy",
+     "version": 1,
+     "page": "p2232",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 157,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p2237",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 46,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 1,
+     "page": "p0176",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 245,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mask-of-fashion-anon",
+     "version": 1,
+     "page": "p1213",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 117,
+     "diffs": 14,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 14
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 1,
+     "page": "p1120",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 104,
+     "diffs": 3,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 1,
+     "page": "p0033",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 282,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0086",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 161,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0202",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 367,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p1006",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 85,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0059",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 253,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0201",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 319,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 1,
+     "page": "p1130",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 166,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 3,
+     "page": "p1084",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 165,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mask-of-fashion-anon",
+     "version": 1,
+     "page": "p0136",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 139,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p0212",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 166,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0204",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 368,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 2,
+     "page": "p0035",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 296,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 3,
+     "page": "p1117",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 167,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p0221",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 165,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mask-of-fashion-anon",
+     "version": 1,
+     "page": "p0037",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 135,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "scandinavian-ring-pomeroy",
+     "version": 1,
+     "page": "p0022",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 146,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 1,
+     "page": "p0344",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 279,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 1,
+     "page": "p0040",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 150,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 1,
+     "page": "p1013",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 165,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mask-of-fashion-anon",
+     "version": 1,
+     "page": "p0016",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 76,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sedgeborough-world-farebrother",
+     "version": 1,
+     "page": "p0031",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 110,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0234",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 164,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 3,
+     "page": "p0171",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 157,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "scandinavian-ring-pomeroy",
+     "version": 1,
+     "page": "p1063",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "undercurrents-kimball",
+     "version": 2,
+     "page": "p0228",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 292,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p0010",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 89,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mask-of-fashion-anon",
+     "version": 1,
+     "page": "p0140",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 125,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p2287",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 142,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p2053",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 149,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p2306",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 92,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0186",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 326,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0165",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 248,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 1,
+     "page": "p0259",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 269,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "scandinavian-ring-pomeroy",
+     "version": 1,
+     "page": "p2233",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "scandinavian-ring-pomeroy",
+     "version": 1,
+     "page": "p2089",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 156,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "contrast-gooch",
+     "version": 1,
+     "page": "p1025",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 82,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0169",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 168,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 1,
+     "page": "p1294",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "chit-chat-collet",
+     "version": 3,
+     "page": "p1146",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 200,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0178",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 1,
+     "page": "p1174",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0160",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 376,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

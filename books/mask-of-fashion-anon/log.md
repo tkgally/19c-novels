@@ -62,3 +62,4 @@ Scan check: all 14 contact sheets (`sheet-01.jpg`–`sheet-14.jpg`), 31 full-siz
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-10 | `preflight PASS: mask-of-fashion-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 2, quote-balance 7, contents 238, verse-joins 3, accents 3, rare-forms 5, serial-commas 1, lowercase-after-stop 1, catchwords 2 — tools@e220161d6 2026-12-10` | Corpus sampled audits (`data/audits.json`) | First publication (120th novel); `epubcheck` 0/0/0, LibreOffice ODT OK |
+| 2 | 2026-12-15 | `preflight PASS: mask-of-fashion-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 2, quote-balance 7, contents 238, verse-joins 3, accents 3, rare-forms 5, serial-commas 1, lowercase-after-stop 1, catchwords 2 — tools@aaf897d0c 2026-12-15` | `audit-011` | Audit #11 (`audit-011`) fix: added `[[break]]` before `On reaching home` (`p0140`) |

@@ -1,7 +1,7 @@
 {
  "id": "mask-of-fashion-anon",
- "version": 1,
- "date": "2026-12-10",
+ "version": 2,
+ "date": "2026-12-15",
  "title": "The Mask of Fashion: A Plain Tale; with Anecdotes Foreign and Domestic",
  "subtitle": "",
  "short_title": "The Mask of Fashion",
@@ -86,6 +86,11 @@
    "version": 1,
    "date": "2026-12-10",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-15",
+   "note": "Audit #11 fix: added scene break before “On reaching home” (p0140)."
   }
  ],
  "divisions": [

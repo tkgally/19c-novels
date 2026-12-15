@@ -1,7 +1,7 @@
 {
  "id": "john-and-i-betham-edwards",
- "version": 1,
- "date": "2026-12-01",
+ "version": 2,
+ "date": "2026-12-15",
  "title": "John and I",
  "subtitle": "",
  "short_title": "John and I",
@@ -80,6 +80,11 @@
    "version": 1,
    "date": "2026-12-01",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-15",
+   "note": "Audit #11 fix: joined continued paragraph across Vol. III pp. 230–231 (p2237)."
   }
  ],
  "divisions": [

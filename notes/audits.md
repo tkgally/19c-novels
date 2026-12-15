@@ -16,6 +16,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-008` | 2026-12-13 | `audit-008-2026-12-13` | 140 | 60 pp. (12 books × 5) | 11,364 | 1 (0 reader-visible word/letter/punct/italics; 1 missing `[[break]]`) | 5 | **0.09** (0.00–0.49) | Pro (60 pp.) |
 | `audit-009` | 2026-12-13 | `audit-009-2026-12-13` | 150 | 60 pp. (12 books × 5) | 11,682 | 6 (1 modernized spelling, 1 JSON-only `[[corr]]`, 2 2-em dashes, 2 para breaks) | 0 | **0.51** (0.09–1.12) | Pro (60 pp.) |
 | `audit-010` | 2026-12-14 | `audit-010-2026-12-14` | 160 | 60 pp. (12 books × 5) | 12,201 | 4 (0 word/letter; 2 JSON-only `[[corr]]`, 2 minor styling) | 3 | **0.33** (0.08–0.84) | Pro (60 pp.) + Flash paired (60 pp.) |
+| `audit-011` | 2026-12-15 | `audit-011-2026-12-15` | 170 | 60 pp. (12 books × 5) | 11,164 | 5 (0 reader-visible word/letter; 1 JSON-only `[[corr]]`, 2 italics, 2 break/`[[cont]]`) | 18 | **0.45** (0.09–1.04) | Pro (60 pp.) |
 
 ---
 
@@ -481,5 +482,49 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 4 confirmed errors fixed and republished across all 4 books (`within-an-ace-eastwood` v2, `constance-brown` v2, `ernest-carroll-greenough` v2, `chit-chat-collet` v3; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-010`): **61 confirmed errors** across 636 pages (**127,852 words**) = **0.48 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 127,852 audited words = **0.047 / 1,000 words**). Next audit (`audit-011`, 60 pp.) due at **170 published novels** (next paired multi-model comparison due at `audit-015`).
+
+---
+
+## Audit #11 (`audit-011`, 2026-12-15)
+
+- **Seed:** `audit-011-2026-12-15` (reproducible via `tools/quality_audit.py sample --id audit-011 --seed audit-011-2026-12-15 --date 2026-12-15 --books-per-stratum 2 --pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 170 published books (**11,164 words**), re-transcribed blindly by **Gemini Pro** (`38/60` direct, `22/60` = `36.7%` routed cleanly through `ocr_fallback.py` with `0` skipped patches; `49/60` = `81.7%` exact full-markup match pages; `28` raw diff spots across `11` pages), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`).
+- **Headline result:** **5 confirmed published errors** in 11,164 words = **0.45 errors per 1,000 words** (95% CI **0.09–1.04**; exact Poisson `0.145–1.045`, book-level cluster bootstrap `0.089–0.906`).
+  - **Reader-visible word, letter, spelling, dropped/added-word, or substantive punctuation errors:** **0** across all 11,164 words.
+  - **Unmarked original-print compositor typo silently normalized in JSON (`misread-letter`, 0 reader-visible change):** **1** — `old-house-by-the-boyne-sadlier` `p0259` (crisp printed `Whc` silently normalized to `Who`).
+  - **Minor inline styling (`italics-or-sc`):** **2** — `old-house-by-the-boyne-sadlier` `p0078` (slanted italic `?` placed outside `</i>` in `<i>me</i>?`) and `history-of-lavinia-rawlins-gd` `p1120` (upright roman possessive `’s` placed inside `<i>Willoughby’s</i>`).
+  - **Paragraph / scene structure (`structure-or-markup`):** **2** — `john-and-i-betham-edwards` `p2237` (missing `[[cont]]` where Vol. III p. 230 ends flush right and p. 231 opens flush left) and `mask-of-fashion-anon` `p0140` (missing `[[break]]` at a full blank-line scene change).
+- **Ambiguous spots:** **18** — 14 makeshift three-hyphen `---` dashes on a single page (`mask-of-fashion-anon` `p1213`, intermediate between solid 1-em `—` and solid 2-em `——` [`angry.”——She`] on the same page, normalized to `—` per Audit #7 `daughter-cooper` `p0236` makeshift-dash precedent); 1 makeshift two-hyphen `--` dash on `mask-of-fashion-anon` `p0136`; 2 paired diff halves (`old-house-by-the-boyne-sadlier` `p0078` and `history-of-lavinia-rawlins-gd` `p1120`); and 1 stepped 18c letter closing `[[right]]` (`history-of-lavinia-rawlins-gd` `p1120`, matching book-wide stepped closings per Audit #4 precedent).
+- **Adjudication verification:** All 24 `to_verify.json` items independently verified on magnified crops, full scans, and preceding pages; 18 overrides applied (`current-repentance-bulman` `p0202` → `retrans_error` after confirming `p0201` ends with `</verse>` where unindented prose never takes `[[cont]]`; plus 17 `ambiguous` rule/pairing/makeshift-dash overrides above). Re-transcription false alarms: **5** (`0.45`/1k).
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `italics-or-sc` | 2 | 40% | `old-house-by-the-boyne-sadlier` `p0078` (`<i>me?</i>`); `history-of-lavinia-rawlins-gd` `p1120` (`<i>Willoughby</i>’s`) |
+| `structure-or-markup` | 2 | 40% | `john-and-i-betham-edwards` `p2237` (`[[cont]]`); `mask-of-fashion-anon` `p0140` (`[[break]]`) |
+| `misread-letter` | 1 | 20% | `old-house-by-the-boyne-sadlier` `p0259` (`[[corr Whc|Who]]`, JSON-only) |
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `contrast-gooch` (1795, v1) | `older:early` | 5 | 444 | 0 | 0.00 | 0.00–8.31 | — |
+| `chit-chat-collet` (1755, v3) | `older:early` | 5 | 856 | 0 | 0.00 | 0.00–4.31 | — |
+| `john-and-i-betham-edwards` (1862, v1) | `older:modern_direct` | 5 | 560 | 1 | 1.79 | 0.05–9.95 | v2 |
+| `repentance-of-destiny-dinga` (1913, v1) | `older:modern_direct` | 5 | 1,246 | 0 | 0.00 | 0.00–2.96 | — |
+| `sedgeborough-world-farebrother` (1872, v1) | `older:modern_fallback` | 5 | 698 | 0 | 0.00 | 0.00–5.29 | — |
+| `old-house-by-the-boyne-sadlier` (1865, v1) | `older:modern_fallback` | 5 | 1,332 | 2 | 1.50 | 0.18–5.42 | v2 |
+| `mask-of-fashion-anon` (1807, v1) | `newer:early` | 5 | 592 | 1 | 1.69 | 0.04–9.41 | v2 |
+| `history-of-lavinia-rawlins-gd` (1756, v1) | `newer:early` | 5 | 748 | 1 | 1.34 | 0.03–7.45 | v2 |
+| `was-he-justified-wills` (1891, v2) | `newer:modern_direct` | 5 | 838 | 0 | 0.00 | 0.00–4.40 | — |
+| `undercurrents-kimball` (1864, v2) | `newer:modern_direct` | 5 | 1,332 | 0 | 0.00 | 0.00–2.77 | — |
+| `scandinavian-ring-pomeroy` (1871, v1) | `newer:modern_fallback` | 5 | 762 | 0 | 0.00 | 0.00–4.84 | — |
+| `current-repentance-bulman` (1886, v1) | `newer:modern_fallback` | 5 | 1,756 | 0 | 0.00 | 0.00–2.10 | — |
+
+### Follow-through
+- All 5 confirmed errors fixed and republished across all 4 books (`old-house-by-the-boyne-sadlier` v2, `john-and-i-betham-edwards` v2, `history-of-lavinia-rawlins-gd` v2, `mask-of-fashion-anon` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-011`): **66 confirmed errors** across 696 pages (**139,016 words**) = **0.47 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 139,016 audited words = **0.043 / 1,000 words**). Next audit (`audit-012`, 60 pp.) due at **180 published novels** (next paired multi-model comparison due at `audit-015`).
+
 
 

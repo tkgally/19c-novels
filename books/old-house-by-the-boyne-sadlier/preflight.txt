@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0015: …iking illustra-|tions, one and … (hyphen removed; check)
             - hyphen join at p0029: …alm, and peace-|ful as her life… (hyphen removed; check)
@@ -46,35 +45,26 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (21)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0031: “feard” — “feared” is common (297; a letter dropped or transposed?)
-            - p0034: “trated” — “treated” is common (291; a letter dropped or transposed?)
-            - p0062: “travellin” — “travelling” is common (118; a letter dropped or transposed?)
-            - p0062: “blazin” — “blazing” is common (68; a letter dropped or transposed?)
-            - p0072: “biddin” — “bidding” is common (71; a letter dropped or transposed?)
-            - p0077: “rason” — “reason” is common (1131; a letter dropped or transposed?)
-            - p0077: “speakin” — “speaking” is common (612; a letter dropped or transposed?)
-            - p0196: “sleepin” — “sleeping” is common (125; a letter dropped or transposed?)
-            - p0197: “plase” — “please” is common (637; a letter dropped or transposed?)
-            - p0240: “wiled” — “willed” is common (41; a letter dropped or transposed?)
-            - p0249: “tat” — “fat” is common (140)
-            - p0256: “musin” — “muslin” is common (71; a letter dropped or transposed?)
-            - p0273: “washin” — “washing” is common (43; a letter dropped or transposed?)
-            - p0315: “catchin” — “catching” is common (83; a letter dropped or transposed?)
-            - p0326: “drivin” — “driving” is common (138; a letter dropped or transposed?)
-            - p0340: “wather” — “weather” is common (243; a letter dropped or transposed?)
-            - p0342: “kneelin” — “kneeling” is common (101; a letter dropped or transposed?)
-            - p0342: “laste” — “lasted” is common (74; a letter dropped or transposed?)
-            - p0344: “sarch” — “search” is common (269; a letter dropped or transposed?)
-            - p0344: “dramed” — “dreamed” is common (104; a letter dropped or transposed?)
-            - p0344: “stealin” — “stealing” is common (52; a letter dropped or transposed?)
+[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0031: “feard” — “feared” is common (948; a letter dropped or transposed?)
+            - p0034: “trated” — “treated” is common (888; a letter dropped or transposed?)
+            - p0062: “blazin” — “blazing” is common (168; a letter dropped or transposed?)
+            - p0072: “biddin” — “bidding” is common (250; a letter dropped or transposed?)
+            - p0256: “musin” — “muslin” is common (162; a letter dropped or transposed?)
+            - p0315: “catchin” — “catching” is common (327; a letter dropped or transposed?)
+            - p0342: “elevatin” — “elevation” is common (97; a letter dropped or transposed?)
+            - p0344: “sarch” — “search” is common (949; a letter dropped or transposed?)
+            - p0344: “dramed” — “dreamed” is common (277; a letter dropped or transposed?)
+            - p0360: “prayin” — “praying” is common (103; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …recovery and subsequent visits, Giacomo tours Drogheda and the Boyne valley, le…
             - book.json summary: … Drogheda and the Boyne valley, learns local folklore and Catholic history, an…
@@ -88,4 +78,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: old-house-by-the-boyne-sadlier v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, quote-balance 9, rare-forms 21, serial-commas 3, missing-stop 2 — tools@38de9bfe 2026-12-03
+preflight PASS: old-house-by-the-boyne-sadlier v2 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, quote-balance 9, rare-forms 10, serial-commas 3, missing-stop 2 — tools@aaf897d0c 2026-12-15

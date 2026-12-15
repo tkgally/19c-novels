@@ -37,4 +37,4 @@ Scan check: all 10 contact sheets (`sheet-01`–`sheet-10`) and 27 full-size lea
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | v1 | 2026-12-03 | `preflight PASS: old-house-by-the-boyne-sadlier v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, quote-balance 9, rare-forms 21, serial-commas 3, missing-stop 2 — tools@38de9bfe 2026-12-03` | `6 fallback pp, 30/30 (100%), 0 real errors` | First publication (44th novel; first Irish novel) |
-
+| 2 | 2026-12-15 | `preflight PASS: old-house-by-the-boyne-sadlier v2 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, quote-balance 9, rare-forms 10, serial-commas 3, missing-stop 2 — tools@aaf897d0c 2026-12-15` | `audit-011` | Audit #11 (`audit-011`) fixes: `<i>me?</i>` (`p0078`) and `[[corr Whc|Who]]` (`p0259`) |

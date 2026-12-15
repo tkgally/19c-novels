@@ -1,7 +1,7 @@
 {
  "id": "history-of-lavinia-rawlins-gd",
- "version": 1,
- "date": "2026-12-10",
+ "version": 2,
+ "date": "2026-12-15",
  "title": "The History of Lavinia Rawlins",
  "subtitle": "",
  "short_title": "The History of Lavinia Rawlins",
@@ -69,6 +69,11 @@
    "version": 1,
    "date": "2026-12-10",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-15",
+   "note": "Audit #11 fix: moved upright possessive “’s” outside italics in “Willoughby’s” (p1120)."
   }
  ],
  "divisions": [

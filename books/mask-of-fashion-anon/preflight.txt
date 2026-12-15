@@ -96,11 +96,11 @@
             - entree: entree (p0171, p1170); entrèe (p0086)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0040: “endue” — “endure” is common (375; a letter dropped or transposed?)
-            - p0215: “partie” — “parties” is common (717; a letter dropped or transposed?)
-            - p1045: “embarrasment” — “embarrassment” is common (239; a letter dropped or transposed?)
-            - p1146: “tits” — “fits” is common (129)
-            - p1217: “forgiv” — “forgive” is common (868; a letter dropped or transposed?)
+            - p0040: “endue” — “endure” is common (499; a letter dropped or transposed?)
+            - p0215: “partie” — “parties” is common (933; a letter dropped or transposed?)
+            - p1045: “embarrasment” — “embarrassment” is common (337; a letter dropped or transposed?)
+            - p1146: “tits” — “fits” is common (169)
+            - p1217: “forgiv” — “forgive” is common (1208; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -116,4 +116,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: mask-of-fashion-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 2, quote-balance 7, contents 238, verse-joins 3, accents 3, rare-forms 5, serial-commas 1, lowercase-after-stop 1, catchwords 2 — tools@e220161d6 2026-12-10
+preflight PASS: mask-of-fashion-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 2, quote-balance 7, contents 238, verse-joins 3, accents 3, rare-forms 5, serial-commas 1, lowercase-after-stop 1, catchwords 2 — tools@aaf897d0c 2026-12-15
