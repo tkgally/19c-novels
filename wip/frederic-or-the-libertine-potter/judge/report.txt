@@ -1,0 +1,5 @@
+judge gemini-pro: 15 spots on 15 pages: {'verified': 12, 'draft': 3}
+p0022 #1 [draft, sure: medium] draft 't hesitation or reserve,' | verified 't hesitation, or reserve,' | judge reads 't hesitation or reserve,'
+p1011 #1 [verified, sure: medium] draft 'ent, and proceed' | verified 'ent, and pro-' | judge reads 'ent, and pro-'
+p1021 #1 [draft, sure: high] draft 'my own security being' | verified 'my own secucurity being' | judge reads 'my own security being'
+p1112 #1 [draft, sure: high] draft 'would seldom meet' | verified 'would seldem meet' | judge reads 'would seldom meet'
