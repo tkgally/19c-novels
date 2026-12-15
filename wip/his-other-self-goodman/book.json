@@ -1,0 +1,67 @@
+{
+  "id": "his-other-self-goodman",
+  "version": 1,
+  "date": "2026-12-15",
+  "title": "His Other Self",
+  "subtitle": "A Story",
+  "short_title": "His Other Self",
+  "authors": [
+    {
+      "name": "Edward J. Goodman",
+      "sort": "Goodman, Edward J.",
+      "born": 1836,
+      "died": 1921
+    }
+  ],
+  "place": "London",
+  "publisher": "Ward & Downey",
+  "year": 1889,
+  "edition_statement": "First edition",
+  "setting": "London",
+  "period": "Late nineteenth century (c. 1880s)",
+  "subjects": [
+    "magic mirror",
+    "doppelgänger",
+    "London society",
+    "self-reform"
+  ],
+  "summary": "Edward John Goodman (1836–1921) was a London journalist, playwright, and novelist who served as assistant editor of the Daily Telegraph. In this 1889 story set in contemporary London, Albert Vane, a wealthy and selfish bachelor, acquires an antique Venetian mirror from the curio-dealer Reuben Max. When his reflection steps out of the glass as a solid, independent Double, the disembodied Vane is forced to watch his counterpart take over his house, fortune, and courtship of Mildred Escombe, the daughter of his impoverished tenant Major Escombe. Draft summary; to be refined after full transcription.",
+  "source": {
+    "ia_identifier": "hisotherselfstor00good",
+    "contributor": "Thomas Fisher Rare Book Library, University of Toronto",
+    "hidden_leaves": [
+      0,
+      197
+    ]
+  },
+  "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only; the back-cover advertisement is omitted.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-15",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0003",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0005",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0007",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p0009",
+      "kind": "contents"
+    }
+  ]
+}
