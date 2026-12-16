@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 156]]"}
+{"find": "156 NED FORTESCUE;\n\n", "replace": ""}
+{"find": "CHAPTER XV.", "replace": "# Chapter XV."}
+{"find": "AFTER the roars", "replace": "A<sc>fter</sc> the roars"}
+{"find": "the manufacture cf the country,", "replace": "the manufacture of the country,"}
