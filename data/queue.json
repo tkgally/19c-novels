@@ -3981,9 +3981,11 @@
    "images": 582,
    "setting": "London and rural England",
    "period": "Mid-18th century (c. 1750s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-15: original English conduct novel published anonymously in 1754 (London: Printed for T. Waller, 2 vols., first ed.; by Rev. William Dodd, 1729–1777). Complete, crisp 800 ppi Internet Archive BIM microfilm scans of both volumes with _jp2.zip (bim_eighteenth-century_the-sisters-or-the-hist_dodd-william_1754_1: 275 leaves, Preface + pp. [1]–246 “The End of the First Volume.”; bim_eighteenth-century_the-sisters-or-the-hist_dodd-william_1754_2: 307 leaves, pp. [1]–310 ending cleanly with moral peroration; zero internal Delete leaves; Vol. I leaves 133–136 visually verified to contain a single duplicate microfilm exposure pair of pp. 108–109 with zero missing text; Vol. II leaf 221 p. 216 -> leaf 222 p. 227 verified continuous in _djvu.txt as an 18th-century printer signature folio skip with catchword CHAP. matching the next chapter heading; sample page images visually confirmed crisp and unclipped). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL1712073W, OL44499408W, OL32887298W) and Google Search (incl. quoted-phrase, Garland, Routledge, Broadview, Oxford, and Cambridge checks) show only 18th-century editions (1754, 1798 Cooke) and modern POD facsimile reprints, with no post-1914 reset print edition or free digital reading text. William Dodd (1729–1777) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "slug": "captain-in-love-anon",
