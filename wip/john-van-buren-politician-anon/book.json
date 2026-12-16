@@ -1,0 +1,60 @@
+{
+ "id": "john-van-buren-politician-anon",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "John Van Buren, Politician",
+ "subtitle": "A Novel of To-day",
+ "short_title": "John Van Buren, Politician",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "Harper & Brothers",
+ "year": 1905,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New York City and Albany, New York",
+ "period": "Early 20th century",
+ "subjects": [
+  "New York City politics",
+  "Tammany Hall",
+  "New York State Legislature",
+  "Albany",
+  "political fiction"
+ ],
+ "summary": "John Van Buren, a young Democratic lawyer from Schenectady, falls in with a returning Tammany Hall delegation and is drawn into New York City and state politics. Under the patronage of Tammany boss Mr. Coulter, police-court magistrate Judge Murphy, and political operatives in Manhattan and Albany, he enters the state assembly and navigates district clubs, legislative lobbying, municipal elections, and a closely contested United States Senate race, while courting the daughter of veteran party strategist Senator Daniel Marlow.",
+ "source": {
+  "ia_identifier": "johnvanburenpoli00newy",
+  "contributor": "University of California Libraries (UCLA)",
+  "hidden_leaves": [0, 305, 306, 307, 308, 309]
+ },
+ "omitted_from_reading": "The copyright notice and fly-title are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright and fly-title"
+  },
+  {
+   "at": "p0011",
+   "kind": "chapter",
+   "title": "I"
+  }
+ ]
+}

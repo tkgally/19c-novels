@@ -4164,8 +4164,9 @@
    "images": 308,
    "setting": "New York City (Tammany Hall and municipal politics) and Albany",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi UC/CDL (UCLA) scan on IA with _jp2.zip (johnvanburenpoli00newy: 308 images, _page_numbers.json continuous pp. 2–288 with 0 gaps, ending cleanly “THE END” on p. 289; _scandata.xml has 2 Deletes only on outer cover/endpaper leaves 0 and 305; visually verified crisp Harper & Brothers typography). Rule 2: original English political novel published March 1905 (New York & London: Harper & Brothers, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL16329464W, OL16757497W, OL18374368W, OL37790618W) and Google Search show only the 1905 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi UC/CDL (UCLA) scan on IA with _jp2.zip (johnvanburenpoli00newy: 308 images, _page_numbers.json continuous pp. 2–288 with 0 gaps, ending cleanly “THE END” on p. 289; _scandata.xml has 2 Deletes only on outer cover/endpaper leaves 0 and 305; visually verified crisp Harper & Brothers typography). Rule 2: original English political novel published March 1905 (New York & London: Harper & Brothers, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL16329464W, OL16757497W, OL18374368W, OL37790618W) and Google Search show only the 1905 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met).",
+   "started": "2026-12-16"
   },
   {
    "slug": "partners-three-mapes",
