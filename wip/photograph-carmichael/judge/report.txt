@@ -1,0 +1,4 @@
+judge gemini-pro: 5 spots on 5 pages: {'verified': 2, 'draft': 3}
+p0038 #1 [draft, sure: high] draft 'was thrown upwards a little,' | verified 'was thrown a little,' | judge reads 'was thrown upwards a little,'
+p0055 #1 [draft, sure: low] draft 'the agony of remorse' | verified 'the agony o1 remorse' | judge reads 'the agony of remorse'
+p0082 #1 [draft, sure: medium] draft 'from Sydney while' | verified 'from Svdnev while' | judge reads 'from Sydney while'

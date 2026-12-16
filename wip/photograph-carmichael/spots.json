@@ -1,0 +1,57 @@
+{
+ "p0019": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "but your wife—”",
+   "replace": "but your wife——”",
+   "draft": "t your wife—”",
+   "verified": "t your wife——”",
+   "context": "tanding. ⏎  ⏎ “I am awfully sorry, sir, to have to tell you but—but your wife—” ⏎  ⏎ “Speak out, man,” Thornton exclaimed, a nameless fear grip"
+  }
+ ],
+ "p0036": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "for your comfort",
+   "replace": "for your. comfort",
+   "draft": "for your comfort",
+   "verified": "for your. comfort",
+   "context": "dy to come down stairs? Your mother has everything arranged for your comfort on the lawn under the beech tree.” ⏎  ⏎ “I can’t go without my "
+  }
+ ],
+ "p0038": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "was thrown upwards a little,",
+   "replace": "was thrown a little,",
+   "draft": "was thrown upwards a little,",
+   "verified": "was thrown a little,",
+   "context": "lossoming in his garden of delight. ⏎  ⏎ The baby’s dimpled arm was thrown upwards a little, and on its fair surface just above [[corr tne|the]] elbow, "
+  }
+ ],
+ "p0055": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the agony of remorse",
+   "replace": "the agony o1 remorse",
+   "draft": "the agony of remorse",
+   "verified": "the agony o1 remorse",
+   "context": "n bereft of hers through my fault. I could not live through the agony of remorse that must follow.” ⏎  ⏎ “It is not your fault. This sad tragedy"
+  }
+ ],
+ "p0082": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "from Sydney while",
+   "replace": "from Svdnev while",
+   "draft": "from Sydney while",
+   "verified": "from Svdnev while",
+   "context": "a tour of inspection at once, but I cannot tear myself away from Sydney while the weather is so beautiful.” ⏎  ⏎ Willoughby had made up his m"
+  }
+ ]
+}
