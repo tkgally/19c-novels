@@ -4341,9 +4341,11 @@
    "images": 283,
    "setting": "England (London and countryside) and Ireland",
    "period": "Mid-18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_the-history-of-charlotte_mukins-isaac_1756: 283 images, _scandata.xml 0 Deletes, 0 pagination gaps, visually verified crisp 1756 type through p. 261 ending cleanly “FINIS.” followed by Crowder & Woodgate ads; uses long s). Rule 2: original English novel published 1756 (London: Printed for S. Crowder and H. Woodgate, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL12005888W) and Google Search (incl. Garland, Chawton, Broadview, Routledge, Oxford checks) show only the 1756 edition, microform, and a 2018 Creative Media Partners POD scan replica, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "slug": "sophia-shakespear-anon",
