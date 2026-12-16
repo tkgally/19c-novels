@@ -1,0 +1,110 @@
+{
+ "p0010": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "P<sc>rinted by</sc>",
+   "replace": "P<sc>rinted</sc> B<sc>y</sc>",
+   "draft": "P<sc>rinted by</sc>",
+   "verified": "P<sc>rinted</sc> B<sc>y</sc>",
+   "context": "he Minister of Agriculture. ⏎  ⏎ [[center]] OTTAWA: ⏎  ⏎ [[center]] P<sc>rinted by</sc> H<sc>unter</sc>, R<sc>ose</sc> & <sc>co</sc>. ⏎ "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "& <sc>co</sc>.",
+   "replace": "& C<sc>o</sc>.",
+   "draft": "& <sc>co</sc>.",
+   "verified": "& C<sc>o</sc>.",
+   "context": "P<sc>rinted</sc> B<sc>y</sc> H<sc>unter</sc>, R<sc>ose</sc> & <sc>co</sc>. ⏎ "
+  }
+ ],
+ "p0047": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "chief officer, who, for several minutes",
+   "replace": "chief officer, who, for, several minutes",
+   "draft": "er, who, for several min",
+   "verified": "er, who, for, several min",
+   "context": "-out for her. “What is it?” enquired Captain Morris, of the chief officer, who, for several minutes had been intently gazing through his glass at a small objec"
+  }
+ ],
+ "p0063": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "burning with impatience for an opportunity",
+   "replace": "burning with impatience an opportunity",
+   "draft": " impatience for an opportuni",
+   "verified": " impatience an opportuni",
+   "context": "ate of discipline; the men young, active, well-drilled, and burning with impatience for an opportunity of distinguishing themselves in the field, and earn the pro"
+  }
+ ],
+ "p0069": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "driving the tent pegs, and the",
+   "replace": "driving the tent vegs, and the",
+   "draft": "ng the tent pegs, and the",
+   "verified": "ng the tent vegs, and the",
+   "context": " curtain part of the tent. The noise made by the mallets in driving the tent pegs, and the ⏎ "
+  }
+ ],
+ "p0109": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "in no way interfering unless specially",
+   "replace": "in no way interfering, unless specially",
+   "draft": " interfering unless spec",
+   "verified": " interfering, unless spec",
+   "context": " them to make war on each other as they thought proper, and in no way interfering unless specially called on by some weaker Rajah for assistance and protectio"
+  }
+ ],
+ "p0125": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "He was putting away a few clouds",
+   "replace": "He was puffing away a few clouds",
+   "draft": "He was putting away a f",
+   "verified": "He was puffing away a f",
+   "context": "such was the position held by Herbert Grey in his regiment. He was putting away a few clouds of fragrant ⏎ "
+  }
+ ],
+ "p0161": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "in the the mazes of",
+   "replace": "in the mazes of",
+   "draft": "in the the mazes o",
+   "verified": "in the mazes o",
+   "context": "olicited and obtained her for my partner, and was soon lost in the the mazes of the dance. At the conclusion of the set I led my fair frien"
+  }
+ ],
+ "p0207": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "base our conversation. He seemed",
+   "replace": "base our conversaticn. He seemed",
+   "draft": "r conversation. He seemed",
+   "verified": "r conversaticn. He seemed",
+   "context": "p in London, had many topics of mutual interest on which to base our conversation. He seemed pleased with my manners, and gave me a <i>carte blanche</i>"
+  }
+ ],
+ "p0208": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "sun by the overhanging branches",
+   "replace": "sun by the over-hanging branches",
+   "draft": " by the overhanging bran",
+   "verified": " by the over-hanging bran",
+   "context": " screened from the bungalow and shaded from the heat of the sun by the overhanging branches of some mango and custard apple trees. He had given her a c"
+  }
+ ]
+}
