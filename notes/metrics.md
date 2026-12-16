@@ -210,3 +210,4 @@
 | 2026-12-15 | `baffled-conspirators-norris` | 1 | 282 | 38,961 | Pro+Fallback+Flash | 218 | 22 | 15 (13 verified, 2 draft; 9 worn-plate judge/Flash readings reverted on 3x crops; 4 `[[supplied]]`; 1-to-1 `_djvu` flagged `p0114` `préfer`) | 12 | PASS (0 fix, 0 waived) |
 | 2026-12-15 | `ela-delusions-of-the-heart-burke` | 1 | 237 | 28,170 | Pro+Fallback+Flash | 197 | 47 | 33 (overrode `p0183` false comma on crop; 6 direct fixes; `f↔s` & 1-to-1 `_djvu` clean) | 33 | PASS (0 fix, 0 waived) |
 | 2026-12-16 | `photograph-carmichael` | 1 | 184 | 36,925 | Pro+Flash | 0 | 5 | 5 (2 verified, 3 draft; 26 broken-ink ascender/i-dot/quote fixes on crops; `worddiff` 0 dropped) | 13 | PASS (0 fix, 0 waived) |
+| 2026-12-16 | `riches-and-poverty-barrell` | 1 | 215 | 30,026 | Pro+Flash | 0 | 14 | 7 (6 verified, 1 draft; 3 false Flash markup edits reverted on crops; `worddiff` 0 dropped) | 9 | PASS (0 fix, 0 waived) |

@@ -1,0 +1,64 @@
+{
+ "id": "riches-and-poverty-barrell",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "Riches and Poverty: A Tale",
+ "subtitle": "",
+ "short_title": "Riches and Poverty",
+ "authors": [
+  {
+   "name": "P. Barrell",
+   "sort": "Barrell, P."
+  }
+ ],
+ "place": "London",
+ "publisher": "Samuel Tipper and Joseph Robins",
+ "year": 1808,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Glamorganshire (Wales) and London",
+ "period": "Early nineteenth century (c. 1800s)",
+ "subjects": [
+  "epistolary novel",
+  "Wales",
+  "London",
+  "inheritance",
+  "courtship"
+ ],
+ "summary": "Published in London in 1808 by Miss Barrell, Riches and Poverty is an epistolary novel set in Glamorganshire and London. Amelia Herman lives at the Welsh cottage of her guardian Sir Edward Wybrow as the reputed heiress of an uncle in India. When she visits the Anselm family in London, her courtship with Albert Anselm and her friendships are tested after news arrives that her uncle has died and left his fortune elsewhere. Through thirty-one letters—interspersed with three inset poems and an inset moral tale—the novel traces Amelia’s poverty, her cousin Julia Wyart’s parallel reversals, and Sir Edward’s return.",
+ "source": {
+  "ia_identifier": "richespovertytal00barr",
+  "contributor": "Harry Ransom Center, University of Texas at Austin",
+  "hidden_leaves": [
+   0,
+   227
+  ]
+ },
+ "frontispiece": [
+  "p0006-1"
+ ],
+ "notes_on_text": [
+  "First published in 1808 in London for Samuel Tipper and Joseph Robins (printed by Mercier and Co.). The engraved frontispiece by I. Uwins and H. Meyer, dated April 1, 1808, spells the heroine’s name “Emilia,” whereas the printed text uses “Amelia.”",
+  "Nine unmistakable printer’s errors (such as “lengh” on p. 7, “be” for “he” on p. 38, “constitùted” on p. 103, “sinecrity” on p. 115, “coudescend” on p. 173, “accouut” on p. 180, “desigu” on p. 181, and “viscissitudes” on p. 212) are corrected in the reading editions and recorded with the printed readings in the JSON.",
+  "Early nineteenth-century spellings and punctuation (such as “shew,” “shewed,” “faulteringly,” “dependance,” “partizans,” “lilly,” and occasional unclosed quotation marks in dialogue) are preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  }
+ ]
+}
