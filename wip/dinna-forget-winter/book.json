@@ -7,8 +7,8 @@
  "short_title": "Dinna Forget",
  "authors": [
   {
-   "name": "John Strange Winter",
-   "sort": "Winter, John Strange",
+   "name": "John Strange Winter [Henrietta Eliza Vaughan Stannard]",
+   "sort": "Stannard, Henrietta Eliza Vaughan",
    "born": 1856,
    "died": 1911
   }
@@ -27,18 +27,28 @@
   "London",
   "family intrigue"
  ],
- "summary": "Published in 1890 under the pseudonym “John Strange Winter” by English novelist Henrietta Eliza Vaughan Stannard (1856–1911), Dinna Forget opens on the Essex coast near Colchester. Dorothy Strode, who lives at Greveligh Hall with her aunt Miss Dimsdale, meets army officer Richard “Dick” Aylmer, heir to the unscrupulous Lord Aylmer, while declining the attentions of neighbour David Stevenson. Following Miss Dimsdale’s sudden death, Dorothy and Dick marry secretly under an assumed name and settle in London. When Lord Aylmer arranges for Dick to be posted to Madras and attempts to separate the couple by intercepting their letters, Dorothy relies on her loyal servant Barbara and her friend Esther until Dick learns the truth and returns from India.",
+ "summary": "Published in 1890 under the pseudonym “John Strange Winter” by the English novelist Henrietta Eliza Vaughan Stannard (1856–1911), “Dinna Forget” opens near Colchester on the Essex coast, where Dorothy Strode lives at Graveleigh Hall with her aunt Miss Dimsdale. Dorothy meets army officer Richard “Dick” Aylmer, heir to Lord Aylmer, while declining the attentions of neighbour David Stevenson. After Miss Dimsdale’s sudden death, Dorothy and Dick marry secretly under an assumed name and settle in London. When Lord Aylmer arranges for Dick to be posted to Madras and attempts to separate the couple by intercepting their letters, Dorothy relies on her servant Barbara and her cousin Esther Brand until Dick learns of the deception and returns from India.",
  "source": {
   "ia_identifier": "dinnaforgetnovel00wint",
   "contributor": "Thomas Fisher Rare Book Library, University of Toronto",
   "hidden_leaves": [
    0,
+   6,
+   8,
+   10,
+   217,
    229
   ]
  },
- "omitted_from_reading": "The half-title, the printed table of contents, and the eight pages of publisher’s book advertisements at the end of the volume are in the JSON only. Third-party commercial product advertisements on the endpapers, front versos, rear leaves, and back cover are omitted.",
+ "keep_hyphens": [
+  "p0144",
+  "p0170"
+ ],
+ "omitted_from_reading": "The half-title, the printed table of contents, and the eight pages of Trischler and Company’s book advertisements at the end of the volume are in the JSON only. Third-party commercial product advertisements on the outer wrappers, endpapers, front versos (p0006, p0008, and p0010), and rear leaf p0217 are omitted.",
  "notes_on_text": [
-  "Published in 1890 under the pseudonym “John Strange Winter” (Henrietta Eliza Vaughan Stannard, 1856–1911)."
+  "Published in 1890 by Trischler and Company under the pseudonym “John Strange Winter” (Henrietta Eliza Vaughan Stannard, 1856–1911); the pictorial yellowback front cover is used here for the cover image. Running headers, bottom-right printer’s signatures, the repeated drop-head title above Chapter I on p. [9] (p0011), and the small royal coat of arms vignette on the non-reading advertisement leaf p0223 are omitted.",
+  "Because an automated recitation filter blocked direct model drafting, 202 of the 217 transcribed leaves (p0005, p0007, p0009, p0011–p0032, p0048–p0216, and p0218–p0225) were drafted via local Tesseract OCR corrected line by line against the scans by Gemini Pro (ocr_fallback.py); all 217 leaves underwent independent Gemini Flash second-pass proofreading, blind Gemini Pro judging, and magnified scan-crop verification.",
+  "Original 1890 spellings, rural Essex and Cockney dialect, and punctuation (including “countrie,” “’ansom,” “wiolets,” “or a should,” and “had laid”) are preserved as printed. Twenty-one unmistakable compositor errors verified on magnified scan crops are corrected in the reading editions and recorded with their printed readings in the JSON (including turned, dropped, or transposed letters, a digit “1” set for “I,” misplaced word spaces, a stray comma, wrong stops, two missing paragraph-end full stops on pp. 203 and 210, and missing or wrong-style quotation marks). On p. 31 (p0033), two ink-lost letters in “barrack” are supplied from context; on leaf p0155–p0156 (pp. 153–154), a vertical paper fold in the scanned copy pinches a narrow column of letters, which are restored from the surrounding stroke shapes and context."
  ],
  "history": [
   {
