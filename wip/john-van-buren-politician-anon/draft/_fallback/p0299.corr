@@ -1,7 +1,0 @@
-{"find": "[[page ?]]\n\n“~\n\nJohn Van Buren,»Politician\n\nwas: Daniel", "replace": "[[page ?]]\n\n[[cont]]was: Daniel"}
-{"find": "sixty- three assemblymen, total, seventy nine.", "replace": "sixty-three assemblymen, total, seventy-nine."}
-{"find": "March next,’ announced", "replace": "March next,” announced"}
-{"find": "lieutenant-governor.\n\nThat evening", "replace": "lieutenant-governor.\n\n[[break]]\n\nThat evening"}
-{"find": "their greeting, ‘“‘T said you", "replace": "their greeting, “I said you"}
-{"find": "““You are victorious also,’’ said", "replace": "“You are victorious also,” said"}
-{"find": "\n\nTHE END", "replace": "\n\n[[center]] THE END"}
