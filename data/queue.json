@@ -4294,8 +4294,9 @@
       "images": 408,
       "setting": "London fashionable society and English country estates",
       "period": "Early 19th century (Regency)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-16: Rule 1: complete 2-volume 650 ppi University of Connecticut Libraries scan on IA with _jp2.zip (manoffashiontale01gunn: 206 images, 0 gaps, 0 Deletes, Vol. I ending cleanly “END OF THE FIRST VOLUME.” on p. 179; manoffashiontale02gunn: 202 images, 0 gaps, 2 Deletes on leaves 18–19 verified to fall between printed p. 7 [leaf 17] and p. 8 [leaf 20] with zero missing text, Vol. II ending cleanly “THE END.” on p. 182 followed by M. Jones catalogue; visually verified crisp 1815 Regency type). Rule 2: original English novel published 1815 (London: Printed for M. Jones, 2 vols.; by Elizabeth Gunning [Plunkett], 1769–1823). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL17000249W, OL32890885W) and Google Search (incl. Garland & Valancourt checks) show only 1815 editions and 2018 Forgotten Books POD scan replicas, no post-1914 trade or scholarly print edition. Rule 5: Elizabeth Gunning (1769–1823) died >70 years ago."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-16: Rule 1: complete 2-volume 650 ppi University of Connecticut Libraries scan on IA with _jp2.zip (manoffashiontale01gunn: 206 images, 0 gaps, 0 Deletes, Vol. I ending cleanly “END OF THE FIRST VOLUME.” on p. 179; manoffashiontale02gunn: 202 images, 0 gaps, 2 Deletes on leaves 18–19 verified to fall between printed p. 7 [leaf 17] and p. 8 [leaf 20] with zero missing text, Vol. II ending cleanly “THE END.” on p. 182 followed by M. Jones catalogue; visually verified crisp 1815 Regency type). Rule 2: original English novel published 1815 (London: Printed for M. Jones, 2 vols.; by Elizabeth Gunning [Plunkett], 1769–1823). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL17000249W, OL32890885W) and Google Search (incl. Garland & Valancourt checks) show only 1815 editions and 2018 Forgotten Books POD scan replicas, no post-1914 trade or scholarly print edition. Rule 5: Elizabeth Gunning (1769–1823) died >70 years ago.",
+      "started": "2026-12-16"
     },
     {
       "slug": "emilia-de-st-aubigne-burke",
@@ -4333,8 +4334,9 @@
       "images": 205,
       "setting": "London, the English countryside, and Venice",
       "period": "Mid-18th century",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_the-history-of-sophia-sh_1753: 205 images, _scandata.xml 0 Deletes, _page_numbers.json continuous pp. 18–200 with 0 gaps, visually verified crisp title page [London: Printed and sold by W. Reeve, H. Slater, and at the Printing-Office in Hind-Court, Fleet-Street, M.DCC.LIII.] and body pages, ending cleanly on p. 200; uses long s). Rule 2: original English novel published 1753 (1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL18088244W, OL17003253M) and Google Search (incl. Garland, Chawton, Broadview, Routledge, Oxford, Valancourt checks) show only the 1753 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_the-history-of-sophia-sh_1753: 205 images, _scandata.xml 0 Deletes, _page_numbers.json continuous pp. 18–200 with 0 gaps, visually verified crisp title page [London: Printed and sold by W. Reeve, H. Slater, and at the Printing-Office in Hind-Court, Fleet-Street, M.DCC.LIII.] and body pages, ending cleanly on p. 200; uses long s). Rule 2: original English novel published 1753 (1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL18088244W, OL17003253M) and Google Search (incl. Garland, Chawton, Broadview, Routledge, Oxford, Valancourt checks) show only the 1753 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met).",
+      "started": "2026-12-16"
     }
   ],
   "rejected": [
