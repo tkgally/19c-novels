@@ -1,0 +1,3 @@
+judge gemini-pro: 4 spots on 4 pages: {'verified': 2, 'draft': 2}
+p0323 #1 [draft, sure: high] draft 'being condemmned to be' | verified 'being condemned to be' | judge reads 'being condemmned to be'
+p0339 #1 [draft, sure: high] draft 'P<sc>rinted</sc> B<sc>y</sc> S<sc>' | verified 'P<sc>rinted by</sc> S<sc>' | judge reads 'P<sc>rinted</sc> B<sc>y</sc> S<sc>'

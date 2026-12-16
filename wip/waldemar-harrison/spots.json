@@ -1,0 +1,46 @@
+{
+ "p0022": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "asked the stranger.",
+   "replace": "asked the stranger.”",
+   "draft": "he stranger.",
+   "verified": "he stranger.”",
+   "context": "ndenhausen discover the attachment between the young folk?” asked the stranger. ⏎  ⏎ “Yes,” answered the other, “he was, accidentally, an unsee"
+  }
+ ],
+ "p0053": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "spoke of his connexions or country",
+   "replace": "spoke of his connections or country",
+   "draft": "of his connexions or coun",
+   "verified": "of his connections or coun",
+   "context": "nt of himself on his return. He never divulged his name, or spoke of his connexions or country; but he had the air of a foreigner, and was commonly believ"
+  }
+ ],
+ "p0323": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "being condemmned to be",
+   "replace": "being condemned to be",
+   "draft": "being condemmned to be",
+   "verified": "being condemned to be",
+   "context": "emand the precedency of age.” ⏎  ⏎ Another, in reference to his being condemmned to be torn to pieces, said, with equal piety and fortitude, “Gent"
+  }
+ ],
+ "p0339": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "P<sc>rinted</sc> B<sc>y</sc> S<sc>tewart",
+   "replace": "P<sc>rinted by</sc> S<sc>tewart",
+   "draft": "P<sc>rinted</sc> B<sc>y</sc> S<sc>",
+   "verified": "P<sc>rinted by</sc> S<sc>",
+   "context": "uth-like bodily strength.” ⏎  ⏎ [[center]] THE END. ⏎  ⏎ [[center]] P<sc>rinted</sc> B<sc>y</sc> S<sc>tewart and</sc> C<sc>o</sc>., O<sc>ld</sc> B<sc>ailey</sc>. ⏎ "
+  }
+ ]
+}
