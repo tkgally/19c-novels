@@ -1,0 +1,46 @@
+{
+ "p0114": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "and he ought to have deterred",
+   "replace": "and this ought to have deterred",
+   "draft": "and he ought to ha",
+   "verified": "and this ought to ha",
+   "context": "gave me proofs of the most sincere and affectionate regard; and he ought to have deterred me from that which I could no longer conceal from myself, w"
+  }
+ ],
+ "p1009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "F<sc>or</sc>",
+   "replace": "<sc>for</sc>",
+   "draft": "F<sc>or</sc>",
+   "verified": "<sc>for</sc>",
+   "context": "NG. ⏎  ⏎ [[center]] <i>LONDON:</i> ⏎  ⏎ [[center]] P<sc>rinted</sc> F<sc>or</sc> M. J<sc>ones</sc>, 5, N<sc>ewgate</sc> S<sc>treet</sc>. ⏎  ⏎ [["
+  }
+ ],
+ "p1081": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "L<sc>etter</sc> T<sc>o</sc> S<sc>eraphina</sc>.",
+   "replace": "L<sc>etter</sc> <sc>to</sc> S<sc>eraphina</sc>.",
+   "draft": ">etter</sc> T<sc>o</sc> S<sc>",
+   "verified": ">etter</sc> <sc>to</sc> S<sc>",
+   "context": " the letter, which was to the following effect. ⏎  ⏎ [[center]] L<sc>etter</sc> T<sc>o</sc> S<sc>eraphina</sc>. ⏎  ⏎ “You know, adorable Seraphina, how great my love is for yo"
+  }
+ ],
+ "p1143": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "passion of avarice.",
+   "replace": "passion of avarice,",
+   "draft": "n of avarice.",
+   "verified": "n of avarice,",
+   "context": "ecies of enjoyment, I became the prey of a new passion, the passion of avarice. ⏎  ⏎ Although I have only now mentioned this change in my mind,"
+  }
+ ]
+}
