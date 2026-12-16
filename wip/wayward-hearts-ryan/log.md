@@ -4,7 +4,7 @@ IA: `waywardheartsnov00ryan` (University of Illinois Urbana-Champaign; 330 leave
 Eligibility: checked 2026-12-16: complete 500 ppi UIUC scan on IA (`_jp2.zip`), original English novel published 1900 by Digby, Long & Co. (London, 1 vol., printed by Colston & Coy. Ltd., Edinburgh), no free digital reading edition elsewhere, no post-1914 print edition, pre-1914 public domain rule met.
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, Drive cached, cover cropped, draft batches prepared) | Next step: Pro draft transcription (13 batches, `p0007`–`p0308`).
+Stage reached: Stage 4 complete (`book.json`, spot-reads, `worddiff.py`, and preflight cleanup passing with `0 to fix`, `0 waived` under `--skip-epubcheck --skip-odt`) | Next step: full `preflight.py` (with `epubcheck` and LibreOffice ODT), HTML visual check, and `publish.py`.
 
 ## Page map
 - `p0000`: colour card (hidden in `_scandata.xml`)
@@ -49,12 +49,23 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`), scandata `cr
 ## Decisions
 - Excluded front publisher’s advertisement (`p0006`) and separate 16-page March 1900 Digby, Long & Co. catalogue (`p0309`–`p0324`) from transcription; `--pages p0007-p0308` (302 leaves, 13 batches of 25).
 - Cover image cropped from full-colour front cover `p0001` (605×1000 px, clearly readable black lettering on green cloth). No illustrations or ornaments in the volume.
-- Typography notes: single quotation marks (`‘…’`) for dialogue throughout; British honorifics without periods (`Mr`, `Mrs`); turned-comma `M‘Mahon`; italic running heads (verso *Wayward Hearts*, recto chapter title); bottom-centered folios on chapter openings (signature `A` on p. 1); verse epigraphs on every chapter opening; small-caps opening words on chapters.
+- Typography notes: single quotation marks (`‘…’`) for dialogue throughout; British honorifics without periods (`Mr`, `Mrs`); turned-comma `M‘Mahon`; italic running heads (verso *Wayward Hearts*, recto chapter title); bottom-centered folios on chapter openings (signature `A` on p. 1); verse epigraphs on every chapter opening; small-caps opening words on chapters (Ch. V `p0080` opens `‘You` in upper-and-lower case as printed).
+- Stage 4 checks (2026-12-16):
+  - Verified all 3 Flash `[[cont]]` edits (`p0062` removed, `p0156` added, `p0279` added) against full scans of both sides of each break (`p0061`–`p0062`, `p0155`–`p0156`, `p0278`–`p0279`) — all 3 confirmed correct.
+  - Verified `p0121` (`lasses` then `lassies`) and all 5 draft `[[corr]]` markers (`p0038`, `p0115`, `p0129`, `p0131`, `p0199`) on magnified crops.
+  - Confirmed all 15 page-break hyphen joins (including preflight-flagged `p0015` `deliciously`, `p0109` `concerned`, `p0188` `weakness`) are solid unhyphenated words (`keep_hyphens` empty).
+  - Checked `accents` (`À`/`à` on `p0009` and `p0135`), `contents` (`p0011` printed `X. ADDIES’ WISH` and `IX. WANDERINGS` kept as printed and noted in `notes_on_text`), all 18 chapter openings and verse epigraphs, dialect letters (`p0237`–`p0239`), Irish dialect (`p0203` `sucond`, `p0204` `ahorra`, `p0209` `kipt`, `lav’ng`), `p0285` (`trys`), and `p0308` (`THE END` + Colston colophon).
+  - Added 13 additional scan-verified `[[corr]]` fixes (18 total across 16 leaves): `p0017` (`truth,|truth,’`), `p0020` (`awoke|‘awoke`, `Louie.|Louie.’`), `p0065` (`finished?|finished?’`, `arrive.|arrive.’`), `p0132` (`it|it’`), `p0133` (`”|’`), `p0244` (`blossoms. ‘Oh,|blossoms. Oh,`), `p0250` (`begin.|begin.’`), `p0261` (`in in|in`), `p0264` (`seventeen,|seventeen,’`), `p0271` (`also. ‘And|also. And`), and `p0293` (`a a|a`).
+  - Finalized `book.json` metadata (`divisions`: `front` `p0007`, `titlepage` `p0009`, `contents` `p0011`; factual 99-word `summary` grounded in the text—removed unsupported “near Cork” reference).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Setup & Drive cache | 2026-12-16 | — | 330 leaves | 8 zip parts (62.1 MB) uploaded to Drive folder `1Fzyazkxdzcqfjo0DJRmzlDB9uULC4oXV`; `prepare-draft` created 13 batches for `p0007`–`p0308` |
+| Draft | 2026-12-16 | `gemini-pro` | `p0007`–`p0308` (302 leaves) | 0 recitation blocks |
+| Verify | 2026-12-16 | `gemini-flash` | `p0007`–`p0308` (302 leaves) | 4 changes proposed (3 `[[cont]]` markup edits, 1 word spot `p0121`) |
+| Judge | 2026-12-16 | `gemini-pro` | `p0121` (1 spot) | 1/1 verdict (`verified`: `lassies`, high certainty) |
+| Stage 4 cleanup & preflight | 2026-12-16 | — | 302 leaves | `worddiff.py`: `djvu=58267 ours=50549 flagged=7` (0 dropped text; all 7 front/catalogue/running-head OCR noise); 18 `[[corr]]` total; 49,440 reading words (49,532 JSON words); `preflight --skip-epubcheck --skip-odt`: `0 to fix, 0 waived` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

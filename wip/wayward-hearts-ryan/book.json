@@ -15,15 +15,15 @@
  "publisher": "Digby, Long & Co.",
  "year": 1900,
  "edition_statement": "First edition",
- "setting": "Southern Ireland, Dublin, London, and Paris",
- "period": "Late nineteenth century",
+ "setting": "Southern Ireland, Dublin, London, Paris, and New York",
+ "period": "Nineteenth century",
  "subjects": [
   "Irish country life",
   "coming of age",
   "courtship",
   "family"
  ],
- "summary": "Set mainly among neighbouring country houses near Cork in southern Ireland, Darby Ryan’s 1900 novel follows the children of three families—the Greys of the old Manor, the O’Connors of Oakland Hall, and the M’Mahons of Crag Castle—along with the Plunketts and Fitzpatricks, from childhood into adulthood. Their diverging paths through Dublin, London, Paris, and the Irish countryside trace ambition, estrangement, loss, and enduring affection.",
+ "summary": "Published in 1900, Darby Ryan’s novel opens on the southern coast of Ireland among neighbouring country houses—the Greys at the old Manor, the O’Connors at Oakland Hall, and the M’Mahons at Crag Castle—along with the Plunketts and Fitzpatricks, following their children over seventeen years into adulthood. Addie Grey studies in Paris before returning home in failing health; Harry flees to New York before returning to Ireland, while his brother Louie dies at college in France; Helen Plunkett pursues a fashionable London marriage before reconciling with Captain Hugh Fitzpatrick; and Ernest M’Mahon marries Nannie O’Connor while Harry marries Nina M’Mahon.",
  "source": {
   "ia_identifier": "waywardheartsnov00ryan",
   "contributor": "University of Illinois Urbana-Champaign",
@@ -32,8 +32,13 @@
    329
   ]
  },
- "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only; the publisher’s advertisements at the front and back are omitted.",
- "notes_on_text": [],
+ "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only; the publisher’s advertisement at the front and the sixteen-page supplementary catalogue at the end of the volume are omitted.",
+ "notes_on_text": [
+  "Transcribed from the 1900 first edition (London: Digby, Long & Co., printed by Colston & Coy. Ltd., Edinburgh).",
+  "The novel’s single quotation marks for dialogue, turned commas in “M‘Mahon,” unpunctuated honorifics (“Mr,” “Mrs”), dialect spellings (including Irish dialect in Chapters XI and XIV), and original British spellings (such as “trys,” “elfs,” “naïvetely,” and “shovelled”) are kept as printed.",
+  "Eighteen unmistakable printer’s errors across sixteen pages—a dropped letter, a wrong letter, two repeated words, thirteen single-quotation-mark errors, and a wrong-style closing double quotation mark on p. 121—are corrected in the reading editions and recorded with their printed readings in the JSON edition.",
+  "In the printed table of contents (pp. vii–viii), Chapter X is misprinted “ADDIES’ WISH” and Chapter XI is misnumbered “IX. WANDERINGS.”"
+ ],
  "history": [
   {
    "version": 1,
