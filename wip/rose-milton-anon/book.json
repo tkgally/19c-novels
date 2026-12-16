@@ -1,0 +1,68 @@
+{
+ "id": "rose-milton-anon",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "Rose Milton",
+ "subtitle": "A Romance",
+ "short_title": "Rose Milton",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "Parry and McMillan",
+ "year": 1855,
+ "edition_statement": "First edition",
+ "setting": "American South (Afton)",
+ "period": "Mid-nineteenth century",
+ "subjects": [
+  "Southern society",
+  "duelling",
+  "courtship",
+  "gossip and slander"
+ ],
+ "summary": "Set in the opulent society of the American South, Rose Milton follows narrator Henry Lexington through the courtships, social rivalries, literary conversations, and points of honor among the young men and women of Afton. Written to portray the evils of dissipation and duelling, the novel centers on Rose Milton, Fanny Walsingham, Plantagenet, and Hamilton as rumor and wounded pride threaten to end in bloodshed.",
+ "source": {
+  "ia_identifier": "rosemiltonromanc00unse",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   285
+  ]
+ },
+ "omitted_from_reading": "The copyright notice and the bound-in paper wrapper cover and rear advertisement are excluded from the reading edition.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface"
+  },
+  {
+   "at": "p0011",
+   "kind": "body"
+  }
+ ]
+}

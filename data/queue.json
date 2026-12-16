@@ -4277,8 +4277,9 @@
    "images": 286,
    "setting": "The American South (Afton and surrounding estates)",
    "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (rosemiltonromanc00unse: 286 images, _page_numbers.json continuous pp. 3–274 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END.” on p. 274 followed by Parry & McMillan catalogue; visually verified crisp typography). Rule 2: original English romance novel published 1855 (Philadelphia: Parry and McMillan, 1 vol., dedicated to Thaddeus Sanford of Mobile). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL17715214W; OL39407006W is a 1967/1970 Lost Cause Press / Research Publications Wright American Fiction microform) and Google Search show no post-1914 trade or scholarly print edition. Rule 5: published before 1914 (pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (rosemiltonromanc00unse: 286 images, _page_numbers.json continuous pp. 3–274 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END.” on p. 274 followed by Parry & McMillan catalogue; visually verified crisp typography). Rule 2: original English romance novel published 1855 (Philadelphia: Parry and McMillan, 1 vol., dedicated to Thaddeus Sanford of Mobile). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL17715214W; OL39407006W is a 1967/1970 Lost Cause Press / Research Publications Wright American Fiction microform) and Google Search show no post-1914 trade or scholarly print edition. Rule 5: published before 1914 (pre-1914 rule met).",
+   "started": "2026-12-16"
   },
   {
    "slug": "man-of-fashion-gunning",
