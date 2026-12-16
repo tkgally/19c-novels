@@ -1,5 +1,0 @@
-judge gemini-pro: 6 spots on 5 pages: {'verified': 2, 'draft': 4}
-p0054 #1 [draft, sure: high] draft 'or a general,”' | verified 'or a general.”' | judge reads 'or a general,”'
-p0091 #1 [draft, sure: high] draft 'umblin’ out ’o broken' | verified 'umblin’ out o’ broken' | judge reads 'umblin’ out ’o broken'
-p0150 #1 [draft, sure: high] draft '[[center]] T<sc>he</sc> E<sc>nd</sc>.' | verified '[[center]] THE END.' | judge reads '[[center]] T<sc>he</sc> E<sc>nd</sc>.'
-p0150 #2 [draft, sure: high] draft '[[center]] W<sc>ard</sc>, L<sc>ock</sc>, A<sc>nd</sc> C<sc>o</sc>., L<sc>ondon</sc> A<sc>nd</sc> N<sc>ew</sc> Y<sc>ork</sc>.' | verified '[[center]] WARD, LOCK, AND CO., LONDON AND NEW YORK.' | judge reads '[[center]] W<sc>ard</sc>, L<sc>ock</sc>, A<sc>nd</sc> C<sc>o</sc>., L<sc>ondon</sc> A<sc>nd</sc> N<sc>ew</sc> Y<sc>ork</sc>.'
