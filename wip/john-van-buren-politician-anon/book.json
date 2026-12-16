@@ -16,8 +16,8 @@
  "year": 1905,
  "volumes": 1,
  "edition_statement": "First edition",
- "setting": "New York City and Albany, New York",
- "period": "Early 20th century",
+ "setting": "New York City, Albany, and Schenectady, New York",
+ "period": "Early 20th century (c. 1900s)",
  "subjects": [
   "New York City politics",
   "Tammany Hall",
@@ -25,14 +25,26 @@
   "Albany",
   "political fiction"
  ],
- "summary": "John Van Buren, a young Democratic lawyer from Schenectady, falls in with a returning Tammany Hall delegation and is drawn into New York City and state politics. Under the patronage of Tammany boss Mr. Coulter, police-court magistrate Judge Murphy, and political operatives in Manhattan and Albany, he enters the state assembly and navigates district clubs, legislative lobbying, municipal elections, and a closely contested United States Senate race, while courting the daughter of veteran party strategist Senator Daniel Marlow.",
+ "summary": "Published anonymously in 1905, “John Van Buren, Politician” follows John Van Buren, a young Democratic lawyer from Schenectady, who falls in with a returning Tammany Hall delegation and is drawn into New York City and state politics. Under the patronage of Tammany boss Mr. Coulter, police-court magistrate Judge Murphy, and Commissioner Mahoney, he enters the state assembly and later the state senate, navigating district clubs, legislative lobbying, municipal elections, and a closely contested United States Senate race while courting the daughter of veteran party strategist Senator Daniel Marlow.",
  "source": {
   "ia_identifier": "johnvanburenpoli00newy",
   "contributor": "University of California Libraries (UCLA)",
   "hidden_leaves": [0, 305, 306, 307, 308, 309]
  },
+ "ornaments": [
+  "p0007-1"
+ ],
+ "keep_hyphens": [
+  "p0040",
+  "p0206"
+ ],
  "omitted_from_reading": "The copyright notice and fly-title are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Transcribed from the March 1905 Harper & Brothers first edition (New York and London), using the University of California Libraries (UCLA) scan at the Internet Archive.",
+  "The novel’s American spellings, period compounds (such as “to-day,” “opera-house,” “street-sweeper,” and “law-office”), New York Bowery and Irish dialect passages, and original punctuation are retained as printed.",
+  "Thirteen unmistakable printer’s errors in the 1905 edition (on twelve pages) are corrected in the reading editions and preserved with their original printed forms in the JSON: a missing period after “proudly” (p. 41, leaf p0051), a stray opening quotation mark before “What an opportunity” (p. 64, leaf p0074), a stray closing quotation mark after “boss.” (p. 97, leaf p0107), “Schnectady” for “Schenectady” (p. 98, leaf p0108), “arirved” and “Declaraton” (p. 104, leaf p0114), “continouus” (p. 112, leaf p0122), “enthusias mand” for “enthusiasm and” (p. 142, leaf p0152), a missing closing quotation mark after “unanimous.” (p. 166, leaf p0176), a missing opening quotation mark before “I’m through.” (p. 169, leaf p0179), “known” for “know” (p. 186, leaf p0196), a missing period after “fingers” (p. 239, leaf p0249), and a missing closing quotation mark after “sick list.” (p. 277, leaf p0287).",
+  "Two hundred eighty-nine of the 293 transcribed leaves (p0011–p0299) that an automated output filter blocked during direct drafting were transcribed via local Tesseract OCR and proofread against the page scans with Gemini Pro JSONL corrections, while leaves p0007–p0010 were drafted directly by Gemini Pro; all 293 leaves then underwent independent Gemini Flash second-pass proofreading, blind Gemini Pro adjudication, a full-book word-stream comparison against Internet Archive OCR, and magnified scan-crop verification."
+ ],
  "history": [
   {
    "version": 1,
