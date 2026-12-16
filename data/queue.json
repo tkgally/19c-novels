@@ -4365,6 +4365,156 @@
    "started": "2026-12-16",
    "version": 1,
    "published": "2026-12-16"
+  },
+  {
+   "slug": "artless-lovers-anon",
+   "title": "The Artless Lovers: A Novel",
+   "author": "Anonymous",
+   "year": 1768,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-artless-lovers-a-no_1768_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-artless-lovers-a-no_1768_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-artless-lovers-a-no_1768_2"
+    }
+   ],
+   "images": 576,
+   "setting": "London and the English countryside",
+   "period": "Mid-18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 2-volume 800 ppi BIM microfilm scans on IA with _jp2.zip (Vol. I bim_eighteenth-century_the-artless-lovers-a-no_1768_1: 279 images, 0 _scandata.xml Deletes, 0 page-number gaps; Vol. II bim_eighteenth-century_the-artless-lovers-a-no_1768_2: 297 images, 0 _scandata.xml Deletes, 0 page-number gaps, ending cleanly with Lucy Wentworth’s final letter and P.S. on p. 293; uses long s). Rule 2: original English epistolary novel published 1768 (London, 2 vols.; “In a series of letters from Miss Lucy Wheatly in town, to Miss Annabell Grierson in the country”). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (listed in subscription Gale ECCO only, which does not disqualify). Rule 4: Google Search (incl. Valancourt and Garland checks) shows only the 1768 edition; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "unfashionable-wife-anon",
+   "title": "The Unfashionable Wife: A Novel",
+   "author": "Anonymous",
+   "year": 1772,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-unfashionable-wife-_1772_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-unfashionable-wife-_1772_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-unfashionable-wife-_1772_2"
+    }
+   ],
+   "images": 498,
+   "setting": "London and the English countryside",
+   "period": "Late 18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 2-volume 800 ppi BIM microfilm scans on IA with _jp2.zip (Vol. I bim_eighteenth-century_the-unfashionable-wife-_1772_1: 248 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–237 with 0 gaps, ending “The END of the FIRST VOLUME.”; Vol. II bim_eighteenth-century_the-unfashionable-wife-_1772_2: 250 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–239 with 0 gaps, ending cleanly on p. 240 before T. Lowndes’s back catalogue; uses long s). Rule 2: original English epistolary novel published 1772 (London: Printed for T. Lowndes, 2 vols.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google search. Rule 4: Google Search (incl. Valancourt and Garland checks) shows only the 1772 edition; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "true-charity-anon",
+   "title": "True Charity; or, A Tale of the Year 1800",
+   "author": "Anonymous",
+   "year": 1827,
+   "volumes": 1,
+   "ia": "truecharityortal00londiala",
+   "images": 252,
+   "setting": "England",
+   "period": "Turn of the 19th century (1800)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 600 ppi University of California Libraries scan on IA with _jp2.zip (truecharityortal00londiala: 252 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–227 with 0 gaps, ending cleanly “FINIS.” on p. 227). Rule 2: original English novel published 1827 (London: Printed for Poole and Edwards, 1 vol.; “By the Author of ‘Moral Tales’”). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“principal events of my life are one”: 0 hits). Rule 4: Google Search shows only modern POD scan replicas; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "emigrant-leigh",
+   "title": "The Emigrant: A Tale of Australia",
+   "author": "W. H. Leigh",
+   "year": 1847,
+   "volumes": 1,
+   "ia": "emigranttaleofau00leig",
+   "images": 246,
+   "setting": "England and colonial Australia (Sydney and South Australia)",
+   "period": "Early 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (emigranttaleofau00leig: 246 images, _page_numbers.json continuous pp. 10–227 with 0 gaps, _scandata.xml Deletes only on unnumbered cover/endpaper leaves 0, 232, 233, 245, ending cleanly “THE END.” on p. 227). Rule 2: original English novel published 1847 (London: Simmonds, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“wended his way towards the spot where he had left Moss”: 0 hits). Rule 4: Google Search shows no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "victoire-clemmer",
+   "title": "Victoire: A Novel",
+   "author": "Mary Clemmer",
+   "year": 1864,
+   "volumes": 1,
+   "ia": "victoirenovel00clemiala",
+   "images": 404,
+   "setting": "New York and France",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (victoirenovel00clemiala: 404 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 9–391 with 0 gaps, ending cleanly “THE END.” before Carleton’s back advertisements). Rule 2: original English novel published 1864 (New York: Carleton, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“deriding with quiet arrogance his manly proffer”: 0 hits). Rule 4: Google Search shows only Kessinger/POD facsimile reprints; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (Mary Clemmer Ames, 1839–1884; pre-1914 rule met)."
+  },
+  {
+   "slug": "in-bonds-preston",
+   "title": "In Bonds: A Novel",
+   "author": "Laura Preston",
+   "year": 1867,
+   "volumes": 1,
+   "ia": "inbondsnovel00presrich",
+   "images": 268,
+   "setting": "California and the American South",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (inbondsnovel00presrich: 268 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 8–247 with 0 gaps, ending cleanly with Chapter XLIV “Conclusion” on pp. 247–248 before publisher advertisements). Rule 2: original English novel published 1867 (San Francisco: A. Roman & Co., 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“staggered blindly into a chair, thinking this must be the worst”: 0 hits). Rule 4: Google Search shows only Kessinger, Hansebooks, Forgotten Books, and Legare Street Press POD scan replicas; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "behind-the-arras-neville",
+   "title": "Behind the Arras: A Novel",
+   "author": "Constance Maude Neville",
+   "year": 1877,
+   "volumes": 1,
+   "ia": "behindarrasnovel00nevirich",
+   "images": 276,
+   "setting": "San Francisco and England",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (behindarrasnovel00nevirich: 276 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 9–251 with 0 gaps, ending cleanly “…stood and listened thus—BEHIND THE ARRAS?” on p. 251). Rule 2: original English novel published 1877 (San Francisco: A. L. Bancroft and Company, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv; PG #18242 is an unrelated Bliss Carman poetry book of the same title), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“would be set flying of Dunraven’s exploits in a gambling-house”: 0 hits). Rule 4: Google Search shows only Kessinger Publishing POD facsimile; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "proud-dishonor-holtzmeyer",
+   "title": "A Proud Dishonor: A Novel",
+   "author": "Genie Holtzmeyer",
+   "year": 1889,
+   "volumes": 1,
+   "ia": "prouddishonornov00rose",
+   "images": 304,
+   "setting": "New York and England",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (prouddishonornov00rose: 304 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 6–273 with 0 gaps, ending cleanly “THE END.” on p. 273 before A. L. Burt’s back advertisements). Rule 2: original English novel published 1889 (New York: A. L. Burt, 1 vol.; by Genie Holtzmeyer [Mrs. Sydney Rosenfeld]). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“seem to know the words before I look at them” “Proud Dishonor”: 0 hits). Rule 4: Google Search shows no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "death-trust-halstead",
+   "title": "The Death Trust: A Novel",
+   "author": "Ada L. Halstead",
+   "year": 1889,
+   "volumes": 1,
+   "ia": "deathtrustnovel00halsrich",
+   "images": 342,
+   "setting": "Boston, San Francisco, and an American country estate (Deverell Hall)",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (deathtrustnovel00halsrich: 342 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–317 with 0 gaps, ending cleanly on p. 318 with Chapter XXXVIII “Light Through Night”). Rule 2: original English novel published 1889 (Boston and San Francisco: Published by the author, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“atmosphere, though pure, and fragrant with the breath of flowers, was often stifling”: 0 hits). Rule 4: Google Search shows only Hansebooks and Kessinger POD facsimile reprints; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "caverns-of-crail-spivey",
+   "title": "The Caverns of Crail: A Novel",
+   "author": "Thomas Sawyer Spivey",
+   "year": 1912,
+   "volumes": 1,
+   "ia": "cavernsofcrail00spiviala",
+   "images": 320,
+   "setting": "An ancient mythical realm (Baleria and the Caverns of Crail)",
+   "period": "Ancient / mythical antiquity",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (cavernsofcrail00spiviala: 320 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 9–307 with 0 gaps, ending cleanly on p. 307 with Chapter XIX “Cyaxares Becomes Sapor”). Rule 2: original English novel published 1912 (New York: The Cosmopolitan Press, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“At this speech by Cyaxares, all the priests raised their hands”: 0 hits). Rule 4: Google Search shows only Forgotten Books and POD facsimile reprints; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (Thomas Sawyer Spivey, 1856–1938; pre-1914 rule met)."
   }
  ],
  "rejected": [
@@ -5395,6 +5545,20 @@
    "year": 1791,
    "ia": "bim_eighteenth-century_the-chateau-de-myrelle-_1791",
    "why": "Rule 2 (checked 2026-12-16): preface explicitly states that the groundwork derives its origin from a French romance; excluded to avoid adaptation/translation ambiguity."
+  },
+  {
+   "title": "Helen Halsey; or, The Swamp State of Conelachita: A Tale of the Borders",
+   "author": "William Gilmore Simms",
+   "year": 1845,
+   "ia": "helenhalsey00simmrich",
+   "why": "Rule 4 (checked 2026-12-16): modern scholarly print edition published by University of Arkansas Press (Arkansas Edition, ISBN 9781557285140 / 9781610751827)."
+  },
+  {
+   "title": "Stolen America",
+   "author": "Isobel Henderson Floyd",
+   "year": 1890,
+   "ia": "stolenamericaano00floy",
+   "why": "Rule 4 (checked 2026-12-16): modern scholarly edition edited and published by Jonathan Land Evans (2020)."
   }
  ]
 }
