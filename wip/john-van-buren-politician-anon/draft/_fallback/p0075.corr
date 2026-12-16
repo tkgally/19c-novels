@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nJohn Van Buren, Politician\n\nsome other name", "replace": "[[page 65]]\n\n[[cont]]some other name"}
+{"find": "about the hall?’ asked Van Buren.", "replace": "about the hall?” asked Van Buren."}
+{"find": "handy man, and he'll be his", "replace": "handy man, and he’ll be his"}
+{"find": "main receptionroom and, seating", "replace": "main reception-room and, seating"}
+{"find": "Mr. Coulter to\n\n65", "replace": "Mr. Coulter to"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nJohn Van Buren, Politician\n\n“The dress", "replace": "[[page 198]]\n\n“The dress"}
+{"find": "Van Buren. ‘In a district", "replace": "Van Buren. “In a district"}
+{"find": "senator. “Tt is the mass", "replace": "senator. “It is the mass"}
+{"find": "Van Buren—‘‘the power", "replace": "Van Buren—“the power"}
+{"find": "trouble I found,’ said", "replace": "trouble I found,” said"}
+{"find": "think they've discharged", "replace": "think they’ve discharged"}
+{"find": "“That's entirely true,”", "replace": "“That’s entirely true,”"}
+{"find": "‘Maybe their wives had something to do with it,”’ queried Miss Marlow. “‘Weren’t there women present at the mass-meeting?”’\n\n198", "replace": "“Maybe their wives had something to do with it,” queried Miss Marlow. “Weren’t there women present at the mass-meeting?”"}

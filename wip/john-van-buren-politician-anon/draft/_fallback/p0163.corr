@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nJohn Van Buren, Politician\n\npolitics to keep", "replace": "[[page ?]]\n\n[[cont]]politics to keep"}
+{"find": "Mr. Breck,’’ said", "replace": "Mr. Breck,” said"}
+{"find": "votes cast,’ said", "replace": "votes cast,” said"}
+{"find": "“I thank you, gentlemen.”’", "replace": "“I thank you, gentlemen.”"}

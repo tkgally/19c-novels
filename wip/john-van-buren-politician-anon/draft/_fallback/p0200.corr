@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nJohn Van Buren, Politician\n\n“«-Ves, I know,’", "replace": "[[page 190]]\n\n“‘Yes, I know,’"}
+{"find": "““That warrant for", "replace": "“‘That warrant for"}
+{"find": "““T know it is,’", "replace": "“‘I know it is,’"}
+{"find": "“*Mr. McKenna was in after that warrant,’ he teprovingly said", "replace": "“‘Mr. McKenna was in after that warrant,’ he reprovingly said"}
+{"find": "““What business have you", "replace": "“‘What business have you"}
+{"find": "Officer’ —to the mayor’s policeman— lock this young", "replace": "Officer’—to the mayor’s policeman—‘lock this young"}
+{"find": "be got rid of.”\n\n190", "replace": "be got rid of.”"}

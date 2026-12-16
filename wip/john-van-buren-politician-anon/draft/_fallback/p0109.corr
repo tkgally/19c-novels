@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nJohn Van Buren, Politician\n\nyoung fellow,", "replace": "[[page 99]]\n\n[[cont]]young fellow,"}
+{"find": "his fellow - players a cheery", "replace": "his fellow-players a cheery"}
+{"find": "take my leave,’”’ was his", "replace": "take my leave,” was his"}
+{"find": "“T beg your pardon", "replace": "“I beg your pardon"}
+{"find": "“Tn what way?”", "replace": "“In what way?”"}
+{"find": "“T don’t think you", "replace": "“I don’t think you"}
+{"find": "country left\n\n99", "replace": "country left"}

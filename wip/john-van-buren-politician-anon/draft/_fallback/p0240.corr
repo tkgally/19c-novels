@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nJohn Van Buren, Politician", "replace": "[[page 230]]"}
+{"find": "“T don’t recollect", "replace": "“I don’t recollect"}
+{"find": "“T didn’t see", "replace": "“I didn’t see"}
+{"find": "“T didn’t get", "replace": "“I didn’t get"}
+{"find": "clerk; Ill have", "replace": "clerk; I’ll have"}
+{"find": "to-night and I'll talk", "replace": "to-night and I’ll talk"}
+{"find": "County applejack that", "replace": "County apple-jack that"}
+{"find": "can equal.”;", "replace": "can equal.”"}
+{"find": "“T wanted to ask", "replace": "“I wanted to ask"}
+{"find": "interested\n\n230", "replace": "interested"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nJohn Van Buren, Politician\n\nanswered a quarter", "replace": "[[page 189]]\n\n[[cont]]answered a quarter"}
+{"find": "Here are a few of them:\n\n“Name the principal", "replace": "Here are a few of them:\n\n<blockquote>\n“Name the principal"}
+{"find": "“Ts a perpetual motion", "replace": "“Is a perpetual motion"}
+{"find": "“Ts the trajectory", "replace": "“Is the trajectory"}
+{"find": "visible to the naked eye.\n\n“These are only", "replace": "visible to the naked eye.\n</blockquote>\n\n“These are only"}
+{"find": "“That's the best of it.", "replace": "“That’s the best of it."}
+{"find": "returned to me.’\n\n189", "replace": "returned to me.’"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nJohn Van Buren, Politician\n\nA row of Chinamen", "replace": "[[page 46]]\n\nA row of Chinamen"}
+{"find": "defendants do?’\n\n‘“They were lying", "replace": "defendants do?”\n\n“They were lying"}
+{"find": "‘““What ones were smoking", "replace": "“What ones were smoking"}
+{"find": "“‘T can’t say which were which", "replace": "“I can’t say which were which"}
+{"find": "“‘Prisoners discharged,’’ ruled", "replace": "“Prisoners discharged,” ruled"}
+{"find": "police methods. ‘‘Why didn’t", "replace": "police methods. “Why didn’t"}
+{"find": "just took ’em allin. Had a little", "replace": "just took ’em all in. Had a little"}
+{"find": "allowed the wit-\n\n46\n", "replace": "allowed the wit-\n"}
