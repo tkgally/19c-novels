@@ -4128,6 +4128,198 @@
    "started": "2026-12-16",
    "version": 1,
    "published": "2026-12-16"
+  },
+  {
+   "slug": "henderson-young",
+   "title": "Henderson",
+   "author": "Rose E. Young",
+   "year": 1904,
+   "volumes": 1,
+   "ia": "hendersonanovel00youniala",
+   "images": 212,
+   "setting": "Penangton, Missouri, and the surrounding countryside",
+   "period": "Early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi UC/CDL scan on IA with _jp2.zip (hendersonanovel00youniala: 212 images, _page_numbers.json continuous pp. 1–189 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly on p. 189 followed by Riverside Press colophon; visually verified crisp typography). Rule 2: original English novel published February 1904 (Boston & New York: Houghton, Mifflin and Company / The Riverside Press, Cambridge; by Rose Emmet Young, 1869–1941). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL16752638W, OL28540712W) and Google Search show only the 1904 edition and a 2018 Creative Media Partners POD scan replica, no post-1914 trade or scholarly print edition. Rule 5: Rose Emmet Young (1869–1941) died >70 years ago."
+  },
+  {
+   "slug": "john-van-buren-politician-anon",
+   "title": "John Van Buren, Politician: A Novel of To-day",
+   "author": "Anonymous",
+   "year": 1905,
+   "volumes": 1,
+   "ia": "johnvanburenpoli00newy",
+   "images": 308,
+   "setting": "New York City (Tammany Hall and municipal politics) and Albany",
+   "period": "Early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi UC/CDL (UCLA) scan on IA with _jp2.zip (johnvanburenpoli00newy: 308 images, _page_numbers.json continuous pp. 2–288 with 0 gaps, ending cleanly “THE END” on p. 289; _scandata.xml has 2 Deletes only on outer cover/endpaper leaves 0 and 305; visually verified crisp Harper & Brothers typography). Rule 2: original English political novel published March 1905 (New York & London: Harper & Brothers, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL16329464W, OL16757497W, OL18374368W, OL37790618W) and Google Search show only the 1905 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "partners-three-mapes",
+   "title": "Partners Three: A Novel",
+   "author": "Victor Mapes",
+   "year": 1909,
+   "volumes": 1,
+   "ia": "partnersthreenov00mape",
+   "images": 282,
+   "setting": "New York City (tenements, House of Refuge, and boardinghouses)",
+   "period": "Early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (partnersthreenov00mape: 282 images, _page_numbers.json continuous pp. 3–255 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END” on p. 258; visually verified crisp typography). Rule 2: original English novel published 1909 (New York: Frederick A. Stokes Company, 1 vol.; by Victor Mapes, 1870–1943). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv — PG #61673 is an unrelated novel of the same title by Ralph Henry Barbour), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL17705835W) and Google Search show only the 1909 edition and POD scan replicas, no post-1914 trade or scholarly reprint. Rule 5: Victor Mapes (1870–1943) died >70 years ago."
+  },
+  {
+   "slug": "beautiful-rebel-campbell",
+   "title": "A Beautiful Rebel: A Romance of Upper Canada in Eighteen Hundred and Twelve",
+   "author": "Wilfred Campbell",
+   "year": 1909,
+   "volumes": 1,
+   "ia": "beautifulrebelro00camp_0",
+   "images": 330,
+   "setting": "Upper Canada (Niagara frontier and Lake Ontario)",
+   "period": "1812 (War of 1812)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA with _jp2.zip (beautifulrebelro00camp_0: 330 images, _page_numbers.json continuous pp. 6–317 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END” on p. 317; visually verified crisp typography). Rule 2: original English historical romance published 1909 (Toronto: The Westminster Company Limited, copyright George H. Doran Company, 1 vol.; by William Wilfred Campbell, 1858–1918). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Project Gutenberg Canada (listed on author preview bibliography only, no ebook), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL107782W — 1995 entry is CIHM microform) and Google Search show only 1909 editions, microforms, and Palala Press POD scan replicas, no post-1914 trade or scholarly reprint. Rule 5: Wilfred Campbell (1858–1918) died >70 years ago."
+  },
+  {
+   "slug": "wayward-hearts-ryan",
+   "title": "Wayward Hearts: A Novel",
+   "author": "Darby Ryan",
+   "year": 1900,
+   "volumes": 1,
+   "ia": "waywardheartsnov00ryan",
+   "images": 330,
+   "setting": "Rural Ireland/Britain (the old Manor, Crag Castle, and the coast)",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of Illinois Urbana-Champaign scan on IA with _jp2.zip (waywardheartsnov00ryan: 330 images, _page_numbers.json continuous across the entire novel pp. 3–296 with 0 gaps followed by separately paginated 16-page March 1900 Digby, Long catalogue, _scandata.xml 0 Deletes, ending cleanly “THE END” on p. 296; visually verified crisp typography). Rule 2: original English novel published 1900 (London: Digby, Long & Co., 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL24994997W), At the Circulating Library, and Google Search show only the 1900 Digby, Long edition, no post-1914 reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "will-and-the-way-belser",
+   "title": "The Will and the Way",
+   "author": "Susan M. Belser",
+   "year": 1900,
+   "volumes": 1,
+   "ia": "willwayanovel00bels",
+   "images": 346,
+   "setting": "An American college town (Fenwick Hall) and surrounding rural communities",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (willwayanovel00bels: 346 images, _page_numbers.json continuous pp. 12–334 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END.” on p. 334; visually verified crisp typography). Rule 2: original English novel published 1900 (Philadelphia: Lutheran Publication Society, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL17667999W; OL40758346W is a 2016 CreateSpace POD scan replica) and Google Search show no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "dinna-forget-winter",
+   "title": "Dinna Forget: A Novel in One Volume",
+   "author": "John Strange Winter",
+   "year": 1890,
+   "volumes": 1,
+   "ia": "dinnaforgetnovel00wint",
+   "images": 230,
+   "setting": "Coastal Essex (near Colchester) and London",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA with _jp2.zip (dinnaforgetnovel00wint: 230 images, _page_numbers.json continuous pp. 10–214 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END.” on p. 214 followed by printer colophon and advertisements; visually verified crisp typography). Rule 2: original English novel published 1890 (London: Trischler & Co., 1 vol.; by John Strange Winter, pseud. of Henrietta Eliza Vaughan Stannard, 1856–1911). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL45417828W, OL4859559W) and Google Search show only 1890 editions (Trischler, J. W. Lovell, Warne) and Kessinger POD scan replicas, no post-1914 trade or scholarly reprint. Rule 5: Henrietta Eliza Vaughan Stannard (1856–1911) died >70 years ago."
+  },
+  {
+   "slug": "how-mr-skeltons-sin-found-him-out-harrison",
+   "title": "How Mr. Skelton’s Sin Found Him Out: A Novel",
+   "author": "Douglas Harrison",
+   "year": 1888,
+   "volumes": 1,
+   "ia": "howmrskeltonssin00harr",
+   "images": 166,
+   "setting": "London, Belvoir Cottage, and Cambridge",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA with _jp2.zip (howmrskeltonssin00harr: 166 images, _page_numbers.json continuous pp. 12–148 with 0 gaps, _scandata.xml 0 Deletes, continuous 17-chapter detective novel ending cleanly “THE END.” on p. 148 followed by Ward, Lock ads; visually verified crisp typography). Rule 2: original English detective novel published 1888 (London: Ward, Lock, and Co., 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL13056061W) and Google Search show only the 1888 edition, no post-1914 reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "lucy-gelding-slocom",
+   "title": "Lucy Gelding: A Tale of Land and Sea",
+   "author": "Mary S. F. Slocom",
+   "year": 1862,
+   "volumes": 1,
+   "ia": "lucygeldingtaleo00sloc",
+   "images": 298,
+   "setting": "Eastern Massachusetts, the Atlantic coast, and sea voyages",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (lucygeldingtaleo00sloc: 298 images, _page_numbers.json continuous pp. 6–285 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly on p. 285; visually verified crisp typography). Rule 2: original English domestic and maritime novel published 1862 (Chicago: E. B. Myers, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL7864520W) and Google Search show only the 1862 E. B. Myers edition, no post-1914 reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "rose-milton-anon",
+   "title": "Rose Milton: A Romance",
+   "author": "Anonymous",
+   "year": 1855,
+   "volumes": 1,
+   "ia": "rosemiltonromanc00unse",
+   "images": 286,
+   "setting": "The American South (Afton and surrounding estates)",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (rosemiltonromanc00unse: 286 images, _page_numbers.json continuous pp. 3–274 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END.” on p. 274 followed by Parry & McMillan catalogue; visually verified crisp typography). Rule 2: original English romance novel published 1855 (Philadelphia: Parry and McMillan, 1 vol., dedicated to Thaddeus Sanford of Mobile). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL17715214W; OL39407006W is a 1967/1970 Lost Cause Press / Research Publications Wright American Fiction microform) and Google Search show no post-1914 trade or scholarly print edition. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "man-of-fashion-gunning",
+   "title": "The Man of Fashion; A Tale of Modern Times",
+   "author": "Elizabeth Gunning",
+   "year": 1815,
+   "volumes": 2,
+   "ia": "manoffashiontale01gunn",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "manoffashiontale01gunn"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "manoffashiontale02gunn"
+    }
+   ],
+   "images": 408,
+   "setting": "London fashionable society and English country estates",
+   "period": "Early 19th century (Regency)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 2-volume 650 ppi University of Connecticut Libraries scan on IA with _jp2.zip (manoffashiontale01gunn: 206 images, 0 gaps, 0 Deletes, Vol. I ending cleanly “END OF THE FIRST VOLUME.” on p. 179; manoffashiontale02gunn: 202 images, 0 gaps, 2 Deletes on leaves 18–19 verified to fall between printed p. 7 [leaf 17] and p. 8 [leaf 20] with zero missing text, Vol. II ending cleanly “THE END.” on p. 182 followed by M. Jones catalogue; visually verified crisp 1815 Regency type). Rule 2: original English novel published 1815 (London: Printed for M. Jones, 2 vols.; by Elizabeth Gunning [Plunkett], 1769–1823). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL17000249W, OL32890885W) and Google Search (incl. Garland & Valancourt checks) show only 1815 editions and 2018 Forgotten Books POD scan replicas, no post-1914 trade or scholarly print edition. Rule 5: Elizabeth Gunning (1769–1823) died >70 years ago."
+  },
+  {
+   "slug": "emilia-de-st-aubigne-burke",
+   "title": "Emilia de St. Aubigne: A Novel",
+   "author": "Anne Burke",
+   "year": 1788,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_emilia-de-st-aubigne-a_burke-mrs_1788",
+   "images": 231,
+   "setting": "Rural England and London",
+   "period": "Late 18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_emilia-de-st-aubigne-a_burke-mrs_1788: 231 images, _scandata.xml 0 Deletes, _page_numbers.json continuous pp. 3–220 with only a duplicate camera spread on leaves 192–195 [pp. 187, 188, 187, 188] and zero missing pages, ending cleanly “FINIS.” on p. 220; uses long s; visually verified sharp type). Rule 2: original English novel published 1788 (London: C. Elliot and T. Kay; Edinburgh: C. Elliot, 1 vol.; published as “By the Author of Ela, or The Delusions of the Heart,” i.e. Anne Burke, fl. 1780–1805). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL45490911W) and Google Search (incl. Garland & Valancourt checks) show only the 1788 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "charlotte-villars-mukins",
+   "title": "The History of Charlotte Villars: A Narrative Founded on Truth",
+   "author": "Isaac Mukins",
+   "year": 1756,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_the-history-of-charlotte_mukins-isaac_1756",
+   "images": 283,
+   "setting": "England (London and countryside) and Ireland",
+   "period": "Mid-18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_the-history-of-charlotte_mukins-isaac_1756: 283 images, _scandata.xml 0 Deletes, 0 pagination gaps, visually verified crisp 1756 type through p. 261 ending cleanly “FINIS.” followed by Crowder & Woodgate ads; uses long s). Rule 2: original English novel published 1756 (London: Printed for S. Crowder and H. Woodgate, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL12005888W) and Google Search (incl. Garland, Chawton, Broadview, Routledge, Oxford checks) show only the 1756 edition, microform, and a 2018 Creative Media Partners POD scan replica, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "sophia-shakespear-anon",
+   "title": "The History of Sophia Shakespear",
+   "author": "Anonymous",
+   "year": 1753,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_the-history-of-sophia-sh_1753",
+   "images": 205,
+   "setting": "London, the English countryside, and Venice",
+   "period": "Mid-18th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_the-history-of-sophia-sh_1753: 205 images, _scandata.xml 0 Deletes, _page_numbers.json continuous pp. 18–200 with 0 gaps, visually verified crisp title page [London: Printed and sold by W. Reeve, H. Slater, and at the Printing-Office in Hind-Court, Fleet-Street, M.DCC.LIII.] and body pages, ending cleanly on p. 200; uses long s). Rule 2: original English novel published 1753 (1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL18088244W, OL17003253M) and Google Search (incl. Garland, Chawton, Broadview, Routledge, Oxford, Valancourt checks) show only the 1753 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
   }
  ],
  "rejected": [
@@ -5109,6 +5301,55 @@
    "year": 1800,
    "ia": "leopoldwarndorfn01summ",
    "why": "Rule 4 (checked 2026-12-15): modern critical edition edited by Steve Orman published by Valancourt Books (October 2013)."
+  },
+  {
+   "title": "How Hartman Won: A Story of Old Ontario",
+   "author": "J. Price-Brown",
+   "year": 1903,
+   "ia": "howhartmanwonsto00pric",
+   "why": "Rule 3 (checked 2026-12-16): free digital reading edition exists on Faded Page (fadedpage.com/allbooks.php)."
+  },
+  {
+   "title": "The Fog Princes: A Novel",
+   "author": "Florence Warden",
+   "year": 1889,
+   "ia": "fogprincesnovel00ward",
+   "why": "Rule 3 (checked 2026-12-16): free digital reading edition exists on Project Gutenberg (eBook #72077)."
+  },
+  {
+   "title": "The Adventures, and Surprizing Deliverances, of James Dubourdieu, and His Wife",
+   "author": "Ambrose Evans",
+   "year": 1719,
+   "ia": "bim_eighteenth-century_the-adventures-and-surp_evans-ambrose_1719",
+   "why": "Rule 4 (checked 2026-12-16): modern scholarly reprint published by Garland Publishing (1972, Foundations of the Novel series, introd. Malcolm J. Bosse)."
+  },
+  {
+   "title": "The Ladies Advocate: or, Wit and Beauty a Match for Treachery and Inconstancy",
+   "author": "Anonymous",
+   "year": 1749,
+   "ia": "bim_eighteenth-century_the-ladies-advocate-or-_1749",
+   "why": "Rule 4 (checked 2026-12-16): modern scholarly reprint published by Garland Publishing (1974, Foundations of the Novel series; OL19137788W)."
+  },
+  {
+   "title": "The Admirable and Indefatigable Adventures of the Nine Pious Pilgrims",
+   "author": "Richard Franck",
+   "year": 1707,
+   "ia": "bim_eighteenth-century_the-admirable-and-indefa_franck-richard_1707",
+   "why": "Rule 4 (checked 2026-12-16): modern scholarly reprint published by Garland Publishing (1973, Foundations of the Novel series; OL7152081W)."
+  },
+  {
+   "title": "Aberford, a Novel; or What You Will",
+   "author": "Henry Summersett",
+   "year": 1798,
+   "ia": "bim_eighteenth-century_aberford-a-novel-or-wh_summersett-henry_1798",
+   "why": "Rule 4 (checked 2026-12-16): modern critical edition announced/scheduled by Valancourt Books (2013 blog announcement; excluded to avoid conflict with modern critical press edition)."
+  },
+  {
+   "title": "The Chateau de Myrelle, or Laura: A Novel",
+   "author": "Anonymous",
+   "year": 1791,
+   "ia": "bim_eighteenth-century_the-chateau-de-myrelle-_1791",
+   "why": "Rule 2 (checked 2026-12-16): preface explicitly states that the groundwork derives its origin from a French romance; excluded to avoid adaptation/translation ambiguity."
   }
  ]
 }
