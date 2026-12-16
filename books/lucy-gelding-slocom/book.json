@@ -1,0 +1,66 @@
+{
+ "id": "lucy-gelding-slocom",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "Lucy Gelding: A Tale of Land and Sea",
+ "subtitle": "Showing the Evil Effects of Gambling, as It Is Practiced upon the Atlantic Coast, and the Encouragement It Has Received from Professed Christians, by Permitting It to Enter Their Homes in Miniature Form",
+ "short_title": "Lucy Gelding",
+ "authors": [
+  {
+   "name": "Mary S. F. Slocom",
+   "sort": "Slocom, Mary S. F."
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "E. B. Myers",
+ "year": 1862,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Eastern Massachusetts, Vermont, New York, Illinois, Virginia, and the Atlantic Ocean",
+ "period": "Mid-nineteenth century",
+ "subjects": [
+  "American fiction",
+  "Gambling",
+  "Sea stories",
+  "Religious fiction",
+  "Massachusetts"
+ ],
+ "summary": "Published in Chicago in 1862 by E. B. Myers under the pseudonym “Willa West” (with copyright entered by Mary S. F. Slocom), this religious novel warns against gambling from parlor games to urban saloons and ocean voyages. Opening in eastern Massachusetts, the story follows Lucy Gelding after her father’s involvement with the professional gambler George Alton brings ruin and bereavement, forcing her to support herself as a teacher in a country village. While Lucy finds friends in the Livingston family and her eventual husband, Mr. Willet, Alton and his confederates pursue fraud, kidnapping, and murder across New York, Maryland, Vermont, Cuba, and the Atlantic until their crimes are exposed in court.",
+ "source": {
+  "ia_identifier": "lucygeldingtaleo00sloc",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   297
+  ]
+ },
+ "omitted_from_reading": "The copyright and printer’s imprint page (verso of the title page) is in the JSON only.",
+ "notes_on_text": [
+  "Published under the pseudonym “Willa West”; the copyright notice on the verso of the title page is entered in 1862 by Mary S. F. Slocom.",
+  "Twenty-nine unmistakable printer’s errors (four misspelled or wrong-sort words, three stray periods, and twenty-two omitted, stray, or turned quotation marks) are corrected and recorded in the JSON; a dropped page-break hyphen on p. 159 (“con” / “curred”) is supplied to join the word. Nineteenth-century spellings (such as “uncontrolable,” “Gallilee,” “fuschias,” and “wont”) and dialect forms are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface",
+   "title": "Preface"
+  }
+ ]
+}

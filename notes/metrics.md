@@ -222,3 +222,4 @@
 | 2026-12-16 | `how-mr-skeltons-sin-found-him-out-harrison` | 1 | 146 | 46,704 | Pro+Fallback+Flash | 115 | 15 | 6 (4 draft, 2 verified; `p0052` `countenance` & `p0150` uniform caps verified on crops; `worddiff` 0 dropped) | 10 | PASS (0 fix, 0 waived) |
 | 2026-12-16 | `sophia-shakespear-anon` | 1 | 200 | 30,242 | Pro+Flash | 0 | 53 | 29 (reverted bogus Flash italic splits & `p0163` `seing`→`seeing`; `p0169` `——` applied; `p0120` `[[cont]]` verified; `f↔s` & `worddiff` 0 dropped) | 9 | PASS (0 fix, 0 waived) |
 | 2026-12-16 | `man-of-fashion-gunning` | 1 | 377 | 49,001 | Pro+Flash | 0 | 9 | 4 (reverted 3 bogus Flash italic-punct splits & `p1085` `[[cont]]`; restored `p1030` italics; `worddiff` 2v 0 dropped) | 4 | PASS (0 fix, 0 waived) |
+| 2026-12-16 | `lucy-gelding-slocom` | 1 | 285 | 61,476 | Pro+Flash | 0 | 9 | 7 (all 7 verified; removed `p0009` drop-head; supplied `p0163` `con-`; fixed `p0268` em-dash; `worddiff` 0 dropped) | 29 | PASS (0 fix, 0 waived) |

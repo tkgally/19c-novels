@@ -4259,9 +4259,11 @@
    "images": 298,
    "setting": "Eastern Massachusetts, the Atlantic coast, and sea voyages",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (lucygeldingtaleo00sloc: 298 images, _page_numbers.json continuous pp. 6–285 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly on p. 285; visually verified crisp typography). Rule 2: original English domestic and maritime novel published 1862 (Chicago: E. B. Myers, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL7864520W) and Google Search show only the 1862 E. B. Myers edition, no post-1914 reprint. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "slug": "rose-milton-anon",
