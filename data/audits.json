@@ -18268,6 +18268,1404 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-013",
+   "date": "2026-12-16",
+   "seed": "audit-013-2026-12-16",
+   "corpus_books": 191,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 10954,
+    "published_errors": 3,
+    "ambiguous": 2,
+    "retrans_errors": 2,
+    "rate_per_1000": 0.274,
+    "ci95_low": 0.0,
+    "ci95_high": 0.8,
+    "poisson_ci95": [
+     0.056,
+     0.8
+    ],
+    "bootstrap_ci95": [
+     0.0,
+     0.741
+    ],
+    "by_category": {
+     "misread-letter": 1,
+     "punctuation": 1,
+     "italics-or-sc": 1
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1502,
+      "errors": 3,
+      "rate_per_1000": 1.997,
+      "ci95": [
+       0.412,
+       5.837
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2198,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.678
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2264,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.629
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1137,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       3.244
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1909,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.932
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1944,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.898
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "year": 1785,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 580,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.36
+    },
+    {
+     "slug": "northern-memoirs-woodfin",
+     "version": 1,
+     "year": 1756,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 557,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.623
+    },
+    {
+     "slug": "silas-barnstarke-gwynne",
+     "version": 1,
+     "year": 1853,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1100,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.354
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 2,
+     "year": 1848,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 809,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.56
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "year": 1869,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 702,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.255
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "year": 1861,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1242,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.97
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 1,
+     "year": 1811,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 912,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.096,
+     "ci95_low": 0.028,
+     "ci95_high": 6.109
+    },
+    {
+     "slug": "ela-delusions-of-the-heart-burke",
+     "version": 1,
+     "year": 1788,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 590,
+     "published_errors": 2,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 3.39,
+     "ci95_low": 0.411,
+     "ci95_high": 12.245
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "year": 1910,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1067,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.457
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "year": 1913,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1131,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.262
+    },
+    {
+     "slug": "aureola-mackenzie",
+     "version": 1,
+     "year": 1871,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 999,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.693
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 2,
+     "year": 1902,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1265,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.916
+    }
+   ],
+   "errors": [
+    {
+     "slug": "ela-delusions-of-the-heart-burke",
+     "page": "p0145",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": ",",
+     "print": ";",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Dark foreground semicolon (both upper dot at x-height and lower comma tail) clearly visible after gentry over faint verso show-through, matching England;, life;, and wife; on the same page."
+    },
+    {
+     "slug": "ela-delusions-of-the-heart-burke",
+     "page": "p0002",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "OF THE",
+     "print": "<sc>of the</sc>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "On the line DELUSIONS OF THE HEART., OF THE is set at ~2/3 cap height inline with the taller full capitals DELUSIONS and HEART., so it is small capitals (<sc>of the</sc>) rather than uniform-height capitals."
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "page": "p0200",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "ha",
+     "print": "hà",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The scan clearly prints a dark grave accent over italic a (hà’); B omits the accent. Confidence is medium only because A bundles </i> before the apostrophe, whose italic vs. roman status is ambiguous (see p0052#2)."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "silas-barnstarke-gwynne",
+     "version": 1,
+     "page": "p0199",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 220,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0062",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 224,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ela-delusions-of-the-heart-burke",
+     "version": 1,
+     "page": "p0145",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 130,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silas-barnstarke-gwynne",
+     "version": 1,
+     "page": "p0099",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 234,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p1053",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 138,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0051",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 255,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0045",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 220,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0207",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 246,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "aureola-mackenzie",
+     "version": 1,
+     "page": "p0159",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 238,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silas-barnstarke-gwynne",
+     "version": 1,
+     "page": "p0101",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 237,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "aureola-mackenzie",
+     "version": 1,
+     "page": "p0257",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 132,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 1,
+     "page": "p1145",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 179,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0163",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 112,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0245",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 122,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0116",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 218,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0199",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 116,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 2,
+     "page": "p0185",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 316,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 2,
+     "page": "p0166",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 316,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 2,
+     "page": "p1295",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 2,
+     "page": "p0069",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 177,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ela-delusions-of-the-heart-burke",
+     "version": 1,
+     "page": "p0002",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 84,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0064",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 119,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 2,
+     "page": "p0019",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 257,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 2,
+     "page": "p0043",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "aureola-mackenzie",
+     "version": 1,
+     "page": "p0151",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 198,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ela-delusions-of-the-heart-burke",
+     "version": 1,
+     "page": "p0026",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 123,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 2,
+     "page": "p0064",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 166,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 1,
+     "page": "p0290",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 170,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 2,
+     "page": "p0139",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 281,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p1066",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 280,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mr-warrenne-wallace",
+     "version": 2,
+     "page": "p2193",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "northern-memoirs-woodfin",
+     "version": 1,
+     "page": "p1210",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 34,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "aureola-mackenzie",
+     "version": 1,
+     "page": "p0057",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 216,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "haunted-bridal-chamber-augustin",
+     "version": 2,
+     "page": "p0204",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 95,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p1041",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 139,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p1213",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 240,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p0096",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p0138",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 130,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0138",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 228,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0127",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 229,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 1,
+     "page": "p0125",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 199,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "aureola-mackenzie",
+     "version": 1,
+     "page": "p0074",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 215,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silas-barnstarke-gwynne",
+     "version": 1,
+     "page": "p0068",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p0098",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 248,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ela-delusions-of-the-heart-burke",
+     "version": 1,
+     "page": "p0084",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 134,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0046",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 229,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0073",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 111,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 1,
+     "page": "p0099",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 183,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p2347",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 258,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p2276",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 216,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "northern-memoirs-woodfin",
+     "version": 1,
+     "page": "p0014",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 1,
+     "page": "p0200",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 181,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p1160",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 150,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silas-barnstarke-gwynne",
+     "version": 1,
+     "page": "p0022",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 215,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0289",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 208,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ela-delusions-of-the-heart-burke",
+     "version": 1,
+     "page": "p0118",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 119,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "northern-memoirs-woodfin",
+     "version": 1,
+     "page": "p1032",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 137,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0068",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 141,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "northern-memoirs-woodfin",
+     "version": 1,
+     "page": "p0126",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "northern-memoirs-woodfin",
+     "version": 1,
+     "page": "p1015",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 97,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

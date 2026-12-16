@@ -1,7 +1,7 @@
 {
  "id": "like-master-like-man-palmer",
- "version": 1,
- "date": "2026-12-14",
+ "version": 2,
+ "date": "2026-12-16",
  "title": "Like Master Like Man: A Novel",
  "subtitle": "",
  "short_title": "Like Master Like Man",
@@ -88,6 +88,11 @@
    "version": 1,
    "date": "2026-12-14",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-16",
+   "note": "Quality audit #13 fix: restored printed grave accent in “<i>hà’</i>” on Vol. I p. 183 (p0200)."
   }
  ],
  "divisions": [

@@ -1,7 +1,7 @@
 {
  "id": "ela-delusions-of-the-heart-burke",
- "version": 1,
- "date": "2026-12-15",
+ "version": 2,
+ "date": "2026-12-16",
  "title": "Ela: or, The Delusions of the Heart",
  "subtitle": "A Tale, Founded on Facts",
  "short_title": "Ela",
@@ -45,6 +45,11 @@
    "version": 1,
    "date": "2026-12-15",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-16",
+   "note": "Quality audit #13 fixes: restored printed semicolon after “gentry;” on p. 142 (p0145) and small capitals “DELUSIONS <sc>of the</sc> HEART.” on the title page (p0002)."
   }
  ],
  "divisions": [

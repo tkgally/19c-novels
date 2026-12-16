@@ -567,3 +567,28 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 5 confirmed errors fixed and republished across all 5 books (`la-belle-sauvage-lyttleton` v2, `old-house-by-the-boyne-sadlier` v3, `singleton-fontenoy-hannay` v3, `history-of-lavinia-rawlins-gd` v3, `john-le-brun-cross` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-012`): **71 confirmed errors** across 756 pages (**151,691 words**) = **0.47 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 151,691 audited words = **0.040 / 1,000 words**). Next audit (`audit-013`, 60 pp.) due at **190 published novels** (next paired multi-model comparison due at `audit-015`).
+
+## Audit #13 (`audit-013`, 2026-12-16 — 190-novel milestone, Pro-only)
+
+- **Design:** 60 pages across 12 books (`5` pages × `2` books per stratum across `older`/`newer` × `early`/`modern_direct`/`modern_fallback`, drawn from `191` published books with seed `audit-013-2026-12-16`). Re-transcribed blind by Gemini Pro (`60/60` direct, `0` recitation blocks).
+- **Overall result:** **3 confirmed published errors in 10,954 audited words = 0.27 / 1,000 words** (95% CI `0.00–0.80`, Poisson `0.06–0.80`; `54/60` = `90.0%` exact full-markup match; `7` raw spots adjudicated blind with `1` book-wide editorial override on `aureola-mackenzie` `p0257` where `book.json` explicitly documents omitting decorative chapter headpieces, `2` re-transcription errors on `photograph-carmichael`, and `1` ambiguous italic apostrophe on `like-master-like-man-palmer` `p0200`). **0** reader-visible word/spelling/dropped-word errors.
+- **By category:** `punctuation` `1` (`ela-delusions-of-the-heart-burke` `p0145` `,` → `;`), `italics-or-sc` `1` (`ela-delusions-of-the-heart-burke` `p0002` `OF THE` → `<sc>of the</sc>`), `misread-letter` `1` (`like-master-like-man-palmer` `p0200` `<i>ha’</i>` → `<i>hà’</i>` grave accent).
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `vale-of-glendor-cartwright` (1785, v2) | `older:early` | 5 | 580 | 0 | 0.00 | 0.00–6.36 | — |
+| `northern-memoirs-woodfin` (1756, v1) | `older:early` | 5 | 557 | 0 | 0.00 | 0.00–6.62 | — |
+| `silas-barnstarke-gwynne` (1853, v1) | `older:modern_direct` | 5 | 1,100 | 0 | 0.00 | 0.00–3.35 | — |
+| `mr-warrenne-wallace` (1848, v2) | `older:modern_direct` | 5 | 809 | 0 | 0.00 | 0.00–4.56 | — |
+| `netherton-on-sea-alford` (1869, v1) | `older:modern_fallback` | 5 | 702 | 0 | 0.00 | 0.00–5.26 | — |
+| `silver-cord-brooks` (1861, v2) | `older:modern_fallback` | 5 | 1,242 | 0 | 0.00 | 0.00–2.97 | — |
+| `like-master-like-man-palmer` (1811, v1) | `newer:early` | 5 | 912 | 1 | 1.10 | 0.03–6.11 | v2 |
+| `ela-delusions-of-the-heart-burke` (1788, v1) | `newer:early` | 5 | 590 | 2 | 3.39 | 0.41–12.25 | v2 |
+| `photograph-carmichael` (1910, v1) | `newer:modern_direct` | 5 | 1,067 | 0 | 0.00 | 0.00–3.46 | — |
+| `little-people-of-the-dust-egan` (1913, v1) | `newer:modern_direct` | 5 | 1,131 | 0 | 0.00 | 0.00–3.26 | — |
+| `aureola-mackenzie` (1871, v1) | `newer:modern_fallback` | 5 | 999 | 0 | 0.00 | 0.00–3.69 | — |
+| `haunted-bridal-chamber-augustin` (1902, v2) | `newer:modern_fallback` | 5 | 1,265 | 0 | 0.00 | 0.00–2.92 | — |
+
+### Follow-through
+- All 3 confirmed errors fixed and republished across both affected books (`ela-delusions-of-the-heart-burke` v2, `like-master-like-man-palmer` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-013`): **74 confirmed errors** across 816 pages (**162,645 words**) = **0.45 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 162,645 audited words = **0.037 / 1,000 words**). Next audit (`audit-014`, 60 pp.) due at **200 published novels** (next paired multi-model comparison due at `audit-015`).

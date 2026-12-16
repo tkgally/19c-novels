@@ -94,3 +94,4 @@ Scan check: all 14 contact sheets (`sheet-01.jpg`..`sheet-14.jpg`), a Pillow asp
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-14 | `preflight PASS: like-master-like-man-palmer v1 — 0 to fix, 0 waived; to look at: hyphen-joins 14, joins 1, folios 1, quote-balance 11, accents 1, rare-forms 5, serial-commas 2 — tools@16bae6b81 2026-12-14` | periodic corpus audit | First publication (157th novel; 2 vols. combined, 509 pp., 81,353 reading words; headless Chrome visual review of `index.html`, `01.html`, `02.html`, `04.html`, `21.html` clean; carousel `--kind title` added). |
+| 2 | 2026-12-16 | `preflight PASS: like-master-like-man-palmer v2 — 0 to fix, 0 waived` | audit-013 | Quality audit #13 fix: `p0200` `<i>hà’</i>` grave accent. |

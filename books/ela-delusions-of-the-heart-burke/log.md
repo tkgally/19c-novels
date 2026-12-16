@@ -56,3 +56,4 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`), 21 full-size
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-15 | `preflight PASS: ela-delusions-of-the-heart-burke v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, quote-balance 2, rare-forms 1, serial-commas 5 — tools@2e990e9a8 2026-12-15` | corpus `audit` | First publication (28,170 reading words; 15 reading divisions; 33 `[[corr]]`; 1788 Dublin 1v long-`ſ`; title-page cover) |
+| 2 | 2026-12-16 | `preflight PASS: ela-delusions-of-the-heart-burke v2 — 0 to fix, 0 waived` | audit-013 | Quality audit #13 fixes: `p0002` `<sc>of the</sc>` and `p0145` `gentry;`. |

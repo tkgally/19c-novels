@@ -43,8 +43,7 @@
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0123: “suffuse” — “suffused” is common (97; a letter dropped or transposed?)
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -61,4 +60,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: ela-delusions-of-the-heart-burke v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, quote-balance 2, rare-forms 1, serial-commas 5 — tools@2e990e9a8 2026-12-15
+preflight PASS: ela-delusions-of-the-heart-burke v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, quote-balance 2, serial-commas 5 — tools@b89f0bec6 2026-12-16
