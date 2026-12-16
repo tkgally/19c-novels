@@ -1,0 +1,67 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (14)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0036: …ced uneasy sen-|sations, and di… (hyphen removed; check)
+            - hyphen join at p0038: … the sudden al-|teration in my … (hyphen removed; check)
+            - hyphen join at p0097: …an possibly in-|duce you to tak… (hyphen removed; check)
+            - hyphen join at p0102: …gs, not I; not-|withstanding, I… (hyphen removed; check)
+            - hyphen join at p0117: …e carriage mid-|way.—The old Ge… (hyphen removed; check)
+            - hyphen join at p0122: …us army was re-|tarded, by the … (hyphen removed; check)
+            - hyphen join at p0126: …d herself Pari-|cide, and mutte… (hyphen removed; check)
+            - hyphen join at p0134: …customed after-|noon’s nap; but… (hyphen removed; check)
+            - hyphen join at p0143: …ched a poor un-|friended infant… (hyphen removed; check)
+            - hyphen join at p0162: … subject is di-|vided. I am sen… (hyphen removed; check)
+            - hyphen join at p0179: …on, “never, de-|signedly—nor, I… (hyphen removed; check)
+            - hyphen join at p0197: … think of unem-|passioned.”—“It… (hyphen removed; check)
+            - hyphen join at p0210: …are the harbin-|gers of surpris… (hyphen removed; check)
+            - (and 23 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0067: page 162 after page 61 (p0066)
+            - p0068: page 63 after page 162 (p0067)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0041: 2 quotations left open: '“In the gentle bosom of my fair friend, I therefore relieved'
+            - p0050: unclosed “ (next block does not continue quotation): '“And now, most worthy of women, farewell. May every blessing'
+            - p0050: closing ” with no opening “: 'Alleyne Fitzhorton.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0093: “shoud” — “should” is common (23577; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …tury, the novel follows Emilia, a young woman of unknown parentage raised in a convent and rescued from a shipw…
+            - book.json summary: …the fortunes of Arthur, Alicia, and Charlotte Everard and the stranger Charles…
+            - book.json summary: …d the stranger Charles Melmoth, the story reveals Emilia’s family origins and ends in both reunion…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: emilia-de-st-aubigne-burke v1 — 0 to fix, 0 waived; to look at: hyphen-joins 14, folios 2, quote-balance 3, rare-forms 1, serial-commas 3 — tools@67d8ac156 2026-12-16

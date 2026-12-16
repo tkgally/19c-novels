@@ -4331,9 +4331,11 @@
    "images": 231,
    "setting": "Rural England and London",
    "period": "Late 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_emilia-de-st-aubigne-a_burke-mrs_1788: 231 images, _scandata.xml 0 Deletes, _page_numbers.json continuous pp. 3–220 with only a duplicate camera spread on leaves 192–195 [pp. 187, 188, 187, 188] and zero missing pages, ending cleanly “FINIS.” on p. 220; uses long s; visually verified sharp type). Rule 2: original English novel published 1788 (London: C. Elliot and T. Kay; Edinburgh: C. Elliot, 1 vol.; published as “By the Author of Ela, or The Delusions of the Heart,” i.e. Anne Burke, fl. 1780–1805). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL45490911W) and Google Search (incl. Garland & Valancourt checks) show only the 1788 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "slug": "charlotte-villars-mukins",
