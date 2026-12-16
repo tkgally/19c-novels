@@ -1,0 +1,63 @@
+{
+ "id": "emigrant-leigh",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "The Emigrant: A Tale of Australia",
+ "subtitle": "A Tale of Australia",
+ "short_title": "The Emigrant",
+ "authors": [
+  {
+   "name": "W. H. Leigh",
+   "sort": "Leigh, W. H."
+  }
+ ],
+ "place": "London",
+ "publisher": "Simmonds and Ward",
+ "year": 1847,
+ "edition_statement": "First edition",
+ "setting": "England, the Cape of Good Hope, and colonial Australia (South Australia and Sydney)",
+ "period": "Early 19th century",
+ "subjects": [
+  "emigration",
+  "sea voyages",
+  "South Australia",
+  "Sydney",
+  "colonial life"
+ ],
+ "summary": "A group of British emigrants sail aboard the Ocean Queen from England to South Australia by way of Madeira and the Cape of Good Hope. Among the passengers are the Scottish settler Mr. Blair, the talkative Mr. Turkey, Mr. Rennie, and Pauline Somerville, who is travelling to Australia in search of her wrongly convicted lover, Charles Eustace. Their voyage and subsequent experiences in Adelaide, the South Australian bush, and Sydney are told through shipboard conversations, inset life histories, and colonial adventures.",
+ "source": {
+  "ia_identifier": "emigranttaleofau00leig",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   232,
+   233,
+   245,
+   246,
+   247,
+   248,
+   249
+  ]
+ },
+ "omitted_from_reading": "The publisher’s advertisements at the back of the volume (pp. [229]–[231]) are omitted.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s imprint"
+  }
+ ]
+}

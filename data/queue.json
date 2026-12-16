@@ -4435,8 +4435,9 @@
    "images": 246,
    "setting": "England and colonial Australia (Sydney and South Australia)",
    "period": "Early 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (emigranttaleofau00leig: 246 images, _page_numbers.json continuous pp. 10–227 with 0 gaps, _scandata.xml Deletes only on unnumbered cover/endpaper leaves 0, 232, 233, 245, ending cleanly “THE END.” on p. 227). Rule 2: original English novel published 1847 (London: Simmonds, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“wended his way towards the spot where he had left Moss”: 0 hits). Rule 4: Google Search shows no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (emigranttaleofau00leig: 246 images, _page_numbers.json continuous pp. 10–227 with 0 gaps, _scandata.xml Deletes only on unnumbered cover/endpaper leaves 0, 232, 233, 245, ending cleanly “THE END.” on p. 227). Rule 2: original English novel published 1847 (London: Simmonds, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“wended his way towards the spot where he had left Moss”: 0 hits). Rule 4: Google Search shows no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met).",
+   "started": "2026-12-16"
   },
   {
    "slug": "victoire-clemmer",
