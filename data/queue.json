@@ -4180,8 +4180,9 @@
    "images": 282,
    "setting": "New York City (tenements, House of Refuge, and boardinghouses)",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (partnersthreenov00mape: 282 images, _page_numbers.json continuous pp. 3–255 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END” on p. 258; visually verified crisp typography). Rule 2: original English novel published 1909 (New York: Frederick A. Stokes Company, 1 vol.; by Victor Mapes, 1870–1943). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv — PG #61673 is an unrelated novel of the same title by Ralph Henry Barbour), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL17705835W) and Google Search show only the 1909 edition and POD scan replicas, no post-1914 trade or scholarly reprint. Rule 5: Victor Mapes (1870–1943) died >70 years ago."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (partnersthreenov00mape: 282 images, _page_numbers.json continuous pp. 3–255 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END” on p. 258; visually verified crisp typography). Rule 2: original English novel published 1909 (New York: Frederick A. Stokes Company, 1 vol.; by Victor Mapes, 1870–1943). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv — PG #61673 is an unrelated novel of the same title by Ralph Henry Barbour), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL17705835W) and Google Search show only the 1909 edition and POD scan replicas, no post-1914 trade or scholarly reprint. Rule 5: Victor Mapes (1870–1943) died >70 years ago.",
+   "started": "2026-12-16"
   },
   {
    "slug": "beautiful-rebel-campbell",
@@ -4328,8 +4329,9 @@
    "images": 231,
    "setting": "Rural England and London",
    "period": "Late 18th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_emilia-de-st-aubigne-a_burke-mrs_1788: 231 images, _scandata.xml 0 Deletes, _page_numbers.json continuous pp. 3–220 with only a duplicate camera spread on leaves 192–195 [pp. 187, 188, 187, 188] and zero missing pages, ending cleanly “FINIS.” on p. 220; uses long s; visually verified sharp type). Rule 2: original English novel published 1788 (London: C. Elliot and T. Kay; Edinburgh: C. Elliot, 1 vol.; published as “By the Author of Ela, or The Delusions of the Heart,” i.e. Anne Burke, fl. 1780–1805). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL45490911W) and Google Search (incl. Garland & Valancourt checks) show only the 1788 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_emilia-de-st-aubigne-a_burke-mrs_1788: 231 images, _scandata.xml 0 Deletes, _page_numbers.json continuous pp. 3–220 with only a duplicate camera spread on leaves 192–195 [pp. 187, 188, 187, 188] and zero missing pages, ending cleanly “FINIS.” on p. 220; uses long s; visually verified sharp type). Rule 2: original English novel published 1788 (London: C. Elliot and T. Kay; Edinburgh: C. Elliot, 1 vol.; published as “By the Author of Ela, or The Delusions of the Heart,” i.e. Anne Burke, fl. 1780–1805). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL45490911W) and Google Search (incl. Garland & Valancourt checks) show only the 1788 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met).",
+   "started": "2026-12-16"
   },
   {
    "slug": "charlotte-villars-mukins",

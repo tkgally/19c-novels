@@ -1,0 +1,81 @@
+{
+ "id": "partners-three-mapes",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "Partners Three: A Novel",
+ "subtitle": "",
+ "short_title": "Partners Three",
+ "authors": [
+  {
+   "name": "Victor Mapes",
+   "sort": "Mapes, Victor",
+   "born": 1870,
+   "died": 1943
+  }
+ ],
+ "place": "New York",
+ "publisher": "Frederick A. Stokes Company",
+ "year": 1909,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New York State (Sing Sing, Westchester County, and New York City)",
+ "period": "Early 20th century",
+ "subjects": [
+  "New York City",
+  "inventors",
+  "orphanage",
+  "friendship",
+  "inheritance"
+ ],
+ "summary": "Published in 1909 by American playwright and novelist Victor Mapes (1870–1943), Partners Three is narrated from a cell at Sing Sing by Patrick Isaac Ennis, nicknamed “Pie,” a young man who grew up in the House of Refuge on Randall’s Island. Taken into the household of Jeremiah Joyce, an eccentric physician and inventor living in Westchester County with his ward Antoinette (“Tony”) Bonnet, Pie becomes a member of their informal partnership. The three move to a New York City flat as Joyce pursues inventions in boat propulsion and artificial leather, until a French inheritance claim and mounting debts test their loyalty to one another.",
+ "source": {
+  "ia_identifier": "partnersthreenov00mape",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   281
+  ]
+ },
+ "ornaments": [
+  "p0009-1"
+ ],
+ "omitted_from_reading": "The half-titles and copyright page are in the JSON only.",
+ "notes_on_text": [
+  "The original 1909 edition numbers two consecutive chapters “CHAPTER XIV” (pp. 154 and 165), yielding twenty-eight chapters numbered I–XIV, XIV–XXVII; both headings are preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  }
+ ]
+}
