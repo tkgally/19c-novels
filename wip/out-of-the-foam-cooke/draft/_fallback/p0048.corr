@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n42 THE MIDNIGHT VISITOR.", "replace": "[[page 42]]"}
+{"find": "Earle nodded. |", "replace": "Earle nodded."}
+{"find": "“T thought so,”", "replace": "“I thought so,”"}
+{"find": "“T was at Westbrooke Hall late this evening,\nand had a conversation with Sir Murdaugh West-\n\n; brooke. As I went out, [heard him summon a\nconfidential servant, or gamekeeper, whose name\nis Wilde. The man followed me, hung around\nthe tavern at the village for an hour, disappeared,\nI thought; but now I find that he is a better\nhand at woodcraft than Lam, a mere sailor.\nHe has tracked me, and overheard all.”", "replace": "“I was at Westbrooke Hall late this evening, and had a conversation with Sir Murdaugh Westbrooke. As I went out, I heard him summon a confidential servant, or gamekeeper, whose name is Wilde. The man followed me, hung around the tavern at the village for an hour, disappeared, I thought; but now I find that he is a better hand at woodcraft than I am, a mere sailor. He has tracked me, and overheard all.”"}
+{"find": "; The gypsy knit his brow. —", "replace": "\nThe gypsy knit his brow."}
+{"find": "“ You take it coolly, brother.”", "replace": "\n“You take it coolly, brother.”"}
+{"find": "take it\notherwise.”", "replace": "take it otherwise.”"}
+{"find": "“ Of all he has heard.”", "replace": "“Of all he has heard.”"}
+{"find": "“ He has heard nothing.”", "replace": "“He has heard nothing.”"}
+{"find": "“ Nothing !” ;", "replace": "“Nothing!”"}
+{"find": "the Rommanye\nRye,” said Earle.", "replace": "the Rommanye Rye,” said Earle."}

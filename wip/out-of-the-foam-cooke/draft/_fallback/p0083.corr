@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\nELLINOR MAVERICK. 77", "replace": "[[page 77]]"}
+{"find": "suitor for\nthe hand of my cousin.”", "replace": "suitor for the hand of my cousin.”"}
+{"find": "companion in\nutter astonishment.", "replace": "companion in utter astonishment."}
+{"find": ". “Your cousin? Sir Murdaugh her suitor?\nWho is your cousin, my dear Mr. Maverick ?”", "replace": "“Your <i>cousin?</i> Sir Murdaugh her suitor? Who is your cousin, my dear Mr. Maverick?”"}
+{"find": "she was\nnot my sister, Mr. Delamere. She is the daugh-\nter of my father’s brother. On the death of\nthat gentleman she had no home, and came to\nlive with us here. You seem astonished.”", "replace": "she was not my sister, Mr. Delamere. She is the daughter of my father’s brother. On the death of that gentleman she had no home, and came to live with us here. You seem astonished.”"}
+{"find": "“ Sir Murdaugh\nWestbrooke a suitor! and for the hand of — .\nwhy, ’tis monstrous!” And his face flushed.", "replace": "“Sir Murdaugh Westbrooke a suitor! and for the hand of—why, ’tis monstrous!” And his face flushed."}
+{"find": "_ That is to say— may I ask you a question, Mr.\nMaverick? You speak of your father’s brother;\nhe is dead, you say. Your father also is dead,\nishe not?” _", "replace": "“That is to say—may I ask you a question, Mr. Maverick? You speak of your father’s brother; he is dead, you say. Your father also is dead, is he not?”"}
+{"find": "in a low\ntone. :", "replace": "in a low tone."}
+{"find": "“ May I ask the cause of his death ¢”", "replace": "“May I ask the cause of his death?”"}
+{"find": "head sank. ~", "replace": "head sank."}
+{"find": "“ He was cruelly murdered, Mr. Delamere;\nand in the most mysterious manner ! ”", "replace": "“He was cruelly murdered, Mr. Delamere; and in the most mysterious manner!”"}
+{"find": "“ Ah! a murder, sir!”", "replace": "“Ah! a <i>murder</i>, sir!”"}
+{"find": "by whom we have\nnever discovered. He left home one evening\n\n?", "replace": "by whom we have never discovered. He left home one evening"}

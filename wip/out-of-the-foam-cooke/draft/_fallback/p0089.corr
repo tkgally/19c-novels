@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nf “7T IS TIME!\" 83\nrival, beware! This very night I will lay a\nheavy hand upon you!”", "replace": "[[page 83]]\n\n[[cont]]rival, beware! This very night I will lay a heavy hand upon you!”"}
+{"find": "” He was passing, as he thus muttered, through\na dark hollow in the hills.", "replace": "\nHe was passing, as he thus muttered, through a dark hollow in the hills."}
+{"find": "“Tt is time, brother!” said a voice, “or he\nwill lay his hand on you/”", "replace": "“It is time, brother!” said a voice, “or he will lay his hand on <i>you!</i>”"}
+{"find": "the shadow\nof a huge hemlock, beneath which he had been\nconcealed.", "replace": "the shadow of a huge hemlock, beneath which he had been concealed."}
+{"find": "/\ne2ES?\nWP,\nav", "replace": "[[image: decorative tailpiece]]"}
