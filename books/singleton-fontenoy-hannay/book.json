@@ -1,7 +1,7 @@
 {
  "id": "singleton-fontenoy-hannay",
- "version": 2,
- "date": "2026-12-06",
+ "version": 3,
+ "date": "2026-12-16",
  "title": "Singleton Fontenoy: A Naval Novel",
  "subtitle": "",
  "short_title": "Singleton Fontenoy",
@@ -53,6 +53,11 @@
    "version": 2,
    "date": "2026-12-06",
    "note": "Quality audit #2 fix on p. 147 (p0153): included small-capital possessive “s” inside small-caps tag in footnote * (“Emerson’s”)."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-16",
+   "note": "Quality audit #12: moved upright roman comma outside italics (delirium tremens,”) on p0163."
   }
  ],
  "audit": {

@@ -61,22 +61,22 @@
             - p0335: “th” in …“Marriages.
 “On the ——th instant, at St. Peter’s,…
 [look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0011: “cedit” — “credit” is common (387; a letter dropped or transposed?)
-            - p0031: “funera” — “funeral” is common (206; a letter dropped or transposed?)
-            - p0037: “memor” — “memory” is common (745; a letter dropped or transposed?)
-            - p0042: “hoses” — “horses” is common (938; a letter dropped or transposed?)
-            - p0094: “yawed” — “yawned” is common (49; a letter dropped or transposed?)
-            - p0127: “fum” — “sum” is common (350)
-            - p0158: “thins” — “things” is common (3335; a letter dropped or transposed?)
-            - p0177: “mange” — “manage” is common (328; a letter dropped or transposed?)
-            - p0182: “citie” — “cities” is common (87; a letter dropped or transposed?)
-            - p0227: “furit” — “fruit” is common (247; a letter dropped or transposed?)
-            - p0227: “legant” — “elegant” is common (364; a letter dropped or transposed?)
-            - p0297: “renonce” — “renounce” is common (55; a letter dropped or transposed?)
-            - p0303: “theorise” — “theories” is common (101; a letter dropped or transposed?)
-            - p0323: “wined” — “winged” is common (44; a letter dropped or transposed?)
-            - p0349: “curis” — “curls” is common (122)
-            - p0352: “slaver” — “slavery” is common (41; a letter dropped or transposed?)
+            - p0011: “nostris” — “nostrils” is common (82; a letter dropped or transposed?)
+            - p0011: “cedit” — “credit” is common (826; a letter dropped or transposed?)
+            - p0025: “agitat” — “agitate” is common (57; a letter dropped or transposed?)
+            - p0031: “funera” — “funeral” is common (401; a letter dropped or transposed?)
+            - p0037: “memor” — “memory” is common (1484; a letter dropped or transposed?)
+            - p0042: “hoses” — “horses” is common (1647; a letter dropped or transposed?)
+            - p0094: “yawed” — “yawned” is common (70; a letter dropped or transposed?)
+            - p0127: “fum” — “sum” is common (836)
+            - p0136: “baack” — “aback” is common (49; a letter dropped or transposed?)
+            - p0182: “citie” — “cities” is common (179; a letter dropped or transposed?)
+            - p0227: “furit” — “fruit” is common (467; a letter dropped or transposed?)
+            - p0227: “legant” — “elegant” is common (687; a letter dropped or transposed?)
+            - p0297: “renonce” — “renounce” is common (135; a letter dropped or transposed?)
+            - p0303: “theorise” — “theories” is common (147; a letter dropped or transposed?)
+            - p0323: “wined” — “winged” is common (94; a letter dropped or transposed?)
+            - p0349: “curis” — “curls” is common (212)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -95,4 +95,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: singleton-fontenoy-hannay v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 15, note-tail 4, accents 5, misprints 1, rare-forms 16, serial-commas 3, lowercase-after-stop 1, catchwords 3 — tools@8a88514b 2026-12-07
+preflight PASS: singleton-fontenoy-hannay v3 — 0 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 15, note-tail 4, accents 5, misprints 1, rare-forms 16, serial-commas 3, lowercase-after-stop 1, catchwords 3 — tools@4321f16dc 2026-12-16

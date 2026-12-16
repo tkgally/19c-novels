@@ -1378,8 +1378,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-03: complete 300 ppi Library of Congress scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By Mrs. J. Sadlier' and body text visually verified). English novel (1865; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Legare Street/Hansebooks/Forgotten Books PODs.",
    "started": "2026-12-03",
-   "version": 2,
-   "published": "2026-12-15"
+   "version": 3,
+   "published": "2026-12-16"
   },
   {
    "slug": "brave-hearts-raymond",
@@ -1604,8 +1604,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-04: Rule 1: complete single-volume UIUC scan on IA (_jp2.zip; 650 ppi; 362 images) of George Routledge & Co.’s 1854 “New Edition, Revised” (first published in 3 vols. by H. Colburn in 1850); Arabic pagination runs continuously pp. [1]–350 (Books I–IV), ending cleanly with “THE END.” and printer colophon on p. 350 with zero gaps or Delete leaves. Rule 2: original English novel, 1854 revised 1-vol. edition (1850 first edition; 1700–1913). Rule 3: not in PG (pg_catalog.csv), Standard Ebooks, Wikisource (only Hannay biographical articles), Faded Page, Online Books Page, CWW, or quoted-phrase Google searches. Rule 4: Open Library and Google show only 1850–1888 print editions and POD scan reprints; no post-1914 non-POD print edition found. Rule 5: James Hannay (1827–1873) died more than 70 years ago (< 1914).",
    "started": "2026-12-04",
-   "version": 2,
-   "published": "2026-12-06"
+   "version": 3,
+   "published": "2026-12-16"
   },
   {
    "slug": "ernest-carroll-greenough",
@@ -1920,8 +1920,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-06: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; London: Printed for G. Hawkins & T. Cooper, 1740 reissue of 1739 sheets; vol. 1: 240 images, pp. (1)–(222) continuous ending “End of the First Volume.”, zero Deletes or gaps; vol. 2: 251 images, pp. (1)–(245) continuous ending with closing moral paragraph, zero Deletes or gaps; uses long s). Rule 2: original English picaresque novel, 1740 (first issued 1739). Rule 3: not in Project Gutenberg (pg_catalog.csv & site search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google searches (“not to depend upon those capricious Devils, the Dice”; “I took a Place in the Chester Coach, and left my Friends”). Rule 4: Open Library and Google show only 1739/1740 London editions and Gale ECCO POD scan replicas. Rule 5: published before 1914 (Richard Cross, Drury Lane prompter, d. 1760).",
    "started": "2026-12-06",
-   "version": 1,
-   "published": "2026-12-06"
+   "version": 2,
+   "published": "2026-12-16"
   },
   {
    "slug": "masquerade-anon",
@@ -2835,8 +2835,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 800 ppi IA Eighteenth-Century BIM scans (201 + 185 = 386 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Printed for the Editor; and Sold by W. Owen, at Temple-Bar, 1756; catalogued under G. D.). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–192 (leaves 9–199) ends “The End of the FIRST VOLUME.”; Vol. II pp. 2–180 (leaves 5–183) ends cleanly with Letter LXXXV signed “LAV. WILLOUGHBY.” followed by tailpiece and blank rear leaf 184. Rule 2: original English epistolary novel, 1756 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“it is palpable to me, the Delay cannot lie on Gatty's Side”: 0 hits). Rule 4: Open Library and Google searches show only the 1756 London edition (no post-1914 print edition). Rule 5: published before 1914 (1756).",
    "started": "2026-12-10",
-   "version": 2,
-   "published": "2026-12-15"
+   "version": 3,
+   "published": "2026-12-16"
   },
   {
    "slug": "mask-of-fashion-anon",
@@ -3630,8 +3630,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-13: original English epistolary satirical novel published in 1803 (London: Printed at the Minerva-Press, for Lane and Newman, Leadenhall-Street, 2 vols., first ed.; by “Mr. Lyttleton, Author of The Follies of Fashion, Lottery of Life, &c.”, catalogued as M. Lyttleton). Complete 500 ppi UIUC scans of both volumes on Internet Archive (labellesauvageor01lytt: 298 images, pp. [1]–260 ‘END OF VOL. I.’; labellesauvageor02lytt: 268 images, pp. [1]–246 ‘FINIS.’ + Minerva-Press colophon; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Chawton House, Penn Online Books Page, or Google quoted-phrase search (“progress through the beau-monde” “Lyttleton”). Open Library (OL15312495W / OL32890270W) and Google Search show only the 1803 Minerva-Press edition and Forgotten Books / Gale NCCO / Creative Media Partners POD scan replicas (2015–2018), no post-1914 reset print edition or free digital reading text. Published 1803 (before 1914) -> Rule 5 met.",
    "started": "2026-12-13",
-   "version": 1,
-   "published": "2026-12-13"
+   "version": 2,
+   "published": "2026-12-16"
   },
   {
    "slug": "like-master-like-man-palmer",

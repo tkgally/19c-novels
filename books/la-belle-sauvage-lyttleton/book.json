@@ -1,7 +1,7 @@
 {
  "id": "la-belle-sauvage-lyttleton",
- "version": 1,
- "date": "2026-12-13",
+ "version": 2,
+ "date": "2026-12-16",
  "title": "La Belle Sauvage, or A Progress through the Beau-Monde",
  "subtitle": "A Novel",
  "short_title": "La Belle Sauvage",
@@ -71,13 +71,18 @@
   "Transcribed from the 1803 Minerva-Press first edition in two volumes (London: Lane and Newman), combined into a single digital volume with Volumes I and II as parts.",
   "Long s (ſ) is transcribed as s. Bottom-right catchwords, running heads, printer’s signatures, drop-head titles (“LA BELLE SAUVAGE.”) on p. 1 of each volume, library stamps, and a handwritten 1827 note on the final page of Volume II have been omitted. Running quotation marks repeated along the left margin of quoted verse on pp. xi–xii of the Prologue have been removed.",
   "Original 1803 spellings (such as “shew,” “chuse,” “expence,” “your’s,” “recal,” “patrole,” “probat,” “Belisé,” and “eléve” / “elêve”) and the original printer’s letter-numbering irregularities (Volume I repeats Letters III and IV on pp. 51 and 71 before Letter V; Volume II prints “Letter XII.” twice on pp. 118 and 131 and “Letter XIII.” for XXIII on p. 199, and prints a period after “Letter.” on four headings) are kept as printed.",
-  "Twenty-four unmistakable printer’s errors (dropped, transposed, or wrong-sort letters, a duplicated line at the top of Volume I p. 246, a doubled “a” across a line break on Volume II p. 117, a misplaced comma, and nine missing, stray, or mismatched quotation marks) are corrected in the reading editions and recorded with their printed readings in the JSON. A stray opening square bracket before “Sir,” on Volume II p. 238 has been omitted."
+  "Twenty-five unmistakable printer’s errors (dropped, transposed, or wrong-sort letters, a duplicated line at the top of Volume I p. 246, a doubled “a” across a line break on Volume II p. 117, a misplaced comma, and nine missing, stray, or mismatched quotation marks) are corrected in the reading editions and recorded with their printed readings in the JSON. A stray opening square bracket before “Sir,” on Volume II p. 238 has been omitted."
  ],
  "history": [
   {
    "version": 1,
    "date": "2026-12-13",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-16",
+   "note": "Quality audit #12: marked unmarked original wrong-sort f (infight -> insight) on p0239."
   }
  ],
  "divisions": [

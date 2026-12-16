@@ -1,7 +1,7 @@
 {
  "id": "old-house-by-the-boyne-sadlier",
- "version": 2,
- "date": "2026-12-15",
+ "version": 3,
+ "date": "2026-12-16",
  "title": "The Old House by the Boyne",
  "subtitle": "Or, Recollections of an Irish Borough",
  "short_title": "The Old House by the Boyne",
@@ -76,6 +76,11 @@
    "version": 2,
    "date": "2026-12-15",
    "note": "Audit #11 fixes: italicized question mark inside “me?” (p0078) and recorded printed typo “Whc” as a correction for “Who” (p0259)."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-16",
+   "note": "Quality audit #12: marked unmarked original turned u (yon -> you) on p0270."
   }
  ],
  "divisions": [

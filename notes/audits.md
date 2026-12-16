@@ -17,6 +17,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-009` | 2026-12-13 | `audit-009-2026-12-13` | 150 | 60 pp. (12 books × 5) | 11,682 | 6 (1 modernized spelling, 1 JSON-only `[[corr]]`, 2 2-em dashes, 2 para breaks) | 0 | **0.51** (0.09–1.12) | Pro (60 pp.) |
 | `audit-010` | 2026-12-14 | `audit-010-2026-12-14` | 160 | 60 pp. (12 books × 5) | 12,201 | 4 (0 word/letter; 2 JSON-only `[[corr]]`, 2 minor styling) | 3 | **0.33** (0.08–0.84) | Pro (60 pp.) + Flash paired (60 pp.) |
 | `audit-011` | 2026-12-15 | `audit-011-2026-12-15` | 170 | 60 pp. (12 books × 5) | 11,164 | 5 (0 reader-visible word/letter; 1 JSON-only `[[corr]]`, 2 italics, 2 break/`[[cont]]`) | 18 | **0.45** (0.09–1.04) | Pro (60 pp.) |
+| `audit-012` | 2026-12-16 | `audit-012-2026-12-16` | 180 | 60 pp. (12 books × 5) | 12,675 | 5 (0 reader-visible word/letter; 2 JSON-only `[[corr]]`, 3 minor styling) | 12 | **0.39** (0.13–0.92) | Pro (60 pp.) |
 
 ---
 
@@ -526,5 +527,43 @@ Running log of periodic stratified sampled re-transcription audits across publis
 - All 5 confirmed errors fixed and republished across all 4 books (`old-house-by-the-boyne-sadlier` v2, `john-and-i-betham-edwards` v2, `history-of-lavinia-rawlins-gd` v2, `mask-of-fashion-anon` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-011`): **66 confirmed errors** across 696 pages (**139,016 words**) = **0.47 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 139,016 audited words = **0.043 / 1,000 words**). Next audit (`audit-012`, 60 pp.) due at **180 published novels** (next paired multi-model comparison due at `audit-015`).
 
+---
 
+## Audit #12 (`audit-012`, 2026-12-16)
 
+- **Seed:** `audit-012-2026-12-16` (reproducible via `tools/quality_audit.py sample --id audit-012 --seed audit-012-2026-12-16 --date 2026-12-16 --books-per-stratum 2 --pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 180 published books (**12,675 words**), re-transcribed blindly by **Gemini Pro** (`56/60` direct, `4/60` = `6.7%` routed cleanly through `ocr_fallback.py`; `41/60` = `68.3%` exact full-markup match pages; `32` raw diff spots across `19` pages), stratified across 2 pipeline-age halves (`older` / `newer`) × 3 print/pipeline tiers (`early <1830`, `modern_direct`, `modern_fallback`).
+- **Headline result:** **5 confirmed published errors** in 12,675 words = **0.39 errors per 1,000 words** (95% CI **0.13–0.92**; exact Poisson `0.13–0.92`, book-level cluster bootstrap `0.15–0.69`).
+  - **Reader-visible word, letter, spelling, dropped/added-word, or substantive punctuation errors:** **0** across all 12,675 words.
+  - **Unmarked original-print compositor typos silently normalized in JSON (`misread-letter`, 0 reader-visible change):** **2** — `la-belle-sauvage-lyttleton` `p0239` (wrong-sort `f` in `infight` silently normalized to `insight`) and `old-house-by-the-boyne-sadlier` `p0270` (turned `u` in `yon` silently normalized to `you`).
+  - **Minor inline styling (`italics-or-sc`):** **3** — `singleton-fontenoy-hannay` `p0163` (upright roman comma inside `<i>delirium tremens,</i>”`), `history-of-lavinia-rawlins-gd` `p1106` (upright roman possessive `’s` inside `<i>Willoughby’s</i>`), and `john-le-brun-cross` `p0133` (paragraph-opening small cap `M<sc>y</sc>` typed as `My`).
+- **Ambiguous spots:** **12** — 4 round-period-dot italic/roman boundary halves (`history-of-lavinia-rawlins-gd` `p1054`, `vargas-dallas` `p1268`), 1 all-caps title-casing choice (`in-shallow-waters-armitt` `p0131` `Good-Bye`/`Good-bye`), 2 paired diff halves (`singleton-fontenoy-hannay` `p0163` and `history-of-lavinia-rawlins-gd` `p1106`), plus 5 minor adjudicator-marked ambiguous spots.
+- **Adjudication verification:** All 19 `to_verify.json` items independently verified on magnified crops and book-wide context; 7 overrides applied (`little-people-of-the-dust-egan` `p0175` uniform plain `# Chapter XIV` heading and `p0300` book-consistent `green-houses` → `retrans_error`; `manitoban-bashford` `p0048` 2-spot `<blockquote>` tail continuing Cyril Trevelyan’s letter from `p0046`–`p0047` → `retrans_error`; `old-house-by-the-boyne-sadlier` `p0061` tight justified line `that is amongst the` → `retrans_error`; plus 2 paired diff halves `p0007#2`/`p0055#2` → `ambiguous`). Re-transcription false alarms: **15** (`1.18`/1k).
+
+### Errors by category
+
+| Category | Count | Share | Examples |
+|---|---:|---:|---|
+| `italics-or-sc` | 3 | 60% | `singleton-fontenoy-hannay` `p0163` (`<i>delirium tremens</i>,”`); `history-of-lavinia-rawlins-gd` `p1106` (`<i>Willoughby</i>’s`); `john-le-brun-cross` `p0133` (`M<sc>y</sc>`) |
+| `misread-letter` | 2 | 40% | `la-belle-sauvage-lyttleton` `p0239` (`[[corr infight|insight]]`, JSON-only); `old-house-by-the-boyne-sadlier` `p0270` (`[[corr yon|you]]`, JSON-only) |
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1,000 | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `vargas-dallas` (1822, v1) | `older:early` | 5 | 661 | 0 | 0.00 | 0.00–5.58 | — |
+| `john-le-brun-cross` (1740, v1) | `older:early` | 5 | 981 | 1 | 1.02 | 0.03–5.68 | v2 |
+| `grace-cassidy-blessington` (1833, v1) | `older:modern_direct` | 5 | 682 | 0 | 0.00 | 0.00–5.41 | — |
+| `singleton-fontenoy-hannay` (1854, v2) | `older:modern_direct` | 5 | 2,098 | 1 | 0.48 | 0.01–2.66 | v3 |
+| `in-london-town-jenner` (1884, v1) | `older:modern_fallback` | 5 | 728 | 0 | 0.00 | 0.00–5.07 | — |
+| `old-house-by-the-boyne-sadlier` (1865, v2) | `older:modern_fallback` | 5 | 1,238 | 1 | 0.81 | 0.02–4.50 | v3 |
+| `la-belle-sauvage-lyttleton` (1803, v1) | `newer:early` | 5 | 656 | 1 | 1.52 | 0.04–8.49 | v2 |
+| `history-of-lavinia-rawlins-gd` (1756, v2) | `newer:early` | 5 | 804 | 1 | 1.24 | 0.03–6.93 | v3 |
+| `giulio-malatesta-trollope` (1863, v1) | `newer:modern_direct` | 5 | 1,147 | 0 | 0.00 | 0.00–3.22 | — |
+| `little-people-of-the-dust-egan` (1913, v1) | `newer:modern_direct` | 5 | 1,002 | 0 | 0.00 | 0.00–3.68 | — |
+| `manitoban-bashford` (1904, v1) | `newer:modern_fallback` | 5 | 976 | 0 | 0.00 | 0.00–3.78 | — |
+| `in-shallow-waters-armitt` (1886, v1) | `newer:modern_fallback` | 5 | 1,702 | 0 | 0.00 | 0.00–2.17 | — |
+
+### Follow-through
+- All 5 confirmed errors fixed and republished across all 5 books (`la-belle-sauvage-lyttleton` v2, `old-house-by-the-boyne-sadlier` v3, `singleton-fontenoy-hannay` v3, `history-of-lavinia-rawlins-gd` v3, `john-le-brun-cross` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-012`): **71 confirmed errors** across 756 pages (**151,691 words**) = **0.47 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 151,691 audited words = **0.040 / 1,000 words**). Next audit (`audit-013`, 60 pp.) due at **190 published novels** (next paired multi-model comparison due at `audit-015`).

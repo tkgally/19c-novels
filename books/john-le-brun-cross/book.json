@@ -1,7 +1,7 @@
 {
  "id": "john-le-brun-cross",
- "version": 1,
- "date": "2026-12-06",
+ "version": 2,
+ "date": "2026-12-16",
  "title": "The Adventures of John Le-Brun",
  "subtitle": "Containing a Surprising Series of Entertaining Accidents in His Own Life",
  "short_title": "The Adventures of John Le-Brun",
@@ -66,6 +66,11 @@
    "version": 1,
    "date": "2026-12-06",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-16",
+   "note": "Quality audit #12: added small-cap markup on opening word M<sc>y</sc> on p0133."
   }
  ],
  "divisions": [

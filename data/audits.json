@@ -16845,6 +16845,1429 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-012",
+   "date": "2026-12-16",
+   "seed": "audit-012-2026-12-16",
+   "corpus_books": 180,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 12675,
+    "published_errors": 5,
+    "ambiguous": 12,
+    "retrans_errors": 15,
+    "rate_per_1000": 0.394,
+    "ci95_low": 0.128,
+    "ci95_high": 0.921,
+    "poisson_ci95": [
+     0.128,
+     0.921
+    ],
+    "bootstrap_ci95": [
+     0.151,
+     0.688
+    ],
+    "by_category": {
+     "misread-letter": 2,
+     "italics-or-sc": 3
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1460,
+      "errors": 2,
+      "rate_per_1000": 1.37,
+      "ci95": [
+       0.166,
+       4.948
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2149,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.717
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2678,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.377
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1642,
+      "errors": 1,
+      "rate_per_1000": 0.609,
+      "ci95": [
+       0.015,
+       3.393
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 2780,
+      "errors": 1,
+      "rate_per_1000": 0.36,
+      "ci95": [
+       0.009,
+       2.004
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1966,
+      "errors": 1,
+      "rate_per_1000": 0.509,
+      "ci95": [
+       0.013,
+       2.834
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "year": 1822,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 661,
+     "published_errors": 0,
+     "ambiguous": 2,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.581
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 1,
+     "year": 1740,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 981,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.019,
+     "ci95_low": 0.026,
+     "ci95_high": 5.68
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "year": 1833,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 682,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.409
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 2,
+     "year": 1854,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 2098,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.477,
+     "ci95_low": 0.012,
+     "ci95_high": 2.656
+    },
+    {
+     "slug": "in-london-town-jenner",
+     "version": 1,
+     "year": 1884,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 728,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.067
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 2,
+     "year": 1865,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1238,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.808,
+     "ci95_low": 0.02,
+     "ci95_high": 4.501
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 1,
+     "year": 1803,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 656,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 1.524,
+     "ci95_low": 0.039,
+     "ci95_high": 8.493
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 2,
+     "year": 1756,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 804,
+     "published_errors": 1,
+     "ambiguous": 3,
+     "retrans_errors": 10,
+     "rate_per_1000": 1.244,
+     "ci95_low": 0.031,
+     "ci95_high": 6.93
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 1,
+     "year": 1863,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1147,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.216
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "year": 1913,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1002,
+     "published_errors": 0,
+     "ambiguous": 2,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.682
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "year": 1904,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 976,
+     "published_errors": 0,
+     "ambiguous": 2,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.78
+    },
+    {
+     "slug": "in-shallow-waters-armitt",
+     "version": 1,
+     "year": 1886,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1702,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.167
+    }
+   ],
+   "errors": [
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "page": "p0163",
+     "stratum": "older:modern_direct",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "<i>delirium tremens</i>,”",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The comma after delirium tremens is upright roman, matching time, and sleepy, above it and followed by roman closing quotes.”"
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "page": "p0239",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "insight",
+     "print": "infight",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed with a full f crossbar extending right of the stem, matching f in for on the same line and contrasting with long s in small."
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "page": "p0270",
+     "stratum": "older:modern_fallback",
+     "category": "misread-letter",
+     "published": "you",
+     "print": "yon",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed as 'yon' (turned u / n): clearly arched across the top and open between the stems at the baseline, contrasting with 'you' five words later."
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "page": "p1106",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "Willoughby's",
+     "print": "Willoughby",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Only 'Willoughby' is printed in italics; the possessive '’s' is upright roman outside '<i>…</i>' (compare upright roman 's' in 'vants' and 'as'). Paired diff half with p0055#2."
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "page": "p0133",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "My",
+     "print": "<sc>My</sc>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Opening word 'MY' has a full-height capital 'M' followed by an x-height small-capital 'Y' sitting on the baseline (unlike lowercase descender 'y' in 'my' on the next line), i.e., M<sc>y</sc>."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 2,
+     "page": "p1059",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 176,
+     "diffs": 6,
+     "published_errors": 0,
+     "retrans_errors": 6,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-shallow-waters-armitt",
+     "version": 1,
+     "page": "p0030",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 305,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p2216",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 170,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 1,
+     "page": "p0019",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 215,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0175",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 183,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p1117",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 92,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 2,
+     "page": "p0163",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 444,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 2,
+     "page": "p1100",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 169,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p0296",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 126,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 1,
+     "page": "p0239",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 132,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 2,
+     "page": "p1054",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 166,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0048",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 130,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p0054",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 138,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-london-town-jenner",
+     "version": 1,
+     "page": "p2035",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 168,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p1268",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 138,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 1,
+     "page": "p1126",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 117,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0283",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 208,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0207",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 210,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 1,
+     "page": "p1210",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 2,
+     "page": "p0125",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 405,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p1081",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 123,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p1254",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 170,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 2,
+     "page": "p0108",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 233,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-shallow-waters-armitt",
+     "version": 1,
+     "page": "p0131",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 304,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 1,
+     "page": "p0156",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 141,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 2,
+     "page": "p0270",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 241,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 1,
+     "page": "p1040",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 121,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-shallow-waters-armitt",
+     "version": 1,
+     "page": "p0168",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 382,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0038",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 215,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0300",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 204,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "in-london-town-jenner",
+     "version": 1,
+     "page": "p2204",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 2,
+     "page": "p0153",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 269,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 2,
+     "page": "p0235",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 264,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-shallow-waters-armitt",
+     "version": 1,
+     "page": "p0020",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 332,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 2,
+     "page": "p1167",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 121,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 1,
+     "page": "p2264",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 260,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 2,
+     "page": "p0338",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 425,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0130",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 215,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 2,
+     "page": "p0061",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 231,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 1,
+     "page": "p1032",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 196,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p2324",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 136,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 1,
+     "page": "p0157",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 217,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 1,
+     "page": "p1089",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 200,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-london-town-jenner",
+     "version": 1,
+     "page": "p2105",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 159,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 1,
+     "page": "p2078",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 208,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p2267",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 92,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 2,
+     "page": "p0346",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 382,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0064",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 199,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-london-town-jenner",
+     "version": 1,
+     "page": "p1203",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 97,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grace-cassidy-blessington",
+     "version": 1,
+     "page": "p1279",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "little-people-of-the-dust-egan",
+     "version": 1,
+     "page": "p0096",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 201,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 1,
+     "page": "p0253",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 247,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 1,
+     "page": "p1233",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 207,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 1,
+     "page": "p1134",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 156,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 2,
+     "page": "p1106",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 172,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "in-london-town-jenner",
+     "version": 1,
+     "page": "p0024",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 151,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0242",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 213,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "singleton-fontenoy-hannay",
+     "version": 2,
+     "page": "p0344",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 442,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-shallow-waters-armitt",
+     "version": 1,
+     "page": "p0200",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 379,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 1,
+     "page": "p0133",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 222,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }
