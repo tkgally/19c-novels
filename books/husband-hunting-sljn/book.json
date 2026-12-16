@@ -1,0 +1,143 @@
+{
+ "id": "husband-hunting-sljn",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "Husband Hunting; or, The Mother and Daughters",
+ "subtitle": "A Tale of Fashionable Life",
+ "short_title": "Husband Hunting",
+ "authors": [
+  {
+   "name": "S——l J——n",
+   "sort": "J——n, S——l"
+  }
+ ],
+ "place": "London",
+ "publisher": "Geo. B. Whittaker",
+ "year": 1825,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "London fashionable society, English country estates, Brighton, the Iberian Peninsula, and Venice",
+ "period": "1810s (Napoleonic Wars and Waterloo era)",
+ "subjects": [
+  "London society",
+  "marriage market",
+  "Peninsular War",
+  "satire",
+  "silver-fork fiction"
+ ],
+ "summary": "Published anonymously in three volumes in 1825 with a preface signed “S——l J——n, Esq.” from “Bolt-court, London,” this satirical novel follows the widowed Mrs. Courtney as she schemes to secure wealthy aristocratic husbands for her three daughters—Clementina, Seraphina, and Julia—and her niece Martha in Regency London and Brighton. Alongside the domestic comedy of fashionable courtship, the story traces her nephew Francis Vaughan as an army officer in the Peninsular War and at Waterloo; his attachment to his cousin Catherine Greville is tested by scheming relatives, a wealthy uncle, and a long interpolated tale set in seventeenth-century Venice.",
+ "source": {
+  "ia_identifier": "husbandhuntingor01sljn",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   311,
+   312,
+   313,
+   314,
+   315
+  ],
+  "items": [
+   {
+    "ia_identifier": "husbandhuntingor01sljn",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     311,
+     312,
+     313,
+     314,
+     315
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "husbandhuntingor02sljn",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     317,
+     318,
+     319,
+     320,
+     321
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "husbandhuntingor03sljn",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     347,
+     348,
+     349,
+     350,
+     351
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages and printer’s imprints of Volumes II and III, the blank verso of Volume III’s title page, and the Volume III colophon leaf are in the JSON only.",
+ "notes_on_text": [
+  "Published in three volumes in 1825 (London: Printed for Geo. B. Whittaker, Ave Maria Lane; printed by W. Clowes, Northumberland-court) with a preface signed “S——l J——n, Esq.”; combined here into a single digital volume.",
+  "Volume II prints the chapter heading “Chapter XIII.” twice in succession (pp. 157 and 174) and prints the publisher’s name as “G. B. Whittaker” rather than “Geo. B. Whittaker.”",
+  "Original 1825 spellings, hyphenation, and variable foreign forms are kept as printed (including “shew,” “connexion,” “your’s,” “her’s,” “chaunted,” “decrepid,” “despatch,” “Shakspeare,” “musquet,” “villany,” “ecstacy,” “Sénor” alongside “Senor,” and “mal-à-propos” alongside “mal-a-propos”).",
+  "Unmistakable printer’s errors (69 across the three volumes)—such as turned, dropped, or transposed letters, spacing errors, repeated words, and quotation-mark errors—are corrected in the reading editions and recorded in the JSON."
+ ],
+ "keep_hyphens": [
+  "p0108",
+  "p1098"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p1009",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p2009",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume III)"
+  },
+  {
+   "at": "p2337",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0015",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2011",
+   "title": "Volume III"
+  }
+ ]
+}
