@@ -1,0 +1,9 @@
+judge gemini-pro: 29 spots on 19 pages: {'verified': 25, 'draft': 4}
+p0110 #1 [draft, sure: high] draft 'great Surprize, I' | verified 'great Surprise, I' | judge reads 'great Surprize, I'
+p0139 #1 [verified, sure: medium] draft 'give me</i>—<i>Enough' | verified 'give me</i>——<i>Enough' | judge reads 'give me</i>——<i>Enough'
+p0165 #1 [draft, sure: medium] draft 'Riot’s—<i>nor' | verified 'Riot’s——<i>nor' | judge reads 'Riot’s—<i>nor'
+p0165 #2 [verified, sure: low] draft 'plishments.—My' | verified 'plishments.——My' | judge reads 'plishments.——My'
+p0174 #1 [verified, sure: medium] draft 'Mirth.—Don' | verified 'Mirth.——Don' | judge reads 'Mirth.——Don'
+p0174 #3 [verified, sure: medium] draft 'Mirth.—I' | verified 'Mirth.——I' | judge reads 'Mirth.——I'
+p0174 #4 [draft, sure: high] draft 'meant.—<i>Certainl' | verified 'meant.——<i>Certainl' | judge reads 'meant.—<i>Certainl'
+p0187 #1 [draft, sure: medium] draft '<verse>\n“<i>If Love c' | verified '<verse>\n<i>If Love c' | judge reads '<verse>\n“<i>If Love c'
