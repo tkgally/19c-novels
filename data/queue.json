@@ -4139,8 +4139,9 @@
    "images": 212,
    "setting": "Penangton, Missouri, and the surrounding countryside",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi UC/CDL scan on IA with _jp2.zip (hendersonanovel00youniala: 212 images, _page_numbers.json continuous pp. 1–189 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly on p. 189 followed by Riverside Press colophon; visually verified crisp typography). Rule 2: original English novel published February 1904 (Boston & New York: Houghton, Mifflin and Company / The Riverside Press, Cambridge; by Rose Emmet Young, 1869–1941). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL16752638W, OL28540712W) and Google Search show only the 1904 edition and a 2018 Creative Media Partners POD scan replica, no post-1914 trade or scholarly print edition. Rule 5: Rose Emmet Young (1869–1941) died >70 years ago."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi UC/CDL scan on IA with _jp2.zip (hendersonanovel00youniala: 212 images, _page_numbers.json continuous pp. 1–189 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly on p. 189 followed by Riverside Press colophon; visually verified crisp typography). Rule 2: original English novel published February 1904 (Boston & New York: Houghton, Mifflin and Company / The Riverside Press, Cambridge; by Rose Emmet Young, 1869–1941). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL16752638W, OL28540712W) and Google Search show only the 1904 edition and a 2018 Creative Media Partners POD scan replica, no post-1914 trade or scholarly print edition. Rule 5: Rose Emmet Young (1869–1941) died >70 years ago.",
+   "started": "2026-12-16"
   },
   {
    "slug": "john-van-buren-politician-anon",
