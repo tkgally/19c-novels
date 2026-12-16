@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n150 DINNA FORGET.\n\n", "replace": "[[page 150]]\n\n"}
+{"find": "“Palace Mansions,”", "replace": "“Palace Mansions.”"}
+{"find": "where Mrs, ’Arris lives, you know,”", "replace": "where Mrs. ’Arris lives, you know.”"}
+{"find": "“And Mrs. *Arris’ll catch a Tartar in ’im, no mistake about thatr’", "replace": "“And Mrs. ’Arris’ll catch a Tartar in ’im, no mistake about that.”"}
+{"find": "Coming’ events,", "replace": "Coming events,"}
+{"find": "jerk. «’Osses", "replace": "jerk. “’Osses"}
+{"find": "“T dessay", "replace": "“I dessay"}
+{"find": "superciliously,", "replace": "superciliously."}
+{"find": "sensible ag Christians,", "replace": "sensible as Christians,"}
+{"find": "the « playfulness” of", "replace": "the “playfulness” of"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n92 DINNA FORGET.\n\ndifferently.", "replace": "[[page 92]]\n\n[[cont]]differently."}
+{"find": "dearest boy, don’t irritate him.", "replace": "dearest boy, <i>don’t</i> irritate him."}
+{"find": "“Yes, I'll do that,”", "replace": "“Yes, I’ll do that,”"}
+{"find": "“Yes, Jenkins, tell Lord Aylmer that Mr, Aylmer", "replace": "“Yes. Jenkins, tell Lord Aylmer that Mr. Aylmer"}
+{"find": "“*Mary Annandale’s money,” corrected Dick,", "replace": "“Mary Annandale’s money,” corrected Dick."}

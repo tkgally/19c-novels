@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n98", "replace": "[[page 98]]"}
+{"find": "CHAPTER X, DINNA FORGET,\n\nFTER this interview it was Dick’s pleasant task A to go home", "replace": "# Chapter X.\n\n[[subtitle]] Dinna Forget.\n\nA<sc>fter</sc> this interview it was Dick’s pleasant task to go home"}
+{"find": "he said hurriedly, “But", "replace": "he said hurriedly. “But"}

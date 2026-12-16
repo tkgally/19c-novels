@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nALONE, 1235", "replace": "[[page 123]]"}
+{"find": "since you don’t want", "replace": "since you <i>don’t</i> want"}
+{"find": "for a moment or go face to face", "replace": "for a moment or so face to face"}
+{"find": "a fact upon which’ the sweet-faced", "replace": "a fact upon which the sweet-faced"}
+{"find": "“Why, of courseI can.", "replace": "“Why, of course I can."}

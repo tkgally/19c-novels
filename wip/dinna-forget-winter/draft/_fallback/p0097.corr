@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nAN UNEXPECTED APPOINTMENT. Jo\n\ntake,", "replace": "[[page 95]]\n\n[[cont]]take,"}
+{"find": "will do nosuch thing.", "replace": "will do no such thing."}
+{"find": "accuse me of secondhand motives.", "replace": "accuse me of second-hand motives."}
+{"find": "I don’t know why you want", "replace": "I don’t know <i>why</i> you want"}
+{"find": "“J don’t understand you,", "replace": "“I don’t understand you,"}
+{"find": "in a fury, “J", "replace": "in a fury. “I"}

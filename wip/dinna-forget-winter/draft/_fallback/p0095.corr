@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nAN UNEXPECTED APPOINTMENT. 93", "replace": "[[page 93]]"}
+{"find": "said Jenkins,", "replace": "said Jenkins."}
+{"find": "“T will come,” said Dick.", "replace": "“I will come,” said Dick."}
+{"find": "Fora minute or so", "replace": "For a minute or so"}
+{"find": "and his finger-nails,", "replace": "and his finger-nails."}
+{"find": "« You got my letter,”", "replace": "“You got my letter,”"}
+{"find": "«Yes, I did, Sir;", "replace": "“Yes, I did, Sir;"}
+{"find": "« Ah, that’s all right,”", "replace": "“Ah, that’s all right,”"}
+{"find": "in a selfsatisfied tone.", "replace": "in a self-satisfied tone."}
