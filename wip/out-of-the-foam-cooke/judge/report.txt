@@ -1,8 +1,0 @@
-judge gemini-pro: 21 spots on 21 pages: {'draft': 6, 'verified': 15}
-p0012 #1 [draft, sure: high] draft 'It is Time!”. <pref>80</p' | verified 'It is Time!” <pref>80</p' | judge reads 'It is Time!”. <pref>80</p'
-p0015 #1 [verified, sure: high] draft 'eadpiece]]\n\n# Part I.' | verified 'eadpiece]]\n\n[[center]] OUT OF THE FOAM.\n\n# Part I.' | judge reads 'eadpiece]]\n\n[[center]] OUT OF THE FOAM.\n\n# Part I.'
-p0069 #1 [draft, sure: high] draft 'slight rail- around the ' | verified 'slight rail around the ' | judge reads 'slight rail- around the '
-p0158 #1 [draft, sure: high] draft '“The recluse ' | verified 'The recluse ' | judge reads '“The recluse '
-p0162 #1 [draft, sure: high] draft 'and recollec- on my sick' | verified 'and recollecon my sick' | judge reads 'and recollec- on my sick'
-p0315 #1 [draft, sure: high] draft 'ervant hesited, looking' | verified 'ervant hesitated, looking' | judge reads 'ervant hesited, looking'
-p0328 #1 [draft, sure: high] draft 'he <i>Fly-by Night</i> no' | verified 'he <i>Fly-by-Night</i> no' | judge reads 'he <i>Fly-by Night</i> no'
