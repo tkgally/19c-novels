@@ -24,7 +24,7 @@
     "Christian education",
     "young women"
   ],
-  "summary": "Jean Andrews, the daughter of a Midwestern farmer, resolves to earn an education at Milton College despite her family’s limited means and her invalid mother’s need for her help at home. Supported by her brother Jack, her fellow students at Fenwick Hall, and the college’s instructors, she balances study, teaching, and domestic duties while she and her brothers weigh their callings and faith. Published in the Lutheran Publication Society’s John Rung Prize Series.",
+  "summary": "Susan M. Belser’s 1900 novel, published in the Lutheran Publication Society’s John Rung Prize Series, follows Jean Andrews, the daughter of a Midwestern farmer who resolves to earn an education at Milton College despite her family’s limited means and her invalid mother’s need for her help at home. Living at Fenwick Hall with her roommate Lottie Harrington and supported by her brother Jack, the preceptress Miss Meile, and the college’s instructors, Jean balances her studies, country schoolteaching, and family duties while the young people around her weigh their vocations and Christian faith.",
   "source": {
     "ia_identifier": "willwayanovel00bels",
     "contributor": "The Library of Congress",
@@ -33,8 +33,10 @@
       345
     ]
   },
-  "omitted_from_reading": "The copyright page and the printed table of contents are in the JSON only.",
-  "notes_on_text": [],
+  "omitted_from_reading": "The printed table of contents is in the JSON only.",
+  "notes_on_text": [
+    "Seven unmistakable printer’s errors have been corrected and marked in the JSON (including one in the printed table of contents); period and authorial spellings such as “fusilade,” “caldron,” “mignonnette,” “worshiped,” “skillfully,” and “pouring over” are kept as printed."
+  ],
   "history": [
     {
       "version": 1,
@@ -46,12 +48,6 @@
     {
       "at": "p0005",
       "kind": "titlepage"
-    },
-    {
-      "at": "p0006",
-      "kind": "front",
-      "reading": false,
-      "title": "Copyright"
     },
     {
       "at": "p0007",
@@ -72,6 +68,10 @@
       "at": "p0011",
       "kind": "contents"
     }
+  ],
+  "keep_hyphens": [
+    "p0038",
+    "p0113"
   ],
   "ornaments": [
     "p0005-1"

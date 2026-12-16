@@ -4229,9 +4229,11 @@
    "images": 346,
    "setting": "An American college town (Fenwick Hall) and surrounding rural communities",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (willwayanovel00bels: 346 images, _page_numbers.json continuous pp. 12–334 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END.” on p. 334; visually verified crisp typography). Rule 2: original English novel published 1900 (Philadelphia: Lutheran Publication Society, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL17667999W; OL40758346W is a 2016 CreateSpace POD scan replica) and Google Search show no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "slug": "dinna-forget-winter",
