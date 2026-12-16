@@ -1,0 +1,46 @@
+{
+ "p0114": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "in the dark, for",
+   "replace": "in the dark,. for",
+   "draft": "in the dark, for",
+   "verified": "in the dark,. for",
+   "context": "in Dore, a fierce soldier at all times, but particularly so in the dark, for he was the captain of the City Guard, happening to hear the"
+  }
+ ],
+ "p0134": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "They were the “hearts of",
+   "replace": "They were the “ “hearts of",
+   "draft": "y were the “hearts of",
+   "verified": "y were the “ “hearts of",
+   "context": "rn, and Abram Spitler, who was the Grimaldi of the company. They were the “hearts of ⏎  ⏎ [[fn *]] As many readers may not know the meaning of a fro"
+  }
+ ],
+ "p0160": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "what a lovely image!”",
+   "replace": "what a lovely image!’”",
+   "draft": "ovely image!”",
+   "verified": "ovely image!’”",
+   "context": "y along the snowy beach! And then the breathing of the wind—what a lovely image!” ⏎  ⏎ “Scott was a true poet,” observed Lexington; “and as such "
+  }
+ ],
+ "p0273": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Mr. Cavendish. How this",
+   "replace": "Mr. Cavendish.. How this",
+   "draft": ". Cavendish. How this",
+   "verified": ". Cavendish.. How this",
+   "context": "lsingham, to gratify the vindictive rage of Miss Huntly and Mr. Cavendish. How this villainous scheme has been detected, it is unnecessary that"
+  }
+ ]
+}
