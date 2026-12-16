@@ -4181,9 +4181,11 @@
    "images": 282,
    "setting": "New York City (tenements, House of Refuge, and boardinghouses)",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (partnersthreenov00mape: 282 images, _page_numbers.json continuous pp. 3–255 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END” on p. 258; visually verified crisp typography). Rule 2: original English novel published 1909 (New York: Frederick A. Stokes Company, 1 vol.; by Victor Mapes, 1870–1943). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv — PG #61673 is an unrelated novel of the same title by Ralph Henry Barbour), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL17705835W) and Google Search show only the 1909 edition and POD scan replicas, no post-1914 trade or scholarly reprint. Rule 5: Victor Mapes (1870–1943) died >70 years ago.",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "slug": "beautiful-rebel-campbell",
