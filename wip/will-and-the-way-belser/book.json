@@ -1,0 +1,79 @@
+{
+  "id": "will-and-the-way-belser",
+  "version": 1,
+  "date": "2026-12-16",
+  "title": "The Will and the Way",
+  "subtitle": "",
+  "short_title": "The Will and the Way",
+  "authors": [
+    {
+      "name": "Susan M. Belser",
+      "sort": "Belser, Susan M."
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "Lutheran Publication Society",
+  "year": 1900,
+  "edition_statement": "First edition (The John Rung Prize Series)",
+  "setting": "An American college town (Milton, Fenwick Hall) and a nearby prairie farming community",
+  "period": "Late nineteenth century",
+  "subjects": [
+    "self-education",
+    "college life",
+    "farm life",
+    "Christian education",
+    "young women"
+  ],
+  "summary": "Jean Andrews, the daughter of a Midwestern farmer, resolves to earn an education at Milton College despite her family’s limited means and her invalid mother’s need for her help at home. Supported by her brother Jack, her fellow students at Fenwick Hall, and the college’s instructors, she balances study, teaching, and domestic duties while she and her brothers weigh their callings and faith. Published in the Lutheran Publication Society’s John Rung Prize Series.",
+  "source": {
+    "ia_identifier": "willwayanovel00bels",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [
+      0,
+      345
+    ]
+  },
+  "omitted_from_reading": "The copyright page and the printed table of contents are in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-16",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0006",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0007",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": true,
+      "title": "Epigraph"
+    },
+    {
+      "at": "p0009",
+      "kind": "preface"
+    },
+    {
+      "at": "p0011",
+      "kind": "contents"
+    }
+  ],
+  "ornaments": [
+    "p0005-1"
+  ]
+}
