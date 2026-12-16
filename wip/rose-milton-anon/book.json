@@ -14,16 +14,18 @@
  "place": "Philadelphia",
  "publisher": "Parry and McMillan",
  "year": 1855,
+ "volumes": 1,
  "edition_statement": "First edition",
  "setting": "American South (Afton)",
  "period": "Mid-nineteenth century",
  "subjects": [
+  "American fiction",
   "Southern society",
   "duelling",
   "courtship",
   "gossip and slander"
  ],
- "summary": "Set in the opulent society of the American South, Rose Milton follows narrator Henry Lexington through the courtships, social rivalries, literary conversations, and points of honor among the young men and women of Afton. Written to portray the evils of dissipation and duelling, the novel centers on Rose Milton, Fanny Walsingham, Plantagenet, and Hamilton as rumor and wounded pride threaten to end in bloodshed.",
+ "summary": "Published anonymously in Philadelphia in 1855 and dedicated to Thaddeus Sanford of Mobile, Rose Milton follows narrator Henry Lexington in the Southern city of Afton (resembling antebellum Charleston). Lexington’s friend Richard Plantagenet courts the heiress Fanny Walsingham, while Rose Milton aids her friend. When William Cavendish and Isabella Huntly circulate a false rumor linking Fanny with Bay Middleton, Plantagenet breaks off the courtship and quarrels with Fanny’s defender, Archibald Hamilton. Despite efforts by Rose, Lexington, Henry Godolphin, and Colonel York, the dispute leads to a duel in which both men are wounded before a reconciliation brings about their recovery and marriages.",
  "source": {
   "ia_identifier": "rosemiltonromanc00unse",
   "contributor": "The Library of Congress",
@@ -32,8 +34,13 @@
    285
   ]
  },
- "omitted_from_reading": "The copyright notice and the bound-in paper wrapper cover and rear advertisement are excluded from the reading edition.",
- "notes_on_text": [],
+ "omitted_from_reading": "The copyright and printer’s imprint page (verso of the title page) is in the JSON only; blank leaves, library binding leaves, colour cards, and the bound-in paper wrappers with a rear publisher’s advertisement are omitted.",
+ "notes_on_text": [
+  "Published anonymously in Philadelphia in 1855 by Parry and McMillan (successors to A. Hart, late Carey and Hart) and printed by T. K. and P. G. Collins; transcribed from the Library of Congress copy at the Internet Archive (rosemiltonromanc00unse).",
+  "Running heads (“ROSE MILTON:” and “A ROMANCE.”), the drop-head title above Chapter I, bottom-margin gathering signatures, and Library of Congress stamps and pencil marks are omitted. American spellings (“honor”, “labor”, “colors”, “favorite”, “duelling”), inconsistent accents and foreign or archaic forms (“régime” and “régimé”, “chargé”, “distinguè”, “rouè’s”, “Faerie Queene” and “Faërie Queen”, “scintillia”, “placint”), and multi-paragraph quotation punctuation (such as Fanny Walsingham’s letter on pp. 53–56 and Godolphin’s speech on pp. 185–186) are preserved as printed.",
+  "On p. 171 (p0173), footnote † (“Between Cannonsboro’ and the Lines.”), printed as a sub-note to the verse inside footnote *, is folded into the end of footnote * with superscript † so the sub-note text is preserved across JSON, HTML, EPUB, and ODT.",
+  "Thirteen unmistakable 1855 printer’s errors are corrected in the reading editions and recorded with their original readings in the JSON: “justice.;” for “justice;” (p0018), missing opening quotation marks before “but” (p0078, p0224) and “for” (p0105), a stray opening quotation mark in ““but” (p0106), a stray closing quotation mark on narration in “friend.”” (p0109), “dark,.” for “dark,” (p0114), doubled opening quotation mark in ““ “hearts” (p0134), stray closing single quotation mark in “image!’”” (p0160), “unimpared” for “unimpaired” (p0183), “purposd” for “purpose” (p0186), “ccmprehend” for “comprehend” (p0254), and doubled period in “Cavendish..” (p0273)."
+ ],
  "history": [
   {
    "version": 1,
@@ -54,15 +61,12 @@
   },
   {
    "at": "p0007",
-   "kind": "dedication"
+   "kind": "dedication",
+   "title": "Dedication"
   },
   {
    "at": "p0009",
    "kind": "preface"
-  },
-  {
-   "at": "p0011",
-   "kind": "body"
   }
  ]
 }
