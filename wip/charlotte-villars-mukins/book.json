@@ -15,24 +15,44 @@
  "publisher": "S. Crowder and H. Woodgate",
  "year": 1756,
  "edition_statement": "First edition",
- "setting": "England (London and countryside) and Ireland",
- "period": "Mid-18th century",
+ "setting": "Ireland, England (London and the countryside), and France",
+ "period": "Early to mid-18th century",
  "subjects": [
   "inheritance",
   "lawsuits",
   "courtship",
   "fortune-hunters",
-  "domestic life"
+  "family life"
  ],
- "summary": "After Mr. Villars dies in Ireland, his brother attempts to deprive his widow and daughter Charlotte of the family estate through a fraudulent will and a protracted lawsuit. Forced to relocate to England, Mrs. Villars and Charlotte become entangled with the wealthy widower Mr. Rustick, his scheming son Roger, and Roger’s accomplice Flight. Across twenty-two chapters set in England, Ireland, and France, the narrative follows Charlotte’s trials, her acquaintance with the benevolent merchant Mr. Traffick and his family, and the eventual resolution of her family’s fortunes.",
+ "summary": "Published in London in 1756 by Isaac Mukins, The History of Charlotte Villars is set in Ireland, England, and France during the early to mid-eighteenth century. After Mr. Villars disappears on a sea voyage and is presumed lost, his brother forges a will to seize the family estate through a lawsuit against Mrs. Villars and her daughter Charlotte. Moving to England to pursue an appeal, Mrs. Villars marries the wealthy widower Mr. Rustick, whose schemes to wed Charlotte to his son Roger are complicated by the household gamekeeper Flight. Across twenty-two chapters, the narrative follows Charlotte through these domestic intrigues, her attachment to the merchant Mr. Traffick’s son, and an unexpected reunion at Marseilles.",
  "source": {
   "ia_identifier": "bim_eighteenth-century_the-history-of-charlotte_mukins-isaac_1756",
   "contributor": "Internet Archive",
-  "hidden_leaves": []
+  "hidden_leaves": [
+   25,
+   26,
+   27,
+   28,
+   247,
+   248
+  ]
  },
- "omitted_from_reading": "The printed table of contents and the publisher’s advertisements at the end are in the JSON only.",
+ "ornaments": [
+  "p0000-1"
+ ],
+ "keep_hyphens": [
+  "p0083",
+  "p0123",
+  "p0261"
+ ],
+ "toc": {
+  "subtitles": "all"
+ },
+ "omitted_from_reading": "The printed table of contents (pp. v–xi) and the publisher’s advertisements at the end are in the JSON only.",
  "notes_on_text": [
-  "Long s (ſ) is rendered as modern s throughout, and bottom-right catchwords and printer’s signatures are omitted. Duplicate microfilm camera retakes (leaves p0025–p0028 duplicating pp. 12–13, and leaves p0247–p0248 duplicating pp. 230–231) are excluded."
+  "Long s (ſ) is transcribed as s; bottom-right catchwords and printer’s signatures are omitted.",
+  "Forty-six unmistakable printer’s errors (forty-two in the reading text and four in the publisher’s advertisements) are corrected in the reading editions, with the printed 1756 readings preserved in the JSON.",
+  "Duplicate microfilm camera exposures in the Internet Archive scan (leaves p0025–p0028 duplicating pp. 12–13, and leaves p0247–p0248 duplicating pp. 230–231) are omitted, with no text lost."
  ],
  "history": [
   {
