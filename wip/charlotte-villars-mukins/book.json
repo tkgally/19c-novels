@@ -1,0 +1,64 @@
+{
+ "id": "charlotte-villars-mukins",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "The History of Charlotte Villars",
+ "subtitle": "A Narrative Founded on Truth, Interspersed with Variety of Incidents Instructive and Entertaining",
+ "short_title": "The History of Charlotte Villars",
+ "authors": [
+  {
+   "name": "Isaac Mukins",
+   "sort": "Mukins, Isaac"
+  }
+ ],
+ "place": "London",
+ "publisher": "S. Crowder and H. Woodgate",
+ "year": 1756,
+ "edition_statement": "First edition",
+ "setting": "England (London and countryside) and Ireland",
+ "period": "Mid-18th century",
+ "subjects": [
+  "inheritance",
+  "lawsuits",
+  "courtship",
+  "fortune-hunters",
+  "domestic life"
+ ],
+ "summary": "After Mr. Villars dies in Ireland, his brother attempts to deprive his widow and daughter Charlotte of the family estate through a fraudulent will and a protracted lawsuit. Forced to relocate to England, Mrs. Villars and Charlotte become entangled with the wealthy widower Mr. Rustick, his scheming son Roger, and Roger’s accomplice Flight. Across twenty-two chapters set in England, Ireland, and France, the narrative follows Charlotte’s trials, her acquaintance with the benevolent merchant Mr. Traffick and his family, and the eventual resolution of her family’s fortunes.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-history-of-charlotte_mukins-isaac_1756",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The printed table of contents and the publisher’s advertisements at the end are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) is rendered as modern s throughout, and bottom-right catchwords and printer’s signatures are omitted. Duplicate microfilm camera retakes (leaves p0025–p0028 duplicating pp. 12–13, and leaves p0247–p0248 duplicating pp. 230–231) are excluded."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0004",
+   "kind": "contents"
+  },
+  {
+   "at": "p0279",
+   "kind": "advertisements",
+   "title": "Books just printed and sold by Stanley Crowder and Henry Woodgate"
+  }
+ ]
+}
