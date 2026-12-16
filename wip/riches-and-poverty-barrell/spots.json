@@ -1,0 +1,79 @@
+{
+ "p0046": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "pow’r of love be learn’d;",
+   "replace": "pow’r of love he learn’d;",
+   "draft": "w’r of love be learn’d;",
+   "verified": "w’r of love he learn’d;",
+   "context": " the poor black page. ⏎  ⏎ “From beauteous Zama’s jetty eye ⏎ The pow’r of love be learn’d; ⏎ From beauteous Zama’s artless tongue ⏎ He heard that love ret"
+  }
+ ],
+ "p0084": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 76]]",
+   "replace": "[[page ?]]",
+   "draft": "[[page 76]]",
+   "verified": "[[page ?]]",
+   "context": "[[page 76]] ⏎  ⏎ ## In Continuation. ⏎  ⏎ What am I to think? Is it possible th"
+  }
+ ],
+ "p0086": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "from my feet!”",
+   "replace": "from my feet!’”",
+   "draft": "rom my feet!”",
+   "verified": "rom my feet!’”",
+   "context": "smile so sweet? ⏎ For thee, Alcander, I had spurn’d ⏎ A sceptre from my feet!” ⏎ </verse> ⏎ "
+  }
+ ],
+ "p0111": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Calan had constituted him the",
+   "replace": "Calan had constitùted him the",
+   "draft": " had constituted him the",
+   "verified": " had constitùted him the",
+   "context": "had been regarded as the heir, yet knew that the virtues of Calan had constituted him the idol of the people; but ere this question could be proposed"
+  }
+ ],
+ "p0133": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "My dear Miss Herman, deserves",
+   "replace": "My dear Miss Herman deserves",
+   "draft": " Miss Herman, deserves",
+   "verified": " Miss Herman deserves",
+   "context": "ay be some mistake, if so, it cannot be too soon explained. My dear Miss Herman, deserves the ill opinion of no one; but of all others, I should lame"
+  }
+ ],
+ "p0183": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "added, falteringly, “Even",
+   "replace": "added, faulteringly, “Even",
+   "draft": "added, falteringly, “",
+   "verified": "added, faulteringly, “",
+   "context": "e so utter a want of confidence?” Again he was silent; then added, falteringly, “Even though I may have forfeited your esteem,—may have incurred "
+  }
+ ],
+ "p0189": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "do you design,” said",
+   "replace": "do you desigu,” said",
+   "draft": "do you design,” said",
+   "verified": "do you desigu,” said",
+   "context": "hat delicacy alone prevented his inquiries. At length, “And do you design,” said he, “to continue in these lodgings?” ⏎  ⏎ I looked on the groun"
+  }
+ ]
+}
