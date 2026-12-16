@@ -1,0 +1,151 @@
+{
+ "id": "out-of-the-foam-cooke",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "Out of the Foam",
+ "subtitle": "A Novel",
+ "short_title": "Out of the Foam",
+ "authors": [
+  {
+   "name": "John Esten Cooke",
+   "sort": "Cooke, John Esten",
+   "born": 1830,
+   "died": 1886
+  }
+ ],
+ "place": "New York",
+ "publisher": "Carleton",
+ "year": 1871,
+ "edition_statement": "First edition",
+ "setting": "Pembrokeshire and Llangollen (Wales), England, and France",
+ "period": "1760s (war between Britain and France)",
+ "subjects": [
+  "Wales",
+  "smugglers",
+  "inheritance",
+  "murder",
+  "French naval officers"
+ ],
+ "summary": "John Esten Cooke (1830–1886), a Virginia novelist, published Out of the Foam in 1871. Set on the rocky coast of Pembrokeshire, at Llangollen in Wales, and in France during the eighteenth-century war between Britain and France, the novel follows Captain Edmond Earle, a young officer of the French navy who lands secretly near Westbrooke Hall to visit his reclusive mother and investigate the baronet Sir Murdaugh Westbrooke. Aided by a gypsy informant and the local band of coastal smugglers known as the “wolves,” Earle uncovers a concealed murder, a mutilated Normandy parish register, and the true identity of Viscount Cecil’s lost heir, while becoming entangled with the Maverick family and a blood-hound guarding the estate.",
+ "source": {
+  "ia_identifier": "outoffoamnovel00cookrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The front publisher’s advertisement leaf and the printed table of contents are in the JSON only. A separate 8-page 1871 Carleton catalogue bound at the end of the volume was not transcribed.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "New Novels by John Esten Cooke"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0015",
+   "title": "Part I. The Attack on Westbrooke Hall"
+  },
+  {
+   "before": "p0124",
+   "title": "Part II. The Blood-Hound"
+  },
+  {
+   "before": "p0195",
+   "title": "Part III. Buried Alive"
+  }
+ ],
+ "ornaments": [
+  "p0009-1",
+  "p0011-1",
+  "p0014-1",
+  "p0015-1",
+  "p0019-1",
+  "p0025-1",
+  "p0032-1",
+  "p0038-1",
+  "p0039-1",
+  "p0046-1",
+  "p0047-1",
+  "p0052-1",
+  "p0057-1",
+  "p0058-1",
+  "p0063-1",
+  "p0071-1",
+  "p0077-1",
+  "p0078-1",
+  "p0086-1",
+  "p0090-1",
+  "p0096-1",
+  "p0097-1",
+  "p0104-1",
+  "p0109-1",
+  "p0118-1",
+  "p0124-1",
+  "p0135-1",
+  "p0147-1",
+  "p0148-1",
+  "p0155-1",
+  "p0160-1",
+  "p0164-1",
+  "p0168-1",
+  "p0175-1",
+  "p0176-1",
+  "p0183-1",
+  "p0186-1",
+  "p0187-1",
+  "p0195-1",
+  "p0203-1",
+  "p0204-1",
+  "p0208-1",
+  "p0209-1",
+  "p0213-1",
+  "p0219-1",
+  "p0225-1",
+  "p0229-1",
+  "p0230-1",
+  "p0234-1",
+  "p0239-1",
+  "p0243-1",
+  "p0244-1",
+  "p0248-1",
+  "p0249-1",
+  "p0253-1",
+  "p0256-1",
+  "p0257-1",
+  "p0265-1",
+  "p0274-1",
+  "p0275-1",
+  "p0283-1",
+  "p0288-1",
+  "p0289-1",
+  "p0295-1",
+  "p0299-1",
+  "p0305-1",
+  "p0310-1",
+  "p0318-1",
+  "p0323-1",
+  "p0327-1",
+  "p0328-1",
+  "p0332-1",
+  "p0337-1",
+  "p0338-1",
+  "p0344-1"
+ ]
+}
