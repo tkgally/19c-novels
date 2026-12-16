@@ -1,0 +1,79 @@
+{
+ "p0005": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "By WILLA WEST.",
+   "replace": "By W<sc>illa</sc> W<sc>est</sc>.",
+   "draft": "By WILLA WEST.",
+   "verified": "By W<sc>illa</sc> W<sc>est</sc>.",
+   "context": "TING IT TO ENTER THEIR HOMES IN MINIATURE FORM. ⏎  ⏎ [[center]] By WILLA WEST. ⏎  ⏎ [[center]] CHICAGO: ⏎  ⏎ [[center]] PUBLISHED BY E. B. MYERS, ⏎ "
+  }
+ ],
+ "p0023": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "will cheer me up.”",
+   "replace": "will cheer me up:”",
+   "draft": " cheer me up.”",
+   "verified": " cheer me up:”",
+   "context": "I am going down to have a frolic with Milo, and see if that will cheer me up.” ⏎  ⏎ “When you come in, Lucy, come up to my dressing room. I wi"
+  }
+ ],
+ "p0054": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "gentlemen’s coats are",
+   "replace": "gentlemen’s çoats are",
+   "draft": "gentlemen’s coats are",
+   "verified": "gentlemen’s çoats are",
+   "context": "ery different from that of Massachusetts; the waists of the gentlemen’s coats are all up under their arms, and a young lady, teaching the dis"
+  }
+ ],
+ "p0060": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "September 10, 18——.",
+   "replace": "September 10, 18—.",
+   "draft": "mber 10, 18——.",
+   "verified": "mber 10, 18—.",
+   "context": " you.” ⏎  ⏎ [[right]] N<sc>ew</sc> Y<sc>ork</sc> C<sc>ity</sc>, September 10, 18——. ⏎  ⏎ T<sc>o</sc> M<sc>iss</sc> L<sc>ucy</sc> G<sc>elding</sc>: ⏎ "
+  }
+ ],
+ "p0145": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "which was acepted.",
+   "replace": "which was accepted.",
+   "draft": "which was acepted.",
+   "verified": "which was accepted.",
+   "context": "August, Lucy received an offer of marriage from Mr. Willet, which was acepted. A large party was given soon after at his villa, and the en"
+  }
+ ],
+ "p0257": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Soon after being",
+   "replace": "Soon after. being",
+   "draft": "Soon after being",
+   "verified": "Soon after. being",
+   "context": "n we reached Bureau Junction, and changed cars for Peoria. ⏎  ⏎ Soon after being seated, an elderly lady entered the car, and inquired “if t"
+  }
+ ],
+ "p0268": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "three persons—a gentleman",
+   "replace": "three persons--—a gentleman",
+   "draft": "hree persons—a gentleman",
+   "verified": "hree persons--—a gentleman",
+   "context": "s lying upon the center table. It contained the pictures of three persons—a gentleman, lady and little boy, apparently eight years of age. There "
+  }
+ ]
+}
