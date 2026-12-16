@@ -214,3 +214,5 @@
 | 2026-12-16 | `captain-in-love-anon` | 1 | 247 | 46,937 | Pro+Flash | 0 | 36 | 30 (reverted `p1018` false italic & removed kept catchword `p1067` `Adieu.`; 2 `[[supplied]]` on `p1112`; `f↔s` & `worddiff` 0 dropped) | 11 | PASS (0 fix, 0 waived) |
 | 2026-12-16 | `waldemar-harrison` | 1 | 336 | 81,401 | Pro+Flash | 0 | 4 | 4 (2 verified, 2 draft; misbound `p0171`–`p0172` restored via `leaf_order`; `p0323` `condemned` fixed on crop; `worddiff` 0 dropped) | 15 | PASS (0 fix, 0 waived) |
 | 2026-12-16 | `ned-fortescue-forrest` | 1 | 238 | 83,882 | Pro+Fallback+Flash | 100 | 11 | 10 (reverted `p0069` `vegs`→`pegs` on crop; 2 `p0124` fixes; `worddiff` 0 dropped) | 23 | PASS (0 fix, 0 waived) |
+| 2026-12-16 | `freaks-of-fortune-anon` | 1 | 192 | 25,464 | Pro+Flash | 0 | 9 | 8 (6 verified long-ſ misreads overturned on 4× crops, 2 confirmed; `p0097` `buthe`→`[[corr]]`; `f↔s` & `worddiff` 0 dropped) | 28 | PASS (0 fix, 0 waived) |
+| 2026-12-16 | `henderson-young` | 1 | 198 | 32,092 | Pro+Fallback+Flash | 17 | 1 | 0 (`p0049` phantom italic removed on 3× crop; `p0008` uniform caps fixed; `worddiff` 0 dropped) | 0 | PASS (0 fix, 0 waived) |

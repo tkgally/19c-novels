@@ -1,0 +1,88 @@
+{
+ "id": "henderson-young",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "Henderson",
+ "subtitle": "",
+ "short_title": "Henderson",
+ "authors": [
+  {
+   "name": "Rose E. Young",
+   "sort": "Young, Rose E.",
+   "born": 1869,
+   "died": 1941
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1904,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Penangton (Morning County) and Kansas City, Missouri",
+ "period": "Late 1890s to 1903",
+ "subjects": [
+  "Missouri",
+  "physicians",
+  "medical ethics",
+  "small-town life",
+  "marriage"
+ ],
+ "summary": "Published in 1904 by Houghton, Mifflin and Company, Henderson is a novel by the Missouri-born writer and suffragist Rose Emmet Young (1869–1941), writing as Rose E. Young. Set in the fictional town of Penangton in Morning County, Missouri, and in nearby Kansas City around the turn of the twentieth century, the story follows Garth Henderson, a young physician trying to build an honest medical practice after leaving a dead-end post in Illinois. Declining a partnership in a classmate’s commercial sanitarium, Henderson stays in Penangton, where his work as a surgeon and physician draws him into the lives of businessman Hardin Shore and his wife, Lynn, through a critical operation, a typhoid crisis, and a Missouri windstorm.",
+ "source": {
+  "ia_identifier": "hendersonanovel00youniala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   209,
+   210,
+   211,
+   212,
+   213
+  ]
+ },
+ "ornaments": [
+  "p0007-1"
+ ],
+ "omitted_from_reading": "The half-title, the printed table of contents, and the printer’s colophon are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1904 first edition (Boston and New York: Houghton, Mifflin and Company; The Riverside Press, Cambridge).",
+  "The Riverside Press woodcut device on the title page (p0007) has been cropped from the scan and included; the drop-head book title printed above Chapter I on p. 1 is omitted so that the reading editions open with the title page.",
+  "The author’s American and period spellings (such as “to-day,” “to-morrow,” “good-by,” “anæsthetic,” “coördinated,” “gayly,” and “clinched”) and Missouri dialect forms (such as “useter,” “huccome,” “abidin’,” and “’pathy”) are kept as printed. No printer’s errors required editorial correction.",
+  "Seventeen pages that an automated output filter blocked during direct drafting (leaves p0182 and p0187–p0202) were transcribed from local Tesseract OCR and proofread against the page scans with Gemini Pro JSONL corrections, followed by independent second-pass verification with Gemini Flash across all 198 leaves and a full-book word-stream comparison against Internet Archive OCR."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents",
+   "title": "Contents"
+  },
+  {
+   "at": "p0202",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  }
+ ]
+}

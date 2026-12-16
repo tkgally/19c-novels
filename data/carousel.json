@@ -396,6 +396,12 @@
    "height": 450,
    "sha256": "969f65990660b71fbc731f489f9456d885b191422373a8d74fdbe8037529cd5b"
   },
+  "freaks-of-fortune-anon": {
+   "image": "title page",
+   "width": 256,
+   "height": 450,
+   "sha256": "6b28f4d358edb08b32fed56663858816f61abaf13e42a4ce70c23049c492987f"
+  },
   "frederic-or-the-libertine-potter": {
    "image": "title page",
    "width": 262,
@@ -449,6 +455,12 @@
    "width": 295,
    "height": 450,
    "sha256": "1c6499b90be7d27944134b0dd2a93bed3bcff9ad4d0795a49dcc1c1c7955d99a"
+  },
+  "henderson-young": {
+   "image": "cover",
+   "width": 287,
+   "height": 450,
+   "sha256": "96b4d291bbc9a5f8256729bdb69da15f4d3b33d7b07d3140afcc1ab44b6e0015"
   },
   "hermit-minifie": {
    "image": "title page",
