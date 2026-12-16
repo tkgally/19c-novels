@@ -4209,9 +4209,11 @@
    "images": 330,
    "setting": "Rural Ireland/Britain (the old Manor, Crag Castle, and the coast)",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of Illinois Urbana-Champaign scan on IA with _jp2.zip (waywardheartsnov00ryan: 330 images, _page_numbers.json continuous across the entire novel pp. 3–296 with 0 gaps followed by separately paginated 16-page March 1900 Digby, Long catalogue, _scandata.xml 0 Deletes, ending cleanly “THE END” on p. 296; visually verified crisp typography). Rule 2: original English novel published 1900 (London: Digby, Long & Co., 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL24994997W), At the Circulating Library, and Google Search show only the 1900 Digby, Long edition, no post-1914 reprint. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "slug": "will-and-the-way-belser",
