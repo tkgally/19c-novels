@@ -1,4 +1,0 @@
-judge gemini-pro: 10 spots on 9 pages: {'draft': 3, 'verified': 7}
-p0010 #1 [draft, sure: high] draft 'P<sc>rinted by</sc>' | verified 'P<sc>rinted</sc> B<sc>y</sc>' | judge reads 'P<sc>rinted by</sc>'
-p0010 #2 [draft, sure: high] draft '& <sc>co</sc>.' | verified '& C<sc>o</sc>.' | judge reads '& <sc>co</sc>.'
-p0063 #1 [draft, sure: high] draft ' impatience for an opportuni' | verified ' impatience an opportuni' | judge reads ' impatience for an opportuni'

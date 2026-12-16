@@ -4091,9 +4091,11 @@
    "images": 252,
    "setting": "England, British India, and Canada",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-15: original English military adventure novel published in 1869 (Ottawa and Toronto: Hunter, Rose & Company, 1 vol.; by Edmund William Forrest, d. 1880, late of Her Majesty’s Indian Army). Complete, crisp 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive with _jp2.zip (nedfortescueorro00forr: 252 leaves, TP + Preface + pp. [1]–232 ending cleanly with author’s closing paragraph; zero scandata pagination gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL250799W, OL245827W, OL18500587W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1869 edition and Salzwasser-Verlag / Hansebooks POD scan replicas, with no post-1914 reset print edition or free digital reading text. E. W. Forrest (d. 1880) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "slug": "out-of-the-foam-cooke",
