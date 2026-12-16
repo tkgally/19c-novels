@@ -212,3 +212,4 @@
 | 2026-12-16 | `photograph-carmichael` | 1 | 184 | 36,925 | Pro+Flash | 0 | 5 | 5 (2 verified, 3 draft; 26 broken-ink ascender/i-dot/quote fixes on crops; `worddiff` 0 dropped) | 13 | PASS (0 fix, 0 waived) |
 | 2026-12-16 | `riches-and-poverty-barrell` | 1 | 215 | 30,026 | Pro+Flash | 0 | 14 | 7 (6 verified, 1 draft; 3 false Flash markup edits reverted on crops; `worddiff` 0 dropped) | 9 | PASS (0 fix, 0 waived) |
 | 2026-12-16 | `captain-in-love-anon` | 1 | 247 | 46,937 | Pro+Flash | 0 | 36 | 30 (reverted `p1018` false italic & removed kept catchword `p1067` `Adieu.`; 2 `[[supplied]]` on `p1112`; `f↔s` & `worddiff` 0 dropped) | 11 | PASS (0 fix, 0 waived) |
+| 2026-12-16 | `waldemar-harrison` | 1 | 336 | 81,401 | Pro+Flash | 0 | 4 | 4 (2 verified, 2 draft; misbound `p0171`–`p0172` restored via `leaf_order`; `p0323` `condemned` fixed on crop; `worddiff` 0 dropped) | 15 | PASS (0 fix, 0 waived) |

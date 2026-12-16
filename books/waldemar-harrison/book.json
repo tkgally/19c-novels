@@ -1,0 +1,109 @@
+{
+ "id": "waldemar-harrison",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "Waldemar: A Tale of the Thirty Years’ War",
+ "subtitle": "",
+ "short_title": "Waldemar",
+ "authors": [
+  {
+   "name": "William Henry Harrison",
+   "sort": "Harrison, William Henry",
+   "born": 1795,
+   "died": 1878
+  }
+ ],
+ "place": "London",
+ "publisher": "Smith, Elder and Co.",
+ "year": 1833,
+ "volumes": 1,
+ "edition_statement": "First edition (The Library of Romance, Vol. VIII, edited by Leitch Ritchie)",
+ "setting": "Bohemia (Prague), Saxony, Magdeburg, and Vienna",
+ "period": "1630–1632 (Thirty Years’ War)",
+ "subjects": [
+  "historical romance",
+  "Thirty Years’ War",
+  "Magdeburg",
+  "Germany",
+  "seventeenth century"
+ ],
+ "summary": "Published in 1833 as the eighth volume of Leitch Ritchie’s Library of Romance, William Henry Harrison’s historical novel Waldemar is set in Germany and Bohemia during the Thirty Years’ War, from the eve of the 1631 siege of Magdeburg through the battle of Lützen. Count Waldemar of Adlersberg, a young Saxon soldier in the service of the Elector John George, is caught between rival factions of the Protestant and Imperial armies, court intrigue at Dresden and Vienna, and his attachment to Bertha, daughter of the minister Baron Schlenkhopf. Historical figures including Gustavus Adolphus, Tilly, Pappenheim, Wallenstein, and Emperor Ferdinand II appear in the narrative, which concludes with biographical notes drawn from Schiller and Harte.",
+ "source": {
+  "ia_identifier": "waldemartaleofth00harrrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "leaf_order": [
+  [
+   "p0171",
+   "p0172",
+   "p0163",
+   "p0164",
+   "p0165",
+   "p0166",
+   "p0167",
+   "p0168",
+   "p0169",
+   "p0170"
+  ]
+ ],
+ "omitted_from_reading": "The series title page, the half-title before the Notes, and the publisher’s advertisement for Volume IX at the end of the volume are in the JSON only.",
+ "notes_on_text": [
+  "In the scanned 1833 copy, the leaf containing printed pages 151–152 (the conclusion of Book I, Chapter XII; scan leaves p0171–p0172) is physically misbound between pages 160 and 161 (Book II, Chapter I). This edition restores it to its proper narrative and pagination sequence after page 150.",
+  "Fifteen unmistakable printer’s errors (five misspelled words, a missing period, a comma printed for a period in “A.D, 1648,” and eight stray, turned, or missing quotation marks) are corrected in the reading editions and recorded with their original printed readings in the JSON; a missing page-break hyphen between pp. 22 and 23 (“dis” / “tinction.”) is silently supplied.",
+  "Nineteenth-century British spellings (such as “shew,” “behoves,” “despatch,” “villany,” “loth,” “perilled,” and “recognised”) and historical proper-name forms are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Series Title Page"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "front",
+   "reading": true,
+   "title": "Advertisement"
+  },
+  {
+   "at": "p0011",
+   "kind": "part",
+   "title": "Book I"
+  },
+  {
+   "at": "p0163",
+   "kind": "part",
+   "title": "Book II"
+  },
+  {
+   "at": "p0319",
+   "kind": "back",
+   "reading": false,
+   "title": "Half-title (Notes)"
+  },
+  {
+   "at": "p0321",
+   "kind": "back",
+   "reading": true,
+   "title": "Notes"
+  },
+  {
+   "at": "p0340",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisement"
+  }
+ ]
+}
