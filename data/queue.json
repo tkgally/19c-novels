@@ -4238,9 +4238,11 @@
    "images": 230,
    "setting": "Coastal Essex (near Colchester) and London",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA with _jp2.zip (dinnaforgetnovel00wint: 230 images, _page_numbers.json continuous pp. 10–214 with 0 gaps, _scandata.xml 0 Deletes, ending cleanly “THE END.” on p. 214 followed by printer colophon and advertisements; visually verified crisp typography). Rule 2: original English novel published 1890 (London: Trischler & Co., 1 vol.; by John Strange Winter, pseud. of Henrietta Eliza Vaughan Stannard, 1856–1911). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search. Rule 4: Open Library (OL45417828W, OL4859559W) and Google Search show only 1890 editions (Trischler, J. W. Lovell, Warne) and Kessinger POD scan replicas, no post-1914 trade or scholarly reprint. Rule 5: Henrietta Eliza Vaughan Stannard (1856–1911) died >70 years ago.",
-   "started": "2026-12-16"
+   "started": "2026-12-16",
+   "version": 1,
+   "published": "2026-12-16"
   },
   {
    "slug": "how-mr-skeltons-sin-found-him-out-harrison",
