@@ -1,0 +1,34 @@
+# Second-Pass Verification Batch 35 (25 pages)
+
+1. Read `/home/antigravity/tkgally/19c-novels/prompts/verify.md` carefully.
+2. For each page below, view the scan image (`view_file`) AND view the draft `.txt` file (`view_file`), comparing every word, letter, punctuation mark, italic/small-caps tag, heading, paragraph join (`[[cont]]`), and footnote against the scan.
+3. Write ONLY the corrections output to the `.corr` file: either the single word `NONE` if the draft matches the scan under the rules, or one JSON object per line: `{"find": "exact unique substring from draft", "replace": "corrected text"}`.
+4. Never modernize old spellings (`shew`, `connexion`, `to-day`), and never pull roman brackets/parentheses inside `<i>…</i>`.
+
+## Pages in this batch
+
+- `p2266`: image `/tmp/novels/husband-hunting-sljn/pages/p2266.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2266.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2266.corr`
+- `p2267`: image `/tmp/novels/husband-hunting-sljn/pages/p2267.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2267.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2267.corr`
+- `p2268`: image `/tmp/novels/husband-hunting-sljn/pages/p2268.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2268.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2268.corr`
+- `p2269`: image `/tmp/novels/husband-hunting-sljn/pages/p2269.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2269.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2269.corr`
+- `p2270`: image `/tmp/novels/husband-hunting-sljn/pages/p2270.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2270.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2270.corr`
+- `p2271`: image `/tmp/novels/husband-hunting-sljn/pages/p2271.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2271.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2271.corr`
+- `p2272`: image `/tmp/novels/husband-hunting-sljn/pages/p2272.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2272.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2272.corr`
+- `p2273`: image `/tmp/novels/husband-hunting-sljn/pages/p2273.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2273.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2273.corr`
+- `p2274`: image `/tmp/novels/husband-hunting-sljn/pages/p2274.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2274.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2274.corr`
+- `p2275`: image `/tmp/novels/husband-hunting-sljn/pages/p2275.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2275.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2275.corr`
+- `p2276`: image `/tmp/novels/husband-hunting-sljn/pages/p2276.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2276.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2276.corr`
+- `p2277`: image `/tmp/novels/husband-hunting-sljn/pages/p2277.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2277.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2277.corr`
+- `p2278`: image `/tmp/novels/husband-hunting-sljn/pages/p2278.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2278.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2278.corr`
+- `p2279`: image `/tmp/novels/husband-hunting-sljn/pages/p2279.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2279.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2279.corr`
+- `p2280`: image `/tmp/novels/husband-hunting-sljn/pages/p2280.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2280.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2280.corr`
+- `p2281`: image `/tmp/novels/husband-hunting-sljn/pages/p2281.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2281.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2281.corr`
+- `p2282`: image `/tmp/novels/husband-hunting-sljn/pages/p2282.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2282.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2282.corr`
+- `p2283`: image `/tmp/novels/husband-hunting-sljn/pages/p2283.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2283.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2283.corr`
+- `p2284`: image `/tmp/novels/husband-hunting-sljn/pages/p2284.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2284.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2284.corr`
+- `p2285`: image `/tmp/novels/husband-hunting-sljn/pages/p2285.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2285.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2285.corr`
+- `p2286`: image `/tmp/novels/husband-hunting-sljn/pages/p2286.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2286.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2286.corr`
+- `p2287`: image `/tmp/novels/husband-hunting-sljn/pages/p2287.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2287.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2287.corr`
+- `p2288`: image `/tmp/novels/husband-hunting-sljn/pages/p2288.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2288.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2288.corr`
+- `p2289`: image `/tmp/novels/husband-hunting-sljn/pages/p2289.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2289.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2289.corr`
+- `p2290`: image `/tmp/novels/husband-hunting-sljn/pages/p2290.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/draft/p2290.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/husband-hunting-sljn/verify/p2290.corr`
