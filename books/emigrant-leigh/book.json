@@ -1,0 +1,67 @@
+{
+ "id": "emigrant-leigh",
+ "version": 1,
+ "date": "2026-12-16",
+ "title": "The Emigrant: A Tale of Australia",
+ "subtitle": "A Tale of Australia",
+ "short_title": "The Emigrant",
+ "authors": [
+  {
+   "name": "W. H. Leigh",
+   "sort": "Leigh, W. H."
+  }
+ ],
+ "place": "London",
+ "publisher": "Simmonds and Ward",
+ "year": 1847,
+ "edition_statement": "First edition",
+ "setting": "At sea, Madeira, the Cape of Good Hope, South Australia, and Sydney",
+ "period": "1830s–1840s",
+ "subjects": [
+  "emigration",
+  "sea voyages",
+  "South Australia",
+  "Cape of Good Hope",
+  "Sydney",
+  "colonial life"
+ ],
+ "summary": "W. H. Leigh, who had previously published an account of South Australia and the Cape of Good Hope, follows a party of British emigrants sailing aboard the Ocean Queen from England to Adelaide by way of Madeira and the Cape. Among the passengers are the Scottish settler Mr. Blair and his family, the talkative Mr. Turkey, the Londoner Ochus Moss, Mr. Rennie, and Pauline Somerville, who travels with her maid Susan in search of her wrongly convicted lover, Charles Eustace. The novel combines shipboard conversations, inset life histories, songs, and dialect letters with episodes of early colonial life in Adelaide, the South Australian bush, and Sydney.",
+ "source": {
+  "ia_identifier": "emigranttaleofau00leig",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   232,
+   233,
+   245,
+   246,
+   247,
+   248,
+   249
+  ]
+ },
+ "keep_hyphens": [
+  "p0035",
+  "p0044",
+  "p0192"
+ ],
+ "omitted_from_reading": "The publisher’s advertisements at the back of the volume (three unnumbered leaves following p. 228) are omitted.",
+ "notes_on_text": [
+  "Fourteen printer’s errors have been corrected (marked in the JSON): “hear s” to “hearts” (p. 4), “cauldon” to “cauldron” (p. 13), a missing period after “he” (p. 28), “gandeamus” to “gaudeamus” (p. 35), a doubled opening quotation mark before “do, doctor!” (p. 42), “Chapter XVIII,” to “Chapter XVIII.” (p. 113), “answer,’returned” to “answer, returned” (p. 151), “wi th” to “with” (p. 157), a missing closing single quotation mark after “By gum!” (p. 165), “Hotel,.” to “Hotel,” and “poseession” to “possession” (p. 184), “Qneen” to “Queen” and a missing closing quotation mark after “shores?” (p. 197), and “michances” to “mischances” (p. 212).",
+  "On p. 10, the rubbed letters in “remo[val of]” have been supplied from context (marked in the JSON).",
+  "Period spellings, French accents, and intentional dialect spellings in dialogue, songs, and Susan Peebles’s letters have been preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-16",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  }
+ ]
+}
