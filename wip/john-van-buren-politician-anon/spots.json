@@ -1,0 +1,46 @@
+{
+ "p0072": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "noted that the payments",
+   "replace": "noted that, the payments",
+   "draft": "noted that the payment",
+   "verified": "noted that, the payment",
+   "context": "e ordered, besides giving the waiter a liberal tip. He also noted that the payments were made in bills of large denominations, fifty and one-hu"
+  }
+ ],
+ "p0093": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "with my best—my best apparel",
+   "replace": "with my best——my best apparel",
+   "draft": "with my best—my best app",
+   "verified": "with my best——my best app",
+   "context": "cannot help yourselves before the 4th of March next, I come with my best—my best apparel, my best horses, my best appearance. You should be proud of"
+  }
+ ],
+ "p0121": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "go to New York, Mr. Van Buren",
+   "replace": "go to New York. Mr. Van Buren",
+   "draft": " to New York, Mr. Van Bur",
+   "verified": " to New York. Mr. Van Bur",
+   "context": "e him. Maybe some day you’ll tire of politics and we’ll all go to New York, Mr. Van Buren will be the mayor, and he’ll arrange a reception to us in t"
+  }
+ ],
+ "p0162": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "routine, “‘is to hear",
+   "replace": "routine, “is to hear",
+   "draft": "routine, “‘is to hear",
+   "verified": "routine, “is to hear",
+   "context": "ess, gentlemen,” began the judge, following the preliminary routine, “‘is to hear the reading of the minutes of the last meeting.” ⏎  ⏎ “D—n the "
+  }
+ ]
+}
