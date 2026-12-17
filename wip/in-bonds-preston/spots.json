@@ -1,0 +1,79 @@
+{
+ "p0049": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "‘Claude, I love you! I love you better than all the rest!’”",
+   "replace": "“Claude, I love you! I love you better than all the rest!”",
+   "draft": "‘Claude, I love you! I love you better than all the rest!’”",
+   "verified": "“Claude, I love you! I love you better than all the rest!”",
+   "context": "who, twining her soft arms around my neck, said with truth: ‘Claude, I love you! I love you better than all the rest!’” ⏎  ⏎ “I don’t know that I ever loved any one before; but from t"
+  }
+ ],
+ "p0078": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "who can keep a a secret?",
+   "replace": "who can keep a secret?",
+   "draft": " can keep a a secret?",
+   "verified": " can keep a secret?",
+   "context": " lawyer.” ⏎  ⏎ “Do so,” said La Guerita; “Is he a man of honor, who can keep a a secret?” ⏎  ⏎ “Yes, indeed; and in all things Ernest Gordon will advise"
+  }
+ ],
+ "p0085": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "That readily apparent, if she",
+   "replace": "That was readily apparent, if she",
+   "draft": "That readily app",
+   "verified": "That was readily app",
+   "context": "some taste, you will perceive, for other flowers as well.” ⏎  ⏎ That readily apparent, if she had anything to do with the arrangement of the garden. Grea"
+  }
+ ],
+ "p0121": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "loved so dearly—of whom",
+   "replace": "loved so dearly—ot whom",
+   "draft": " so dearly—of whom",
+   "verified": " so dearly—ot whom",
+   "context": " heart should it become known that my daughter, whom I have loved so dearly—of whom I have been so proud, was a traitor to her home and friends"
+  }
+ ],
+ "p0172": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "when does he leave town?”",
+   "replace": "when does he leave town!”",
+   "draft": "e leave town?”",
+   "verified": "e leave town!”",
+   "context": "deed, I can divine no plan for saving him. Where is he, and when does he leave town?” ⏎  ⏎ “I suppose he is at the depot now,” returned Miss Holmes; "
+  }
+ ],
+ "p0177": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "then he asked me who",
+   "replace": "then he ask me who",
+   "draft": "then he asked me who",
+   "verified": "then he ask me who",
+   "context": "in, and made me raise my face so’s he could look at it, and then he asked me who I came to town with; and I told him Miss Adela and ma, and "
+  }
+ ],
+ "p0231": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Woe to the conqueror!”",
+   "replace": "Woe to the conqueror!’”",
+   "draft": "e conqueror!”",
+   "verified": "e conqueror!’”",
+   "context": " we forget the deep arrears ⏎ Of vengeance they have left us. ⏎ Woe to the conqueror!” ⏎ </verse> ⏎  ⏎ “‘Tom Moore, in these lines, breathed the very sp"
+  }
+ ]
+}

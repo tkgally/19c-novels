@@ -1,0 +1,7 @@
+{"page": "p0049", "n": 1, "who": "neither", "draft": "‘Claude, I love you! I love you better than all the rest!’”", "verified": "“Claude, I love you! I love you better than all the rest!”", "judge": {"n": 1, "is": "neither", "print": "“Claude, I love you! I love you better than all the rest!’”", "sure": "medium"}}
+{"page": "p0078", "n": 1, "who": "draft", "draft": " can keep a a secret?", "verified": " can keep a secret?", "judge": {"n": 1, "is": "A", "print": " can keep a a secret?", "sure": "high"}}
+{"page": "p0085", "n": 1, "who": "verified", "draft": "That readily app", "verified": "That was readily app", "judge": {"n": 1, "is": "A", "print": "That was readily app", "sure": "high"}}
+{"page": "p0121", "n": 1, "who": "verified", "draft": " so dearly—of whom", "verified": " so dearly—ot whom", "judge": {"n": 1, "is": "B", "print": " so dearly—ot whom", "sure": "high"}}
+{"page": "p0172", "n": 1, "who": "verified", "draft": "e leave town?”", "verified": "e leave town!”", "judge": {"n": 1, "is": "B", "print": "e leave town!”", "sure": "high"}}
+{"page": "p0177", "n": 1, "who": "verified", "draft": "then he asked me who", "verified": "then he ask me who", "judge": {"n": 1, "is": "A", "print": "then he ask me who", "sure": "high"}}
+{"page": "p0231", "n": 1, "who": "draft", "draft": "e conqueror!”", "verified": "e conqueror!’”", "judge": {"n": 1, "is": "B", "print": "e conqueror!”", "sure": "high"}}

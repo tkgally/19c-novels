@@ -1,0 +1,4 @@
+judge gemini-pro: 7 spots on 7 pages: {'neither': 1, 'draft': 2, 'verified': 4}
+p0049 #1 [neither, sure: medium] draft '‘Claude, I love you! I love you better than all the rest!’”' | verified '“Claude, I love you! I love you better than all the rest!”' | judge reads '“Claude, I love you! I love you better than all the rest!’”'
+p0078 #1 [draft, sure: high] draft ' can keep a a secret?' | verified ' can keep a secret?' | judge reads ' can keep a a secret?'
+p0231 #1 [draft, sure: high] draft 'e conqueror!”' | verified 'e conqueror!’”' | judge reads 'e conqueror!”'
