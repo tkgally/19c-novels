@@ -1,0 +1,60 @@
+{
+ "id": "in-bonds-preston",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "In Bonds",
+ "subtitle": "A Novel",
+ "short_title": "In Bonds",
+ "authors": [
+  {
+   "name": "Laura Preston",
+   "sort": "Preston, Laura"
+  }
+ ],
+ "place": "San Francisco",
+ "publisher": "A. Roman & Company",
+ "year": 1867,
+ "edition_statement": "First edition",
+ "setting": "American South and California",
+ "period": "1850s–1860s",
+ "subjects": [
+  "slavery",
+  "American Civil War",
+  "North Carolina",
+  "family secrets",
+  "marriage"
+ ],
+ "summary": "La Guerita DeCuba, a young woman raised in ignorance of her parentage, marries Harold DeGrey before a rival uncovers and reveals that her mother was an enslaved woman from Cuba. Following her husband’s death, La Guerita returns to North Carolina, where she lives through the American Civil War and works alongside her brother to educate formerly enslaved people. Published in San Francisco in 1867 under the pseudonym Laura Preston (Louise Palmer Heaven).",
+ "source": {
+  "ia_identifier": "inbondsnovel00presrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The four pages of San Francisco commercial advertisements at the back of the volume are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-17",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "body"
+  },
+  {
+   "at": "p0255",
+   "kind": "advertisements"
+  }
+ ]
+}
