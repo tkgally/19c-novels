@@ -4376,29 +4376,6 @@
    "published": "2026-12-16"
   },
   {
-   "slug": "artless-lovers-anon",
-   "title": "The Artless Lovers: A Novel",
-   "author": "Anonymous",
-   "year": 1768,
-   "volumes": 2,
-   "ia": "bim_eighteenth-century_the-artless-lovers-a-no_1768_1",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "bim_eighteenth-century_the-artless-lovers-a-no_1768_1"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "bim_eighteenth-century_the-artless-lovers-a-no_1768_2"
-    }
-   ],
-   "images": 576,
-   "setting": "London and the English countryside",
-   "period": "Mid-18th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 2-volume 800 ppi BIM microfilm scans on IA with _jp2.zip (Vol. I bim_eighteenth-century_the-artless-lovers-a-no_1768_1: 279 images, 0 _scandata.xml Deletes, 0 page-number gaps; Vol. II bim_eighteenth-century_the-artless-lovers-a-no_1768_2: 297 images, 0 _scandata.xml Deletes, 0 page-number gaps, ending cleanly with Lucy Wentworth’s final letter and P.S. on p. 293; uses long s). Rule 2: original English epistolary novel published 1768 (London, 2 vols.; “In a series of letters from Miss Lucy Wheatly in town, to Miss Annabell Grierson in the country”). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (listed in subscription Gale ECCO only, which does not disqualify). Rule 4: Google Search (incl. Valancourt and Garland checks) shows only the 1768 edition; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
-  },
-  {
    "slug": "true-charity-anon",
    "title": "True Charity; or, A Tale of the Year 1800",
    "author": "Anonymous",
@@ -5559,6 +5536,13 @@
    "year": 1772,
    "ia": "bim_eighteenth-century_the-unfashionable-wife-_1772_1",
    "why": "Rule 1 (2026-12-17 Stage 1 scan inspection): severe dark staining and verso bleed-through across Vol. II BIM microfilm scan obliterates multiple lines even on gamma-lifted raw 800 ppi JP2s (pp. 124-125, 140-141, and others); Vol. I also has 3 duplicated spreads."
+  },
+  {
+   "title": "The Artless Lovers: A Novel",
+   "author": "Anonymous",
+   "year": 1768,
+   "ia": "bim_eighteenth-century_the-artless-lovers-a-no_1768_1",
+   "why": "Rule 1 (2026-12-17 Stage 1 scan inspection): missing leaf Vol. I pp. 95-96 (leaf E12; scan jumps from p. 94 to p. 97 mid-sentence), masked in total leaf count by duplicated spread pp. 128-129."
   }
  ]
 }
