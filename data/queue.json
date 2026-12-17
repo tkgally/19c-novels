@@ -4431,8 +4431,9 @@
    "images": 252,
    "setting": "England",
    "period": "Turn of the 19th century (1800)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 600 ppi University of California Libraries scan on IA with _jp2.zip (truecharityortal00londiala: 252 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–227 with 0 gaps, ending cleanly “FINIS.” on p. 227). Rule 2: original English novel published 1827 (London: Printed for Poole and Edwards, 1 vol.; “By the Author of ‘Moral Tales’”). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“principal events of my life are one”: 0 hits). Rule 4: Google Search shows only modern POD scan replicas; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 600 ppi University of California Libraries scan on IA with _jp2.zip (truecharityortal00londiala: 252 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–227 with 0 gaps, ending cleanly “FINIS.” on p. 227). Rule 2: original English novel published 1827 (London: Printed for Poole and Edwards, 1 vol.; “By the Author of ‘Moral Tales’”). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“principal events of my life are one”: 0 hits). Rule 4: Google Search shows only modern POD scan replicas; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met).",
+   "started": "2026-12-17"
   },
   {
    "slug": "emigrant-leigh",
