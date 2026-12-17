@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nCAMBYSES RETURNS 143\n\nThe second", "replace": "[[page 143]]\n\nThe second"}
+{"find": "document read:\n\n“Saranaces:", "replace": "document read:\n\n<blockquote>\n“Saranaces:"}
+{"find": "“T am loyal", "replace": "“I am loyal"}
+{"find": "and friend, ErsKALEs.”", "replace": "and friend,\n\n[[right]] <sc>Erskales</sc>.”\n</blockquote>"}

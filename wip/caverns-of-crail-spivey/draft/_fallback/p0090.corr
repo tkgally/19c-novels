@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n86 THE CAVERNS OF CRAIL\n\nreturn there", "replace": "[[page 86]]\n\n[[cont]]return there"}
+{"find": "“This is foolish These women", "replace": "“This is foolish. These women"}
+{"find": "“J saw it in your face", "replace": "“I saw it in your face"}

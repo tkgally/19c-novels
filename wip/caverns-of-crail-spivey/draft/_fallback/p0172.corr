@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n168 THE CAVERNS OF CRAIL\n\n", "replace": "[[page 168]]\n\n"}
+{"find": "* Your Majesty, Wotan", "replace": "“Your Majesty, Wotan"}
+{"find": "your Majesty? * asked", "replace": "your Majesty?” asked"}
+{"find": "\n\nYes,”\n\n", "replace": "\n\n“Yes.”\n\n"}
+{"find": "“TJ believe you,", "replace": "“I believe you,"}
+{"find": "a huge law-book,", "replace": "a huge law-book."}

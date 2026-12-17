@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nCAMBYSES RETURNS 141\n\npacket.", "replace": "[[page 141]]\n\n[[cont]] packet."}
+{"find": "he read:\n\n“To his most", "replace": "he read:\n\n<blockquote>\n“To his most"}
+{"find": "“T deplore the", "replace": "“I deplore the"}
+{"find": "this, but itis true.", "replace": "this, but it is true."}
+{"find": "circumstance I had the\n", "replace": "circumstance I had the\n</blockquote>\n"}
