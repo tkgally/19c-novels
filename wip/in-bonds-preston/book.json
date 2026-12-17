@@ -24,20 +24,30 @@
   "family secrets",
   "marriage"
  ],
- "summary": "La Guerita DeCuba, a young woman raised in ignorance of her parentage, marries Harold DeGrey before a rival uncovers and reveals that her mother was an enslaved woman from Cuba. Following her husband’s death, La Guerita returns to North Carolina, where she lives through the American Civil War and works alongside her brother to educate formerly enslaved people. Published in San Francisco in 1867 under the pseudonym Laura Preston (Louise Palmer Heaven).",
+ "summary": "La Guerita DeCuba, raised without knowledge of her parentage, marries Harold DeGrey. A rejected suitor, Claude Leveredge, investigates her origins and reveals that her mother was an enslaved woman from Cuba. After Harold’s death, La Guerita returns to North Carolina, where she enters the household of her father’s family, endures the American Civil War, and later works with her brother Fabean to educate formerly enslaved people. Published in San Francisco in 1867 under the pseudonym “Laura Preston” (Louise Palmer Heaven).",
  "source": {
   "ia_identifier": "inbondsnovel00presrich",
   "contributor": "University of California Libraries",
   "hidden_leaves": []
  },
  "omitted_from_reading": "The four pages of San Francisco commercial advertisements at the back of the volume are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Published under the pseudonym “Laura Preston,” identified in library records as Louise Palmer Heaven.",
+  "In the 1867 printing, chapter numbering skips Chapter XLII: Chapter XLI (p. 233) is followed directly by Chapter XLIII (p. 239) and Chapter XLIV (p. 243). The original numbering is kept.",
+  "Seventeen unmistakable printer’s errors were corrected and marked in the text (for example, “suprised” to “surprised,” “glorius” to “glorious,” “shooks” to “shook,” “diference” to “difference,” “lonly” to “lonely,” “ot” to “of,” doubled words “a a” and “leading ing,” and stray closing quotation marks on narrative paragraphs). Other irregular quotation marks, dialect spellings, and period usages of the 1867 San Francisco edition are kept as printed."
+ ],
  "history": [
   {
    "version": 1,
    "date": "2026-12-17",
    "note": "First publication."
   }
+ ],
+ "ornaments": [
+  "p0007-1"
+ ],
+ "keep_hyphens": [
+  "p0079"
  ],
  "divisions": [
   {
@@ -49,12 +59,9 @@
    "kind": "dedication"
   },
   {
-   "at": "p0011",
-   "kind": "body"
-  },
-  {
    "at": "p0255",
-   "kind": "advertisements"
+   "kind": "advertisements",
+   "reading": false
   }
  ]
 }

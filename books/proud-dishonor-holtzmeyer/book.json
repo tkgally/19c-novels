@@ -1,0 +1,66 @@
+{
+ "id": "proud-dishonor-holtzmeyer",
+ "version": 1,
+ "date": "2026-12-17",
+ "title": "A Proud Dishonor",
+ "subtitle": "A Novel",
+ "short_title": "A Proud Dishonor",
+ "authors": [
+  {
+   "name": "Genie Holtzmeyer",
+   "sort": "Holtzmeyer, Genie"
+  }
+ ],
+ "place": "New York",
+ "publisher": "A. L. Burt",
+ "year": 1889,
+ "edition_statement": "First edition (The Manhattan Series, No. 15)",
+ "setting": "New York City, New Jersey, and Yonkers",
+ "period": "Late 1880s",
+ "subjects": [
+  "concert singers",
+  "New York society",
+  "marriage",
+  "secrets",
+  "independence"
+ ],
+ "summary": "Winifred Ten Eyck, a young New York singer working to support her widowed mother and her sister Lottie, meets the wealthy James Macadam at a concert and marries him after a brief courtship. Soon after they settle into a quiet country home in Mosholu, a woman from Macadam’s past reappears and claims that their marriage is invalid. Refusing to stay in a household shadowed by deceit, Winifred leaves Macadam to earn her own living, triggering a crisis that brings the truth about his former wife to light.",
+ "source": {
+  "ia_identifier": "prouddishonornov00rose",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   303
+  ]
+ },
+ "ornaments": [
+  "p0011-1"
+ ],
+ "keep_hyphens": [
+  "p0094"
+ ],
+ "omitted_from_reading": "The copyright page, the publisher’s Manhattan Series list, and A. L. Burt’s back advertisements are omitted from the reading editions (the copyright page is kept in the JSON).",
+ "notes_on_text": [
+  "Eight unmistakable printer’s errors have been corrected in the reading text, with both readings preserved in the JSON and in the “Show printer’s errors” view: “nuisances” → “nuisances.” (p. 29), “You” → ““You” (p. 34), “aud” → “and” (p. 48), “room.” → “room,” (p. 66), “deepiy” → “deeply” (p. 74), “I” → ““I” (p. 94), “delight.” → “delight,” (p. 112), and “stangers” → “strangers” (p. 118).",
+  "Original American and period spellings (such as “good-by,” “gayly,” “specter,” and “table d’hote” alongside “table-d’hôte”), rendered dialect and child speech, and the drop-cap chapter opening omitting the leading quotation mark on p. 198 (“A WET DAY!”) are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-17",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0012",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  }
+ ]
+}
