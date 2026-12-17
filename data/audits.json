@@ -19666,6 +19666,1389 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-014",
+   "date": "2026-12-17",
+   "seed": "audit-014-2026-12-17",
+   "corpus_books": 200,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 11057,
+    "published_errors": 2,
+    "ambiguous": 0,
+    "retrans_errors": 16,
+    "rate_per_1000": 0.181,
+    "ci95_low": 0.0,
+    "ci95_high": 0.653,
+    "poisson_ci95": [
+     0.022,
+     0.653
+    ],
+    "bootstrap_ci95": [
+     0.0,
+     0.454
+    ],
+    "by_category": {
+     "punctuation": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1621,
+      "errors": 1,
+      "rate_per_1000": 0.617,
+      "ci95": [
+       0.016,
+       3.437
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2682,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.375
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2298,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.605
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1015,
+      "errors": 1,
+      "rate_per_1000": 0.985,
+      "ci95": [
+       0.025,
+       5.489
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1482,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.489
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1959,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.883
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "barouche-driver-sedley",
+     "version": 1,
+     "year": 1807,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 386,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 9.557
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "year": 1773,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 629,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.59,
+     "ci95_low": 0.04,
+     "ci95_high": 8.858
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "year": 1848,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 685,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 4,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.385
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "year": 1850,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 797,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.628
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "year": 1901,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1098,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.36
+    },
+    {
+     "slug": "tarragal-hooley",
+     "version": 1,
+     "year": 1897,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 861,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.284
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "year": 1790,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 674,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.473
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "year": 1774,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 947,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 1.056,
+     "ci95_low": 0.027,
+     "ci95_high": 5.883
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "year": 1877,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1339,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.755
+    },
+    {
+     "slug": "vic-benrimo",
+     "version": 1,
+     "year": 1879,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1343,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.747
+    },
+    {
+     "slug": "stumbling-block-harper",
+     "version": 1,
+     "year": 1912,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 993,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.715
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "year": 1906,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1305,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.827
+    }
+   ],
+   "errors": [
+    {
+     "slug": "sentimental-spy-anon",
+     "page": "p0227",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": "",
+     "print": "—",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Double-length 2-em dash (——) printed after apology.”, spanning roughly five characters above 'himself'."
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "page": "p0067",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": "",
+     "print": "—",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Visible 2-em dash (——) between 'this.' and 'But', made of two joined 1-em dashes spanning 'inde' below."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p0324",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 183,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tarragal-hooley",
+     "version": 1,
+     "page": "p0121",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 190,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0147",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 133,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0170",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 150,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tarragal-hooley",
+     "version": 1,
+     "page": "p0072",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 175,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p0227",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 125,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p0067",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 206,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0093",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 103,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p1230",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0215",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 265,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0085",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 254,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tarragal-hooley",
+     "version": 1,
+     "page": "p0142",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 111,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p1121",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p0008",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 137,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0273",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 268,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vic-benrimo",
+     "version": 1,
+     "page": "p0020",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 285,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "barouche-driver-sedley",
+     "version": 1,
+     "page": "p0183",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 86,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0142",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 265,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stumbling-block-harper",
+     "version": 1,
+     "page": "p0065",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 235,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tarragal-hooley",
+     "version": 1,
+     "page": "p0148",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "barouche-driver-sedley",
+     "version": 1,
+     "page": "p0100",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 74,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "barouche-driver-sedley",
+     "version": 1,
+     "page": "p1052",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 73,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vic-benrimo",
+     "version": 1,
+     "page": "p0118",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 247,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0268",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 254,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p0164",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 132,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p0203",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 120,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stumbling-block-harper",
+     "version": 1,
+     "page": "p0203",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 225,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0243",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 242,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p1128",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 172,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0024",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 124,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0288",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 270,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "barouche-driver-sedley",
+     "version": 1,
+     "page": "p1071",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 77,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stumbling-block-harper",
+     "version": 1,
+     "page": "p0248",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 240,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "barouche-driver-sedley",
+     "version": 1,
+     "page": "p1108",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 76,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vic-benrimo",
+     "version": 1,
+     "page": "p0148",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 262,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p1056",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 127,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vic-benrimo",
+     "version": 1,
+     "page": "p0051",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 264,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p2122",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 81,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p0007",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 123,
+     "diffs": 4,
+     "published_errors": 0,
+     "retrans_errors": 4,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p0125",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 197,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p0145",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p1260",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 167,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p0194",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 186,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0140",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 275,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "privateer-anon",
+     "version": 1,
+     "page": "p1136",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 150,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0161",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 272,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0304",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 278,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vic-benrimo",
+     "version": 1,
+     "page": "p0070",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 285,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0066",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 139,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0156",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 272,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "juliet-grenville-brooke",
+     "version": 1,
+     "page": "p1155",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 199,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p0080",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 175,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sentimental-spy-anon",
+     "version": 1,
+     "page": "p1087",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 126,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tarragal-hooley",
+     "version": 1,
+     "page": "p0068",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 191,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stumbling-block-harper",
+     "version": 1,
+     "page": "p0229",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 231,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0125",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 248,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stumbling-block-harper",
+     "version": 1,
+     "page": "p0184",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 62,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0020",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 256,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0093",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 128,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "roderick-campbell-mcilwraith",
+     "version": 1,
+     "page": "p0264",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 220,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

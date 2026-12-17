@@ -52,12 +52,11 @@
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0258: “creamed” — “screamed” is common (175; a letter dropped or transposed?)
-            - p1155: “prise” — “praise” is common (429; a letter dropped or transposed?)
-            - p1195: “foresaid” — “aforesaid” is common (59; a letter dropped or transposed?)
-            - p1201: “lovelies” — “loveliest” is common (99; a letter dropped or transposed?)
-            - p1225: “piecing” — “piercing” is common (170; a letter dropped or transposed?)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0258: “creamed” — “screamed” is common (231; a letter dropped or transposed?)
+            - p1155: “prise” — “praise” is common (583; a letter dropped or transposed?)
+            - p1195: “foresaid” — “aforesaid” is common (75; a letter dropped or transposed?)
+            - p1201: “lovelies” — “loveliest” is common (132; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -73,4 +72,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: juliet-grenville-brooke v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, folios 3, quote-balance 13, rare-forms 5, serial-commas 2, catchwords 2 — tools@58e5b585e 2026-12-13
+preflight PASS: juliet-grenville-brooke v2 — 0 to fix, 0 waived; to look at: hyphen-joins 7, folios 3, quote-balance 13, rare-forms 4, serial-commas 2, catchwords 2 — tools@cdc137bed 2026-12-17

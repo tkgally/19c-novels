@@ -1726,8 +1726,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-05: Rule 1: complete 2-volume 800 ppi BL microfilm scans on IA (_jp2.zip in both volumes; Printed for T. Lowndes, Fleet-Street, London, 1773; running title “The Adventures of a Footman”; vol. 1: 243 images, pp. [1]–238 continuous ending “END OF THE FIRST VOLUME.” with one duplicate retake spread at leaves 21–22 repeating pp. 18–19; vol. 2: 263 images, pp. [1]–256 continuous ending “FINIS.” before T. Lowndes play catalogue, with one duplicate retake spread at leaves 225–226 repeating pp. 222–223); zero Delete leaves and zero unreadable OCR chunks. Rule 2: original English novel, 1773 (1700–1913). Rule 3: not in PG (pg_catalog.csv or site:gutenberg.org), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or quoted-phrase Google Search (“young people mightily plume themselves with carving out a scheme of life” = 0 hits). Rule 4: Open Library (OL16890957M; distinct from Alice Chetwynd Ley’s 1977 Regency romance of the same title) and Google show only the 1773 T. Lowndes edition and Gale ECCO POD scan reprints; no post-1914 non-POD print edition found. Rule 5: published 1773 (< 1914).",
    "started": "2026-12-06",
-   "version": 1,
-   "published": "2026-12-06"
+   "version": 2,
+   "published": "2026-12-17"
   },
   {
    "slug": "valentine-anon",
@@ -3426,8 +3426,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-13: original English novel first published in 1774 (London: G. Robinson, 3 vols.; here the 1774 Philadelphia two-volume edition, ‘Three Volumes in Two’, printed for John Sparhawk and John Dunlap; Evans 13178; Henry Brooke, 1703?–1783). Complete 300 ppi John Carter Brown Library scans on Internet Archive (julietgrenvilleo01broo: 308 images, pp. [1]–299 ‘The End of the First Volume.’; julietgrenvilleo02broo: 288 images, pp. [1]–279 ‘THE END.’; 596 images total; zero scandata gaps, zero internal Delete leaves, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv holds only Brooke’s Essay on Ireland and Fables for the Female Sex), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“thus happily fathered and fathering”). Open Library (OL638805W / OL24796049W) and Google Search (incl. Garland, Broadview, Oxford, Penguin, Routledge, Arno, AMS, Cambridge Library Collection checks) show only 1774 editions, microforms (1960/1986), and Gale ECCO / Creative Media Partners POD scan replicas, no post-1914 print edition or free digital reading text. Published 1774 (before 1914) -> Rule 5 met.",
    "started": "2026-12-13",
-   "version": 1,
-   "published": "2026-12-13"
+   "version": 2,
+   "published": "2026-12-17"
   },
   {
    "slug": "sidney-elliott-nauman",

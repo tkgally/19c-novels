@@ -592,3 +592,28 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 3 confirmed errors fixed and republished across both affected books (`ela-delusions-of-the-heart-burke` v2, `like-master-like-man-palmer` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-013`): **74 confirmed errors** across 816 pages (**162,645 words**) = **0.45 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 162,645 audited words = **0.037 / 1,000 words**). Next audit (`audit-014`, 60 pp.) due at **200 published novels** (next paired multi-model comparison due at `audit-015`).
+
+## Audit #14 (`audit-014`, 2026-12-17 — 200-novel milestone, Pro-only)
+
+- **Design:** 60 pages across 12 books (`5` pages × `2` books per stratum across `older`/`newer` × `early`/`modern_direct`/`modern_fallback`, drawn from `200` published books with seed `audit-014-2026-12-17`). Re-transcribed blind by Gemini Pro (`33/60` direct + `27/60` `ocr_fallback.py` with `0` skipped patches).
+- **Overall result:** **2 confirmed published errors in 11,057 audited words = 0.18 / 1,000 words** (95% CI `0.00–0.65`, Poisson `0.02–0.65`, bootstrap `0.00–0.45`; `47/60` = `78.3%` exact full-markup match; `18` raw spots adjudicated blind with `2` crop/context overrides confirming the published text: `juliet-grenville-brooke` `p0067` `Mrs. Sternhold—` measured `97 px` matching 1-em `sir!—` `95 px` vs. `199 px` 2-em `this.——But`, and `stumbling-block-harper` `p0184` `CHAPTER FIFTEEN` confirmed as a book-wide running header on the closing page of Chapter XV which opens on `p0170`). **0** reader-visible word/spelling/dropped-word errors.
+- **By category:** `punctuation` `2` (`sentimental-spy-anon` `p0227` `apology.”——My`, `juliet-grenville-brooke` `p0067` `this.——But`).
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `barouche-driver-sedley` (1807, v1) | `older:early` | 5 | 386 | 0 | 0.00 | 0.00–9.56 | — |
+| `sentimental-spy-anon` (1773, v1) | `older:early` | 5 | 629 | 1 | 1.59 | 0.04–8.86 | v2 |
+| `privateer-anon` (1848, v1) | `older:modern_direct` | 5 | 685 | 0 | 0.00 | 0.00–5.39 | — |
+| `reginald-hastings-warburton` (1850, v1) | `older:modern_direct` | 5 | 797 | 0 | 0.00 | 0.00–4.63 | — |
+| `roderick-campbell-mcilwraith` (1901, v1) | `older:modern_fallback` | 5 | 1,098 | 0 | 0.00 | 0.00–3.36 | — |
+| `tarragal-hooley` (1897, v1) | `older:modern_fallback` | 5 | 861 | 0 | 0.00 | 0.00–4.28 | — |
+| `freaks-of-fortune-anon` (1790, v1) | `newer:early` | 5 | 674 | 0 | 0.00 | 0.00–5.47 | — |
+| `juliet-grenville-brooke` (1774, v1) | `newer:early` | 5 | 947 | 1 | 1.06 | 0.03–5.88 | v2 |
+| `at-swords-points-thomas` (1877, v1) | `newer:modern_direct` | 5 | 1,339 | 0 | 0.00 | 0.00–2.76 | — |
+| `vic-benrimo` (1879, v1) | `newer:modern_direct` | 5 | 1,343 | 0 | 0.00 | 0.00–2.75 | — |
+| `stumbling-block-harper` (1912, v1) | `newer:modern_fallback` | 5 | 993 | 0 | 0.00 | 0.00–3.72 | — |
+| `worshippers-berman` (1906, v1) | `newer:modern_fallback` | 5 | 1,305 | 0 | 0.00 | 0.00–2.83 | — |
+
+### Follow-through
+- Both confirmed errors fixed and republished (`sentimental-spy-anon` v2, `juliet-grenville-brooke` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-014`): **76 confirmed errors** across 876 pages (**173,702 words**) = **0.44 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 173,702 audited words = **0.035 / 1,000 words**). Next audit (`audit-015`, 60 pp., paired Pro+Flash multi-model comparison) due at **210 published novels**.

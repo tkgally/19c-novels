@@ -49,23 +49,17 @@
 [ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - a: a (p0000, p0002, p0004, p0005, p0006, p0007…); à (p0228)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0004: “galantry” — “gallantry” is common (82; a letter dropped or transposed?)
-            - p0025: “ratification” — “gratification” is common (104; a letter dropped or transposed?)
-            - p0171: “caudle” — “candle” is common (172)
-            - p1082: “froward” — “forward” is common (1269; a letter dropped or transposed?)
-            - p1175: “ratifying” — “gratifying” is common (76; a letter dropped or transposed?)
-            - p1182: “galant” — “gallant” is common (261; a letter dropped or transposed?)
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p1010: “entures” — “ventures” is common (45; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
-            - p1078: “Bart. now” in …Sir Timothy Caper, Bart. now wanted to pres…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
 [       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
 [       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: sentimental-spy-anon v1 — 0 to fix, 4 waived; to look at: hyphen-joins 18, folios 1, accents 1, rare-forms 6, lowercase-after-stop 1 — tools@94ce50da 2026-12-06
+preflight PASS: sentimental-spy-anon v2 — 0 to fix, 4 waived; to look at: hyphen-joins 18, folios 1, accents 1, rare-forms 1 — tools@cdc137bed 2026-12-17

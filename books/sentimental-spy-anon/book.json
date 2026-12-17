@@ -1,7 +1,7 @@
 {
  "id": "sentimental-spy-anon",
- "version": 1,
- "date": "2026-12-06",
+ "version": 2,
+ "date": "2026-12-17",
  "title": "The Sentimental Spy: A Novel",
  "subtitle": "",
  "short_title": "The Sentimental Spy",
@@ -63,6 +63,11 @@
    "version": 1,
    "date": "2026-12-06",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-17",
+   "note": "Restored printed 2-em dash after “apology.” on p0227 (Vol. I p. 224), caught by Quality Audit #14."
   }
  ],
  "divisions": [

@@ -1,7 +1,7 @@
 {
  "id": "juliet-grenville-brooke",
- "version": 1,
- "date": "2026-12-13",
+ "version": 2,
+ "date": "2026-12-17",
  "title": "Juliet Grenville: Or, The History of the Human Heart",
  "subtitle": "",
  "short_title": "Juliet Grenville",
@@ -68,6 +68,11 @@
    "version": 1,
    "date": "2026-12-13",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-17",
+   "note": "Restored printed 2-em dash in “this.——But” on p0067 (Vol. I p. 61), caught by Quality Audit #14."
   }
  ],
  "divisions": [
