@@ -1,7 +1,0 @@
-judge gemini-pro: 18 spots on 17 pages: {'verified': 13, 'draft': 5}
-p0020 #1 [verified, sure: medium] draft 'ntend singlehanded, and' | verified 'ntend single-handed, and' | judge reads 'ntend single-handed, and'
-p0037 #1 [draft, sure: high] draft 'her <i>fété</i>, or' | verified 'her <i>fêté</i>, or' | judge reads 'her <i>fété</i>, or'
-p0037 #2 [draft, sure: high] draft 'fully ocupied with' | verified 'fully occupied with' | judge reads 'fully ocupied with'
-p0061 #1 [draft, sure: high] draft 'hip follows.”' | verified 'hip follows.' | judge reads 'hip follows.”'
-p0109 #1 [draft, sure: high] draft 'o’ aw’ say,' | verified 'o’ aw say,' | judge reads 'o’ aw’ say,'
-p0156 #1 [draft, sure: high] draft 'row, auntie.’”' | verified 'row, auntie.”' | judge reads 'row, auntie.’”'

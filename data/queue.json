@@ -4446,9 +4446,11 @@
    "images": 276,
    "setting": "San Francisco and England",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (behindarrasnovel00nevirich: 276 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 9–251 with 0 gaps, ending cleanly “…stood and listened thus—BEHIND THE ARRAS?” on p. 251). Rule 2: original English novel published 1877 (San Francisco: A. L. Bancroft and Company, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv; PG #18242 is an unrelated Bliss Carman poetry book of the same title), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“would be set flying of Dunraven’s exploits in a gambling-house”: 0 hits). Rule 4: Google Search shows only Kessinger Publishing POD facsimile; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-17"
+   "started": "2026-12-17",
+   "version": 1,
+   "published": "2026-12-17"
   },
   {
    "slug": "proud-dishonor-holtzmeyer",
