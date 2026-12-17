@@ -4456,8 +4456,9 @@
    "images": 304,
    "setting": "New York and England",
    "period": "Late 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (prouddishonornov00rose: 304 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 6–273 with 0 gaps, ending cleanly “THE END.” on p. 273 before A. L. Burt’s back advertisements). Rule 2: original English novel published 1889 (New York: A. L. Burt, 1 vol.; by Genie Holtzmeyer [Mrs. Sydney Rosenfeld]). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“seem to know the words before I look at them” “Proud Dishonor”: 0 hits). Rule 4: Google Search shows no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (prouddishonornov00rose: 304 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 6–273 with 0 gaps, ending cleanly “THE END.” on p. 273 before A. L. Burt’s back advertisements). Rule 2: original English novel published 1889 (New York: A. L. Burt, 1 vol.; by Genie Holtzmeyer [Mrs. Sydney Rosenfeld]). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“seem to know the words before I look at them” “Proud Dishonor”: 0 hits). Rule 4: Google Search shows no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met).",
+   "started": "2026-12-17"
   },
   {
    "slug": "death-trust-halstead",
