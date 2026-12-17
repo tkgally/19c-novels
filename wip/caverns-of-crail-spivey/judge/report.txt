@@ -1,0 +1,3 @@
+judge gemini-pro: 5 spots on 5 pages: {'verified': 3, 'draft': 2}
+p0061 #1 [draft, sure: high] draft 'CYAXARES, Cambyses' | verified 'C<sc>yaxares</sc>, Cambyses' | judge reads 'CYAXARES, Cambyses'
+p0084 #1 [draft, sure: high] draft 'ARRIVING at the grot' | verified 'A<sc>rriving</sc> at the grot' | judge reads 'ARRIVING at the grot'
