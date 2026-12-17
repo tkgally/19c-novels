@@ -1,0 +1,127 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0113: … inter convulu-|tions when she’… (hyphen removed; check)
+            - hyphen join at p0147: …h the illustri-|ous fowl,” retu… (hyphen removed; check)
+            - hyphen join at p0238: …aziness and in-|gratitude of th… (hyphen removed; check)
+            - (and 25 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (41)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0014: closing ” with no opening “: '“And needlessly, too, I am sure!” said DeGrey, caressingly, '
+            - p0035: unclosed “ (next block does not continue quotation): '“So there’s even a skeleton in this house,” thought Leslie; '
+            - p0036: closing ” with no opening “: 'Ah, indeed! So also did Carrie; does he speak of returning? '
+            - p0051: unclosed “ (next block does not continue quotation): '“DeGrey you know whom these children were.'
+            - p0052: unclosed “ (next block does not continue quotation): '“‘When the whisperings were loudest, Acton Holmes suddenly d'
+            - p0078: closing ” with no opening “: 'O mamma!” exclaimed Harold, as it was opened, “Just see what'
+            - p0082: closing ” with no opening “: '“Why she will be invaluable to you,” exclaimed Mr. Gordon. W'
+            - p0089: closing ” with no opening “: '“A servant sleeps in your own room,” said Mr. Holmes, angril'
+            - p0089: closing ” with no opening “: '“I suppose you must do as you please, Adela,” he said at len'
+            - p0090: closing ” with no opening “: '“’Taint half good enough!” ejaculated Minna, who at that ins'
+            - p0097: closing ” with no opening “: 'I cannot tell you without her permission, Miss Adela. Whatev'
+            - p0102: closing ” with no opening “: '“A little cottage!” said La Guerita eagerly. O Alfred, can y'
+            - p0106: closing ” with no opening “: 'Asenith clasped her wrist tightly, and looked into her flash'
+            - p0110: closing ” with no opening “: '“He’s like the dog in the manger,” said Miss Matilda,” enter'
+            - p0115: unclosed “ (next block does not continue quotation): '“Well, well,” continued the planter, impatiently, “I may as '
+            - p0125: closing ” with no opening “: 'Oh, Harold, Harold, darling boy,” she cried, as he gazed at '
+            - p0132: closing ” with no opening “: 'He arose and took a parchment from a small tin case. “I supp'
+            - p0133: closing ” with no opening “: '“Gordon foresaw that this would come,” he replied, wiping hi'
+            - p0139: closing ” with no opening “: '“I know it, I know it!” she gasped; I will think of it all! '
+            - p0141: closing ” with no opening “: '“I suppose it is too late now; I’ll go to-morrow,” he return'
+            - p0141: closing ” with no opening “: 'Thank you, Claude, though I really have but little time for '
+            - p0141: closing ” with no opening “: '“It gave him not an atom!” cried Miss Holmes, excitedly; “bu'
+            - p0152: closing ” with no opening “: '“La Guerita,” he said, gravely, I passed your door, and saw '
+            - p0153: unclosed “ (next block does not continue quotation): 'For a moment he stood spell-bound as his name burst from her'
+            - p0159: closing ” with no opening “: '“I am going to see what sort of a hair-dresser Rita will mak'
+            - p0167: closing ” with no opening “: '“Yes, that cannot be overcome,” replied La Guerita quickly; '
+            - p0168: closing ” with no opening “: '“I thought I would find you here. One would think you could '
+            - p0187: unclosed “ (next block does not continue quotation): '“The second night was a repetition of the first; and as Adel'
+            - p0191: closing ” with no opening “: 'Thornton looked at the map in the greatest astonishment. “Th'
+            - p0199: closing ” with no opening “: 'Why did you not?” asked Miss Holmes, abruptly.'
+            - p0203: unclosed “ (next block does not continue quotation): '“Well, Claude, this is just like you. Who would ever have dr'
+            - p0208: closing ” with no opening “: '“I know you are not,” he said, but I knew you when you were '
+            - p0208: closing ” with no opening “: '“Yes, I shall think of it,” he persisted; I can’t help think'
+            - p0212: closing ” with no opening “: '“There he is,” she added, aloud; I am going to speak to him.'
+            - p0214: closing ” with no opening “: '“And I shouldn’t wonder if Harold is hidden away somewhere, '
+            - p0227: unclosed “ (next block does not continue quotation): 'Strange it was, that through all her anxiety for her boy, sh'
+            - p0227: closing ” with no opening “: 'Oh, the most glorious thing,” ejaculated Miss Holmes, throwi'
+            - p0233: unclosed “ (next block does not continue quotation): '“A few moments afterward his lips moved, and he looked at me'
+            - p0233: closing ” with no opening “: '“God bless her!” ejaculated Thornton, fervently. She deserve'
+            - p0241: closing ” with no opening “: '“Mrs. DeGrey,” said Colonel Leslie, turning toward La Guerit'
+            … 1 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0022: verse continued from p0021: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - adele: adele (p0242); adelé (p0188)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (17)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0034: “hurtin” — “hurting” is common (43; a letter dropped or transposed?)
+            - p0091: “eddicated” — “dedicated” is common (76; a letter dropped or transposed?)
+            - p0091: “chattin” — “chatting” is common (118; a letter dropped or transposed?)
+            - p0091: “screamin” — “screaming” is common (83; a letter dropped or transposed?)
+            - p0093: “tinks” — “thinks” is common (899; a letter dropped or transposed?)
+            - p0108: “mazed” — “amazed” is common (266; a letter dropped or transposed?)
+            - p0109: “scratchin” — “scratching” is common (49; a letter dropped or transposed?)
+            - p0109: “persecutin” — “persecution” is common (95; a letter dropped or transposed?)
+            - p0114: “tort” — “fort” is common (351)
+            - p0118: “aggravatin” — “aggravating” is common (43; a letter dropped or transposed?)
+            - p0128: “deadful” — “dreadful” is common (1468; a letter dropped or transposed?)
+            - p0129: “burstin” — “bursting” is common (332; a letter dropped or transposed?)
+            - p0145: “beatin” — “beating” is common (387; a letter dropped or transposed?)
+            - p0148: “vowin” — “vowing” is common (45; a letter dropped or transposed?)
+            - p0186: “vailed” — “availed” is common (129; a letter dropped or transposed?)
+            - p0234: “cleare” — “cleared” is common (387; a letter dropped or transposed?)
+            - p0234: “appeare” — “appeared” is common (3884; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ected suitor, Claude Leveredge, investigates her origins and reveals that her mot…
+[look (10)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0057: “think He” in …ed the widow; “I used to think He would help me i…
+            - p0057: “has He” in …Him, as you do; but how has He answered me? Has H…
+            - p0104: “felt His” in …; “it maddens me. I have felt His wrath, but neve…
+            - p0104: “never His” in …lt His wrath, but never, never His pity! Speak to…
+            - p0140: “will He” in …e for me, as I hope also will He whom I cursed…
+            - p0159: “enemy He” in …out. Even the hand of my enemy He constrains to protec…
+            - p0171: “leave His” in …ds  ;  come. He will not leave His people in this t…
+            - p0196: “all His” in …I  ;  not bow calmly to all His decrees. Have you…
+            - p0238: “denying His” in …cursing God, and almost denying His existence; she felt…
+            - p0252: “will He” in …trodden under foot, yet will He raise them up;…
+[ look (6)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0090: “Alf. threateningly” in …in your body,” said Alf. threateningly, “I like her a…
+            - p0106: “Alf. go” in …Guerita. “Now, you Alf. go right into the…
+            - p0116: “Will. she” in …she was married to Will. she might talk Abo…
+            - p0204: “Will. would” in …ly, as if her booby Will. would ever get honor…
+            - p0204: “Will. was” in …Well, after a time Will. was wounded, and M…
+            - p0204: “Will. had” in …told every one that Will. had got honor on h…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (2)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0162→p0163: …witticism? Say no, | no, before it…
+            - p0188→p0189: …with her disappearance?” | “Her disappearance?”…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: in-bonds-preston v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 41, verse-joins 1, accents 1, rare-forms 17, serial-commas 1, missing-stop 10, lowercase-after-stop 6, catchwords 2 — tools@3bd3284da 2026-12-17

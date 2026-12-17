@@ -24,20 +24,26 @@
   "family secrets",
   "courtship"
  ],
- "summary": "Narrated by Julia Lifford, a sharp-eyed observer at Bratton Hall in England, Constance Maude Neville’s 1877 novel traces the disappearance of Lucy Egerton, the adopted daughter of Sir Griffith Egerton, during her birthday masquerade. Through letters, diaries, and travels across England and Europe, the story unravels an eighteen-year-old murder mystery whose suspect is tracked down in California and brought back to the Bratton assizes for trial.",
+ "summary": "Narrated by Julia Lifford, a houseguest and observer at Bratton Hall in England, Constance Maude Neville’s 1877 novel follows the disappearance of Lucy Egerton, the adopted daughter of Sir Griffith Egerton, on the night of her birthday masquerade. Through letters, diaries, and journeys across England, France, and Italy, the story unravels an eighteen-year-old murder mystery whose suspect is traced to California and returned to the Bratton assizes for trial.",
  "source": {
   "ia_identifier": "behindarrasnovel00nevirich",
   "contributor": "University of California Libraries",
   "hidden_leaves": []
  },
  "omitted_from_reading": "The copyright notice and half-title are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Twenty-one unmistakable printer’s errors (turned or dropped letters and misprinted quotation marks) are corrected inline and marked in the JSON; the original author’s spelling, dialect renderings, and inconsistent French accents (fété on pp. 25 and 29, fête on p. 27) are preserved as printed.",
+  "Eighteen leaves (p0016–p0033, printed pp. 8–25) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro verification against the scans, then proofread in the standard Gemini Flash second pass."
+ ],
  "history": [
   {
    "version": 1,
    "date": "2026-12-17",
    "note": "First publication."
   }
+ ],
+ "keep_hyphens": [
+  "p0145"
  ],
  "divisions": [
   {
@@ -56,21 +62,9 @@
   },
   {
    "at": "p0013",
-   "kind": "halftitle"
-  }
- ],
- "parts": [
-  {
-   "before": "p0015",
-   "title": "Book First"
-  },
-  {
-   "before": "p0085",
-   "title": "Book Second"
-  },
-  {
-   "before": "p0212",
-   "title": "Book Third"
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
   }
  ]
 }

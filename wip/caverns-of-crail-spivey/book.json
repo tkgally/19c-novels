@@ -26,14 +26,18 @@
   "usurpation",
   "romance"
  ],
- "summary": "Set in an imagined ancient Persia and Media governed by a Triple Alliance of church and state, this novel follows Prince Cyaxares, heir to the exiled king Phraortes of Eran. Aided by the soldier Duke Cambyses and the priest Crucillies, Cyaxares investigates the usurper Deioces in the city of Baleria, uncovers plots among the priests of the Caverns of Crail, and journeys to the court of Astyages and the hidden Holy Crater of the Sapor. Through intrigue, captivity, war before Aspahan, and the separation of church and state, Cyaxares restores his father’s line and wins the Sapor’s throne.",
+ "summary": "Set in an imagined ancient Persia and Media governed by a Triple Alliance of church and state, this novel follows Prince Cyaxares, heir to the exiled king Phraortes of Eran. Aided by the soldier Duke Cambyses and the priest Cracillies, Cyaxares investigates the usurper Deioces in the city of Baleria, uncovers plots among the priests of the Caverns of Crail, and journeys to the court of King Astyages and the hidden Holy Crater of the Sapor. Through intrigue, captivity, and war before Aspahan, Cyaxares restores his father’s line, separates church from state, and wins the Sapor’s throne.",
  "source": {
   "ia_identifier": "cavernsofcrail00spiviala",
   "contributor": "University of California Libraries",
   "hidden_leaves": []
  },
  "omitted_from_reading": "The half-title, the list of other books by the author, the copyright page, and the printed table of contents are in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Five unmistakable printer’s errors are marked and corrected in the reading editions (leaving the printed forms recorded in the JSON): “plannned” to “planned” (p. 64), “possibilty” to “possibility” (p. 123), “Candies” to “Candes” (p. 144), “world,.” to “world,” (p. 188), and “Shalemities” to “Shalemites” (p. 216).",
+  "Printed variant and unusual spellings such as “Nabonassar”/“Nabonassor”, “roundlesed”, and “coöperation” are kept as printed.",
+  "Because direct drafting hit an automated output filter on several batches, 257 leaves (p0013–p0029, p0061, p0063–p0079, and p0090–p0311) were drafted by local Tesseract OCR with Gemini Pro JSONL corrections against the page scans, then independently verified by Gemini Flash and blind-judged by Gemini Pro."
+ ],
  "history": [
   {
    "version": 1,
