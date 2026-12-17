@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nBEHIND THE ARRAS.’ 9\n\nThe terrible", "replace": "[[page 9]]\n\nThe terrible"}
+{"find": "I was-alone in the world,", "replace": "I was alone in the world,"}
+{"find": "My stepfather, whom I loved", "replace": "My step-father, whom I loved"}
+{"find": "“Those who have truly loved, never forget.”", "replace": "<verse>\n“Those who have truly loved, never forget.”\n</verse>"}
+{"find": "behind the ears, Beneath dark", "replace": "behind the ears. Beneath dark"}

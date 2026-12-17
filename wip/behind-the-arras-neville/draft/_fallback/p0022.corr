@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n14 BEHIND THE ARRAS.\n\nI am rewarded,", "replace": "[[page 14]]\n\nI am rewarded,"}
+{"find": "CHAPTER II.\n\nDraw the curtain close. We shall hear more anon. —Henry VIII: Act V, Scene 2. FEW minute’s walk", "replace": "# Chapter II.\n\n<verse>\nDraw the curtain close.\nWe shall hear more anon.\n</verse>\n\n[[right]] —Henry VIII: Act V, Scene 2.\n\nA FEW minute’s walk"}
+{"find": "«The beauty of a serene", "replace": "“The beauty of a serene"}
+{"find": "‘Tt must have been", "replace": "“It must have been"}
+{"find": "says Lucy; ‘‘but papa", "replace": "says Lucy; “but papa"}
+{"find": "fond doting parent.. I mean", "replace": "fond doting parent. I mean"}
+{"find": "It is a queer-looking structure. Of no par-\n\n. ticular shape now", "replace": "It <i>is</i> a queer-looking structure. Of no particular shape now"}
+{"find": "\"Windows of every conceiyable", "replace": "Windows of every conceivable"}
