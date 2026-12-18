@@ -1,9 +1,0 @@
-judge gemini-pro: 22 spots on 22 pages: {'verified': 15, 'draft': 7}
-p0061 #1 [draft, sure: high] draft 'decidedly [[corr object.|object.”]]' | verified 'decidedly object.”' | judge reads 'decidedly object.'
-p0077 #1 [verified, sure: medium] draft '[[center]] L<sc>orelei.</sc>' | verified '[[center]] LORELEI.' | judge reads '[[center]] LORELEI.'
-p0153 #1 [draft, sure: high] draft 'woman upon earth.' | verified 'woman on earth.' | judge reads 'woman upon earth.'
-p0262 #1 [draft, sure: high] draft 'bustin’!” And' | verified 'bustin’!’” And' | judge reads 'bustin’!” And'
-p0274 #1 [draft, sure: high] draft ' of the day.. I opened' | verified ' of the day. I opened' | judge reads ' of the day.. I opened'
-p0287 #1 [draft, sure: high] draft ' indulge in one of those pretty' | verified ' indulge in those pretty' | judge reads ' indulge in one of those pretty'
-p0301 #1 [draft, sure: high] draft 'hose countenance seemed' | verified 'hose countenence seemed' | judge reads 'hose countenance seemed'
-p0337 #1 [draft, sure: high] draft ' move a step. and looked' | verified ' move a step, and looked' | judge reads ' move a step. and looked'
