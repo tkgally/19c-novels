@@ -1,0 +1,3 @@
+judge gemini-pro: 5 spots on 5 pages: {'verified': 5}
+p0121 #1 [verified, sure: medium] draft 'How I should love' | verified 'How I. should love' | judge reads 'How I. should love'
+p0128 #1 [verified, sure: medium] draft 'ried forward and swung' | verified 'ried forward. and swung' | judge reads 'ried forward. and swung'
