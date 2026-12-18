@@ -4480,9 +4480,11 @@
    "images": 342,
    "setting": "Boston, San Francisco, and an American country estate (Deverell Hall)",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (deathtrustnovel00halsrich: 342 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–317 with 0 gaps, ending cleanly on p. 318 with Chapter XXXVIII “Light Through Night”). Rule 2: original English novel published 1889 (Boston and San Francisco: Published by the author, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“atmosphere, though pure, and fragrant with the breath of flowers, was often stifling”: 0 hits). Rule 4: Google Search shows only Hansebooks and Kessinger POD facsimile reprints; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-17"
+   "started": "2026-12-17",
+   "version": 1,
+   "published": "2026-12-17"
   },
   {
    "slug": "caverns-of-crail-spivey",
