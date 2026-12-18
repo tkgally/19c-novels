@@ -4479,8 +4479,9 @@
    "images": 342,
    "setting": "Boston, San Francisco, and an American country estate (Deverell Hall)",
    "period": "Late 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (deathtrustnovel00halsrich: 342 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–317 with 0 gaps, ending cleanly on p. 318 with Chapter XXXVIII “Light Through Night”). Rule 2: original English novel published 1889 (Boston and San Francisco: Published by the author, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“atmosphere, though pure, and fragrant with the breath of flowers, was often stifling”: 0 hits). Rule 4: Google Search shows only Hansebooks and Kessinger POD facsimile reprints; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (deathtrustnovel00halsrich: 342 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–317 with 0 gaps, ending cleanly on p. 318 with Chapter XXXVIII “Light Through Night”). Rule 2: original English novel published 1889 (Boston and San Francisco: Published by the author, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“atmosphere, though pure, and fragrant with the breath of flowers, was often stifling”: 0 hits). Rule 4: Google Search shows only Hansebooks and Kessinger POD facsimile reprints; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met).",
+   "started": "2026-12-17"
   },
   {
    "slug": "caverns-of-crail-spivey",
@@ -4497,6 +4498,94 @@
    "started": "2026-12-17",
    "version": 1,
    "published": "2026-12-17"
+  },
+  {
+   "slug": "castle-of-strathmay-scott",
+   "title": "The Castle of Strathmay; or, Scenes in the North: Illustrative of Scottish Manners and Society",
+   "author": "Honoria Scott",
+   "year": 1814,
+   "volumes": 2,
+   "ia": "castleofstrathm01scot",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "castleofstrathm01scot"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "castleofstrathma02scot"
+    }
+   ],
+   "images": 410,
+   "setting": "Scotland (Strathmay and Roslin) and London",
+   "period": "Early 19th century (Regency era)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-18: Rule 1: complete 400 ppi Robarts (University of Toronto) scans on IA with _jp2.zip for both volumes (castleofstrathm01scot: 212 images, _page_numbers.json continuous pp. 8–197 with 0 gaps, ending on p. 197 “END OF VOL. FIRST.”, internal scandata Delete pair at leaves 162–163 verified as duplicate retakes between p. 157 leaf 161 and p. 158 leaf 164; castleofstrathma02scot: 198 images, continuous pp. 4–175 with 0 gaps and 0 internal text Deletes, ending on p. 175 “FINIS.” followed by Tegg & Dick publisher ads; 410 images total). Rule 2: original English novel by Honoria Scott (published anonymously as “By the Author of ‘A Winter in Edinburgh,’ &c.”; first published Edinburgh 1813 as Strathmay: or, Scenes in the North, here 2nd ed. London: Thomas Tegg, 1814, 2 vols.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“The latter was ebbing fast, yet the least gleam”: 0 hits). Rule 4: Open Library (OL16736373W / OL37704791W) and Google Search (for both The Castle of Strathmay and Strathmay) show only 1813–1814 editions and modern POD scan replicas (Creative Media Partners / Palala Press / Legare Street Press); no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "vestal-gray",
+   "title": "The Vestal; or, A Tale of Pompeii",
+   "author": "Thomas Gray Jr.",
+   "year": 1830,
+   "volumes": 1,
+   "ia": "vestalortaleofpo00bostuoft",
+   "images": 248,
+   "setting": "Ancient Pompeii, Roman Campania",
+   "period": "1st century AD (79 AD eruption of Mount Vesuvius)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-18: Rule 1: complete 500 ppi Robarts (University of Toronto) scan on IA with _jp2.zip (vestalortaleofpo00bostuoft: 248 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–219 with 0 gaps, ending cleanly with “END.”, 72,194 OCR words). Rule 2: original English historical novel published anonymously in 1830 (Boston: Gray and Bowen, 1 vol.; attributed to Thomas Gray Jr., M.D., 1803–1849, in Wright American Fiction #1059 and NYPL Research Catalog). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“For myself, I cared not, though my own fate seemed hanging”: 0 hits). Rule 4: Open Library (OL236275W) and Google Search show only the 1830 Gray and Bowen edition and Legare Street Press POD scan replicas; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (Thomas Gray Jr., 1803–1849; pre-1914 rule met)."
+  },
+  {
+   "slug": "in-gods-good-time-ross",
+   "title": "In God’s Good Time: A Novel",
+   "author": "H. M. Ross",
+   "year": 1907,
+   "volumes": 1,
+   "ia": "ingodsgoodtimeno00ross",
+   "images": 266,
+   "setting": "The United States (East Coast and California) and France",
+   "period": "Late 19th to early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-18: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (ingodsgoodtimeno00ross: 266 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 8–238 with 0 gaps in novel text, ending cleanly on p. 238 with “THE END.” and Benziger Brothers colophon before publisher ads; 52,829 OCR words). Rule 2: original English novel published in 1907 (New York, Cincinnati, Chicago: Benziger Brothers, 1 vol.; title page and copyright deposit stamp confirm 1907, though IA/OL metadata lists 1913). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“Roderic Lestrange listened to with growing discontent in his soul”: 0 hits). Rule 4: Open Library (OL17657395W) and Google Search show only the Benziger Brothers edition; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "biancas-daughter-forman",
+   "title": "Bianca’s Daughter: A Novel",
+   "author": "Justus Miles Forman",
+   "year": 1910,
+   "volumes": 1,
+   "ia": "biancasdaughtern00form",
+   "images": 362,
+   "setting": "New York and a Long Island / Hudson Valley country estate",
+   "period": "Early 20th century (c. 1910)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-18: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (biancasdaughtern00form: 362 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 2–337 with 0 gaps, ending cleanly on p. 337 with “THE END”, 86,443 OCR words). Rule 2: original English novel published in April 1910 (New York and London: Harper & Brothers, 1 vol.; by Justus Miles Forman, 1875–1915). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Google quoted-phrase search (“It was the sweet, forbidden dreams come true” + “Bianca”/“Forman”: 0 hits); Penn Online Books Page lists only HathiTrust page images. Rule 4: Open Library (OL17751584W / OL39633783W) and Google Search show only the 1910 Harper & Brothers edition and modern POD scan replicas (Kessinger, Palala Press, Forgotten Books / Classic Reprint, Read Books); no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (Justus Miles Forman, 1875–1915; pre-1914 rule met)."
+  },
+  {
+   "slug": "phoebe-owings",
+   "title": "Phoebe: A Novel",
+   "author": "Mrs. Osmond Young Owings",
+   "year": 1912,
+   "volumes": 1,
+   "ia": "phoebenovel00owin",
+   "images": 258,
+   "setting": "Melrose and Waverly, the American South",
+   "period": "Late 19th to early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-18: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (phoebenovel00owin: 258 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 8–248 with 0 gaps, ending cleanly on p. 248 with the closing sentence “And so we leave them, feeling sure that while standing together for the right neither need have any fear of falling.”, 53,440 OCR words). Rule 2: original English novel published in 1912 (New York: The Cosmopolitan Press, 1 vol.; copyright deposit May 13, 1912). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“My father was a soldier, too, but he was not killed in battle”: 0 hits). Rule 4: Open Library (OL7725289W) and Google Search show only the 1912 Cosmopolitan Press edition; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "daughter-of-a-rebel-tyler",
+   "title": "The Daughter of a Rebel: A Novel",
+   "author": "G. Vere Tyler",
+   "year": 1913,
+   "volumes": 1,
+   "ia": "daughterofrebeln00tyleiala",
+   "images": 344,
+   "setting": "Virginia and New York",
+   "period": "Post-Civil War to early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-18: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (daughterofrebeln00tyleiala: 344 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–323 with 0 gaps, ending cleanly on p. 323 with “THE END”, 89,441 OCR words). Rule 2: original English novel published in 1913 (New York: Duffield & Company, 1 vol.; by Georgie Vere Tyler). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“Finally Emily again mechanically seated herself at the table”: 0 hits). Rule 4: Open Library (OL197269W / OL7894436W) and Google Search show only the 1913 Duffield & Company edition and modern POD scan replicas (Kessinger, Palala Press, Forgotten Books / Classic Reprint); no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
   }
  ],
  "rejected": [
@@ -5555,6 +5644,48 @@
    "year": 1768,
    "ia": "bim_eighteenth-century_the-artless-lovers-a-no_1768_1",
    "why": "Rule 1 (2026-12-17 Stage 1 scan inspection): missing leaf Vol. I pp. 95-96 (leaf E12; scan jumps from p. 94 to p. 97 mid-sentence), masked in total leaf count by duplicated spread pp. 128-129."
+  },
+  {
+   "title": "Life, Yet Not Life: A Novel",
+   "author": "William Wakefield",
+   "year": 1891,
+   "ia": "lifeyetnotlifeno00wake",
+   "why": "Rule 1 (2026-12-18 scout check): 16-page pagination gap in _page_numbers.json (jumps from p. 32 on leaf 44 to p. 49 on leaf 45; missing signature pp. 33–48)."
+  },
+  {
+   "title": "A Child of Nature: A Novel",
+   "author": "Abner Thorp",
+   "year": 1896,
+   "ia": "childofnaturenov00thor",
+   "why": "Rule 1 (2026-12-18 scout check): pagination gaps/anomalies in _page_numbers.json (pp. 105→107 and 244→241)."
+  },
+  {
+   "title": "The Wife Decides: A Novel",
+   "author": "Sydney Wharton",
+   "year": 1911,
+   "ia": "wifedecidesnovel00whar",
+   "why": "Rule 1 (2026-12-18 scout check): pagination gaps in _page_numbers.json (pp. 136→139 and 304→307)."
+  },
+  {
+   "title": "The Wives of the Prophet: A Novel",
+   "author": "Opie Read",
+   "year": 1894,
+   "ia": "wivesofprophetno00read",
+   "why": "Rule 1 (2026-12-18 scout check): pagination gap in _page_numbers.json (jumps from p. 270 on leaf 284 to p. 276 on leaf 292)."
+  },
+  {
+   "title": "The Adventures of a Speculist; or, A Journey Through London",
+   "author": "George Alexander Stevens",
+   "year": 1788,
+   "ia": "adventuresofspec01stev",
+   "why": "Rule 2 (2026-12-18 scout check): posthumous miscellany compiled from papers and 'several fugitive pieces of humour' with a biography and editor's notes rather than a standalone novel."
+  },
+  {
+   "title": "Ada Triscott: A Novel",
+   "author": "Andrew Charles Parker Haggard",
+   "year": 1891,
+   "ia": "adatriscottnovel00hagg",
+   "why": "Rule 1 (2026-12-18 scout check): heavy OCR garbling/damage on final page (p. 344) indicating stained or illegible text at the conclusion."
   }
  ]
 }
