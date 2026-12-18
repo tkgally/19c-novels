@@ -4417,8 +4417,9 @@
    "images": 404,
    "setting": "New York and France",
    "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (victoirenovel00clemiala: 404 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 9–391 with 0 gaps, ending cleanly “THE END.” before Carleton’s back advertisements). Rule 2: original English novel published 1864 (New York: Carleton, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“deriding with quiet arrogance his manly proffer”: 0 hits). Rule 4: Google Search shows only Kessinger/POD facsimile reprints; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (Mary Clemmer Ames, 1839–1884; pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-16: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (victoirenovel00clemiala: 404 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 9–391 with 0 gaps, ending cleanly “THE END.” before Carleton’s back advertisements). Rule 2: original English novel published 1864 (New York: Carleton, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“deriding with quiet arrogance his manly proffer”: 0 hits). Rule 4: Google Search shows only Kessinger/POD facsimile reprints; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (Mary Clemmer Ames, 1839–1884; pre-1914 rule met).",
+   "started": "2026-12-17"
   },
   {
    "slug": "in-bonds-preston",
