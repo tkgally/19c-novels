@@ -3174,9 +3174,11 @@
    "images": 942,
    "setting": "Kent (Bellasa-house and the Downs) and London",
    "period": "1648 (Second English Civil War and Kentish Insurrection, with Restoration coda)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-11: original English historical novel published anonymously in 1852 (London: Smith, Elder and Co.; printed by Stewart and Murray, 3 vols., first ed.; listed as Anonymous in Victoria Research Web ATCL). Complete, crisp 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (royalistrepublic01lond: 322 images, pp. [1]–303 “END OF VOL. I.”; 02lond: 338 images, pp. [1]–320 “END OF VOL. II.”; 03lond: 282 images, pp. [1]–246 “THE END.” followed by a separate 16-page Smith, Elder & Co. catalogue; 942 images total; zero pagination gaps and zero internal Delete leaves across the entire novel body in _scandata.xml). Prose sampled from middle of Vol. I _djvu.txt confirms vigorous original English historical fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library (OL16779367W) and Google Search (incl. quoted-phrase checks) show only the 1852 Smith, Elder edition and Creative Media Partners POD scan replicas (2018), with no post-1914 trade/scholarly reset edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-17"
+   "started": "2026-12-17",
+   "version": 1,
+   "published": "2026-12-18"
   },
   {
    "slug": "grisel-romney-fraser-tytler",

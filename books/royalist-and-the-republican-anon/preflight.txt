@@ -1,0 +1,92 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0057: …Lord has vouch-|safed to me to … (hyphen removed; check)
+            - hyphen join at p0275: …w that her per-|nicious influen… (hyphen removed; check)
+            - hyphen join at p0295: …ermined before-|hand to disemba… (hyphen removed; check)
+            - hyphen join at p1272: …hat it now sig-|nifies much to … (hyphen removed; check)
+            - hyphen join at p1322: …her late annoy-|ance, “if thou … (hyphen removed; check)
+            - hyphen join at p2114: …rms in seas un-|visited before,… (hyphen removed; check)
+            - hyphen join at p2151: …fury of his ex-|terminating swo… (hyphen removed; check)
+            - hyphen join at p2242: …and now he per-|fected its unlo… (hyphen removed; check)
+            - (and 72 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1014: page 4 after page 303 (p0313)
+            - p2014: page 4 after page 320 (p1330)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0142: unclosed “ (next block does not continue quotation): '“God knows that I, Robert Holmes, am more used to handle a s'
+            - p1291: unclosed “ (next block does not continue quotation): '“But though that union has been for long the object of my am'
+            - p1292: closing ” with no opening “: 'Elkanah White.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (12)] contents: entries of the printed contents with no matching heading
+            - p0011: 'THE ROYALIST’S YOUTH.'
+            - p1009: 'THE KENTISH ROYALIST’S INSURRECTION.'
+            - p1009: 'I.—The Puritan neighbour’s sister Miriam.—The Royalist movement in Mr.'
+            - p1010: 'III.—The godly Troopers make a descent on the Kentish villages, and re'
+            - p1010: 'IV.—Kerr’s prognostics are realized, and he again meets with Peters fo'
+            - p1010: 'I.—Master White feasteth the saintly Troopers, and with Jabesh Higgins'
+            - p2010: 'II.—Wilmot leaves the land in which he can find no rest: but not alone'
+            - p2010: 'Concluding Note 244'
+            - p2010: 'Errata.'
+            - p2010: 'Vol. 3. page 108, line from bottom, for useless guns, read the now use'
+            - p2010: ',, ,, 190, line, 22, for could read would.'
+            - p2010: ',, ,, 206, ,, 20, for water, read waves.'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0053: “rathe” — “rather” is common (7118; a letter dropped or transposed?)
+            - p0100: “ruthful” — “truthful” is common (74; a letter dropped or transposed?)
+            - p0211: “confie” — “confide” is common (235; a letter dropped or transposed?)
+            - p0267: “fiats” — “flats” is common (43)
+            - p1263: “haft” — “hast” is common (457)
+            - p1271: “leasing” — “pleasing” is common (951; a letter dropped or transposed?)
+            - p2156: “merite” — “merited” is common (162; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (7)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ar, published in 1852 by Smith, Elder and Co. The story follow…
+            - book.json summary: …ers of a Kentish gentry family, Wilmot and Richard Gerrard, who…
+            - book.json summary: …ly, Wilmot and Richard Gerrard, who take opposite sides in the struggle between King and Parliament. Wilmot j…
+            - book.json summary: …er, and Rupert’s naval voyages, while Richard serves in Parliament and confronts a Puritan …
+            - book.json omitted_from_reading: …The half-titles, the title pages of Volumes II and III, the printed tab…
+            - book.json omitted_from_reading: …ata list (applied in the text), and the separate printers’ colophon leaves of Volumes I and III are in the JSON …
+            - book.json omitted_from_reading: …he separate sixteen-page Smith, Elder and Co. publisher’s cata…
+[ look (7)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p1161: “is His” in …rd is not slack, neither is His bow loosed.’…
+            - p1161: “is He” in …r is His bow loosed.’ It is He that hath deli…
+            - p1303: “through His” in …of His arm on our side, through His worthy servant t…
+            - p2061: “ask His” in …ees before your God, and ask His pardon for your…
+            - p2086: “mercy He” in …ive. I thank God for the mercy He has shewn, an…
+            - p2204: “those He” in …given me one at least of those He took away!” an…
+            - p2220: “continued His” in …many brave men perished, continued His protection to the la…
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p2032: “sc. ii” in …HAMLET, Act 5, sc. ii.…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: royalist-and-the-republican-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, folios 2, quote-balance 3, contents 12, rare-forms 7, serial-commas 7, missing-stop 7, lowercase-after-stop 1 — tools@d0cc5a310 2026-12-18

@@ -1,0 +1,85 @@
+{
+ "id": "royalist-and-the-republican-anon",
+ "version": 1,
+ "date": "2026-12-18",
+ "title": "The Royalist and the Republican",
+ "subtitle": "A Story of the Kentish Insurrection",
+ "short_title": "The Royalist and the Republican",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "Smith, Elder and Co.",
+ "year": 1852,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Kent (Bellasa-house and the Downs), Bristol, Colchester, and London",
+ "period": "1640–1668 (English Civil War, Kentish Insurrection of 1648, and Restoration coda)",
+ "subjects": [
+  "English Civil War",
+  "Kentish Insurrection",
+  "historical fiction",
+  "brothers",
+  "Royalists and Parliamentarians"
+ ],
+ "summary": "An anonymous three-volume historical novel set during the English Civil War, published in 1852 by Smith, Elder and Co. The story follows two brothers of a Kentish gentry family, Wilmot and Richard Gerrard, who take opposite sides in the struggle between King and Parliament. Wilmot joins Prince Rupert’s Cavaliers at Bristol and later takes part in the Kentish Insurrection of 1648, the siege of Colchester, and Rupert’s naval voyages, while Richard serves in Parliament and confronts a Puritan neighbour who has concealed a will affecting the inheritance of Wilmot’s fiancée, Lucy Haughton. Published originally in three volumes, the work is presented here as a single combined volume.",
+ "source": {
+  "ia_identifier": "royalistrepublic01lond",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 319, 320, 321, 322, 323],
+  "items": [
+   {
+    "ia_identifier": "royalistrepublic01lond",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 319, 320, 321, 322, 323],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "royalistrepublic02lond",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 335, 336, 337, 338, 339],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "royalistrepublic03lond",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 279, 280, 281, 282, 283],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the title pages of Volumes II and III, the printed tables of contents, the Volume III errata list (applied in the text), and the separate printers’ colophon leaves of Volumes I and III are in the JSON only. The separate sixteen-page Smith, Elder and Co. publisher’s catalogue bound at the back of Volume III is omitted.",
+ "notes_on_text": [
+  "The three entries in the printed Volume III Errata list (p. iv, leaf p2010) have been applied in the text as marked corrections (Volume III, pp. 108, 190, and 206).",
+  "A two-line printer’s repetition across Volume II, pp. 286–287 (“be satisfied with his reply. And it came as they wished—the Colonel had orders for what”) has been removed as a marked correction.",
+  "The University of Illinois scan of Volume I skips one physical front-matter opening between leaves p0011 and p0012 (the second page of the Volume I table of contents and the Book I half-title leaf); no narrative text is missing."
+ ],
+ "keep_hyphens": ["p0087", "p0169", "p1031", "p1156", "p2182", "p2227"],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-18",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "front", "reading": false, "title": "Half-title (Volume I)"},
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0009", "kind": "preface", "title": "Preface"},
+  {"at": "p0011", "kind": "contents"},
+  {"at": "p0314", "kind": "back", "reading": false, "title": "Colophon (Volume I)"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front matter (Volume II)"},
+  {"at": "p1009", "kind": "contents"},
+  {"at": "p2005", "kind": "front", "reading": false, "title": "Front matter (Volume III)"},
+  {"at": "p2009", "kind": "contents"},
+  {"at": "p2257", "kind": "back", "reading": false, "title": "Colophon (Volume III)"}
+ ],
+ "parts": [
+  {"before": "p0013", "title": "Volume I"},
+  {"before": "p1011", "title": "Volume II"},
+  {"before": "p2011", "title": "Volume III"}
+ ]
+}

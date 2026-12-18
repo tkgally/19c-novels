@@ -1,7 +1,0 @@
-judge gemini-pro: 8 spots on 7 pages: {'verified': 2, 'neither': 2, 'draft': 4}
-p1013 #1 [neither, sure: high] draft '<i>SPENSER’S FAERIE QUEENE, Book' | verified '<i>S<sc>penser’s</sc> F<sc>aerie</sc> Q<sc>ueene</sc>, Book' | judge reads '<i><sc>spenser’s faerie queene</sc>, Book'
-p1034 #1 [draft, sure: high] draft '<i><sc>othello</sc>,</i> Act iv' | verified '<i>OTHELLO,</i> Act iv' | judge reads '<i><sc>othello</sc>,</i> Act iv'
-p1034 #2 [draft, sure: high] draft '<i><sc>henry v.</sc></i> Act iv.' | verified '<i>HENRY V.</i> Act iv.' | judge reads '<i><sc>henry v.</sc></i> Act iv.'
-p1099 #1 [neither, sure: medium] draft '<i>MOORE’S IRISH MELODIES.</i>' | verified '<i>M<sc>oore’s</sc> I<sc>rish</sc> M<sc>elodies</sc>.</i>' | judge reads '<i><sc>moore’s irish melodies</sc>.</i>'
-p1318 #1 [draft, sure: high] draft ' any ignominous rejectio' | verified ' any ignominious rejectio' | judge reads ' any ignominous rejectio'
-p2074 #1 [draft, sure: high] draft '<i><sc>milton’s paradise lost</sc>,</i>' | verified '<i>MILTON’S PARADISE LOST,</i>' | judge reads '<i><sc>milton’s paradise lost</sc>,</i>'
