@@ -1,0 +1,88 @@
+{
+ "p0054": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "advice thereon, had de-",
+   "replace": "advice thereon, had determined to join, if possible, the troops which",
+   "draft": "reon, had de-",
+   "verified": "reon, had determined to join, if possible, the troops which",
+   "context": "ress, news of what was passing in his front; and, on Kerr’s advice thereon, had de- ⏎ "
+  }
+ ],
+ "p1013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>SPENSER’S FAERIE QUEENE, Book",
+   "replace": "<i>S<sc>penser’s</sc> F<sc>aerie</sc> Q<sc>ueene</sc>, Book",
+   "draft": "<i>SPENSER’S FAERIE QUEENE, Book",
+   "verified": "<i>S<sc>penser’s</sc> F<sc>aerie</sc> Q<sc>ueene</sc>, Book",
+   "context": "And of her safety greatly grew afray’d. ⏎ </verse> ⏎  ⏎ [[right]] <i>SPENSER’S FAERIE QUEENE, Book iii. Canto 7.</i> ⏎  ⏎ O<sc>n</sc> the next morning Wilmot dete"
+  }
+ ],
+ "p1034": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i><sc>othello</sc>,</i> Act iv.",
+   "replace": "<i>OTHELLO,</i> Act iv.",
+   "draft": "<i><sc>othello</sc>,</i> Act iv",
+   "verified": "<i>OTHELLO,</i> Act iv",
+   "context": "o’er the infected house, ⏎ Boding to all. ⏎ </verse> ⏎  ⏎ [[right]] <i><sc>othello</sc>,</i> Act iv. Sc. 1. ⏎  ⏎ <verse> ⏎ We are but warriors for the working day: ⏎ Th"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "<i><sc>henry v.</sc></i> Act iv.",
+   "replace": "<i>HENRY V.</i> Act iv.",
+   "draft": "<i><sc>henry v.</sc></i> Act iv.",
+   "verified": "<i>HENRY V.</i> Act iv.",
+   "context": "y the mass! our hearts are in the trim. ⏎ </verse> ⏎  ⏎ [[right]] <i><sc>henry v.</sc></i> Act iv. Sc. 3. ⏎  ⏎ T<sc>here</sc> are times in most men’s lives when t"
+  }
+ ],
+ "p1099": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>MOORE’S IRISH MELODIES.</i>",
+   "replace": "<i>M<sc>oore’s</sc> I<sc>rish</sc> M<sc>elodies</sc>.</i>",
+   "draft": "<i>MOORE’S IRISH MELODIES.</i>",
+   "verified": "<i>M<sc>oore’s</sc> I<sc>rish</sc> M<sc>elodies</sc>.</i>",
+   "context": "ich treads o’er the hearts of the free. ⏎ </verse> ⏎  ⏎ [[right]] <i>MOORE’S IRISH MELODIES.</i> ⏎  ⏎ T<sc>he</sc> leaders of the army had arranged their plans "
+  }
+ ],
+ "p1318": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "thought of any ignominous rejection was",
+   "replace": "thought of any ignominious rejection was",
+   "draft": " any ignominous rejectio",
+   "verified": " any ignominious rejectio",
+   "context": "ough such a step was opposed to all her prejudices, and the thought of any ignominous rejection was most painful to her pride. ⏎  ⏎ Animated by such a spirit, thou"
+  }
+ ],
+ "p2074": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i><sc>milton’s paradise lost</sc>,</i>",
+   "replace": "<i>MILTON’S PARADISE LOST,</i>",
+   "draft": "<i><sc>milton’s paradise lost</sc>,</i>",
+   "verified": "<i>MILTON’S PARADISE LOST,</i>",
+   "context": "nd for the time remained ⏎ Stupidly good. ⏎ </verse> ⏎  ⏎ [[right]] <i><sc>milton’s paradise lost</sc>,</i> Book ix. ⏎  ⏎ M<sc>iriam</sc> and her brother remained together"
+  }
+ ],
+ "p2108": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "descried, or wherever they might",
+   "replace": "descried, or whereever they might",
+   "draft": "ed, or wherever they mig",
+   "verified": "ed, or whereever they mig",
+   "context": "ite design; but in whatever seas a Parliament Flag could be descried, or wherever they might meet a vessel belonging to any power that treated with the "
+  }
+ ]
+}
