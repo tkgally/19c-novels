@@ -1,0 +1,21 @@
+{"find": "[[page ?]]", "replace": "[[page 202]]"}
+{"find": "202 NOTES.\n\n", "replace": ""}
+{"find": "intervals,", "replace": "[[cont]] intervals,"}
+{"find": "repeating Ave or Vale;", "replace": "repeating <i>Ave</i> or <i>Vale</i>;"}
+{"find": "said, ** eos", "replace": "said, “eos"}
+{"find": "So whena thing", "replace": "So when a thing"}
+{"find": "conclamatum est.—Adam’s Roman Antiquities.", "replace": "<i>conclamatum est.</i>—<i>Adam’s Roman Antiquities.</i>"}
+{"find": "48 « They,”", "replace": "<sup>18</sup> “They,”"}
+{"find": "emperors, ‘used", "replace": "emperors, “used"}
+{"find": "badge of*having fire", "replace": "badge of having fire"}
+{"find": "stove.”—Jbid.", "replace": "stove.”—<i>Ibid.</i>"}
+{"find": "19 On public", "replace": "<sup>19</sup> On public"}
+{"find": "robe.— Tacit. Ann.", "replace": "robe.—<i>Tacit. Ann.</i>"}
+{"find": "” That I may", "replace": "<sup>20</sup> That I may"}
+{"find": "goddess.”—Encyclopedia.", "replace": "goddess.”—<i>Encyclopædia.</i>"}
+{"find": "they conquered. :", "replace": "they conquered."}
+{"find": "priests of'Isis,", "replace": "priests of Isis,"}
+{"find": "rules, nor religion,", "replace": "rules, nor <i>religion</i>,"}
+{"find": "same spot, Those", "replace": "same spot. Those"}
+{"find": "visited the private room at", "replace": "visited the <i>private room</i> at"}
+{"find": "satire of that day against", "replace": "satire of <i>that day</i> against"}
