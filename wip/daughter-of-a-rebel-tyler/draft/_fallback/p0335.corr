@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 323]]"}
+{"find": "LOVE 323\n\n", "replace": ""}
+{"find": "and all the things you had", "replace": "[[cont]]and all the things you had"}
+{"find": "Iam back! Iam home!", "replace": "I am back! I am home!"}
+{"find": "on them— Courage!", "replace": "on them—Courage!"}
+{"find": "for me— happy life!", "replace": "for me—happy life!"}
+{"find": "Iam on fire", "replace": "I am on fire"}
+{"find": "love myself -—I love you!", "replace": "love myself—I love you!"}
+{"find": "“T do not know,”", "replace": "“I do not know,”"}
+{"find": "THE END", "replace": "[[center]] THE END"}

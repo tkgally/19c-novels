@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 297]]"}
+{"find": "BOOK III CHAPTER I VICTORY PROCLAIMED", "replace": "[[center]] BOOK III\n\n# Chapter I\n\n[[subtitle]] Victory Proclaimed"}
+{"find": "Tue hours", "replace": "T<sc>he</sc> hours"}
+{"find": "\n\n297\n\n2", "replace": ""}

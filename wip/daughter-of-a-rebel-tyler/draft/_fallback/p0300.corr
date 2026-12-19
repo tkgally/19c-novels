@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 288]]"}
+{"find": "288 THE DAUGHTER OF A REBEL\n\n", "replace": ""}
+{"find": "thing to-morrow", "replace": "[[cont]]thing to-morrow"}
+{"find": "“Oh! Do you?”", "replace": "“Oh! <i>Do</i> you?”"}
+{"find": "“T do;", "replace": "“I do;"}
+{"find": "I’ve got to throw", "replace": "I’ve <i>got</i> to throw"}
+{"find": "I’ve got to!”", "replace": "I’ve <i>got</i> to!”"}
+{"find": "“T know it seems absurd,”", "replace": "“I know it <i>seems</i> absurd,”"}
+{"find": "“but —”", "replace": "“but—”"}
+{"find": "“It ts absurd,”", "replace": "“It <i>is</i> absurd,”"}
+{"find": "crime—§in_ self-advancement;", "replace": "crime—in self-advancement;"}

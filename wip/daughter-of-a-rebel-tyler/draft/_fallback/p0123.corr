@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 111]]"}
+{"find": "THE CURB BIT III\n\n", "replace": ""}
+{"find": "my heart as the", "replace": "[[cont]]my heart as the"}
+{"find": "The words sptang from", "replace": "The words sprang from"}
+{"find": "send Nina to me\n", "replace": "send Nina to me!”\n"}
+{"find": "“Dave, have you gone mad?”", "replace": "“<i>Dave</i>, have you gone mad?”"}
+{"find": "\n\n1”\n", "replace": "\n"}

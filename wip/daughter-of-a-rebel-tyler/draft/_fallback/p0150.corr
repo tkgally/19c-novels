@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 138]]"}
+{"find": "CHAPTER XXIII A SACRIFICE REVEALED", "replace": "# Chapter XXIII\n\n[[subtitle]] A Sacrifice Revealed"}
+{"find": "Except for some", "replace": "E<sc>xcept</sc> for some"}
+{"find": "and the wellbucket could", "replace": "and the well-bucket could"}
+{"find": "\n\n; 138\n", "replace": "\n"}

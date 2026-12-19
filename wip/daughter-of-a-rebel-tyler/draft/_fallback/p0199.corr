@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 187]]"}
+{"find": "BOOK II CHAPTER I A NIGHT ON WHEELS", "replace": "[[center]] BOOK II\n\n# Chapter I\n\n[[subtitle]] A Night on Wheels"}
+{"find": "Pace was sitting", "replace": "P<sc>age</sc> was sitting"}
+{"find": "as one ina dream.", "replace": "as one in a dream."}
+{"find": "\n\n187", "replace": ""}

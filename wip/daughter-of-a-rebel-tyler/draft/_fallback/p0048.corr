@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n36 THE DAUGHTER OF A REBEL\n\n", "replace": "[[page 36]]\n\n"}
+{"find": "beckoning you,", "replace": "[[cont]]beckoning you,"}
+{"find": "is not freedom", "replace": "is <i>not</i> freedom"}
+{"find": "to find ali your", "replace": "to find <i>all</i> your"}
+{"find": "go away —go", "replace": "go away—go"}

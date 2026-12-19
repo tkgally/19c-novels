@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 116]]"}
+{"find": "116 THE DAUGHTER OF A REBEL\n\n", "replace": ""}
+{"find": "saw her last week,", "replace": "[[cont]]saw her last week,"}
+{"find": "she saw me —TI saw", "replace": "she saw me—I saw"}
+{"find": "felt well —not been", "replace": "felt well—not been"}
+{"find": "sweet she is! ‘Was there ever", "replace": "sweet she is! Was there ever"}
+{"find": "WhatcanI do?", "replace": "What can I do?"}
+{"find": "What canI do, Dave?", "replace": "What can I do, Dave?"}
+{"find": "do you know what I would do?", "replace": "do you <i>know</i> what I would do?"}
+{"find": "she is ready to do this thing?", "replace": "she is <i>ready</i> to do this thing?"}
+{"find": "“T have heard it, yes, Dave, but I thought —I hoped", "replace": "“I have heard it, yes, Dave, but I thought—I hoped"}

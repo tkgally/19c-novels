@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 122]]"}
+{"find": "122 THE DAUGHTER OF A REBEL\n\n", "replace": ""}
+{"find": "Dave,” she said", "replace": "[[cont]]Dave,” she said"}
+{"find": "continued: ‘‘Lord, Gaud,", "replace": "continued: “Lord, Gaud,"}
+{"find": "“T does, Marse Dave,”", "replace": "“I does, Marse Dave,”"}
+{"find": "“Then I'll go with you,", "replace": "“Then I’ll go with you,"}

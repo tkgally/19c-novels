@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n22 THE DAUGHTER OF A REBEL\n\n", "replace": "[[page 22]]\n\n"}
+{"find": "your imagination run", "replace": "[[cont]]your imagination run"}
+{"find": "I wonder why,”", "replace": "I wonder <i>why</i>,”"}
+{"find": "your mind forever!", "replace": "your mind <i>forever!</i>"}
+{"find": "old Virginia, Why", "replace": "old Virginia. Why"}
+{"find": "you did today,", "replace": "you did to-day,"}

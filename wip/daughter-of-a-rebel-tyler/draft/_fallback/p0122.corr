@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 110]]"}
+{"find": "110 THE DAUGHTER OF A REBEL\n\n", "replace": ""}
+{"find": "“T have branded you with that kiss,’ he cried;", "replace": "“I have branded you with that kiss,” he cried;"}
+{"find": "“I do love you,", "replace": "“I <i>do</i> love you,"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 152]]"}
+{"find": "CHAPTER XXVI DESPERATE CHIVALRY", "replace": "# Chapter XXVI\n\n[[subtitle]] Desperate Chivalry"}
+{"find": "Au. day Fielding", "replace": "A<sc>ll</sc> day Fielding"}
+{"find": "to today’s happenings.", "replace": "to to-day’s happenings."}
+{"find": "\n\n152", "replace": ""}

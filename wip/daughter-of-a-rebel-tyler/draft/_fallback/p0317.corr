@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 305]]"}
+{"find": "SILENT REMINDERS 305\n\n", "replace": ""}
+{"find": "like a frog.", "replace": "[[cont]]like a frog."}
+{"find": "Ephram’s *bus—Ephram", "replace": "Ephram’s ’bus—Ephram"}
+{"find": "in ~ triumph.", "replace": "in triumph."}
+{"find": "other buses followed", "replace": "other ’buses followed"}
+{"find": "“T’m well,", "replace": "“I’m well,"}

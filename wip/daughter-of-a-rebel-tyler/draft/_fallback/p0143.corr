@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 131]]"}
+{"find": "CHAPTER XXI LYNCH LAW", "replace": "# Chapter XXI\n\n[[subtitle]] Lynch Law"}
+{"find": "ALL of a sudden", "replace": "A<sc>ll</sc> of a sudden"}
+{"find": "the right nigger,” repeated", "replace": "the <i>right</i> nigger,” repeated"}
+{"find": "\n\n131\n", "replace": "\n"}

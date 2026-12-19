@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 193]]"}
+{"find": "CHAPTER II THE LOST SHEEP", "replace": "# Chapter II\n\n[[subtitle]] The Lost Sheep"}
+{"find": "For the first time", "replace": "F<sc>or</sc> the first time"}
+{"find": "\n\n193", "replace": ""}

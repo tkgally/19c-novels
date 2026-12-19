@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n270 THE DAUGHTER OF A REBEL\n\ncouraged.", "replace": "[[page 270]]\n\n[[cont]] couraged."}
+{"find": "I believe,’ finished Page", "replace": "I believe,” finished Page"}
+{"find": "“T believe you have.”", "replace": "“I believe you have.”"}
+{"find": "the New York Herald.", "replace": "the New York <i>Herald</i>."}
+{"find": "“T have marked a number", "replace": "“I have marked a number"}
+{"find": "“TI am in earnest!’ Page", "replace": "“I <i>am</i> in earnest!” Page"}
+{"find": "“Mr. Dalton —” Page", "replace": "“Mr. Dalton—” Page"}
+{"find": "giving out and —”’", "replace": "giving out and—”"}

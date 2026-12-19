@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 119]]"}
+{"find": "CHAPTER XIX A LIFE AT STAKE", "replace": "# Chapter XIX\n\n[[subtitle]] A Life at Stake"}
+{"find": "“MarseE Dave!", "replace": "“M<sc>arse</sc> Dave!"}
+{"find": "quietly, ‘what is it?”", "replace": "quietly, “what is it?”"}
+{"find": "again: ‘Marse Dave!", "replace": "again: “Marse Dave!"}
+{"find": "what is it— what’s", "replace": "what is it—what’s"}
+{"find": "“Tt’s Sam,", "replace": "“It’s Sam,"}
+{"find": "\n\n11g\n", "replace": "\n"}

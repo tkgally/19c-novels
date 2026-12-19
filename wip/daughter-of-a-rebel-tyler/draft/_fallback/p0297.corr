@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 285]]"}
+{"find": "\n\n285", "replace": ""}
+{"find": "CHAPTER XVIII", "replace": "# Chapter XVIII"}
+{"find": "TEMPTATION", "replace": "[[subtitle]] Temptation"}
+{"find": "‘“‘Dave!”", "replace": "“Dave!”"}

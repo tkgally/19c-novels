@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 140]]"}
+{"find": "140 THE DAUGHTER OF A REBEL\n\n", "replace": ""}
+{"find": "“they’ve been friends", "replace": "[[cont]]“they’ve been friends"}
+{"find": "many years.” “We had a", "replace": "many years.”\n\n“We had a"}
+{"find": "“T told him I liked", "replace": "“I told him I liked"}
+{"find": "“T think it will be", "replace": "“I think it will be"}
+{"find": "“T saw her to-day,", "replace": "“I saw her to-day,"}
+{"find": "can’t feel,’ — Uncle Ran’s smile was but the ghost of one,—‘a boy", "replace": "can’t feel,”—Uncle Ran’s smile was but the ghost of one,—“a boy"}

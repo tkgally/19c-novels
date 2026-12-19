@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nz10 THE DAUGHTER OF A REBEL\n\n", "replace": "[[page 210]]\n\n"}
+{"find": "“You're a", "replace": "“You’re a"}
+{"find": "It would come out.", "replace": "It <i>would</i> come out."}
+{"find": "years,’ Page", "replace": "years,” Page"}
+{"find": "“T certainly", "replace": "“I certainly"}
+{"find": "*T don’t believe", "replace": "“I don’t believe"}

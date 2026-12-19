@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nWET BLANKETS 217\n\n", "replace": "[[page 217]]\n\n"}
+{"find": "“Tm a Southerner!”", "replace": "“I’m a Southerner!”"}
+{"find": "“T’ve seen", "replace": "“I’ve seen"}
+{"find": "unmoved. ‘What", "replace": "unmoved. “What"}
+{"find": "“‘What you say", "replace": "“What you say"}
+{"find": "What are you doing", "replace": "What are <i>you</i> doing"}
+{"find": "great-greatgrandfather", "replace": "great-great-grandfather"}
+{"find": "“T came here to pursue a literary career, Page", "replace": "“I came here to pursue a literary career,” replied Page"}
+{"find": "\n\n”\n\nreplied\n", "replace": "\n"}

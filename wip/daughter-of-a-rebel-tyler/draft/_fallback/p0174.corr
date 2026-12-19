@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 162]]"}
+{"find": "CHAPTER XXVII THE LIGHTNING STRIKES", "replace": "# Chapter XXVII\n\n[[subtitle]] The Lightning Strikes"}
+{"find": "WuHite this scene", "replace": "W<sc>hile</sc> this scene"}
+{"find": "\n\n162", "replace": ""}

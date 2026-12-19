@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 171]]"}
+{"find": "NS! 3 BEYOND HIS TENSION 171\n\n", "replace": ""}
+{"find": "endurance, fled, no excuse", "replace": "[[cont]] endurance, fled, no excuse"}
+{"find": "What are you fleeing", "replace": "What are <i>you</i> fleeing"}
+{"find": "He freed himself. ‘‘No,", "replace": "He freed himself. “No,"}
+{"find": "in spite of everything,", "replace": "in spite of <i>everything</i>,"}
+{"find": "emotion— new emotions!", "replace": "emotion—new emotions!"}

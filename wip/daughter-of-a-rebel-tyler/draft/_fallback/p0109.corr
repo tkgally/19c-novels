@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nTHE BATTLE 97\n\nthat is not our task.", "replace": "[[page 97]]\n\n[[cont]] that is not our task."}
+{"find": "“T don’t agree with you!", "replace": "“I don’t agree with you!"}
+{"find": "dream, but we who are", "replace": "dream, but <i>we</i> who are"}

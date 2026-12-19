@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 127]]"}
+{"find": "THE FREEDMAN’S INHERITANCE 127 these.", "replace": "[[cont]]these."}
+{"find": "abaridoned beitigs,", "replace": "abandoned beings,"}
+{"find": "Marse Dave,” ‘‘Marse Dave done", "replace": "Marse Dave,” “Marse Dave done"}

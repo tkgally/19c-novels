@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 148]]"}
+{"find": "CHAPTER XXV A MOCK CEREMONY", "replace": "# Chapter XXV\n\n[[subtitle]] A Mock Ceremony"}
+{"find": "By half-past eleven", "replace": "B<sc>y</sc> half-past eleven"}
+{"find": "her hands covyered with", "replace": "her hands covered with"}
+{"find": "\n\n148\n", "replace": "\n"}
