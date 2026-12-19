@@ -1,0 +1,425 @@
+{
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Le Sage; Fenclon; Rousseau;",
+   "replace": "Le Sage; Fenelon; Rousseau;",
+   "draft": "Le Sage; Fenclon; Roussea",
+   "verified": "Le Sage; Fenelon; Roussea",
+   "context": " has not Spain boasted of her Cervantes?—France of Moliere; Le Sage; Fenclon; Rousseau; Voltaire?—Greece, of Homer? And Italy, of Virgil? Yet did n"
+  }
+ ],
+ "p0029": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "H. F. Spencer Esq. Samuel Kilderbee",
+   "replace": "H. F. Spencer Esq, Samuel Kilderbee",
+   "draft": " Spencer Esq. Samuel Kild",
+   "verified": " Spencer Esq, Samuel Kild",
+   "context": " Mrs. Broke. Charles Berners Esq. Charles Berners Esq. jun. H. F. Spencer Esq. Samuel Kilderbee Esq. Rev. Samuel Kilderbee. Lieut. Col. Dupuis. Edward Hase"
+  }
+ ],
+ "p0035": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page ?]]\n\n# Chap. I.",
+   "replace": "[[page ?]]\n\n[[center]] THE MICROCOSM.\n\n# Chap. I.",
+   "draft": "[[page ?]]\n\n# Chap. I.",
+   "verified": "[[page ?]]\n\n[[center]] THE MICROCOSM.\n\n# Chap. I.",
+   "context": "[[page ?]] ⏎  ⏎ # Chap. I. ⏎  ⏎ [[subtitle]] <i>The Character of a great and good Man in a"
+  }
+ ],
+ "p0061": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "its title of THE AVIARY.",
+   "replace": "its title of T<sc>he</sc> A<sc>viary</sc>.",
+   "draft": "s title of THE AVIARY.",
+   "verified": "s title of T<sc>he</sc> A<sc>viary</sc>.",
+   "context": "lace, as the reader already conjectures, gave to the estate its title of THE AVIARY. ⏎  ⏎ When Mr. Charlton purchased Beverly, there was on one side"
+  }
+ ],
+ "p0063": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the harmless little",
+   "replace": "the harinless little",
+   "draft": "the harmless little",
+   "verified": "the harinless little",
+   "context": " native manner. Birds of prey had situations separated from the harmless little songsters, which had full freedom to hop or fly about at pl"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "by a number of children",
+   "replace": "by a nuinber of children",
+   "draft": "by a number of child",
+   "verified": "by a nuinber of child",
+   "context": " beautiful Aviary were kept in the most perfect cleanliness by a number of children who were delighted with their employ, and whose labors were"
+  }
+ ],
+ "p0065": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "beautiful pieces of water",
+   "replace": "beautiful picces of water",
+   "draft": "beautiful pieces of water",
+   "verified": "beautiful picces of water",
+   "context": "rk was a fine dry spot, though it was diversified with some beautiful pieces of water, and this part, which had the additional advantage of being"
+  }
+ ],
+ "p0067": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "gladsome smile, had each",
+   "replace": "gladsome sinile, had each",
+   "draft": "gladsome smile, had eac",
+   "verified": "gladsome sinile, had eac",
+   "context": " and Matilda, by whom he was ever received with an artless, gladsome smile, had each a larger share than Eleanor, who always seemed as if she wa"
+  }
+ ],
+ "p0076": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "same time it may be supposed",
+   "replace": "same time it inay be supposed",
+   "draft": "ame time it may be suppos",
+   "verified": "ame time it inay be suppos",
+   "context": "[[page 42]] ⏎  ⏎ [[cont]]at the same time it may be supposed, that the grand-climacterical youth has more years to wait "
+  }
+ ],
+ "p0078": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to Mr. Charlton, came down",
+   "replace": "to Mr. Charlton, caine down",
+   "draft": "Charlton, came down",
+   "verified": "Charlton, caine down",
+   "context": "d two misses of the name of Starlin, who bore some relation to Mr. Charlton, came down to Beverly. These ladies had twice visited Mr. Spencer duri"
+  }
+ ],
+ "p0080": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "great desire to see the daughters",
+   "replace": "great desire to fee the daughters",
+   "draft": "t desire to see the daugh",
+   "verified": "t desire to fee the daugh",
+   "context": "intimating an intention of making him a visit, as she had a great desire to see the daughters of her deceased cousin, Sir Everard Hatley. For him, indeed"
+  }
+ ],
+ "p0221": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "they would see his father",
+   "replace": "they would fee his father",
+   "draft": "they would see his fathe",
+   "verified": "they would fee his fathe",
+   "context": "sible after that event, which he seemed convinced was near, they would see his father and family, and unfold by degrees, the circumstances of his"
+  }
+ ],
+ "p1012": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>Hearts of different Hues</i>",
+   "replace": "<i>Hearts of different Hues.</i>",
+   "draft": "fferent Hues</i>",
+   "verified": "fferent Hues.</i>",
+   "context": "weet</i> <pref>221</pref> ⏎  ⏎ [[center]] Chap. LV. ⏎  ⏎ [[center]] <i>Hearts of different Hues</i> <pref>222</pref> ⏎  ⏎ [[center]] Chap. LVI. ⏎  ⏎ [[center]] <i>The "
+  }
+ ],
+ "p1037": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "are above ceremony, I shall",
+   "replace": "are above cereinony, I shall",
+   "draft": "e above ceremony, I shall",
+   "verified": "e above cereinony, I shall",
+   "context": "form an alliance in this family; and as people of condition are above ceremony, I shall henceforth look upon, and treat you as my future brother-in"
+  }
+ ],
+ "p1080": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to our remembrance, and",
+   "replace": "to our remeinbrance, and",
+   "draft": "to our remembrance, and",
+   "verified": "to our remeinbrance, and",
+   "context": "ot being so happy as many others of our species!! It brings to our remembrance, and we experience over again, the severity—the injury—the affli"
+  }
+ ],
+ "p1096": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "mother’s too unlimited allowance",
+   "replace": "mother’s too unlimitted allowance",
+   "draft": " too unlimited allowance",
+   "verified": " too unlimitted allowance",
+   "context": "a sense of her own indiscretion, in taking advantage of her mother’s too unlimited allowance of liberty, to elope with Captain Montague; from which, Mrs"
+  }
+ ],
+ "p1147": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "this evening—this fatal",
+   "replace": "this evening——this fatal",
+   "draft": "his evening—this fatal",
+   "verified": "his evening——this fatal",
+   "context": " and treating her with familiarity. ⏎  ⏎ Harriet Montague shone this evening—this fatal evening, with the mildest yet most fascinating lustre. The "
+  }
+ ],
+ "p1193": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to one so decidedly disposed to",
+   "replace": "to one so declaredly disposed to",
+   "draft": "o one so decidedly dispose",
+   "verified": "o one so declaredly dispose",
+   "context": "not be humored with an opportunity of making her confession to one so decidedly disposed to absolve her crimes; and I think (you must excuse me sir) yo"
+  }
+ ],
+ "p1214": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "quality of late.”",
+   "replace": "quality of late!”",
+   "draft": "lity of late.”",
+   "verified": "lity of late!”",
+   "context": "or complaisance; but she has not I think shown much of that quality of late.” ⏎  ⏎ Harriet said she was very willing to go if her company was"
+  }
+ ],
+ "p1246": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“What I am to do",
+   "replace": "[[cont]]What I am to do",
+   "draft": "“What I am to",
+   "verified": "[[cont]]What I am to",
+   "context": "[[page 232]] ⏎  ⏎ <blockquote> ⏎ “What I am to do with her when I make my appearance, I know not. She positiv"
+  }
+ ],
+ "p1252": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "story was confirmed, she",
+   "replace": "story was confirined, she",
+   "draft": "y was confirmed, she",
+   "verified": "y was confirined, she",
+   "context": " she could not answer it to his wishes, but, when the fatal story was confirmed, she thought it right, however painful on such an occasion it mi"
+  }
+ ],
+ "p2013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] Chap. LXXXXIX.",
+   "replace": "[[center]] Chap. LXXXIX.",
+   "draft": "] Chap. LXXXXIX.",
+   "verified": "] Chap. LXXXIX.",
+   "context": " meditated Entrée into Spencer Aviary</i> <pref>239</pref> ⏎  ⏎ [[center]] Chap. LXXXXIX. ⏎  ⏎ [[center]] <i>An aërial Tour without a Balloon.</i> <pref>"
+  }
+ ],
+ "p2057": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[right]] “your obliged friend,",
+   "replace": "[[right]] your obliged friend,",
+   "draft": "[[right]] “your obliged",
+   "verified": "[[right]] your obliged",
+   "context": " anxious expectation of your arrival, ⏎  ⏎ [[right]] “I am sir, ⏎ [[right]] “your obliged friend, ⏎ [[right]] “O<sc>livia</sc> E<sc>versham</sc>.” ⏎ </blockquote"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "[[right]] “O<sc>livia</sc> E<sc>versham</sc>.”",
+   "replace": "[[right]] O<sc>livia</sc> E<sc>versham</sc>.”",
+   "draft": "[[right]] “O<sc>livia</",
+   "verified": "[[right]] O<sc>livia</",
+   "context": "rival, ⏎  ⏎ [[right]] “I am sir, ⏎ [[right]] your obliged friend, ⏎ [[right]] “O<sc>livia</sc> E<sc>versham</sc>.” ⏎ </blockquote> ⏎  ⏎ Mr. Seymour received the above as he sat dow"
+  }
+ ],
+ "p2242": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "termed himself) finished",
+   "replace": "termed himselt) finished",
+   "draft": "ermed himself) finished",
+   "verified": "ermed himselt) finished",
+   "context": "[[page 226]] ⏎  ⏎ [[cont]](for so he really termed himself) finished his instructions with showing us that the doctrine of mercy"
+  }
+ ],
+ "p2244": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "from Mrs. Percival, in",
+   "replace": "from Mr. Percival, in",
+   "draft": "from Mrs. Percival, ",
+   "verified": "from Mr. Percival, ",
+   "context": ". Clifford, on their meeting after the recent communication from Mrs. Percival, in the Aviary Park. Mr. Clifford on this occasion adopted the "
+  }
+ ],
+ "p3052": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the smiles of the",
+   "replace": "the suiles of the",
+   "draft": "the smiles of the",
+   "verified": "the suiles of the",
+   "context": "entleman who last entered, asserted his claim to partake of the smiles of the ladies, and seizing the resisting hand of Miss Montague whi"
+  }
+ ],
+ "p3068": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "it would”—at",
+   "replace": "it would”——at",
+   "draft": "it would”—at",
+   "verified": "it would”——at",
+   "context": "“Why so?” asked his friend. ⏎  ⏎ “Because,” returned the other “it would”—at which instant the door ⏎ "
+  }
+ ],
+ "p3100": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>shall be strengthened</sc>.",
+   "replace": "S<sc>hall be strengthened</sc>.",
+   "draft": "<sc>shall be stre",
+   "verified": "S<sc>hall be stre",
+   "context": "r aspiring wishes. ⏎  ⏎ The mind that is sincere, though faint, <sc>shall be strengthened</sc>. ⏎ "
+  }
+ ],
+ "p3172": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "I am, at this time,",
+   "replace": "“I am, at this time,",
+   "draft": "I am, at thi",
+   "verified": "“I am, at thi",
+   "context": "letter was as follows: ⏎  ⏎ “S<sc>ir and</sc> L<sc>adies</sc>, ⏎  ⏎ I am, at this time, in much want of the sum of fourteen pounds, and as Mr. Step"
+  }
+ ],
+ "p3175": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "The contents of your letter,",
+   "replace": "“The contents of your letter,",
+   "draft": "The contents",
+   "verified": "“The contents",
+   "context": "entleman therefore wrote the following: ⏎  ⏎ “S<sc>amuel</sc>, ⏎  ⏎ The contents of your letter, at this juncture are rather extraordinary; nevertheless, on"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "The young woman about whom",
+   "replace": "“The young woman about whom",
+   "draft": "The young wo",
+   "verified": "“The young wo",
+   "context": " the surplus, as a joint gift from the two Mrs. Percivals. ⏎  ⏎ The young woman about whom you so very particularly inquire, is most assuredly dead an"
+  }
+ ],
+ "p3193": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "said she, and stop no more.”",
+   "replace": "said she, “and stop no more.”",
+   "draft": "said she, and stop no ",
+   "verified": "said she, “and stop no ",
+   "context": "phy, you already look pale.” ⏎  ⏎ “For heaven’s sake! proceed,” said she, and stop no more.” ⏎  ⏎ He then continued—“<i>is no other than the eldest daughter"
+  }
+ ],
+ "p3199": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "readers may perchance pronounce",
+   "replace": "readers may perehance pronounce",
+   "draft": "ders may perchance pronou",
+   "verified": "ders may perehance pronou",
+   "context": "he consented to stay behind. ⏎  ⏎ And now some of our querulous readers may perchance pronounce that it is very unlikely for these gentlemen to go to such "
+  }
+ ],
+ "p4010": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "CHAP. THE LAST.",
+   "replace": "CHAP. <sc>the last</sc>.",
+   "draft": "CHAP. THE LAST.",
+   "verified": "CHAP. <sc>the last</sc>.",
+   "context": "/pref> ⏎  ⏎ CHAP. CXXII. <i>Shorter still</i> <pref>171</pref> ⏎  ⏎ CHAP. THE LAST. <i>Which exhibits Arcadia in England</i> <pref>173</pref> ⏎  ⏎ "
+  }
+ ],
+ "p4042": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "genteel, and well disposed.",
+   "replace": "genteel, and well",
+   "draft": "el, and well disposed.",
+   "verified": "el, and well",
+   "context": "of high spirits. He had a good understanding, was extremely genteel, and well disposed. ⏎ "
+  }
+ ],
+ "p4147": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "received a dismission from",
+   "replace": "received a dismissal from",
+   "draft": "ed a dismission from",
+   "verified": "ed a dismissal from",
+   "context": "erved the greatest respect both in his words and manner, he received a dismission from the family with a bank note of fifty pounds, as the last su"
+  }
+ ],
+ "p4208": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "their wedding; and",
+   "replace": "their wedding, and",
+   "draft": "heir wedding; and",
+   "verified": "heir wedding, and",
+   "context": "ehold Lord and Lady Andover, on one of the anniversaries of their wedding; and of Mr. and Mrs. Clif- ⏎ "
+  }
+ ],
+ "p4209": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C<sc>ountess</sc> of A<sc>ndover</sc>",
+   "replace": "C<sc>ountess</sc> O<sc>f</sc> A<sc>ndover</sc>",
+   "draft": "untess</sc> of A<sc>ndover",
+   "verified": "untess</sc> O<sc>f</sc> A<sc>ndover",
+   "context": "ebrate the return of the nuptial day. The E<sc>arl and</sc> C<sc>ountess</sc> of A<sc>ndover</sc> resound through the groves and gardens; but with ideas of p"
+  }
+ ]
+}
