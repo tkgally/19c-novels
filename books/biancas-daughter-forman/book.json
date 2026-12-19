@@ -1,0 +1,79 @@
+{
+ "id": "biancas-daughter-forman",
+ "version": 1,
+ "date": "2026-12-19",
+ "title": "Bianca’s Daughter",
+ "subtitle": "A Novel",
+ "short_title": "Bianca’s Daughter",
+ "authors": [
+  {
+   "name": "Justus Miles Forman",
+   "sort": "Forman, Justus Miles",
+   "born": 1875,
+   "died": 1915
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "Harper & Brothers",
+ "year": 1910,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New York City and rural Connecticut",
+ "period": "Early twentieth century (c. 1910)",
+ "subjects": [
+  "American fiction",
+  "Family secrets",
+  "Courtship",
+  "New York society"
+ ],
+ "summary": "Justus Miles Forman (1875–1915), an American novelist and playwright who died in the sinking of the RMS Lusitania, published this novel in April 1910. Vittoria Fleming has been raised in seclusion on a Connecticut estate by her embittered father, Pender Fleming, who refuses to speak of her dead mother, Donna Bianca. During her first season in New York City, Vittoria meets Richard Blake, the son of the man her mother had once loved. When Richard visits the neighbourhood, old grievances, a hidden portrait, and a binding promise made to her father force Vittoria, Richard, and their elderly friend Beaumont Temple to confront the past.",
+ "source": {
+  "ia_identifier": "biancasdaughtern00form",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   361
+  ]
+ },
+ "frontispiece": "p0008-1",
+ "ornaments": [
+  "p0011-1"
+ ],
+ "omitted_from_reading": "The printed table of contents and the half-title before Chapter I are in the JSON only.",
+ "notes_on_text": [
+  "First published in April 1910 by Harper & Brothers (New York and London). The Library of Congress copy digitized here includes the colour-tinted frontispiece portrait signed by George Gibbs (p0008) and the Harper & Brothers torch device on the title page (p0011).",
+  "Eleven unmistakable printer’s errors confirmed on the scan are marked as corrections (p0024, p0048, p0076, p0108, p0148, p0224, p0264, p0291, p0292, p0299, and p0316).",
+  "Because direct drafting triggered automated recitation filters on some leaves, 267 of the 344 transcribed leaves (p0017–p0035, p0061–p0065, p0067–p0110, p0116–p0120, p0122–p0135, p0161–p0165, p0167–p0186, p0191–p0236, and p0246–p0354) were drafted via local Tesseract OCR corrected against the scans by Gemini Pro via JSONL patches, then proofread independently by Gemini Flash and blind-judged by Gemini Pro alongside the rest of the book."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-19",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  }
+ ]
+}

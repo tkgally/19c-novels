@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 10]]"}
-{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
-{"find": "my oddness.””", "replace": "my oddness.”"}
-{"find": "‘‘Isn’t that", "replace": "“Isn’t that"}
-{"find": "“Pye always lived", "replace": "“I’ve always lived"}
-{"find": "‘“‘It’s not far", "replace": "“It’s not far"}
-{"find": "“T’ve met him", "replace": "“I’ve met him"}
-{"find": "important person,”", "replace": "important person.”"}
-{"find": "\n\n10\n", "replace": "\n"}

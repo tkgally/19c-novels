@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 49]]"}
-{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
-{"find": "\n\nhave my own troubles", "replace": "\n\n[[cont]] have my own troubles"}
-{"find": "its privileges.\n\nOn the second day", "replace": "its privileges.\n\n[[break]]\n\nOn the second day"}
-{"find": "by the lessfrequented paths,", "replace": "by the less-frequented paths,"}
-{"find": "\n\n49\n", "replace": "\n"}

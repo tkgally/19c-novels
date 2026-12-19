@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 13]]"}
-{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
-{"find": "\n\nand saw her hands", "replace": "\n\n[[cont]] and saw her hands"}
-{"find": "“No...no. I think", "replace": "“No . . . no. I think"}
-{"find": "_-An odd fit of constraint", "replace": "An odd fit of constraint"}
-{"find": "“T Jove it!” she cried out.", "replace": "“I love it!” she cried out."}
-{"find": "sort of atime.", "replace": "sort of a time."}
-{"find": "“T Jove it!” she cried again.", "replace": "“I love it!” she cried again."}
-{"find": "\n\n13\n", "replace": "\n"}
