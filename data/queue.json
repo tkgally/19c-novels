@@ -4606,8 +4606,9 @@
    "images": 344,
    "setting": "Virginia and New York",
    "period": "Post-Civil War to early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-18: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (daughterofrebeln00tyleiala: 344 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–323 with 0 gaps, ending cleanly on p. 323 with “THE END”, 89,441 OCR words). Rule 2: original English novel published in 1913 (New York: Duffield & Company, 1 vol.; by Georgie Vere Tyler). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“Finally Emily again mechanically seated herself at the table”: 0 hits). Rule 4: Open Library (OL197269W / OL7894436W) and Google Search show only the 1913 Duffield & Company edition and modern POD scan replicas (Kessinger, Palala Press, Forgotten Books / Classic Reprint); no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-18: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (daughterofrebeln00tyleiala: 344 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–323 with 0 gaps, ending cleanly on p. 323 with “THE END”, 89,441 OCR words). Rule 2: original English novel published in 1913 (New York: Duffield & Company, 1 vol.; by Georgie Vere Tyler). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“Finally Emily again mechanically seated herself at the table”: 0 hits). Rule 4: Open Library (OL197269W / OL7894436W) and Google Search show only the 1913 Duffield & Company edition and modern POD scan replicas (Kessinger, Palala Press, Forgotten Books / Classic Reprint); no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met).",
+   "started": "2026-12-19"
   }
  ],
  "rejected": [
