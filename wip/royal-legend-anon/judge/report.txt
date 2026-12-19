@@ -1,0 +1,6 @@
+judge gemini-pro: 5 spots on 4 pages: {'draft': 2, 'neither': 1, 'verified': 2}
+p0010 #1 [draft, sure: high] draft '[[right]] <sc>Shakspeare, King Henry</sc> IV.' | verified '[[right]] SHAKSPEARE, KING HENRY IV.' | judge reads '[[right]] <sc>Shakspeare, King Henry</sc> IV.'
+p0093 #1 [draft, sure: high] draft '[[right]] “P<sc>erdita<' | verified '[[right]] P<sc>erdita<' | judge reads '[[right]] “P<sc>erdita<'
+p0113 #1 [neither, sure: medium] draft '[[right]] SHAKSPEARE.' | verified '[[right]] <sc>Shakspeare</sc>.' | judge reads '[[right]] <sc>shakspeare</sc>.'
+p0162 #1 [verified, sure: medium] draft '- - - - - - ' | verified '- - - - - - - ' | judge reads '- - - - - - - '
+p0162 #2 [verified, sure: medium] draft '- - - - - - ' | verified '- - - - - - - ' | judge reads '- - - - - - - '
