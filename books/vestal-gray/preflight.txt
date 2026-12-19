@@ -1,0 +1,73 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0061: …d not avoid ex-|claiming to mys… (hyphen removed; check)
+            - (and 23 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (15)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0010: unclosed “ (next block does not continue quotation): 'Pompeii is situated on a plain at the distance of six or sev'
+            - p0010: closing ” with no opening “: 'Sarrastes populos et quæ rigat æquora Sarnus.—Virgil.”'
+            - p0037: unclosed “ (next block does not continue quotation): '“Observe, Lucius,” said my conductor, who seemed never weary'
+            - p0057: closing ” with no opening “: 'At that moment I chanced to look at the fair Vestal; and tho'
+            - p0070: unclosed “ (next block does not continue quotation): 'He seemed to ponder deeply for some minutes; then as if sudd'
+            - p0078: closing ” with no opening “: 'Our conversation was here interrupted by the entrance of Cai'
+            - p0087: unclosed “ (next block does not continue quotation): '“But is it just, Lucius, to condemn a man for his looks? “Ju'
+            - p0131: 2 quotations left open: 'Time, whose steady foot joy hastens not, nor sorrow retards,'
+            - p0134: unclosed “ (next block does not continue quotation): '“Now,” said he, “extinguish all the lights but one and open '
+            - p0189: unclosed “ (next block does not continue quotation): 'As for Lucius, he instantly left the boat and repaired to th'
+            - p0225: unclosed “ (next block does not continue quotation): 'After speaking of the Venus, Thetis, &c. he goes on to remar'
+            - p0230: unclosed “ (next block does not continue quotation): '35 “He” Domitian, “was so distrustful, even when alone, that'
+            - p0233: unclosed “ (next block does not continue quotation): '“One is astonished,” says Bonucci, “to find so vast a monume'
+            - p0237: unclosed “ (next block does not continue quotation): '“A portico and shop form its exterior part; its true entranc'
+            - p0238: closing ” with no opening “: 'Near by at the entrance of the street, the divinity of the p'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0124: verse continued from p0123: stanzas before [2] | here [5, 7, 9] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0008, p0009, p0010, p0011, p0012…); à (p0016, p0106, p0114, p0221, p0232)
+            - amphitheatre: amphitheatre (p0009, p0010, p0016, p0022, p0028, p0030…); amphithéatre (p0203)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0010: “populos” — “populous” is common (45; a letter dropped or transposed?)
+            - p0048: “haft” — “hast” is common (459)
+            - p0218: “deposite” — “deposited” is common (210; a letter dropped or transposed?)
+            - p0218: “fuit” — “suit” is common (1095)
+            - p0220: “eos” — “cos” is common (45)
+            - p0221: “chambres” — “chambers” is common (168; a letter dropped or transposed?)
+            - p0232: “ourse” — “course” is common (7675; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (2)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0230: “Suet. in” in …from any direction.—Suet. in Vitâ.…
+            - p0230: “Suet. in” in …e, not even a fly.’—Suet. in Vitâ.…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: vestal-gray v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, quote-balance 15, verse-joins 1, accents 2, rare-forms 7, lowercase-after-stop 2 — tools@8f3c27a1c 2026-12-19
