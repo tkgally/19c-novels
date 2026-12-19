@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 88]]"}
+{"find": "\n\nBIANCA’S DAUGHTER", "replace": ""}
+{"find": "\n\nhad chosen an evening", "replace": "\n\n[[cont]] had chosen an evening"}
+{"find": "long, closefitting lines", "replace": "long, close-fitting lines"}
+{"find": "or a ridinghabit, or", "replace": "or a riding-habit, or"}
+{"find": "\n\n88", "replace": ""}

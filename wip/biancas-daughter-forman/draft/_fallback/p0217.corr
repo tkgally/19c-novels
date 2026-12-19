@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 201]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "he said. “‘That’s", "replace": "he said. “That’s"}
+{"find": "enough. ‘This only", "replace": "enough. This only"}
+{"find": "yearsago. Letitrest.””", "replace": "years ago. Let it rest.”"}
+{"find": "from her— her little", "replace": "from her—her little"}
+{"find": "“*Ye’re not fit", "replace": "“‘Ye’re not fit"}
+{"find": "“T knew it!”", "replace": "“I knew it!”"}
+{"find": "“*Be careful, Pender!", "replace": "“‘Be careful, Pender!"}
+{"find": "\n\n201\n", "replace": "\n"}

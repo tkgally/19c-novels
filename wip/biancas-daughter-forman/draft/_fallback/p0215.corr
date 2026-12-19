@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 199]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "“Twas nigh", "replace": "“‘Twas nigh"}
+{"find": "housekeeper. ‘‘We was", "replace": "housekeeper. “We was"}
+{"find": "“*May I congratulate", "replace": "“‘May I congratulate"}
+{"find": "“*Yehaveatreasure now.’", "replace": "“‘Ye have a treasure now.’"}
+{"find": "“* An anchor,", "replace": "“‘An anchor,"}
+{"find": "a finé, courtly", "replace": "a fine, courtly"}
+{"find": "\n\n199\n", "replace": "\n"}

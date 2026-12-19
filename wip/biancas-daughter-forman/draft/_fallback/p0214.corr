@@ -1,0 +1,16 @@
+{"find": "[[page ?]]", "replace": "[[page 198]]"}
+{"find": "BIANCA’S DAUGHTER “Glory be!’", "replace": "“Glory be!”"}
+{"find": "that,\n\nmiss.", "replace": "that, miss."}
+{"find": "“T mind whin", "replace": "“I mind whin"}
+{"find": "speakin’ !—wid", "replace": "speakin’!—wid"}
+{"find": "**Tt’s a strong, well child, Maggie dear?”", "replace": "“‘It’s a strong, well child, Maggie dear?’"}
+{"find": "“T says:", "replace": "“I says:"}
+{"find": "“A fine great girl, dearie, widout mark or blemish. A fine girl!", "replace": "“‘A fine great girl, dearie, widout mark or blemish. A fine girl!’"}
+{"find": "*“An’ she says:", "replace": "“An’ she says:"}
+{"find": "“Praise God, I’ll bring her up to be happy— happier", "replace": "“‘Praise God, I’ll bring her up to be happy—happier"}
+{"find": "Maggie dear. ‘That’s what", "replace": "Maggie dear. That’s what"}
+{"find": "“*Don’t lit him come in!’", "replace": "“‘Don’t lit <i>him</i> come in!’"}
+{"find": "“*“My—Misther Fleming,’", "replace": "“‘My—Misther Fleming,’"}
+{"find": "““He’ll come in", "replace": "“‘He’ll come in"}
+{"find": "“Niver fear, darlin’!", "replace": "‘Niver fear, darlin’!"}
+{"find": "\n\n198\n", "replace": "\n"}

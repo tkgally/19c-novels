@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 52]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nham hung back", "replace": "\n\n[[cont]] ham hung back"}
+{"find": "sand of the bridlepath.", "replace": "sand of the bridle-path."}
+{"find": "roll clear. ‘Then the", "replace": "roll clear. Then the"}
+{"find": "\n\n52\n", "replace": "\n"}

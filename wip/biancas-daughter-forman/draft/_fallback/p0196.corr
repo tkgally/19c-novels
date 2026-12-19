@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 180]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "explanation— and", "replace": "explanation—and"}
+{"find": "“‘because", "replace": "“because"}
+{"find": "her— like", "replace": "her—like"}
+{"find": "that... . You", "replace": "that. . . . You"}
+{"find": "child. ...Asort", "replace": "child. . . . A sort"}
+{"find": "year... more like...", "replace": "year . . . more like . . ."}
+{"find": "“Yes, [know.", "replace": "“Yes, I know."}
+{"find": "I'll tell", "replace": "I’ll tell"}
+{"find": "1 was going", "replace": "I was going"}
+{"find": "“J wish,”", "replace": "“I wish,”"}
+{"find": "\n\n180\n", "replace": "\n"}

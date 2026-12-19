@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 209]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "see, I am aware", "replace": "[[cont]]see, I am aware"}
+{"find": "“‘So here is", "replace": "“So here is"}
+{"find": "‘*You see how", "replace": "“You see how"}
+{"find": "too much, I want", "replace": "too much. I want"}
+{"find": "“T want you to", "replace": "“I want you to"}
+{"find": "\n\n209\n", "replace": "\n"}

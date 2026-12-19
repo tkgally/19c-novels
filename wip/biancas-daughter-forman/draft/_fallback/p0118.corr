@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 102]]"}
+{"find": "\n\nBIANCA’S DAUGHTER", "replace": ""}
+{"find": "\n\nable to laugh", "replace": "\n\n[[cont]] able to laugh"}
+{"find": "novelist,”’ said", "replace": "novelist,” said"}
+{"find": "I think—I think I", "replace": "I think—I <i>think</i> I"}
+{"find": "You'd laugh till", "replace": "You’d laugh till"}
+{"find": "“Tt’s a very", "replace": "“It’s a very"}
+{"find": "one or two —but,", "replace": "one or two—but,"}
+{"find": "had happened —little", "replace": "had happened—little"}
+{"find": "\n\n102", "replace": ""}

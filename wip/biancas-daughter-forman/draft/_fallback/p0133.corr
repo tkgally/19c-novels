@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 117]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "there’s a dear!”", "replace": "[[cont]] there’s a dear!”"}
+{"find": "“Tt’s quite", "replace": "“It’s quite"}
+{"find": "out abadger. ‘The", "replace": "out a badger. The"}
+{"find": "“<Saftly,", "replace": "“‘Saftly,"}
+{"find": "ha’e’m a’", "replace": "ha’e ’m a’"}
+{"find": "““You’ve been", "replace": "“You’ve been"}
+{"find": "said. “‘You’re", "replace": "said. “You’re"}
+{"find": "girl. ‘‘Take me", "replace": "girl. “Take me"}
+{"find": "“You'll scream", "replace": "“You’ll scream"}
+{"find": "monstrosities.”” She", "replace": "monstrosities.” She"}
+{"find": "\n\n117", "replace": ""}

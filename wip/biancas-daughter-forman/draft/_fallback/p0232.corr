@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 216]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "a hard hand.", "replace": "[[cont]]a hard hand."}
+{"find": "know —just", "replace": "know—just"}
+{"find": "“T wonder,”", "replace": "“I wonder,”"}
+{"find": "frown— <I wonder,", "replace": "frown—“I wonder,"}
+{"find": "goat? 1 wonder", "replace": "goat? I wonder"}
+{"find": "upon you?’ The", "replace": "upon you?” The"}
+{"find": "\n\n216\n", "replace": "\n"}

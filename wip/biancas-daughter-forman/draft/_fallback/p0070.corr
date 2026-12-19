@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 54]]"}
+{"find": "\nBIANCA’S DAUGHTER\n\n", "replace": "\n"}
+{"find": "little and tried", "replace": "[[cont]] little and tried"}
+{"find": "bridlepath", "replace": "bridle-path"}
+{"find": "It ‘Il do", "replace": "It’ll do"}
+{"find": "champagne.’”’ Then", "replace": "champagne.” Then"}
+{"find": "\n\n54\n", "replace": "\n"}

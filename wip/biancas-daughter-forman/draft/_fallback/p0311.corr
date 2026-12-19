@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 295]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nworld who would", "replace": "\n\n[[cont]] world who would"}
+{"find": "“Ts all my world", "replace": "“Is all my world"}
+{"find": "against me?’ asked", "replace": "against me?” asked"}
+{"find": "everybody against me?’", "replace": "everybody against me?”"}
+{"find": "called God ‘‘Fate,”", "replace": "called God “Fate,”"}
+{"find": "\n\n295", "replace": ""}

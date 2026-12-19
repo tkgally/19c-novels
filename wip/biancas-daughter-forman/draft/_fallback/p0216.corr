@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 200]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "together at her breast.", "replace": "[[cont]]together at her breast."}
+{"find": "Misther Fleming —he kem", "replace": "Misther Fleming—he kem"}
+{"find": "husband... . What", "replace": "husband. . . . What"}
+{"find": "“*An what kind", "replace": "“‘An what kind"}
+{"find": "“A slave, Pender.", "replace": "“‘A slave, Pender."}
+{"find": "\n\n200\n", "replace": "\n"}

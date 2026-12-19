@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 230]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "“T am fighting", "replace": "“I am fighting"}
+{"find": "happiness, said she.", "replace": "happiness,” said she."}
+{"find": "said —in spirit f—the", "replace": "said—in spirit?—the"}
+{"find": "“T neither affirm", "replace": "“I neither affirm"}
+{"find": "“I wait— and reflect.”", "replace": "“I wait—and reflect.”"}
+{"find": "“T want her to", "replace": "“I want her to"}
+{"find": "be sure P””", "replace": "be sure?”"}
+{"find": "“Tt is Richard", "replace": "“It is Richard"}
+{"find": "“Iwas going", "replace": "“I was going"}
+{"find": "\n\n230\n\n”\n", "replace": "\n"}

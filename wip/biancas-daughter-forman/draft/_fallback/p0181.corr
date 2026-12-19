@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 165]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "like a man", "replace": "[[cont]] like a man"}
+{"find": "half-anzsthetized,", "replace": "half-anæsthetized,"}
+{"find": "“No! . .. I was a fool too... . I", "replace": "“No! . . . I was a fool too. . . . I"}
+{"find": "“T didn’t know!”", "replace": "“I didn’t know!”"}
+{"find": "‘Oh, I didn’t", "replace": "“Oh, I didn’t"}
+{"find": "\n\n165", "replace": ""}

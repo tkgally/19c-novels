@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 331]]"}
+{"find": "\n\nXXVI\n\nALL’S WELL AT LAST", "replace": "\n\n# XXVI\n[[subtitle]] All’s Well at Last"}
+{"find": "Wien Creighton", "replace": "WHEN Creighton"}
+{"find": "he found\n\nhis son", "replace": "he found his son"}
+{"find": "in. ‘The place", "replace": "in. The place"}
+{"find": "harm done, I told", "replace": "harm done. I told"}
+{"find": "like\n\nthat.” “Where", "replace": "like that.”\n\n“Where"}
+{"find": "elder man,\n\nand his son said: “Out", "replace": "elder man, and his son said:\n\n“Out"}
+{"find": "others.”” He", "replace": "others.” He"}
+{"find": "drew a\n\n33", "replace": "drew a"}

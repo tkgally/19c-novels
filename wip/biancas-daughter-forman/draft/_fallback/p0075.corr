@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 59]]"}
+{"find": "\nVv\n", "replace": "\n# V\n"}
+{"find": "RICHARD BLAKE’S EYES ARE OPENED", "replace": "[[subtitle]] Richard Blake’s Eyes Are Opened"}
+{"find": "OUNG BLAKE, when in town, was in the\n\nhabit of", "replace": "YOUNG BLAKE, when in town, was in the habit of"}
+{"find": "not inthe room.", "replace": "not in the room."}
+{"find": "\n\n59\n", "replace": "\n"}

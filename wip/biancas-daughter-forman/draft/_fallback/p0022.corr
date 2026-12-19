@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 6]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nit was an expression", "replace": "\n\n[[cont]] it was an expression"}
+{"find": "turned toward ~ them,", "replace": "turned toward them,"}
+{"find": "which were sét close", "replace": "which were set close"}
+{"find": "\n\n6\n", "replace": "\n"}

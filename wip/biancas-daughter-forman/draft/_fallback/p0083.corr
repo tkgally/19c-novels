@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 67]]"}
+{"find": "\nBIANCA’S DAUGHTER\n\n", "replace": "\n"}
+{"find": "I’m off in a", "replace": "[[cont]] I’m off in a"}
+{"find": "_ And, besides,", "replace": "And, besides,"}
+{"find": "“Pll leave it", "replace": "“I’ll leave it"}
+{"find": "\n\n6 67\n", "replace": "\n"}

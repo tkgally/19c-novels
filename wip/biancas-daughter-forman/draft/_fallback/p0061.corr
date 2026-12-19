@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 45]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nany intention of coming", "replace": "\n\n[[cont]] any intention of coming"}
+{"find": "“T know it!", "replace": "“I know it!"}
+{"find": "\n\n45\n", "replace": "\n"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 4]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nand watching her", "replace": "\n\n[[cont]] and watching her"}
+{"find": "that he had*stumbled unawares", "replace": "that he had stumbled unawares"}
+{"find": "\n\n4\n", "replace": "\n"}

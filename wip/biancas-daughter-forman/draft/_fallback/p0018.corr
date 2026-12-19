@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 2]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nwing. It was", "replace": "\n\n[[cont]] wing. It was"}
+{"find": "\n\n‘Ah, there she is", "replace": "\n\n“Ah, there she is"}
+{"find": "isn’t she? 1 think I must", "replace": "isn’t she? I think I must"}
+{"find": "By Jove, she zs rather", "replace": "By Jove, she <i>is</i> rather"}
+{"find": "must be ill— he knew", "replace": "must be ill—he knew"}
+{"find": "too good —and touched", "replace": "too good—and touched"}
+{"find": "\n\n2\n", "replace": "\n"}

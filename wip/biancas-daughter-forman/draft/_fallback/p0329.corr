@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 313]]"}
+{"find": "BIANCA’S DAUGHTER\n\ntled", "replace": "[[cont]] tled"}
+{"find": "“We'll wait", "replace": "“We’ll wait"}
+{"find": "word.”’ She", "replace": "word.” She"}
+{"find": "of azure and gules and or.", "replace": "of <i>azure</i> and <i>gules</i> and <i>or</i>."}
+{"find": "a sharp\n\nain.", "replace": "a sharp pain."}
+{"find": "\n\n: She turned", "replace": "\n\nShe turned"}
+{"find": "“T was thinking", "replace": "“I was thinking"}
+{"find": "nonsense ?—because", "replace": "nonsense?—because"}
+{"find": "“J don’t care", "replace": "“I don’t care"}
+{"find": "was—nicelooking I", "replace": "was—nice-looking I"}
+{"find": "I was: 313", "replace": "I was"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 210]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "sounds a little", "replace": "[[cont]]sounds a little"}
+{"find": "is good. Sincerely yours,", "replace": "is good.\n\n[[right]] Sincerely yours,"}
+{"find": "“ViTToRIA FLEMING.”", "replace": "[[right]] “V<sc>ittoria</sc> F<sc>leming</sc>.”"}
+{"find": "\n\n210\n", "replace": "\n"}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 1]]"}
+{"find": "ra\n\n", "replace": ""}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nI\n\n", "replace": "\n\n# I\n\n"}
+{"find": "THE GIRL WHO WANTED TO LIVE", "replace": "[[subtitle]] The Girl Who Wanted to Live"}
+{"find": "HE two Blakes, father and son, shared—as they\n\nshared most", "replace": "THE two Blakes, father and son, shared—as they shared most"}
+{"find": "one o’clock —they met", "replace": "one o’clock—they met"}
+{"find": "“T take it from", "replace": "“I take it from"}
+{"find": "\n\nJ\n", "replace": "\n"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 116]]"}
+{"find": "\nxX\n", "replace": "\n# X\n"}
+{"find": "““FOR THOSE IN PERIL ON THE SEA”", "replace": "[[subtitle]] “For Those in Peril on the Sea”"}
+{"find": "Wier rode", "replace": "VITTORIA rode"}
+{"find": "said, “‘this is", "replace": "said, “this is"}
+{"find": "England. ‘There’s", "replace": "England. There’s"}
+{"find": "Fancy!’ They", "replace": "Fancy!” They"}
+{"find": "“T’m afraid you'll", "replace": "“I’m afraid you’ll"}
+{"find": "apron,’ she said. ‘‘I", "replace": "apron,” she said. “I"}
+{"find": "\n\n116", "replace": ""}

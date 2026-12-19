@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 196]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "‘*But there", "replace": "“But there"}
+{"find": "whowas", "replace": "who was"}
+{"find": "Beau,”’ the", "replace": "Beau,” the"}
+{"find": "“T don’t", "replace": "“I don’t"}
+{"find": "o'clock!”", "replace": "o’clock!”"}
+{"find": "We'll ride", "replace": "We’ll ride"}
+{"find": "‘‘You’re", "replace": "“You’re"}
+{"find": "\n\n196\n\n??\n", "replace": "\n"}

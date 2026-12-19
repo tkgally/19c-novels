@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 288]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nheld his head as", "replace": "\n\n[[cont]] held his head as"}
+{"find": "“You'll find these", "replace": "“You’ll find these"}
+{"find": "from mankind, Tell me!", "replace": "from mankind. Tell me!"}
+{"find": "\n\n288", "replace": ""}

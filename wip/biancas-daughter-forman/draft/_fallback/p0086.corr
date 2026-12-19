@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 70]]"}
+{"find": "\nBIANCA’S DAUGHTER\n\n", "replace": "\n"}
+{"find": "**T don’t think", "replace": "“I don’t think"}
+{"find": "\n\n7°\n", "replace": "\n"}

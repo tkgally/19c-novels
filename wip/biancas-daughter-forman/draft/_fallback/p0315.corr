@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 299]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nhim. He sat in it", "replace": "\n\n[[cont]] him. He sat in it"}
+{"find": "night to day— strike off", "replace": "night to day—strike off"}
+{"find": "as now.” ‘True words!", "replace": "as now.” True words!"}
+{"find": "‘No time so good", "replace": "“No time so good"}
+{"find": "\n\n299", "replace": ""}

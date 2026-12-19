@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 157]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "She sat down", "replace": "[[cont]] She sat down"}
+{"find": "there —the", "replace": "there—the"}
+{"find": "feeling —and", "replace": "feeling—and"}
+{"find": "far- away", "replace": "far-away"}
+{"find": "\n\n157", "replace": ""}

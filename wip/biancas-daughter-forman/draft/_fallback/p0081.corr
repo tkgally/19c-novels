@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 65]]"}
+{"find": "\nBIANCA’S DAUGHTER\n\n", "replace": "\n"}
+{"find": "cided it herself", "replace": "[[cont]] cided it herself"}
+{"find": "Mrs, Faring", "replace": "Mrs. Faring"}
+{"find": "“and’m ashamed", "replace": "“and I’m ashamed"}
+{"find": "you ° into", "replace": "you into"}
+{"find": "frown’ went", "replace": "frown went"}
+{"find": "“Tt is the most", "replace": "“It is the most"}
+{"find": "thing!’ she", "replace": "thing!” she"}
+{"find": "\n\n65\n", "replace": "\n"}

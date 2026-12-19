@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 202]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "“*Ye’re not fit", "replace": "“‘Ye’re not fit"}
+{"find": "““Take it to Benny", "replace": "“‘Take it to Benny"}
+{"find": "“*T have borne", "replace": "“‘I have borne"}
+{"find": "“Where is—my child?", "replace": "“‘Where is—my child?’"}
+{"find": "“* Good-bye, me tiny", "replace": "“‘Good-bye, me tiny"}
+{"find": "\n\n202\n", "replace": "\n"}

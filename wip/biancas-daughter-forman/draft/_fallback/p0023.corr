@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 7]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nball-room, and", "replace": "\n\n[[cont]] ball-room, and"}
+{"find": "‘There was a cushioned", "replace": "There was a cushioned"}
+{"find": "in the halfdarkness,", "replace": "in the half-darkness,"}
+{"find": "in silence looking, out across", "replace": "in silence looking out across"}
+{"find": "made them- ~ selves comfortable", "replace": "made themselves comfortable"}
+{"find": "the jeune fille as", "replace": "the <i>jeune fille</i> as"}
+{"find": "\n\nvi\n", "replace": "\n"}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 9]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\ngrace of movement", "replace": "\n\n[[cont]] grace of movement"}
+{"find": "“I wish you'd tell", "replace": "“I wish you’d tell"}
+{"find": "“1 truly don’t know,”", "replace": "“I truly don’t know,”"}
+{"find": "Bianca—l found", "replace": "Bianca—I found"}
+{"find": "accident once.””", "replace": "accident once.”"}
+{"find": "But then we're extremely", "replace": "But then we’re extremely"}
+{"find": "my father and J—at least", "replace": "my father and I—at least"}
+{"find": "family history, aig you?”", "replace": "family history, did you?”"}
+{"find": "“T’m asking for it now.", "replace": "“I’m asking for it now."}
+{"find": "\n\n9\n", "replace": "\n"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 80]]"}
+{"find": "\nBIANCA’S DAUGHTER\n\n", "replace": "\n"}
+{"find": "palely expressed", "replace": "[[cont]] palely expressed"}
+{"find": "*Come—child!”", "replace": "“Come—child!”"}
+{"find": "anda single", "replace": "and a single"}
+{"find": "\n\n80\n", "replace": "\n"}

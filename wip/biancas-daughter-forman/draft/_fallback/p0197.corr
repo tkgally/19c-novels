@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 181]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "You can never", "replace": "[[cont]] You can never"}
+{"find": "forget?”’ cried", "replace": "forget?” cried"}
+{"find": "And he comes", "replace": "And <i>he</i> comes"}
+{"find": "together.”” The", "replace": "together.” The"}
+{"find": "“T have", "replace": "“I have"}
+{"find": "to her,", "replace": "to her."}
+{"find": "\n\n181\n", "replace": "\n"}

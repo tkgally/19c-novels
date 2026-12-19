@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 78]]"}
+{"find": "\nBIANCA’S DAUGHTER\n\n", "replace": "\n"}
+{"find": "her. How sweet", "replace": "[[cont]] her. How sweet"}
+{"find": "on the !uill.", "replace": "on the hill."}
+{"find": "“T wonder if", "replace": "“I wonder if"}
+{"find": "halfopened", "replace": "half-opened"}
+{"find": "He'll give you", "replace": "He’ll give you"}
+{"find": "\n\n7\n", "replace": "\n"}

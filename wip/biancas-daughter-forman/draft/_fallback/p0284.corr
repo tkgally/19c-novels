@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 268]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "to-day.”’ And", "replace": "to-day.” And"}
+{"find": "“I love you, I can", "replace": "“I love you. I can"}
+{"find": "“T know. I know.", "replace": "“I know. I know."}
+{"find": "say it. Please say it", "replace": "say it. <i>Please</i> say it"}
+{"find": "demanded, “‘by my love", "replace": "demanded, “by my love"}
+{"find": "father?”’", "replace": "father?”"}
+{"find": "““A promise is", "replace": "“A promise is"}
+{"find": "\n\n268", "replace": ""}

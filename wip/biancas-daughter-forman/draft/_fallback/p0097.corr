@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 81]]"}
+{"find": "\n\nBIANCA’S DAUGHTER", "replace": ""}
+{"find": "There! Iam glad", "replace": "There! I am glad"}
+{"find": "father was glad", "replace": "father <i>was</i> glad"}
+{"find": "“Tn God’s name!”", "replace": "“In God’s name!”"}
+{"find": "“You're spoiled,", "replace": "“You’re spoiled,"}
+{"find": "“I'll come gladly.", "replace": "“I’ll come gladly."}
+{"find": "\n\n81", "replace": ""}

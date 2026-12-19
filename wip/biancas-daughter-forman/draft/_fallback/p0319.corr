@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 303]]"}
+{"find": "XXIV CUTSIDE THE STUDY DOOR", "replace": "# XXIV\n[[subtitle]] Outside the Study Door"}
+{"find": "URING that evening Richard Blake called\n\nVittoria", "replace": "DURING that evening Richard Blake called Vittoria"}
+{"find": "come from, The old", "replace": "come from. The old"}
+{"find": "\n\n393", "replace": ""}

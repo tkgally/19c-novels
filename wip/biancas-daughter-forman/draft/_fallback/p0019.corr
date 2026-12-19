@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 3]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nturned his still face", "replace": "\n\n[[cont]] turned his still face"}
+{"find": "“The name?’ he asked.", "replace": "“The name?” he asked."}
+{"find": "Mrs, Dudley will be", "replace": "Mrs. Dudley will be"}
+{"find": "“T won’t wait,”", "replace": "“I won’t wait,”"}
+{"find": "You'll be half", "replace": "You’ll be half"}
+{"find": "other words —had been", "replace": "other words—had been"}
+{"find": "\n\n2 3\n", "replace": "\n"}

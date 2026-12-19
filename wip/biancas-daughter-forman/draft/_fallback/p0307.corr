@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 291]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nto me this morning", "replace": "\n\n[[cont]] to me this morning"}
+{"find": "When [first met", "replace": "When I first met"}
+{"find": "many years | could not", "replace": "many years I could not"}
+{"find": "\n\n20 291", "replace": ""}

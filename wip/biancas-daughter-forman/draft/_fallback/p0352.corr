@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 336]]"}
+{"find": "BIANCA’S DAUGHTER\n\nargue.", "replace": "[[cont]] argue."}
+{"find": "“You're wise,”", "replace": "“You’re wise,”"}
+{"find": "eh f”", "replace": "eh?”"}
+{"find": "in the, other", "replace": "in the other"}
+{"find": "“Vl speak", "replace": "“I’ll speak"}
+{"find": "“Tl put it.", "replace": "“I’ll put it."}
+{"find": "And [ll keep", "replace": "And I’ll keep"}
+{"find": "my eye.”\n\n336", "replace": "my eye.”"}

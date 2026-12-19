@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 309]]"}
+{"find": "BIANCA’S DAUGHTER\n\n", "replace": ""}
+{"find": "\n\nsure. Quite so. I'll wait.", "replace": "\n\n[[cont]] sure. Quite so. I’ll wait."}
+{"find": "“Won't see us", "replace": "“Won’t see us"}
+{"find": "‘‘That’s odd... . Why?... Has", "replace": "“That’s odd. . . . Why? . . . Has"}
+{"find": "tells me. We'll wait", "replace": "tells me. We’ll wait"}
+{"find": "looked grim— save that", "replace": "looked grim—save that"}
+{"find": "grim ashe came", "replace": "grim as he came"}
+{"find": "rather cold, She was", "replace": "rather cold. She was"}
+{"find": "\n\n309", "replace": ""}
