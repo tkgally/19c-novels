@@ -1,0 +1,108 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0102: …wers of digest-|ing those subst… (hyphen removed; check)
+            - hyphen join at p0235: …procure her ad-|mission into Be… (hyphen removed; check)
+            - hyphen join at p1264: …g. She then mo-|destly referred… (hyphen removed; check)
+            - hyphen join at p2187: …ence and a mul-|tiplicity of fa… (hyphen removed; check)
+            - hyphen join at p2189: …one of his cor-|respondents in … (hyphen removed; check)
+            - hyphen join at p3031: …ever, encumber-|ing their heads… (hyphen removed; check)
+            - hyphen join at p4115: …otions prevail-|[[corr ng,|ing,… (hyphen removed; check)
+            - (and 167 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (5)] folios: printed page numbers that break the sequence
+            - p1016: page 2 after page 248 (p0282)
+            - p1022: page 8 after page 8 (p1021)
+            - p2016: page 2 after page 255 (p1269)
+            - p3016: page 2 after page 264 (p2280)
+            - p4012: page 2 after page 243 (p3257)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (32)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0021: unclosed “ (next block does not continue quotation): '“But if this contempt for books of amusement be carried a li'
+            - p0164: closing ” with no opening “: '“O! I know very well,” said Mr. Russel, seeming to understan'
+            - p1105: unclosed “ (next block does not continue quotation): '“Indeed you do not,” hastily replied her partly conscious fr'
+            - p1163: unclosed “ (next block does not continue quotation): '“As to that,” interrupted his lady—“she must make her own ma'
+            - p1177: unclosed “ (next block does not continue quotation): '“Your’s,'
+            - p1177: closing ” with no opening “: 'Henry Seymour.”'
+            - p1203: unclosed “ (next block does not continue quotation): '“No body but yourself Miss Harriet, says the unfeeling Debor'
+            - p1226: unclosed “ (next block does not continue quotation): '“Your’s is this instant received. I must answer it very conc'
+            - p1227: closing ” with no opening “: 'H. M.”'
+            - p2074: unclosed “ (next block does not continue quotation): '“I am, dear Mitchel,'
+            - p2074: closing ” with no opening “: 'Catharine Lumley.”'
+            - p2090: unclosed “ (next block does not continue quotation): '“Exercise, my dear madam, your fancy; prepare your ornaments'
+            - p2090: closing ” with no opening “: 'Stephen Percival.”'
+            - p2171: unclosed “ (next block does not continue quotation): '“My lady!” repeated she, looking around her in wild confusio'
+            - p2248: closing ” with no opening “: '“It is a wish my dear Matilda,” rejoined her husband, in whi'
+            - p3138: unclosed “ (next block does not continue quotation): '“To Lord Andover.'
+            - p3147: unclosed “ (next block does not continue quotation): '“I am Sir, more than I can express,'
+            - p3147: closing ” with no opening “: 'G. R. M.”'
+            - p3172: unclosed “ (next block does not continue quotation): '“I am, at this time, in much want of the sum of fourteen pou'
+            - p3174: closing ” with no opening “: 'Sam. Watkins.”'
+            - p3176: unclosed “ (next block does not continue quotation): '“With respect to your name—why will not that which you at pr'
+            - p3176: closing ” with no opening “: 'Richard Percival.”'
+            - p3205: closing ” with no opening “: 'How frequently do we say—“had it not been for such an accide'
+            - p3256: closing ” with no opening “: '“Why were not horses swifter!” Why could there not be for ma'
+            - p4033: unclosed “ (next block does not continue quotation): '“I am sir, your’s with due respect,'
+            - p4033: closing ” with no opening “: 'H. M.”'
+            - p4034: unclosed “ (next block does not continue quotation): '“Your poor grandmother bids me say that she is ashamed of he'
+            - p4115: closing ” with no opening “: '“Did I speak daggers,” sir? Words were my only weapons. Your'
+            - p4164: unclosed “ (next block does not continue quotation): '“Again farewel. I linger to conclude. This will, perhaps, be'
+            - p4164: closing ” with no opening “: 'Henry Spencer.”'
+            - p4166: unclosed “ (next block does not continue quotation): '“Once your’s with duty and affection,'
+            - p4166: closing ” with no opening “: 'E. P.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (5)] contents: entries of the printed contents with no matching heading
+            - p0032: 'Mr. Spencer’s Arrangements at the Aviary, which those who object to Ar'
+            - p3012: 'A second Apology for Christianity; or the Gentlemen unmasked 87'
+            - p3012: 'A last Farewel to Miss Harriet Montague, to the Consequence of whose D'
+            - p4009: 'CHAP. CXII. A re-commencement of the Sixteenth of June 85'
+            - p4010: 'CHAP. the last. Which exhibits Arcadia in England 173'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0011: opening in small capitals ('S<sc>ir</sc>,'); most chapters open in full capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p4015: “backened” — “blackened” is common (74; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …side the Spencer grandchildren, her resemblance to the family and her attachment to He…
+            - book.json notes_on_text: …as been normalized to modern s, and catchwords and signatures omitted.…
+[ look (7)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p2108: “than He” in …scient to do much better than He has done: we…
+            - p2277: “but He” in …e voice of superstition; but He who presided…
+            - p4154: “without His” in …s fall not to the ground without His cognizance, and that…
+            - p4163: “exclude His” in …ill reward: that  ;  can exclude His desire for our r…
+            - p4163: “exemplify His” in …at the eleventh hour—all exemplify His readiness to receiv…
+            - p4163: “hath He” in …iness to receive us. And hath He not given us…
+            - p4163: “us His” in …s. And hath He not given us His word that “He…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (3)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0028→p0029: …E. Say. Mrs. | Say. Mrs. Sparks.…
+            - p1105→p1106: …friend. “We were— | “we were,” she…
+            - p4110→p4111: …of his great, | great grandfather, Humphry…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: microcosm-lewis v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, folios 5, quote-balance 32, contents 5, openings 1, rare-forms 1, serial-commas 2, missing-stop 7, catchwords 3 — tools@2a487542e 2026-12-19
