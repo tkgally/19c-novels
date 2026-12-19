@@ -45,6 +45,7 @@ Scan check: all 7 contact sheets, file-size/dimension scan across all 258 leaves
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (scan & cache) | 2026-12-19 | — | 258 | Scan verified clean; Drive folder `1bjs94fbBAsqXUn5c4JX_pPSJJg9au3ZL` (7 parts, 49.7 MB); `cover.jpg` (638×1000) cropped and verified; 10 draft batches prepared for `5-252` (`batch-01.md`..`batch-10.md`) |
+| Stage 2 (draft) | 2026-12-19 | Pro | 248 | 10 batches, 0 recitation blocks; `check-draft`: 248/248 complete (`missing=[]`, `refused=[]`); `normalize.py` changed 150 files; 10 verify batches prepared (`wip/phoebe-owings/verify/batches/batch-01.md`..`batch-10.md`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
