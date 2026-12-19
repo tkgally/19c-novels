@@ -4,7 +4,7 @@ IA: `phoebenovel00owin` (The Library of Congress; 258 leaves, 300 ppi).
 Eligibility: checked 2026-12-18 (see `data/queue.json`): original English novel published in 1912 (New York: The Cosmopolitan Press, 1 vol.; copyright deposit May 13, 1912). Complete 300 ppi Library of Congress scan (`_jp2.zip` present), no free digital reading edition elsewhere, no post-1914 print edition, published before 1914.
 
 ## Status
-Stage reached: Stage 1 (scan verified, Drive cache uploaded, cover cropped, draft batches prepared) | Next step: Stage 2 Pro drafting batches.
+Stage reached: Stage 4 `PASS` (ready for publication by `@coordinator`) | Next step: `tools/publish.py phoebe-owings` + `tools/carousel.py add phoebe-owings --kind cover`.
 
 ## Page map
 - `p0000`: colour card (`APRIL2013`) — hidden
@@ -39,14 +39,21 @@ Scan check: all 7 contact sheets, file-size/dimension scan across all 258 leaves
 ## Decisions
 - `images/cover.jpg`: full-colour front cover (`p0001`), where the title (“PHOEBE”) and author (“MRS. OSMOND YOUNG OWINGS”) are clearly readable.
 - No illustrations or ornaments in the book.
-- Transcription leaf range: `p0005`–`p0252` (248 leaves, including half-title, title page, copyright verso, five Book half-title leaves, blank versos, and all narrative pages pp. [7]–248).
+- Transcription leaf range: `p0005`–`p0252` (248 leaves, including half-title, title page, copyright verso, five Book half-title leaves, blank versos, and all narrative pages pp. [7]–248). `source.hidden_leaves`: `[0, 257]` (matching `addToAccessFormats="false"` in `_scandata.xml`).
+- `keep_hyphens`: `["p0091"]` (`white-haired`).
+- Omitted drop-head title `PHOEBE` above `# Chapter I` on `p0011`.
+- Removed repeated opening quotation marks on successive lines of quoted verse (`p0015`, `p0026`, `p0079`) per modern convention; noted in `notes_on_text`.
+- Confirmed 7 unmistakable printer’s errors on magnified scan crops and marked with `[[corr]]`: `p0067` `deferential.`→`deferential`, `p0079` `he’`→`he`, `p0138` `stopped`→`stepped`, `p0141` `“It is I,”`→`“It is I,`, `p0159` `“Just`→`Just`, `p0205` `sufficently`→`sufficiently`, `p0226` `happend`→`happened`. Also fixed stray speck misread as acute accent (`p0024` `facé`→`face`), reverted Flash’s false italic on `p0063` (`deep?` verified roman), and verified `p0009` `Treasures`, `p0108` `setters`, and `p0153` `disappint` (dialect) on crops.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (scan & cache) | 2026-12-19 | — | 258 | Scan verified clean; Drive folder `1bjs94fbBAsqXUn5c4JX_pPSJJg9au3ZL` (7 parts, 49.7 MB); `cover.jpg` (638×1000) cropped and verified; 10 draft batches prepared for `5-252` (`batch-01.md`..`batch-10.md`) |
 | Stage 2 (draft) | 2026-12-19 | Pro | 248 | 10 batches, 0 recitation blocks; `check-draft`: 248/248 complete (`missing=[]`, `refused=[]`); `normalize.py` changed 150 files; 10 verify batches prepared (`wip/phoebe-owings/verify/batches/batch-01.md`..`batch-10.md`) |
+| Stage 3 (verify + blind judge) | 2026-12-19 | Flash + Pro judge | 248 | 10 Flash corrections applied (0 skipped, 0 length outliers, 0 `[[cont]]` changes); 1 unjudged italic edit (`p0063` `<i>deep?</i>`) verified roman and reverted; 9 spots on 5 pages blind-judged (`draft: 7, verified: 2`); all 7 judge-report items checked on crops |
+| Stage 4 (preflight + worddiff + HTML) | 2026-12-19 | — | 248 | `worddiff.py`: 53,053 words vs 53,694 `_djvu.txt`, 3 flagged (all library stamps), 0 dropped lines; all `observe` items checked on magnified crops (7 `[[corr]]` added, `p0024` `facé`→`face`, `p0011` drop-head removed, `p0015`/`p0026` running verse quotes stripped, `p0091` in `keep_hyphens`); rendered HTML (`index.html`, `01.html`–`03.html`) and IA page links verified (`hidden_leaves: [0, 257]`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-19 | `preflight PASS: phoebe-owings v1 — 0 to fix, 0 waived; to look at: hyphen-joins 1, rare-forms 2, serial-commas 1, missing-stop 1 — tools@fbc230946 2026-12-19` | — | Ready for first publication (`epubcheck` 0/0/0, ODT OK) |

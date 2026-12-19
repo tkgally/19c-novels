@@ -24,14 +24,17 @@
   "Southern states",
   "Domestic life"
  ],
- "summary": "Published in 1912 by Mrs. Osmond Young Owings, Phoebe follows the life of Phoebe Middleton from her girlhood in the American South through her marriage to Paul Hamilton and the challenges of domestic life in Melrose and Waverly. Divided into five books, the novel traces Phoebe’s relationships with her family, her husband, her twin sons, and Richard Carey, a Northern visitor hired to catalogue the family library.",
+ "summary": "Published in 1912 by Mrs. Osmond Young Owings, Phoebe follows Phoebe Middleton from her girlhood in the American South through her marriage to mill owner Paul Hamilton and her later life in Melrose and Waverly. Divided into five books, the novel traces Phoebe’s devotion to her parents and brothers, the raising of her twin sons, and the emotional trial brought on by the arrival of Richard Carey, a Northern scholar hired to catalogue the family library.",
  "source": {
   "ia_identifier": "phoebenovel00owin",
   "contributor": "The Library of Congress",
-  "hidden_leaves": [0, 2, 3, 4, 253, 254, 255, 256, 257]
+  "hidden_leaves": [0, 257]
  },
+ "keep_hyphens": ["p0091"],
  "omitted_from_reading": "The half-title is in the JSON only.",
- "notes_on_text": [],
+ "notes_on_text": [
+  "Repeated opening quotation marks at the start of successive lines in quoted verse (p0015, p0026, p0079) have been removed per modern convention."
+ ],
  "history": [
   {
    "version": 1,

@@ -4586,9 +4586,11 @@
    "images": 258,
    "setting": "Melrose and Waverly, the American South",
    "period": "Late 19th to early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-18: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (phoebenovel00owin: 258 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 8–248 with 0 gaps, ending cleanly on p. 248 with the closing sentence “And so we leave them, feeling sure that while standing together for the right neither need have any fear of falling.”, 53,440 OCR words). Rule 2: original English novel published in 1912 (New York: The Cosmopolitan Press, 1 vol.; copyright deposit May 13, 1912). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“My father was a soldier, too, but he was not killed in battle”: 0 hits). Rule 4: Open Library (OL7725289W) and Google Search show only the 1912 Cosmopolitan Press edition; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-19"
+   "started": "2026-12-19",
+   "version": 1,
+   "published": "2026-12-19"
   },
   {
    "slug": "daughter-of-a-rebel-tyler",
