@@ -4526,9 +4526,11 @@
    "images": 410,
    "setting": "Scotland (Strathmay and Roslin) and London",
    "period": "Early 19th century (Regency era)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-18: Rule 1: complete 400 ppi Robarts (University of Toronto) scans on IA with _jp2.zip for both volumes (castleofstrathm01scot: 212 images, _page_numbers.json continuous pp. 8–197 with 0 gaps, ending on p. 197 “END OF VOL. FIRST.”, internal scandata Delete pair at leaves 162–163 verified as duplicate retakes between p. 157 leaf 161 and p. 158 leaf 164; castleofstrathma02scot: 198 images, continuous pp. 4–175 with 0 gaps and 0 internal text Deletes, ending on p. 175 “FINIS.” followed by Tegg & Dick publisher ads; 410 images total). Rule 2: original English novel by Honoria Scott (published anonymously as “By the Author of ‘A Winter in Edinburgh,’ &c.”; first published Edinburgh 1813 as Strathmay: or, Scenes in the North, here 2nd ed. London: Thomas Tegg, 1814, 2 vols.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“The latter was ebbing fast, yet the least gleam”: 0 hits). Rule 4: Open Library (OL16736373W / OL37704791W) and Google Search (for both The Castle of Strathmay and Strathmay) show only 1813–1814 editions and modern POD scan replicas (Creative Media Partners / Palala Press / Legare Street Press); no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-18"
+   "started": "2026-12-18",
+   "version": 1,
+   "published": "2026-12-18"
   },
   {
    "slug": "vestal-gray",

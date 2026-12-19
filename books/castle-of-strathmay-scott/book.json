@@ -1,0 +1,83 @@
+{
+ "id": "castle-of-strathmay-scott",
+ "version": 1,
+ "date": "2026-12-18",
+ "title": "The Castle of Strathmay",
+ "subtitle": "or, Scenes in the North: Illustrative of Scottish Manners and Society",
+ "short_title": "The Castle of Strathmay",
+ "authors": [
+  {
+   "name": "Honoria Scott",
+   "sort": "Scott, Honoria"
+  }
+ ],
+ "place": "London",
+ "publisher": "Thomas Tegg, W. Allason, and J. Dick",
+ "year": 1814,
+ "volumes": 2,
+ "edition_statement": "Second edition, in two volumes",
+ "setting": "Scotland (Caithness, Strathmay, Roslin, and Edinburgh) and London",
+ "period": "Early 19th century",
+ "subjects": [
+  "Scotland",
+  "shipwreck",
+  "inheritance",
+  "high society",
+  "courtship"
+ ],
+ "summary": "Shipwrecked on the coast of Caithness, the young orphan Alfred Douglas is sheltered at Strathmay Castle by the reclusive Laird Macleod and his young ward Morna. Summoned to London by his guardian Mr. Melville, Douglas enters fashionable society alongside his friend Angus, encounters the intriguing Duchess of Hastings and the extravagant Mahon family, and is wounded in a duel. Returning to Scotland with Melville and Morna, he meets Lady Lillian Bruce in Edinburgh and uncovers the mystery of his parentage—which links his late father, the Duke of Hastings, to Macleod’s sister Isabel—before his coming of age brings an unexpected inheritance and resolves the fortunes of Morna, Angus, and Lillian.",
+ "source": {
+  "ia_identifier": "castleofstrathm01scot",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [0, 162, 163, 211, 212, 213, 214, 215],
+  "items": [
+   {
+    "ia_identifier": "castleofstrathm01scot",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 162, 163, 211, 212, 213, 214, 215],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "castleofstrathma02scot",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 195, 196, 197, 198, 199],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title page of Volume II is in the JSON only; the seven-page publisher’s catalogue at the end of Volume II is omitted.",
+ "notes_on_text": [
+  "Transcribed from the 1814 second edition (London: Thomas Tegg, W. Allason, and J. Dick, Edinburgh; originally published in Edinburgh in 1813 as Strathmay: or, Scenes in the North).",
+  "Original spellings, Scots dialect, punctuation (including occasional parenthetical dialogue attributions and unclosed quotation marks), and Volume II’s printed chapter numbering—which prints Chapters XV, XVI, XVII, then repeats XV and XVII before continuing XVIII through XXIII—are kept as printed.",
+  "Twenty unmistakable printer’s errors (dropped or transposed letters, wrong sorts, stray accented sorts, and two periods printed for commas) are corrected in the reading editions and recorded with their printed forms in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-18",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  }
+ ]
+}
