@@ -4611,19 +4611,6 @@
    "started": "2026-12-19"
   },
   {
-   "slug": "beauty-put-to-its-shifts-anon",
-   "title": "Beauty Put to Its Shifts: Or, The Young Virgin’s Rambles",
-   "author": "Anonymous",
-   "year": 1744,
-   "volumes": 1,
-   "ia": "bim_eighteenth-century_beauty-put-to-its-shifts_1744",
-   "images": 147,
-   "setting": "England and Portugal",
-   "period": "Mid-18th century (c. 1740s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-19: original English novel published anonymously in 1744 (London; “Written by Herself”; 1744 edition corrected and enlarged). Complete, crisp 800 ppi Internet Archive Eighteenth-Century Collections scan (bim_eighteenth-century_beauty-put-to-its-shifts_1744: 147 images, _jp2.zip and _scandata.xml present, pp. [1]–146 ending cleanly with “FINIS.” and Errata; sampled middle of _djvu.txt confirms first-person English prose fiction). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library and Google searches (incl. quoted-phrase and reprint checks) show only 18th-century editions and POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
-  },
-  {
    "slug": "adventures-of-miss-lucy-watson-anon",
    "title": "The Adventures of Miss Lucy Watson: A Novel",
    "author": "Anonymous",
@@ -4669,8 +4656,9 @@
    "images": 216,
    "setting": "England (royal court and London)",
    "period": "Early 19th century (c. 1800s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-19: original English satirical novel published anonymously in 1808 (London: Printed by Ballintine and Law for Effingham Wilson, Paternoster-Row). Complete, crisp 600 ppi University of California (UCLA) scan on Internet Archive (royallegendtale00londiala: 216 images, _jp2.zip present, _page_numbers.json shows continuous pages 2–195 ending cleanly on p. 195 “To conclude.” followed by publisher ads; sampled middle of _djvu.txt confirms English prose novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL16288483W / OL32882434W) and Google searches (incl. quoted-phrase and reprint checks) show only the 1808 edition, with no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-19: original English satirical novel published anonymously in 1808 (London: Printed by Ballintine and Law for Effingham Wilson, Paternoster-Row). Complete, crisp 600 ppi University of California (UCLA) scan on Internet Archive (royallegendtale00londiala: 216 images, _jp2.zip present, _page_numbers.json shows continuous pages 2–195 ending cleanly on p. 195 “To conclude.” followed by publisher ads; sampled middle of _djvu.txt confirms English prose novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL16288483W / OL32882434W) and Google searches (incl. quoted-phrase and reprint checks) show only the 1808 edition, with no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+   "started": "2026-12-19"
   },
   {
    "slug": "young-traveller-hoare",
@@ -5962,6 +5950,13 @@
    "year": 1891,
    "ia": "scarletfortunest00herm_0",
    "why": "Two-story volume: Scarlet Fortune ends at 76% of the book, followed by a separate story (Outlaw of White-Water Gulch) (Rule 2)."
+  },
+  {
+   "title": "Beauty Put to Its Shifts: Or, The Young Virgin’s Rambles",
+   "author": "Anonymous",
+   "year": 1744,
+   "ia": "bim_eighteenth-century_beauty-put-to-its-shifts_1744",
+   "why": "Stage 1 contact-sheet inspection (2026-12-19) caught missing 8-page gathering (signature O, printed pp. 105-112) between p0105 (p. 104) and p0106 (p. 113), masked by duplicate scans p0063-p0064 (pp. 62-63); no alternate IA copy."
   }
  ]
 }
