@@ -968,8 +968,9 @@
    "period": "Late eighteenth century",
    "from": "blog_2021",
    "blog_2021": 32,
-   "status": "queued",
-   "eligibility": "Checked 2026-12-01: Rule 1: complete 5-volume UIUC scans (500 ppi; 292+280+288+268+224=1352 images; printed for J. Mawman, 1801, as “By the Author of Vicissitudes in Genteel Life”; uses long s; Vol. I–V title pages and endings verified through pp. 248, 255, 264, 243, and 204 ending “FINIS.”; Vol. I leaf 35 resets from front matter p. 28 to body p. 1, and Vol. III leaves 166–167 are marked Delete in _scandata.xml but verified present in _djvu.xml as printed pp. 153–154). Rule 2: English novel, 1801. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, Chawton House Novels Online (which holds only her Vicissitudes in Genteel Life), or quoted-phrase Google searches (unrelated 1787 Eton periodical by Gregory Griffin and 1966 novel by Maureen Duffy excluded). Rule 4: Open Library & Google show only the 1801 edition and POD scan reprints (Forgotten Books, etc.). Rule 5: Alethea Lewis (1749–1827; also wrote as Eugenia de Acton) died over 70 years ago."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-01: Rule 1: complete 5-volume UIUC scans (500 ppi; 292+280+288+268+224=1352 images; printed for J. Mawman, 1801, as “By the Author of Vicissitudes in Genteel Life”; uses long s; Vol. I–V title pages and endings verified through pp. 248, 255, 264, 243, and 204 ending “FINIS.”; Vol. I leaf 35 resets from front matter p. 28 to body p. 1, and Vol. III leaves 166–167 are marked Delete in _scandata.xml but verified present in _djvu.xml as printed pp. 153–154). Rule 2: English novel, 1801. Rule 3: not in PG, Standard Ebooks, Wikisource, Faded Page, CWW, OBP, Chawton House Novels Online (which holds only her Vicissitudes in Genteel Life), or quoted-phrase Google searches (unrelated 1787 Eton periodical by Gregory Griffin and 1966 novel by Maureen Duffy excluded). Rule 4: Open Library & Google show only the 1801 edition and POD scan reprints (Forgotten Books, etc.). Rule 5: Alethea Lewis (1749–1827; also wrote as Eugenia de Acton) died over 70 years ago.",
+   "started": "2026-12-19"
   },
   {
    "slug": "constance-thomson",
