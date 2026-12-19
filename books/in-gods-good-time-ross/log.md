@@ -4,7 +4,7 @@ IA: `ingodsgoodtimeno00ross` (The Library of Congress; 266 leaves, 300 ppi).
 Eligibility: checked 2026-12-18 (recorded in `data/queue.json`) — complete 300 ppi Library of Congress scan with `_jp2.zip`; original English novel published 1907 by Benziger Brothers (New York, Cincinnati, Chicago; title page and LoC copyright deposit stamp confirm 1907, though IA/OL catalogue lists 1913); not on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Penn Online Books Page, or A Celebration of Women Writers; no post-1914 trade or scholarly reprint; published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (scan inspected, Drive cache uploaded, images cropped, draft batches prepared) | Next step: Stage 2 Pro drafting batches (`draft/batches/batch-01.md`–`batch-10.md`).
+Stage reached: Stage 4 complete (preflight `PASS`, HTML visually inspected, ready for publication) | Next step: `tools/publish.py in-gods-good-time-ross` and `tools/carousel.py add in-gods-good-time-ross --kind cover`.
 
 ## Page map
 - `p0000` colour card (hidden in IA viewer)
@@ -45,12 +45,32 @@ Scan check: all 7 contact sheets, 18 full-size leaves (`p0001`, `p0005`–`p0011
 - `hidden_leaves`: `[0, 265]` (matching IA `_scandata.xml` / `leaves.json` colour cards).
 - Cover image: front cover (`p0001`, `kind: "cover"`, 634×1000 JPEG, clearly readable embossed lettering on brown cloth).
 - Ornaments: title-page printer’s fleuron cropped as `images/p0007-1.jpg` (127×180 greyscale JPEG). No illustrations in the book.
+- Stage 3/4 crop-verified fixes (4× crops):
+  - `p0007`: split `<i>Author of “That Man’s Daughter,”</i>` and `<i>“Her Blind Folly,” etc.</i>` onto two centered lines matching the title page.
+  - `p0009`: restored small-cap `a` in `“H<sc>e</sc> H<sc>ad a</sc> G<sc>randson</sc>, A<sc>nthony</sc>”`.
+  - `p0011`: removed drop-head title `“IN GOD’S GOOD TIME.”` above `# Prologue.`.
+  - `p0111`: reverted judge’s `wlrich` → `which` (4× crop shows printed `which` with tiny ink nick on `h`).
+  - `p0126`: reverted judge’s `rather. no` → `rather, no` (4× crop shows broken-tailed comma).
+  - `p0143`: removed stray ink speck period in `depends upon its object`.
+  - `p0197`: restored period in `writing a letter. She` (4× crop shows period with faint paper smudge below).
+- Printer’s errors marked `[[corr]]` (5 total, all confirmed on 4× scan crops):
+  - `p0017` (p. 13): `[[corr ceased,|ceased.]]` (“his chatter ceased, After a while”)
+  - `p0128` (p. 124): `[[corr face.|face,]]` (“downcast face. not understanding”)
+  - `p0152` (p. 148): `[[corr Safe|“Safe]]` (missing opening quotation mark)
+  - `p0159` (p. 155): `[[corr one.|one,]]` (“unfortunate one.” continued on p. 156 as “and all the strength”)
+  - `p0234` (p. 230): `[[corr arrangments|arrangements]]`
+- Preflight `to look at` items verified benign: `hyphen-joins` (`spontaneous`, `fulness`, `neutralized`, `homecoming`), `rare-forms` (`payer` = “good payer”), `serial-commas` (appositive `, Silas Wasdale,`), `missing-stop` (reverential `He`/`His` for God), `catchwords` (`fond of him.” | “Fond of him!”` dialogue echo; `it’s over now— | it’s over now.` intentional dying repetition).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
-| Stage 1 prep | 2026-12-19 | — | 266 leaves | IA fetch, `prep_pages.py`, 7 contact sheets, full scan check, Drive cache upload, cover + ornament crops, 10 draft batches (`p0005-p0242`) |
+| Stage 1 prep | 2026-12-19 | — | 266 leaves | IA fetch, `prep_pages.py`, 7 contact sheets, full scan check, Drive cache upload (`1xdIkSYINPZYN4OlTF6vSw45x3YNz5ToV`, 7 parts, 47.6 MB), cover + ornament crops, 10 draft batches (`p0005-p0242`) |
+| Stage 2 draft | 2026-12-19 | Gemini Pro | 238 leaves | 10/10 batches complete, 0 recitation blocks; `check-draft`: `238/238 complete; missing=[]; refused=[]`; `normalize.py`: 137 files changed |
+| Stage 3 verify | 2026-12-19 | Gemini Flash | 238 leaves | 10/10 batches complete; `apply-verify`: 6 corrections applied (`words`: 3, `punctuation`: 3), 0 skipped; 0 unapplied / 0 `[[cont]]` / 0 markup / 0 length outliers |
+| Stage 3 judge | 2026-12-19 | Gemini Pro | 6 spots / 6 pp. | `{'draft': 2, 'verified': 4}`; 2 medium spots (`p0111` `wlrich`, `p0126` `rather.`) and `p0009` small-cap `a` settled on 4× crops |
+| Stage 4 preflight | 2026-12-19 | — | 238 leaves | `worddiff.py`: `djvu=51585 ours=44723 flagged=10` (0 dropped text; all 10 are LoC stamp, running headers, or excluded back catalogue); 5 `[[corr]]` marked; HTML preview visually verified (`index.html`, `01.html`, `03.html`); full `preflight.py` (incl. `epubcheck` 0/0/0 & LibreOffice ODT) `PASS` (`0 to fix, 0 waived`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2026-12-19 | `preflight PASS: in-gods-good-time-ross v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, rare-forms 1, serial-commas 1, missing-stop 2, catchwords 2 — tools@791c63cd9 2026-12-19` | — | Ready for first publication. |
