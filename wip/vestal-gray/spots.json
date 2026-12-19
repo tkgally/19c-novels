@@ -1,0 +1,198 @@
+{
+ "p0019": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# Tale of Pompeii.\n\n[[rule]]\n\n# Chapter I.",
+   "replace": "# Tale of Pompeii.\n\n# Chapter I.",
+   "draft": "f Pompeii.\n\n[[rule]]\n\n# Chapter I.",
+   "verified": "f Pompeii.\n\n# Chapter I.",
+   "context": "[[page ?]] ⏎  ⏎ # Tale of Pompeii. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter I. ⏎  ⏎ T<sc>ravelling</sc> with a friend from Rome to Naples, we "
+  }
+ ],
+ "p0028": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to my father’s house.\n\n[[rule]]\n\n# Chapter II.",
+   "replace": "to my father’s house.\n\n# Chapter II.",
+   "draft": "r’s house.\n\n[[rule]]\n\n# Chapter II",
+   "verified": "r’s house.\n\n# Chapter II",
+   "context": "all pouring into the city, back through the street of tombs to my father’s house. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter II. ⏎  ⏎ O<sc>n</sc> entering the house, I found my father conversi"
+  }
+ ],
+ "p0039": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the amphitheatre.\n\n[[rule]]\n\n# Chapter III.",
+   "replace": "the amphitheatre.\n\n# Chapter III.",
+   "draft": "hitheatre.\n\n[[rule]]\n\n# Chapter II",
+   "verified": "hitheatre.\n\n# Chapter II",
+   "context": " but any reply was prevented by our entering at that moment the amphitheatre. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter III. ⏎  ⏎ P<sc>assing</sc> under a broad, deep-vaulted passage, decl"
+  }
+ ],
+ "p0050": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "till his return.\n\n[[rule]]\n\n# Chapter IV.",
+   "replace": "till his return.\n\n# Chapter IV.",
+   "draft": "is return.\n\n[[rule]]\n\n# Chapter IV",
+   "verified": "is return.\n\n# Chapter IV",
+   "context": "o retire for awhile, and the games of course were suspended till his return. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter IV. ⏎  ⏎ I<sc>n</sc> an instant all was confusion and bustle. Some "
+  }
+ ],
+ "p0064": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "strangely with all.\n\n[[rule]]\n\n# Chapter V.",
+   "replace": "strangely with all.\n\n# Chapter V.",
+   "draft": " with all.\n\n[[rule]]\n\n# Chapter V.",
+   "verified": " with all.\n\n# Chapter V.",
+   "context": "confess it?—of the fair Vestal, whose image somehow blended strangely with all. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter V. ⏎  ⏎ I<sc>n</sc> the morning I was awaked by the low, soft voic"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "take its last departure.",
+   "replace": "take its last departure,",
+   "draft": "st departure.",
+   "verified": "st departure,",
+   "context": "with the feet outwards, according to custom, as if about to take its last departure. ⏎ "
+  }
+ ],
+ "p0074": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "presence of the Vestal.\n\n[[rule]]\n\n# Chapter VI.",
+   "replace": "presence of the Vestal.\n\n# Chapter VI.",
+   "draft": "he Vestal.\n\n[[rule]]\n\n# Chapter VI",
+   "verified": "he Vestal.\n\n# Chapter VI",
+   "context": " agitated and occupied my own mind during the day, from the presence of the Vestal. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter VI. ⏎  ⏎ T<sc>he</sc> following morning Julius called early upon me"
+  }
+ ],
+ "p0092": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "exclamations of delight.\n\n[[rule]]\n\n# Chapter VIII.",
+   "replace": "exclamations of delight.\n\n# Chapter VIII.",
+   "draft": "f delight.\n\n[[rule]]\n\n# Chapter VI",
+   "verified": "f delight.\n\n# Chapter VI",
+   "context": "ing eye, the glowing cheek, and half suppressed impassioned exclamations of delight. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter VIII. ⏎  ⏎ A <sc>placid</sc> smile passed for a moment over the vener"
+  }
+ ],
+ "p0104": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "enjoyments and sufferings.”\n\n[[rule]]\n\n# Chapter IX.",
+   "replace": "enjoyments and sufferings.”\n\n# Chapter IX.",
+   "draft": "fferings.”\n\n[[rule]]\n\n# Chapter IX",
+   "verified": "fferings.”\n\n# Chapter IX",
+   "context": "teps, and, unseen and unheard, to sympathize in our earthly enjoyments and sufferings.” ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter IX. ⏎  ⏎ A<sc>s</sc> the old man concluded, he arose; and we all fo"
+  }
+ ],
+ "p0136": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "consolatory.\n\n[[rule]]\n\n# Chapter XII.",
+   "replace": "consolatory.\n\n# Chapter XII.",
+   "draft": "consolatory.\n\n[[rule]]\n\n# Chapter ",
+   "verified": "consolatory.\n\n# Chapter ",
+   "context": "ving a mistress or a sister buried alive, could not be very consolatory. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter XII. ⏎  ⏎ T<sc>he</sc> trial of Lucilla, if that could be so called,"
+  }
+ ],
+ "p0152": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "upon the altar.\n\n[[rule]]\n\n# Chapter XIV.",
+   "replace": "upon the altar.\n\n# Chapter XIV.",
+   "draft": "the altar.\n\n[[rule]]\n\n# Chapter XI",
+   "verified": "the altar.\n\n# Chapter XI",
+   "context": "ried in procession to the temple, where it was again placed upon the altar. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter XIV. ⏎  ⏎ W<sc>hen</sc> the ceremony was near being completed, Juliu"
+  }
+ ],
+ "p0159": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "after which he departed.\n\n[[rule]]\n\n# Chapter XV.",
+   "replace": "after which he departed.\n\n# Chapter XV.",
+   "draft": " departed.\n\n[[rule]]\n\n# Chapter XV",
+   "verified": " departed.\n\n# Chapter XV",
+   "context": " them, without the city, for the evening of the coming day, after which he departed. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter XV. ⏎  ⏎ P<sc>unctual</sc> to the appointed hour the next evening, "
+  }
+ ],
+ "p0167": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "otherwise than happy?\n\n[[rule]]\n\n# Chapter XVI.",
+   "replace": "otherwise than happy?\n\n# Chapter XVI.",
+   "draft": "han happy?\n\n[[rule]]\n\n# Chapter XV",
+   "verified": "han happy?\n\n# Chapter XV",
+   "context": "en to her; and under such circumstances what lover could be otherwise than happy? ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter XVI. ⏎  ⏎ O<sc>ur</sc> plans for our departure were soon laid. A bar"
+  }
+ ],
+ "p0180": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "probably of Piso.]\n\n[[rule]]\n\n# Chapter XVII.",
+   "replace": "probably of Piso.]\n\n# Chapter XVII.",
+   "draft": " of Piso.]\n\n[[rule]]\n\n# Chapter XV",
+   "verified": " of Piso.]\n\n# Chapter XV",
+   "context": " here, and the conclusion is in the handwriting of another, probably of Piso.] ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter XVII. ⏎  ⏎ T<sc>he</sc> boat drew nearer and nearer, and at last disc"
+  }
+ ],
+ "p0190": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "coming day.\n\n[[rule]]\n\n# Chapter XVIII.",
+   "replace": "coming day.\n\n# Chapter XVIII.",
+   "draft": "coming day.\n\n[[rule]]\n\n# Chapter ",
+   "verified": "coming day.\n\n# Chapter ",
+   "context": "art that Lucius retired to await the desired evening of the coming day. ⏎  ⏎ [[rule]] ⏎  ⏎ # Chapter XVIII. ⏎  ⏎ T<sc>he</sc> morning of that eventful day at length appear"
+  }
+ ],
+ "p0200": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[rule]]",
+   "replace": "[[break]]",
+   "draft": "[[rule]]",
+   "verified": "[[break]]",
+   "context": "ed around each other’s neck, united at last only in death. ⏎  ⏎ [[rule]] ⏎  ⏎ On a recurrence to history, I find that the eruption laste"
+  }
+ ],
+ "p0202": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "beneath the seat.”\n\n[[rule]]",
+   "replace": "beneath the seat.”",
+   "draft": "h the seat.”\n\n[[rule]]",
+   "verified": "h the seat.”",
+   "context": " overturned upon the floor, and his own bones lay scattered beneath the seat.” ⏎  ⏎ [[rule]] ⏎ "
+  }
+ ],
+ "p0203": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "# Notes.\n\n[[rule]]\n\n<sup>1</sup>",
+   "replace": "# Notes.\n\n<sup>1</sup>",
+   "draft": "# Notes.\n\n[[rule]]\n\n<sup>1</su",
+   "verified": "# Notes.\n\n<sup>1</su",
+   "context": "[[page ?]] ⏎  ⏎ # Notes. ⏎  ⏎ [[rule]] ⏎  ⏎ <sup>1</sup> T<sc>he</sc> natural day was from sunrise to sunset. It was"
+  }
+ ]
+}
