@@ -1,0 +1,24 @@
+{
+ "p0315": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "noticed an old dilapidated",
+   "replace": "noticed an cld dilapidated",
+   "draft": "noticed an old dilapidat",
+   "verified": "noticed an cld dilapidat",
+   "context": "past. ⏎  ⏎ When she reached the waiting-room of the station she noticed an old dilapidated sewing-machine in the corner, and recalled quickly a stout "
+  }
+ ],
+ "p0321": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "at her side, ““what all this",
+   "replace": "at her side, “what all this",
+   "draft": " her side, ““what all thi",
+   "verified": " her side, “what all thi",
+   "context": "me!” ⏎  ⏎ “Can you think, Page,” said the small tremulous voice at her side, ““what all this has been to <i>me?</i>” ⏎  ⏎ Page turned suddenly and looked at"
+  }
+ ]
+}
