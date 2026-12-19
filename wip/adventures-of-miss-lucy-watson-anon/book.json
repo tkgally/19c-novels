@@ -1,0 +1,51 @@
+{
+  "id": "adventures-of-miss-lucy-watson-anon",
+  "version": 1,
+  "date": "2026-12-19",
+  "title": "The Adventures of Miss Lucy Watson",
+  "subtitle": "A Novel",
+  "short_title": "Miss Lucy Watson",
+  "authors": [
+    {
+      "name": "Anonymous",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "London",
+  "publisher": "W. Nicoll",
+  "year": 1768,
+  "setting": "England (London and the provinces)",
+  "period": "Mid-18th century (c. 1760s)",
+  "subjects": [
+    "epistolary novel",
+    "courtship",
+    "seduction",
+    "London society"
+  ],
+  "summary": "An anonymous 1768 English epistolary novel told in letters among Miss Lucy Watson, Sir Edward Mansel, Miss Charlton, Lady Mary Sion, Francis Monson, Captain Jefferson, Mr. Cary, and other correspondents across London and the English provinces, tracing Lucy Watson’s fortunes and hardships after her relationship with Sir Edward Mansel breaks down.",
+  "source": {
+    "ia_identifier": "bim_eighteenth-century_the-adventures-of-miss-l_1768",
+    "contributor": "Internet Archive",
+    "hidden_leaves": []
+  },
+  "omitted_from_reading": "The half-title is in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-19",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0000",
+      "kind": "halftitle",
+      "reading": false
+    },
+    {
+      "at": "p0002",
+      "kind": "titlepage"
+    }
+  ]
+}

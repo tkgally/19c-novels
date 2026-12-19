@@ -4620,8 +4620,9 @@
    "images": 243,
    "setting": "England (London and the provinces)",
    "period": "Mid-18th century (c. 1760s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-19: original English epistolary novel published anonymously in 1768 (London: Printed for W. Nicoll, at the Paper Mill, No. 51, in St. Paul’s Church Yard). Complete, crisp 800 ppi Internet Archive Eighteenth-Century Collections scan (bim_eighteenth-century_the-adventures-of-miss-l_1768: 243 images, _jp2.zip and _scandata.xml present, continuous numbered pages pp. [1]–227 ending cleanly with “FINIS” signed “P. THOMAS”; sampled middle of _djvu.txt confirms English epistolary novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL13460453M) and Google searches (incl. quoted-phrase and reprint checks) show only the 1768 edition and Gale ECCO POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-19: original English epistolary novel published anonymously in 1768 (London: Printed for W. Nicoll, at the Paper Mill, No. 51, in St. Paul’s Church Yard). Complete, crisp 800 ppi Internet Archive Eighteenth-Century Collections scan (bim_eighteenth-century_the-adventures-of-miss-l_1768: 243 images, _jp2.zip and _scandata.xml present, continuous numbered pages pp. [1]–227 ending cleanly with “FINIS” signed “P. THOMAS”; sampled middle of _djvu.txt confirms English epistolary novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL13460453M) and Google searches (incl. quoted-phrase and reprint checks) show only the 1768 edition and Gale ECCO POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+   "started": "2026-12-19"
   },
   {
    "slug": "precipitate-choice-anon",
