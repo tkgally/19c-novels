@@ -1,0 +1,6 @@
+judge gemini-pro: 13 spots on 13 pages: {'draft': 4, 'verified': 9}
+p0048 #1 [draft, sure: high] draft 'tion irksome, Though' | verified 'tion irksome. Though' | judge reads 'tion irksome, Though'
+p0081 #1 [verified, sure: medium] draft 'stress, on whose face' | verified 'stress, on wnose face' | judge reads 'stress, on wnose face'
+p0120 #1 [draft, sure: medium] draft 'd curiosity? But ye maun' | verified 'd curiosity?, But ye maun' | judge reads 'd curiosity? But ye maun'
+p0146 #1 [draft, sure: medium] draft 'about town; and receive' | verified 'about town, and receive' | judge reads 'about town; and receive'
+p1099 #1 [draft, sure: high] draft 'ional sternness from yea' | verified 'ional sternnness from yea' | judge reads 'ional sternness from yea'
