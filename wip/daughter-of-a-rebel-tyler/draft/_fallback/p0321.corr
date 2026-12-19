@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 309]]"}
-{"find": "SILENT REMINDERS 309\n\n", "replace": ""}
-{"find": "“she loved Fielding", "replace": "[[cont]]“she loved Fielding"}
-{"find": "walked—lI had to", "replace": "walked—I had to"}
-{"find": "be quiet —I can’t", "replace": "be quiet—I can’t"}
-{"find": "J am going to her!", "replace": "<i>I</i> am going to her!"}
-{"find": "I know Ican!", "replace": "I <i>know</i> I can!"}
-{"find": "‘what all this", "replace": "“what all this"}
-{"find": "been to me?”", "replace": "been to <i>me?</i>”"}

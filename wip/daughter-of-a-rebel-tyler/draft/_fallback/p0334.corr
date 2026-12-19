@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 322]]"}
-{"find": "322 THE DAUGHTER OF A REBEL\n\n", "replace": ""}
-{"find": "I believe, to all", "replace": "[[cont]]I believe, to all"}
-{"find": "these things, your things,", "replace": "these things, <i>your</i> things,"}
-{"find": "“Dave! I repeat!", "replace": "“<i>Dave!</i> I repeat!"}
-{"find": "I know that!> But", "replace": "I know that! But"}
-{"find": "Give. me pain;", "replace": "Give me pain;"}
-{"find": "was insulted —I was insulted—but", "replace": "was insulted—I <i>was</i> insulted—but"}

@@ -1,4 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 124]]"}
-{"find": "CHAPTER XX THE FREEDMAN’S INHERITANCE", "replace": "# Chapter XX\n\n[[subtitle]] The Freedman’s Inheritance"}
-{"find": "Not a word passed", "replace": "N<sc>ot</sc> a word passed"}
-{"find": "\n\n124\n", "replace": "\n"}

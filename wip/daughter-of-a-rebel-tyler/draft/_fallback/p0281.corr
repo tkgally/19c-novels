@@ -1,9 +1,0 @@
-{"find": "[[page ?]]\n\nTHE HELPING HAND 269\n\n", "replace": "[[page 269]]\n\n"}
-{"find": "““T should say you have", "replace": "“I should say you have"}
-{"find": "“cc Yes?”", "replace": "“Yes?”"}
-{"find": "“T don’t think, if", "replace": "“I don’t think, if"}
-{"find": "that you are under the proper", "replace": "that you <i>are</i> under the proper"}
-{"find": "“Tam at Mrs. Nesbit’s", "replace": "“I am at Mrs. Nesbit’s"}
-{"find": "she Serves my purpose", "replace": "she serves my purpose"}
-{"find": "“T should say so,”", "replace": "“I should say so,”"}
-{"find": "I haven't written a line", "replace": "I haven’t written a line"}
