@@ -4609,6 +4609,224 @@
    "status": "in progress",
    "eligibility": "Checked 2026-12-18: Rule 1: complete 400 ppi University of California Libraries scan on IA with _jp2.zip (daughterofrebeln00tyleiala: 344 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–323 with 0 gaps, ending cleanly on p. 323 with “THE END”, 89,441 OCR words). Rule 2: original English novel published in 1913 (New York: Duffield & Company, 1 vol.; by Georgie Vere Tyler). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“Finally Emily again mechanically seated herself at the table”: 0 hits). Rule 4: Open Library (OL197269W / OL7894436W) and Google Search show only the 1913 Duffield & Company edition and modern POD scan replicas (Kessinger, Palala Press, Forgotten Books / Classic Reprint); no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met).",
    "started": "2026-12-19"
+  },
+  {
+   "slug": "beauty-put-to-its-shifts-anon",
+   "title": "Beauty Put to Its Shifts: Or, The Young Virgin’s Rambles",
+   "author": "Anonymous",
+   "year": 1744,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_beauty-put-to-its-shifts_1744",
+   "images": 147,
+   "setting": "England and Portugal",
+   "period": "Mid-18th century (c. 1740s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: original English novel published anonymously in 1744 (London; “Written by Herself”; 1744 edition corrected and enlarged). Complete, crisp 800 ppi Internet Archive Eighteenth-Century Collections scan (bim_eighteenth-century_beauty-put-to-its-shifts_1744: 147 images, _jp2.zip and _scandata.xml present, pp. [1]–146 ending cleanly with “FINIS.” and Errata; sampled middle of _djvu.txt confirms first-person English prose fiction). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library and Google searches (incl. quoted-phrase and reprint checks) show only 18th-century editions and POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "adventures-of-miss-lucy-watson-anon",
+   "title": "The Adventures of Miss Lucy Watson: A Novel",
+   "author": "Anonymous",
+   "year": 1768,
+   "volumes": 1,
+   "ia": "bim_eighteenth-century_the-adventures-of-miss-l_1768",
+   "images": 243,
+   "setting": "England (London and the provinces)",
+   "period": "Mid-18th century (c. 1760s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: original English epistolary novel published anonymously in 1768 (London: Printed for W. Nicoll, at the Paper Mill, No. 51, in St. Paul’s Church Yard). Complete, crisp 800 ppi Internet Archive Eighteenth-Century Collections scan (bim_eighteenth-century_the-adventures-of-miss-l_1768: 243 images, _jp2.zip and _scandata.xml present, continuous numbered pages pp. [1]–227 ending cleanly with “FINIS” signed “P. THOMAS”; sampled middle of _djvu.txt confirms English epistolary novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL13460453M) and Google searches (incl. quoted-phrase and reprint checks) show only the 1768 edition and Gale ECCO POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "precipitate-choice-anon",
+   "title": "The Precipitate Choice: Or, The History of Lord Ossory and Miss Rivers: A Novel",
+   "author": "Anonymous",
+   "year": 1772,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-precipitate-choice-_lady_1772_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-precipitate-choice-_lady_1772_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-precipitate-choice-_lady_1772_2"
+    }
+   ],
+   "images": 420,
+   "setting": "England (country estates and London)",
+   "period": "Late 18th century (c. 1770s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: original English epistolary novel published anonymously (“By a Lady”) in 1772 (London: Printed for T. Jones, 2 vols.). Complete, crisp 800 ppi Internet Archive Eighteenth-Century Collections scans of both volumes (bim_eighteenth-century_the-precipitate-choice-_lady_1772_1: 223 images, pp. [1]–216 ending cleanly “THE END OF VOL. I.”; _2: 197 images, pp. [1]–184 ending cleanly with final letter signed “CHARLES RIVERS.” followed by T. Jones circulating library catalog; 420 images total, _jp2.zip and _scandata.xml present for both; sampled middle of _djvu.txt confirms English epistolary novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL10308462W / OL10308421W) and Google searches (incl. quoted-phrase and reprint checks) show only 18th-century editions (1772, 1783) and modern POD scan replicas (2018), with no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "royal-legend-anon",
+   "title": "The Royal Legend: A Tale",
+   "author": "Anonymous",
+   "year": 1808,
+   "volumes": 1,
+   "ia": "royallegendtale00londiala",
+   "images": 216,
+   "setting": "England (royal court and London)",
+   "period": "Early 19th century (c. 1800s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: original English satirical novel published anonymously in 1808 (London: Printed by Ballintine and Law for Effingham Wilson, Paternoster-Row). Complete, crisp 600 ppi University of California (UCLA) scan on Internet Archive (royallegendtale00londiala: 216 images, _jp2.zip present, _page_numbers.json shows continuous pages 2–195 ending cleanly on p. 195 “To conclude.” followed by publisher ads; sampled middle of _djvu.txt confirms English prose novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL16288483W / OL32882434W) and Google searches (incl. quoted-phrase and reprint checks) show only the 1808 edition, with no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "young-traveller-hoare",
+   "title": "The Young Traveller: Or, Adventures of Etienne in Search of His Father: A Tale for Youth",
+   "author": "G. R. Hoare",
+   "year": 1812,
+   "volumes": 1,
+   "ia": "youngtravelleror00hoariala",
+   "images": 160,
+   "setting": "France (Paris and provincial France)",
+   "period": "1790s (French Revolution)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: original English adventure novel for youth published in 1812 (London: Printed for J. Harris, corner of St. Paul’s Church-yard). Complete, crisp 600 ppi University of California (UCLA) scan on Internet Archive (youngtravelleror00hoariala: 160 images, _jp2.zip present, _page_numbers.json shows continuous pages v–131 ending cleanly p. 131 “THE END.” and H. Bryer printer colophon; sampled middle of _djvu.txt confirms English prose novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL247527W / OL12241586W) and Google searches (incl. quoted-phrase and reprint checks) show only the 1812 edition and Forgotten Books Classic Reprint POD replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "integrity-hofland",
+   "title": "Integrity: A Tale",
+   "author": "Barbara Hofland",
+   "year": 1828,
+   "volumes": 1,
+   "ia": "integritytale00hofl",
+   "images": 228,
+   "setting": "Yorkshire (Stanton-dale) and London (Westminster)",
+   "period": "Early 19th century (c. 1820s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: original English domestic novel by Mrs. Barbara Hofland (1770–1844; first published London 1823), here in the 1828 American edition (Philadelphia: Published by Thomas T. Ash, No. 139, Chesnut-Street). Complete 300 ppi Library of Congress scan on Internet Archive (integritytale00hofl: 228 images, _jp2.zip and _scandata.xml present, _page_numbers.json shows continuous pages 4–209 ending cleanly “THE END.”; sampled middle of _djvu.txt confirms English prose novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page (which lists only HathiTrust page scans of other Hofland titles). Open Library (OL10597844W / OL38555122W) and Google searches (incl. quoted-phrase and reprint checks) show only 19th-century editions (1823–1834), with no post-1914 print edition or free digital reading text. Barbara Hofland (1770–1844) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "stolen-child-galt",
+   "title": "The Stolen Child: A Tale of the Town, Founded on a Certain Interesting Fact",
+   "author": "John Galt",
+   "year": 1833,
+   "volumes": 1,
+   "ia": "stolenchildtaleo00galtuoft",
+   "images": 366,
+   "setting": "London and English country estates",
+   "period": "Early 19th century (c. 1820s–1830s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: original English novel by John Galt (1779–1839), published in 1833 (London: Smith, Elder and Co., 65, Cornhill; The Library of Romance, Vol. IV, edited by Leitch Ritchie). Complete 500 ppi University of Toronto (Robarts) scan on Internet Archive (stolenchildtaleo00galtuoft: 366 images, _jp2.zip present, _page_numbers.json shows continuous pages 3–337 ending cleanly on p. 337 followed by Library of Romance publisher ads; sampled middle of _djvu.txt confirms English prose novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page (which hosts other Galt novels only). Open Library (OL2827779W / OL38532786W; note OL44848844W misdates the 1833 Carey, Lea and Blanchard Philadelphia edition as 1977) and Google searches (incl. quoted-phrase and Scottish/academic press reprint checks) confirm only 1833–1837 editions and modern POD scan reprints (Editions Recreasoft, 2026), with no post-1914 trade/scholarly print edition or free digital reading text. John Galt (1779–1839) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "baronet-corner",
+   "title": "The Baronet: A Novel",
+   "author": "Julia Corner",
+   "year": 1834,
+   "volumes": 1,
+   "ia": "baronetnovel00cornrich",
+   "images": 354,
+   "setting": "England (country estates and London society)",
+   "period": "Early 19th century (c. 1830s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: original English novel by Miss Julia Corner (1798–1875), published in 1834 (London: Smith, Elder and Co.; The Library of Romance, Vol. X, edited by Leitch Ritchie). Complete, crisp 600 ppi University of California (Berkeley) scan on Internet Archive (baronetnovel00cornrich: 354 images, _jp2.zip present, _page_numbers.json shows continuous pages 1–311 ending cleanly “we humbly and sincerely hope we part friends.” followed by Stewart and Co. colophon and front/rear publisher ads; sampled middle of _djvu.txt confirms English prose novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL5197846W) and Google searches (incl. quoted-phrase and reprint checks) show only the 1834 Smith, Elder edition, with no post-1914 print edition or free digital reading text. Julia Corner (1798–1875) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "philip-randolph-mary-gertrude",
+   "title": "Philip Randolph: A Tale of Virginia",
+   "author": "Mary Gertrude",
+   "year": 1845,
+   "volumes": 1,
+   "ia": "philiprandolphta00mary",
+   "images": 184,
+   "setting": "Colonial Virginia (Jamestown and Fair Meadows)",
+   "period": "Early 17th century (colonial Virginia)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: Rule 1: complete 500 ppi University of North Carolina at Chapel Hill scan on IA with _jp2.zip (philiprandolphta00mary: 184 images, 2 _scandata.xml Deletes at outer leaves 0 and 183 only, _page_numbers.json continuous pp. 11–177 with 0 gaps, 61,074 OCR words, ending cleanly with Ch. XXIII on p. 177). Rule 2: original English historical novel published in 1845 (New York: D. Appleton & Co.; Philadelphia: George S. Appleton, 1 vol., MDCCCXLV; pseudonymous author Mary Gertrude). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, Wright American Fiction HTML, or Google quoted-phrase search (“Philip Randolph lived a useful and honorable life, and died much regretted”: 0 hits). Rule 4: Open Library (OL11426834W / OL7845510W / OL45412194W) and Google Search show only 1845/1850 Appleton editions, Wright American Fiction microform, and modern POD scan replicas (Creative Media Partners, Forgotten Books Classic Reprint); no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "paragreens-ruffini",
+   "title": "The Paragreens on a Visit to the Paris Universal Exhibition",
+   "author": "Giovanni Ruffini",
+   "year": 1857,
+   "volumes": 1,
+   "ia": "paragreensonvisi00ruff",
+   "images": 254,
+   "setting": "London (Peckham) and Paris",
+   "period": "1855 (Paris Exposition Universelle)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (paragreensonvisi00ruff: 254 images, 0 _scandata.xml Deletes, pp. 1–230 with illustrations by John Leech; note _scandata.xml leaves 191–194 repeat pp. 177–178 without missing pages, 50,469 OCR words, ending cleanly on p. 230 with the family’s return to Peckham). Rule 2: original English comic novel (written in English by Giovanni Domenico Ruffini, 1807–1881; first published Edinburgh 1856, this edition New York: Dix, Edwards & Co. / Edinburgh: Thomas Constable & Co., MDCCCLVII, 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“Neither of them had ever read Ovid’s Metamorphoses” + “Paragreen”: 0 hits). Rule 4: Open Library (OL17869888W / OL29118852W / OL37632996W) and Google Search show only 1856–1869 editions (Constable, Dix Edwards, Tauchnitz) and modern POD scan replicas (Lulu Press, Creative Media Partners); no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "brandon-tiffany",
+   "title": "Brandon; or, A Hundred Years Ago: A Tale of the American Colonies",
+   "author": "Osmond Tiffany",
+   "year": 1858,
+   "volumes": 1,
+   "ia": "brandonorhundred00tiffiala",
+   "images": 304,
+   "setting": "Newport (Rhode Island), Virginia, and Quebec",
+   "period": "1750s (Seven Years’ War / French and Indian War)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (brandonorhundred00tiffiala: 304 images, _page_numbers.json continuous pp. 11–285 with 0 gaps, 88,536 OCR words, ending cleanly with Ch. XXXI on p. 285 followed by publisher ads). Rule 2: original English historical novel published in 1858 (New York: Stanford & Delisser, 1 vol.; by Osmond Tiffany, 1823–1895). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (lists only his Sacred Biography at HathiTrust), Wright American Fiction HTML, or Google quoted-phrase search (“But never shall I forget the harsh, bitter treatment I received”: 0 hits). Rule 4: Open Library (OL1620941W / OL13141971W / OL1620936W) and Google Search show only the 1858 Stanford & Delisser edition, 1970 Wright American Fiction microform (OL15170811M), and Kessinger POD scan replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "harvest-of-love-davis",
+   "title": "The Harvest of Love: A Story for the Home Circle",
+   "author": "Minnie S. Davis",
+   "year": 1860,
+   "volumes": 1,
+   "ia": "harvestoflovesto00davi",
+   "images": 272,
+   "setting": "New England",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: Rule 1: complete 500 ppi University of Illinois Urbana-Champaign scan on IA with _jp2.zip (harvestoflovesto00davi: 272 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 8–256 with 0 gaps, 73,865 OCR words, ending cleanly on p. 256). Rule 2: original English domestic novel published in 1860 (Boston: A. Tompkins, 1 vol., copyright 1859; by Minnie S. Davis, b. 1835). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource (biographical entry in Woman of the Century only), Faded Page, Penn Online Books Page, A Celebration of Women Writers, Wright American Fiction HTML, or Google quoted-phrase search (“honor and peace dwell with them, and love, unaltered and undimmed”: 0 hits). Rule 4: Open Library (OL26196495W) and Google Search show only the 1860 A. Tompkins edition, 1970 Wright American Fiction microform (OL53624228M), and modern POD leather-bound replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "on-the-border-gilmore",
+   "title": "On the Border",
+   "author": "James R. Gilmore",
+   "year": 1867,
+   "volumes": 1,
+   "ia": "onborder00gilmrich",
+   "images": 352,
+   "setting": "Eastern Kentucky and the Ohio border",
+   "period": "1861–1862 (American Civil War)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: Rule 1: complete 500 ppi University of California Libraries (UC Davis) scan on IA with _jp2.zip (onborder00gilmrich: 352 images, _page_numbers.json continuous pp. 13–331 with 0 gaps, 95,159 OCR words, ending cleanly on p. 331 with “THE END.”). Rule 2: original English historical novel published in 1867 under the pseudonym Edmund Kirke (Boston: Lee and Shepard, 1 vol.; by James Roberts Gilmore, 1822–1903). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Wright American Fiction HTML (not indexed on dlib.indiana.edu), or Google quoted-phrase search (“Weddington and his band are here, and I suppose are now lying out for me”: 0 hits); Penn Online Books Page lists other Gilmore titles (Among the Pines) rather than On the Border. Rule 4: Open Library (OL1795606W / OL39504067W) and Google Search show only the 1867 Lee and Shepard edition, microform series (Slavery source material; 1970 Wright American Fiction), and Kessinger POD scan replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "woman-in-the-case-turner",
+   "title": "A Woman in the Case: A Story",
+   "author": "Bessie A. Turner",
+   "year": 1875,
+   "volumes": 1,
+   "ia": "womanincasestory00turn",
+   "images": 304,
+   "setting": "New York and England",
+   "period": "Mid-to-late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (womanincasestory00turn: 304 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 12–286 with 0 gaps, 62,328 OCR words, ending cleanly with Ch. XXXIX and “THE END.” on p. 286). Rule 2: original English novel published in 1875 (New York: G. W. Carleton & Co. / London: Low, Son & Co., MDCCCLXXV, 1 vol.; by Miss Bessie A. Turner). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, Wright American Fiction HTML, or Google quoted-phrase search (“The future beckoned him with wide ambitions, in all of which John Hardy”: 0 hits). Rule 4: Open Library (OL13274218W / OL15358355W / OL11429282W) and Google Search show only 1875–1876 Carleton/Belford editions, 1970/1982 Wright & CIHM microforms, and University of Michigan Library Scholarly Publishing Office POD scan replicas (2006); no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "canon-lucifer-delille",
+   "title": "Canon Lucifer: A Novel on an English Social Aspect",
+   "author": "John Douglas Delille",
+   "year": 1887,
+   "volumes": 1,
+   "ia": "canonlucifernove00deli",
+   "images": 378,
+   "setting": "Provincial England (cathedral and college town society)",
+   "period": "1880s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: Rule 1: complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA with _jp2.zip (canonlucifernove00deli: 378 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–353 with 0 gaps, 133,873 OCR words, ending cleanly on p. 353 with “THE END.” and Gilbert and Rivington colophon). Rule 2: original English novel published in 1887 (London: Ward and Downey, 1 vol.; by John Douglas Delille). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“gathering round the organ such a number of sweet young girls” + “Rorke”: 0 hits). Rule 4: Open Library (OL12911063W) and Google Search show only the 1887 Ward and Downey edition; no post-1914 print edition or free digital reading text found. Rule 5: published before 1914 (pre-1914 rule met)."
+  },
+  {
+   "slug": "baron-montez-of-panama-and-paris-gunter",
+   "title": "Baron Montez of Panama and Paris: A Novel",
+   "author": "Archibald Clavering Gunter",
+   "year": 1893,
+   "volumes": 1,
+   "ia": "baronmontezofpan00gunt",
+   "images": 298,
+   "setting": "Panama, Paris, and New York",
+   "period": "1880s–1892 (Panama Canal scandal)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-19: Rule 1: complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA with _jp2.zip (baronmontezofpan00gunt: 298 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 6–266 with 0 gaps, 104,124 OCR words, ending cleanly with Ch. XXV on p. 266 followed by Bradbury, Agnew & Co. colophon and Routledge ads). Rule 2: original English novel published in 1893 (London: George Routledge and Sons, 1 vol.; first US ed. New York: Home Publishing Co., 1892–1893; by Archibald Clavering Gunter, 1847–1907). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“Under the circumstances I venture to suggest to your favorable consideration” + “Panama”: 0 hits). Rule 4: Open Library (OL1528681W / OL43989862W) and Google Search show only 1892–1893 editions (Home Publishing Co., Hurst, Routledge), Wright American Fiction microform, and modern POD scan replicas (Read Books, Hansebooks); no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met)."
   }
  ],
  "rejected": [
@@ -5709,6 +5927,41 @@
    "year": 1891,
    "ia": "adatriscottnovel00hagg",
    "why": "Rule 1 (2026-12-18 scout check): heavy OCR garbling/damage on final page (p. 344) indicating stained or illegible text at the conclusion."
+  },
+  {
+   "title": "Veronica; or, The Mysterious Stranger: A Novel",
+   "author": "Lister",
+   "year": 1798,
+   "ia": "bim_eighteenth-century_veronica-or-the-myster_lister_1798_1",
+   "why": "Incomplete IA scan: Vol. I (bim_eighteenth-century_veronica-or-the-myster_lister_1798_1) cuts off mid-sentence on p. 212 ('unless accompanied') with missing final leaf(s) before Vol. II."
+  },
+  {
+   "title": "Childe Harvard; A Romance of Cambridge",
+   "author": "Nathan Ames",
+   "year": 1848,
+   "ia": "childeharvardrom00ames",
+   "why": "Verse narrative in numbered cantos and stanzas rather than a prose novel (Rule 2)."
+  },
+  {
+   "title": "The Australian Emigrant: A Rambling Story, Containing as Much Fact as Fiction",
+   "author": "George Henry Haydon",
+   "year": 1854,
+   "ia": "australianemigra00haydrich",
+   "why": "Free digital reading edition already exists on English Wikisource (The Australian Emigrant, Rule 3)."
+  },
+  {
+   "title": "For a Woman: A Novel",
+   "author": "Nora Perry",
+   "year": 1886,
+   "ia": "forwomannovel00perr",
+   "why": "Incomplete IA scan: _scandata.xml and _page_numbers.json have a 48-page gap between printed pp. 100 and 149 (Rule 1)."
+  },
+  {
+   "title": "Scarlet Fortune: A Story of the New World and the Old",
+   "author": "Henry Herman",
+   "year": 1891,
+   "ia": "scarletfortunest00herm_0",
+   "why": "Two-story volume: Scarlet Fortune ends at 76% of the book, followed by a separate story (Outlaw of White-Water Gulch) (Rule 2)."
   }
  ]
 }
