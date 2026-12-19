@@ -1,0 +1,68 @@
+{
+ "id": "in-gods-good-time-ross",
+ "version": 1,
+ "date": "2026-12-19",
+ "title": "In God’s Good Time",
+ "subtitle": "A Novel",
+ "short_title": "In God’s Good Time",
+ "authors": [
+  {
+   "name": "H. M. Ross",
+   "sort": "Ross, H. M."
+  }
+ ],
+ "place": "New York, Cincinnati, Chicago",
+ "publisher": "Benziger Brothers",
+ "year": 1907,
+ "edition_statement": "First edition",
+ "setting": "The United States (East Coast and California) and France",
+ "period": "Late 19th to early 20th century",
+ "subjects": [
+  "family inheritance",
+  "switched children",
+  "Catholic fiction"
+ ],
+ "summary": "Draft summary to be finalized after transcription.",
+ "source": {
+  "ia_identifier": "ingodsgoodtimeno00ross",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   265
+  ]
+ },
+ "ornaments": [
+  "p0007-1"
+ ],
+ "omitted_from_reading": "The half-title, the list of other works by the author, and the printed table of contents are in the JSON only; the separate sixteen-page Benziger Brothers publisher’s catalogue bound at the back is omitted.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-19",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0006",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "By the Same Author"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  }
+ ]
+}
