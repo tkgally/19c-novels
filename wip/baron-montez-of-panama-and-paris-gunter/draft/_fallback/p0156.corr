@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 152]]"}
+{"find": "152 BARON MONTEZ\n\n", "replace": ""}
+{"find": "its walks and tropic", "replace": "[[cont]] its walks and tropic"}
+{"find": "lady of -about thirtyfive,", "replace": "lady of about thirty-five,"}
+{"find": "on a little pazzo, or", "replace": "on a little <i>patio</i>, or"}
+{"find": "Panama pazzos, whose", "replace": "Panama <i>patios</i>, whose"}
+{"find": "choice, sefiorita!”", "replace": "choice, señorita!”"}
+{"find": "“Butif you take", "replace": "“But if you take"}

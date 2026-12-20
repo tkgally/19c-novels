@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\n36 BARON MONTEZ.\n\n", "replace": "[[page 36]]\n\n"}
+{"find": "of his cronies,", "replace": "[[cont]] of his cronies,"}
+{"find": "Spanish sefioras of", "replace": "Spanish señoras of"}
+{"find": "It isa peculiar", "replace": "It is a peculiar"}
+{"find": "with pu/gue and aguardiente,", "replace": "with <i>pulque</i> and <i>aguardiente</i>,"}
+{"find": "demanding a real.", "replace": "demanding a <i>real</i>."}
+{"find": "American. ’", "replace": "American."}
+{"find": "“A real, or", "replace": "“A <i>real</i>, or"}
+{"find": "blood, Gringo!”", "replace": "blood, <i>Gringo!</i>”"}
+{"find": "screams the“negro", "replace": "screams the negro"}
+{"find": "his szache¢e in", "replace": "his <i>machete</i> in"}
+{"find": "a muss,’’ cries", "replace": "a muss,” cries"}

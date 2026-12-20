@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ, I05\n\n", "replace": "[[page 105]]\n\n"}
+{"find": "\n\nheedless of", "replace": "\n\n[[cont]] heedless of"}
+{"find": "bid you good- Dyeice", "replace": "bid you good-by!”"}
+{"find": "across the gangplank to", "replace": "across the gang-plank to"}
+{"find": "bashful fear,\n\nCHAPTER XT! AN EXILE FROM THE FOUR HUNDRED.\n\nFor two days,", "replace": "bashful fear.\n\n[[break]]\n\n# Chapter XI.\n\n[[subtitle]] An Exile from the Four Hundred.\n\nF<sc>or</sc> two days,"}
+{"find": "from New York,\n", "replace": "from New York.\n"}

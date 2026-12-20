@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n256 BARON MONTEZ.", "replace": "[[page 256]]"}
+{"find": "\n\ning Barlow of", "replace": "\n\n[[cont]] ing Barlow of"}
+{"find": "exist,] imagine;", "replace": "exist, I imagine;"}
+{"find": "bid you adieu till apres de cigare, my guardian |!”", "replace": "bid you <i>adieu</i> till <i>après le cigare</i>, my guardian!”"}
+{"find": "parlor, leaying the", "replace": "parlor, leaving the"}
+{"find": "lLet’s get it over!", "replace": "Let’s get it over!"}
+{"find": "running up-Stairs", "replace": "running up-stairs"}
+{"find": "“No, pethaps you", "replace": "“No, perhaps you"}

@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\n260 BARON MONTEZ.", "replace": "[[page 260]]"}
+{"find": "\n\nsave your brother?", "replace": "\n\n[[cont]] save your brother?"}
+{"find": "piquant mowe,", "replace": "piquant <i>moue</i>,"}
+{"find": "‘“Dear Guardy!", "replace": "“Dear Guardy!"}
+{"find": "for | have a deuced", "replace": "for I have a deuced"}
+{"find": "take place WITHIN THE MONTH.”", "replace": "take place <sc>within the month</sc>.”"}
+{"find": "‘But I have only", "replace": "“But I have only"}
+{"find": "‘Then there are more kisses, and Mr. Larchmont walks wut, and mutters to himself: “By Jove! that was a yarder battle", "replace": "Then there are more kisses, and Mr. Larchmont walks out, and mutters to himself: “By Jove! that was a harder battle"}
+{"find": "at the Café de la Paix,", "replace": "at the <i>Café de la Paix</i>,"}
+{"find": "crossexamination.", "replace": "cross-examination."}
+{"find": "““As a husband", "replace": "“As a husband"}
+{"find": "and ward.” =a", "replace": "and ward.”"}
+{"find": "morning Mr, Larchmont,", "replace": "morning Mr. Larchmont,"}

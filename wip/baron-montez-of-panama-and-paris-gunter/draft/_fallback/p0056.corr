@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\n52 BARON MONTEZ, as can be found", "replace": "[[page 52]]\n\n[[cont]] as can be found"}
+{"find": "“How now, Sefior? Youseem happy!”", "replace": "“How now, Señor? You seem happy!”"}
+{"find": "“How now, Sefior Montez?”", "replace": "“How now, Señor Montez?”"}
+{"find": "“Baron Montez!” corrects the gentleman addressed, severcly.", "replace": "“<i>Baron</i> Montez!” corrects the gentleman addressed, severely."}
+{"find": "“Caramba!”", "replace": "“<i>Caramba!</i>”"}
+{"find": "“After this, Baron Montez!", "replace": "“After this, <i>Baron</i> Montez!"}
+{"find": "make us all Tich. |", "replace": "make us all rich.”"}
+{"find": "sigh of relief;\n\nthe appearance", "replace": "sigh of relief; the appearance"}
+{"find": "close-mouthed, ‘Time has", "replace": "close-mouthed. Time has"}
+{"find": "the Franco- American,", "replace": "the Franco-American,"}
+{"find": "affable Aazwleur.", "replace": "affable <i>hauteur</i>."}
+{"find": "curious reasons ;— The", "replace": "curious reasons: The"}
+{"find": "think he is a_", "replace": "think he is a"}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n56 BARON MONTEZ.\n\n", "replace": "[[page 56]]\n\n"}
+{"find": "but would return", "replace": "[[cont]] but would return"}
+{"find": "little magasin de gants, on the Rue Rivoli, to", "replace": "little <i>magasin de gants</i>, on the <i>Rue Rivoli</i>, to"}
+{"find": "is Francois Leroy", "replace": "is François Leroy"}
+{"find": "in draw-~ ing into", "replace": "in drawing into"}
+{"find": "friend, Francois Leroy", "replace": "friend, François Leroy"}
+{"find": "is a @lectante in", "replace": "is a <i>dilettante</i> in"}
+{"find": "“T want to speak to you, Larchmont, 77 cmigo, on", "replace": "“I want to speak to you, Larchmont, <i>mi amigo</i>, on"}
+{"find": "“‘Nevertheless it is time she should marry. I wish to\n\n'»\n\nspeak to you of her:", "replace": "“Nevertheless it is time she should marry. I wish to speak to you of her!”"}

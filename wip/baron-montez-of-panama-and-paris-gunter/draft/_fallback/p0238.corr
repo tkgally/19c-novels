@@ -1,0 +1,18 @@
+{"find": "[[page ?]]\n\n234 BARON MONTEZ,\n\nplace where", "replace": "[[page 234]]\n\n[[cont]] place where"}
+{"find": "a bagatelle.-", "replace": "a bagatelle."}
+{"find": "to leave Trance,", "replace": "to leave France,"}
+{"find": "to Mr. Francois Leroy", "replace": "to Mr. François Leroy"}
+{"find": "on the Ave Auber,", "replace": "on the <i>Rue Auber</i>,"}
+{"find": "most satis— factory note:", "replace": "most satisfactory note:"}
+{"find": "“238) BOULEVARD MALESHERBES, June 3, 1888. “*My DEAR BARON:", "replace": "<blockquote>\n[[right]] “238½ B<sc>oulevard</sc> M<sc>alesherbes</sc>,\n\n[[right]] <i>June 3, 1888.</i>\n\n“M<sc>y dear</sc> B<sc>aron</sc>:"}
+{"find": "“‘Vour letter has come tome.", "replace": "“Your letter has come to me."}
+{"find": "treated me most. unkindly.", "replace": "treated me most unkindly."}
+{"find": "at one Pp. M. to-morrow.", "replace": "at one <sc>p. m.</sc> to-morrow."}
+{"find": "“The trousseau is here", "replace": "“The <i>trousseau</i> is here"}
+{"find": "“‘T did not like you, #éo Fernando,", "replace": "“I did not like you, <i>mio</i> Fernando,"}
+{"find": "destroy.anybody?", "replace": "destroy anybody?"}
+{"find": "the Bozleward Haussmann.", "replace": "the <i>Boulevard Haussmann</i>."}
+{"find": "“Yours till then, ‘“FRANCOIS LEROY LARCHMONT,", "replace": "[[right]] “Yours till then,\n\n[[right]] “F<sc>rançois</sc> L<sc>eroy</sc> L<sc>archmont</sc>,"}
+{"find": "“Franco-American.", "replace": "[[right]] “<i>Franco-American.</i>"}
+{"find": "“Pp, S. Ihave taken", "replace": "“P. S. I have taken"}
+{"find": "call it /emfant gitée.”", "replace": "call it <i>l’enfant gâtée</i>.”\n</blockquote>"}

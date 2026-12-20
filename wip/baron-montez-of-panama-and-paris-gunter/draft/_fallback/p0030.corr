@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n26 BARON MONTEZ,\n\n", "replace": "[[page 26]]\n\n"}
+{"find": "husband one of his", "replace": "[[cont]] husband one of his"}
+{"find": "and the Columbus just", "replace": "and the <i>Columbus</i> just"}
+{"find": "the /s/as de las Perles,", "replace": "the <i>Islas de las Perles</i>,"}
+{"find": "and no vessels of war of", "replace": "and <i>no vessels of war</i> of"}
+{"find": "April, 1850,", "replace": "April, 1856."}
+{"find": "Indian dongo that", "replace": "Indian <i>bongo</i> that"}
+{"find": "“Tam glad you", "replace": "“I am glad you"}
+{"find": "board, mz amigo,”", "replace": "board, <i>mi amigo</i>,”"}
+{"find": "pretty Americana,", "replace": "pretty <i>Americana</i>."}
+{"find": "in them, ,", "replace": "in them."}

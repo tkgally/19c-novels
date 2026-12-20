@@ -1,0 +1,20 @@
+{"find": "[[page ?]]", "replace": "[[page 176]]"}
+{"find": "176 BARON MONTEZ... = S\n\n", "replace": ""}
+{"find": "_ From this time", "replace": "From this time"}
+{"find": "Champs Elyscées no more.", "replace": "Champs Élysées no more."}
+{"find": "to Mademoiselle de Champs Elysées,", "replace": "to Mademoiselle de Champs Élysées,"}
+{"find": "‘his fiery", "replace": "This fiery"}
+{"find": "Mr, Harry", "replace": "Mr. Harry"}
+{"find": "himself; ‘What", "replace": "himself: “What"}
+{"find": "mercenary diva?”", "replace": "mercenary <i>diva?</i>”"}
+{"find": "no ofher attractions.”", "replace": "no <i>other</i> attractions.”"}
+{"find": "“You don't mean", "replace": "“You don’t mean"}
+{"find": "unbeliefy", "replace": "unbelief."}
+{"find": "seen him yet.”", "replace": "seen him <i>yet</i>.”"}
+{"find": "Sefior Larchmont.”", "replace": "Señor Larchmont.”"}
+{"find": "plenty of other attractions, Besides", "replace": "plenty of <i>other</i> attractions. Besides"}
+{"find": "“Yes, money /”", "replace": "“Yes, <i>money!</i>”"}
+{"find": "not much money.”", "replace": "not <i>much</i> money.”"}
+{"find": "‘This clerk", "replace": "This clerk"}
+{"find": "“The Sefior Harry", "replace": "“The Señor Harry"}
+{"find": "laughs Don Diego,", "replace": "laughs Don Diego."}

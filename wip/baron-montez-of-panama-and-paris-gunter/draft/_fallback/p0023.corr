@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ, 19\n\n", "replace": "[[page 19]]\n\n"}
+{"find": "of Sefior Montez", "replace": "of Señor Montez"}
+{"find": "The coffce is", "replace": "The coffee is"}
+{"find": "the Zewano is done", "replace": "the <i>Iguano</i> is done"}
+{"find": "is famous. ’", "replace": "is famous."}
+{"find": "lady. ‘“Perhaps she", "replace": "lady. “Perhaps she"}
+{"find": "teeth. ‘“Anita has", "replace": "teeth. “Anita has"}
+{"find": "«A little sullen, Anita—eh?”’", "replace": "“A little sullen, Anita—eh?”"}
+{"find": "my sickness!”’ Then", "replace": "my sickness!” Then"}
+{"find": "is his, And everything", "replace": "is his. And everything"}

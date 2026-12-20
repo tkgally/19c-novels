@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n262 BARON MONTEZ,", "replace": "[[page 262]]"}
+{"find": "\n\nhe saw me Sail away on the Coloz with you? Eh?” and his eyes ask awful questions,", "replace": "\n\n[[cont]] he saw me sail away on the <i>Colon</i> with you? Eh?” and his eyes ask awful questions."}
+{"find": "“Y—-e-s!\"", "replace": "“Y-e-s!”"}
+{"find": "and says; “Any other", "replace": "and says: “Any other"}
+{"find": "affairs—’”", "replace": "affairs——”"}
+{"find": "mighty ¢rousseau is", "replace": "mighty <i>trousseau</i> is"}
+{"find": "town of trousseaux,", "replace": "town of <i>trousseaux</i>,"}
+{"find": "French workingwomen can", "replace": "French working-women can"}
+{"find": "Panama —but there", "replace": "Panama—but there"}
+{"find": "time in Paris,", "replace": "time in Paris."}
+{"find": "evening Francois Leroy", "replace": "evening François Leroy"}

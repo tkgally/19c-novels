@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 157]]"}
+{"find": "BARON MONTEZ, 189\n\n", "replace": ""}
+{"find": "Larchmont,” whispers", "replace": "[[cont]] Larchmont,” whispers"}
+{"find": "Mademoiselle Bebé de Champs Elysées", "replace": "Mademoiselle Bébé de Champs Élysées"}
+{"find": "her cher amt my", "replace": "her <i>cher ami</i> my"}
+{"find": "and I shall Del", "replace": "and I shall be!”"}
+{"find": "De Champs Elys¢es is", "replace": "De Champs Élysées is"}
+{"find": "lady, who,\n\n_ though she", "replace": "lady, who, though she"}
+{"find": "this fair déve of the cafes chantants and", "replace": "this fair <i>élève</i> of the <i>cafés chantants</i> and"}
+{"find": "company that. has come", "replace": "company that has come"}
+{"find": "of the attaches of the", "replace": "of the <i>attachés</i> of the"}
+{"find": "“a very dad/e,” as", "replace": "“a very <i>diable</i>,” as"}

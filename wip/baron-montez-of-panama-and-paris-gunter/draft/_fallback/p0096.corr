@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nC2 BARON MONTEZ,\n\ne\n\n", "replace": "[[page 92]]\n\n"}
+{"find": "Iam in luck.", "replace": "I am in luck."}
+{"find": "deuced pretty! %", "replace": "deuced pretty!”"}
+{"find": "Seventeenth Street,\n\nCHAPTER X. A CHANCE MEETING AT DELMONICO’S,", "replace": "Seventeenth Street.\n\n[[break]]\n\n# Chapter X.\n\n[[subtitle]] A Chance Meeting at Delmonico’s."}
+{"find": "she cries: ‘Did you", "replace": "she cries: “Did you"}
+{"find": "“Him—who?’”’ I gasp, asa startled", "replace": "“Him—who?” I gasp, as a startled"}
+{"find": "else? ‘hose violets!", "replace": "else? Those violets!"}

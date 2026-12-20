@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ, 209\n\n", "replace": "[[page 209]]\n\n"}
+{"find": "pirates of the Gulf,", "replace": "[[cont]] pirates of the Gulf,"}
+{"find": "“TI have put it down", "replace": "“I have put it down"}
+{"find": "CHAPTER XXII AFTER HER!", "replace": "# Chapter XXI.\n\n[[subtitle]] After Her!"}
+{"find": "Some little time after", "replace": "S<sc>ome</sc> little time after"}
+{"find": "She knows. this night", "replace": "She knows this night"}
+{"find": "goes to bed herself,", "replace": "goes to bed herself."}
+{"find": "patient is much better,", "replace": "patient is much better."}
+{"find": "\n\n14\n", "replace": "\n"}

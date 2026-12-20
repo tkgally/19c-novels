@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ. ¥3\n\n", "replace": "[[page 13]]\n\n"}
+{"find": "the various human races", "replace": "[[cont]] the various human races"}
+{"find": "holds the douzgeors greed", "replace": "holds the <i>bourgeois</i> greed"}
+{"find": "gives the fesse of the", "replace": "gives the <i>finesse</i> of the"}
+{"find": "greeting. ‘These belong", "replace": "greeting. These belong"}
+{"find": "“Sefor Montez, our", "replace": "“Señor Montez, our"}
+{"find": "“Ves—quite well!”", "replace": "“Yes—quite well!”"}
+{"find": "laughs. ‘So well,", "replace": "laughs. “So well,"}
+{"find": "«“You are—quite", "replace": "“You are—quite"}
+{"find": "laughs, ‘more happy. Iam well", "replace": "laughs, “more happy. I am well"}
+{"find": "En avant, George,", "replace": "<i>En avant,</i> George,"}

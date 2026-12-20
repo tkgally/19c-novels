@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n108; BARON MONTEZ.\n\n", "replace": "[[page 108]]\n\n"}
+{"find": "ner. With change of latitude, the atmosphere seems to\n\nhave changed also. Though the flag of the United States\n\nfloats over her, she is apparently no longer in America,", "replace": "[[cont]] ner. With change of latitude, the atmosphere seems to have changed also. Though the flag of the United States floats over her, she is apparently no longer in America."}
+{"find": "‘Therefore the name of /e grand Francais,", "replace": "Therefore the name of <i>le grand Français</i>,"}
+{"find": "where Mr, Larchmont sits in the dining salon, She", "replace": "where Mr. Larchmont sits in the dining <i>salon</i>. She"}
+{"find": "next to her, Looking at", "replace": "next to her. Looking at"}
+{"find": "man’s easygoing way", "replace": "man’s easy-going way"}
+{"find": "happy to say.\n\n", "replace": "happy to say.”\n\n"}
+{"find": "captain. ~“She danced", "replace": "captain. “She danced"}

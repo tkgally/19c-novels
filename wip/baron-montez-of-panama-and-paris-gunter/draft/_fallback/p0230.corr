@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\na\n\n2206 BARON MONTEZ,\n\nbright. She has sailed over a summer-sea;", "replace": "[[page 226]]\n\n[[cont]] bright. She has sailed over a summer sea;"}
+{"find": "Chemin de Ler del’ Ouest", "replace": "<i>Chemin de Fer de l’Ouest</i>"}
+{"find": "from the Lue Saint Lazare,", "replace": "from the <i>Rue Saint Lazare</i>,"}
+{"find": "on the Lowlevard des Italiens,", "replace": "on the <i>Boulevard des Italiens</i>,"}
+{"find": "by on the az Lafitte.", "replace": "by on the <i>Rue Lafitte</i>."}
+{"find": "the Bourse, to the office", "replace": "the <i>Bourse</i>, to the office"}
+{"find": "on the Aue Vivzenne,", "replace": "on the <i>Rue Vivienne</i>,"}
+{"find": "the Boulevard Monimarire.", "replace": "the <i>Boulevard Montmartre</i>."}
+{"find": "on the Wormandie.", "replace": "on the <i>Normandie</i>."}
+{"find": "Baron Montez arrives.” -", "replace": "Baron Montez arrives.”"}
+{"find": "“Impossible!”’ falters", "replace": "“Impossible!” falters"}
+{"find": "at the suggestion. ,", "replace": "at the suggestion."}
+{"find": "You can: have a pleasant", "replace": "You can have a pleasant"}
+{"find": "“Tn a week I must", "replace": "“In a week I must"}
+{"find": "back to Panama!”.", "replace": "back to Panama!”"}

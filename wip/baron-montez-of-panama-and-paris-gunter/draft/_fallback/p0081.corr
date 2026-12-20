@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 77]]"}
+{"find": "BARON MONTEZ. pinata\n\n", "replace": ""}
+{"find": "turn your head", "replace": "[[cont]]turn your head"}
+{"find": "You're kind", "replace": "You’re kind"}
+{"find": "“Tt is necessary", "replace": "“It is necessary"}
+{"find": "now owt. Mrs.", "replace": "now <i>out</i>. Mrs."}
+{"find": "the ballet!”;", "replace": "the <i>ballet!</i>”"}
+{"find": "“Tf you didn’t", "replace": "“If you didn’t"}
+{"find": "such wit,’", "replace": "such wit,”"}
+{"find": "goes on; “I suppose", "replace": "goes on: “I suppose"}
+{"find": "she'll have", "replace": "she’ll have"}
+{"find": "‘“Miss Minturn,", "replace": "“Miss Minturn,"}
+{"find": "delayed;”’", "replace": "delayed;”"}
+{"find": "after him sotto voce:", "replace": "after him <i>sotto voce</i>:"}
+{"find": "says: To business!”", "replace": "says: “To business!”"}

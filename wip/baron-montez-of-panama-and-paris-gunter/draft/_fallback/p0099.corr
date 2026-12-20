@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ. 95\n\n", "replace": "[[page 95]]\n\n"}
+{"find": "\n\nprice, accompanied", "replace": "\n\n[[cont]] price, accompanied"}
+{"find": "says in\n\na loud voice,", "replace": "says in a loud voice,"}
+{"find": "“Cash!”\":", "replace": "“Cash!”:"}
+{"find": "a quarter after six,", "replace": "a quarter <i>after</i> six,"}
+{"find": "ordered the menu, Horace?", "replace": "ordered the <i>menu</i>, Horace?"}
+{"find": "What’sthat?", "replace": "What’s that?"}
+{"find": "asking: “‘To what", "replace": "asking: “To what"}
+{"find": "information Task. ‘Ihave procured tickets,” he says, “for the Paragon.”.", "replace": "information I ask. “I have procured tickets,” he says, “for the Paragon.”"}
+{"find": "in horror. ‘“Why do", "replace": "in horror. “Why do"}
+{"find": "remarks: “Tauntleroy", "replace": "remarks: “Fauntleroy"}
+{"find": "insinuation Mr, Tompkins", "replace": "insinuation Mr. Tompkins"}
+{"find": "pieces, _or plays", "replace": "pieces, or plays"}

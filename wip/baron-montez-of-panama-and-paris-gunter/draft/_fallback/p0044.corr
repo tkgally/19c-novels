@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n40 BARON MONTEZ,\n\n", "replace": "[[page 40]]\n\n"}
+{"find": "above the Cordilleras", "replace": "[[cont]] above the Cordilleras"}
+{"find": "coming to her, She", "replace": "coming to her. She"}
+{"find": "“My husband—killed at my side!”\n\nAnd under", "replace": "“My husband—killed at my side!”\n\n[[break]]\n\nAnd under"}
+{"find": "was once George Ripley.\n\nAnd, in a school", "replace": "was once George Ripley.\n\n[[break]]\n\nAnd, in a school"}
+{"find": "home to me again!”:", "replace": "home to me again!”"}

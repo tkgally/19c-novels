@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 172]]"}
+{"find": "172 BARON MONTEZ. eo\n\n", "replace": ""}
+{"find": "American, and Spanish", "replace": "[[cont]]American, and Spanish"}
+{"find": "assemblage. ‘The eyes", "replace": "assemblage. The eyes"}
+{"find": "“Bichon! Viens ici! Bichon! Vite!”", "replace": "“<i>Bichon! Viens ici! Bichon! Vite!</i>”"}
+{"find": "Champs Elysées, the heroine", "replace": "Champs Élysées, the heroine"}
+{"find": "the chéere amie of", "replace": "the <i>chère amie</i> of"}
+{"find": "CHAPTER X Vil: VADALIA CARDINALIS,", "replace": "[[break]]\n\n# Chapter XVII.\n\n[[subtitle]] Vadalia Cardinalis."}
+{"find": "Turn Mademoiselle de Champs Elysées", "replace": "T<sc>hen</sc> Mademoiselle de Champs Élysées"}

@@ -4,7 +4,7 @@ IA: `baronmontezofpan00gunt` (Thomas Fisher Rare Book Library, University of Tor
 Eligibility: checked 2026-12-19 (see `data/queue.json`) and confirmed 2026-12-20 on downloaded scan: complete 298-leaf scan with 0 `Delete` leaves in `_scandata.xml`, continuous printed pagination pp. 6–291 with 0 gaps, novel text pp. [7]–266 complete and clean; English novel published 1893; no free digital reading edition elsewhere; no post-1914 trade or scholarly print edition; pre-1914 rule met.
 
 ## Status
-Stage reached: Stage 1 complete (scan inspected, Drive cached, cover and card crops verified, Stage 2 draft batches prepared) | Next step: Stage 2 Pro drafting (`p0005`–`p0270`, 266 leaves, 11 batches).
+Stage reached: Stage 2 complete (266/266 draft leaves normalized; 11 Pro direct + 255 `ocr_fallback.py`) | Next step: Stage 3 Flash verification (11 batches).
 
 ## Page map
 - `p0000` colour card (`hidden_leaves: [0, 297]`)
@@ -34,6 +34,7 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`), 14 full-size
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (IA fetch, prep, inspection, Drive cache, crops, draft prep) | 2026-12-20 | montez | p0000–p0297 (draft p0005–p0270) | 298 leaves fetched and inspected; 266 leaves queued in 11 draft batches |
+| Stage 2 (Pro direct + OCR fallback + normalize + verify prep) | 2026-12-20 | pro / tesseract+pro | p0005–p0270 (266 leaves) | 11 Pro direct (`p0005`–`p0013`, `p0015`–`p0016`) + 255 `ocr_fallback.py` (0 skipped patches); `check-draft` 266/266; `normalize.py` 4 files updated; 11 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

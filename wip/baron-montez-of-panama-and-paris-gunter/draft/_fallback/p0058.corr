@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n54 BARON MONTEZ,\n\n", "replace": "[[page 54]]\n\n"}
+{"find": "that Island, the fer-de-dance,", "replace": "[[cont]] that Island, the <i>fer-de-lance</i>,"}
+{"find": "“Mon Dieu! my dear,”", "replace": "“<i>Mon Dieu!</i> my dear,”"}
+{"find": "so did 1!”", "replace": "so did I!”"}
+{"find": "Andshe looks", "replace": "And she looks"}
+{"find": "of the Boulevard Malesherbes near the pretty little Parc Monceau with", "replace": "of the <i>Boulevard Malesherbes</i> near the pretty little <i>Parc Monceau</i> with"}
+{"find": "the Boulevard de Capucimes, where", "replace": "the <i>Boulevard de Capucines</i>, where"}
+{"find": "Theshares are taken", "replace": "The shares are taken"}
+{"find": "single frane in this Canal Interoceanic,", "replace": "single franc in this Canal Interoceanic."}

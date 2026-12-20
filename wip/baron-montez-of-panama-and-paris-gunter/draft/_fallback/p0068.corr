@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 64]]"}
+{"find": "64 BARON MONTEZ.\n\n", "replace": ""}
+{"find": "Mr. Francois Larchmont", "replace": "Mr. François Larchmont"}
+{"find": "‘“This is a surprise!”;", "replace": "“This is a surprise!”"}
+{"find": "“Tt is,”", "replace": "“It is,”"}
+{"find": "“Poch!", "replace": "“Pooh!"}
+{"find": "without a dot.”", "replace": "without a <i>dot</i>.”"}
+{"find": "“Without a dot?", "replace": "“<i>Without</i> a <i>dot?</i>"}
+{"find": "no dot/”", "replace": "no <i>dot!</i>”"}
+{"find": "‘‘Don’t look", "replace": "“Don’t look"}
+{"find": "“T was,”", "replace": "“I <i>was</i>.”"}

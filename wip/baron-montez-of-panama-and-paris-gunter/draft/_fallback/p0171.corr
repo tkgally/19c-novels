@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 167]]"}
+{"find": "BARON MONTEZ. 167\n\n", "replace": ""}
+{"find": "Mademoisellr,", "replace": "Mademoiselle,"}
+{"find": "Monsicur. Larchmont", "replace": "Monsieur Larchmont"}
+{"find": "Company?” as", "replace": "Company?”"}
+{"find": "do-you ask?”", "replace": "do you ask?”"}
+{"find": "‘“Afon Dieu!", "replace": "“<i>Mon Dieu!</i>"}
+{"find": "these -gentry", "replace": "these gentry"}
+{"find": "Larchmont isa member", "replace": "Larchmont is a member"}
+{"find": "Godhelpme! Zoo", "replace": "God help me! <i>Too</i>"}

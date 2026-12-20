@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 144]]"}
+{"find": "144 BARON MONTEZ.\n\n", "replace": ""}
+{"find": "Larchmont turns an evil", "replace": "[[cont]] Larchmont turns an evil"}
+{"find": "will not bother her. Later in the evening,", "replace": "will not bother her.\n\nLater in the evening,"}
+{"find": "distinguish the Zierras Calientes, that", "replace": "distinguish the <i>Tierras Calientes</i>, that"}

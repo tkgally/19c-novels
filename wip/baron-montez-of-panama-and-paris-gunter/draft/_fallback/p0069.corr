@@ -1,0 +1,16 @@
+{"find": "[[page ?]]", "replace": "[[page 65]]"}
+{"find": "BARON MONTEZ, 65\n\n", "replace": ""}
+{"find": "you ¢hink?”", "replace": "you <i>think?</i>”"}
+{"find": "“TI do not know", "replace": "“I—I do not know"}
+{"find": "got the dot before.", "replace": "got the <i>dot</i> before."}
+{"find": "I have sworn nade", "replace": "I have sworn it!”"}
+{"find": "ruin me !.”", "replace": "ruin me!”"}
+{"find": "“TI would ruin", "replace": "“I would ruin"}
+{"find": "happiness!” “You—you", "replace": "happiness!”\n\n“You—you"}
+{"find": "“Asa brother!", "replace": "“As a brother!"}
+{"find": "I'll prevent", "replace": "I’ll prevent"}
+{"find": "asks Francois Leroy", "replace": "asks François Leroy"}
+{"find": "eves!”", "replace": "“Yes!”"}
+{"find": "Ihate him! Ifearhim!", "replace": "I hate him! I fear him!"}
+{"find": "Butthank God!", "replace": "But thank God!"}
+{"find": "\n\n5\n", "replace": "\n"}

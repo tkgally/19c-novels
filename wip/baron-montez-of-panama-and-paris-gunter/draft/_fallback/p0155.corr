@@ -1,0 +1,6 @@
+{"find": "BOOK IV.\n\n‘THE STRUGGLE IN Panama.\n\nCHA PT ER XY. WINTERBURN’S MUSEUM.\n\nSTRIKING a bargain", "replace": "# Book IV.\n\n[[subtitle]] The Struggle in Panama.\n\n[[break]]\n\n# Chapter XV.\n\n[[subtitle]] Winterburn’s Museum.\n\nS<sc>triking</sc> a bargain"}
+{"find": "the Calle del Catedral or", "replace": "the <i>Calle del Catedral</i> or"}
+{"find": "past a little café, with", "replace": "past a little <i>café</i>, with"}
+{"find": "to another café or", "replace": "to another <i>café</i> or"}
+{"find": "Boulevard cafés in", "replace": "Boulevard <i>cafés</i> in"}
+{"find": "far-off Paris, ‘Turning", "replace": "far-off Paris. Turning"}

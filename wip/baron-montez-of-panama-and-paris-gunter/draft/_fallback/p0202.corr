@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\n198 BARON MONTEZ.\n\n", "replace": "[[page 198]]\n\n"}
+{"find": "takes in the face", "replace": "[[cont]] takes in the face"}
+{"find": "you say, down 2”", "replace": "you say, <i>down?</i>”"}
+{"find": "\n\navis sas\n\n", "replace": "\n\n“Yes.”\n\n"}
+{"find": "Issheaslave?", "replace": "Is she a slave?"}
+{"find": "“Maldito! The same", "replace": "“<i>Maldito!</i> The same"}
+{"find": "‘Ah, but no white", "replace": "“Ah, but no white"}
+{"find": "“This isan old", "replace": "“This is an old"}
+{"find": "pirates nerer =", "replace": "pirates here?”"}
+{"find": "destroyed |”", "replace": "destroyed!”"}
+{"find": "“T’ll have the truth", "replace": "“I’ll have the truth"}
+{"find": "you're takin’", "replace": "you’re takin’"}
+{"find": "don’t think Pl be able", "replace": "don’t think I’ll be able"}

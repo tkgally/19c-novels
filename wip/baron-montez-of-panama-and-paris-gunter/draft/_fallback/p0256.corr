@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n252 BARON MONTEZ,", "replace": "[[page 252]]"}
+{"find": "\n\nroom, raps on it,", "replace": "\n\n[[cont]] room, raps on it,"}
+{"find": "“Yes, we've won!”", "replace": "“Yes, <i>we’ve</i> won!”"}
+{"find": "Good-by—our interview", "replace": "Good-by—<i>our</i> interview"}
+{"find": "“I'll attend to", "replace": "“I’ll attend to"}
+{"find": "in their. hands", "replace": "in their hands"}
+{"find": "laughs; “What ?—A Parisian modiste,", "replace": "laughs: “What?—A Parisian <i>modiste</i>,"}
+{"find": "Worth ora Félix?", "replace": "Worth or a Félix?"}
+{"find": "My Dear Miss Minturn:\n\nWith this I send you some robes to choose from. You need not fear the expense. Ifyou take them all, they are easily within", "replace": "<blockquote>\n<i>My Dear Miss Minturn</i>:\n\nWith this I send you some robes to choose from. You need not fear the expense. If you take them all, they are easily within\n</blockquote>"}

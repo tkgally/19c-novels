@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ. gi\n\n", "replace": "[[page 31]]\n\n"}
+{"find": "closes an epistie full", "replace": "closes an epistle full"}
+{"find": "CHAPTER \\1V: WHAT THE MOON SAW IN PANAMA,", "replace": "[[break]]\n\n# Chapter IV.\n\n[[subtitle]] What the Moon Saw in Panama."}
+{"find": "Montez, after gliding", "replace": "M<sc>ontez</sc>, after gliding"}
+{"find": "“St, Capitano mio,”", "replace": "“<i>Si, Capitano mio</i>,”"}
+{"find": "_ “Then I will explain the rest to you. Listen!’", "replace": "“Then I will explain the rest to you. Listen!”"}
+{"find": "chuckle. “Diablo! This", "replace": "chuckle. “<i>Diablo!</i> This"}
+{"find": "_ “YVes—it will be—je /”", "replace": "“Yes—it will be—<i>fine!</i>”"}
+{"find": "of passengers,", "replace": "of passengers."}

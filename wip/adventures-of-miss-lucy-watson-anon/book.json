@@ -1,7 +1,7 @@
 {
   "id": "adventures-of-miss-lucy-watson-anon",
   "version": 1,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "title": "The Adventures of Miss Lucy Watson",
   "subtitle": "A Novel",
   "short_title": "Miss Lucy Watson",
@@ -14,34 +14,40 @@
   "place": "London",
   "publisher": "W. Nicoll",
   "year": 1768,
-  "setting": "England (London and the provinces)",
-  "period": "Mid-18th century (c. 1760s)",
+  "setting": "England (London, Sussex, and Cornwall)",
+  "period": "1760s",
   "subjects": [
     "epistolary novel",
     "courtship",
     "seduction",
     "London society"
   ],
-  "summary": "An anonymous 1768 English epistolary novel told in letters among Miss Lucy Watson, Sir Edward Mansel, Miss Charlton, Lady Mary Sion, Francis Monson, Captain Jefferson, Mr. Cary, and other correspondents across London and the English provinces, tracing Lucy Watson’s fortunes and hardships after her relationship with Sir Edward Mansel breaks down.",
+  "summary": "An anonymous 1768 English epistolary novel told in thirty-seven letters among Miss Lucy Watson, her friend Miss Catherine Charlton, Sir Edward Mansel, Lady Mary Sion, Francis Monson, Captain Jefferson, Mr. Cary, and the Reverend Mr. Thomas. After her estrangement from her parents and the breakdown of her relationship with Sir Edward Mansel, Lucy leaves his support with her infant daughter and tries to make her own living while Lady Mary Sion and Captain Jefferson scheme against her. The closing letters follow Lucy’s flight into Devon and Cornwall, the loss of her child, and Mr. Thomas’s account of her final illness.",
   "source": {
     "ia_identifier": "bim_eighteenth-century_the-adventures-of-miss-l_1768",
     "contributor": "Internet Archive",
     "hidden_leaves": []
   },
   "omitted_from_reading": "The half-title is in the JSON only.",
-  "notes_on_text": [],
+  "notes_on_text": [
+    "The long s (ſ) of the 1768 printing is modernized to s throughout; contemporary spellings, capitals, and punctuation are otherwise kept as printed.",
+    "In the original 1768 edition, letter numbering jumps directly from Letter XXVII to Letter XXIX (there is no Letter XXVIII); this numbering is preserved.",
+    "Five duplicate-scanned spreads in the Internet Archive scan (leaves p0085–p0086, p0127–p0128, p0187–p0188, p0203–p0204, and p0219–p0220) are omitted from the transcription.",
+    "Three unmistakable printer’s errors are corrected in the reading editions and recorded in the JSON: “e” for “a” on p. 168 (turned sort), a colon for a period after “C. Charlton” on p. 182, and “Proeeed” for “Proceed” on p. 222."
+  ],
   "history": [
     {
       "version": 1,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "note": "First publication."
     }
   ],
   "divisions": [
     {
       "at": "p0000",
-      "kind": "halftitle",
-      "reading": false
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
     },
     {
       "at": "p0002",

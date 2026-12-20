@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ, 227\n\nsays Louise", "replace": "[[page 227]]\n\n[[cont]] says Louise"}
+{"find": "Ihave mine also.", "replace": "I have mine also."}
+{"find": "mutters: “TI shall", "replace": "mutters: “I shall"}
+{"find": "“T would cable”", "replace": "“I would cable——”"}
+{"find": "Louise. ‘“That’s right!", "replace": "Louise. “That’s right!"}
+{"find": "“JT will do so,”", "replace": "“I will do so,”"}
+{"find": "Gascoigne. ‘You will excuse", "replace": "Gascoigne. “You will excuse"}
+{"find": "from café chantant,", "replace": "from <i>café chantant</i>,"}
+{"find": "- While looking over", "replace": "While looking over"}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 80]]"}
+{"find": "80 BARON MONTEZ,\n\n", "replace": ""}
+{"find": "will go down", "replace": "[[cont]]will go down"}
+{"find": "by tare and", "replace": "by rare and"}
+{"find": "costly bric-abrac from", "replace": "costly <i>bric-a-brac</i> from"}
+{"find": "fairylike loveliness", "replace": "fairy-like loveliness"}
+{"find": "to me Iam as", "replace": "to me I am as"}
+{"find": "be as lovelyas her", "replace": "be as lovely as her"}
+{"find": "blonde graces, Perhaps even he\n", "replace": "blonde graces. Perhaps even he——\n"}

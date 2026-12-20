@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ. 15\n\n", "replace": "[[page 15]]\n\n"}
+{"find": "the route via Panama,", "replace": "[[cont]] the route via Panama,"}
+{"find": "thirsty Grimgos.", "replace": "thirsty <i>Gringos</i>."}
+{"find": "a monté shop,", "replace": "a <i>monté</i> shop,"}
+{"find": "“muchacho diablo”", "replace": "“<i>muchacho diablo</i>”"}
+{"find": "steal often, but to steal much.", "replace": "steal <i>often</i>, but to steal <i>much</i>."}
+{"find": "_ At length,", "replace": "At length,"}

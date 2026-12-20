@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n98 BARON MONTEZ.\n\n", "replace": "[[page 98]]\n\n"}
+{"find": "\n\nare nearly all", "replace": "\n\n[[cont]] are nearly all"}
+{"find": "we have a menu,”", "replace": "we have a <i>menu</i>,”"}
+{"find": "the carie du jour to me,", "replace": "the <i>carte du jour</i> to me,"}
+{"find": "“Tl save you", "replace": "“I’ll save you"}
+{"find": "on the Aurania.", "replace": "on the <i>Aurania</i>."}
+{"find": "much more personally, than", "replace": "much more <i>personally</i>, than"}
+{"find": "a little sigh,\n\n", "replace": "a little sigh.\n\n"}
+{"find": "““Why the last", "replace": "“Why the last"}
+{"find": "“T am going away.”", "replace": "“I am going away.”"}
+{"find": "\n\nhis confirms the news", "replace": "\n\nThis confirms the news"}

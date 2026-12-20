@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ. 37\n\n", "replace": "[[page 37]]\n\n"}
+{"find": "the defenceless Americans,", "replace": "[[cont]] the defenceless Americans,"}
+{"find": "muskets, machetes, and", "replace": "muskets, <i>machetes</i>, and"}
+{"find": "all is well!’”’ mutters", "replace": "all is well!” mutters"}
+{"find": "we're all right", "replace": "we’re all right"}
+{"find": "George. ‘They have made a mistake! They are shooting at us! ‘They have killed", "replace": "George. “They have made a mistake! They are shooting at us! They have killed"}

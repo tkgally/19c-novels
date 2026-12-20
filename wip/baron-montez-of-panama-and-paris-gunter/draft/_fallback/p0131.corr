@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nBARON MONTEZ. 127\n\n", "replace": "[[page 127]]\n\n"}
+{"find": "That is the reason", "replace": "[[cont]] That is the reason"}
+{"find": "dreaming— he is swearing.", "replace": "dreaming—he is <i>swearing</i>."}
+{"find": "If I were\n\n. quite sure,", "replace": "If I were quite sure,"}
+{"find": "weak brother's name", "replace": "weak brother’s name"}
+{"find": "ward her dot.", "replace": "ward her <i>dot</i>."}
+{"find": "have gota few", "replace": "have got a few"}
+{"find": "there isan ominous", "replace": "there is an ominous"}
+{"find": "CHAPTER x LLr. THE BUNDLE OF LETTERS. THE next day Herr Wernig has become again effusive-\n\n\\- ly affectionate and thrusts his society upon Mr, Larch- : mont,", "replace": "# Chapter XIII.\n\n[[subtitle]] The Bundle of Letters.\n\nT<sc>he</sc> next day Herr Wernig has become again effusively affectionate and thrusts his society upon Mr. Larchmont,"}

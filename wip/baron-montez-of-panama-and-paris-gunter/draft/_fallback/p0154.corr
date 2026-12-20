@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 150]]"}
+{"find": "159 BARON MONTEZ. x on\n\n", "replace": ""}
+{"find": "three miles away. they run", "replace": "three miles away they run"}
+{"find": "for da belle France has", "replace": "for <i>la belle France</i> has"}
+{"find": "band of everynation freebooters", "replace": "band of every-nation freebooters"}
+{"find": "commerce of. the world,", "replace": "commerce of the world,"}
+{"find": "Spanish Congwestadores first", "replace": "Spanish <i>Conquestadores</i> first"}

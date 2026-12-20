@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n246 BARON MONTEZ.", "replace": "[[page 246]]"}
+{"find": "\n\nstrong, I must act", "replace": "\n\n[[cont]] strong, I must act"}
+{"find": "Severn’s dot to you,", "replace": "Severn’s <i>dot</i> to you,"}
+{"find": "under the contract:", "replace": "under the contract."}
+{"find": "zz this box.”", "replace": "<i>in this box</i>.”"}
+{"find": "—nE ONLY CARES TO GET OUT OF THIS ROOM ALIVE.", "replace": "—<sc>he only cares to get out of this room alive</sc>."}
+{"find": "Takea seat", "replace": "Take a seat"}
+{"find": "spoil my coup.”", "replace": "spoil my <i>coup</i>.”"}
+{"find": "have —ah !—rapture", "replace": "have—ah!—rapture"}
+{"find": "“Tt’s unlocked!", "replace": "“It’s unlocked!"}
+{"find": "‘The blue eyes", "replace": "“The blue eyes"}

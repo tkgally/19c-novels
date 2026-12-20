@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 186]]"}
+{"find": "186 BARON MONTEZ,\n\n", "replace": ""}
+{"find": "this girl’s eyes", "replace": "[[cont]]this girl’s eyes"}
+{"find": "present —that", "replace": "present—that"}
+{"find": "writing, ‘“‘but mails", "replace": "writing, “but mails"}
+{"find": "Francois Leroy Larchmont, 23814 Boulevard Malesherbes,", "replace": "François Leroy Larchmont, 238½ <i>Boulevard Malesherbes</i>,"}
+{"find": "of Francois Leroy Larchmont—loves my fiancée.", "replace": "of François Leroy Larchmont—loves my <i>fiancée</i>."}
+{"find": "‘To destroy meso", "replace": "To destroy me so"}
+{"find": "Caramba/ But I will fix him/”", "replace": "<i>Caramba!</i> But I will fix <i>him!</i>”"}
+{"find": "one stone!”:", "replace": "one stone!”"}
+{"find": "Champs Elysées has been rather extgeant", "replace": "Champs Élysées has been rather <i>exigeant</i>"}
+{"find": "months, She has", "replace": "months. She has"}

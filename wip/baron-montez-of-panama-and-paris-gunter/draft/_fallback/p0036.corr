@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\n32 \" BARON MONTEZ,\n\n", "replace": "[[page 32]]\n\n"}
+{"find": "adventurers of '49.", "replace": "adventurers of ’49."}
+{"find": "trust eZ muchacho diablo!”", "replace": "trust <i>el muchacho diablo!</i>”"}
+{"find": "“Tt is almost", "replace": "“It is almost"}
+{"find": "little todo. The", "replace": "little to do. The"}
+{"find": "with aguvardiente for", "replace": "with <i>aguardiente</i> for"}
+{"find": "muskets, machetes, or", "replace": "muskets, <i>machetes</i>, or"}
+{"find": "to the Zoboga,", "replace": "to the <i>Toboga</i>,"}
+{"find": "honest dargueros here,", "replace": "honest <i>barqueros</i> here,"}
+{"find": "our mzlateros—they", "replace": "our <i>mulateros</i>—they"}
+{"find": "but, demontos! we", "replace": "but, <i>demonios!</i> we"}
+{"find": "scoundrel. The police", "replace": "scoundrel. “The police"}
+{"find": "also. A Dios till", "replace": "also. <i>Á Dios</i> till"}
+{"find": "strong pu/gue and bad aguardiente,", "replace": "strong <i>pulque</i> and bad <i>aguardiente</i>,"}
+{"find": "the Calle de la Merced,", "replace": "the <i>Calle de la Merced</i>,"}

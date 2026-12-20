@@ -1,0 +1,21 @@
+{"find": "[[page ?]]", "replace": "[[page 178]]"}
+{"find": "178 BARON MONTEZ.\n\n", "replace": ""}
+{"find": "tented as he drives", "replace": "[[cont]]tented as he drives"}
+{"find": "there ate two", "replace": "there are two"}
+{"find": "“Tomorrow, oz ami.", "replace": "“To-morrow, <i>mon ami</i>."}
+{"find": "_ After dinner", "replace": "After dinner"}
+{"find": "her cher ami,", "replace": "her <i>cher ami</i>,"}
+{"find": "“JZ affair Larchmont.”", "replace": "“<i>l’affair Larchmont</i>.”"}
+{"find": "being. over,", "replace": "being over,"}
+{"find": "little posewse affects", "replace": "little <i>poseuse</i> affects"}
+{"find": "Fernando mo,", "replace": "Fernando <i>mio</i>,"}
+{"find": "It.is that", "replace": "It is that"}
+{"find": "Boulevard Malesherbes!", "replace": "<i>Boulevard Malesherbes!</i>"}
+{"find": "But Vl teach", "replace": "But I’ll teach"}
+{"find": "I-go back!", "replace": "I go back!"}
+{"find": "“T pray you", "replace": "“I pray you"}
+{"find": "Monsieur le Baron?”", "replace": "<i>Monsieur le Baron?</i>”"}
+{"find": "admirers!”..As", "replace": "admirers!” As"}
+{"find": "costume de theatre being", "replace": "<i>costume de theatre</i> being"}
+{"find": "face; -of which", "replace": "face; of which"}
+{"find": "Champs Elysées has", "replace": "Champs Élysées has"}

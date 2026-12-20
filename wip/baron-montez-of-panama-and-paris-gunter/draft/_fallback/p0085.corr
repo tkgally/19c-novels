@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 81]]"}
+{"find": "BARON MONTEZ. 8r\n\n", "replace": ""}
+{"find": "what he says.", "replace": "[[cont]]what he says."}
+{"find": "am,I think", "replace": "am, I think"}
+{"find": "a woman—’”", "replace": "a woman——”"}
+{"find": "forget Mr, Harry", "replace": "forget Mr. Harry"}
+{"find": "CHAPTER: IX.", "replace": "# Chapter IX."}
+{"find": "THE ANGEL OF THE BLIZZARD.", "replace": "[[subtitle]] The Angel of the Blizzard."}
+{"find": "‘That dear", "replace": "That dear"}
+{"find": "\n\n6\n", "replace": "\n"}

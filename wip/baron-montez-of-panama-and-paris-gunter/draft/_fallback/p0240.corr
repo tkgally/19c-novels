@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n236 BARON MONTEZ,\n\nthis day", "replace": "[[page 236]]\n\n[[cont]] this day"}
+{"find": "the Boulevard Malesherbes about one P.M.,", "replace": "the <i>Boulevard Malesherbes</i> about one <sc>p.m.</sc>,"}
+{"find": "the Pare Monceau,", "replace": "the <i>Parc Monceau</i>,"}
+{"find": "attendant donnes and nounous,", "replace": "attendant <i>bonnes</i> and <i>nounous</i>."}
+{"find": "\n\nNow, all taat Francois wrote", "replace": "\n\n[[break]]\n\nNow, all that François wrote"}
+{"find": "over Paris, You must", "replace": "over Paris. You must"}
+{"find": "very quictly!”", "replace": "very quietly!”"}
+{"find": "treated en princesse!”’ ‘Then he goes on eagerly, for he sees signs of refusal; “I beg— I entreat", "replace": "treated <i>en princesse!</i>” Then he goes on eagerly, for he sees signs of refusal: “I beg—I entreat"}
