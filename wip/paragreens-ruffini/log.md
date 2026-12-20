@@ -9,7 +9,7 @@ Eligibility: re-checked 2026-12-19 (per `data/queue.json`):
 - Rule 5: Published before 1914 (author died 1881; illustrator John Leech died 1864).
 
 ## Status
-Stage reached: Stage 1 (scan inspection, Drive cache, crops, draft batch prep) | Next step: Stage 2 (Pro drafting)
+Stage reached: Stage 2 complete (Pro drafting, normalized, verify batches prepared) | Next step: Stage 3 (Flash verification)
 
 ## Page map
 - `p0000`: colour card (`addToAccessFormats="false"`, hidden)
@@ -45,6 +45,7 @@ Drive cache: folder `1TaNhfkm6FJuy6sFQUcrweNXjF5-CSppS` (6 zip parts, 40.3 MB, u
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 | 2026-12-20 | — | 254 leaves | IA fetch, prep_pages, contact sheets, completeness check, Drive cache, image crops, draft batch prep |
+| Stage 2 | 2026-12-20 | Pro | 239 leaves (`p0008`–`p0246`) | 10 batches, 0 recitation blocks; `check-draft` 239/239; `normalize.py` updated 161 files; 10 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
