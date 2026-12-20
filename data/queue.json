@@ -4793,8 +4793,9 @@
    "images": 378,
    "setting": "Provincial England (cathedral and college town society)",
    "period": "1880s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-19: Rule 1: complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA with _jp2.zip (canonlucifernove00deli: 378 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–353 with 0 gaps, 133,873 OCR words, ending cleanly on p. 353 with “THE END.” and Gilbert and Rivington colophon). Rule 2: original English novel published in 1887 (London: Ward and Downey, 1 vol.; by John Douglas Delille). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“gathering round the organ such a number of sweet young girls” + “Rorke”: 0 hits). Rule 4: Open Library (OL12911063W) and Google Search show only the 1887 Ward and Downey edition; no post-1914 print edition or free digital reading text found. Rule 5: published before 1914 (pre-1914 rule met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-19: Rule 1: complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on IA with _jp2.zip (canonlucifernove00deli: 378 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 3–353 with 0 gaps, 133,873 OCR words, ending cleanly on p. 353 with “THE END.” and Gilbert and Rivington colophon). Rule 2: original English novel published in 1887 (London: Ward and Downey, 1 vol.; by John Douglas Delille). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“gathering round the organ such a number of sweet young girls” + “Rorke”: 0 hits). Rule 4: Open Library (OL12911063W) and Google Search show only the 1887 Ward and Downey edition; no post-1914 print edition or free digital reading text found. Rule 5: published before 1914 (pre-1914 rule met).",
+   "started": "2026-12-20"
   },
   {
    "slug": "baron-montez-of-panama-and-paris-gunter",
