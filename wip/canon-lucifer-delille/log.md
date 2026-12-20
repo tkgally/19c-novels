@@ -4,7 +4,7 @@ IA: `canonlucifernove00deli` (Fisher - University of Toronto; 378 leaves, 360 pp
 Eligibility: original English novel published in 1887 (London: Ward and Downey; Second edition, copyright 1887); complete 360 ppi University of Toronto scan with `_jp2.zip`.
 
 ## Status
-Stage reached: Stage 1 complete (scan checked, Drive cached, `cover.jpg` cropped, draft batches prepared) | Next step: Pro drafting (`wip/canon-lucifer-delille/draft/batches/batch-01.md`..`batch-15.md`)
+Stage reached: Stage 2 complete (363/363 Pro draft checked & normalized; 15 Flash verify batches prepared) | Next step: Flash second pass (`wip/canon-lucifer-delille/verify/batches/batch-01.md`..`batch-15.md`)
 
 ## Page map
 - `p0000`: colour card (`addToAccessFormats="false"`, `hidden_leaves`)
@@ -38,6 +38,7 @@ Scan check: all 10 contact sheets (`sheet-01.jpg`–`sheet-10.jpg`), 16 full-siz
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, prep, scan check, Drive cache, crops, draft prep) | 2026-12-20 | book-canon | p0000–p0377 (draft 5,7-9,11,13-15,17-371) | Clean 360 ppi Fisher/Toronto scan; 0 defects; 15 Drive parts; 15 draft batches |
+| Stage 2 (Pro draft check, normalize, verify prep) | 2026-12-20 | pro + book-canon | 5,7-9,11,13-15,17-371 (363 leaves) | 363/363 complete, 0 missing, 0 refused; 209 normalized; 15 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
