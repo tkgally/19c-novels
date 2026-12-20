@@ -4,7 +4,7 @@ IA: `philiprandolphta00mary` (Information and Library Science Library, Universit
 Eligibility: checked 2026-12-19 (`data/queue.json`): complete 500 ppi UNC scan with `_jp2.zip` (4 hidden/delete/color-card leaves at outer ends: 0, 183, 184, 185; continuous printed pagination pp. 6–177); original English historical novel published 1845 by D. Appleton & Co. (New York) and George S. Appleton (Philadelphia) under the pseudonym Mary Gertrude; no free digital reading edition elsewhere; no post-1914 trade/scholarly print edition; pre-1914 rule met.
 
 ## Status
-Stage reached: Stage 1 (scan inspection, Drive cache, image crops, Stage 2 batch prep) | Next step: Stage 2 Pro drafting
+Stage reached: Stage 2 complete (174/174 Pro draft normalized; 7 Stage 3 verify batches prepared) | Next step: Stage 3 Flash verification
 
 ## Page map
 - `p0000`: blank/delete (hidden)
@@ -33,6 +33,7 @@ Scan check: all 5 contact sheets (`sheet-01.jpg`–`sheet-05.jpg`), 14 full-size
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 prep | 2026-12-20 | randolph | 186 scanned / 174 to transcribe | IA fetch, greyscale prep, 5 contact sheets, 14 full-size leaves, pixel-extent scan, Drive cache, cover & frontispiece crops, draft batch prep |
+| Stage 2 draft | 2026-12-20 | Gemini Pro | 174/174 (`p0005,p0007-p0179`) | 7 batches, 0 recitation blocks, `check-draft` clean, `normalize.py` (130 files updated), 7 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
