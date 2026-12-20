@@ -4624,9 +4624,11 @@
    "images": 420,
    "setting": "England (country estates and London)",
    "period": "Late 18th century (c. 1770s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-19: original English epistolary novel published anonymously (“By a Lady”) in 1772 (London: Printed for T. Jones, 2 vols.). Complete, crisp 800 ppi Internet Archive Eighteenth-Century Collections scans of both volumes (bim_eighteenth-century_the-precipitate-choice-_lady_1772_1: 223 images, pp. [1]–216 ending cleanly “THE END OF VOL. I.”; _2: 197 images, pp. [1]–184 ending cleanly with final letter signed “CHARLES RIVERS.” followed by T. Jones circulating library catalog; 420 images total, _jp2.zip and _scandata.xml present for both; sampled middle of _djvu.txt confirms English epistolary novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL10308462W / OL10308421W) and Google searches (incl. quoted-phrase and reprint checks) show only 18th-century editions (1772, 1783) and modern POD scan replicas (2018), with no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-20"
+   "started": "2026-12-20",
+   "version": 1,
+   "published": "2026-12-20"
   },
   {
    "slug": "royal-legend-anon",
@@ -4670,9 +4672,11 @@
    "images": 228,
    "setting": "Yorkshire (Stanton-dale) and London (Westminster)",
    "period": "Early 19th century (c. 1820s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-19: original English domestic novel by Mrs. Barbara Hofland (1770–1844; first published London 1823), here in the 1828 American edition (Philadelphia: Published by Thomas T. Ash, No. 139, Chesnut-Street). Complete 300 ppi Library of Congress scan on Internet Archive (integritytale00hofl: 228 images, _jp2.zip and _scandata.xml present, _page_numbers.json shows continuous pages 4–209 ending cleanly “THE END.”; sampled middle of _djvu.txt confirms English prose novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page (which lists only HathiTrust page scans of other Hofland titles). Open Library (OL10597844W / OL38555122W) and Google searches (incl. quoted-phrase and reprint checks) show only 19th-century editions (1823–1834), with no post-1914 print edition or free digital reading text. Barbara Hofland (1770–1844) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-20"
+   "started": "2026-12-20",
+   "version": 1,
+   "published": "2026-12-20"
   },
   {
    "slug": "stolen-child-galt",

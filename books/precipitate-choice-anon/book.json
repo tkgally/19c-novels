@@ -1,0 +1,97 @@
+{
+ "id": "precipitate-choice-anon",
+ "version": 1,
+ "date": "2026-12-20",
+ "title": "The Precipitate Choice",
+ "subtitle": "or, The History of Lord Ossory and Miss Rivers",
+ "short_title": "The Precipitate Choice",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "T. and B. Jones",
+ "year": 1772,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "England and France",
+ "period": "1770s",
+ "subjects": [
+  "epistolary novel",
+  "marriage",
+  "courtship",
+  "eighteenth-century England"
+ ],
+ "summary": "Told in letters between friends and relatives in France and England, this two-volume epistolary novel follows the consequences of a hasty marriage. Sir Harry Richmond places his unruly daughter, Isabella, in the care of his brother-in-law, Charles Rivers, whose own daughter, Harriot, has been raised in a convent. When Lord Ossory meets both cousins in Paris, he marries the beautiful, scheming Isabella, only to realize too late that he loves the gentle Harriot. Back in England, Isabella’s intrigues with Monsieur La Fare, Mr. Rivers’s plans to marry Harriot to other suitors, and a plot against Harriot’s reputation drive the characters toward tragedy and a late reconciliation.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-precipitate-choice-_lady_1772_1",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-precipitate-choice-_lady_1772_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-precipitate-choice-_lady_1772_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "keep_hyphens": [
+  "p0129"
+ ],
+ "omitted_from_reading": "The half-titles, the title page of Volume II, and the publisher’s advertisements at the end of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) has been modernized to s throughout.",
+  "Running titles, printer’s signatures, and bottom-of-page catchwords have been omitted.",
+  "Because an automated recitation filter blocked direct model drafting on most pages, 340 of the 414 transcribed pages (p0007–p0051, p0063–p0076, p0097–p0101, p0125–p0126, p0142–p0222, p1002, p1004, and p1006–p1196) were drafted via local Tesseract OCR followed by Gemini Pro line-by-line corrections against the page scans, and all 414 pages were independently proofread against the scans by Gemini Flash."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-20",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1002",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1190",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s advertisements"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0004",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1006",
+   "title": "Volume II"
+  }
+ ]
+}

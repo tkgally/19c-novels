@@ -1,0 +1,79 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0013: …ern in the cop-|per mines, whic… (hyphen removed; check)
+            - hyphen join at p0037: … a well princi-|pled man, was t… (hyphen removed; check)
+            - hyphen join at p0061: …th due conveni-|ence: his son h… (hyphen removed; check)
+            - hyphen join at p0065: …ome bitter sar-|casm, or sweepi… (hyphen removed; check)
+            - hyphen join at p0075: …his compassion-|ate attendants … (hyphen removed; check)
+            - hyphen join at p0086: …ation was visi-|ble in her inge… (hyphen removed; check)
+            - hyphen join at p0123: …two little bot-|tles to the you… (hyphen removed; check)
+            - hyphen join at p0164: …,” said the mo-|nitor, “but, re… (hyphen removed; check)
+            - hyphen join at p0220: …ver valetudina-|rian, and of la… (hyphen removed; check)
+            - (and 27 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0159: page 148 after page 148 (p0158)
+            - p0185: page 175 after page 176 (p0184)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (14)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0013: unclosed “ (next block does not continue quotation): '“Francis, (your beloved father,) was sent for by express to '
+            - p0065: unclosed “ (next block does not continue quotation): '“That sincere hope, though it conveyed no part of its confid'
+            - p0088: closing ” with no opening “: 'Then where is the children’s money?” said Emily. “If you wil'
+            - p0094: closing ” with no opening “: 'To the surprise of the younger brother, James for some time '
+            - p0111: unclosed “ (next block does not continue quotation): '“It was Nelly that did the cap same as Miss taught her, and '
+            - p0111: closing ” with no opening “: 'Jonas Tims.”'
+            - p0113: unclosed “ (next block does not continue quotation): 'In the course of their meal he informed them that he now lod'
+            - p0163: closing ” with no opening “: 'The conversation was interrupted by the arrival of company, '
+            - p0178: unclosed “ (next block does not continue quotation): '“Well, well, now hear me out. From the hour she came under y'
+            - p0189: closing ” with no opening “: 'As a cry of sorrow had marked her parting, so a joyful screa'
+            - p0194: unclosed “ (next block does not continue quotation): '“Dear Emily,—Come to Dover-street the moment you receive thi'
+            - p0194: closing ” with no opening “: 'J. H.”'
+            - p0200: closing ” with no opening “: 'Lady Hornby returned to Emily, and Sir Joshua did read them,'
+            - p0222: unclosed “ (next block does not continue quotation): '“Dear Lady Hornby,” said Emily, hastily, “be assured that I '
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0013: “appaling” — “appalling” is common (160; a letter dropped or transposed?)
+            - p0110: “theer” — “there” is common (34477; a letter dropped or transposed?)
+            - p0110: “fouls” — “souls” is common (565)
+            - p0110: “becase” — “because” is common (5752; a letter dropped or transposed?)
+            - p0110: “humbel” — “humble” is common (1071; a letter dropped or transposed?)
+            - p0110: “offens” — “offense” is common (52; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …er of a clergyman in Yorkshire, goes to live with her uncle and aunt after her mothe…
+            - book.json summary: …he family to poverty in London, Emily refuses to abandon her aunt or compromise her princ…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0120: “MSS. with” in …Emily took the MSS. with a deep sigh; t…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: integrity-hofland v1 — 0 to fix, 0 waived; to look at: hyphen-joins 10, folios 2, quote-balance 14, rare-forms 6, serial-commas 2, lowercase-after-stop 1 — tools@29789e517 2026-12-20

@@ -1,0 +1,82 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (13)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0019: …ay—timid—blush-|ingly modest—fu… (hyphen removed; check)
+            - hyphen join at p0122: …iples, and out-|rageously virtu… (hyphen removed; check)
+            - hyphen join at p0127: … constant repe-|tition, and eve… (hyphen removed; check)
+            - hyphen join at p0130: …ence, the over-|flowings of my … (hyphen removed; check)
+            - hyphen join at p0160: …we meet, to re-|new the melanch… (hyphen removed; check)
+            - hyphen join at p0167: … are their dis-|positions suite… (hyphen removed; check)
+            - hyphen join at p0181: …h was their ex-|cuse. Mr. Willi… (hyphen removed; check)
+            - hyphen join at p1007: …ed, easily per-|suaded to desis… (hyphen removed; check)
+            - hyphen join at p1089: …ve bid an eter-|nal adieu to th… (hyphen removed; check)
+            - hyphen join at p1143: …emed to be con-|veying that dea… (hyphen removed; check)
+            - hyphen join at p1156: …e, and the vic-|tim of my fury;… (hyphen removed; check)
+            - hyphen join at p1167: …e seen them de-|cently, tho’ ve… (hyphen removed; check)
+            - (and 43 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p1007: page 2 after page 219 (p0222)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (2)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0052: unclosed “ (next block does not continue quotation): 'YOU curse your wife for obliging you, by her shameless condu'
+            - p0081: 2 quotations left open: 'YOUR presence here is absolutely necessary;—come and take th'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0002, p0004, p0005, p0006, p0007, p0008…); à (p0203, p0222); á (p0192)
+            - abbe: abbe (p0089, p0093, p0096, p0098, p1072); abbé (p0078, p0101, p0114, p0135)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (19)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0059: “setling” — “settling” is common (236; a letter dropped or transposed?)
+            - p0073: “injurous” — “injurious” is common (153; a letter dropped or transposed?)
+            - p0078: “apellation” — “appellation” is common (132; a letter dropped or transposed?)
+            - p0094: “mightly” — “mightily” is common (74; a letter dropped or transposed?)
+            - p0097: “accompained” — “accompanied” is common (1424; a letter dropped or transposed?)
+            - p0098: “peacebly” — “peaceably” is common (42; a letter dropped or transposed?)
+            - p0117: “faithfull” — “faithfully” is common (316; a letter dropped or transposed?)
+            - p0132: “sincerly” — “sincerely” is common (556; a letter dropped or transposed?)
+            - p0135: “spining” — “spinning” is common (62; a letter dropped or transposed?)
+            - p0145: “engrosed” — “engrossed” is common (318; a letter dropped or transposed?)
+            - p0175: “disolve” — “dissolve” is common (48; a letter dropped or transposed?)
+            - p0178: “peacefull” — “peacefully” is common (77; a letter dropped or transposed?)
+            - p0189: “awkardly” — “awkwardly” is common (81; a letter dropped or transposed?)
+            - p1030: “reasonble” — “reasonable” is common (473; a letter dropped or transposed?)
+            - p1084: “yeild” — “yield” is common (575; a letter dropped or transposed?)
+            - p1113: “disapointment” — “disappointment” is common (1250; a letter dropped or transposed?)
+            - p1157: “suport” — “support” is common (1495; a letter dropped or transposed?)
+            - p1165: “peirced” — “pierced” is common (175; a letter dropped or transposed?)
+            - p1169: “aproaching” — “approaching” is common (1068; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p1186→p1187: …And now farewel, | farewel, my angel…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: precipitate-choice-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 1, quote-balance 2, accents 2, rare-forms 19, catchwords 1 — tools@29789e517 2026-12-20
