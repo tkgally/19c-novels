@@ -4,7 +4,7 @@ IA: `integritytale00hofl` (The Library of Congress; 228 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-19 (from `data/queue.json`): original English domestic novel by Mrs. Barbara Hofland (1770–1844; first published London 1823), here in the 1828 Philadelphia edition (Thomas T. Ash, No. 139, Chesnut-street). Complete 300 ppi Library of Congress scan (`_jp2.zip`, `_scandata.xml`, `_djvu.txt`). No free digital reading edition elsewhere; no post-1914 print edition; author died >70 years ago.
 
 ## Status
-Stage reached: Stage 1 (scan verified, Drive cached, crops verified, draft batches prepared) | Next step: Pro drafting (`wip/integrity-hofland/draft/batches/batch-*.md`).
+Stage reached: Stage 2 (Pro draft 215/215 complete & normalized; 9 verify batches prepared) | Next step: Flash second-pass verification (`wip/integrity-hofland/verify/batches/batch-*.md`).
 
 ## Page map
 - `p0000` colour card (`access=false`, hidden)
@@ -35,6 +35,7 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`), 18 full-size
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-20 | Gemini Pro | 215/215 | 0 recitation blocks; `check-draft` 215/215 complete; `normalize.py` changed 163 files; 9 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
