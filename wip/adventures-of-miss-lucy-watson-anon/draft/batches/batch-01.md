@@ -7,16 +7,6 @@
 
 ## Pages in this batch
 
-- `p0000`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0000.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0000.txt`
-- `p0002`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0002.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0002.txt`
-- `p0004`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0004.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0004.txt`
-- `p0005`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0005.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0005.txt`
-- `p0006`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0006.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0006.txt`
-- `p0007`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0007.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0007.txt`
-- `p0008`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0008.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0008.txt`
-- `p0009`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0009.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0009.txt`
-- `p0010`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0010.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0010.txt`
-- `p0011`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0011.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0011.txt`
 - `p0012`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0012.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0012.txt`
 - `p0013`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0013.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0013.txt`
 - `p0014`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0014.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0014.txt`
@@ -32,3 +22,13 @@
 - `p0024`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0024.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0024.txt`
 - `p0025`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0025.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0025.txt`
 - `p0026`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0026.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0026.txt`
+- `p0032`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0032.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0032.txt`
+- `p0033`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0033.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0033.txt`
+- `p0034`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0034.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0034.txt`
+- `p0035`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0035.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0035.txt`
+- `p0036`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0036.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0036.txt`
+- `p0037`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0037.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0037.txt`
+- `p0038`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0038.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0038.txt`
+- `p0039`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0039.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0039.txt`
+- `p0040`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0040.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0040.txt`
+- `p0041`: image `/tmp/novels/adventures-of-miss-lucy-watson-anon/pages/p0041.jpg` -> write `/home/antigravity/tkgally/19c-novels/wip/adventures-of-miss-lucy-watson-anon/draft/p0041.txt`

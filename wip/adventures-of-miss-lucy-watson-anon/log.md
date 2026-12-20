@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_the-adventures-of-miss-l_1768` (Internet Archive / B
 Eligibility: Checked 2026-12-19: original English epistolary novel published anonymously in 1768 (London: Printed for W. Nicoll, at the Paper Mill, No. 51, in St. Paul’s Church Yard). Complete, crisp 800 ppi scan (pp. [1]–227, ending cleanly with `FINIS.` signed `P. Thomas`). No free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page; no post-1914 print edition (only 1768 and Gale ECCO POD scan replicas). Pre-1914 publication satisfies Rule 5.
 
 ## Status
-Stage reached: Stage 1 complete (IA fetch, completeness & visual checks, Google Drive cache, cover crop, initial `book.json`/`log.md`, Stage 2 draft batches prepared) | Next step: Stage 2 Gemini Pro drafting (`wip/adventures-of-miss-lucy-watson-anon/draft/batches/batch-01.md`–`batch-10.md`).
+Stage reached: Stage 2 complete (229/229 leaves drafted with Gemini Pro, 0 recitation blocks, normalized, 10 Flash verification batches prepared) | Next step: Stage 3 Gemini Flash verification (`wip/adventures-of-miss-lucy-watson-anon/verify/batches/batch-01.md`–`batch-10.md`).
 
 ## Page map
 - `p0000`: Half-title (*The Adventures of Miss Lucy Watson.*)
@@ -36,6 +36,7 @@ Scan check: All 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), 16 full-size
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, inspect, Drive cache, cover, draft prep) | 2026-12-19 | — | 243 scanned / 229 to transcribe | 7 zip parts (55.3 MB) uploaded to Drive subfolder `1VAf3dM0d1SE4SIiduAxW97xtQC1hYzXo`; 10 draft batches (`batch-01.md`–`batch-10.md`) prepared |
+| Stage 2 (Pro draft, normalize, verify prep) | 2026-12-20 | Gemini Pro | 229/229 | 0 missing, 0 recitation blocks; `normalize.py` updated 200 files; 10 verify batches (`batch-01.md`–`batch-10.md`) prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
