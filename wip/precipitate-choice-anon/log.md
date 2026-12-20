@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_the-precipitate-choice-_lady_1772_1` (Vol. I, 223 le
 Eligibility: 1772 English epistolary novel ("By a Lady"), 2 volumes, complete BIM scans on IA (`_jp2.zip`), no free digital reading edition or post-1914 print edition.
 
 ## Status
-Stage reached: Stage 1 (scans fetched, verified, cached to Drive, cover cropped, draft batches prepared) | Next step: Pro drafting.
+Stage reached: Stage 2a (draft complete: 74 direct Pro + 340 Tesseract/Pro fallback = 414/414 pages, normalized; 17 Flash verify batches prepared) | Next step: Flash second-pass proofreading.
 
 ## Page map
 - **Volume I (`p0000`–`p0222`, 223 leaves):**
@@ -22,10 +22,13 @@ Stage reached: Stage 1 (scans fetched, verified, cached to Drive, cover cropped,
 - Eighteenth-century printing with long `ſ`, running titles, printer’s signatures, and bottom-right catchwords; drafters must modernize long `ſ` to `s` and omit running titles, signatures, and catchwords.
 - No outer cover in scan; `images/cover.jpg` cropped from `--full` leaf `p0002` (Vol. I title page). No interior illustrations.
 - Publisher on both title pages is `T. and B. Jones` (London, 1772).
+- Direct Pro drafting hit recitation blocks after 74 pages; remaining 340 pages drafted via `tools/ocr_fallback.py` (local `tesseract` + Gemini Pro JSONL corrections, 0 skipped patches after fixing 10 minor find-string mismatches) and recorded in `draft/fallback.json`.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-20 | Gemini Pro | 74 | Direct Pro drafting before systematic recitation blocks |
+| Draft (fallback) | 2026-12-20 | Tesseract + Gemini Pro | 340 | `ocr_fallback.py` (10 tasks, 0 skipped patches after fixing 10 find-string mismatches); 414/414 complete; 30 files normalized |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
