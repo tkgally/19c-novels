@@ -1,0 +1,69 @@
+{
+ "id": "paragreens-ruffini",
+ "version": 1,
+ "date": "2026-12-20",
+ "title": "The Paragreens on a Visit to the Paris Universal Exhibition",
+ "subtitle": "",
+ "short_title": "The Paragreens",
+ "authors": [
+  {
+   "name": "Giovanni Ruffini",
+   "sort": "Ruffini, Giovanni",
+   "born": 1807,
+   "died": 1881
+  }
+ ],
+ "place": "New York and Edinburgh",
+ "publisher": "Dix, Edwards & Co.; Thomas Constable & Co.",
+ "year": 1857,
+ "volumes": 1,
+ "edition_statement": "First American edition, with illustrations by John Leech (first published Edinburgh, 1856)",
+ "setting": "London (Peckham) and Paris",
+ "period": "1855 (Paris Exposition Universelle)",
+ "subjects": [
+  "Paris Exposition Universelle (1855)",
+  "English tourists in France",
+  "comic novel",
+  "Victorian family life"
+ ],
+ "summary": "Mr. Sylvester Paragreen of Eden Villa, Peckham, takes his wife and four children to Paris for the Universal Exhibition of 1855, determined to see the sights without yielding an inch of his British self-importance. From a midnight bivouac in three hired carriages to encounters with French workmen, Parisian cafés, and a titled acquaintance whose motives prove less disinterested than they appear, the family’s holiday turns into a series of comic misadventures before their return home to Peckham.",
+ "source": {
+  "ia_identifier": "paragreensonvisi00ruff",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [0, 253]
+ },
+ "frontispiece": "p0008-1",
+ "ornaments": [
+  "p0246-1"
+ ],
+ "omitted_from_reading": "The copyright notice on the verso of the title page, the blank endpapers, and the blank backs of the inserted plates are in the JSON only; the frontispiece is displayed after the title page in the reading editions.",
+ "notes_on_text": [
+  "Transcribed from the 1857 Dix, Edwards & Co. (New York) and Thomas Constable & Co. (Edinburgh) edition, including the four full-page wood-engraved illustrations by John Leech (engraved by Swain: frontispiece p0008 and plates between pp. 28–29 at p0040, pp. 112–113 at p0125, and pp. 176–177 at p0191) and the “A Merry Christmas.” tailpiece on p. 230 (p0246). The two sideways landscape plates (p0040 and p0191) are rotated upright.",
+  "The title page prints “Edinburg” for “Edinburgh” in the imprint. Ten unmistakable printer’s errors (p0029 “direetion”, p0068 a stray closing quotation mark in “speaker.”)”, p0073 “privivileged”, p0074 “retnrns”, p0113 “had” for “at”, p0122 “where” for “were”, p0129 and p0147 “Mrs” without a period, p0214 “money-chauger”, and p0240 “swindIer”) are corrected and recorded in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-20",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright notice"
+  }
+ ]
+}

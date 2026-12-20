@@ -1,0 +1,106 @@
+{
+ "id": "young-traveller-hoare",
+ "version": 1,
+ "date": "2026-12-20",
+ "title": "The Young Traveller",
+ "subtitle": "Or, Adventures of Etienne in Search of His Father: A Tale for Youth",
+ "short_title": "The Young Traveller",
+ "authors": [
+  {
+   "name": "G. R. Hoare",
+   "sort": "Hoare, G. R."
+  }
+ ],
+ "place": "London",
+ "publisher": "Printed for J. Harris, corner of St. Paul’s Church-yard",
+ "year": 1812,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "France (Languedoc, Paris, and Toulon)",
+ "period": "1790s (French Revolution)",
+ "subjects": [
+  "French Revolution",
+  "filial devotion",
+  "escape and disguise",
+  "juvenile fiction"
+ ],
+ "summary": "Set during the French Revolution and preceded by a short historical introduction, G. R. Hoare’s 1812 tale for young readers follows Etienne, the sixteen-year-old son of the Marquis de M——. After his father is imprisoned in Paris and a revolutionary mob plunders the family chateau in Languedoc, Etienne disguises himself as a peasant boy and travels north through Nismes, Avignon, and Roane to the capital. In Paris he finds his father among prisoners being led to execution, helps him escape into hiding with a former servant, and guides him southward toward Toulon, where father, son, and Etienne’s tutor are eventually freed and sail to Lisbon and England. Geographical and historical footnotes accompany the narrative.",
+ "source": {
+  "ia_identifier": "youngtravelleror00hoariala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   158,
+   159,
+   160,
+   161
+  ]
+ },
+ "frontispiece": "p0008-1",
+ "keep_hyphens": [
+  "p0044"
+ ],
+ "omitted_from_reading": "The title-page verso printer’s imprint (p0010) is in the JSON only; no printed table of contents or publisher’s advertisements appear in the scan.",
+ "notes_on_text": [
+  "During primary drafting, automated recitation filters blocked direct full-page output on 136 of the 144 leaves (p0012–p0032 and p0037–p0151). Those pages were drafted via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan images (tools/ocr_fallback.py), and all 144 leaves were then independently proofread by Gemini Flash and verified.",
+  "Original 1812 spellings (including “suspence”, “dutchy”, “risque”, “Fontainbleau”, “Roane”, “Nismes”, “Shakspeare”, and “Œconomy”) and period punctuation are preserved as printed. Unmistakable compositor’s errors confirmed on magnified scan crops are marked with [[corr]] (8 corrections across p0018, p0050, p0056, p0077, and p0119)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-20",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s imprint"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Introduction"
+  },
+  {
+   "at": "p0021",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0038",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p0055",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p0078",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p0101",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p0124",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  }
+ ]
+}

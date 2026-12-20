@@ -1,9 +1,0 @@
-{"find": "[[page ?]]\n\nBARON MONTEZ. 247", "replace": "[[page 247]]"}
-{"find": "\n\nvery calm, for", "replace": "\n\n[[cont]] very calm, for"}
-{"find": "blow me to pieces!", "replace": "blow <i>me</i> to pieces!"}
-{"find": "machine ¢hat will blow me up! IV 18 DYNA- Mime oll 1S, DEATH 1:", "replace": "machine <i>that will blow me up</i>! <sc>it is dynamite</sc>! <sc>it is death</sc>!”"}
-{"find": "“IT 1S WHAT YOU SENT ME, YOU INFERNAL ASSASSIN!”’", "replace": "“<sc>It is what you sent me, you infernal assassin</sc>!”"}
-{"find": "grip of steel, And", "replace": "grip of steel. And"}
-{"find": "nitro-glycerine Now!", "replace": "nitro-glycerine <sc>now</sc>!"}
-{"find": "by Tuts!”", "replace": "by <sc>this</sc>!”"}
-{"find": "“Vou will remember", "replace": "“You will remember"}

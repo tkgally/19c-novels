@@ -1,9 +1,0 @@
-judge gemini-pro: 13 spots on 13 pages: {'verified': 8, 'draft': 4, 'neither': 1}
-p0019 #1 [verified, sure: medium] draft 'her thing is that degree' | verified 'her thing is, that degree' | judge reads 'her thing is, that degree'
-p0120 #1 [draft, sure: high] draft 'But where did you sup' | verified 'But did you sup' | judge reads 'But where did you sup'
-p0121 #1 [draft, sure: high] draft 'ever will!, I inclose' | verified 'ever will, I inclose' | judge reads 'ever will!, I inclose'
-p0126 #1 [draft, sure: high] draft 'necessity——we' | verified 'necessity—we' | judge reads 'necessity——we'
-p0166 #1 [draft, sure: high] draft 'ent to be so thoroughly miserable a' | verified 'ent to be so miserable a' | judge reads 'ent to be so thoroughly miserable a'
-p0175 #1 [verified, sure: medium] draft 'he swore a volley of' | verified 'he swore e volley of' | judge reads 'he swore e volley of'
-p0191 #1 [verified, sure: medium] draft 'harlton</sc>.' | verified 'harlton</sc>:' | judge reads 'harlton</sc>:'
-p0235 #1 [neither, sure: high] draft 'I Proceed, madam,' | verified 'I Proceeed, madam,' | judge reads 'I Proeeed, madam,'

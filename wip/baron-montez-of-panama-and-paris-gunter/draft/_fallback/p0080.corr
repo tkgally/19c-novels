@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 76]]"}
-{"find": "76 BARON MONTEZ,\n\n", "replace": ""}
-{"find": "both in full", "replace": "[[cont]]both in full"}
-{"find": "“Ves, sir,", "replace": "“Yes, sir,"}
-{"find": "But itis of this I wishtospeak", "replace": "But it is of this I wish to speak"}
-{"find": "Mrs, Delafield, I know", "replace": "Mrs. Delafield. I know"}
-{"find": "“T’ll do", "replace": "“I’ll do"}
-{"find": "“Tm afraid", "replace": "“I’m afraid"}
-{"find": "\n\n7.\n", "replace": "\n"}

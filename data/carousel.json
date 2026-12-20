@@ -6,6 +6,12 @@
    "height": 450,
    "sha256": "4284160093c96b53fc2b0adf22d8741be705da5802d08d382e63c0617fe7fdf0"
   },
+  "adventures-of-miss-lucy-watson-anon": {
+   "image": "title page",
+   "width": 256,
+   "height": 450,
+   "sha256": "d9500e6e9d2f1db8144a9c32fa121de4a67f8bd88a2ce07f079a4dcf7c634817"
+  },
   "almost-a-heroine-sheppard": {
    "image": "title page",
    "width": 262,
@@ -53,6 +59,12 @@
    "width": 293,
    "height": 450,
    "sha256": "b484c23779249917b3489d7654c28fa36f0d7d15f0abbb4d54d91c99cd895fc9"
+  },
+  "baron-montez-of-panama-and-paris-gunter": {
+   "image": "cover",
+   "width": 289,
+   "height": 450,
+   "sha256": "8faadade8b58cf44182cdbe5e191e189ef1aa881c3160f12c65f50ae2796cdac"
   },
   "barouche-driver-sedley": {
    "image": "title page",
@@ -888,6 +900,12 @@
    "height": 450,
    "sha256": "69efaa8ca153f965660b97e0da0cbebda81199dd8f1bfe3d63c6c77b4d7d9ecc"
   },
+  "paragreens-ruffini": {
+   "image": "title page",
+   "width": 262,
+   "height": 450,
+   "sha256": "f71a1cf9e1c57e055b05ce9565dc183963aaa119b4e0a255e746a80b49dfb615"
+  },
   "partners-three-mapes": {
    "image": "cover",
    "width": 283,
@@ -905,6 +923,12 @@
    "width": 269,
    "height": 450,
    "sha256": "909288b7496307fa757ebef982ceb2529bcb2058dacf56467c3dc852b1ef3f52"
+  },
+  "philip-randolph-mary-gertrude": {
+   "image": "title page",
+   "width": 267,
+   "height": 450,
+   "sha256": "fcf3208aa05b962ff686ba6e02b824d37f9ff39b94a58655908a2a2353576fe6"
   },
   "phoebe-owings": {
    "image": "cover",
@@ -1283,6 +1307,12 @@
    "width": 277,
    "height": 450,
    "sha256": "d8a9d9672d20ea5ff9f926d467536f42fdf03594a6d9d0091fd6f3a18597b8b2"
+  },
+  "young-traveller-hoare": {
+   "image": "title page",
+   "width": 269,
+   "height": 450,
+   "sha256": "e4eec95500b5cd8e53f91156c66f23cc1fcf84e9443c073cf163599c556970cf"
   }
  }
 }

@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 123]]"}
-{"find": "THE YOUNG TRAVELLER, 123\n\nthis grateful", "replace": "[[cont]] this grateful"}
-{"find": "of. it ;. thinking", "replace": "of it; thinking"}
-{"find": "sister's. *", "replace": "sister’s."}
-{"find": "toinform", "replace": "to inform"}
-{"find": "on thé", "replace": "on the"}
-{"find": "\n\nM2", "replace": ""}

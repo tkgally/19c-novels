@@ -1,7 +1,0 @@
-{"find": "[[page ?]]\n\nBARON MONTEZ, 253", "replace": "[[page 253]]"}
-{"find": "your income. I'll explain the financial part of it this evening. I've nailed everything—by your aid. “‘Yours most sincerely, HARRY LARCHMONT.\n\nP.S. Please, for my sake, put on the prettiest to-night. The great lawyer I told you of will call with me—upon your business.”", "replace": "<blockquote>\n[[cont]] your income. I’ll explain the financial part of it this evening. I’ve nailed everything—by your aid.\n\n[[center]] “Yours most sincerely,\n\n[[right]] H<sc>arry</sc> L<sc>archmont</sc>.\n\nP. S. Please, <i>for my sake</i>, put on the prettiest to-night. The great lawyer I told you of will call with me—upon your business.”\n</blockquote>"}
-{"find": "Barlow ?—he", "replace": "Barlow?—he"}
-{"find": "He's not so old", "replace": "He’s not so old"}
-{"find": "I'll put my best", "replace": "I’ll put my best"}
-{"find": "Montez ¢rousseau that are rather comme i faut, 1 imagine. I'll go at that ¢rousseau", "replace": "Montez <i>trousseau</i> that are rather <i>comme il faut</i>, I imagine. I’ll go at that <i>trousseau</i>"}
-{"find": "do double duty 1”", "replace": "do <i>double</i> duty!”"}

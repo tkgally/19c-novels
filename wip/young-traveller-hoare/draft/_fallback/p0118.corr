@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 98]]"}
-{"find": "98 THE YOUNG TRAVELLER.\n\nShe", "replace": "[[cont]] She"}
-{"find": "should make # safe", "replace": "should make it safe"}
-{"find": "Toulon * from", "replace": "Toulon[[fnref *]] from"}
-{"find": "* Toulon is", "replace": "[[fn *]] Toulon is"}

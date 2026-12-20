@@ -1,9 +1,0 @@
-{"find": "[[page ?]]\n\n20 BARON MONTEZ,\n\n", "replace": "[[page 20]]\n\n"}
-{"find": "to you, Sefior Montez,", "replace": "to you, Señor Montez,"}
-{"find": "present forme? Jia madre!", "replace": "present for me? <i>Mia madre!</i>"}
-{"find": "over, | cannot", "replace": "over, I cannot"}
-{"find": "“Ves,” returns Alice,", "replace": "“Yes,” returns Alice,"}
-{"find": "please Sefior Montez", "replace": "please Señor Montez"}
-{"find": "with a “nish”? of disgust,", "replace": "with a “pish” of disgust,"}
-{"find": "becomes acigar.", "replace": "becomes a cigar."}
-{"find": "gives astart of amazement, fora third", "replace": "gives a start of amazement, for a third"}

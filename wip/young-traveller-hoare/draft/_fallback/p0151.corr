@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 131]]"}
-{"find": "THE YOUNG TRAVELLER. 131\n\nis our imperative", "replace": "[[cont]] is our imperative"}
-{"find": "\n\nTHE END.\n\n", "replace": "\n\n[[center]] THE END.\n\n"}
-{"find": "H, Bryer, Printer, Bridge-Street, Blackfriars, London,", "replace": "[[center]] H. Bryer, Printer,\n\n[[center]] Bridge-Street, Blackfriars, London."}
-{"find": "\n\n=~", "replace": ""}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]\n\n100 BARON MONTEZ.\n\n", "replace": "[[page 100]]\n\n"}
-{"find": "\n\nnity; then Sally", "replace": "\n\n[[cont]] nity; then Sally"}
-{"find": "know a read swell", "replace": "know a <i>real</i> swell"}
-{"find": "“He is arelic of", "replace": "“He is a relic of"}
-{"find": "aunts, end uncles", "replace": "aunts, and uncles"}
-{"find": "with Mr, Harry", "replace": "with Mr. Harry"}
-{"find": "about a rea/ swell.", "replace": "about a <i>real</i> swell."}
-{"find": "Tam about to bid", "replace": "I am about to bid"}
-{"find": "nonsense!”’ I return,", "replace": "nonsense!” I return,"}

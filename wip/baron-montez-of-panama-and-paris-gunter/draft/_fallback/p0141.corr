@@ -1,6 +1,0 @@
-{"find": "[[page ?]]\n\nBARON MONTEZ. 137\n\n", "replace": "[[page 137]]\n\n"}
-{"find": "the young man. ‘Then he looks upon her and mutters:\n\n“You have no interest to betray me?” “Betray you?” she cries, “you who saved my life?\n\nj No, no, no!”", "replace": "[[cont]] the young man. Then he looks upon her and mutters: “You have no interest to betray me?”\n\n“Betray <i>you</i>?” she cries, “you who saved my life? No, no, no!”"}
-{"find": "character, ‘though", "replace": "character, though"}
-{"find": "a strong\n\n; one.”", "replace": "a strong one.”"}
-{"find": "die—for corrupting the youth of the country;", "replace": "die—<i>for corrupting the youth of the country</i>;"}
-{"find": "not Americans, Not that", "replace": "not Americans. Not that"}
