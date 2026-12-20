@@ -4742,9 +4742,11 @@
    "images": 304,
    "setting": "Newport (Rhode Island), Virginia, and Quebec",
    "period": "1750s (Seven Years’ War / French and Indian War)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-19: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (brandonorhundred00tiffiala: 304 images, _page_numbers.json continuous pp. 11–285 with 0 gaps, 88,536 OCR words, ending cleanly with Ch. XXXI on p. 285 followed by publisher ads). Rule 2: original English historical novel published in 1858 (New York: Stanford & Delisser, 1 vol.; by Osmond Tiffany, 1823–1895). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (lists only his Sacred Biography at HathiTrust), Wright American Fiction HTML, or Google quoted-phrase search (“But never shall I forget the harsh, bitter treatment I received”: 0 hits). Rule 4: Open Library (OL1620941W / OL13141971W / OL1620936W) and Google Search show only the 1858 Stanford & Delisser edition, 1970 Wright American Fiction microform (OL15170811M), and Kessinger POD scan replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-20"
+   "started": "2026-12-20",
+   "version": 1,
+   "published": "2026-12-20"
   },
   {
    "slug": "harvest-of-love-davis",

@@ -35,6 +35,7 @@
   "hidden_leaves": [302, 303, 304, 305]
  },
  "omitted_from_reading": "The printed table of contents and the publisher’s advertisements at the end of the volume are in the JSON only.",
+ "keep_hyphens": ["p0052"],
  "notes_on_text": [],
  "history": [
   {
@@ -48,7 +49,6 @@
   {"at": "p0005", "kind": "dedication", "title": "Dedication"},
   {"at": "p0007", "kind": "preface", "title": "Preface"},
   {"at": "p0011", "kind": "contents"},
-  {"at": "p0015", "kind": "chapter", "title": "Chapter I"},
   {"at": "p0293", "kind": "advertisements", "reading": false, "title": "Publisher’s Advertisements"}
  ]
 }
