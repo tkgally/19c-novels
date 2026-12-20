@@ -4784,9 +4784,11 @@
    "images": 304,
    "setting": "New York and England",
    "period": "Mid-to-late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-19: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (womanincasestory00turn: 304 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 12–286 with 0 gaps, 62,328 OCR words, ending cleanly with Ch. XXXIX and “THE END.” on p. 286). Rule 2: original English novel published in 1875 (New York: G. W. Carleton & Co. / London: Low, Son & Co., MDCCCLXXV, 1 vol.; by Miss Bessie A. Turner). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, Wright American Fiction HTML, or Google quoted-phrase search (“The future beckoned him with wide ambitions, in all of which John Hardy”: 0 hits). Rule 4: Open Library (OL13274218W / OL15358355W / OL11429282W) and Google Search show only 1875–1876 Carleton/Belford editions, 1970/1982 Wright & CIHM microforms, and University of Michigan Library Scholarly Publishing Office POD scan replicas (2006); no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-20"
+   "started": "2026-12-20",
+   "version": 1,
+   "published": "2026-12-20"
   },
   {
    "slug": "canon-lucifer-delille",
