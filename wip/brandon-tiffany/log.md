@@ -4,7 +4,7 @@ IA: `brandonorhundred00tiffiala` (University of California Libraries; 500 ppi; 3
 Eligibility: checked 2026-12-19 (see `data/queue.json`): 1858 original English novel (New York: Stanford & Delisser, 1 vol.), complete 500 ppi IA scan with `_jp2.zip`, no free digital reading edition elsewhere, no post-1914 print edition, pre-1914 author rule met (Osmond Tiffany, 1823–1895).
 
 ## Status
-Stage reached: Stage 1 (scan checked, Drive cached, cover cropped, draft batches prepared) | Next step: Pro drafting (`wip/brandon-tiffany/draft/batches/batch-*.md`).
+Stage reached: Stage 2a (Pro draft 292/292 checked and normalized; Flash verify batches prepared) | Next step: Flash second-pass proofreading (`wip/brandon-tiffany/verify/batches/batch-*.md`).
 
 ## Page map
 - `p0001`: front cover (blind-stamped dark cloth with `S&D` monogram, untitled)
@@ -33,6 +33,7 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`), 16 full-size
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-20 | Gemini Pro | 292 (`p0003`–`p0294`) | 12 batches, 0 recitation blocks, `check-draft` 292/292 complete, `normalize.py` changed 133 files. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
