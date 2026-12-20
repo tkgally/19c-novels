@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 26]]"}
+{"find": "\n\n26 THE YOUNG TRAVELLER.", "replace": ""}
+{"find": "himself on the bed, and endeavoured\n\nto court", "replace": "[[cont]] himself on the bed, and endeavoured to court"}
+{"find": "\n\n_ Undetermined how", "replace": "\n\nUndetermined how"}
+{"find": "he wandered. from the window", "replace": "he wandered from the window"}

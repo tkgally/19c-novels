@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 36]]"}
+{"find": "\n\n36 THE YOUNG TRAVELLER.", "replace": ""}
+{"find": "Montpellier * to Lyons +,", "replace": "[[cont]] Montpellier[[fnref *]] to Lyons[[fnref †]],"}
+{"find": "\n\n* Montpellier is", "replace": "\n\n[[fn *]] Montpellier is"}
+{"find": "\n\n+ Lyons was, before the revolution, the _gecond city", "replace": "\n\n[[fn †]] Lyons was, before the revolution, the second city"}

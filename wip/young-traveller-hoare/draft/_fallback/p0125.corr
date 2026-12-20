@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 105]]"}
+{"find": "¢\n\nTHE YOUNG TRAVELLER. 105\n\nsome food", "replace": "[[cont]] some food"}
+{"find": "didneither", "replace": "did neither"}
+{"find": "im conscious ‘Innocence,", "replace": "in conscious innocence,"}
+{"find": "with hum=, ble confidence", "replace": "with humble confidence"}
+{"find": "Maker, firm. ly convinced", "replace": "Maker, firmly convinced"}
+{"find": "was ‘so debilitated", "replace": "was so debilitated"}
+{"find": "Etienne dveaded every", "replace": "Etienne dreaded every"}

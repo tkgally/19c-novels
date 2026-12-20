@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 128]]"}
+{"find": "128. THE YOUNG TRAVELLER.\n\n", "replace": ""}
+{"find": "them ‘over", "replace": "them over"}
+{"find": "through\n\n_ the Straits", "replace": "through the Straits"}
+{"find": "Gibraltar *,", "replace": "Gibraltar[[fnref *]],"}
+{"find": "enteredthe Tagus t+ with", "replace": "entered the Tagus[[fnref †]] with"}
+{"find": "* The Straits", "replace": "[[fn *]] The Straits"}
+{"find": "and: take", "replace": "and take"}
+{"find": "to the\n\nEnglish,", "replace": "to the English,"}
+{"find": "the*attack", "replace": "the attack"}
+{"find": "France and\n\n1 Bh? 7; Bie? IER. f: ote Tagus", "replace": "France and Spain.\n\n[[fn †]] Tagus"}
+{"find": "Portugal,\n\nempties", "replace": "Portugal, empties"}

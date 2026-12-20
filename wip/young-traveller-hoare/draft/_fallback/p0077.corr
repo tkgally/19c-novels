@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 57]]"}
+{"find": "THE YOUNG TRAVELLER. 5?\n\n", "replace": ""}
+{"find": "and proceed on foot", "replace": "[[cont]]and proceed on foot"}
+{"find": "one who, inspired bim", "replace": "one who inspired him"}
+{"find": "the Di-_ ligence,", "replace": "the Diligence,"}
+{"find": "Fon-~ tainblean", "replace": "Fontainbleau"}
+{"find": "Dijon * and Auxerre t.", "replace": "Dijon[[fnref *]] and Auxerre[[fnref †]]."}
+{"find": "from. immediate", "replace": "from immediate"}
+{"find": "* Dijon in Burgundy is ‘now included. in the department of Cole dor and is celebratéd for its wine.", "replace": "[[fn *]] Dijon in Burgundy is now included in the department of Cole d’or and is celebrated for its wine."}
+{"find": "+ Auxerre is situated in a department os the same name on the Yanne.", "replace": "[[fn †]] Auxerre is situated in a department of the same name on the Yanne."}
+{"find": "\n\n4", "replace": ""}

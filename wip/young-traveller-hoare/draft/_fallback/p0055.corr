@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 35]]"}
+{"find": "\n\nTHE YOUNG TRAVELLER. 36", "replace": ""}
+{"find": "\n\nCHAPTER III.", "replace": "\n\n# Chapter III."}
+{"find": "* Seriez-vous insensible au malheur d’un fils *« qui cherche son pére?\n\n« Je cours, avec les méme dangers que lui, ‘¢ pour apprendre ou il est.??\n\nTélémagues °\n\n+ Ee", "replace": "<blockquote>\n“Seriez-vous insensible au malheur d’un fils qui cherche son père? Je cours, avec les même dangers que lui, pour apprendre où il est.”\n[[right]] <i>Télémaque</i>.\n</blockquote>"}
+{"find": "Arrer walking", "replace": "A<sc>fter</sc> walking"}
+{"find": "began to. feel fatigued, and determined té rést", "replace": "began to feel fatigued, and determined to rest"}
+{"find": "by the hoise of a carriage", "replace": "by the noise of a carriage"}

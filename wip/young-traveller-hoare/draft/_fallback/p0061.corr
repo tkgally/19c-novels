@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 41]]"}
+{"find": "\n\nTHE YOUNG TRAVELLER. 41", "replace": ""}
+{"find": "“put the subject", "replace": "[[cont]] but the subject"}
+{"find": "the inn. ‘The traveller", "replace": "the inn. The traveller"}
+{"find": "city he ‘was going. Q", "replace": "city he was going."}
+{"find": "could derive: so much", "replace": "could derive so much"}
+{"find": "the misery of © his fellow", "replace": "the misery of his fellow"}
+{"find": "the placid Rhone*", "replace": "the placid Rhone[[fnref *]]"}
+{"find": "\n\n* The Rhone is a very large river which _ rises in Switzerland, passes through the lake\n\nof Constance, and running towards the —\n\nsouth, falls into the Mediterranean, BS via\n\n* j ae my", "replace": "\n\n[[fn *]] The Rhone is a very large river which rises in Switzerland, passes through the lake of Constance, and running towards the south, falls into the Mediterranean."}

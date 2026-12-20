@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 127]]"}
+{"find": "THE YOUNG TRAVELLER. 127\n\nrender", "replace": "[[cont]] render"}
+{"find": "countrymen,\n\n‘The", "replace": "countrymen.\n\nThe"}
+{"find": "would’ be", "replace": "would be"}
+{"find": "is ‘so variable,", "replace": "is so variable,"}
+{"find": "at Lisbon *,", "replace": "at Lisbon[[fnref *]],"}
+{"find": "making’ enquiries", "replace": "making enquiries"}
+{"find": "vessel’ bound", "replace": "vessel bound"}
+{"find": "1793. 3", "replace": "1793."}
+{"find": "* Lisbon,", "replace": "[[fn *]] Lisbon,"}
+{"find": "invalids” during", "replace": "invalids during"}
+{"find": "account ofthe mild. ness", "replace": "account of the mildness"}
+{"find": "climate. -z", "replace": "climate."}

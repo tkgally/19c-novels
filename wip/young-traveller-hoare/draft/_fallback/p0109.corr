@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 89]]"}
+{"find": "a THE YOUNG TRAVELLER. 89\n\nplace,", "replace": "[[cont]] place,"}
+{"find": "Loire *, in", "replace": "Loire[[fnref *]], in"}
+{"find": "* The Loire", "replace": "[[fn *]] The Loire"}
+{"find": "the northwest, falls", "replace": "the north-west, falls"}
+{"find": "\n\n135", "replace": ""}

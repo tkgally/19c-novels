@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 58]]"}
+{"find": "48 THE YOUNG TRAVELLER.\n\n", "replace": ""}
+{"find": "CHAPTER IV.", "replace": "# Chapter IV."}
+{"find": "« © judgment! thou art fled to brutish beasts, *¢ And men have lost their’reason.”” Shakspeare.", "replace": "<verse>\n“O judgment! thou art fled to brutish beasts,\nAnd men have lost their reason.”\n</verse>\n\n[[right]] <i>Shakspeare.</i>"}
+{"find": "** But clear and inward I descry the path\n\nOf duty; nor shall any fraud entice,\n\n‘* Or force compel me, not to persevere\n\n*¢ In my determined purpose.” W. Richardson.", "replace": "<verse>\n“But clear and inward I descry the path\nOf duty; nor shall any fraud entice,\nOr force compel me, not to persevere\nIn my determined purpose.”\n</verse>\n\n[[right]] <i>W. Richardson.</i>"}
+{"find": "\n\ni\n\n", "replace": "\n\n"}
+{"find": "Te Diligetice", "replace": "T<sc>he</sc> Diligence"}
+{"find": "their ‘passports", "replace": "their passports"}

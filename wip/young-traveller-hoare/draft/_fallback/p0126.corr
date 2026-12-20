@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 106]]"}
+{"find": "106 THE YOUNG TRAVELLER.\n\nexpire", "replace": "[[cont]] expire"}
+{"find": "to,excite the", "replace": "to excite the"}
+{"find": "that respeci, yet", "replace": "that respect, yet"}
+{"find": "expiring parent. A month", "replace": "expiring parent.\n\nA month"}

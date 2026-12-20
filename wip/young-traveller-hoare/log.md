@@ -4,7 +4,7 @@ IA: `youngtravelleror00hoariala` (University of California Libraries / UCLA; 160
 Eligibility: checked 2026-12-19 (per `data/queue.json`): original English juvenile novel published in 1812 (London: Printed for J. Harris, corner of St. Paul’s Church-yard); complete 600 ppi UCLA scan with `_jp2.zip`; not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page; no post-1914 real print edition (only POD scan replicas). Publication before 1914 satisfies Rule 5.
 
 ## Status
-Stage reached: Stage 1 (scan verified, Drive cached, crops verified, draft batches prepared) | Next step: Stage 2 Pro draft batches (`p0008`–`p0151`, 6 batches)
+Stage reached: Stage 2 complete (144/144 drafted: 8 Pro direct + 136 `ocr_fallback.py`, normalized; 6 verify batches prepared) | Next step: Stage 3 Flash verification (`batch-01.md`–`batch-06.md`)
 
 ## Page map
 - `p0001`: marbled front cover (no title)
@@ -33,11 +33,13 @@ Scan check: all 4 contact sheets (`sheet-01.jpg`–`sheet-04.jpg`), 14 full-size
 - `images/p0008-1.jpg`: cropped from full-colour frontispiece (`p0008`), linked via `frontispiece: "p0008-1"`.
 - Draft range set to `8-151` (144 leaves: frontispiece, title page, verso, Introduction pp. [iii]–xii, Chapters I–VI pp. [1]–131).
 - Modern round `s` throughout (no long `ſ`); geographical/historical footnotes (`*`, `†`) appear throughout the text; epigraphs carry running left-margin quotation marks.
+- Recitation filter hit on `p0012` and `p0037` during direct Pro drafting; routed all 136 remaining leaves (`p0012`–`p0032`, `p0037`–`p0151`) through `tools/ocr_fallback.py` (Tesseract `--psm 4 -l eng` + 6 Pro JSONL correction subagents), applied with 0 skipped patches.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, prep, scan check, Drive cache, crops, draft prep) | 2026-12-20 | hoare | p0001–p0161 (text p0008–p0151) | Clean 600 ppi UCLA scan; 0 issues |
+| Stage 2 (Pro direct + `ocr_fallback.py`) | 2026-12-20 | pro + tesseract | p0008–p0151 (144 leaves) | 8 direct (`p0008`–`p0011`, `p0033`–`p0036`) + 136 fallback (`p0012`–`p0032`, `p0037`–`p0151`); 0 skipped patches; 144/144 complete |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

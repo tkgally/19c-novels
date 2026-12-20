@@ -1,0 +1,5 @@
+{"find": "THE\n\nYOUNG TRAVELLER.", "replace": "[[center]] THE YOUNG TRAVELLER."}
+{"find": "CHAPTER I.", "replace": "# Chapter I."}
+{"find": "‘¢ When wealth to virtuous hands is giv’n, ** It blesses like the dew of Heaven:\n\n*€ Like Heav’n it hears the orphans cries: ‘* And wipes the tears from widows eyes.””", "replace": "<verse>\n“When wealth to virtuous hands is giv’n,\nIt blesses like the dew of Heaven:\nLike Heav’n it hears the orphans cries:\nAnd wipes the tears from widows eyes.”\n</verse>"}
+{"find": "‘T'ae Marquis", "replace": "T<sc>he</sc> Marquis"}
+{"find": "of his twe = -", "replace": "of his two"}

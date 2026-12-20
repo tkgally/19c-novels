@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 30]]"}
+{"find": "\n\n30 THE YOUNG TRAVELLER.", "replace": ""}
+{"find": "soon as possible", "replace": "[[cont]] soon as possible"}
+{"find": "of the ‘capital,", "replace": "of the capital,"}
+{"find": "proceed to Nismes*", "replace": "proceed to Nismes[[fnref *]]"}
+{"find": "way to Jurin},", "replace": "way to Jurin[[fnref †]],"}
+{"find": "\n\n* Nismes.", "replace": "\n\n[[fn *]] Nismes."}
+{"find": "\n\n+ Jurin.", "replace": "\n\n[[fn †]] Jurin."}
+{"find": "Po, andis now", "replace": "Po, and is now"}

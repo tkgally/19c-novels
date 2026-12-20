@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 90]]"}
+{"find": "90 THE YOUNG TRAVELLER,\n\nrejoiced,", "replace": "[[cont]] rejoiced,"}
+{"find": "that his - father", "replace": "that his father"}
+{"find": "the great- - est kindness", "replace": "the greatest kindness"}
+{"find": "and feeling* that", "replace": "and feeling that"}
+{"find": "which the had", "replace": "which he had"}
+{"find": "their journey.. He", "replace": "their journey. He"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 27]]"}
+{"find": "\n\nTHE YOUNG TRAVELLER. 27", "replace": ""}
+{"find": "of the building. ‘Alarmed,", "replace": "[[cont]] of the building. Alarmed,"}
+{"find": "and descending\n\nthe private stair-case, he bent his\n\nD2\n\n7", "replace": "and descending the private stair-case, he bent his"}

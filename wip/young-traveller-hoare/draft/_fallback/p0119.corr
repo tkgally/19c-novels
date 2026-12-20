@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 99]]"}
+{"find": "THE YOUNG TRAVELLER. 99\n\nhe hoped", "replace": "[[cont]] he hoped"}
+{"find": "liberally: rewarded", "replace": "liberally rewarded"}
+{"find": "for hee hospitality", "replace": "for her hospitality"}
+{"find": "entrusted te her care. : | They", "replace": "entrusted to her care.\n\nThey"}
+{"find": "of great strength,", "replace": "[[fn cont]] of great strength,"}
+{"find": "\n\nK2", "replace": ""}

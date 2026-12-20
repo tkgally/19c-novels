@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 43]]"}
+{"find": "—\n\nTHE YOUNG TRAVELLER. 43\n\n", "replace": ""}
+{"find": "fear and anxiety", "replace": "[[cont]]fear and anxiety"}
+{"find": "carriage; he still. preserved", "replace": "carriage, he still preserved"}
+{"find": "never, speaking. but", "replace": "never speaking but"}
+{"find": "Atlength,", "replace": "At length,"}
+{"find": "Vienne *,", "replace": "Vienne[[fnref *]],"}
+{"find": "some’ wine, and haviny", "replace": "some wine, and having"}
+{"find": "in. payment.", "replace": "in payment."}
+{"find": "uncommon; sight", "replace": "uncommon sight"}
+{"find": "* Vienne is a considerable town in the\n\ndepartment of Isere, situated to the south of\n\nLyons.", "replace": "[[fn *]] Vienne is a considerable town in the department of Isere, situated to the south of Lyons."}

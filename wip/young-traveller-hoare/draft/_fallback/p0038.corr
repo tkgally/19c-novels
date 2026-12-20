@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n/ i.\n\n18 THE YOUNG TRAVELLER.", "replace": "[[page 18]]"}
+{"find": "CHAPTER II.", "replace": "# Chapter II."}
+{"find": "** As the branches of a tree return their sap to the root from. whence it arose, as a ‘* river poureth his streams to the sea, where ** his spring was supplied; so the heart ofa *“grateful man delighteth in returning a ** benefit received.”’\n\nEconomy of Human Life.", "replace": "<blockquote>\n“As the branches of a tree return their sap to the root from whence it arose, as a river poureth his streams to the sea, where his spring was supplied; so the heart of a grateful man delighteth in returning a benefit received.”\n[[right]] <i>Œconomy of Human Life.</i>\n</blockquote>"}
+{"find": "For two hours", "replace": "F<sc>or</sc> two hours"}

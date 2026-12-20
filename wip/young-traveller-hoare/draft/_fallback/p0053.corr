@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 33]]"}
+{"find": "\n\nTHE YOUNG TRAVELLER. 33", "replace": ""}
+{"find": "Lord the homely food", "replace": "[[cont]] Lord the homely food"}
+{"find": "at thesame time", "replace": "at the same time"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "42 THE YOUNG TRAVELLER.\n\n", "replace": ""}
+{"find": "ble river", "replace": "[[cont]]ble river"}
+{"find": "which. borders", "replace": "which borders"}
+{"find": "having. been", "replace": "having been"}
+{"find": "too’ great", "replace": "too great"}
+{"find": "young traveller\n\nagain - ‘took the little ioe which.", "replace": "young traveller again took the little food which"}

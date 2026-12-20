@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 130]]"}
+{"find": "130 THE YOUNG TRAVELLER,\n\nbeen obliged", "replace": "[[cont]] been obliged"}
+{"find": "“Many years", "replace": "Many years"}
+{"find": "elapsed ‘since", "replace": "elapsed since"}
+{"find": "so~ ciety", "replace": "society"}
+{"find": "in’a full age “like as a ~ shock", "replace": "in a full age “like as a shock"}
+{"find": "The Marguis", "replace": "The Marquis"}
+{"find": "comfortable’ old", "replace": "comfortable old"}
+{"find": "heartfelt ‘satisfaction", "replace": "heartfelt satisfaction"}
+{"find": "he’ used,", "replace": "he used,"}
+{"find": "to\" preserve", "replace": "to preserve"}
+{"find": "that it |", "replace": "that it"}

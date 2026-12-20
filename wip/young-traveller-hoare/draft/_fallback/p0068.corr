@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 48]]"}
+{"find": "48 THE YOUNG TRAVELLER. he might", "replace": "[[cont]]he might"}
+{"find": "replied that _ he had", "replace": "replied that he had"}
+{"find": "where sleep _ soon", "replace": "where sleep soon"}
+{"find": "\n\nthe", "replace": ""}

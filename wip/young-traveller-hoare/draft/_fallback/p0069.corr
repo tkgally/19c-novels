@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 49]]"}
+{"find": "~\n\nTHE YOUNG TRAVELLER. 49\n\n", "replace": ""}
+{"find": "thanks to the giver", "replace": "[[cont]]thanks to the giver"}
+{"find": "afterwards: dismissed", "replace": "afterwards dismissed"}
+{"find": "near Roane* on the banks | of the Loire. he", "replace": "near Roane[[fnref *]] on the banks of the Loire."}
+{"find": "approaching’ Lyons,", "replace": "approaching Lyons,"}
+{"find": "* Roane is a commercial. town, to the west of Lyons, in the department of the ‘Rhone and Loire.", "replace": "[[fn *]] Roane is a commercial town, to the west of Lyons, in the department of the Rhone and Loire."}
+{"find": "\n\nF", "replace": ""}

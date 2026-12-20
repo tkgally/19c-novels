@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 100]]"}
+{"find": "100 THE YOUNG TRAVELLER,\n\n.\n\nToulon:", "replace": "[[cont]] Toulon:"}
+{"find": "usual __ precautions", "replace": "usual precautions"}
+{"find": "entered the “city;", "replace": "entered the city;"}
+{"find": "Aris- *‘tocrat,", "replace": "Aristocrat,"}
+{"find": "* Pray what", "replace": "Pray what"}
+{"find": "“the Diligence so suddenly ut * Vienne?”", "replace": "the Diligence so suddenly at Vienne?”"}
+{"find": "patriot rontinued,", "replace": "patriot continued,"}
+{"find": "suppose, you.", "replace": "suppose, you"}
+{"find": "\n\n/", "replace": ""}
