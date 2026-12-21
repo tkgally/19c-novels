@@ -1,0 +1,61 @@
+{
+  "id": "thrice-through-the-furnace-little",
+  "version": 1,
+  "date": "2026-12-21",
+  "title": "Thrice Through the Furnace",
+  "subtitle": "A Tale of the Times of the Iron Hoof",
+  "short_title": "Thrice Through the Furnace",
+  "authors": [
+    {
+      "name": "Sophia L. Little",
+      "sort": "Little, Sophia L.",
+      "born": 1799,
+      "died": 1893
+    }
+  ],
+  "place": "Pawtucket, R.I.",
+  "publisher": "A. W. Pearce, Printer",
+  "year": 1852,
+  "edition_statement": "First edition",
+  "setting": "The American South and New England",
+  "period": "Early 1850s",
+  "subjects": [
+    "slavery",
+    "Fugitive Slave Law",
+    "abolitionism",
+    "Quakers",
+    "escape"
+  ],
+  "summary": "Written in the autumn following the passage of the Fugitive Slave Law of 1850, Sophia L. Little’s abolitionist novel follows Gilbert, an enslaved young man in the American South, and his sister Marian as they seek freedom after their mother’s death. Aided by the Quaker Jonas Freeman, his daughter Aimee, and fellow captives Sybil, Jasmyn, and Cornelia, they confront plantation cruelty, separation, imprisonment, and slave-catchers before finding refuge in the North.",
+  "source": {
+    "ia_identifier": "thricethroughfur00littiala",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": []
+  },
+  "omitted_from_reading": "The copyright page is in the JSON only; the cloth covers, blank endpapers, and colour target cards are omitted.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-21",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0009",
+      "kind": "preface",
+      "title": "To the Reader"
+    }
+  ]
+}
