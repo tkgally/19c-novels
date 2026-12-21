@@ -1,0 +1,62 @@
+{
+ "id": "baronet-corner",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "The Baronet: A Novel",
+ "subtitle": "",
+ "short_title": "The Baronet",
+ "authors": [
+  {
+   "name": "Julia Corner",
+   "sort": "Corner, Julia",
+   "born": 1798,
+   "died": 1875
+  }
+ ],
+ "place": "London",
+ "publisher": "Smith, Elder and Co.",
+ "year": 1834,
+ "volumes": 1,
+ "edition_statement": "First edition (The Library of Romance, Vol. X, edited by Leitch Ritchie)",
+ "setting": "England (London and country estates in Derbyshire)",
+ "period": "Early 19th century (c. 1830s)",
+ "subjects": [
+  "English society",
+  "courtship",
+  "country estates",
+  "family secrets"
+ ],
+ "summary": "Published in 1834 as the tenth volume of Leitch Ritchie’s Library of Romance, Julia Corner’s novel The Baronet follows Sir Charles Freemantle, a wealthy young baronet who professes indifference to marriage, and the social circle around Lord Bransby’s family in London and Derbyshire. Louise Bransby’s playful anonymous correspondence with Sir Charles sets in motion a series of misunderstandings alongside the quieter courtship of her brother Lionel, the arrival from India of the young Ousselin Vance, and the ambitions of rival suitors and fashionable relatives.",
+ "source": {
+  "ia_identifier": "baronetnovel00cornrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The bound-in front publisher’s catalogue, the series title page, and the publisher’s advertisement for Volume XI at the end of the volume are in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0031",
+   "kind": "front",
+   "reading": false,
+   "title": "Series Title Page"
+  },
+  {
+   "at": "p0033",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0346",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s Advertisement"
+  }
+ ]
+}
