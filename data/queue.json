@@ -4968,9 +4968,11 @@
    "images": 386,
    "setting": "Philadelphia, New York, and Wallabout Bay (HMS Jersey)",
    "period": "American Revolutionary War (1778–1781)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-21: Rule 1: complete 300 ppi Library of Congress scan on IA with _jp2.zip (dalrympleromance00fran: 386 images, 0 _scandata.xml Deletes, 86,052 OCR words, bracketed folios [3]–[371] ending cleanly with Ch. XIX and Author’s Notes on p. [371]). Rule 2: original English historical novel published in 1904 (New York: James Pott & Company, 1 vol.; by Mary Cornelia Francis). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search (“living and the dead slept together” + “Dalrymple” + “Francis”: 0 hits). Rule 4: Open Library (OL228962W) and Google Search show only the 1904 James Pott & Company edition; no post-1914 print edition or free digital reading text found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "slug": "ashes-of-incense-cranston",
