@@ -16,20 +16,26 @@
   "year": 1886,
   "edition_statement": "First edition",
   "setting": "Mississippi, Tennessee, and California",
-  "period": "Post-Civil War United States (1870s–1880s)",
+  "period": "1870s–1880s",
   "subjects": [
     "American South",
     "California",
     "courtship",
     "travel"
   ],
-  "summary": "Initial metadata placeholder; to be written from the verified text before publication.",
+  "summary": "Stanley Huntingdon, the younger son of a Mississippi planter’s widow, loses his first fiancée, Lena Redmond, through a misunderstanding and a forged letter, and leaves the South after financial reverses to start over in California. Taking up carpentry in San Francisco with his friend Raines, he is sent to repair the Santa Clara Valley estate of Colonel Ellswaith, where he meets the colonel’s niece, Irene, debates Southern and Northern politics, and encounters a reclusive Spaniard who turns out to be his long-lost uncle. After a near-fatal accident, an inheritance, and reconciliation, Stanley returns to Mississippi with Irene.",
   "source": {
     "ia_identifier": "stanleyhuntingdo00wils",
     "contributor": "The Library of Congress",
     "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285]
   },
-  "notes_on_text": [],
+  "keep_hyphens": [
+    "p0093",
+    "p0151"
+  ],
+  "notes_on_text": [
+    "In the Internet Archive copy, three misbound duplicate leaves of pages 6–8 appear before the title page; they are omitted here, as pages 6–8 appear in their proper place following page 5."
+  ],
   "history": [
     {
       "version": 1,
@@ -44,7 +50,7 @@
     },
     {
       "at": "p0009",
-      "kind": "front",
+      "kind": "preface",
       "title": "Preface"
     }
   ]
