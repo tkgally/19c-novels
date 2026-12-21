@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 15]]"}
-{"find": "CHAPTER III THE INEVITABLE YOUNG MAN", "replace": "# Chapter III\n\n[[subtitle]] The Inevitable Young Man"}
-{"find": "In due course of time", "replace": "I<sc>n</sc> due course of time"}
-{"find": "white crépe frock", "replace": "white <i>crêpe</i> frock"}
-{"find": "Duchess,’ made", "replace": "Duchess,” made"}
-{"find": "her début in", "replace": "her <i>début</i> in"}
-{"find": "“T really don’t know", "replace": "“I really don’t know"}
-{"find": "full of compunetion", "replace": "full of compunction"}
-{"find": "\n\n15", "replace": ""}

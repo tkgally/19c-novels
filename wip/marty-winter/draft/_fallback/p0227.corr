@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 215]]"}
-{"find": "BROUGHT TOGETHER 215\n\nresponse.", "replace": "[[cont]] response."}
-{"find": "You won't object,", "replace": "You won’t object,"}
-{"find": "“Not into the parloir,", "replace": "“Not into the <i>parloir</i>,"}
-{"find": "not into the parloir.", "replace": "not into the <i>parloir</i>."}
-{"find": "between the parloir and", "replace": "between the <i>parloir</i> and"}
-{"find": "through the refectoire.", "replace": "through the <i>refectoire</i>."}
-{"find": "a chauffeur in", "replace": "a <i>chauffeur</i> in"}
-{"find": "Soitis, I thought", "replace": "So it is. I thought"}

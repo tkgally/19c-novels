@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 230]]"}
-{"find": "CHAPTER XXX A DIFFICULT PATIENT", "replace": "# Chapter XXX\n\n[[subtitle]] A Difficult Patient"}
-{"find": "It was just eight o'clock", "replace": "I<sc>t</sc> was just eight o’clock"}
-{"find": "off my hands,”", "replace": "off my hands.”"}
-{"find": "and the chauffeur was", "replace": "and the <i>chauffeur</i> was"}
-{"find": "“T? Why don’t", "replace": "“I? Why don’t"}
-{"find": "“Td rather not.", "replace": "“I’d rather not."}
-{"find": "\n\n230", "replace": ""}

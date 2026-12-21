@@ -1,4 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 20]]"}
-{"find": "20 MARTY\n\n", "replace": ""}
-{"find": "something in Punch that", "replace": "something in <i>Punch</i> that"}
-{"find": "the beaw monde and", "replace": "the <i>beau monde</i> and"}

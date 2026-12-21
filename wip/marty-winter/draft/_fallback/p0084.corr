@@ -1,6 +1,0 @@
-{"find": "[[page ?]]\n\nCHAPTER, xX FAMILY FEELING\n\n", "replace": "[[page 72]]\n\n# Chapter X\n[[subtitle]] Family Feeling\n\n"}
-{"find": "WHEN Mrs Piers", "replace": "W<sc>hen</sc> Mrs Piers"}
-{"find": "“§ second-hand", "replace": "“A second-hand"}
-{"find": "“JT don’t exactly propose to marry", "replace": "“I don’t exactly <i>propose</i> to marry"}
-{"find": "“I am going to marry", "replace": "“I am <i>going</i> to marry"}
-{"find": "\n\n72", "replace": ""}

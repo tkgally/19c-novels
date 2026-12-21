@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 27]]"}
-{"find": "A NEW CLIENT 27,\n\n", "replace": ""}
-{"find": "me can do everything", "replace": "[[cont]] me can do everything"}
-{"find": "“No, ’'m not;", "replace": "“No, I’m not;"}
-{"find": "anything— never did.", "replace": "anything—never did."}
-{"find": "“T meant your constitution,”", "replace": "“I meant your constitution,”"}
-{"find": "“T can find out.", "replace": "“I can find out."}
-{"find": "But Ican learn.", "replace": "But I can learn."}
-{"find": "\n\n”", "replace": ""}

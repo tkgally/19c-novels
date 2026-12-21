@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\n234 MARTY\n\na short time", "replace": "[[page 234]]\n\n[[cont]] a short time"}
-{"find": "“Tt is the nurse", "replace": "“It is the nurse"}
-{"find": "“JT don’t want a nurse. You can do quite well for\n\nmo” “No, no,” said Marty. “I was quite well able to\n\ntake charge until", "replace": "“I don’t want a nurse. You can do quite well for me.”\n\n“No, no,” said Marty. “I was quite well able to take charge until"}
-{"find": "at all. Iam only", "replace": "at all. I am only"}
-{"find": "‘‘And a very nasty", "replace": "“And a very nasty"}
-{"find": "and you'll soon be", "replace": "and you’ll soon be"}
-{"find": "“Thats all right.", "replace": "“That’s all right."}
-{"find": "“T told your mother", "replace": "“I told your mother"}

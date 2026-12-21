@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 210]]"}
-{"find": "210 MARTY\n\ngood.", "replace": "[[cont]] good."}
-{"find": "I'll do my best", "replace": "I’ll do my best"}
-{"find": "I won't do.", "replace": "I won’t do."}
-{"find": "I'll do anything", "replace": "I’ll do anything"}
-{"find": "Monsieur LAbbé.”", "replace": "Monsieur l’Abbé.”"}
-{"find": "He wouldn't understand", "replace": "He wouldn’t understand"}
-{"find": "Il work for you, I'll slave for you. And you'll keep", "replace": "I’ll work for you, I’ll slave for you. And you’ll keep"}
-{"find": "as worldlywise as", "replace": "as worldly-wise as"}

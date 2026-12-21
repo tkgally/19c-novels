@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 212]]"}
-{"find": "212 MARTY\n\nthe two years", "replace": "[[cont]] the two years"}
-{"find": "over the freshturned fields", "replace": "over the fresh-turned fields"}
-{"find": "to the second déeuner.", "replace": "to the second <i>déjeuner</i>."}
-{"find": "the second déewner was", "replace": "the second <i>déjeuner</i> was"}

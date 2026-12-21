@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 302]]"}
-{"find": "302 MARTY\n\n", "replace": ""}
-{"find": "across the cowr,", "replace": "across the <i>cour</i>,"}
-{"find": "“Tm glad", "replace": "“I’m glad"}
-{"find": "yes, 1 was", "replace": "yes, I was"}
-{"find": "Ionly warned", "replace": "I only warned"}
-{"find": "THE END", "replace": "[[center]] THE END"}
-{"find": "Colston & Coy. Limited, Printers, Edinburgh.", "replace": "[[center]] <i>Colston & Coy. Limited, Printers, Edinburgh.</i>"}
