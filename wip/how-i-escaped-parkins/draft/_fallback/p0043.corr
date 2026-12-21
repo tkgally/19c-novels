@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 37]]"}
-{"find": "HOW 1 ESCAPED. 37\n\n", "replace": ""}
-{"find": "have loved—", "replace": "[[cont]] have loved—"}
-{"find": "that my country", "replace": "that <i>my</i> country"}
-{"find": "be your country— but now,’—here", "replace": "be <i>your</i> country—but now,”—here"}
-{"find": "as if filled, with", "replace": "as if filled with"}
-{"find": "“Ves, It has", "replace": "“Yes. It has"}
-{"find": "heart! I'll make", "replace": "heart! I’ll make"}
-{"find": "on one side or the other for", "replace": "on <i>one side or the other</i> for"}

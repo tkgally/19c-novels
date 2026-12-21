@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 39]]"}
-{"find": "HOW I ESCAPED, 39\n\n", "replace": ""}
-{"find": "T knew I had no time to lose, and made my arrange-\n\nments hurriedly.", "replace": "I knew I had no time to lose, and made my arrangements hurriedly."}
-{"find": "gave mea haughty,", "replace": "gave me a haughty,"}
-{"find": "away. ‘Twice Laura", "replace": "away. Twice Laura"}
-{"find": "saw Laura's graceful form. clad", "replace": "saw Laura’s graceful form, clad"}
-{"find": "commanding ‘the district", "replace": "commanding the district"}
-{"find": "from my\n\nfriend Bee,", "replace": "from my friend Bee,"}
-{"find": "“TIEADQUARTERS DEPARTMENT S. C.,,GA., AND FLA,, CHARLESTON, April 1, 1863.\n\n“My Dear Bryanr: I have just learned the news that you are to be ordered to take active service with the Confederacy. “As to the legality of this order, there can, of course, be no doubt, you having remained two years within our borders after the time allowed for the departure of aliens, You have probably been permitted to remain in", "replace": "<blockquote>\n[[right]] “H<sc>eadquarters</sc> D<sc>epartment</sc> S. C., G<sc>a</sc>., <sc>and</sc> F<sc>la</sc>.,\n[[right]] C<sc>harleston</sc>, <i>April</i> 1, 1863.\n“M<sc>y</sc> D<sc>ear</sc> B<sc>ryant</sc>: I have just learned the news that you are to be ordered to take active service with the Confederacy. As to the legality of this order, there can, of course, be no doubt, you having remained two years within our borders after the time allowed for the departure of aliens. You have probably been permitted to remain in\n</blockquote>"}

@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 45]]"}
-{"find": "HOW I ESCAPED. 45\n\n", "replace": ""}
-{"find": "the chamber I knew", "replace": "[[cont]] the chamber I knew"}
-{"find": "founda string", "replace": "found a string"}
-{"find": "Ina flash", "replace": "In a flash"}
-{"find": "alone in Graham,", "replace": "alone in Graham."}
-{"find": "CHAPTER, Vil; THE PROVOST MARSHAL,", "replace": "# Chapter VI.\n\n[[subtitle]] The Provost Marshal."}
-{"find": "A FEW minutes", "replace": "A <sc>few</sc> minutes"}

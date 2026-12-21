@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\n162 HOW I ESCAPED,\n\n", "replace": "[[page 162]]\n\n"}
-{"find": "SAVANNAH, GA., Aug. I, 1864. My DEAR BRYANT: Your letter", "replace": "<blockquote>\n[[right]] S<sc>avannah</sc>, GA., <i>Aug.</i> 1, 1864.\n\nM<sc>y</sc> D<sc>ear</sc> B<sc>ryant</sc>: Your letter"}
-{"find": "All Ican tell", "replace": "All I can tell"}
-{"find": "sent to me. Hoping you are", "replace": "sent to me.\n\nHoping you are"}
-{"find": "I am, Yours, sincerely, STUART BEE.", "replace": "I am,\n\n[[right]] Yours, sincerely,\n[[right]] S<sc>tuart</sc> B<sc>ee</sc>.\n</blockquote>"}

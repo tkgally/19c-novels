@@ -1,0 +1,64 @@
+{
+ "id": "how-i-escaped-parkins",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "How I Escaped",
+ "subtitle": "A Novel",
+ "short_title": "How I Escaped",
+ "authors": [
+  {
+   "name": "W. H. Parkins",
+   "sort": "Parkins, W. H."
+  }
+ ],
+ "place": "London and New York",
+ "publisher": "Ward, Lock, and Co.",
+ "year": 1889,
+ "volumes": 1,
+ "setting": "South Carolina, North Carolina, East Tennessee, and Georgia",
+ "period": "1860–1865 (American Civil War)",
+ "subjects": [
+  "American Civil War",
+  "Unionists in the Confederacy",
+  "Escape narratives",
+  "South Carolina",
+  "North Carolina"
+ ],
+ "summary": "At the outbreak of South Carolina’s secession in December 1860, Lawrence Bryant, a northern railroad engineer working near Columbia, is engaged to Laura Peyton, the daughter of a prominent southern judge. Refusing to serve the Confederacy, Bryant is pursued by a jealous rival and Confederate detectives, forced into labor on the fortifications of Charleston Harbor, and driven to flee north across the Blue Ridge Mountains into East Tennessee before returning during Sherman’s campaign to rescue his wife and child.",
+ "source": {
+  "ia_identifier": "howiescapednovel00park_0",
+  "contributor": "University of Toronto",
+  "hidden_leaves": [
+   0,
+   201
+  ]
+ },
+ "omitted_from_reading": "The half-title and the printed table of contents are in the JSON only; the front and back publisher’s advertisements are omitted.",
+ "notes_on_text": [
+  "Eight unmistakable printer’s errors in the 1889 edition have been corrected and marked in the text (p. 5 “mav” → “may”; p. 12 stray opening quotation mark before “You see”; p. 39 “form. clad” → “form, clad”; p. 51 “almos tmade” → “almost made”; p. 81 missing opening quotation mark before “Remember,”; p. 88 stray comma after “the fort.”; p. 105 missing closing quotation mark after “sister?”; p. 158 “occurences” → “occurrences”).",
+  "Because body pages triggered an automated recitation filter during direct drafting, 169 of the 180 transcribed pages (p0010, p0014–p0031, and p0037–p0186) were drafted via local Tesseract OCR followed by Gemini Pro line-by-line JSONL correction against the page scans, and all 180 pages then underwent an independent Gemini Flash second pass and blind Gemini Pro judging."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  }
+ ]
+}
