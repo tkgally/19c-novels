@@ -1,0 +1,75 @@
+{
+ "id": "martyred-fool-murray",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "The Martyred Fool",
+ "subtitle": "A Novel",
+ "short_title": "The Martyred Fool",
+ "authors": [
+  {
+   "name": "David Christie Murray",
+   "sort": "Murray, David Christie",
+   "born": 1847,
+   "died": 1907
+  }
+ ],
+ "place": "New York",
+ "publisher": "Harper & Brothers",
+ "year": 1895,
+ "volumes": 1,
+ "edition_statement": "First American edition",
+ "setting": "Australia (Koollala), London, and Paris",
+ "period": "1879–1893",
+ "subjects": [
+  "anarchism",
+  "Australia",
+  "Paris",
+  "political radicalism",
+  "class conflict"
+ ],
+ "summary": "Set in Australia and Paris between 1879 and 1893, David Christie Murray’s novel follows Evan Rhys from an impoverished childhood in the bush settlement of Koollala to his adult life as a young journalist and chemist in Paris. After his embittered Welsh father’s feud with a local squire ends in murder and execution, Evan is taken up by a wealthy French nobleman, the Comte de Montmeillard, who educates him in Europe. Fourteen years later, disillusioned with privilege and drawn to the Russian exile Boris Petrovna, Evan joins an anarchist circle whose plots force him to choose between loyalty to his benefactor and his revolutionary oath.",
+ "source": {
+  "ia_identifier": "martyredfoolnove00murr",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   281,
+   282,
+   283,
+   284,
+   285
+  ]
+ },
+ "keep_hyphens": [
+  "p0133"
+ ],
+ "omitted_from_reading": "The copyright page, the printed table of contents, and the publisher’s advertisements at the end of the volume are omitted from the reading editions (the copyright page and contents remain in the JSON).",
+ "notes_on_text": [
+  "Leaves p0009–p0273 (265 pages) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, then proofread independently by Gemini Flash and verified by blind Pro judging and scan-crop checks.",
+  "Six unmistakable printer’s errors (a shifted space on p. 37, a wrong letter on p. 52, a dropped letter on p. 247, and commas at the end of sentences on pp. 192, 243, and 253) are corrected in the reading editions and recorded with their printed readings in the JSON.",
+  "Original spellings, the American orthography of the 1895 Harper edition (such as “mustached,” “wofully,” “any thing,” and “good-by”), dialect forms, and French phrases are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents"
+  }
+ ]
+}

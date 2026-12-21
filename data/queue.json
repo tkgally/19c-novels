@@ -4930,9 +4930,11 @@
    "images": 284,
    "setting": "Australia (Koollala), London, and Paris",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-21: Rule 1: complete 400 ppi University of California (CDL) scan on IA with _jp2.zip (martyredfoolnove00murr: 284 images, 0 internal _scandata.xml Deletes, _page_numbers.json continuous pp. 6–265 with 0 gaps, 86,541 OCR words, ending cleanly with “THE END” at 99.0% followed by Harper ads). Rule 2: original English novel published in 1895 (New York: Harper & Brothers, 1 vol., copyright 1894; by David Christie Murray, 1847–1907). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv; PG hosts other Murray works only), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (lists other Murray works only), or Google quoted-phrase search (“plant of the journal was confiscated by the state” + “Martyred Fool” / “Murray”: 0 hits). Rule 4: Open Library (OL1491226W) and Google Search show only the 1895 Harper edition and modern POD scan replicas (British Library Historical Print Editions); no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "slug": "marty-winter",
