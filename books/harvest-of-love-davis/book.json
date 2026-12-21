@@ -1,0 +1,79 @@
+{
+ "id": "harvest-of-love-davis",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "The Harvest of Love",
+ "subtitle": "A Story for the Home Circle",
+ "short_title": "The Harvest of Love",
+ "authors": [
+  {
+   "name": "Minnie S. Davis",
+   "sort": "Davis, Minnie S.",
+   "born": 1835,
+   "died": 1927
+  }
+ ],
+ "place": "Boston",
+ "publisher": "A. Tompkins",
+ "year": 1860,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Oakville (Connecticut River Valley), Philadelphia, and New York",
+ "period": "Mid-19th century",
+ "subjects": [
+  "Domestic fiction",
+  "New England",
+  "Orphans",
+  "Family life",
+  "Kindness"
+ ],
+ "summary": "In the New England village of Oakville on the Connecticut River, the orphaned boy Clinton Forrest is shunned as unruly until Dr. Clement’s young daughter Elmina, her family, and the schoolteacher Josephine Lee treat him with steady kindness. Taken into the Clement household and later sent to Philadelphia as a merchant’s clerk, Clinton faces a rival’s false accusation before finding unexpected relatives. After Dr. Clement’s death, Elmina becomes governess in her wealthy aunt’s New York home, where she meets Clinton again—now known as Ned Lincoln—and contends with the pride of her cousin Lauretta Fay, family grief, and a search for Josephine’s estranged brother.",
+ "source": {
+  "ia_identifier": "harvestoflovesto00davi",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   9,
+   10,
+   271
+  ]
+ },
+ "frontispiece": "p0008-1",
+ "keep_hyphens": [
+  "p0092",
+  "p0179",
+  "p0212"
+ ],
+ "omitted_from_reading": "The copyright and stereotyper’s imprint leaf and the printed table of contents are in the JSON only.",
+ "notes_on_text": [
+  "Because direct transcription of some leaves triggered an automated recitation filter, 19 of the 257 transcribed leaves (p0061–p0079) were drafted via local Tesseract OCR corrected against the page scans by Gemini Pro, and then proofread independently by Gemini Flash."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0012",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright and imprint"
+  },
+  {
+   "at": "p0013",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  }
+ ]
+}

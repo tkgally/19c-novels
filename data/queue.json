@@ -4762,9 +4762,11 @@
    "images": 272,
    "setting": "New England",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-19: Rule 1: complete 500 ppi University of Illinois Urbana-Champaign scan on IA with _jp2.zip (harvestoflovesto00davi: 272 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 8–256 with 0 gaps, 73,865 OCR words, ending cleanly on p. 256). Rule 2: original English domestic novel published in 1860 (Boston: A. Tompkins, 1 vol., copyright 1859; by Minnie S. Davis, b. 1835). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource (biographical entry in Woman of the Century only), Faded Page, Penn Online Books Page, A Celebration of Women Writers, Wright American Fiction HTML, or Google quoted-phrase search (“honor and peace dwell with them, and love, unaltered and undimmed”: 0 hits). Rule 4: Open Library (OL26196495W) and Google Search show only the 1860 A. Tompkins edition, 1970 Wright American Fiction microform (OL53624228M), and modern POD leather-bound replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "slug": "on-the-border-gilmore",
