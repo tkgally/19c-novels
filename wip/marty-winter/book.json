@@ -1,0 +1,67 @@
+{
+ "id": "marty-winter",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "Marty",
+ "subtitle": "A Novel",
+ "short_title": "Marty",
+ "authors": [
+  {
+   "name": "John Strange Winter",
+   "sort": "Winter, John Strange",
+   "born": 1856,
+   "died": 1911
+  }
+ ],
+ "place": "London",
+ "publisher": "F. V. White & Co. Ltd.",
+ "year": 1903,
+ "volumes": 1,
+ "edition_statement": "Fifth edition",
+ "setting": "London and Paris",
+ "period": "Early 1900s",
+ "subjects": [
+  "marriage",
+  "class differences",
+  "London",
+  "Paris",
+  "convent schools"
+ ],
+ "summary": "Set in London and near Paris at the turn of the twentieth century, John Strange Winter’s novel follows Marty Benyon, the lively young daughter of a widow who supports her family by running a second-hand dress business in Rosediamond Road. Marty marries George Etherington, a Government official whose mother and married sister Effie resent the match on social grounds. After overhearing remarks that she has harmed her husband’s prospects, Marty slips away to France under an assumed name and finds work at a convent school in Vitreuil, where a motor-car accident later brings her husband’s relatives back into her path.",
+ "source": {
+  "ia_identifier": "martynovel00wint",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   0,
+   329,
+   330,
+   331,
+   332,
+   333
+  ]
+ },
+ "omitted_from_reading": "The half-title, the printed table of contents, and the publisher’s advertisements at the end of the volume are omitted from the reading editions (the printed table of contents remains in the JSON).",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "front",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ]
+}
