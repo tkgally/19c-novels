@@ -1,0 +1,60 @@
+{
+  "id": "isabella-gray-anon",
+  "version": 1,
+  "date": "2026-12-21",
+  "title": "Isabella Gray",
+  "subtitle": "A Novel",
+  "short_title": "Isabella Gray",
+  "authors": [
+    {
+      "name": "Anonymous",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "Charles Desilver",
+  "year": 1858,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "New York City, Brooklyn, Cincinnati, and New Orleans",
+  "period": "1850s",
+  "subjects": [
+    "domestic life",
+    "music teaching",
+    "courtship",
+    "New York City"
+  ],
+  "summary": "Published anonymously as “By a Lady” in 1858, Isabella Gray follows a young woman and her widowed mother after family losses force them from Cincinnati to Brooklyn and New York City, where Isabella supports them by giving music lessons while navigating rival suitors and intercepted correspondence.",
+  "source": {
+    "ia_identifier": "isabellagraynove00phil",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [
+      0,
+      283
+    ]
+  },
+  "omitted_from_reading": "The printed table of contents is in the JSON only; the publisher’s advertisements at the end of the volume are omitted.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-21",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0007",
+      "kind": "preface",
+      "title": "Preface"
+    },
+    {
+      "at": "p0009",
+      "kind": "contents"
+    }
+  ]
+}
