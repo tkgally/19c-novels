@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 177]]"}
-{"find": "ENTRE DEUX FEUX, 177\n\n", "replace": ""}
-{"find": "““Indeed!", "replace": "“Indeed!"}
-{"find": "**Neither do I", "replace": "“Neither do I"}
-{"find": "“Tf we are not", "replace": "“If we are not"}
-{"find": "“‘T have no objection", "replace": "“I have no objection"}
-{"find": "**« Trust not to one night’s ice, to spring-day snow, To serpent’s slumber, or to maiden’s vow; For heart of woman turneth like a wheel, And ’neath the snowy breast doth falsehood dyvell.’”", "replace": "<verse>\n“‘Trust not to one night’s ice, to spring-day snow,\nTo serpent’s slumber, or to maiden’s vow;\nFor heart of woman turneth like a wheel,\nAnd ’neath the snowy breast doth falsehood dwell.’”\n</verse>"}
-{"find": "\n\n8* -", "replace": ""}

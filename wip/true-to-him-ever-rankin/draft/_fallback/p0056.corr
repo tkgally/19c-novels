@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 50]]"}
-{"find": "50 AN ADVENTURE BY MOONLIGHT\n\nbuffalo robes", "replace": "[[cont]] buffalo robes"}
-{"find": "the pistolin his pocket,", "replace": "the pistol in his pocket,"}
-{"find": "with his _, heavy weight.", "replace": "with his heavy weight."}
-{"find": "corner of ~\n\nthe room,", "replace": "corner of the room,"}
-{"find": "‘Had we not", "replace": "“Had we not"}
-{"find": "Graham, “‘that creature", "replace": "Graham, “that creature"}
-{"find": "‘* They would", "replace": "“They would"}

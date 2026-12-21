@@ -1,0 +1,68 @@
+{
+ "id": "true-to-him-ever-rankin",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "True to Him Ever",
+ "subtitle": "A Novel",
+ "short_title": "True to Him Ever",
+ "authors": [
+  {
+   "name": "Fannie W. Rankin",
+   "sort": "Rankin, Fannie W."
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. W. Carleton & Co.",
+ "year": 1874,
+ "volumes": 1,
+ "setting": "Seabright, Tremount Hall (Lake Champlain), and Hazelhurst (northeastern United States)",
+ "period": "1870s",
+ "subjects": [
+  "courtship",
+  "family life",
+  "New York",
+  "New Jersey"
+ ],
+ "summary": "Published under the initials F. W. R. and attributed to Fannie W. Rankin, True to Him Ever follows sisters Maud, Ethel, and Bessie Tremount and their circle of New York friends—lawyers Cecil Graham and Harold Kingsland, cousin Tom Clayton, Guy Ashton, and Louise Preston—from a summer stay at Seabright, New Jersey, to winter holidays at Tremount Hall near Lake Champlain. While proud Maud and Kingsland work through their mutual resistance toward marriage, Ethel and Graham are separated by a misunderstanding over Graham’s young ward Daisy Dudley, leading to illness, a fatal steamboat accident, and a quiet return to Hazelhurst.",
+ "source": {
+  "ia_identifier": "truetohimevernov00rank",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   305
+  ]
+ },
+ "omitted_from_reading": "The copyright verso and the printed table of contents are in the JSON only.",
+ "notes_on_text": [
+  "Published on the title page as “By F. W. R.”; attributed to Fannie W. Rankin in the Library of Congress catalogue.",
+  "Twenty unmistakable printer’s errors have been corrected in the reading editions; the JSON records both printed and corrected forms.",
+  "Two hundred and thirty-six pages (p0029–p0035, p0037–p0059, p0070–p0084, p0100–p0109, p0113–p0134, p0137, p0139–p0296) were drafted via local Tesseract OCR corrected against the scan by Gemini Pro after hitting automated recitation filters, then independently proofread by Gemini Flash and adjudicated by Gemini Pro like the rest of the volume."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright notice and printer’s imprint"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  }
+ ]
+}

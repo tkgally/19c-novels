@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 229]]"}
-{"find": "\nTHE FISHING PARTY. 229\n", "replace": ""}
-{"find": "Clayton lately,", "replace": "[[cont]] Clayton lately,"}
-{"find": "what can he teach", "replace": "what can <i>he</i> teach"}
-{"find": "‘‘He can teach", "replace": "“He can teach"}
-{"find": "“‘T’m ashamed", "replace": "“I’m ashamed"}
-{"find": "‘« Then you", "replace": "“Then you"}
-{"find": "the Horzcon swiftly", "replace": "the <i>Horicon</i> swiftly"}

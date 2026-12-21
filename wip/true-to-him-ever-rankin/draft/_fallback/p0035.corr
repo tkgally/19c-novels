@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 29]]"}
-{"find": "SEABRIGHT, 29\n\nin this little nook.", "replace": "[[cont]] in this little nook."}
-{"find": "**T have been", "replace": "“I have been"}
-{"find": "“©Oh!", "replace": "“Oh!"}
-{"find": "*“Why do you ask?”", "replace": "“Why do you ask?”"}
-{"find": "‘« Because", "replace": "“Because"}
-{"find": "“« Please", "replace": "“Please"}
-{"find": "‘Maud, I waited here purposely fofyou.", "replace": "“Maud, I waited here purposely for you."}
-{"find": "return? ,As he", "replace": "return? As he"}

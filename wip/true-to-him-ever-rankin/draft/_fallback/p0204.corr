@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 198]]"}
-{"find": "198: WHAT ETHEL THINKS.\n\n", "replace": ""}
-{"find": "and I am constantly", "replace": "[[cont]] and I am constantly"}
-{"find": "angelic, Iam on", "replace": "angelic, I am on"}
-{"find": "““You poor afflicted", "replace": "“You poor afflicted"}
-{"find": "‘‘Follow your own", "replace": "“Follow your own"}
-{"find": "your sanctum in the tower,", "replace": "your <i>sanctum</i> in the tower,"}
-{"find": "take a szesta, and", "replace": "take a <i>siesta</i>, and"}
-{"find": "you awake.”;", "replace": "you awake.”"}
