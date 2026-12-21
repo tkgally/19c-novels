@@ -16,14 +16,19 @@
   "year": 1876,
   "volumes": 1,
   "edition_statement": "First edition",
-  "setting": "United States (including Niagara Falls and New York)",
+  "setting": "United States (western New York, New York City, and Niagara Falls)",
   "period": "1870s",
   "subjects": [
     "domestic fiction",
     "courtship",
-    "American fiction"
+    "family secrets",
+    "music teachers"
   ],
-  "summary": "Placeholder summary to be completed after transcription and verification.",
+  "summary": "Ruth De Harte grows up in a seaside cottage called Glenarden with her grandmother and her aunt Rachel Grey. Invited to stay with Mrs. Von Arsdel at Gloaming Grange in western New York, Ruth becomes attached to Lester Lockhart, a friend of Mrs. Von Arsdel’s son Fred, before a warning from Aunt Rachel about an old family injury parts them. After her grandmother’s death, Ruth returns home, teaches music to support herself, and forms a close friendship with the teacher Adair McDowell. Long-kept secrets connecting Rachel Grey, Mrs. Von Arsdel, and Lockhart’s father come to light before the couples’ futures are settled.",
+  "keep_hyphens": [
+    "p0042",
+    "p0292"
+  ],
   "source": {
     "ia_identifier": "lifespromisetopa00conw",
     "contributor": "The Library of Congress",
