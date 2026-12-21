@@ -5004,9 +5004,11 @@
    "images": 334,
    "setting": "China (Yellow River), Long Island (New York), and Lost Valley",
    "period": "Early 20th century (Boxer Rebellion onward)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-21: Rule 1: complete 400 ppi University of California (CDL) scan on IA with _jp2.zip (roadoflivingmenn00comfiala: 334 images, _page_numbers.json continuous pp. 13–321 with 0 gaps, 96,334 OCR words, ending cleanly with “THE END.” at 100.0%). Rule 2: original English novel published in 1913 (Philadelphia & London: J. B. Lippincott Company, 1 vol., with frontispiece by M. Leone Bracker; by Will Levington Comfort, 1878–1932). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv; PG hosts other Comfort novels only), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (lists other Comfort works only), or Google quoted-phrase search (“tarried the Shining Waiting One” + “Comfort”: 0 hits). Rule 4: Open Library (OL5110838W) and Google Search show only the 1913 J. B. Lippincott edition and Kessinger POD scan replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   }
  ],
  "rejected": [
