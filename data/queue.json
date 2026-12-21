@@ -4781,9 +4781,11 @@
    "images": 352,
    "setting": "Eastern Kentucky and the Ohio border",
    "period": "1861–1862 (American Civil War)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-19: Rule 1: complete 500 ppi University of California Libraries (UC Davis) scan on IA with _jp2.zip (onborder00gilmrich: 352 images, _page_numbers.json continuous pp. 13–331 with 0 gaps, 95,159 OCR words, ending cleanly on p. 331 with “THE END.”). Rule 2: original English historical novel published in 1867 under the pseudonym Edmund Kirke (Boston: Lee and Shepard, 1 vol.; by James Roberts Gilmore, 1822–1903). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Wright American Fiction HTML (not indexed on dlib.indiana.edu), or Google quoted-phrase search (“Weddington and his band are here, and I suppose are now lying out for me”: 0 hits); Penn Online Books Page lists other Gilmore titles (Among the Pines) rather than On the Border. Rule 4: Open Library (OL1795606W / OL39504067W) and Google Search show only the 1867 Lee and Shepard edition, microform series (Slavery source material; 1970 Wright American Fiction), and Kessinger POD scan replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "slug": "woman-in-the-case-turner",
