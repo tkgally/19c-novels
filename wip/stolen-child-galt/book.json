@@ -1,0 +1,372 @@
+{
+ "id": "stolen-child-galt",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "The Stolen Child",
+ "subtitle": "A Tale of the Town, Founded on a Certain Interesting Fact",
+ "short_title": "The Stolen Child",
+ "authors": [
+  {
+   "name": "John Galt",
+   "sort": "Galt, John",
+   "born": 1779,
+   "died": 1839
+  }
+ ],
+ "place": "London",
+ "publisher": "Smith, Elder and Co., 65, Cornhill",
+ "year": 1833,
+ "volumes": 1,
+ "edition_statement": "First edition (The Library of Romance, Vol. IV, edited by Leitch Ritchie)",
+ "setting": "London and English country estates",
+ "period": "Early 19th century",
+ "subjects": [
+  "foundling",
+  "inheritance",
+  "legal profession",
+  "London life"
+ ],
+ "summary": "Draft placeholder — to be completed in Stage 4 after full transcription and verification of John Galt’s 1833 novel The Stolen Child: A Tale of the Town, Founded on a Certain Interesting Fact (London: Smith, Elder and Co., Vol. IV of The Library of Romance).",
+ "source": {
+  "ia_identifier": "stolenchildtaleo00galtuoft",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [
+   364,
+   365,
+   366,
+   367
+  ]
+ },
+ "omitted_from_reading": "The series title page (p0007), its verso printer’s imprint (p0008), the half-title (p0013), and the final printer’s colophon (p0352) are in the JSON only; the two pages of publisher’s advertisements for The Library of Romance at the end of the volume (p0353–p0354) are omitted.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0015",
+   "title": "Part I"
+  },
+  {
+   "before": "p0115",
+   "title": "Part II"
+  },
+  {
+   "before": "p0207",
+   "title": "Part III"
+  },
+  {
+   "before": "p0307",
+   "title": "Conclusion"
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Series title page"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s imprint"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0015",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0019",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p0025",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p0032",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p0038",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p0045",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p0051",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p0057",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p0064",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p0069",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p0074",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p0080",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p0085",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p0091",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p0097",
+   "kind": "chapter",
+   "title": "Chapter XV"
+  },
+  {
+   "at": "p0115",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0121",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p0128",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p0134",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p0140",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p0147",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p0153",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p0164",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p0177",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p0183",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p0189",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p0195",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p0201",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p0207",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0213",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p0219",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p0224",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p0229",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p0234",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p0240",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p0246",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p0252",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p0258",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p0264",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p0270",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p0275",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p0281",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p0286",
+   "kind": "chapter",
+   "title": "Chapter XV"
+  },
+  {
+   "at": "p0292",
+   "kind": "chapter",
+   "title": "Chapter XVI"
+  },
+  {
+   "at": "p0297",
+   "kind": "chapter",
+   "title": "Chapter XVII"
+  },
+  {
+   "at": "p0307",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0313",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p0318",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p0323",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p0328",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p0333",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p0338",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p0344",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p0349",
+   "kind": "chapter",
+   "title": "Conclusion"
+  },
+  {
+   "at": "p0352",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "id": "on-the-border-gilmore",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "On the Border",
+ "subtitle": "",
+ "short_title": "On the Border",
+ "authors": [
+  {
+   "name": "James R. Gilmore",
+   "sort": "Gilmore, James R.",
+   "born": 1822,
+   "died": 1903
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Lee and Shepard",
+ "year": 1867,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Eastern Kentucky and the Ohio border",
+ "period": "1861–1862 (American Civil War)",
+ "subjects": [
+  "American Civil War",
+  "Eastern Kentucky",
+  "Big Sandy campaign",
+  "historical fiction"
+ ],
+ "summary": "Published under the pseudonym Edmund Kirke, James R. Gilmore’s 1867 historical novel is founded on General James A. Garfield’s winter campaign of 1861–1862 in Eastern Kentucky. The story follows John Jordan, a Unionist mountaineer descended from Scottish Covenanters, his step-sister Rachel Irving, her estranged husband Bradley Brown, and the elderly enslaved couple Ezekiel and Mamma Joan through the outbreak of the Civil War along the Big Sandy Valley. Acting as scout and guide for Union forces under General William Nelson and Colonel Garfield, Jordan aids in the engagements at Ivy Mountain, Paintville, Middle Creek, and Pound Gap while protecting Rachel and the freed families from Confederate guerrillas.",
+ "source": {
+  "ia_identifier": "onborder00gilmrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [
+   350,
+   351,
+   352,
+   353
+  ]
+ },
+ "omitted_from_reading": "The title-page verso copyright and printer’s imprint (p0008) and the printed table of contents (p0013–p0015) are in the JSON only; no publisher’s advertisements appear in the scan.",
+ "notes_on_text": [
+  "Published under the pseudonym “Edmund Kirke” by James Roberts Gilmore (1822–1903). Two woodcut battle diagrams (p0257, Paintville and Col. Garfield’s Camp, Jan. 6, 1862; p0263, Battle of Middle Creek, rotated upright from its sideways printing) are included as illustrations."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright and printer’s imprint"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter",
+   "title": "Chapter I. Ancestry"
+  },
+  {
+   "at": "p0030",
+   "kind": "chapter",
+   "title": "Chapter II. The Shadows of Coming Events"
+  },
+  {
+   "at": "p0058",
+   "kind": "chapter",
+   "title": "Chapter III. After Twenty Years"
+  },
+  {
+   "at": "p0081",
+   "kind": "chapter",
+   "title": "Chapter IV. The Funeral"
+  },
+  {
+   "at": "p0101",
+   "kind": "chapter",
+   "title": "Chapter V. Rachel’s Marriage"
+  },
+  {
+   "at": "p0114",
+   "kind": "chapter",
+   "title": "Chapter VI. A Winter Night"
+  },
+  {
+   "at": "p0130",
+   "kind": "chapter",
+   "title": "Chapter VII. A Christmas in February"
+  },
+  {
+   "at": "p0147",
+   "kind": "chapter",
+   "title": "Chapter VIII. A Tragedy"
+  },
+  {
+   "at": "p0161",
+   "kind": "chapter",
+   "title": "Chapter IX. “The Beginning of the End”"
+  },
+  {
+   "at": "p0173",
+   "kind": "chapter",
+   "title": "Chapter X. The Husband and Wife Together"
+  },
+  {
+   "at": "p0193",
+   "kind": "chapter",
+   "title": "Chapter XI. A Midnight Ride"
+  },
+  {
+   "at": "p0203",
+   "kind": "chapter",
+   "title": "Chapter XII. A March and a Battle"
+  },
+  {
+   "at": "p0211",
+   "kind": "chapter",
+   "title": "Chapter XIII. Results"
+  },
+  {
+   "at": "p0216",
+   "kind": "chapter",
+   "title": "Chapter XIV. The Removal"
+  },
+  {
+   "at": "p0222",
+   "kind": "chapter",
+   "title": "Chapter XV. A Trial and a Temptation"
+  },
+  {
+   "at": "p0228",
+   "kind": "chapter",
+   "title": "Chapter XVI. A New Actor on the Scene"
+  },
+  {
+   "at": "p0237",
+   "kind": "chapter",
+   "title": "Chapter XVII. Communications Opened"
+  },
+  {
+   "at": "p0249",
+   "kind": "chapter",
+   "title": "Chapter XVIII. A March in Mid-Winter"
+  },
+  {
+   "at": "p0262",
+   "kind": "chapter",
+   "title": "Chapter XIX. A Battle"
+  },
+  {
+   "at": "p0272",
+   "kind": "chapter",
+   "title": "Chapter XX. Bradley Brown Again"
+  },
+  {
+   "at": "p0276",
+   "kind": "chapter",
+   "title": "Chapter XXI. Retribution"
+  },
+  {
+   "at": "p0281",
+   "kind": "chapter",
+   "title": "Chapter XXII. Condemnation"
+  },
+  {
+   "at": "p0284",
+   "kind": "chapter",
+   "title": "Chapter XXIII. Another Escape"
+  },
+  {
+   "at": "p0293",
+   "kind": "chapter",
+   "title": "Chapter XXIV. A Midnight Meeting"
+  },
+  {
+   "at": "p0300",
+   "kind": "chapter",
+   "title": "Chapter XXV. The Children of One Father"
+  },
+  {
+   "at": "p0310",
+   "kind": "chapter",
+   "title": "Chapter XXVI. Midnight Duty"
+  },
+  {
+   "at": "p0321",
+   "kind": "chapter",
+   "title": "Chapter XXVII. The Pound Gap Expedition"
+  },
+  {
+   "at": "p0329",
+   "kind": "chapter",
+   "title": "Chapter XXVIII. The Death of “Beauty”"
+  },
+  {
+   "at": "p0335",
+   "kind": "chapter",
+   "title": "Chapter XXIX. The “Last of Earth”"
+  }
+ ]
+}
