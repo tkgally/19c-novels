@@ -1,0 +1,65 @@
+{
+ "id": "bluffton-savage",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "Bluffton: A Story of To-day",
+ "subtitle": "",
+ "short_title": "Bluffton",
+ "authors": [
+  {
+   "name": "Minot J. Savage",
+   "sort": "Savage, Minot J.",
+   "born": 1841,
+   "died": 1918
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Lee and Shepard",
+ "year": 1878,
+ "edition_statement": "First edition",
+ "setting": "Bluffton, a Mississippi River town, and California",
+ "period": "1860s",
+ "subjects": [
+  "religious doubt",
+  "clergy",
+  "small-town life",
+  "courtship"
+ ],
+ "summary": "Mark Forrest, a young minister trained in the East, travels by riverboat to take charge of an evangelical church in the Mississippi River town of Bluffton. He wins the regard of the congregation and becomes engaged to Margaret Hartley, daughter of a strict local judge. As study and conversation draw him away from orthodox theology, conservative churchmen convene a council to try him for heresy, forcing a break with both his pulpit and Margaret’s family before a later reunion in California.",
+ "source": {
+  "ia_identifier": "blufftonstoryoft00savaiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The printed table of contents is in the JSON only; the publisher’s advertisements at the end of the volume are omitted.",
+ "notes_on_text": [
+  "Seventy-three leaves (p0110, p0128–p0146, p0158–p0181, p0190–p0216, and p0253–p0254) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro, then verified in the same second pass and blind judge workflow as the rest of the volume.",
+  "Unmistakable printer’s errors in the 1878 edition are corrected in the reading text with the printed readings preserved in the JSON and source notes."
+ ],
+ "keep_hyphens": [
+  "p0248"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "front",
+   "reading": true,
+   "title": "Note"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ]
+}

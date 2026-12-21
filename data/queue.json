@@ -4882,9 +4882,11 @@
    "images": 268,
    "setting": "Bluffton, an American town",
    "period": "1870s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-21: Rule 1: complete 400 ppi University of California (CDL) scan on IA with _jp2.zip (blufftonstoryoft00savaiala: 268 images, _page_numbers.json continuous pp. 9–247 with 0 gaps, 68,690 OCR words, ending cleanly on p. 247 followed by Rand, Avery & Co. colophon and Lee & Shepard ads). Rule 2: original English novel published in 1878 (Boston: Lee and Shepard; New York: Charles T. Dillingham, 1 vol.; by Minot Judson Savage, 1841–1918). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, Wright American Fiction HTML, or Google quoted-phrase search (“get away from himself” + “Bluffton” + “Savage”: 0 hits). Rule 4: Open Library (OL2346007W / OL15258016W / OL244737W) and Google Search show only 1878–1889 editions (Lee & Shepard, G. H. Ellis) and Kessinger POD scan replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "slug": "pine-and-palm-conway",
@@ -4974,9 +4976,11 @@
    "images": 332,
    "setting": "England and North Africa",
    "period": "Early 20th century (c. 1910s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-21: Rule 1: complete 400 ppi York University (Ontario Council of University Libraries) scan on IA with _jp2.zip (ashesofincenseno00cran: 332 images, 0 internal _scandata.xml Deletes, _page_numbers.json continuous pp. 5–313 with 0 gaps, 69,546 OCR words, ending cleanly on p. 315). Rule 2: original English novel published anonymously (“By the Author of Mastering Flame”) in 1912 (New York & London: Mitchell Kennerley, 1 vol.; by Ruth Cranston, 1887–1956). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search (“Simon, the great cat, ran his tongue along his whiskers”: 0 hits). Rule 4: Open Library (OL15419281W) and Google Search show only the 1912 Mitchell Kennerley edition and modern POD scan replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "slug": "road-of-living-men-comfort",

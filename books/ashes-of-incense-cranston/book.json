@@ -1,0 +1,52 @@
+{
+ "id": "ashes-of-incense-cranston",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "Ashes of Incense",
+ "subtitle": "A Novel",
+ "short_title": "Ashes of Incense",
+ "authors": [
+  {
+   "name": "Ruth Cranston",
+   "sort": "Cranston, Ruth",
+   "born": 1887,
+   "died": 1956
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "Mitchell Kennerley",
+ "year": 1912,
+ "edition_statement": "First edition (published anonymously as “By the Author of Mastering Flame”)",
+ "setting": "Algiers, North Africa",
+ "period": "Early 1910s",
+ "subjects": [
+  "marriage",
+  "Algiers",
+  "psychological fiction"
+ ],
+ "summary": "Set chiefly in Algiers in the early twentieth century, Ruth Cranston’s 1912 novel follows Dorofée Sargent, a seemingly childlike young wife who grows bored with her earnest Boston-born husband, Michael. Confiding her schemes to her grey Persian cat, Simon, and to a private blue notebook addressed to her mother-in-law, Dorofée deliberately draws Michael into an affair with the playwright Paula Templewaite, whose husband, Guy, is away in Gibraltar. As Dorofée manipulates both couples and plots her own staged destruction, a night of reckoning with an Arab marabout forces her to confront the consequences of her designs and seek reconciliation.",
+ "source": {
+  "ia_identifier": "ashesofincenseno00cran",
+  "contributor": "Scott - York University Libraries",
+  "hidden_leaves": [0, 329, 330, 331, 332, 333]
+ },
+ "omitted_from_reading": "The copyright page is in the JSON only.",
+ "keep_hyphens": ["p0046"],
+ "notes_on_text": [
+  "Published anonymously as “By the Author of Mastering Flame”; attributed to Ruth Cranston (1887–1956).",
+  "Because of automated recitation-filter blocks during direct drafting, 316 leaves (p0007 and p0009–p0323) were drafted via local OCR plus Gemini Pro scan-verified JSONL corrections (ocr_fallback.py) and then independently proofread letter by letter by Gemini Flash and adjudicated by Gemini Pro."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "titlepage"},
+  {"at": "p0006", "kind": "front", "reading": false, "title": "Copyright"},
+  {"at": "p0007", "kind": "dedication"},
+  {"at": "p0009", "kind": "chapter"}
+ ]
+}
