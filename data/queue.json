@@ -5042,9 +5042,11 @@
    "images": 284,
    "setting": "New York City and the American South",
    "period": "Mid-19th century (1850s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-21: original English novel published anonymously (“By a Lady”) in 1858 (Philadelphia: Charles Desilver; Chicago: W. B. Keen). Complete 400 ppi Library of Congress scan on IA (isabellagraynove00phil: 284 images, _jp2.zip present, _page_numbers.json continuous pp. 5–251 plus unnumbered p. 252 with 0 missing and 0 duplicates; _djvu.txt 68,981 words, clean ending on p. 252 “seldom fail to afford relief.” followed by Charles Desilver ads). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library and Google Search (incl. quoted-phrase “cannot discover that your lungs are in the least affected” and reprint checks) show no post-1914 print edition or free digital reading text. Published 1858 (Rule 5 met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "slug": "true-to-him-ever-rankin",

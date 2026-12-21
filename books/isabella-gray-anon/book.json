@@ -16,7 +16,7 @@
   "year": 1858,
   "volumes": 1,
   "edition_statement": "First edition",
-  "setting": "New York City, Brooklyn, Cincinnati, and New Orleans",
+  "setting": "Brooklyn, New York City, and Cincinnati",
   "period": "1850s",
   "subjects": [
     "domestic life",
@@ -24,7 +24,7 @@
     "courtship",
     "New York City"
   ],
-  "summary": "Published anonymously as “By a Lady” in 1858, Isabella Gray follows a young woman and her widowed mother after family losses force them from Cincinnati to Brooklyn and New York City, where Isabella supports them by giving music lessons while navigating rival suitors and intercepted correspondence.",
+  "summary": "Published anonymously as “By a Lady” in 1858, Isabella Gray begins in Brooklyn with the death of Henry Gray, leaving his sister Isabella and their widowed mother in reduced circumstances after an earlier move from Cincinnati. With the help of a local clergyman, Isabella establishes herself as a music teacher in New York City, taking pupils in fashionable households while dealing with social condescension. Meanwhile, Alexander Brown, a wealthy suitor from Cincinnati whom Isabella rejected, intercepts a marriage proposal sent from California by Robert Williams, a young lawyer she loves, and attempts to damage her reputation before Williams returns to expose the scheme.",
   "source": {
     "ia_identifier": "isabellagraynove00phil",
     "contributor": "The Library of Congress",
@@ -35,6 +35,9 @@
   },
   "omitted_from_reading": "The printed table of contents is in the JSON only; the publisher’s advertisements at the end of the volume are omitted.",
   "notes_on_text": [],
+  "keep_hyphens": [
+    "p0244"
+  ],
   "history": [
     {
       "version": 1,
