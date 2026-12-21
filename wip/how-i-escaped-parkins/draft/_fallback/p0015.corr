@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 9]]"}
+{"find": "HOW I ESCAPED, 9\n\n", "replace": ""}
+{"find": "moment. I was too", "replace": "[[cont]] moment. I was too"}
+{"find": "“No !—what do", "replace": "“No!—what do"}
+{"find": "pack it soon: I mean", "replace": "pack it soon. I mean"}
+{"find": "“You've just arrived", "replace": "“You’ve just arrived"}
+{"find": "“One hourago. And", "replace": "“One hour ago. And"}
+{"find": "yesterday. ‘Tell you", "replace": "yesterday. Tell you"}
+{"find": "sententious ‘Tom.", "replace": "sententious Tom."}
+{"find": "from Jllinois. Like", "replace": "from Illinois. Like"}

@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 78]]"}
+{"find": "78 HOW I ESCAPED.\n\n", "replace": ""}
+{"find": "ment of the night had almost maddened me. I hated\n\nevery one who wore the Confederate uniform,", "replace": "[[cont]] ment of the night had almost maddened me. I hated every one who wore the Confederate uniform."}
+{"find": "and said :; “Colonel Bee", "replace": "and said: “Colonel Bee"}
+{"find": "about to reémbark in", "replace": "about to reëmbark in"}
+{"find": "your sentence revoked,”", "replace": "your sentence revoked.”"}
+{"find": "Certainly.", "replace": "“Certainly.”"}
+{"find": "recognize you —you", "replace": "recognize you—you"}
+{"find": "“TI do not intend to join you. [f did not attack the United States sailors. I went to join them, and to attack yeu,", "replace": "“I do not intend to join you. I did not attack the United States sailors. I went to join <i>them</i>, and to attack <i>you</i>,"}
+{"find": "“Tf you won't help", "replace": "“If you won’t help"}
+{"find": "were herded. «I lay down,", "replace": "were herded. I lay down,"}

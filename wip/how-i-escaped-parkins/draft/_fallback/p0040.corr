@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 34]]"}
+{"find": "34 HOW I ESCAPED,\n\n", "replace": ""}
+{"find": "or my sleep that", "replace": "[[cont]] or my sleep that"}
+{"find": "was coming —I knew", "replace": "was coming—I knew"}
+{"find": "after Arthur's health,", "replace": "after Arthur’s health,"}
+{"find": "representative. ‘The old", "replace": "representative. The old"}
+{"find": "being a sol-~ dier,", "replace": "being a soldier,"}
+{"find": "now that a// the", "replace": "now that <i>all</i> the"}
+{"find": "to the war ’—or—", "replace": "to the war”—or—"}

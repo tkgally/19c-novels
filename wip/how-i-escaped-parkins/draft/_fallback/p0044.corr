@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 38]]"}
+{"find": "BOOK Il.", "replace": "# Book II."}
+{"find": "How I Frep from Her.", "replace": "[[subtitle]] How I Fled from Her."}
+{"find": "Cave IOIS Wo A CONFEDERATE DETECTIVE.", "replace": "# Chapter V.\n\n[[subtitle]] A Confederate Detective."}
+{"find": "My love was lost tome.", "replace": "M<sc>y</sc> love was lost to me."}
+{"find": "of blockaderunners,", "replace": "of blockade-runners,"}
+{"find": "eastern ‘Tennessee. ‘This", "replace": "eastern Tennessee. This"}
+{"find": "North Carolina,\n\n38", "replace": "North Carolina."}

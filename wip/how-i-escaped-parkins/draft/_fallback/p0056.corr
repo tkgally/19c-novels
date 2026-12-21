@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 50]]"}
+{"find": "50 HOW I ESCAPED.\n\n", "replace": ""}
+{"find": "“Vou are bound", "replace": "“You are bound"}
+{"find": "“Ves, sir, to", "replace": "“Yes, sir, to"}
+{"find": "the river today.”", "replace": "the river to-day.”"}
+{"find": "born of tne desperate", "replace": "born of the desperate"}
+{"find": "said I, “Can’t you", "replace": "said I. “Can’t you"}
+{"find": "“T haven't gotany. Youcan go", "replace": "“I haven’t got any. You can go"}
+{"find": "I left hurriediy on", "replace": "I left hurriedly on"}
+{"find": "which Iam engineer.", "replace": "which I am engineer."}
+{"find": "Not froma railroad", "replace": "Not from a railroad"}
+{"find": "the Dart,” said Samson, ‘“We", "replace": "the <i>Dart</i>,” said Samson. “We"}
+{"find": "not being captured,”", "replace": "not being captured.”"}

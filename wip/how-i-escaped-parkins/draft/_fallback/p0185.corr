@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nHOW 1 ESCAPED. 179\n\n", "replace": "[[page 179]]\n\n"}
+{"find": "«Not yet!”", "replace": "[[cont]] “Not yet!”"}
+{"find": "gallant débonnaire Georgian", "replace": "gallant <i>débonnaire</i> Georgian"}
+{"find": "over again. ‘There were", "replace": "over again. There were"}
+{"find": "‘And while doing so", "replace": "And while doing so"}
+{"find": "of our soldiers. are home", "replace": "of our soldiers are home"}
+{"find": "nearly a year.\n\nCan he be one of the dead?”", "replace": "nearly a year. Can he be one of the dead?”"}

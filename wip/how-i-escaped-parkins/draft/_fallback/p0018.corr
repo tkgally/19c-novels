@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 12]]"}
+{"find": "12 HOW I ESCAPED.\n\n", "replace": ""}
+{"find": "little railroad business", "replace": "[[cont]] little railroad business"}
+{"find": "some one— no one", "replace": "some one—no one"}
+{"find": "Mr. Bryant\n\nwas too good", "replace": "Mr. Bryant was too good"}
+{"find": "Republicans—'deed I did!”’", "replace": "Republicans—’deed I did!”"}
+{"find": "ratheramused me. Iremarked:", "replace": "rather amused me. I remarked:"}
+{"find": "“T have never", "replace": "“I have never"}
+{"find": "‘““There’s only", "replace": "“There’s only"}
+{"find": "how I hate ‘em.", "replace": "how I hate ’em."}
+{"find": "happiness. ‘They would", "replace": "happiness. They would"}
+{"find": "expects you ’— this last", "replace": "expects you”—this last"}
+{"find": "glance. ‘‘She’s over", "replace": "glance. “She’s over"}
+{"find": "Here, Cesar! come", "replace": "Here, Cæsar! come"}
+{"find": "take Mr, Bryant’s", "replace": "take Mr. Bryant’s"}

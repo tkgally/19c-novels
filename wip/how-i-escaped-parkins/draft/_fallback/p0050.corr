@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 44]]"}
+{"find": "44 HOW I ESCAPED.\n\n", "replace": ""}
+{"find": "apparently fora friend", "replace": "apparently for a friend"}
+{"find": "meet noone.", "replace": "meet no one."}
+{"find": "after zz¢ an object,", "replace": "after <i>with</i> an object,"}
+{"find": "muttered ‘“‘To-night.”", "replace": "muttered “To-night.”"}

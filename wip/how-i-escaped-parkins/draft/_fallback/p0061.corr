@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 55]]"}
+{"find": "HOW I ESCAPED, 55\n\n", "replace": ""}
+{"find": "said his vessel would", "replace": "[[cont]] said his vessel would"}
+{"find": "at two o'clock in", "replace": "at two o’clock in"}
+{"find": "a pass on the Dart.", "replace": "a pass on the <i>Dart</i>."}
+{"find": "were being loaced to", "replace": "were being loaded to"}
+{"find": "upon her stern Dart", "replace": "upon her stern “<i>Dart</i>.”"}
+{"find": "the pipe, T touched", "replace": "the pipe, I touched"}
+{"find": "deal more th thousand", "replace": "deal more than one thousand"}
+{"find": "Isaid: “Conceal", "replace": "I said: “Conceal"}
+{"find": "said: “I'd like", "replace": "said: “I’d like"}
+{"find": "said the second,", "replace": "said the second."}
+{"find": "\n\nan one", "replace": ""}

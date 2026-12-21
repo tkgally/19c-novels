@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 67]]"}
+{"find": "HOW I ESCAPED. 67\n\n", "replace": ""}
+{"find": "escape. At all events,", "replace": "[[cont]] escape. At all events,"}
+{"find": "appointment, asI promised", "replace": "appointment, as I promised"}
+{"find": "against our enemies the Yanks.”", "replace": "against <i>our enemies</i> the Yanks.”"}
+{"find": "Weare suffering,", "replace": "We are suffering,"}
+{"find": "you, asa prisoner,", "replace": "you, as a prisoner,"}
+{"find": "Do as l ask you.", "replace": "Do as I ask you."}
+{"find": "Haif an hour afterward", "replace": "Half an hour afterward"}
+{"find": "“T have been inquiring", "replace": "“I have been inquiring"}

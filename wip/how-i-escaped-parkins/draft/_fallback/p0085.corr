@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 79]]"}
+{"find": "BOOK: How I Won Her.", "replace": "# Book III.\n[[subtitle]] How I Won Her."}
+{"find": "CH VPAE REX SHE CAME!", "replace": "# Chapter X.\n[[subtitle]] She Came!"}
+{"find": "Tue next day", "replace": "T<sc>he</sc> next day"}
+{"find": "called ‘“Wappoo,”", "replace": "called “Wappoo,”"}
+{"find": "Charleston, va Stono River.", "replace": "Charleston, <i>via</i> Stono River."}
+{"find": "Morris Island. ‘There was", "replace": "Morris Island. There was"}
+{"find": "\n\n79 F", "replace": ""}

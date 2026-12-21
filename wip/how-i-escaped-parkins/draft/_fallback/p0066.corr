@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 60]]"}
+{"find": "(60) HOW I ESCAPED.\n\n", "replace": ""}
+{"find": "was making her way", "replace": "[[cont]] was making her way"}
+{"find": "seen. ‘Through this fog", "replace": "seen. Through this fog"}
+{"find": "the captain reéchoed.", "replace": "the captain reëchoed."}
+{"find": "gave a jump. ‘There was", "replace": "gave a jump. There was"}
+{"find": "a few minutes)! 7", "replace": "a few minutes!”"}
+{"find": "down the speakingtube ‘to the engine-room, ‘The vessel", "replace": "down the speaking tube to the engine-room. The vessel"}

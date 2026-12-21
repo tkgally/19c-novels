@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nHOW 1 ESCAPED. 135\n\nperfect ambush.", "replace": "[[page 135]]\n\n[[cont]] perfect ambush."}
+{"find": "ambush. ‘Come right", "replace": "ambush. “Come right"}
+{"find": "rock had itsman. I had", "replace": "rock had its man. I had"}
+{"find": "“Fire!”’ cried", "replace": "“Fire!” cried"}
+{"find": "not so. steep,", "replace": "not so steep,"}

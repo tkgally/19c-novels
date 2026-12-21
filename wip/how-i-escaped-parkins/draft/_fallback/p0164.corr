@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n158 HOW 1 ESCAPED.\n\n", "replace": "[[page 158]]\n\n"}
+{"find": "or reeling from", "replace": "[[cont]] or reeling from"}
+{"find": "too!” ‘The cross-fire", "replace": "too!” The cross-fire"}

@@ -1,0 +1,16 @@
+{"find": "[[page ?]]", "replace": "[[page 11]]"}
+{"find": "HOW I ESCAPED. it\n\n", "replace": ""}
+{"find": "you'll have to fight", "replace": "you’ll have to fight"}
+{"find": "movement means war!”", "replace": "movement means <i>war!</i>”"}
+{"find": "aVAR Sf 4", "replace": "“W<sc>ar</sc>?”"}
+{"find": "Isn’t that ’—here", "replace": "Isn’t that”—here"}
+{"find": "in my ear —“armed", "replace": "in my ear—“armed"}
+{"find": "very eyes?”’ and he", "replace": "very eyes?” and he"}
+{"find": "pointed throughthe window", "replace": "pointed through the window"}
+{"find": "“Tt’s war!’ he continued“miserable,", "replace": "“It’s war!” he continued—“miserable,"}
+{"find": "You've got to take", "replace": "You’ve got to take"}
+{"find": "stay here until-—”", "replace": "stay here until——”"}
+{"find": "at the railroad. offices.", "replace": "at the railroad offices."}
+{"find": "letter my fiancée had", "replace": "letter my <i>fiancée</i> had"}
+{"find": "written tome. It", "replace": "written to me. It"}
+{"find": "see THE OAKS,”) CoLuMBIA, December 21, 1860. §\n\n** DARLING: Please come and see papa this very afternoon at the latest. Circumstances that I cannot explain by letter make me ask you as you love me not to delay your interview with my father. Tomorrow may be too late. Don’t fail.\n\n“Your Laura.”", "replace": "<blockquote>\n[[right]] “‘T<sc>he</sc> O<sc>aks</sc>,’\n[[right]] C<sc>olumbia</sc>, <i>December</i> 21, 1860.\n“D<sc>arling</sc>: Please come and see papa this very afternoon at the latest. Circumstances that I cannot explain by letter make me ask you as you love me not to delay your interview with my father. To-morrow may be too late. Don’t fail.\n[[right]] “Y<sc>our</sc> L<sc>aura</sc>.”\n</blockquote>"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nHOW I ESCAPED. 99\n\n", "replace": "[[page 99]]\n\n"}
+{"find": "“T could not take it from you,", "replace": "“I could not take it from <i>you</i>,"}
+{"find": "make “He attempt to", "replace": "make <i>the attempt</i> to"}
+{"find": "‘This obstacle to", "replace": "This obstacle to"}
+{"find": "“T must try it with these papers,’ said I. ‘“They", "replace": "“I must try it with these papers,” said I. “They"}
+{"find": "what I gaid.", "replace": "what I said."}
+{"find": "there wouldn't be", "replace": "there wouldn’t be"}

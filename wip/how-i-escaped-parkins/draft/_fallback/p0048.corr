@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "42 HOW I ESCAPED,\n\n", "replace": ""}
+{"find": "which I traveled,", "replace": "[[cont]] which I traveled,"}
+{"find": "myself. ‘To all", "replace": "myself. To all"}
+{"find": "Virginia. ‘There were", "replace": "Virginia. There were"}
+{"find": "like herseif,", "replace": "like herself,"}
+{"find": "little so lean git", "replace": "little so I can git"}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 22]]"}
+{"find": "22 HOW I ESCAPED.\n\n", "replace": ""}
+{"find": "engagement, only stipulating", "replace": "[[cont]] engagement, only stipulating"}
+{"find": "“Techo that prayer,”", "replace": "“I echo that prayer,”"}
+{"find": "whiie I reéchoed", "replace": "while I reëchoed"}
+{"find": "love, delveved them!", "replace": "love, <i>believed them!</i>"}
+{"find": "CHAPTER III: LOVE OR DUTY.", "replace": "# Chapter III.\n\n[[subtitle]] Love or Duty."}
+{"find": "Burt during", "replace": "B<sc>ut</sc> during"}
+{"find": "Columbia ez rvowte for", "replace": "Columbia <i>en route</i> for"}

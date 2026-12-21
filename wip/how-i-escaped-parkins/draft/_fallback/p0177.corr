@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nHOW 1 ESCAPED. LEAs\n\n", "replace": "[[page 171]]\n\n"}
+{"find": "«Where is she?”", "replace": "“Where is she?”"}
+{"find": "’spected damly", "replace": "’spected dar!”"}
+{"find": "CHAPTER XX. THE LITTLE HOSTAGE,\n\nFottowinc Caucus", "replace": "# Chapter XX.\n[[subtitle]] The Little Hostage.\n\nF<sc>ollowing</sc> Caucus"}
+{"find": "wreck. Vighting my way", "replace": "wreck. Fighting my way"}
+{"find": "cried out, ‘‘Golly!", "replace": "cried out, “Golly!"}
+{"find": "in one arma child,", "replace": "in one arm a child,"}

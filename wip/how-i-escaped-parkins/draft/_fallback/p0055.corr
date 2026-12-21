@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 49]]"}
+{"find": "HOW {1 ESCAPED. 49\n\n", "replace": ""}
+{"find": "their conversation, and", "replace": "[[cont]] their conversation, and"}
+{"find": "Richmond ona pleasure", "replace": "Richmond on a pleasure"}
+{"find": "captain of the A/ary Jane,", "replace": "captain of the <i>Mary Jane</i>,"}
+{"find": "board a gunboat bound", "replace": "board a gun-boat bound"}
+{"find": "cruiser— ‘Ship ahoy!’", "replace": "cruiser—‘Ship ahoy!’"}
+{"find": "“* Ahoy, there!’", "replace": "“‘Ahoy, there!’"}
+{"find": "«“¢What ship is that?’", "replace": "“‘What ship is that?’"}
+{"find": "“¢ Mary Jane for Charleston,", "replace": "“‘<i>Mary Jane</i> for Charleston,"}
+{"find": "yelled out, pbiratesn ia", "replace": "yelled out, ‘Pirates!’”"}
+{"find": "was now useless,", "replace": "was now useless."}

@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\n178 HOW I ESCAPED.\n\n", "replace": "[[page 178]]\n\n"}
+{"find": "my sister would do such", "replace": "[[cont]] my sister would do such"}
+{"find": "her husband 2?”", "replace": "her husband?”"}
+{"find": "“No, 1 said, “I dont..", "replace": "“No,” I said, “I don’t."}
+{"find": "I said, ‘“‘Good-morning", "replace": "I said, “Good-morning"}
+{"find": "sJUsedsto sy elasaid:", "replace": "“Used to?” I said."}
+{"find": "“Ves,” she replied.", "replace": "“Yes,” she replied."}
+{"find": "dear little nephew.”", "replace": "dear little <i>nephew</i>.”"}
+{"find": "very much,”", "replace": "very much.”"}
+{"find": "“Didn't 1?”", "replace": "“Didn’t I?”"}
+{"find": "tell her, Jam afraid", "replace": "tell her, I am afraid"}
+{"find": "sister’s love,” And", "replace": "sister’s love.” And"}
+{"find": "“Miss Belle,’ I said", "replace": "“Miss Belle,” I said"}
+{"find": "brother’s love?””", "replace": "brother’s love?”"}
+{"find": "“Ves,” I said,", "replace": "“Yes,” I said,"}

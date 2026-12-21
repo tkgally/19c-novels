@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 63]]"}
+{"find": "HOW i ESCAPED. 63\n\n", "replace": ""}
+{"find": "* Pitch that corpse", "replace": "“Pitch that corpse"}
+{"find": "and s#// alive!", "replace": "and <i>still</i> alive!"}
+{"find": "ina dreamy way. ‘The throbbing", "replace": "in a dreamy way. The throbbing"}
+{"find": "\n\nE", "replace": ""}

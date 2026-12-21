@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nHOW I ESCAPED. 87\n\n", "replace": "[[page 87]]\n\n"}
+{"find": "here,” Isaid, “if", "replace": "here,” I said, “if"}
+{"find": "dey’ll shoot me?”", "replace": "dey’ll shoot <i>me</i>?”"}
+{"find": "“T know they", "replace": "“I know they"}
+{"find": "In it wasa suit", "replace": "In it was a suit"}
+{"find": "I founda loaded", "replace": "I found a loaded"}
+{"find": "whispered. “Miss Laura.", "replace": "whispered.\n\n“Miss Laura."}

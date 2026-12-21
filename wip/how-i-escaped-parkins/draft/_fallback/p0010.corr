@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 4]]"}
+{"find": "4 CONTENTS,\n\n", "replace": ""}
+{"find": "BOOK IV.", "replace": "[[center]] BOOK IV."}
+{"find": "HOW I CAME BACK AND FOUGHT FOR HER.", "replace": "[[center]] HOW I CAME BACK AND FOUGHT FOR HER."}
+{"find": "E\n\n", "replace": ""}
+{"find": "CHAPTER XIV.—Into the Dark Country, - - ae as XV.—Through the Gaps, - - 118", "replace": "[[center]] Chapter XIV.—Into the Dark Country, <pref>110</pref>\n\n[[center]] Chapter XV.—Through the Gaps, <pref>118</pref>"}
+{"find": "a XVI.—Through the Lines, - - = 132", "replace": "[[center]] Chapter XVI.—Through the Lines, <pref>132</pref>"}
+{"find": "es XVII.—The Letter of Life, - - 144", "replace": "[[center]] Chapter XVII.—The Letter of Life, <pref>144</pref>"}
+{"find": "x XVIII.—The Fight for the Bridge, - 151", "replace": "[[center]] Chapter XVIII.—The Fight for the Bridge, <pref>151</pref>"}
+{"find": "iS XIX.—Where was She? - - - 159", "replace": "[[center]] Chapter XIX.—Where was She? <pref>159</pref>"}
+{"find": "XX.—The Little Hostage, - - Spy", "replace": "[[center]] Chapter XX.—The Little Hostage, <pref>171</pref>"}

@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "HOW I ESCAPED, 23\n\n", "replace": ""}
+{"find": "to which I gave but little heed at the moment, but which\n\naffected me very seriously shortly afterward. They were\n\nthese:", "replace": "[[cont]] to which I gave but little heed at the moment, but which affected me very seriously shortly afterward. They were these:"}
+{"find": "am sey'ral officers", "replace": "am sev’ral officers"}
+{"find": "handed mea letter", "replace": "handed me a letter"}
+{"find": "reinforce them Confederate", "replace": "reinforce the Confederate"}
+{"find": "Confederate\n\narmy", "replace": "Confederate army"}
+{"find": "forward\n\nto us", "replace": "forward to us"}
+{"find": "Carolina\n\nRailroad,", "replace": "Carolina Railroad,"}
+{"find": "make ycur position", "replace": "make your position"}
+{"find": "“Iam very much", "replace": "“I am very much"}
+{"find": "“T believe", "replace": "“I believe"}
+{"find": "who haslately accepted", "replace": "who has lately accepted"}
+{"find": "that Mr, Amos", "replace": "that Mr. Amos"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 24]]"}
+{"find": "24 HOW I ESCAPED,\n\n", "replace": ""}
+{"find": "me to assume", "replace": "[[cont]] me to assume"}
+{"find": "my businessand social", "replace": "my business and social"}
+{"find": "measures, Mr, Lawrence", "replace": "measures, Mr. Lawrence"}
