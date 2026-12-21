@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nALONE. 259\n\nupon the", "replace": "[[page 259]]\n\n[[cont]] upon the"}
+{"find": "homage anda respect", "replace": "homage and a respect"}
+{"find": "‘« Night brings out stars", "replace": "“Night brings out stars"}
+{"find": "‘Be strong to hope, O Heart! Though day is bright, The stars can only shine In the dark night. Be strong, O Heart of mine! Look toward the light!\n\n“* Be strong to dear, O Heart! Nothing is vain; Strive not, for life is care, And God sends pain, Heaven is above, and there Rest will remain,", "replace": "<verse>\n“Be strong to <i>hope</i>, O Heart!\nThough day is bright,\nThe stars can only shine\nIn the dark night.\nBe strong, O Heart of mine!\nLook toward the light!\n\n“Be strong to <i>bear</i>, O Heart!\nNothing is vain;\nStrive not, for life is care,\nAnd God sends pain.\nHeaven is above, and there\nRest will remain.\n</verse>"}

@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "42 TREMOUNT HALL,\n\nnoon we", "replace": "[[cont]] noon we"}
+{"find": "Maud. ‘‘Confess,", "replace": "Maud. “Confess,"}
+{"find": "“« Twilight", "replace": "“Twilight"}
+{"find": "“IT suppose", "replace": "“I suppose"}
+{"find": "‘«¢T built myself a castle,\n\nSo noble, grand, and fair; I built myself a castle—\n\nA castle in the air,’”", "replace": "<verse>\n“‘I built myself a castle,\nSo noble, grand, and fair;\nI built myself a castle—\nA castle in the air,’”\n</verse>"}
+{"find": "I presume,”", "replace": "I <i>presume</i>,”"}
+{"find": "“‘T did not say so,”", "replace": "“I did not <i>say</i> so,”"}
+{"find": "‘«¢ And now you see it shattered, My castle in the air; It lies a dreary ruin, All desolate and bare.’", "replace": "<verse>\n“‘And now you see it shattered,\nMy castle in the air;\nIt lies a dreary ruin,\nAll desolate and bare.’\n</verse>"}
+{"find": "were sO very", "replace": "were so very"}
+{"find": "“‘TIndeed?", "replace": "“Indeed?"}
+{"find": "his tone. :", "replace": "his tone."}
+{"find": "‘Not at all. These chdteaux en espagne are so", "replace": "“Not at all. These <i>châteaux en espagne</i> are so"}

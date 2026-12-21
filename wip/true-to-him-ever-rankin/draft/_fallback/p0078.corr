@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n72 WOMAN’S RIGHTS,\n\namong men", "replace": "[[page 72]]\n\n[[cont]] among men"}
+{"find": "“* Noontide twilight which snow makes, With tempests of blinding flakes,”", "replace": "<verse>\n“Noontide twilight which snow makes,\nWith tempests of blinding flakes,”\n</verse>"}
+{"find": "passed without» leaving", "replace": "passed without leaving"}
+{"find": "her reverie. ‘", "replace": "her reverie."}
+{"find": "«Why, papa,", "replace": "“Why, papa,"}

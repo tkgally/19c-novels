@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 224]]"}
+{"find": "\n224. THE FISHING PARTY,\n", "replace": ""}
+{"find": "tal; but keep still,”", "replace": "[[cont]] tal; but keep still,”"}
+{"find": "of her fishingline.", "replace": "of her fishing-line."}
+{"find": "‘‘what possessed", "replace": "“what possessed"}
+{"find": "““T’m sure", "replace": "“I’m sure"}
+{"find": "answered halfcrying.", "replace": "answered half-crying."}
+{"find": "‘‘I only wanted", "replace": "“I only wanted"}
+{"find": "‘‘T advise you", "replace": "“I advise you"}
+{"find": "I must_ go and", "replace": "I must go and"}
+{"find": "where ~ Aunt", "replace": "where Aunt"}
+{"find": "‘‘Had I known", "replace": "“Had I known"}

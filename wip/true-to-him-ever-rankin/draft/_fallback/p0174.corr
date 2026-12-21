@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n168 THE WEDDING.", "replace": "[[page 168]]"}
+{"find": "respective bridesmaids", "replace": "[[cont]] respective bridesmaids"}
+{"find": "‘Ethel gave", "replace": "“Ethel gave"}
+{"find": "‘‘so you had", "replace": "“so you had"}
+{"find": "““Have you Fidelitas", "replace": "“Have you <i>Fidelitas</i>"}
+{"find": "watch-\n\n‘chain,", "replace": "watch-chain,"}
+{"find": "«« Shall I unlock", "replace": "“Shall I unlock"}
+{"find": "“‘T think we", "replace": "“I think we"}

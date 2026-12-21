@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 227]]"}
+{"find": "\nTHE FISHING PARTY. 227\n", "replace": ""}
+{"find": "“Flere! take this", "replace": "“Here! take this"}
+{"find": "tossing itto him.", "replace": "tossing it to him."}
+{"find": "‘‘And please,", "replace": "“And please,"}
+{"find": "*“Any commands", "replace": "“Any commands"}
+{"find": "mischievous sideglance at", "replace": "mischievous side-glance at"}
+{"find": "if you must do something.", "replace": "if you <i>must</i> do something."}
+{"find": "“Tf you ever", "replace": "“If you ever"}
+{"find": "“‘Judging from", "replace": "“Judging from"}

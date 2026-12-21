@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 51]]"}
+{"find": "THAT WAS NOT ALL A ROMANCE. 51\n\n", "replace": ""}
+{"find": "““Oh, Mr. Graham,", "replace": "“Oh, Mr. Graham,"}
+{"find": "leave me!”’ she", "replace": "leave me!” she"}
+{"find": "alarm. - ‘‘I hear", "replace": "alarm. “I hear"}
+{"find": "where are you?”’", "replace": "where <i>are</i> you?”"}
+{"find": "‘* My poor child,", "replace": "“My poor child,"}
+{"find": "‘‘only do find the ladcer", "replace": "“only <i>do</i> find the ladder.”"}
+{"find": "had.again", "replace": "had again"}
+{"find": "wild fury.. From", "replace": "wild fury. From"}
+{"find": "‘T believe", "replace": "“I believe"}
+{"find": "‘* This has\n\n3", "replace": "“This has"}

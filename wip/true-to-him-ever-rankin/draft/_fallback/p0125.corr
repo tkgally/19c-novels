@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nETHELD’S RUSE. 119\n\n", "replace": "[[page 119]]\n\n[[cont]] "}
+{"find": "would. be most", "replace": "would be most"}
+{"find": "““Now, Maudie", "replace": "“Now, Maudie"}
+{"find": "““How could you", "replace": "“How <i>could</i> you"}
+{"find": "“He'll forget", "replace": "“He’ll forget"}
+{"find": "assurance; ‘‘so let us", "replace": "assurance; “so let us"}
+{"find": "‘«She has", "replace": "“She has"}
+{"find": "Kingsland. ‘‘Maud, dear,", "replace": "Kingsland. “Maud, dear,"}
+{"find": "“Won't you", "replace": "“Won’t you"}
+{"find": "‘As far as", "replace": "“As far as"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n124 “SOME CUPID KILLS WITH ARROWS,\n\n", "replace": "[[page 124]]\n\n[[cont]] "}
+{"find": "in an\n\nenormous", "replace": "in an enormous"}
+{"find": "radiant in\n\nthe borrowed", "replace": "radiant in the borrowed"}
+{"find": "so you dd condescend", "replace": "so you <i>did</i> condescend"}
+{"find": "“‘Take a seat,", "replace": "“Take a seat,"}
+{"find": "interposed Ethel, ‘‘and when", "replace": "interposed Ethel, “and when"}

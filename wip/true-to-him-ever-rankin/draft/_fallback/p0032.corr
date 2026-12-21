@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 26]]"}
+{"find": "26 SEABRIGHT.\n\n", "replace": ""}
+{"find": "‘‘T missed you", "replace": "“I missed you"}
+{"find": "resumed, ‘‘and as", "replace": "resumed, “and as"}
+{"find": "sarcastically, ‘‘but I", "replace": "sarcastically, “but I"}
+{"find": "which he” loved", "replace": "which he loved"}
+{"find": "“‘T loved you", "replace": "“I loved you"}
+{"find": "““You are presuming", "replace": "“You are presuming"}
+{"find": "hand. ‘‘I tolerate", "replace": "hand. “I tolerate"}

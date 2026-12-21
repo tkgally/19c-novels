@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 33]]"}
+{"find": "SEABRIGHT, 33\n\n", "replace": ""}
+{"find": "Her. fingers", "replace": "Her fingers"}
+{"find": "‘“Now, girls, you must retire,’", "replace": "“Now, girls, you must retire,”"}
+{"find": "‘‘Where is Bessie?", "replace": "“Where is Bessie?"}
+{"find": "evening.”’", "replace": "evening.”"}
+{"find": "‘‘T’llwake her up.”", "replace": "“I’ll wake her up.”"}
+{"find": "““Who’s there?”", "replace": "“Who’s there?”"}
+{"find": "“Tt is I,", "replace": "“It is I,"}
+{"find": "“Ts that you,Tom.", "replace": "“Is that you, Tom."}
+{"find": "dream”’ —here", "replace": "dream”—here"}
+{"find": "yawn. ‘I thought", "replace": "yawn. “I thought"}
+{"find": "one of*your", "replace": "one of your"}
+{"find": "@@AXnother yawn,", "replace": "(Another yawn,"}
+{"find": "not to my knowledge,”", "replace": "not to <i>my</i> knowledge,”"}
+{"find": "‘‘You probably", "replace": "“You probably"}
+{"find": "‘‘for the stiff", "replace": "“for the stiff"}

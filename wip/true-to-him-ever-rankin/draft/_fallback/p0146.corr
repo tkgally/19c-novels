@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n140 “SOME CUPID KILLS WITH ARROWS,\n\n", "replace": "[[page 140]]\n\n[[cont]] "}
+{"find": "indifference. ‘I shall", "replace": "indifference. “I shall"}
+{"find": "delinquin- Clesse", "replace": "delinquincies.”"}
+{"find": "““Does mamma", "replace": "“Does mamma"}
+{"find": "‘Of course", "replace": "“Of course"}
+{"find": "‘© At his, you mean,”", "replace": "“At <i>his</i>, you mean,”"}
+{"find": "to undress. ‘‘Do hurry,", "replace": "to undress. “Do hurry,"}
+{"find": "in surprise. ‘‘It is", "replace": "in surprise. “It is"}
+{"find": "“We're going", "replace": "“We’re going"}
+{"find": "my hair, and. tuck", "replace": "my hair, and tuck"}
+{"find": "“Yes, dear, but you must hurry.”\n\n,", "replace": "“Yes, dear, but you must hurry.”"}

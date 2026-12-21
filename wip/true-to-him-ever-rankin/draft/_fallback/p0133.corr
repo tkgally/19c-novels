@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\nSOME WITH TRAPS,” 127\n\n", "replace": "[[page 127]]\n\n[[cont]] "}
+{"find": "‘“You may", "replace": "“You may"}
+{"find": "heartily. ‘‘There", "replace": "heartily. “There"}
+{"find": "for.some mysterious", "replace": "for some mysterious"}
+{"find": "“«T know a thing that’s most uncommon; (Envy, be silent and attend)’", "replace": "<verse>\n“‘I know a thing that’s most uncommon;\n(Envy, be silent and attend)’\n</verse>"}
+{"find": "—‘‘that’s Loo Preston,—", "replace": "—“that’s Loo Preston,—"}
+{"find": "***T know a reasonable woman, Handsome and witty, yet a friend.’", "replace": "<verse>\n“‘I know a reasonable woman,\nHandsome and witty, yet a friend.’\n</verse>"}
+{"find": "and spunky, or wilful, or some", "replace": "and <i>spunky</i>, or <i>wilful</i>, or some"}
+{"find": "“« You talk", "replace": "“You talk"}
+{"find": "Ethel. ‘‘There", "replace": "Ethel. “There"}
+{"find": "haven't done", "replace": "haven’t done"}
+{"find": "«« And pray", "replace": "“And pray"}
+{"find": "and—’", "replace": "and—”"}
+{"find": "“‘Oh, your attentions have been so numerous,", "replace": "“Oh, your attentions have been <i>so</i> numerous,"}

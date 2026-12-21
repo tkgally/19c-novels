@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\n“WEE, MODEST FLOWER.” 157", "replace": "[[page 157]]"}
+{"find": "“‘And then,”", "replace": "“And then,”"}
+{"find": "‘‘Professor Dale", "replace": "“Professor Dale"}
+{"find": "my rétroussée nose,", "replace": "my <i>rétroussée</i> nose,"}
+{"find": "Loo Preston ° thinks", "replace": "Loo Preston thinks"}
+{"find": "but then er opinion", "replace": "but then <i>her</i> opinion"}
+{"find": "pray?”’", "replace": "pray?”"}
+{"find": "I’m sure J don’t", "replace": "I’m sure <i>I</i> don’t"}
+{"find": "help- admiring", "replace": "help admiring"}
+{"find": "guardian?”’", "replace": "guardian?”"}
+{"find": "Dudleysa short", "replace": "Dudleys a short"}
+{"find": "““So he is.", "replace": "“So he is."}

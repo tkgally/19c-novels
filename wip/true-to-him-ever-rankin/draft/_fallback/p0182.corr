@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 176]]"}
+{"find": "176 ENTRE DEUX FEUX,\n\n", "replace": ""}
+{"find": "I once read.", "replace": "[[cont]] I once read."}
+{"find": "appreciate it.”’ “Ah,", "replace": "appreciate it.”\n\n“Ah,"}
+{"find": "really. +cannot", "replace": "really cannot"}
+{"find": "to me.” ‘‘Perhaps", "replace": "to me.”\n\n“Perhaps"}
+{"find": "*¢¢ Tt is with feelings, as with waters— The shallow murmur, but the deep are dumb.’”", "replace": "<verse>\n“‘It is with feelings, as with waters—\nThe <i>shallow</i> murmur, but the deep are dumb.’”\n</verse>"}
+{"find": "‘Your meaning", "replace": "“Your meaning"}
+{"find": "reason you can have", "replace": "reason <i>you</i> can have"}
+{"find": "‘* Disapprobation", "replace": "“Disapprobation"}
+{"find": "“‘T do not claim", "replace": "“I do not claim"}
+{"find": "‘In fact, I think", "replace": "“In fact, I think"}

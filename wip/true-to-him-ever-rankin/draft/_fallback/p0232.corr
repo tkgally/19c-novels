@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 226]]"}
+{"find": "\n226 THE FISHING PARTY.\n", "replace": ""}
+{"find": "but you are entirely", "replace": "[[cont]] but you are entirely"}
+{"find": "the increas- . ing appetites", "replace": "the increasing appetites"}
+{"find": "at half-past.”’", "replace": "at half-past.”"}

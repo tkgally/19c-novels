@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n96 DRIFTS AND DEVELOPMENTS.\n\nto be seen", "replace": "[[page 96]]\n\n[[cont]] to be seen"}
+{"find": "‘‘Well, Miss", "replace": "“Well, Miss"}
+{"find": "*«¢ A creature not too bright and good For human nature’s daily food, For freaks, and whims, and wilful wiles, For contradiction’s tears and smiles.’\u201d?", "replace": "<verse>\n“‘A creature not too bright and good\nFor human nature’s daily food,\nFor freaks, and whims, and wilful wiles,\nFor contradiction’s tears and smiles.’”\n</verse>"}
+{"find": "“<* Poeta nascitur non fit; certainly", "replace": "“‘<i>Poeta nascitur non fit;</i>’ certainly"}
+{"find": "is not your forte,’ she", "replace": "is not <i>your</i> forte,” she"}
+{"find": "‘All of which is not very apropos to my re-\n\n_mark,”", "replace": "“All of which is not very <i>àpropos</i> to my remark,”"}

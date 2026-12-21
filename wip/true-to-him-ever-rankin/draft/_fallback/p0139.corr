@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nSOME WITH TRAPS.” 133\n\n", "replace": "[[page 133]]\n\n[[cont]] "}
+{"find": "‘AIl’s well", "replace": "‘All’s well"}
+{"find": "““You’re on", "replace": "“You’re on"}
+{"find": "““Who is telling fibs now, Id like", "replace": "“Who is telling fibs now, I’d like"}

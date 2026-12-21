@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 41]]"}
+{"find": "TREMOUNT HALL, 41\n\nthe hearth,", "replace": "[[cont]] the hearth,"}
+{"find": "shading~her", "replace": "shading her"}
+{"find": "saying: f", "replace": "saying:"}
+{"find": "‘Oh, Mr. Kingsland,", "replace": "“Oh, Mr. Kingsland,"}
+{"find": "“‘T was not", "replace": "“I was not"}
+{"find": "hand. ‘‘I have", "replace": "hand. “I have"}
+{"find": "drove over Pete", "replace": "drove over here.”"}
+{"find": "“‘We are expecting", "replace": "“We are expecting"}
+{"find": "Maud. ‘‘I should", "replace": "Maud. “I should"}
+{"find": "“‘We were occupied", "replace": "“We were occupied"}

@@ -1,0 +1,8 @@
+{"find": "CHAPTER XXV.", "replace": "# Chapter XXV."}
+{"find": "CLOUDS.", "replace": "[[subtitle]] Clouds."}
+{"find": "HO can be coming here on such a stormy night!’’ exclaimed Ethel, as the violent ringing of the door-bell startled her. Walking into the hall, Tom met the butler, who handed him a telegram. ‘«Some business message from Graham, I pre-\n\nsume,” he remarked, as he tore off the yellow\n\nenvelope.", "replace": "WHO can be coming here on such a stormy night!” exclaimed Ethel, as the violent ringing of the door-bell startled her.\n\nWalking into the hall, Tom met the butler, who handed him a telegram.\n\n“Some business message from Graham, I presume,” he remarked, as he tore off the yellow envelope."}
+{"find": "“What zs the matter?”’ cried Ethel, as her cousin.\n\nturned ghastly", "replace": "“What <i>is</i> the matter?” cried Ethel, as her cousin turned ghastly"}
+{"find": "“Tom, you must tell me,”", "replace": "“Tom, you <i>must</i> tell me,”"}
+{"find": "“‘T have bad news", "replace": "“I have bad news"}
+{"find": "“Ts it Bessie—Daisy—? O Tom, is it—is it -\n\nMr. Graham?”’ she said wildly. “The telegram", "replace": "“Is it Bessie—Daisy—? O Tom, is it—is it Mr. Graham?” she said wildly.\n\n“The telegram"}
+{"find": "\n\ns =", "replace": ""}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\nTHE UNEXPECTED VISIT, 239\n\nMiss Preston’s", "replace": "[[page 239]]\n\n[[cont]] Miss Preston’s"}
+{"find": "« Are you to be", "replace": "“Are you to be"}
+{"find": "at allif I accepted,", "replace": "at all if I accepted,"}
+{"find": "“‘T don’t wonder", "replace": "“I don’t wonder"}
+{"find": "‘‘Neither do I,", "replace": "“Neither do I,"}
+{"find": "“‘T haven’t heard.", "replace": "“I haven’t heard."}
+{"find": "I fancy you are accountable", "replace": "I fancy <i>you</i> are accountable"}
+{"find": "“‘T! What do you mean?”’", "replace": "“I! What do you mean?”"}
+{"find": "for you do.”", "replace": "for you <i>do</i>.”"}
+{"find": "“Tt is the truth", "replace": "“It is the truth"}
+{"find": "“‘Well, Tom,", "replace": "“Well, Tom,"}
+{"find": "he zs so absurdly", "replace": "he <i>is</i> so absurdly"}

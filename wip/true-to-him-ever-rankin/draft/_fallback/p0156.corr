@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n150 OBFECTIONS OVERRULED.", "replace": "[[page 150]]"}
+{"find": "“‘T am perfectly", "replace": "“I am perfectly"}
+{"find": "“‘Take care,", "replace": "“Take care,"}
+{"find": "“‘Don’t you", "replace": "“Don’t you"}
+{"find": "““Maud, you dare not", "replace": "“Maud, you <i>dare</i> not"}
+{"find": "and tHrowing herself", "replace": "and throwing herself"}
+{"find": "restraint. .", "replace": "restraint."}

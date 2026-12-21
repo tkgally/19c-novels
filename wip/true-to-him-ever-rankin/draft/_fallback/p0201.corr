@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 195]]"}
+{"find": "OF WOMEN DOCTORS. 195\n\n", "replace": ""}
+{"find": "some horrible poison", "replace": "[[cont]] some horrible poison"}
+{"find": "“T should most", "replace": "“I should most"}
+{"find": "would end your existence", "replace": "would end <i>your</i> existence"}
+{"find": "‘‘what do you think", "replace": "“what do you think"}
+{"find": "“‘T do not disapprove", "replace": "“I do not disapprove"}
+{"find": "‘‘But I do not think", "replace": "“But I do not think"}
+{"find": "“‘T know how Daisy", "replace": "“I know how Daisy"}
+{"find": "‘‘She would", "replace": "“She would"}
+{"find": "*¢¢__minister to the mind diseased, Pluck from the memory a rooted sorrow.’”", "replace": "<verse>\n“‘—minister to the mind diseased,\nPluck from the memory a rooted sorrow.’”\n</verse>"}
+{"find": "if should ever be sick", "replace": "if <i>I</i> should ever be sick"}
+{"find": "‘You dear little thing,”", "replace": "“You dear little thing,”"}
+{"find": "‘‘you would be a", "replace": "“you would be a"}

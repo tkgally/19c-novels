@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 204]]"}
+{"find": "\n204. “A MAN?S REQUIREMENTS.\n", "replace": ""}
+{"find": "read the last chapter of Proverbs,", "replace": "[[cont]] read the last chapter of <i>Proverbs</i>,"}

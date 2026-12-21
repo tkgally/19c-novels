@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 220]]"}
+{"find": "\n220 THE FISHING PARTY.\n", "replace": ""}
+{"find": "“‘T believe", "replace": "“I believe"}
+{"find": "‘Excellent advice,", "replace": "“Excellent advice,"}
+{"find": "understand shorthand,", "replace": "understand short-hand,"}
+{"find": "“‘And why,", "replace": "“And why,"}
+{"find": "“‘Oh, I see", "replace": "“Oh, I see"}
+{"find": "on the sub-. ject, so I won't enlighten", "replace": "on the subject, so I won’t enlighten"}
+{"find": "“‘Indeed I should", "replace": "“Indeed I should"}
+{"find": "“« And you will", "replace": "“And you will"}
+{"find": "vexed ifI tell", "replace": "vexed if I tell"}
+{"find": "‘No, of course", "replace": "“No, of course"}
+{"find": "impatiently. .", "replace": "impatiently."}
+{"find": "‘Tam afraid", "replace": "“I am afraid"}
+{"find": "the © tantalizing", "replace": "the tantalizing"}
+{"find": "“T said I would", "replace": "“I said I would"}
+{"find": "sufficient 2?”", "replace": "sufficient?”"}

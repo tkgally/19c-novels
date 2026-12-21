@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nTHE UNEXPECTED VISIT, 243\n\nand looking at him", "replace": "[[page 243]]\n\n[[cont]] and looking at him"}
+{"find": "archly: “‘What! Listen", "replace": "archly: “What! Listen"}
+{"find": "says of love: ’", "replace": "says of love:"}
+{"find": "‘¢ Love is a pearl of purest hue, ‘But stormy waves are round it; And dearly may the woman rue The hour that first she found it.’’", "replace": "<verse>\n“‘Love is a pearl of purest hue,\nBut stormy waves are round it;\nAnd dearly may the woman rue\nThe hour that first she found it.’”\n</verse>"}
+{"find": "blazing woodfire.", "replace": "blazing wood-fire."}
+{"find": "in her lap?”’", "replace": "in her lap?”"}
+{"find": "““What did you say?”", "replace": "“What did you say?”"}
+{"find": "“Twas merely telling", "replace": "“I was merely telling"}
+{"find": "with that expression\n\ne of resignation on your face,” said Tom. * © “How absurd! Iam sure théfeis no dear de- =) parted Gabriel", "replace": "with that expression of resignation on your face,” said Tom.\n\n“How absurd! I am sure there is no dear departed Gabriel"}

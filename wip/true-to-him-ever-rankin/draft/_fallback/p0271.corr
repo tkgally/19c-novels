@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nCAPRICE, 265\n\nlittle", "replace": "[[page 265]]\n\n[[cont]] little"}
+{"find": "witch,’ he", "replace": "witch,” he"}
+{"find": "‘Well, I am sorry", "replace": "“Well, I <i>am</i> sorry"}
+{"find": "\n\n12", "replace": ""}

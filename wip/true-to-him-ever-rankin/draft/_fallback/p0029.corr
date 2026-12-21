@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "SEABRIGHT. 23\n\nat her work", "replace": "[[cont]] at her work"}
+{"find": "meaning. ’", "replace": "meaning."}
+{"find": "quietly: :", "replace": "quietly:"}
+{"find": "‘‘Now you know", "replace": "“Now you know"}
+{"find": "I must have.”", "replace": "I <i>must</i> have.”"}
+{"find": "“Must/ You talk", "replace": "“<i>Must!</i> You talk"}
+{"find": "Ido not", "replace": "I do not"}
+{"find": "saying, ‘‘Ethel, Loo,", "replace": "saying, “Ethel, Loo,"}

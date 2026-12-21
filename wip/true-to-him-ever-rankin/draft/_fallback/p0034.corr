@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 28]]"}
+{"find": "28. SEABRIGHT.\n\n", "replace": ""}
+{"find": "“T have no lover,”", "replace": "“I have no lover,”"}
+{"find": "‘‘I scorn", "replace": "“I scorn"}
+{"find": "as a gentleman", "replace": "as a <i>gentleman</i>"}
+{"find": "where she -saw", "replace": "where she saw"}
+{"find": "«‘What is the matter?”", "replace": "“What is the matter?”"}
+{"find": "“‘J—I—thought", "replace": "“I—I—thought"}
+{"find": "“‘T did start", "replace": "“I did start"}

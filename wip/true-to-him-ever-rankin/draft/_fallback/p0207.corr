@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 201]]"}
+{"find": "A MAN'S REQUIREMENTS. 201\n\n", "replace": ""}
+{"find": "the library for a book,", "replace": "[[cont]] the library for a book,"}
+{"find": "“« Money and a pretty face!", "replace": "“Money and a pretty face!"}
+{"find": "what are ¢hey worth!", "replace": "what are <i>they</i> worth!"}
+{"find": "“‘T fancy they will", "replace": "“I fancy they will"}
+{"find": "‘‘Really, Ashton,", "replace": "“Really, Ashton,"}
+{"find": "said Ash- . ton coolly.", "replace": "said Ashton coolly."}
+{"find": "‘‘There is nosuch doom", "replace": "“There is no such doom"}
+{"find": "awaiting me, Iassure you.", "replace": "awaiting me, I assure you."}
+{"find": "young woman?”’", "replace": "young woman?”"}
+{"find": "‘‘Not at present,”", "replace": "“Not at present,”"}
+{"find": "drawled Ashfon.", "replace": "drawled Ashton."}
+{"find": "‘A little more", "replace": "“A little more"}

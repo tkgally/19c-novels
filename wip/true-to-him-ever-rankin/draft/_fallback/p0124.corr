@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\n118 ETHEDS RUSE,\n\n", "replace": "[[page 118]]\n\n[[cont]] "}
+{"find": "“‘T am sure", "replace": "“I am sure"}
+{"find": "sort of stuff,", "replace": "sort of <i>stuff</i>,"}
+{"find": "enjoy that role,", "replace": "enjoy that rôle,"}
+{"find": "*‘Unless", "replace": "“Unless"}
+{"find": "of that —\n\nJob-like", "replace": "of that Job-like"}
+{"find": "speaking, you will", "replace": "speaking, <i>you</i> will"}
+{"find": "together,’ returned", "replace": "together,” returned"}
+{"find": "“‘Moralizing!", "replace": "“Moralizing!"}
+{"find": "from your rosy", "replace": "from <i>your</i> rosy"}
+{"find": "‘«* Consistency! thou art a jewel,’”’", "replace": "“‘Consistency! thou art a jewel,’”"}
+{"find": "**Don’t", "replace": "“Don’t"}
+{"find": "‘‘then you", "replace": "“then you"}

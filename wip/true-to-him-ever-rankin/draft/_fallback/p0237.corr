@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 231]]"}
+{"find": "\nTHE STORM. 231\n", "replace": ""}
+{"find": "around her, and", "replace": "[[cont]] around her, and"}
+{"find": "the FHforicon was", "replace": "the <i>Horicon</i> was"}

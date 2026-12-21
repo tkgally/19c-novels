@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nSOME WITH TRAPS,” 135\n\n", "replace": "[[page 135]]\n\n[[cont]] "}
+{"find": "call meso.", "replace": "call me so."}
+{"find": "care ofher.", "replace": "care of her."}
+{"find": "IfI do lose", "replace": "If I do lose"}
+{"find": "‘““Thank you-a thousand", "replace": "“Thank you a thousand"}
+{"find": "warmly. ‘‘You may", "replace": "warmly. “You may"}
+{"find": "Ethelwas checking", "replace": "Ethel was checking"}
+{"find": "caramels, ‘‘what in", "replace": "caramels, “what in"}
+{"find": "‘¢«? Tis too much prov’d that with devotion’s visage\n\nAnd pious actions, they [I mean her eyes] would Sugar o’er the devil himself.’”", "replace": "<verse>\n“‘’Tis too much prov’d that with devotion’s visage\nAnd pious actions, they [I mean her eyes] would\nSugar o’er the devil himself.’”\n</verse>"}
+{"find": "**Mercy, Tom, you havea most", "replace": "“Mercy, Tom, you have a most"}

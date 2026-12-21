@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 210]]"}
+{"find": "\n210 A LITTLE SCHEME.\n", "replace": ""}
+{"find": "short acquaintance", "replace": "[[cont]] short acquaintance"}
+{"find": "turningsher horse’s", "replace": "turning her horse’s"}
+{"find": "‘‘Where are you", "replace": "“Where are you"}
+{"find": "going?”’ demanded", "replace": "going?” demanded"}
+{"find": "‘“T have something", "replace": "“I have something"}
+{"find": "‘Good gracious!", "replace": "“Good gracious!"}
+{"find": "“‘And why not", "replace": "“And why not"}
+{"find": "considered the _ thing", "replace": "considered the thing"}
+{"find": "engagements?”’ she", "replace": "engagements?” she"}
+{"find": "““You led me", "replace": "“You led me"}
+{"find": "‘‘Do not be", "replace": "“Do not be"}
+{"find": "‘‘if you are not", "replace": "“if you are not"}

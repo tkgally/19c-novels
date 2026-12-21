@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\n276 DARBY AND YOAN.", "replace": "[[page 276]]"}
+{"find": "give you that,”", "replace": "give you <i>that</i>,”"}
+{"find": "““Come,", "replace": "“Come,"}
+{"find": "“‘What else am 1?", "replace": "“What else am I?"}
+{"find": "“You'll drive me so", "replace": "“You’ll drive <i>me</i> so"}
+{"find": "want?”:", "replace": "want?”"}
+{"find": "for-a lifetime", "replace": "for a lifetime"}
+{"find": "teasingly. ‘“No,” replied Tom, crossly. ‘‘I-mean you.”", "replace": "teasingly.\n\n“No,” replied Tom, crossly. “I mean you.”"}
+{"find": "«Well, why didn’t you say so before?”’", "replace": "“Well, why didn’t you say so before?”"}
+{"find": "scelacdicds:", "replace": "“I did.”"}
+{"find": "‘“Bessie,", "replace": "“Bessie,"}
+{"find": "‘CA pretty thing for a gentleman to", "replace": "“A pretty thing for a <i>gentleman</i> to"}
+{"find": "the Zhree Little Kittens,", "replace": "the <i>Three Little Kittens</i>,"}

@@ -1,0 +1,16 @@
+{"find": "[[page ?]]\n\nTHE WEDDING. 165", "replace": "[[page 165]]"}
+{"find": "in no time,", "replace": "[[cont]] in no time,"}
+{"find": "‘“Here, Bessie,", "replace": "“Here, Bessie,"}
+{"find": "‘I often button", "replace": "“I often button"}
+{"find": "a buttonhook.”", "replace": "a button-hook.”"}
+{"find": "“« Thank you", "replace": "“Thank you"}
+{"find": "reckon you are glad,", "replace": "reckon <i>you</i> are glad,"}
+{"find": "Adéle.”’", "replace": "Adèle.”"}
+{"find": "‘Ah, Miss Bessie,", "replace": "“Ah, Miss Bessie,"}
+{"find": "do beso haistee,”", "replace": "do be so haistee,”"}
+{"find": "“‘Well, Adéle,", "replace": "“Well, Adèle,"}
+{"find": "‘Madame has told", "replace": "“Madame has told"}
+{"find": "“‘Why of course", "replace": "“Why of course"}
+{"find": "and you | know", "replace": "and you know"}
+{"find": "if I must gratify", "replace": "if I <i>must</i> gratify"}
+{"find": "‘Oh, please", "replace": "“Oh, please"}
