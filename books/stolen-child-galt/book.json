@@ -1,0 +1,115 @@
+{
+ "id": "stolen-child-galt",
+ "version": 1,
+ "date": "2026-12-21",
+ "title": "The Stolen Child",
+ "subtitle": "A Tale of the Town, Founded on a Certain Interesting Fact",
+ "short_title": "The Stolen Child",
+ "authors": [
+  {
+   "name": "John Galt",
+   "sort": "Galt, John",
+   "born": 1779,
+   "died": 1839
+  }
+ ],
+ "place": "London",
+ "publisher": "Smith, Elder, and Co., 65, Cornhill",
+ "year": 1833,
+ "volumes": 1,
+ "edition_statement": "First edition (The Library of Romance, Vol. IV, edited by Leitch Ritchie)",
+ "setting": "London and English country estates",
+ "period": "Early 19th century",
+ "subjects": [
+  "foundling",
+  "inheritance",
+  "legal profession",
+  "London life"
+ ],
+ "summary": "After the young elder son of a London barrister, Mr. Mordant, disappears from the street, his father dies of grief and the younger brother, Augustus, eventually succeeds to a peerage as Lord Buyborough. Meanwhile, a boy found wandering on a common by a schoolmaster, Dr. Wycombe, is named Edward Troven and adopted by a bachelor, Mr. Pearl, and his Scottish housekeeper, Mrs. Servit. Educated at Oxford and the Temple, Troven struggles as a writer and barrister in London, befriends a reclusive neighbour named Villiers, and makes the acquaintance of Lord Buyborough and Miss Althea Mordant. A chance encounter at Newgate and an inquiry led by Villiers and a solicitor, Mr. Audley, uncover the child’s abduction, establish Troven’s birthright, and lead to his marriage to Althea.",
+ "source": {
+  "ia_identifier": "stolenchildtaleo00galtuoft",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [
+   364,
+   365,
+   366,
+   367
+  ]
+ },
+ "keep_hyphens": [
+  "p0205"
+ ],
+ "omitted_from_reading": "The series title page (p0007), its verso printer’s imprint (p0008), the half-title (p0013), and the final printer’s colophon (p0352) are in the JSON only; the two pages of publisher’s advertisements for The Library of Romance at the end of the volume (p0353–p0354) are omitted.",
+ "notes_on_text": [
+  "Original 1833 spellings (including “Shakspeare”, “controul”, “under-rate”, “any thing”, “some how”, and Mrs. Servit’s phonetic Scots letter on pp. 60–62) and period punctuation (including occasional unclosed or stray quotation marks as printed) are preserved.",
+  "Ten unmistakable compositor’s errors confirmed on magnified scan crops are marked with [[corr]] across p0068, p0086, p0144, p0154, p0290, p0317, p0319, and p0323.",
+  "In the 1833 print edition, Part II jumps directly from Chapter VII (p0153) to Chapter IX (p0164), with no Chapter VIII printed; in the Conclusion, Chapter IV (p0323) is misprinted as “Chapter III.” (corrected via [[corr]]); and printed page 215 (p0229) is misnumbered “271”."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-21",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Series title page"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s imprint"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0015",
+   "n": 1,
+   "kind": "part",
+   "title": "Part I"
+  },
+  {
+   "at": "p0115",
+   "n": 1,
+   "kind": "part",
+   "title": "Part II"
+  },
+  {
+   "at": "p0207",
+   "n": 1,
+   "kind": "part",
+   "title": "Part III"
+  },
+  {
+   "at": "p0307",
+   "n": 1,
+   "kind": "part",
+   "title": "Conclusion"
+  },
+  {
+   "at": "p0352",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0035: …im by the fore-|finger. Mrs. Se… (hyphen removed; check)
+            - hyphen join at p0174: …nd has had mis-|givings; it was… (hyphen removed; check)
+            - hyphen join at p0202: …wed, and histo-|rical disquisit… (hyphen removed; check)
+            - hyphen join at p0239: …n the lewd tur-|bulence would p… (hyphen removed; check)
+            - (and 38 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0229: page 271 after page 214 (p0228)
+            - p0230: page 216 after page 271 (p0229)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (16)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0071: unclosed “ (next block does not continue quotation): 'Villiers smiled at this eulogium, and seemed for a moment to'
+            - p0076: unclosed “ (next block does not continue quotation): '“The funorall is to be on Tysday, I was for Foorsday, butt i'
+            - p0076: closing ” with no opening “: 'Janet Servit.”'
+            - p0098: closing ” with no opening “: '“I do!” said Troven a little more than firmly, because the q'
+            - p0151: closing ” with no opening “: '“It is not credible,” said Villiers; but we know that mankin'
+            - p0198: unclosed “ (next block does not continue quotation): '“I see,” said Troven, “your situation; and perhaps, if I had'
+            - p0215: closing ” with no opening “: '“Did she not mention the bearer’s name?” said Troven emphati'
+            - p0244: closing ” with no opening “: 'In saying these words he lifted his hat to make room for the'
+            - p0254: unclosed “ (next block does not continue quotation): '“No,” said Troven; “if you do that, you expose yourself to t'
+            - p0260: closing ” with no opening “: 'Troven then said that he would send for her again, and reque'
+            - p0260: closing ” with no opening “: '“But she has added to it,” was the reply;” we have ascertain'
+            - p0265: closing ” with no opening “: '“Aye, aye,” said she, ye see how my words of truth come to p'
+            - p0277: closing ” with no opening “: '“A green and black dress,” added Troven.”'
+            - p0279: closing ” with no opening “: '“I do not think so,” said Troven firmly; did she not say tha'
+            - p0334: closing ” with no opening “: '“It is not for me,” said Mr. Audley, to offer advice; your l'
+            - p0347: unclosed “ (next block does not continue quotation): '“During this speech, the ladies were melted with tears; for '
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0167: verse continued from p0166: stanzas before [10, 6] | here [2, 4, 12] (a stanza ending at the page foot needs no [[cont]])
+            - p0170: verse continued from p0169: stanzas before [8, 2, 4] | here [40] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0011, p0015, p0016, p0017, p0018…); à (p0073, p0098)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0074: “strugle” — “struggle” is common (1072; a letter dropped or transposed?)
+            - p0075: “seaing” — “seating” is common (186; a letter dropped or transposed?)
+            - p0075: “runing” — “running” is common (1157; a letter dropped or transposed?)
+            - p0075: “sade” — “fade” is common (126)
+            - p0075: “lawer” — “lawyer” is common (895; a letter dropped or transposed?)
+            - p0075: “heer” — “beer” is common (210)
+            - p0075: “lattre” — “latter” is common (2661; a letter dropped or transposed?)
+            - p0075: “breth” — “breath” is common (1710; a letter dropped or transposed?)
+            - p0075: “mournin” — “mourning” is common (455; a letter dropped or transposed?)
+            - p0076: “erlier” — “earlier” is common (439; a letter dropped or transposed?)
+            - p0076: “postre” — “posture” is common (170; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …nt, disappears from the street, his father dies of grief and the younger brother,…
+            - book.json summary: …by a schoolmaster, Dr. Wycombe, is named Edward Troven and adopted by a bachelo…
+            - book.json summary: …cated at Oxford and the Temple, Troven struggles as a writer and barrister in London,…
+            - book.json summary: …usive neighbour named Villiers, and makes the acquaintance of Lord Buyborough and Miss Althea Mordant.…
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0142: “for It” in …trust may be fallacious, for It suits Its great…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: stolen-child-galt v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, folios 2, quote-balance 16, verse-joins 2, accents 1, rare-forms 11, serial-commas 4, missing-stop 1 — tools@e354713ed 2026-12-21
