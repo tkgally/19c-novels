@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n52 MARTY\n\n", "replace": "[[page 52]]\n\n"}
+{"find": "element of chance", "replace": "[[cont]] element of chance"}
+{"find": "“Tm so", "replace": "“I’m so"}
+{"find": "“T told", "replace": "“I told"}
+{"find": "“TI wasn’t", "replace": "“I wasn’t"}

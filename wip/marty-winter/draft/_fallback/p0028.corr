@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 16]]"}
+{"find": "16 MARTY\n\n", "replace": ""}
+{"find": "was the thing best liked", "replace": "[[cont]] was the thing best liked"}
+{"find": "~ Mess:", "replace": "“Yes.”"}
+{"find": "‘No, I'll put", "replace": "“No, I’ll put"}
+{"find": "You needn't dirty", "replace": "You needn’t dirty"}
+{"find": "“Ves,” said Marty,", "replace": "“Yes,” said Marty,"}

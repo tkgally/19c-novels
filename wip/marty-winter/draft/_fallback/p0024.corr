@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 12]]"}
+{"find": "12 MARTY\n\n", "replace": ""}
+{"find": "what good quality has not?", "replace": "[[cont]] what good quality has not?"}
+{"find": "“orey mare”", "replace": "“grey mare”"}
+{"find": "Shrove ‘Tuesday", "replace": "Shrove Tuesday"}
+{"find": "doing it ina way", "replace": "doing it in a way"}

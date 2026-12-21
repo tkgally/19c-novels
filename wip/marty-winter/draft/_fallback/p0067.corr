@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nCHAPTER VIII A PLEDGE\n\n", "replace": "[[page 55]]\n\n# Chapter VIII\n[[subtitle]] A Pledge\n\n"}
+{"find": "I TAKE it", "replace": "I <sc>take</sc> it"}
+{"find": "“Tt’sa bore", "replace": "“It’s a bore"}
+{"find": "toa theatre,”", "replace": "to a theatre,”"}
+{"find": "“Qh, yes, 'm", "replace": "“Oh, yes, I’m"}
+{"find": "[I—Id like", "replace": "I—I’d like"}
+{"find": "couldn't", "replace": "couldn’t"}
+{"find": "\n\n55", "replace": ""}

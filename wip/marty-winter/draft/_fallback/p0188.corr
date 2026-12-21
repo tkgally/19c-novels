@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n176 MARTY\n\nisn’t exactly", "replace": "[[page 176]]\n\n[[cont]] isn’t exactly"}
+{"find": "said Sarah,\n", "replace": "said Sarah.\n"}
+{"find": "she wasn't good", "replace": "she wasn’t good"}
+{"find": "Sarah. “I'd", "replace": "Sarah. “I’d"}
+{"find": "“J don’t know", "replace": "“I don’t know"}
+{"find": "hair won't do", "replace": "hair won’t do"}

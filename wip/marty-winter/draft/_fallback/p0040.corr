@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 28]]"}
+{"find": "28 MARTY\n\n", "replace": ""}
+{"find": "fresh, intelligent saleswoman,", "replace": "[[cont]] fresh, intelligent saleswoman,"}
+{"find": "Yes, we've had", "replace": "Yes, we’ve had"}
+{"find": "at that,’ she went on.", "replace": "at that,” she went on."}
+{"find": "mistake, T'here’s", "replace": "mistake. There’s"}
+{"find": "rose erépe dress,", "replace": "rose <i>crêpe</i> dress,"}
+{"find": "yes, I'd put it", "replace": "yes, I’d put it"}
+{"find": "thoroughly\n\nsmart ball-dress, Had", "replace": "thoroughly smart ball-dress. Had"}
+{"find": "“T have one,”", "replace": "“I have one,”"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nA GOOD IDEA 253\n\nbetter still", "replace": "[[page 253]]\n\n[[cont]] better still"}
+{"find": "excellent idea, I'll run", "replace": "excellent idea. I’ll run"}
+{"find": "“Tm going to run", "replace": "“I’m going to run"}
+{"find": "= Ves:", "replace": "“Yes.”"}
+{"find": "“ll put it in", "replace": "“I’ll put it in"}
+{"find": "the cowr between", "replace": "the <i>cour</i> between"}
+{"find": "the grande porte and", "replace": "the <i>grande porte</i> and"}
+{"find": "address:— “George Etherington, Esq.” she", "replace": "address:—“George Etherington, Esq.,” she"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 196]]"}
+{"find": "196 MARTY\n\n", "replace": ""}
+{"find": "a broad five-frane piece", "replace": "a broad five-franc piece"}
+{"find": "a good five-frane piece", "replace": "a good five-franc piece"}
+{"find": "in a cul-de-sac.", "replace": "in a <i>cul-de-sac</i>."}

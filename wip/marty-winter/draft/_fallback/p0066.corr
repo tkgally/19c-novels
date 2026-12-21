@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n54 MARTY\n\n", "replace": "[[page 54]]\n\n"}
+{"find": "appeared. “Perhaps", "replace": "[[cont]] appeared. “Perhaps"}
+{"find": "“Tt wasn’t", "replace": "“It wasn’t"}
+{"find": "“Wasn't it?", "replace": "“Wasn’t it?"}
+{"find": "I did ?—Oh,", "replace": "I did?—Oh,"}
+{"find": "I—I— Marty,", "replace": "I—I—Marty,"}

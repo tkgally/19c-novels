@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n82 MARTY\n\n“Oh! Is there", "replace": "[[page 82]]\n\n“Oh! Is there"}
+{"find": "you married instead", "replace": "you <i>married</i> instead"}
+{"find": "“TJ don’t know,”", "replace": "“I don’t know,”"}
+{"find": "going todo? Are", "replace": "going to do? Are"}
+{"find": "<’Pon my word,", "replace": "“’Pon my word,"}
+{"find": "you won't let it", "replace": "you won’t let it"}
+{"find": "“Tt won't make", "replace": "“It won’t make"}
+{"find": "Georgie, to you—”", "replace": "Georgie, to <i>you</i>—”"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 18]]"}
+{"find": "18 MARTY\n\n", "replace": ""}
+{"find": "yawned again, such a yawn", "replace": "[[cont]] yawned again, such a yawn"}
+{"find": "Iam glad you", "replace": "I am glad you"}
+{"find": "“T have had", "replace": "“I have had"}
+{"find": "“Goodnight, darling!", "replace": "“Good-night, darling!"}
+{"find": "after-\n\nnoon", "replace": "afternoon"}

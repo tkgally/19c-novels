@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n68 MARTY\n\n", "replace": "[[page 68]]\n\n"}
+{"find": "work this matter", "replace": "[[cont]] work this matter"}
+{"find": "all ina gush", "replace": "all in a gush"}
+{"find": "“T beg", "replace": "“I beg"}
+{"find": "“T know,", "replace": "“I know,"}
+{"find": "your fiancée,", "replace": "your <i>fiancée</i>,"}
+{"find": "Ive always", "replace": "I’ve always"}
+{"find": "well go down", "replace": "we’ll go down"}
+{"find": "come.— Your devoted GEORGE.”", "replace": "come.—Your devoted G<sc>eorge</sc>.”"}

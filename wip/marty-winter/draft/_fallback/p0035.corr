@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "CHAPTER IV A NEW CLIENT", "replace": "# Chapter IV\n\n[[subtitle]] A New Client"}
+{"find": "THEY say that", "replace": "T<sc>hey</sc> say that"}
+{"find": "daughter of an R.A,, or", "replace": "daughter of an R.A., or"}
+{"find": "\n\n23", "replace": ""}

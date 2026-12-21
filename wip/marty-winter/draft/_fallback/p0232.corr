@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 220]]"}
+{"find": "220 MARTY\n\nsay she’s", "replace": "[[cont]] say she’s"}
+{"find": "“Qh, as people", "replace": "“Oh, as people"}
+{"find": "“You'll get nurses", "replace": "“You’ll get nurses"}
+{"find": "we'll see later", "replace": "we’ll see later"}

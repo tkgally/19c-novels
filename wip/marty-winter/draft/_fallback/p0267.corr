@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nAN INVITATION 255\n\nnumber two", "replace": "[[page 255]]\n\n[[cont]] number two"}
+{"find": "Sceur Angelique", "replace": "Sœur Angelique"}
+{"find": "perhaps you'll take", "replace": "perhaps you’ll take"}
+{"find": "Til take these", "replace": "I’ll take these"}
+{"find": "the wellbeloved and", "replace": "the well-beloved and"}
+{"find": "her trainant and", "replace": "her <i>trainant</i> and"}
+{"find": "“What's the matter?”", "replace": "“What’s the matter?”"}
+{"find": "and—er —I thought", "replace": "and—er—I thought"}

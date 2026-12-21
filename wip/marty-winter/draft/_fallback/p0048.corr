@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 36]]"}
+{"find": "36 MARTY\n\n", "replace": ""}
+{"find": "shiver nor the quick,", "replace": "[[cont]] shiver nor the quick,"}
+{"find": "‘““O memories that bless and burn! O barren gain and bitter loss! I kiss each bead, and strive at last to learn To kiss the cross, sweetheart, to kiss the cross!”", "replace": "<verse>\n“O memories that bless and burn!\nO barren gain and bitter loss!\nI kiss each bead, and strive at last to learn\nTo kiss the cross, sweetheart, to kiss the cross!”\n</verse>"}
+{"find": "“T don’t like it,”", "replace": "“I don’t like it,”"}

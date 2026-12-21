@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 270]]"}
+{"find": "CHAPTER XXXV NURSE VINCENT’S SUSPICIONS", "replace": "# Chapter XXXV\n\n[[subtitle]] Nurse Vincent’s Suspicions"}
+{"find": "For a long time", "replace": "F<sc>or</sc> a long time"}
+{"find": "“J haven’t been", "replace": "“I haven’t been"}
+{"find": "I quite thought", "replace": "I <i>quite</i> thought"}
+{"find": "You'll soon", "replace": "You’ll soon"}
+{"find": "she'll stay", "replace": "she’ll stay"}
+{"find": "“J like her", "replace": "“I like her"}
+{"find": "\n\n270", "replace": ""}

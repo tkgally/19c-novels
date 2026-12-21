@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 300]]"}
+{"find": "300 MARTY\n\n", "replace": ""}
+{"find": "“T thought it", "replace": "“I thought it"}
+{"find": "“T know her", "replace": "“I know her"}
+{"find": "“T thought as", "replace": "“I thought as"}
+{"find": "“T couldn’t", "replace": "“I couldn’t"}
+{"find": "“Tt doesn’t", "replace": "“It doesn’t"}
+{"find": "heart,’ said", "replace": "heart,” said"}
+{"find": "He's waiting", "replace": "He’s waiting"}
+{"find": "carriage forme.", "replace": "carriage for me."}
+{"find": "they'll let", "replace": "they’ll let"}

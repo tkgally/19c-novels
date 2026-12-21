@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 24]]"}
+{"find": "24 MARTY\n\n", "replace": ""}
+{"find": "wasn’t even unkind,", "replace": "[[cont]] wasn’t even unkind,"}
+{"find": "and yet— Oh-h-h!", "replace": "and yet—Oh-h-h!"}
+{"find": "‘My dear girl!’”", "replace": "‘My <i>dear</i> girl!’”"}
+{"find": "“Js George going", "replace": "“<i>Is</i> George going"}
+{"find": "me? Does George want", "replace": "me? <i>Does</i> George want"}
+{"find": "only— Oh!", "replace": "only—Oh!"}
+{"find": "we needn't talk", "replace": "we needn’t talk"}

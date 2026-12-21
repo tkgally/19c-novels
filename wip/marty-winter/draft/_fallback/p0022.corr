@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 10]]"}
+{"find": "10 MARTY\n\n", "replace": ""}
+{"find": "well, to sing quite prettily,", "replace": "[[cont]] well, to sing quite prettily,"}
+{"find": "find her métier in", "replace": "find her <i>métier</i> in"}

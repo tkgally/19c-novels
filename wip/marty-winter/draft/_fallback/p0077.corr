@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\nA BOMBSHELL 65\n\n", "replace": "[[page 65]]\n\n"}
+{"find": "“T am", "replace": "“I am"}
+{"find": "but— well,”", "replace": "but—well,”"}
+{"find": "“T don’t suppose", "replace": "“I don’t suppose"}
+{"find": "“Ts she", "replace": "“Is she"}
+{"find": "Ah, she'll", "replace": "Ah, she’ll"}
+{"find": "“she'll mend", "replace": "“she’ll mend"}
+{"find": "think she'll always", "replace": "think she’ll always"}
+{"find": "you'd even", "replace": "you’d even"}
+{"find": "“JT understand,”", "replace": "“I understand,”"}
+{"find": "\n\nE", "replace": ""}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 198]]"}
+{"find": "CHAPTER XXVI DRAWN NEARER", "replace": "# Chapter XXVI\n\n[[subtitle]] Drawn Nearer"}
+{"find": "Mr SpRUCE sat", "replace": "M<sc>r</sc> S<sc>pruce</sc> sat"}
+{"find": "in Paris :—", "replace": "in Paris:—"}
+{"find": "“T have been", "replace": "“I have been"}
+{"find": "being baflled by", "replace": "being baffled by"}
+{"find": "\n\n198", "replace": ""}

@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 34]]"}
+{"find": "34 MARTY\n\n", "replace": ""}
+{"find": "seats at The Importance of Being Drivelling.", "replace": "seats at <i>The Importance of Being Drivelling</i>."}
+{"find": "“Id like to go.”", "replace": "“I’d like to go.”"}
+{"find": "“Tt begins at nine. I'll come", "replace": "“It begins at nine. I’ll come"}
+{"find": "at halfpast eight.”", "replace": "at half-past eight.”"}
+{"find": "Ah,I thought", "replace": "Ah, I thought"}
+{"find": "never leaves,’ said", "replace": "never leaves,” said"}
+{"find": "dress she'll wear,”", "replace": "dress she’ll wear,”"}
+{"find": "went to Peter's,”", "replace": "went to Peter’s,”"}
+{"find": "“T don’t think so.", "replace": "“I don’t think so."}

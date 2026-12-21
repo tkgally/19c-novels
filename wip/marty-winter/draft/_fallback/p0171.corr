@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\nCHAPTER XXI AN ASYLUM", "replace": "[[page 159]]\n\n# Chapter XXI\n[[subtitle]] An Asylum"}
+{"find": "Ir was just", "replace": "I<sc>t</sc> was just"}
+{"find": "a voiture to", "replace": "a <i>voiture</i> to"}
+{"find": "Madame la propriétaire that", "replace": "Madame <i>la propriétaire</i> that"}
+{"find": "salle @ manger,", "replace": "<i>salle à manger</i>,"}
+{"find": "the mouvement as", "replace": "the <i>mouvement</i> as"}
+{"find": "her gaman capacity", "replace": "her <i>gamin</i> capacity"}
+{"find": "desert her,", "replace": "desert her."}
+{"find": "and tc the", "replace": "and to the"}
+{"find": "Boisde Bologne.", "replace": "Bois de Bologne."}
+{"find": "\n\n159", "replace": ""}

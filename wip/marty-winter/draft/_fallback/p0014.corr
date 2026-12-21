@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 2]]"}
+{"find": "2 MARTY\n\n", "replace": ""}
+{"find": "when she was very young.", "replace": "[[cont]] when she was very young."}
+{"find": "little-tobe-desired", "replace": "little-to-be-desired"}

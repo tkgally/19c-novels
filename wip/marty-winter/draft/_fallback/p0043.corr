@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 31]]"}
+{"find": "CHAPTER V A CRUMPLED ROSE-LEAF", "replace": "# Chapter V\n\n[[subtitle]] A Crumpled Rose-Leaf"}
+{"find": "“GEORGE'S sister!”", "replace": "“G<sc>eorge’s</sc> sister!”"}
+{"find": "pink crépe-de-chéne.", "replace": "pink <i>crêpe-de-chêne</i>."}
+{"find": "I'm sure", "replace": "I’m sure"}
+{"find": "“Qh, she tried", "replace": "“Oh, she tried"}
+{"find": "“Yes, Fitted her toa tee.", "replace": "“Yes. Fitted her to a tee."}
+{"find": "Marijorie’s.”", "replace": "Marjorie’s.”"}
+{"find": "\n\n31", "replace": ""}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nCHAPTER XTX MARTY’S LETTER", "replace": "[[page 144]]\n\n# Chapter XIX\n[[subtitle]] Marty’s Letter"}
+{"find": "“My DEAREST, DARLING GEORGE,”", "replace": "“M<sc>y dearest, darling</sc> G<sc>eorge</sc>,”"}
+{"find": "but T am not", "replace": "but I am not"}
+{"find": "Tell her, 144", "replace": "Tell her,"}

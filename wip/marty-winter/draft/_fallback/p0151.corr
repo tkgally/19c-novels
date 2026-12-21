@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nGONE! 139\n\nbut ere", "replace": "[[page 139]]\n\n[[cont]]but ere"}
+{"find": "She’s not there.” ~ “T can’t", "replace": "She’s not there.”\n\n“I can’t"}
+{"find": "“T can’t make it out either.", "replace": "“I can’t make it out either."}
+{"find": "“T don’t know.", "replace": "“I don’t know."}
+{"find": "stock - still.", "replace": "stock-still."}
+{"find": "to—to— hurt", "replace": "to—to—hurt"}
+{"find": "failing that —failing", "replace": "failing that—failing"}

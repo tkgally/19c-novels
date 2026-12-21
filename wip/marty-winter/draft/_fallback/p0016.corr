@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 4]]"}
+{"find": "4 MARTY\n\n", "replace": ""}
+{"find": "me, I would move", "replace": "[[cont]] me, I would move"}
+{"find": "As it is,] must", "replace": "As it is, I must"}
+{"find": "and I'll look", "replace": "and I’ll look"}
+{"find": "but T’ll spend", "replace": "but I’ll spend"}
+{"find": "bargain I'll put", "replace": "bargain I’ll put"}
+{"find": "as you'll see", "replace": "as you’ll see"}
+{"find": "I should,’ she", "replace": "I should,” she"}
+{"find": "droping her", "replace": "dropping her"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n42 MARTY\n\n", "replace": "[[page 42]]\n\n"}
+{"find": "Never mind, How", "replace": "Never mind. How"}
+{"find": "“T suppose", "replace": "“I suppose"}
+{"find": "Thad my doubts", "replace": "I had my doubts"}
+{"find": "dressing-table, “Marty", "replace": "dressing-table. “Marty"}

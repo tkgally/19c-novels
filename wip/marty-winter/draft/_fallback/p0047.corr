@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 35]]"}
+{"find": "A CRUMPLED ROSE-LEAF 35\n\n", "replace": ""}
+{"find": "“Qh, that waltz", "replace": "“Oh, that waltz"}
+{"find": "I said I'd send", "replace": "I said I’d send"}
+{"find": "pl did?”", "replace": "“I did.”"}
+{"find": "“Qh, Marty,", "replace": "“Oh, Marty,"}
+{"find": "“JT tell each bead unto the end, And there a cross is hung.”", "replace": "<verse>\n“I tell each bead unto the end,\nAnd there a cross is hung.”\n</verse>"}

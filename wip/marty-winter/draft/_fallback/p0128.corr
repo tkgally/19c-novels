@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n116 MARTY\n\nin love", "replace": "[[page 116]]\n\n[[cont]]in love"}
+{"find": "“Tt isn’t", "replace": "“It isn’t"}
+{"find": "Mrs Ktherington,”", "replace": "Mrs Etherington,”"}
+{"find": "haven't seen", "replace": "haven’t seen"}
+{"find": "adozen times", "replace": "a dozen times"}
+{"find": "won't feel", "replace": "won’t feel"}
+{"find": "asthe carriage", "replace": "as the carriage"}
+{"find": "“Tmay as well", "replace": "“I may as well"}
+{"find": "“Tm glad", "replace": "“I’m glad"}
+{"find": "you're a brick!", "replace": "you’re a brick!"}
+{"find": "didn't show", "replace": "didn’t show"}

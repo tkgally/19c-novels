@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nTRUE BLUE 51\n\n", "replace": "[[page 51]]\n\n"}
+{"find": "“JT know it.", "replace": "“I know it."}
+{"find": "“Tt is delicious,”", "replace": "“It <i>is</i> delicious,”"}
+{"find": "next best thing,", "replace": "next best thing."}

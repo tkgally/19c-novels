@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 284]]"}
+{"find": "284 MARTY\n\n", "replace": ""}
+{"find": "lips. ‘‘How do", "replace": "lips. “How do"}
+{"find": "“T never gave", "replace": "“I never gave"}
+{"find": "“T can’t help", "replace": "“I can’t help"}
+{"find": "very tres bien soigné,", "replace": "very <i>tres bien soigné</i>,"}
+{"find": "one, repoussé work;", "replace": "one, <i>repoussé</i> work;"}

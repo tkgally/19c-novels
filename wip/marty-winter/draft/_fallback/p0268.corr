@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n256 MARTY\n\nand a pleasure", "replace": "[[page 256]]\n\n[[cont]] and a pleasure"}
+{"find": "sends his Jove and", "replace": "sends his love and"}
+{"find": "“T could have told you that,’ said", "replace": "“I could have told you that,” said"}
+{"find": "“T could have told you he", "replace": "“I could have told you he"}
+{"find": "“Oh; yes.”", "replace": "“Oh, yes.”"}
+{"find": "“Tve got a lot", "replace": "“I’ve got a lot"}
+{"find": "so Tll bid you", "replace": "so I’ll bid you"}

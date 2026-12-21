@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 282]]"}
+{"find": "282 MARTY\n\nus at the door", "replace": "[[cont]] us at the door"}
+{"find": "shillings, Pll eat", "replace": "shillings, I’ll eat"}
+{"find": "“T like my food,”", "replace": "“I like my food,”"}
+{"find": "“Ves?”", "replace": "“Yes?”"}
+{"find": "“JT!” exclaimed", "replace": "“I!” exclaimed"}
+{"find": "“T saw your", "replace": "“I saw your"}

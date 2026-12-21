@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 283]]"}
+{"find": "ACEITELE-OULING 283\n\n", "replace": ""}
+{"find": "“Yes, I wasn’t", "replace": "“Yes. I wasn’t"}
+{"find": "“T didn’t know", "replace": "“I didn’t know"}
+{"find": "I'll give you", "replace": "I’ll give you"}
+{"find": "some bisqué soup.", "replace": "some <i>bisqué</i> soup."}
+{"find": "like it, Ill eat", "replace": "like it, I’ll eat"}
+{"find": "“Tm sure you", "replace": "“I’m sure you"}
+{"find": "Td given him", "replace": "I’d given him"}
+{"find": "call le mouvement.", "replace": "call <i>le mouvement</i>."}
+{"find": "of petits pois.", "replace": "of <i>petits pois</i>."}
+{"find": "asked nurse,", "replace": "asked nurse."}

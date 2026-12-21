@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n158 MARTY", "replace": "[[page 158]]"}
+{"find": "“T see.", "replace": "“I see."}
+{"find": "And then diner,", "replace": "And then <i>dîner</i>,"}
+{"find": "bougies—everything, enfin,", "replace": "<i>bougies</i>—everything, <i>enfin</i>,"}
+{"find": "washing —no,", "replace": "washing—no,"}
+{"find": "“There's no need,”", "replace": "“There’s no need,”"}
+{"find": "Iam not", "replace": "I am not"}
+{"find": "“JT will go", "replace": "“I will go"}

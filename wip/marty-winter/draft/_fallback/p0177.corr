@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nAN ASYLUM 165\n\nshe went", "replace": "[[page 165]]\n\n[[cont]] she went"}
+{"find": "the salle d manger.", "replace": "the <i>salle à manger</i>."}
+{"find": "new pensionnaire.”", "replace": "new <i>pensionnaire</i>.”"}
+{"find": "and weleoming grasp", "replace": "and welcoming grasp"}

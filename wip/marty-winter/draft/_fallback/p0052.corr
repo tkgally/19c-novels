@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n40 MARTY\n\n", "replace": "[[page 40]]\n\n"}
+{"find": "sternly. “H’m!” returned Marty, continuing to play,— La-la-la !—La-la-la !—La-la-la—a!", "replace": "sternly.\n\n“H’m!” returned Marty, continuing to play,—\n\nLa-la-la!—La-la-la!—La-la-la—a!"}
+{"find": "“J want to speak", "replace": "“I want to speak"}
+{"find": "“Go on,” said Marty,—\n\nLa-la-la !—La-la-la !—La-la-la—a!", "replace": "“Go on,” said Marty,—\n\nLa-la-la!—La-la-la!—La-la-la—a!"}
+{"find": "“Ts that your last", "replace": "“Is that your last"}
+{"find": "“T think it’s my first", "replace": "“I think it’s my first"}
+{"find": "“T asked if it was your last word,", "replace": "“I asked if it was your <i>last</i> word,"}
+{"find": "well —er—to", "replace": "well—er—to"}
+{"find": "Tra-la-la !—Tra-la-la!", "replace": "Tra-la-la!—Tra-la-la!"}
+{"find": "you'll enjoy", "replace": "you’ll enjoy"}
+{"find": "I'll remember", "replace": "I’ll remember"}

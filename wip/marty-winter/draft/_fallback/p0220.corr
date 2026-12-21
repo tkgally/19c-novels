@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 208]]"}
+{"find": "208 MARTY\n\nto tell you", "replace": "[[cont]] to tell you"}
+{"find": "“Tn Russia?", "replace": "“In Russia?"}
+{"find": "perhaps— who knows ?—if", "replace": "perhaps—who knows?—if"}
+{"find": "understand me.\n\n“My dear", "replace": "understand me.”\n\n“My dear"}
+{"find": "Itis —do not", "replace": "It is—do not"}
+{"find": "“TI must go", "replace": "“I must go"}

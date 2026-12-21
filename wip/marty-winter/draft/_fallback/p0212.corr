@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 200]]"}
+{"find": "200 MARTY\n\ngo up", "replace": "[[cont]] go up"}
+{"find": "I suppose Iam unduly", "replace": "I suppose I am unduly"}
+{"find": "you'll—you'll understand.”", "replace": "you’ll—you’ll understand.”"}
+{"find": "detective, sympathetically, “Besides,”", "replace": "detective, sympathetically. “Besides,”"}

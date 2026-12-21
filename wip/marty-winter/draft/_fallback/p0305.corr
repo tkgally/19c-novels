@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 293]]"}
+{"find": "A BRIGHT THOUGHT 293\n\nmaining", "replace": "[[cont]] maining"}
+{"find": "“I'll do it!”", "replace": "“I’ll do it!”"}
+{"find": "“Tl doit! TP write", "replace": "“I’ll do it! I’ll write"}

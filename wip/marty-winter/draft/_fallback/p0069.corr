@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nA PLEDGE 57\n\n", "replace": "[[page 57]]\n\n"}
+{"find": "I know that", "replace": "[[cont]] I know that"}
+{"find": "“George, I —lI have", "replace": "“George, I—I have"}
+{"find": "Ill stick to", "replace": "I’ll stick to"}
+{"find": "Tl stick to", "replace": "I’ll stick to"}
+{"find": "sucha tragedy", "replace": "such a tragedy"}
+{"find": "I'd rather", "replace": "I’d rather"}
+{"find": "be tonight.”", "replace": "be to-night.”"}

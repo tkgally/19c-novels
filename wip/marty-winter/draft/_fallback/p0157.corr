@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nMART YS EET DER 145\n\nalthough I", "replace": "[[page 145]]\n\n[[cont]]although I"}
+{"find": "“Marry.”", "replace": "[[right]] “M<sc>arty</sc>.”"}
+{"find": "‘“‘Your heart-broken", "replace": "“‘Your heart-broken"}
+{"find": "“T/” he exclaimed,", "replace": "“<i>I!</i>” he exclaimed,"}
+{"find": "“Tm not going", "replace": "“I’m not going"}
+{"find": "they'll stick", "replace": "they’ll stick"}
+{"find": "\n\nK", "replace": ""}

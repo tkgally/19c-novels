@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 206]]"}
+{"find": "CHAP TE Roxx VL SMASHED UP!", "replace": "# Chapter XXVII\n\n[[subtitle]] Smashed Up!"}
+{"find": "WHEN Marty left the bureau de placement", "replace": "W<sc>hen</sc> Marty left the <i>bureau de placement</i>"}
+{"find": "\n\n206", "replace": ""}

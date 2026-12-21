@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 8]]"}
+{"find": "CHAP LE REE", "replace": "# Chapter II"}
+{"find": "NO. 28 ROSEDIAMOND ROAD", "replace": "[[subtitle]] No. 28 Rosediamond Road"}
+{"find": "Fro the day", "replace": "F<sc>rom</sc> the day"}

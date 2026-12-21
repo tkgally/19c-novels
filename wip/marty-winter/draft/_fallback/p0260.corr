@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n248 MARTY\n\ntelling me", "replace": "[[page 248]]\n\n[[cont]] telling me"}
+{"find": "“Oh,I can’t", "replace": "“Oh, I can’t"}
+{"find": "“Qh, yes.”", "replace": "“Oh, yes.”"}
+{"find": "“T notice,”", "replace": "“I notice,”"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 26]]"}
+{"find": "26 MARTY\n\n", "replace": ""}
+{"find": "“Tl do the best", "replace": "“I’ll do the best"}
+{"find": "I gsha’n’t be", "replace": "I sha’n’t be"}
+{"find": "darling,’ she", "replace": "darling,” she"}
+{"find": "business,’ said", "replace": "business,” said"}
+{"find": "Perhaps you'll turn", "replace": "Perhaps you’ll turn"}
+{"find": "“T insist on it,", "replace": "“I insist on it,"}
+{"find": "“TJ must,”", "replace": "“I must,”"}
+{"find": "“J forbid it!”", "replace": "“I forbid it!”"}

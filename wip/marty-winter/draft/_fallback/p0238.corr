@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 226]]"}
+{"find": "226 MARTY\n\nall that", "replace": "[[cont]] all that"}
+{"find": "“T’ll see that", "replace": "“I’ll see that"}
+{"find": "written to,’ she", "replace": "written to,” she"}
+{"find": "There won't be", "replace": "There won’t be"}
+{"find": "“Yes. Ill see", "replace": "“Yes. I’ll see"}
+{"find": "Well then Pll say", "replace": "Well then I’ll say"}
+{"find": "among friends, You", "replace": "among friends. You"}

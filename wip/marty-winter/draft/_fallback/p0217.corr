@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 205]]"}
+{"find": "DRAWN NEARER 205\n\nyou may carry", "replace": "[[cont]] you may carry"}
+{"find": "altogether toolow.", "replace": "altogether too low."}
+{"find": "“Tt isn’t very much—", "replace": "“It isn’t very much—"}

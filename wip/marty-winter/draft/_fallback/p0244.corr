@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n232 MARTY\n\ntable.", "replace": "[[page 232]]\n\n[[cont]] table."}
+{"find": "“Dear Mapam,’—", "replace": "“D<sc>ear</sc> M<sc>adam</sc>,”—"}
+{"find": "motor ear accident", "replace": "motor car accident"}
+{"find": "The chauffeur was", "replace": "The <i>chauffeur</i> was"}
+{"find": "will arise—I am,", "replace": "will arise.—I am,"}
+{"find": "“HELEN VINCENT, “Nurse.”", "replace": "[[right]] “H<sc>elen</sc> V<sc>incent</sc>,\n\n[[right]] “<i>Nurse</i>.”"}
+{"find": "nurse,’ said Marty", "replace": "nurse,” said Marty"}
+{"find": "yourself up I'll trot", "replace": "yourself up I’ll trot"}
+{"find": "Dick Piers first,", "replace": "Dick Piers first."}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\n66 MARTY\n\n", "replace": "[[page 66]]\n\n"}
+{"find": "volumes,", "replace": "volumes."}
+{"find": "“But [I’ve", "replace": "“But I’ve"}
+{"find": "“T didn’t", "replace": "“I didn’t"}
+{"find": "“Tt’s a pity", "replace": "“It’s a pity"}
+{"find": "won't amount", "replace": "won’t amount"}
+{"find": "“T see.", "replace": "“I see."}
+{"find": "will-be", "replace": "will be"}
+{"find": "“Ts there", "replace": "“Is there"}
+{"find": "<Nious", "replace": "“No.”"}
+{"find": "“T am going", "replace": "“I am going"}
+{"find": "“We'll talk", "replace": "“We’ll talk"}

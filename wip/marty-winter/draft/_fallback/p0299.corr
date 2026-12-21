@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 287]]"}
+{"find": "A BRIGHT THOUGHT 287\n\ngraph out", "replace": "[[cont]] graph out"}
+{"find": "“T can’t think", "replace": "“I can’t think"}
+{"find": "“T suppose,”", "replace": "“I suppose,”"}
+{"find": "for you!) Why", "replace": "for you! Why"}
+{"find": "“T don’t know,”", "replace": "“I don’t know,”"}
+{"find": "“Tt doesn’t strike", "replace": "“It doesn’t strike"}
+{"find": "“T don’t suppose", "replace": "“I don’t suppose"}
+{"find": "Tll never forget", "replace": "I’ll never forget"}

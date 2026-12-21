@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n50 MARTY\n\n", "replace": "[[page 50]]\n\n"}
+{"find": "moderate people", "replace": "[[cont]] moderate people"}
+{"find": "reasonably,’ said", "replace": "reasonably,” said"}

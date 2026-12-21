@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n240 MARTY\n\nParis at", "replace": "[[page 240]]\n\n[[cont]] Paris at"}
+{"find": "he eried, turning", "replace": "he cried, turning"}
+{"find": "Mrs Johnson is kind,”", "replace": "Mrs Johnson <i>is</i> kind,”"}
+{"find": "she does, 1 know;", "replace": "she does, I know;"}
+{"find": "these whitecapped Sisters", "replace": "these white-capped Sisters"}
+{"find": "“Tt can’t have", "replace": "“It can’t have"}
+{"find": "“T look very", "replace": "“I look very"}
+{"find": "think Iam about", "replace": "think I am about"}
+{"find": "“You'll become", "replace": "“You’ll become"}
+{"find": "Iam not even", "replace": "I am not even"}

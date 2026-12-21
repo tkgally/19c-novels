@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 286]]"}
+{"find": "CHAPTER XXXVII A BRIGHT THOUGHT", "replace": "# Chapter XXXVII\n\n[[subtitle]] A Bright Thought"}
+{"find": "For a little while", "replace": "F<sc>or</sc> a little while"}
+{"find": "“T don’t know", "replace": "“I don’t know"}
+{"find": "I don't think", "replace": "I don’t think"}
+{"find": "to you?) Why", "replace": "to you? Why"}
+{"find": "\n\n286", "replace": ""}
