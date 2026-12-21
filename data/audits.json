@@ -22632,6 +22632,1469 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-016",
+   "date": "2026-12-21",
+   "seed": "audit-016-2026-12-21",
+   "corpus_books": 234,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 12650,
+    "published_errors": 8,
+    "ambiguous": 2,
+    "retrans_errors": 16,
+    "rate_per_1000": 0.632,
+    "ci95_low": 0.193,
+    "ci95_high": 1.246,
+    "poisson_ci95": [
+     0.273,
+     1.246
+    ],
+    "bootstrap_ci95": [
+     0.193,
+     1.085
+    ],
+    "by_category": {
+     "misread-letter": 2,
+     "dropped-word": 1,
+     "italics-or-sc": 5
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1707,
+      "errors": 2,
+      "rate_per_1000": 1.172,
+      "ci95": [
+       0.142,
+       4.232
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 1856,
+      "errors": 1,
+      "rate_per_1000": 0.539,
+      "ci95": [
+       0.014,
+       3.002
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2510,
+      "errors": 2,
+      "rate_per_1000": 0.797,
+      "ci95": [
+       0.096,
+       2.878
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1314,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.807
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 2844,
+      "errors": 1,
+      "rate_per_1000": 0.352,
+      "ci95": [
+       0.009,
+       1.959
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2419,
+      "errors": 2,
+      "rate_per_1000": 0.827,
+      "ci95": [
+       0.1,
+       2.987
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "year": 1769,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 611,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 4,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.037
+    },
+    {
+     "slug": "mountain-chief-anon",
+     "version": 1,
+     "year": 1811,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 703,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.247
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "year": 1877,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1267,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.912
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "year": 1838,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1577,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.634,
+     "ci95_low": 0.016,
+     "ci95_high": 3.533
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "year": 1887,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1192,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.095
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "year": 1861,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1227,
+     "published_errors": 2,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.63,
+     "ci95_low": 0.197,
+     "ci95_high": 5.888
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "year": 1790,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 702,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.255
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "year": 1794,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1005,
+     "published_errors": 2,
+     "ambiguous": 2,
+     "retrans_errors": 2,
+     "rate_per_1000": 1.99,
+     "ci95_low": 0.241,
+     "ci95_high": 7.189
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "year": 1835,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 808,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.565
+    },
+    {
+     "slug": "ashes-of-incense-cranston",
+     "version": 1,
+     "year": 1912,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1048,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.954,
+     "ci95_low": 0.024,
+     "ci95_high": 5.316
+    },
+    {
+     "slug": "daughter-of-a-rebel-tyler",
+     "version": 1,
+     "year": 1913,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1283,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.875
+    },
+    {
+     "slug": "some-little-of-the-angel-still-left-clay",
+     "version": 1,
+     "year": 1893,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1227,
+     "published_errors": 2,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 1.63,
+     "ci95_low": 0.197,
+     "ci95_high": 5.888
+    }
+   ],
+   "errors": [
+    {
+     "slug": "mariamne-anon",
+     "page": "p1067",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "wretch",
+     "print": "wreteh",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The fifth letter shows a flat horizontal crossbar and closed upper eye matching the page's 'e's (unlike the open 'c' in 'clouded' below and 'wretched' on line 19); looks like a printer's misprint 'wreteh' for 'wretch'."
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "page": "p0104",
+     "stratum": "older:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "!",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The exclamation mark after 'there' is visibly slanted italic, matching 'there' (unlike the upright '!' in 'God help me!' above)."
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "page": "p0104",
+     "stratum": "older:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "!",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The italic exclamation mark belongs inside '<i>there!</i>', not outside."
+    },
+    {
+     "slug": "mariamne-anon",
+     "page": "p1110",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "M'Kenzie's",
+     "print": "MᶜKenzie's",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clearly printed with a raised superscript lowercase 'c' between 'M' and 'K', not an apostrophe (contrast the apostrophe in 'Kenzie’s' on the same line)."
+    },
+    {
+     "slug": "some-little-of-the-angel-still-left-clay",
+     "page": "p0183",
+     "stratum": "newer:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": ",",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The comma after 'Madame' is finer/lighter in weight and more diagonally slanted than the upright roman commas after 'he' and 'wardness' nearby, matching italic 'Madame'."
+    },
+    {
+     "slug": "some-little-of-the-angel-still-left-clay",
+     "page": "p0183",
+     "stratum": "newer:modern_fallback",
+     "category": "italics-or-sc",
+     "published": ",",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The slanted italic comma belongs inside '<i>Madame,</i>', not outside."
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "page": "p0104",
+     "stratum": "older:modern_direct",
+     "category": "dropped-word",
+     "published": "",
+     "print": "had",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The line clearly reads 'who was to have had the honour of becoming'."
+    },
+    {
+     "slug": "ashes-of-incense-cranston",
+     "page": "p0272",
+     "stratum": "newer:modern_direct",
+     "category": "italics-or-sc",
+     "published": "<i>subtle?</i>",
+     "print": "subtle?",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Every character in 'subtle?' is upright roman, matching the surrounding body text (e.g. 'moment?', 'looks', 'just') and the roman parenthetical '(slowly)' below, and clearly differing from the strongly slanted italic running head 'Ashes of Incense'."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p1070",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 256,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p0100",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 116,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p0015",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 122,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p1067",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 225,
+     "diffs": 3,
+     "published_errors": 1,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0177",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 343,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "daughter-of-a-rebel-tyler",
+     "version": 1,
+     "page": "p0199",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 222,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p2260",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 266,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0131",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 237,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0183",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 246,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0169",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 373,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 148,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ashes-of-incense-cranston",
+     "version": 1,
+     "page": "p0146",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 200,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0095",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 132,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p1265",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 215,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ashes-of-incense-cranston",
+     "version": 1,
+     "page": "p0043",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 224,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p0070",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 210,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p0079",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 228,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p0064",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 162,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0044",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p0014",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 125,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0116",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 149,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "some-little-of-the-angel-still-left-clay",
+     "version": 1,
+     "page": "p0148",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 252,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p2183",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 160,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0160",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 138,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p2160",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 253,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "silver-cord-brooks",
+     "version": 2,
+     "page": "p0104",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 237,
+     "diffs": 2,
+     "published_errors": 2,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p1189",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 112,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "daughter-of-a-rebel-tyler",
+     "version": 1,
+     "page": "p0136",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 240,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ashes-of-incense-cranston",
+     "version": 1,
+     "page": "p0266",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 208,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0264",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 259,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mariamne-anon",
+     "version": 1,
+     "page": "p1110",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 217,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p0054",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 180,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0170",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 290,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "daughter-of-a-rebel-tyler",
+     "version": 1,
+     "page": "p0218",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 264,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "some-little-of-the-angel-still-left-clay",
+     "version": 1,
+     "page": "p0232",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 237,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "freaks-of-fortune-anon",
+     "version": 1,
+     "page": "p0049",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 138,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "some-little-of-the-angel-still-left-clay",
+     "version": 1,
+     "page": "p0019",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 186,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0175",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 255,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0404",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 241,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0332",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 236,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ashes-of-incense-cranston",
+     "version": 1,
+     "page": "p0206",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 204,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "some-little-of-the-angel-still-left-clay",
+     "version": 1,
+     "page": "p0142",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 280,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "some-little-of-the-angel-still-left-clay",
+     "version": 1,
+     "page": "p0183",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 272,
+     "diffs": 2,
+     "published_errors": 2,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mountain-chief-anon",
+     "version": 1,
+     "page": "p3076",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 139,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0132",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "daughter-of-a-rebel-tyler",
+     "version": 1,
+     "page": "p0274",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 306,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "daughter-of-a-rebel-tyler",
+     "version": 1,
+     "page": "p0174",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 251,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p1099",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 130,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0104",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 299,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-swords-points-thomas",
+     "version": 1,
+     "page": "p0103",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 285,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "rachel-armstrong-woolley",
+     "version": 1,
+     "page": "p0378",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 232,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0081",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 316,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p0084",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p0129",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 1,
+     "page": "p0107",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 246,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mountain-chief-anon",
+     "version": 1,
+     "page": "p3068",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ashes-of-incense-cranston",
+     "version": 1,
+     "page": "p0272",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 212,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mountain-chief-anon",
+     "version": 1,
+     "page": "p2009",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 132,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mountain-chief-anon",
+     "version": 1,
+     "page": "p3020",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "mountain-chief-anon",
+     "version": 1,
+     "page": "p0174",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

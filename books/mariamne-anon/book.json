@@ -1,7 +1,7 @@
 {
  "id": "mariamne-anon",
- "version": 1,
- "date": "2026-12-12",
+ "version": 2,
+ "date": "2026-12-21",
  "title": "Mariamne; or, Irish Anecdotes",
  "subtitle": "A Novel",
  "short_title": "Mariamne",
@@ -50,13 +50,18 @@
   "Published in two volumes in Dublin in 1794 (Volume I: Printed by B. Smith, No. 38. Mary-Street. M DCC XCIV.; Volume II: Printed by P. Wogan, P. Byrne, and B. Smith. 1794.), combined here into one digital volume.",
   "Long s (ſ) is transcribed as s; bottom-right catchwords and printer’s signatures are omitted; and running opening quotation marks printed down the left margin of embedded letters, long speeches, and verse are removed on continuation lines.",
   "The original chapter numbering of Volume I is kept as printed, including the misnumbered Chap. IV. on page 42 (for VI), the repeated Chap. VIII. on page 64, and Chap. IX. on page 75 followed by Chap. XI. on page 85. Two printed page numbers drop a digit—Volume I page 113 (leaf p0112) prints “11” and Volume II page 52 (leaf p1051) prints “2”—while the text runs continuously with no missing leaves.",
-  "Sixty-six unmistakable 1794 printer’s errors (including “falsely” for “safely”, “Macaulcy” for “Macauley”, “Mariuqs” for “Marquis”, “atttenion” for “attention”, “cold” for “could”, “failed” for “sailed”, “uodded” for “nodded”, “possiby” for “possibly”, “ourse ves” for “ourselves”, “sink ingapace” for “sinking apace”, “cf” for “of”, “1”, “l”, or “!” for “I”, turned “n” and “u” sorts, and missing or stray stops and quotation marks) are corrected and recorded in the JSON; period spellings such as “shew”, “chuse”, “connexion”, “expence”, “guittar”, “absorpt”, “absorping”, “incontestibly”, “Woolstonecraft”, “your’s”, “her’s”, and “their’s” are preserved as printed."
+  "Sixty-seven unmistakable 1794 printer’s errors (including “falsely” for “safely”, “Macaulcy” for “Macauley”, “Mariuqs” for “Marquis”, “atttenion” for “attention”, “cold” for “could”, “failed” for “sailed”, “uodded” for “nodded”, “possiby” for “possibly”, “ourse ves” for “ourselves”, “sink ingapace” for “sinking apace”, “cf” for “of”, “1”, “l”, or “!” for “I”, turned “n” and “u” sorts, and missing or stray stops and quotation marks) are corrected and recorded in the JSON; period spellings such as “shew”, “chuse”, “connexion”, “expence”, “guittar”, “absorpt”, “absorping”, “incontestibly”, “Woolstonecraft”, “your’s”, “her’s”, and “their’s” are preserved as printed."
  ],
  "history": [
   {
    "version": 1,
    "date": "2026-12-12",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-21",
+   "note": "Recorded printer’s misprint “wreteh” for “wretch” on Vol. II, p. 68 (p1067) and restored superscript “c” in “Major MᶜKenzie’s” on Vol. II, p. 111 (p1110), caught by Quality Audit #16."
   }
  ],
  "divisions": [

@@ -1,7 +1,7 @@
 {
  "id": "david-dumps-bayly",
- "version": 1,
- "date": "2026-12-07",
+ "version": 2,
+ "date": "2026-12-21",
  "title": "David Dumps; or, The Budget of Blunders",
  "subtitle": "A Tale",
  "short_title": "David Dumps",
@@ -41,6 +41,11 @@
    "version": 1,
    "date": "2026-12-07",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-21",
+   "note": "Restored dropped word “had” (“who was to have had the honour”) on p. 100 (p0104), caught by Quality Audit #16."
   }
  ],
  "divisions": [

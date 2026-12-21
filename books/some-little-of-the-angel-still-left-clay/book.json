@@ -1,7 +1,7 @@
 {
  "id": "some-little-of-the-angel-still-left-clay",
- "version": 1,
- "date": "2026-12-13",
+ "version": 2,
+ "date": "2026-12-21",
  "title": "Some Little of the Angel Still Left",
  "subtitle": "A Novel",
  "short_title": "Some Little of the Angel Still Left",
@@ -49,6 +49,11 @@
    "version": 1,
    "date": "2026-12-13",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-21",
+   "note": "Moved italic comma inside “Madame,” on p. 177 (p0183), caught by Quality Audit #16."
   }
  ],
  "divisions": [

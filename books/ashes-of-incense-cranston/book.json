@@ -1,6 +1,6 @@
 {
  "id": "ashes-of-incense-cranston",
- "version": 1,
+ "version": 2,
  "date": "2026-12-21",
  "title": "Ashes of Incense",
  "subtitle": "A Novel",
@@ -41,6 +41,11 @@
    "version": 1,
    "date": "2026-12-21",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-21",
+   "note": "Removed spurious italics around “subtle?” on p. 264 (p0272), caught by Quality Audit #16."
   }
  ],
  "divisions": [

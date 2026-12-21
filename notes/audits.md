@@ -653,3 +653,30 @@ Running log of periodic stratified sampled re-transcription audits across publis
 - All 7 confirmed errors fixed and republished across all 4 affected books (`ned-fortescue-forrest` v2, `smugglers-anon` v2, `eve-of-san-pietro-neri` v3, `old-house-by-the-boyne-sadlier` v4; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-015`): **83 confirmed errors** across 936 pages (**185,586 words**) = **0.45 / 1,000 words** (only **7** reader-visible word/letter/spelling errors across 185,586 audited words = **0.038 / 1,000 words**). Next audit (`audit-016`, 60 pp.) due at **230 published novels** (next paired multi-model comparison due at `audit-020`).
 
+
+## 2026-12-21 · `audit-016` (60 pages, 12 books, Gemini Pro)
+
+- **Design:** 60 pages across 12 books (`5` pages × `2` books per stratum across `older`/`newer` × `early`/`modern_direct`/`modern_fallback`, drawn from `234` published books with seed `audit-016-2026-12-21`), blind **Gemini Pro** re-transcription (`59/60` direct + `1/60` `ocr_fallback.py` on `at-swords-points-thomas` `p0132`, `0` skipped patches; `45/60` = `75.0%` exact full-markup match).
+- **Overall result:** **8 confirmed published errors** (representing 6 distinct textual/markup spots across 5 books; italic-tag boundary shifts count as 2 token diffs each) in **12,650 audited words = 0.63 / 1,000 words** (95% CI `0.19–1.25`, Poisson `0.27–1.25`, cluster bootstrap `0.19–1.09`; `26` merged diff spots adjudicated blind with `4` verified full-book-context overrides: `mariamne-anon` `p1067` intentional `<blockquote>` for multi-page letter starting on `p1066`, `daughter-of-a-rebel-tyler` `p0199` repeated drop-head `BOOK II` omitted, and `two-friends-blessington` `p0078` `[[cont]]` after mid-sentence `p0077`; `2` ambiguous on `mariamne-anon` `p0070`; `16` re-transcription errors).
+  - **Reader-visible word/letter/spelling error (`dropped-word`):** **1** (`0.079` / 1k): `david-dumps-bayly` `p0104` (restored dropped word `had` in `who was to have had the honour`).
+  - **Misread letter / unmarked print typo (`misread-letter`):** **2**: `mariamne-anon` `p1067` (silent misprint correction `wretch` → `[[corr wreteh|wretch]]`) and `p1110` (`M‘Kenzie’s` → `M<sup>c</sup>Kenzie’s`).
+  - **Italics (`italics-or-sc`):** **5** (3 distinct spots): `silver-cord-brooks` `p0104` (`<i>there</i>!` → `<i>there!</i>`, 2 token diffs), `some-little-of-the-angel-still-left-clay` `p0183` (`<i>Madame</i>,` → `<i>Madame,</i>`, 2 token diffs), and `ashes-of-incense-cranston` `p0272` (removed spurious italics on `subtle?`).
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `hermit-minifie` (1769, v3) | `older:early` | 5 | 611 | 0 | 0.00 | 0.00–6.04 | — |
+| `mountain-chief-anon` (1811, v1) | `older:early` | 5 | 703 | 0 | 0.00 | 0.00–5.25 | — |
+| `at-swords-points-thomas` (1877, v1) | `older:modern_direct` | 5 | 1,267 | 0 | 0.00 | 0.00–2.91 | — |
+| `david-dumps-bayly` (1838, v1) | `older:modern_direct` | 5 | 1,577 | 1 | 0.63 | 0.02–3.53 | v2 |
+| `rachel-armstrong-woolley` (1887, v1) | `older:modern_fallback` | 5 | 1,192 | 0 | 0.00 | 0.00–3.10 | — |
+| `silver-cord-brooks` (1861, v2) | `older:modern_fallback` | 5 | 1,227 | 2 | 1.63 | 0.20–5.89 | v3 |
+| `freaks-of-fortune-anon` (1790, v1) | `newer:early` | 5 | 702 | 0 | 0.00 | 0.00–5.26 | — |
+| `mariamne-anon` (1794, v1) | `newer:early` | 5 | 1,005 | 2 | 1.99 | 0.24–7.19 | v2 |
+| `two-friends-blessington` (1835, v1) | `newer:modern_direct` | 5 | 808 | 0 | 0.00 | 0.00–4.57 | — |
+| `ashes-of-incense-cranston` (1912, v1) | `newer:modern_direct` | 5 | 1,048 | 1 | 0.95 | 0.02–5.32 | v2 |
+| `daughter-of-a-rebel-tyler` (1913, v1) | `newer:modern_fallback` | 5 | 1,283 | 0 | 0.00 | 0.00–2.88 | — |
+| `some-little-of-the-angel-still-left-clay` (1893, v1) | `newer:modern_fallback` | 5 | 1,227 | 2 | 1.63 | 0.20–5.89 | v2 |
+
+### Follow-through
+- All 8 confirmed error diffs (6 distinct spots) fixed and republished across all 5 affected books (`mariamne-anon` v2, `silver-cord-brooks` v3, `some-little-of-the-angel-still-left-clay` v2, `david-dumps-bayly` v2, `ashes-of-incense-cranston` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-016`): **91 confirmed errors** across 996 pages (**198,236 words**) = **0.46 / 1,000 words** (only **8** reader-visible word/letter/spelling errors across 198,236 audited words = **0.040 / 1,000 words**). Next audit (`audit-017`, 60 pp.) due at **240 published novels** (next paired multi-model comparison due at `audit-020`).

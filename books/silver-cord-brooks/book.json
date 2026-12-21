@@ -1,7 +1,7 @@
 {
  "id": "silver-cord-brooks",
- "version": 2,
- "date": "2026-12-13",
+ "version": 3,
+ "date": "2026-12-21",
  "title": "The Silver Cord",
  "subtitle": "A Story",
  "short_title": "The Silver Cord",
@@ -102,6 +102,11 @@
    "version": 2,
    "date": "2026-12-13",
    "note": "Restored 2-em dash (‘mean——”’) on p. 333 (p0347), caught by Quality Audit #9."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-21",
+   "note": "Moved italic exclamation mark inside “there!” on Vol. I, p. 90 (p0104), caught by Quality Audit #16."
   }
  ],
  "divisions": [
