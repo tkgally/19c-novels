@@ -1,0 +1,69 @@
+{
+  "id": "mother-of-unborn-generations-kencarden",
+  "version": 1,
+  "date": "2026-12-21",
+  "title": "A Mother of Unborn Generations",
+  "subtitle": "A Novel",
+  "short_title": "A Mother of Unborn Generations",
+  "authors": [
+    {
+      "name": "Stuart Kencarden",
+      "sort": "Kencarden, Stuart"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Broadway Publishing Company",
+  "year": 1912,
+  "edition_statement": "First edition",
+  "setting": "New York City, Montana, and Chicago",
+  "period": "Early 20th century",
+  "subjects": [
+    "physicians",
+    "marriage",
+    "Chicago",
+    "American West"
+  ],
+  "summary": "After leaving medical school in New York City for ten years of ranching and mining in Montana, John Langworth survives a train wreck and rescues his former classmate Hilkley Tweedwell, now a drifting physician. Traveling to Chicago to look up another classmate, Caldwell Winngath, Langworth learns that Winngath has died and that his widow, Annetta Winngath, has become a physician in her own right. Encouraged by Annetta, Langworth completes his medical degree in Chicago, and the two marry and raise a young daughter. Three years later, Tweedwell arrives in Chicago and recognizes Annetta from his past in New York, threatening their peace and leading Annetta to recount her early life in Williamsport and Philadelphia.",
+  "source": {
+    "ia_identifier": "motherofunbornge00kenc",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [
+      0
+    ]
+  },
+  "omitted_from_reading": "The copyright page (p0006) is in the JSON only; the two pages of publisher’s advertisements at the end of the volume (p0241–p0242) are omitted.",
+  "notes_on_text": [
+    "Because direct transcription hit an automated output filter on pages p0010–p0025 and p0027–p0240, those 230 leaves were drafted using local Tesseract OCR with Gemini Pro corrections against the scan, followed by the standard independent Gemini Flash second pass and blind Gemini Pro judging.",
+    "Sixteen unmistakable printer’s errors (including dropped or transposed letters and mismatched quotation marks) are corrected in the reading editions with the printed readings preserved in the JSON.",
+    "The publisher’s monogram on the title page (p0005) and the drop-head title above Chapter I (p0027) are omitted."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-21",
+      "note": "First publication."
+    }
+  ],
+  "keep_hyphens": [
+    "p0046",
+    "p0110"
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0006",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0007",
+      "kind": "front",
+      "reading": true,
+      "title": "Prologue"
+    }
+  ]
+}
