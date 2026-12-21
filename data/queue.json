@@ -4904,9 +4904,11 @@
    "images": 366,
    "setting": "Massachusetts (Harvard), Virginia, and South Carolina",
    "period": "Mid-19th century (antebellum United States)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-21: Rule 1: complete 600 ppi University of California (CDL) scan on IA with _jp2.zip (pinepalmnovel00conwrich: 366 images, _page_numbers.json continuous pp. 3–347 with 0 gaps, 94,362 OCR words, ending cleanly with “THE END.” at 99.6% followed by Henry Holt ads). Rule 2: original English novel published in 1887 (New York: Henry Holt and Company, Leisure Hour Series; also London: Chatto & Windus, 1887; by Moncure Daniel Conway, 1832–1907). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page (lists other Conway works only), Wright American Fiction HTML, or Google quoted-phrase search (“marginal note should be printed in gold over that owl”: 0 hits). Rule 4: Open Library (OL1619918W / OL33165004W / OL1619883W) and Google Search show only 1887 Holt / Chatto & Windus editions and modern POD scan replicas (Forgotten Books, Palala Press, Hansebooks, Reprint Services Corp); no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-21"
   },
   {
    "slug": "narka-omeara",
