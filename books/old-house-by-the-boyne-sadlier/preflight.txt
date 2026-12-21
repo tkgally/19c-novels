@@ -51,17 +51,14 @@
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0031: “feard” — “feared” is common (956; a letter dropped or transposed?)
-            - p0034: “trated” — “treated” is common (918; a letter dropped or transposed?)
-            - p0062: “blazin” — “blazing” is common (180; a letter dropped or transposed?)
-            - p0072: “biddin” — “bidding” is common (259; a letter dropped or transposed?)
-            - p0256: “musin” — “muslin” is common (165; a letter dropped or transposed?)
-            - p0315: “catchin” — “catching” is common (332; a letter dropped or transposed?)
-            - p0342: “elevatin” — “elevation” is common (99; a letter dropped or transposed?)
-            - p0344: “sarch” — “search” is common (971; a letter dropped or transposed?)
-            - p0344: “dramed” — “dreamed” is common (279; a letter dropped or transposed?)
-            - p0360: “prayin” — “praying” is common (104; a letter dropped or transposed?)
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0031: “feard” — “feared” is common (1170; a letter dropped or transposed?)
+            - p0034: “trated” — “treated” is common (1111; a letter dropped or transposed?)
+            - p0072: “biddin” — “bidding” is common (346; a letter dropped or transposed?)
+            - p0256: “musin” — “muslin” is common (203; a letter dropped or transposed?)
+            - p0315: “catchin” — “catching” is common (373; a letter dropped or transposed?)
+            - p0342: “elevatin” — “elevation” is common (122; a letter dropped or transposed?)
+            - p0344: “sarch” — “search” is common (1232; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -78,4 +75,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: old-house-by-the-boyne-sadlier v3 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, quote-balance 9, rare-forms 10, serial-commas 3, missing-stop 2 — tools@4321f16dc 2026-12-16
+preflight PASS: old-house-by-the-boyne-sadlier v4 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 2, quote-balance 9, rare-forms 7, serial-commas 3, missing-stop 2 — tools@f5a7a6054 2026-12-21

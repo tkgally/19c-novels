@@ -21049,6 +21049,1589 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-015",
+   "date": "2026-12-21",
+   "seed": "audit-015-2026-12-21",
+   "corpus_books": 224,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 11884,
+    "published_errors": 7,
+    "ambiguous": 12,
+    "retrans_errors": 9,
+    "rate_per_1000": 0.589,
+    "ci95_low": 0.095,
+    "ci95_high": 1.219,
+    "poisson_ci95": [
+     0.237,
+     1.214
+    ],
+    "bootstrap_ci95": [
+     0.095,
+     1.219
+    ],
+    "by_category": {
+     "wrong-word": 1,
+     "punctuation": 2,
+     "italics-or-sc": 1,
+     "structure-or-markup": 3
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1228,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       3.004
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2225,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.658
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2645,
+      "errors": 1,
+      "rate_per_1000": 0.378,
+      "ci95": [
+       0.01,
+       2.106
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1526,
+      "errors": 5,
+      "rate_per_1000": 3.277,
+      "ci95": [
+       1.064,
+       7.646
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1723,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.141
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2537,
+      "errors": 1,
+      "rate_per_1000": 0.394,
+      "ci95": [
+       0.01,
+       2.196
+      ]
+     }
+    }
+   },
+   "model_comparison": {
+    "paired_pages": 60,
+    "paired_words": 11884,
+    "pub_err_both": 2,
+    "pub_err_pro_only": 5,
+    "pub_err_flash_only": 0,
+    "retrans_err_pro": 2,
+    "retrans_err_flash": 2,
+    "retrans_err_both": 5,
+    "ambiguous_paired": 12
+   },
+   "by_book": [
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 2,
+     "year": 1804,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 666,
+     "published_errors": 2,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 3.003,
+     "ci95_low": 0.364,
+     "ci95_high": 10.848
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "year": 1820,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 860,
+     "published_errors": 3,
+     "ambiguous": 1,
+     "retrans_errors": 2,
+     "rate_per_1000": 3.488,
+     "ci95_low": 0.719,
+     "ci95_high": 10.195
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "year": 1893,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 637,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.791
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "year": 1903,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1086,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.397
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "year": 1900,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1301,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.835
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 3,
+     "year": 1865,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1236,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.809,
+     "ci95_low": 0.02,
+     "ci95_high": 4.508
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 2,
+     "year": 1803,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 605,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.097
+    },
+    {
+     "slug": "emilia-de-st-aubigne-burke",
+     "version": 1,
+     "year": 1788,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 623,
+     "published_errors": 0,
+     "ambiguous": 2,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.921
+    },
+    {
+     "slug": "charles-vernon-senior",
+     "version": 1,
+     "year": 1849,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 803,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.594
+    },
+    {
+     "slug": "elizabeth-crane-curtis",
+     "version": 1,
+     "year": 1910,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1422,
+     "published_errors": 0,
+     "ambiguous": 6,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.594
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "year": 1880,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 996,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.704
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 1,
+     "year": 1869,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1649,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.606,
+     "ci95_low": 0.015,
+     "ci95_high": 3.379
+    }
+   ],
+   "errors": [
+    {
+     "slug": "smugglers-anon",
+     "page": "p0192",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": ".",
+     "print": ":",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clear colon after 'son' (two vertically stacked dots before the quoted speech; upper dot is slightly fainter but clearly inked)."
+    },
+    {
+     "slug": "smugglers-anon",
+     "page": "p0220",
+     "stratum": "older:early",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[cont]]",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "First line 'The consequence was,' is completely flush left with zero indent (paragraph indents in this book are ~1.5em), continuing the previous page's paragraph."
+    },
+    {
+     "slug": "smugglers-anon",
+     "page": "p0220",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": ".",
+     "print": ":",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clear colon after 'Peace' (two vertically stacked dots aligned with the dot heights of the semicolon directly below; both show slight press spread)."
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "page": "p2050",
+     "stratum": "older:early",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "⏎ [[break]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clear blank-line scene break between 'murmur.\"' and the new section opening with small caps 'SHE reproached'."
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "page": "p2161",
+     "stratum": "older:early",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "⏎ [[break]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clear blank-line scene break between 'ration!\"' and the new section opening with small caps '\"TAKE,\"'."
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "page": "p0218",
+     "stratum": "older:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "?",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Question mark after italic 'them' leans right parallel to 'them' (unlike the upright roman '?' marks on lines 11, 21, 28, and 30), so it appears italic inside <i>them?</i>."
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "page": "p0048",
+     "stratum": "newer:modern_fallback",
+     "category": "wrong-word",
+     "published": "hisown",
+     "print": "his own",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Tightly justified line (cf. 'by this' earlier on the same line, which is spaced just as tightly). There is a thin word space between 'his' and 'own' (wider than 's-o' in 'soon' on line 3 below); clearly two words 'his own', not 'hisown'."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p1159",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "ocr_fallback"
+     },
+     "words": 181,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 3,
+     "page": "p0219",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "ocr_fallback"
+     },
+     "words": 246,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0211",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "ocr_fallback"
+     },
+     "words": 261,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0054",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "ocr_fallback"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 2,
+     "page": "p1033",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "ocr_fallback"
+     },
+     "words": 108,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "elizabeth-crane-curtis",
+     "version": 1,
+     "page": "p0018",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 284,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "elizabeth-crane-curtis",
+     "version": 1,
+     "page": "p0114",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 304,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "emilia-de-st-aubigne-burke",
+     "version": 1,
+     "page": "p0142",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 119,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0030",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 48,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "charles-vernon-senior",
+     "version": 1,
+     "page": "p0250",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 201,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p0105",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 223,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p0052",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 220,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "emilia-de-st-aubigne-burke",
+     "version": 1,
+     "page": "p0076",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 108,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 3,
+     "page": "p0262",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 231,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0029",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "charles-vernon-senior",
+     "version": 1,
+     "page": "p1227",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 213,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 1,
+     "page": "p0082",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 371,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0148",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 149,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 1,
+     "page": "p0110",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 153,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "charles-vernon-senior",
+     "version": 1,
+     "page": "p0160",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 3,
+     "page": "p0143",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 259,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0213",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 222,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p2161",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 186,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "charles-vernon-senior",
+     "version": 1,
+     "page": "p0203",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 36,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0289",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 210,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p0192",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 171,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "elizabeth-crane-curtis",
+     "version": 1,
+     "page": "p0044",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 300,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p0220",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 169,
+     "diffs": 2,
+     "published_errors": 2,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "elizabeth-crane-curtis",
+     "version": 1,
+     "page": "p0049",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 328,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p0054",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 237,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0027",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 198,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0160",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 260,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "elizabeth-crane-curtis",
+     "version": 1,
+     "page": "p0184",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 206,
+     "diffs": 6,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 6
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 2,
+     "page": "p1141",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 72,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 2,
+     "page": "p0119",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0075",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 266,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 1,
+     "page": "p0068",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 357,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p2200",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 155,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0094",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 245,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "emilia-de-st-aubigne-burke",
+     "version": 1,
+     "page": "p0185",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 137,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 2,
+     "page": "p2179",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "ocr_fallback"
+     },
+     "words": 135,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "loyal-traitors-bridgman",
+     "version": 2,
+     "page": "p0276",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 195,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p0048",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 135,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 1
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 2,
+     "page": "p2145",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "charles-vernon-senior",
+     "version": 1,
+     "page": "p1256",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 175,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 2,
+     "page": "p2050",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 130,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 2,
+     "page": "p1219",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 150,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "eve-of-san-pietro-neri",
+     "version": 2,
+     "page": "p2161",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 111,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 1,
+     "page": "p0131",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 372,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0209",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 268,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 3,
+     "page": "p0218",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 243,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "emilia-de-st-aubigne-burke",
+     "version": 1,
+     "page": "p0079",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 140,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "smugglers-anon",
+     "version": 1,
+     "page": "p1076",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 179,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "old-house-by-the-boyne-sadlier",
+     "version": 3,
+     "page": "p0034",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 257,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "poor-people-friedman",
+     "version": 1,
+     "page": "p0222",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 262,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "emilia-de-st-aubigne-burke",
+     "version": 1,
+     "page": "p0103",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 119,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0244",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 139,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 2,
+     "page": "p1017",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 149,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "la-belle-sauvage-lyttleton",
+     "version": 2,
+     "page": "p0170",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 126,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 1,
+     "page": "p0048",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 396,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

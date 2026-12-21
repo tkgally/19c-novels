@@ -1381,8 +1381,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-03: complete 300 ppi Library of Congress scan on IA (_jp2.zip; 0 scandata gaps, 0 internal deletes; title page 'By Mrs. J. Sadlier' and body text visually verified). English novel (1865; pre-1914 PD). Not on Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Wikisource, Online Books Page, or CWW; Google Search quoted phrase and edition checks found no free reading edition and only Legare Street/Hansebooks/Forgotten Books PODs.",
    "started": "2026-12-03",
-   "version": 3,
-   "published": "2026-12-16"
+   "version": 4,
+   "published": "2026-12-21"
   },
   {
    "slug": "brave-hearts-raymond",
@@ -1979,8 +1979,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-06: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (_jp2.zip in all 3 volumes; Edinburgh: Printed for John Dick, 1820; vol. 1: 262 images, pp. [1]–243 ending “END OF VOLUME FIRST.”; vol. 2: 258 images, pp. [1]–245 ending “END OF VOLUME SECOND.”; vol. 3: 284 images, pp. [1]–267 ending “FINIS.”; zero internal Delete leaves and zero pagination gaps across all 3 volumes). Rule 2: original English/Scots novel, 1820. Rule 3: not in Project Gutenberg (pg_catalog.csv & web search), Standard Ebooks, English Wikisource, Faded Page, OBP, or quoted-phrase Google search (“thorough-bred theological sportsmen, their amusement consisted”). Rule 4: Open Library and Google show only the 1820 Edinburgh edition and Forgotten Books POD scan reprints. Rule 5: published before 1914.",
    "started": "2026-12-06",
-   "version": 1,
-   "published": "2026-12-06"
+   "version": 2,
+   "published": "2026-12-21"
   },
   {
    "slug": "much-to-blame-opie",
@@ -2333,8 +2333,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-07: Rule 1: complete 3-volume 500 ppi UIUC scans on IA (308 + 292 + 270 = 870 images; _jp2.zip, _scandata.xml, _djvu.txt for all 3; London: Printed for T. Cadell and W. Davies by I. Gold, 1804; published anonymously, author Mary Anne Neri confirmed by Huntington Library Cadell & Davies archival correspondence 1803–1804). Zero pagination gaps across all three volumes: Vol. I pp. [1]–290 (“END OF THE FIRST VOLUME.”, 0 internal Deletes); Vol. II pp. [1]–278 (“END OF THE SECOND VOLUME.”, 0 internal Deletes); Vol. III pp. [1]–250 (“FINIS.” followed by Cadell & Davies ads; internal Delete pair leaves 222–223 sits cleanly between p. 213 and p. 214 with exact word-for-word continuity verified in _djvu.txt: “perishing with want / and” → “and famine”). Rule 2: original English Gothic novel, 1804. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“He lamented the differences that so long had existed”: 0 hits). Rule 4: Open Library (OL13789960W, OL22226057W) and Google show only the 1804 Cadell & Davies edition and modern POD scan replicas (Palala Press, HardPress, Kessinger); no post-1914 non-POD print edition found. Rule 5: published before 1914 (1804).",
    "started": "2026-12-08",
-   "version": 2,
-   "published": "2026-12-11"
+   "version": 3,
+   "published": "2026-12-21"
   },
   {
    "slug": "scandinavian-ring-pomeroy",
@@ -4085,8 +4085,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-15: original English military adventure novel published in 1869 (Ottawa and Toronto: Hunter, Rose & Company, 1 vol.; by Edmund William Forrest, d. 1880, late of Her Majesty’s Indian Army). Complete, crisp 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive with _jp2.zip (nedfortescueorro00forr: 252 leaves, TP + Preface + pp. [1]–232 ending cleanly with author’s closing paragraph; zero scandata pagination gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL250799W, OL245827W, OL18500587W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1869 edition and Salzwasser-Verlag / Hansebooks POD scan replicas, with no post-1914 reset print edition or free digital reading text. E. W. Forrest (d. 1880) died >70 years ago (Rule 5 met).",
    "started": "2026-12-16",
-   "version": 1,
-   "published": "2026-12-16"
+   "version": 2,
+   "published": "2026-12-21"
   },
   {
    "slug": "out-of-the-foam-cooke",

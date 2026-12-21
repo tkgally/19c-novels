@@ -18,6 +18,9 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-010` | 2026-12-14 | `audit-010-2026-12-14` | 160 | 60 pp. (12 books × 5) | 12,201 | 4 (0 word/letter; 2 JSON-only `[[corr]]`, 2 minor styling) | 3 | **0.33** (0.08–0.84) | Pro (60 pp.) + Flash paired (60 pp.) |
 | `audit-011` | 2026-12-15 | `audit-011-2026-12-15` | 170 | 60 pp. (12 books × 5) | 11,164 | 5 (0 reader-visible word/letter; 1 JSON-only `[[corr]]`, 2 italics, 2 break/`[[cont]]`) | 18 | **0.45** (0.09–1.04) | Pro (60 pp.) |
 | `audit-012` | 2026-12-16 | `audit-012-2026-12-16` | 180 | 60 pp. (12 books × 5) | 12,675 | 5 (0 reader-visible word/letter; 2 JSON-only `[[corr]]`, 3 minor styling) | 12 | **0.39** (0.13–0.92) | Pro (60 pp.) |
+| `audit-013` | 2026-12-16 | `audit-013-2026-12-16` | 191 | 60 pp. (12 books × 5) | 10,954 | 3 (0 reader-visible word/spelling; 1 punct, 1 `<sc>`, 1 accent) | 1 | **0.27** (0.00–0.80) | Pro (60 pp.) |
+| `audit-014` | 2026-12-17 | `audit-014-2026-12-17` | 200 | 60 pp. (12 books × 5) | 11,057 | 2 (0 reader-visible word/spelling; 2 2-em dashes) | 0 | **0.18** (0.00–0.65) | Pro (60 pp.) |
+| `audit-015` | 2026-12-21 | `audit-015-2026-12-21` | 224 | 60 pp. (12 books × 5) | 11,884 | 7 (1 word space `hisown`, 2 colons, 1 italic `?`, 3 break/`[[cont]]`) | 12 | **0.59** (0.10–1.22) | Pro (60 pp.) + Flash paired (60 pp.) |
 
 ---
 
@@ -617,3 +620,36 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - Both confirmed errors fixed and republished (`sentimental-spy-anon` v2, `juliet-grenville-brooke` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-014`): **76 confirmed errors** across 876 pages (**173,702 words**) = **0.44 / 1,000 words** (only **6** reader-visible word/letter/spelling errors across 173,702 audited words = **0.035 / 1,000 words**). Next audit (`audit-015`, 60 pp., paired Pro+Flash multi-model comparison) due at **210 published novels**.
+
+## Audit #15 (`audit-015`, 2026-12-21 — paired Pro + Flash comparison)
+
+- **Design:** 60 pages across 12 books (`5` pages × `2` books per stratum across `older`/`newer` × `early`/`modern_direct`/`modern_fallback`, drawn from `224` published books with seed `audit-015-2026-12-21`), 100% paired across **Gemini Pro** (`49/60` direct + `11/60` = `18.3%` `ocr_fallback.py`, `0` skipped patches; `45/60` = `75.0%` exact full-markup match) and **Gemini Flash** (`54/60` direct + `6/60` = `10.0%` `ocr_fallback.py`, `0` skipped patches; `51/60` = `85.0%` exact full-markup match).
+- **Overall result:** **7 confirmed published errors in 11,884 audited words = 0.59 / 1,000 words** (95% CI `0.10–1.22`, Poisson `0.24–1.21`, cluster bootstrap `0.10–1.22`; `28` merged diff spots adjudicated blind with `12` verified crop/context overrides: `emilia-de-st-aubigne-burke` `p0076` preceding short line on `p0075.jpg` → `retrans_error`; `la-belle-sauvage-lyttleton` `p1141` uniform-height `DEAR JANE,` → `retrans_error`; `elizabeth-crane-curtis` `p0184` stepped address + `5` single-newline `<blockquote>` breaks compiled identically → `ambiguous`; `ned-fortescue-forrest` `p0110` wavy rule & `grisel-romney-fraser-tytler` `p0048` stock headpiece intentionally omitted book-wide → `ambiguous`; `smugglers-anon` `p0192` makeshift `---` → `ambiguous`; `old-house-by-the-boyne-sadlier` `p0218` paired diff half → `ambiguous`).
+  - **Reader-visible word/letter/spelling error:** **1** (`0.084` / 1k): `ned-fortescue-forrest` `p0048` (`hisown` → `his own`).
+  - **Punctuation (`punctuation`):** **2**: `smugglers-anon` `p0192` (`son.` → `son:`) and `p0220` (`Peace.` → `Peace:`).
+  - **Structure/markup (`structure-or-markup`):** **3**: `smugglers-anon` `p0220` (missing `[[cont]]`) and `eve-of-san-pietro-neri` `p2050`, `p2161` (missing `[[break]]` before small-caps section openings).
+  - **Italics (`italics-or-sc`):** **1**: `old-house-by-the-boyne-sadlier` `p0218` (`<i>them</i>?` → `<i>them?</i>`).
+- **Paired model comparison (60 paired pages, 11,884 words):**
+  - **Gemini Pro:** caught **7 / 7** confirmed published errors (`2` shared + `5` Pro-only); `7` re-transcription false alarms (`0.59`/1k).
+  - **Gemini Flash:** caught **2 / 7** confirmed published errors (`2` shared + **`0` Flash-only**); `7` re-transcription false alarms (`0.59`/1k).
+  - **Decision:** Keep **Gemini Pro** as the primary audit re-transcriber and drafter (100% recall of all 7 confirmed errors, including subtle colons, italic `?`, and blank-line scene breaks that Flash missed), with Flash as fast second-pass verifier.
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `eve-of-san-pietro-neri` (1804, v2) | `older:early` | 5 | 666 | 2 | 3.00 | 0.36–10.85 | v3 |
+| `smugglers-anon` (1820, v1) | `older:early` | 5 | 860 | 3 | 3.49 | 0.72–10.20 | v2 |
+| `legend-and-romance-le-mottee` (1893, v1) | `older:modern_direct` | 5 | 637 | 0 | 0.00 | 0.00–5.79 | — |
+| `loyal-traitors-bridgman` (1903, v2) | `older:modern_direct` | 5 | 1,086 | 0 | 0.00 | 0.00–3.40 | — |
+| `poor-people-friedman` (1900, v1) | `older:modern_fallback` | 5 | 1,301 | 0 | 0.00 | 0.00–2.84 | — |
+| `old-house-by-the-boyne-sadlier` (1865, v3) | `older:modern_fallback` | 5 | 1,236 | 1 | 0.81 | 0.02–4.51 | v4 |
+| `la-belle-sauvage-lyttleton` (1803, v2) | `newer:early` | 5 | 605 | 0 | 0.00 | 0.00–6.10 | — |
+| `emilia-de-st-aubigne-burke` (1788, v1) | `newer:early` | 5 | 623 | 0 | 0.00 | 0.00–5.92 | — |
+| `charles-vernon-senior` (1849, v1) | `newer:modern_direct` | 5 | 803 | 0 | 0.00 | 0.00–4.59 | — |
+| `elizabeth-crane-curtis` (1910, v1) | `newer:modern_direct` | 5 | 1,422 | 0 | 0.00 | 0.00–2.59 | — |
+| `grisel-romney-fraser-tytler` (1880, v1) | `newer:modern_fallback` | 5 | 996 | 0 | 0.00 | 0.00–3.70 | — |
+| `ned-fortescue-forrest` (1869, v1) | `newer:modern_fallback` | 5 | 1,649 | 1 | 0.61 | 0.02–3.38 | v2 |
+
+### Follow-through
+- All 7 confirmed errors fixed and republished across all 4 affected books (`ned-fortescue-forrest` v2, `smugglers-anon` v2, `eve-of-san-pietro-neri` v3, `old-house-by-the-boyne-sadlier` v4; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-015`): **83 confirmed errors** across 936 pages (**185,586 words**) = **0.45 / 1,000 words** (only **7** reader-visible word/letter/spelling errors across 185,586 audited words = **0.038 / 1,000 words**). Next audit (`audit-016`, 60 pp.) due at **230 published novels** (next paired multi-model comparison due at `audit-020`).
+
