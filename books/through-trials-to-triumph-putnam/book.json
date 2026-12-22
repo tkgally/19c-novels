@@ -1,0 +1,67 @@
+{
+  "id": "through-trials-to-triumph-putnam",
+  "version": 1,
+  "date": "2026-12-22",
+  "title": "Through Trials to Triumph",
+  "subtitle": "A Story of Boys’ School Life",
+  "short_title": "Through Trials to Triumph",
+  "authors": [
+    {
+      "name": "H. A. Putnam",
+      "sort": "Putnam, H. A."
+    }
+  ],
+  "place": "New York",
+  "publisher": "Nelson & Phillips; Cincinnati: Hitchcock & Walden",
+  "year": 1873,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "New England (the Franklin Institute, a boys’ boarding school)",
+  "period": "1870s",
+  "subjects": [
+    "boys’ boarding schools",
+    "schoolboy friendship",
+    "Christian conduct",
+    "peer pressure"
+  ],
+  "summary": "Written by Miss H. A. Putnam and published by the Methodist Sunday-School Department in 1873, Through Trials to Triumph follows Christie Randolph, a sheltered New York boy, through his first term at the Franklin Institute, a boys’ boarding school in a New England village. Teased by older classmates and pressured by his cousin Phil Spencer to join a secret society, Christie instead befriends Dabney, an older scholarship student who works as an under-teacher and is mocked for his shabby clothes and reserve. When Christie quietly uses ten dollars from his mother to buy Dabney a new coat and refuses to explain where the money went, he endures suspicion and hostility until the truth comes out.",
+  "source": {
+    "ia_identifier": "throughtrialstot00putn",
+    "contributor": "Library of Congress",
+    "hidden_leaves": [
+      0
+    ]
+  },
+  "frontispiece": "p0008-1",
+  "omitted_from_reading": "The printed table of contents and list of illustrations (p0011) are in the JSON only.",
+  "notes_on_text": [
+    "All three full-page wood-engraving illustrations (the frontispiece and two plates) are included; their unnumbered leaves are counted in the original pagination (pp. 2, 87, and 192).",
+    "Printed American period spellings and colloquialisms (such as “wont” without an apostrophe, “vail,” “teazed,” “Shakspeare,” “every thing,” and “any way”) are kept as printed; unmistakable printer’s errors are corrected in the reading editions and recorded in the JSON."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Frontispiece"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0011",
+      "kind": "contents"
+    }
+  ],
+  "keep_hyphens": [
+    "p0159"
+  ]
+}
