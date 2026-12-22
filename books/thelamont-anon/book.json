@@ -1,67 +1,72 @@
 {
- "id": "thelamont-anon",
- "version": 1,
- "date": "2026-12-13",
- "title": "Thelamont; or, Perfect Generosity",
- "subtitle": "A Novel",
- "short_title": "Thelamont",
- "authors": [
-  {
-   "name": "Anonymous [Editor of Clidanor and Cecilia]",
-   "sort": "Anonymous"
-  }
- ],
- "place": "London",
- "publisher": "M. Cooper",
- "year": 1744,
- "volumes": 1,
- "edition_statement": "First edition",
- "setting": "France (Tours, Paris, and aristocratic estates)",
- "period": "18th century",
- "subjects": [
-  "eighteenth-century fiction",
-  "sentimental novel",
-  "generosity",
-  "France"
- ],
- "summary": "Published anonymously in London in 1744 by the editor of Clidanor and Cecilia, Thelamont; or, Perfect Generosity is a short eighteenth-century novel set in France. It follows the wealthy, open-handed Thelamont as he repeatedly rescues friends, rivals, and strangers from financial ruin and romantic entanglement, including the nobleman Parmenides, the impoverished Madam D’Orbane, and her daughter Adelaide. Written as a single continuous narrative with embedded letters and interpolated life stories, the book explores the obligations of gratitude, courtship, and disinterested benevolence among French gentry.",
- "source": {
-  "ia_identifier": "bim_eighteenth-century_thelamont-or-perfect-g_editor-of-clidanor_1744",
-  "contributor": "Internet Archive",
-  "hidden_leaves": []
- },
- "notes_on_text": [
-  "Transcribed from the 1744 London first edition printed for M. Cooper (British Library copy via Internet Archive Eighteenth Century microfilm).",
-  "Long s (ſ) has been normalized to modern s. Bottom-of-page catchwords, printer’s signatures, running headers, and British Museum stamps have been omitted. Running left-margin quotation marks have been normalized to standard opening and closing marks. Original 1744 spellings (such as “publick,” “surprize,” “shew,” “chuse,” “expence,” “galantry,” “extreamly,” “compleat,” and “heighth”) are preserved as printed.",
-  "Five unmistakable 1744 printer’s errors have been corrected in the reading editions and recorded with their printed forms in the JSON: “the the” → “the” (p. 36), “of of” → “of” (p. 74), “Parmemides” → “Parmenides” (p. 98), “so..” → “so.” (p. 100), and “and.” → “and” (p. 105)."
- ],
- "history": [
-  {
-   "version": 1,
-   "date": "2026-12-13",
-   "note": "First publication."
-  }
- ],
- "divisions": [
-  {
-   "at": "p0004",
-   "kind": "titlepage"
+  "id": "thelamont-anon",
+  "version": 2,
+  "date": "2026-12-22",
+  "title": "Thelamont; or, Perfect Generosity",
+  "subtitle": "A Novel",
+  "short_title": "Thelamont",
+  "authors": [
+    {
+      "name": "Anonymous [Editor of Clidanor and Cecilia]",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "London",
+  "publisher": "M. Cooper",
+  "year": 1744,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "France (Tours, Paris, and aristocratic estates)",
+  "period": "18th century",
+  "subjects": [
+    "eighteenth-century fiction",
+    "sentimental novel",
+    "generosity",
+    "France"
+  ],
+  "summary": "Published anonymously in London in 1744 by the editor of Clidanor and Cecilia, Thelamont; or, Perfect Generosity is a short eighteenth-century novel set in France. It follows the wealthy, open-handed Thelamont as he repeatedly rescues friends, rivals, and strangers from financial ruin and romantic entanglement, including the nobleman Parmenides, the impoverished Madam D’Orbane, and her daughter Adelaide. Written as a single continuous narrative with embedded letters and interpolated life stories, the book explores the obligations of gratitude, courtship, and disinterested benevolence among French gentry.",
+  "source": {
+    "ia_identifier": "bim_eighteenth-century_thelamont-or-perfect-g_editor-of-clidanor_1744",
+    "contributor": "Internet Archive",
+    "hidden_leaves": []
   },
-  {
-   "at": "p0006",
-   "kind": "preface",
-   "title": "To the Publick"
-  },
-  {
-   "at": "p0008",
-   "kind": "chapter",
-   "title": "Thelamont; or, Perfect Generosity"
-  },
-  {
-   "at": "p0122",
-   "kind": "advertisements",
-   "title": "Publisher’s Advertisement"
-  }
- ],
- "omitted_from_reading": "The blank title-page verso and the blank verso following the text are in the JSON only."
+  "notes_on_text": [
+    "Transcribed from the 1744 London first edition printed for M. Cooper (British Library copy via Internet Archive Eighteenth Century microfilm).",
+    "Long s (ſ) has been normalized to modern s. Bottom-of-page catchwords, printer’s signatures, running headers, and British Museum stamps have been omitted. Running left-margin quotation marks have been normalized to standard opening and closing marks. Original 1744 spellings (such as “publick,” “surprize,” “shew,” “chuse,” “expence,” “galantry,” “extreamly,” “compleat,” and “heighth”) are preserved as printed.",
+    "Five unmistakable 1744 printer’s errors have been corrected in the reading editions and recorded with their printed forms in the JSON: “the the” → “the” (p. 36), “of of” → “of” (p. 74), “Parmemides” → “Parmenides” (p. 98), “so..” → “so.” (p. 100), and “and.” → “and” (p. 105)."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-13",
+      "note": "First publication."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-22",
+      "note": "Quality audit #17 fix: corrected comma to printed period at paragraph end on p. 104 (p0111)."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0004",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0006",
+      "kind": "preface",
+      "title": "To the Publick"
+    },
+    {
+      "at": "p0008",
+      "kind": "chapter",
+      "title": "Thelamont; or, Perfect Generosity"
+    },
+    {
+      "at": "p0122",
+      "kind": "advertisements",
+      "title": "Publisher’s Advertisement"
+    }
+  ],
+  "omitted_from_reading": "The blank title-page verso and the blank verso following the text are in the JSON only."
 }

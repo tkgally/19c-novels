@@ -24095,6 +24095,1443 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-017",
+   "date": "2026-12-22",
+   "seed": "audit-017-2026-12-21",
+   "corpus_books": 244,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 11479,
+    "published_errors": 6,
+    "ambiguous": 5,
+    "retrans_errors": 4,
+    "rate_per_1000": 0.523,
+    "ci95_low": 0.089,
+    "ci95_high": 1.178,
+    "poisson_ci95": [
+     0.192,
+     1.138
+    ],
+    "bootstrap_ci95": [
+     0.089,
+     1.178
+    ],
+    "by_category": {
+     "misread-letter": 2,
+     "punctuation": 3,
+     "italics-or-sc": 1
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1320,
+      "errors": 1,
+      "rate_per_1000": 0.758,
+      "ci95": [
+       0.019,
+       4.221
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 1835,
+      "errors": 1,
+      "rate_per_1000": 0.545,
+      "ci95": [
+       0.014,
+       3.036
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2572,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.434
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1546,
+      "errors": 3,
+      "rate_per_1000": 1.94,
+      "ci95": [
+       0.4,
+       5.671
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 2053,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.797
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2153,
+      "errors": 1,
+      "rate_per_1000": 0.464,
+      "ci95": [
+       0.012,
+       2.588
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "year": 1785,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 577,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.393
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 1,
+     "year": 1752,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 969,
+     "published_errors": 3,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 3.096,
+     "ci95_low": 0.638,
+     "ci95_high": 9.048
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "year": 1891,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 850,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.34
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "year": 1913,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1203,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.066
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "year": 1869,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 670,
+     "published_errors": 1,
+     "ambiguous": 2,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.493,
+     "ci95_low": 0.038,
+     "ci95_high": 8.316
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "year": 1882,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1483,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.487
+    },
+    {
+     "slug": "man-of-fashion-gunning",
+     "version": 1,
+     "year": 1815,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 598,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.169
+    },
+    {
+     "slug": "thelamont-anon",
+     "version": 1,
+     "year": 1744,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 722,
+     "published_errors": 1,
+     "ambiguous": 2,
+     "retrans_errors": 2,
+     "rate_per_1000": 1.385,
+     "ci95_low": 0.035,
+     "ci95_high": 7.717
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "year": 1835,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 801,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.605
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 1,
+     "year": 1833,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1034,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.967,
+     "ci95_low": 0.024,
+     "ci95_high": 5.388
+    },
+    {
+     "slug": "prophets-landing-dix",
+     "version": 1,
+     "year": 1907,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 869,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.245
+    },
+    {
+     "slug": "how-mr-skeltons-sin-found-him-out-harrison",
+     "version": 1,
+     "year": 1888,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1703,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.166
+    }
+   ],
+   "errors": [
+    {
+     "slug": "netherton-on-sea-alford",
+     "page": "p2184",
+     "stratum": "older:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": ",",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Comma after 'homme' is slanted/italic (unlike roman commas in 'eminence,', 'by,', 'with,'), so belongs inside <i>...</i>."
+    },
+    {
+     "slug": "waldemar-harrison",
+     "page": "p0019",
+     "stratum": "newer:modern_direct",
+     "category": "misread-letter",
+     "published": "connoisseur",
+     "print": "connoissieur",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed 'con-' / 'noissieur,' with a clear dotted 'i' between 'ss' and 'e'."
+    },
+    {
+     "slug": "cleora-anon",
+     "page": "p0166",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": "",
+     "print": "‘",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "New paragraph in multi-paragraph quotation opens with printed single quote ‘."
+    },
+    {
+     "slug": "cleora-anon",
+     "page": "p0166",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": "",
+     "print": "‘",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "New paragraph in multi-paragraph quotation opens with printed single quote ‘."
+    },
+    {
+     "slug": "cleora-anon",
+     "page": "p0173",
+     "stratum": "older:early",
+     "category": "misread-letter",
+     "published": "thoroughly",
+     "print": "thorougly",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed 'thorougly' (missing second 'h'), clearly visible on scan."
+    },
+    {
+     "slug": "thelamont-anon",
+     "page": "p0111",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": ",",
+     "print": ".",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Period at end of paragraph after 'me' (slight point at bottom, no curved comma tail, followed by new paragraph)."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "waldemar-harrison",
+     "version": 1,
+     "page": "p0339",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 54,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0137",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 171,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0014",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 254,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0251",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 338,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p0152",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0364",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 258,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0048",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 326,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0127",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 217,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "man-of-fashion-gunning",
+     "version": 1,
+     "page": "p0160",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 117,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0233",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 114,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p1009",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 78,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "prophets-landing-dix",
+     "version": 1,
+     "page": "p0087",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 170,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "how-mr-skeltons-sin-found-him-out-harrison",
+     "version": 1,
+     "page": "p0140",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 331,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p2184",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 152,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 1,
+     "page": "p0035",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 275,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p0067",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 167,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0302",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 212,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thelamont-anon",
+     "version": 1,
+     "page": "p0018",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 139,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 1,
+     "page": "p0019",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 246,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "how-mr-skeltons-sin-found-him-out-harrison",
+     "version": 1,
+     "page": "p0031",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 368,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 1,
+     "page": "p0195",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 276,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "prophets-landing-dix",
+     "version": 1,
+     "page": "p0246",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 223,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "how-mr-skeltons-sin-found-him-out-harrison",
+     "version": 1,
+     "page": "p0110",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 340,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "prophets-landing-dix",
+     "version": 1,
+     "page": "p0144",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 172,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0238",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 184,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thelamont-anon",
+     "version": 1,
+     "page": "p0046",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 135,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "man-of-fashion-gunning",
+     "version": 1,
+     "page": "p1073",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 105,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 1,
+     "page": "p0166",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 190,
+     "diffs": 2,
+     "published_errors": 2,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0234",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 113,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 1,
+     "page": "p0248",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 220,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p0067",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 146,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 1,
+     "page": "p0173",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 196,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thelamont-anon",
+     "version": 1,
+     "page": "p0059",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "man-of-fashion-gunning",
+     "version": 1,
+     "page": "p1099",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 134,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p1254",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thelamont-anon",
+     "version": 1,
+     "page": "p0011",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0145",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 160,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 1,
+     "page": "p0030",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 168,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0115",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 120,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "prophets-landing-dix",
+     "version": 1,
+     "page": "p0056",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 124,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0041",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 245,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thelamont-anon",
+     "version": 1,
+     "page": "p0111",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p0099",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 161,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "prophets-landing-dix",
+     "version": 1,
+     "page": "p0044",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 180,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reverend-idol-noble",
+     "version": 2,
+     "page": "p0093",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 349,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0278",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 217,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 1,
+     "page": "p0180",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 195,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p1198",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 108,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "repentance-of-destiny-dinga",
+     "version": 1,
+     "page": "p0027",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 270,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "man-of-fashion-gunning",
+     "version": 1,
+     "page": "p0168",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 94,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p2216",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 142,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 1,
+     "page": "p0189",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 183,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "how-mr-skeltons-sin-found-him-out-harrison",
+     "version": 1,
+     "page": "p0032",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 330,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "two-friends-blessington",
+     "version": 1,
+     "page": "p1062",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "man-of-fashion-gunning",
+     "version": 1,
+     "page": "p0100",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 148,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "how-mr-skeltons-sin-found-him-out-harrison",
+     "version": 1,
+     "page": "p0039",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 334,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0155",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 182,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vale-of-glendor-cartwright",
+     "version": 2,
+     "page": "p0217",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 122,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 1,
+     "page": "p2015",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 152,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "was-he-justified-wills",
+     "version": 2,
+     "page": "p0161",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

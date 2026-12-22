@@ -38,9 +38,10 @@
             - kreutzer: kreutzer (p0029, p0207); kreützer (p0169)
             - re: re (p0058, p0206, p0247, p0269, p0316); rê (p0016)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0080: “expresse” — “expressed” is common (1346; a letter dropped or transposed?)
-            - p0181: “viand” — “viands” is common (53; a letter dropped or transposed?)
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0080: “expresse” — “expressed” is common (1749; a letter dropped or transposed?)
+            - p0207: “targe” — “target” is common (48; a letter dropped or transposed?)
+            - p0277: “rusts” — “trusts” is common (56; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -57,4 +58,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: waldemar-harrison v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, accents 3, rare-forms 2, serial-commas 3, missing-stop 2 — tools@09b1a57d7 2026-12-16
+preflight PASS: waldemar-harrison v2 — 0 to fix, 0 waived; to look at: hyphen-joins 6, accents 3, rare-forms 3, serial-commas 3, missing-stop 2 — tools@7b52cbc7a 2026-12-22

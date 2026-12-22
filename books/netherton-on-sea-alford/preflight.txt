@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p2036: …utterly and in-|variably low, t… (hyphen removed; check)
             - hyphen join at p2064: …with small tur-|rets, shining o… (hyphen removed; check)
@@ -38,6 +37,10 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (3)] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+            - p0009: centered text 'NETHERTON-ON-SEA.' above '# Chapter I.'
+            - p1009: centered text 'NETHERTON-ON-SEA.' above '# Chapter I.'
+            - p2009: centered text 'NETHERTON-ON-SEA.' above '# Chapter I.'
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
@@ -48,10 +51,21 @@
             - miserable: miserable (p0097, p0188, p1041, p1048); misérable (p1151)
             - piece: piece (p0036, p0057, p0088, p0120, p0189, p0193…); pièce (p0123)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0129: “beaded” — “headed” is common (48)
-            - p1179: “bumble” — “humble” is common (133)
+[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0062: “arning” — “warning” is common (655; a letter dropped or transposed?)
+            - p0075: “enounce” — “renounce” is common (152; a letter dropped or transposed?)
+            - p1113: “framer” — “farmer” is common (522; a letter dropped or transposed?)
+            - p2051: “selon” — “felon” is common (40)
+            - p2130: “forry” — “sorry” is common (2593)
+            - p2131: “oning” — “owning” is common (48; a letter dropped or transposed?)
+            - p2133: “modrate” — “moderate” is common (303; a letter dropped or transposed?)
+            - p2133: “rongs” — “wrongs” is common (278; a letter dropped or transposed?)
+            - p2136: “lection” — “election” is common (302; a letter dropped or transposed?)
+            - p2136: “aternoons” — “afternoons” is common (96; a letter dropped or transposed?)
+            - p2137: “hethen” — “heathen” is common (114; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
             - book.json summary: …, a boy of uncertain parentage, from their school days and a Fifth of November …
             - book.json summary: …67 during Garibaldi’s campaign, where letters in West Country dialect from the servants Tom and Amey accompany the u…
@@ -70,4 +84,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: netherton-on-sea-alford v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 2, quote-balance 5, contents 3, accents 5, rare-forms 2, serial-commas 3, missing-stop 6, catchwords 1 — tools@ed8db5c 2026-11-30
+preflight PASS: netherton-on-sea-alford v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 2, quote-balance 5, contents 3, drop-head-title 3, accents 5, rare-forms 11, serial-commas 3, missing-stop 6, catchwords 1 — tools@7b52cbc7a 2026-12-22

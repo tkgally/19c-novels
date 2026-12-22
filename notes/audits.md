@@ -680,3 +680,31 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 8 confirmed error diffs (6 distinct spots) fixed and republished across all 5 affected books (`mariamne-anon` v2, `silver-cord-brooks` v3, `some-little-of-the-angel-still-left-clay` v2, `david-dumps-bayly` v2, `ashes-of-incense-cranston` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-016`): **91 confirmed errors** across 996 pages (**198,236 words**) = **0.46 / 1,000 words** (only **8** reader-visible word/letter/spelling errors across 198,236 audited words = **0.040 / 1,000 words**). Next audit (`audit-017`, 60 pp.) due at **240 published novels** (next paired multi-model comparison due at `audit-020`).
+
+
+## 2026-12-22 · `audit-017` (60 pages, 12 books, Gemini Pro)
+
+- **Design:** 60 pages across 12 books (`5` pages × `2` books per stratum across `older`/`newer` × `early`/`modern_direct`/`modern_fallback`, drawn from `244` published books with seed `audit-017-2026-12-21`), blind **Gemini Pro** re-transcription (`20/60` direct + `40/60` `ocr_fallback.py`, `0` skipped patches; `49/60` = `81.7%` exact full-markup match).
+- **Overall result:** **6 confirmed published errors** across 4 books in **11,479 audited words = 0.52 / 1,000 words** (95% CI `0.09–1.18`, Poisson `0.19–1.14`, cluster bootstrap `0.09–1.18`; `15` merged diff spots adjudicated blind with `4` verified full-book-context overrides; `5` ambiguous; `4` re-transcription errors). **0** reader-visible word/letter/spelling/dropped-word errors!
+  - **Punctuation (`punctuation`):** **3**: `cleora-anon` `p0166` (×2, missing opening `‘` on two paragraphs of a multi-paragraph speech) and `thelamont-anon` `p0111` (printed period misread as comma).
+  - **Misread letter / unmarked print typo (`misread-letter`, JSON-only):** **2**: `cleora-anon` `p0173` (`thoroughly` → `[[corr thorougly|thoroughly]]`) and `waldemar-harrison` `p0019` (`connoisseur` → `[[corr connoissieur|connoisseur]]`).
+  - **Italics (`italics-or-sc`):** **1**: `netherton-on-sea-alford` `p2184` (`‘<i>la vie d’un homme</i>,’` → `‘<i>la vie d’un homme,</i>’`).
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `vale-of-glendor-cartwright` (1785, v2) | `older:early` | 5 | 577 | 0 | 0.00 | 0.00–6.39 | — |
+| `cleora-anon` (1752, v1) | `older:early` | 5 | 969 | 3 | 3.10 | 0.64–9.05 | v2 |
+| `was-he-justified-wills` (1891, v2) | `older:modern_direct` | 5 | 850 | 0 | 0.00 | 0.00–4.34 | — |
+| `repentance-of-destiny-dinga` (1913, v1) | `older:modern_direct` | 5 | 1,203 | 0 | 0.00 | 0.00–3.07 | — |
+| `netherton-on-sea-alford` (1869, v1) | `older:modern_fallback` | 5 | 670 | 1 | 1.49 | 0.04–8.32 | v2 |
+| `reverend-idol-noble` (1882, v2) | `older:modern_fallback` | 5 | 1,483 | 0 | 0.00 | 0.00–2.49 | — |
+| `man-of-fashion-gunning` (1815, v1) | `newer:early` | 5 | 598 | 0 | 0.00 | 0.00–6.17 | — |
+| `thelamont-anon` (1744, v1) | `newer:early` | 5 | 722 | 1 | 1.39 | 0.04–7.72 | v2 |
+| `two-friends-blessington` (1835, v1) | `newer:modern_direct` | 5 | 801 | 0 | 0.00 | 0.00–4.61 | — |
+| `waldemar-harrison` (1833, v1) | `newer:modern_direct` | 5 | 1,034 | 1 | 0.97 | 0.02–5.39 | v2 |
+| `prophets-landing-dix` (1907, v1) | `newer:modern_fallback` | 5 | 869 | 0 | 0.00 | 0.00–4.25 | — |
+| `how-mr-skeltons-sin-found-him-out-harrison` (1888, v1) | `newer:modern_fallback` | 5 | 1,703 | 0 | 0.00 | 0.00–2.17 | — |
+
+### Follow-through
+- All 6 confirmed errors fixed and republished across all 4 affected books (`cleora-anon` v2, `netherton-on-sea-alford` v2, `thelamont-anon` v2, `waldemar-harrison` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-017`): **97 confirmed errors** across 1,056 pages (**209,715 words**) = **0.46 / 1,000 words** (only **8** reader-visible word/letter/spelling errors across 209,715 audited words = **0.038 / 1,000 words**). Next audit (`audit-018`, 60 pp.) due at **250 published novels** (next paired multi-model comparison due at `audit-020`).
