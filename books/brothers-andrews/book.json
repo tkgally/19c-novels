@@ -1,0 +1,67 @@
+{
+  "id": "brothers-andrews",
+  "version": 1,
+  "date": "2026-12-22",
+  "title": "The Brothers: A Novel, for Children",
+  "subtitle": "Addressed to Every Good Mother, and Humbly Dedicated to the Queen",
+  "short_title": "The Brothers",
+  "authors": [
+    {
+      "name": "Eliza Andrews",
+      "sort": "Andrews, Eliza"
+    }
+  ],
+  "place": "Henley",
+  "publisher": "G. Norton",
+  "year": 1794,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Western England, Clairville Lodge, and Oxford",
+  "period": "Late 18th century (1790s)",
+  "subjects": [
+    "brothers",
+    "education",
+    "childhood",
+    "moral tales"
+  ],
+  "summary": "Published anonymously in Henley in 1794 by Eliza Andrews and dedicated to Queen Charlotte, this didactic novel contrasts the upbringing of two brothers from a landed family in western England. Harry Clairville is adopted in infancy by his pious uncle and aunt, Mr. and Mrs. Sinclair of Sinclair Castle, who raise him with regular study, religious instruction, and kindness toward servants and animals. His elder brother, George, remains at Clairville Lodge with an indulgent, fashionable mother who neglects his education. Following both boys from childhood through school and Oxford, the narrative traces how Harry grows into an accomplished young man who marries Miss Fairfax, while George’s undisciplined habits lead to his early ruin.",
+  "source": {
+    "ia_identifier": "brothersnovelfor00andriala",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": [
+      0
+    ]
+  },
+  "omitted_from_reading": "The unlettered binding boards, library bookplate, and blank endpapers are not transcribed.",
+  "notes_on_text": [
+    "Transcribed from the 1794 first edition printed by G. Norton at Henley (UCLA Library copy). Long s (ſ) is rendered as s, and bottom-right catchwords and printer’s signatures are omitted.",
+    "Original 1794 spellings and punctuation are preserved; unmistakable printer’s errors are corrected in the reading editions and recorded in the JSON."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "dedication",
+      "title": "To the Queen"
+    },
+    {
+      "at": "p0011",
+      "kind": "preface",
+      "title": "Address to Parents"
+    }
+  ],
+  "keep_hyphens": [
+    "p0121",
+    "p0137"
+  ]
+}

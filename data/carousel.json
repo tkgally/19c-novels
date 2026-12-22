@@ -162,6 +162,12 @@
    "height": 450,
    "sha256": "7bbe5cd35284e7a543ac7cc6f1bd6b8b9667706111140278110c7e205dc7f9f9"
   },
+  "brothers-andrews": {
+   "image": "title page",
+   "width": 260,
+   "height": 450,
+   "sha256": "ea134e9032dd43d2a6c9643ee686ff854dbf90afb9bec59eec7e67017fab13ed"
+  },
   "browns-and-the-smiths-davies": {
    "image": "title page",
    "width": 270,
@@ -665,6 +671,12 @@
    "width": 278,
    "height": 450,
    "sha256": "64781136da669570d4b0a1fc6eae655ecb7ba87e1e8deef95531d6871390ded1"
+  },
+  "in-point-of-honor-pratt": {
+   "image": "title page",
+   "width": 284,
+   "height": 450,
+   "sha256": "1385c76de01bf4f524230aa33d1d83961b00de4fdaf9ca7f95cb9525a3ff4914"
   },
   "in-shallow-waters-armitt": {
    "image": "cover",
