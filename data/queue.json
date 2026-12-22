@@ -5139,9 +5139,11 @@
    "images": 342,
    "setting": "Lancaster County and Manheim, Pennsylvania",
    "period": "18th century (Colonial Pennsylvania)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-21: original English historical novel by Milton Henry Stine (1853–1940), published in 1903 (Philadelphia: Lutheran Publication Society). Complete 300 ppi Library of Congress scan on IA (baronstiegelanov00stin: 342 images, _jp2.zip present, _page_numbers.json continuous pp. 8–331 with 0 missing and 0 duplicates; _djvu.txt 75,401 words, clean ending “Christ liveth in me.” THE END.). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Penn Online Books Page. Open Library (OL12182160W / OL17724492W) and Google Search (incl. quoted-phrase “deeded the plot of ground to the Lutheran congregation at Manheim” and reprint checks) show only the 1903 edition and Nabu Press POD scan replicas, with no post-1914 print edition or free digital reading text. Published 1903 (Rule 5 met).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "slug": "mother-of-unborn-generations-kencarden",
