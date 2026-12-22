@@ -60,4 +60,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: ela-delusions-of-the-heart-burke v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, quote-balance 2, serial-commas 5 — tools@b89f0bec6 2026-12-16
+preflight PASS: ela-delusions-of-the-heart-burke v3 — 0 to fix, 0 waived; to look at: hyphen-joins 12, quote-balance 2, serial-commas 5 — tools@ee74c2906 2026-12-22

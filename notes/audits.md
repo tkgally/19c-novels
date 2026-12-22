@@ -708,3 +708,31 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 6 confirmed errors fixed and republished across all 4 affected books (`cleora-anon` v2, `netherton-on-sea-alford` v2, `thelamont-anon` v2, `waldemar-harrison` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-017`): **97 confirmed errors** across 1,056 pages (**209,715 words**) = **0.46 / 1,000 words** (only **8** reader-visible word/letter/spelling errors across 209,715 audited words = **0.038 / 1,000 words**). Next audit (`audit-018`, 60 pp.) due at **250 published novels** (next paired multi-model comparison due at `audit-020`).
+
+
+## 2026-12-22 · `audit-018` (60 pages, 12 books, Gemini Pro)
+
+- **Design:** 60 pages across 12 books (`5` pages × `2` books per stratum across `older`/`newer` × `early`/`modern_direct`/`modern_fallback`, drawn from `251` published books with seed `audit-018-2026-12-22`), blind **Gemini Pro** re-transcription (`52/60` direct + `8/60` `ocr_fallback.py`, `0` skipped patches; `48/60` = `80.0%` exact full-markup match).
+- **Overall result:** **11 confirmed published errors** (representing 7 distinct textual/markup spots across 5 books; italic-tag boundary shifts and `<blockquote>` open/close pairs count as 2 token diffs each) in **10,690 audited words = 1.03 / 1,000 words** (95% CI `0.21–1.96`, Poisson `0.51–1.84`, cluster bootstrap `0.21–1.96`; `25` merged diff spots adjudicated blind with `2` verified full-book-context overrides: `woman-in-the-case-turner` `p0055` repeating stock chapter headpiece intentionally omitted per `log.md`, and `frederic-or-the-libertine-potter` `p1096` blank-line normal paragraph spacing matching `p1111`; `8` ambiguous; `6` re-transcription errors). **0** reader-visible word/letter/spelling/dropped-word errors!
+  - **Italics (`italics-or-sc`):** **6** (3 distinct spots): `giulio-malatesta-trollope` `p1181` (`<i>Francesca</i>!` → `<i>Francesca!</i>` and `<i>Ecco, Pietro!</i>` → `<i>Ecco</i>, Pietro!`, 2 token diffs each) and `woman-in-the-case-turner` `p0106` (`<i>August 21, 1873</i>.` → `<i>August</i> 21, 1873.`, 2 token diffs).
+  - **Structure/markup (`structure-or-markup`):** **3** (2 distinct spots): `woman-in-the-case-turner` `p0055` (missing `<blockquote>...</blockquote>` around embedded `LETTER FROM THE MAYOR.`, 2 token diffs; continuation on `p0056` wrapped alongside) and `loyal-traitors-bridgman` `p0263` (missing `[[break]]` blank-line scene break).
+  - **Punctuation (`punctuation`):** **2**: `colonel-ormsby-anon` `p1112` (spurious period after `?`: `imputation?.` → `imputation?`) and `ela-delusions-of-the-heart-burke` `p0186` (printed semicolon misread as comma: `he exclaimed,` → `he exclaimed;`).
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `colonel-ormsby-anon` (1781, v1) | `older:early` | 5 | 503 | 1 | 1.99 | 0.05–11.08 | v2 |
+| `stage-coach-smythies` (1791, v1) | `older:early` | 5 | 673 | 0 | 0.00 | 0.00–5.48 | — |
+| `nelly-armstrong-whitehead` (1853, v1) | `older:modern_direct` | 5 | 733 | 0 | 0.00 | 0.00–5.03 | — |
+| `loyal-traitors-bridgman` (1903, v2) | `older:modern_direct` | 5 | 1,006 | 1 | 0.99 | 0.03–5.54 | v3 |
+| `stiff-necked-generation-walford` (1889, v1) | `older:modern_fallback` | 5 | 862 | 0 | 0.00 | 0.00–4.28 | — |
+| `constance-thomson` (1833, v1) | `older:modern_fallback` | 5 | 963 | 0 | 0.00 | 0.00–3.83 | — |
+| `frederic-or-the-libertine-potter` (1788, v1) | `newer:early` | 5 | 596 | 0 | 0.00 | 0.00–6.19 | — |
+| `ela-delusions-of-the-heart-burke` (1788, v2) | `newer:early` | 5 | 657 | 1 | 1.52 | 0.04–8.48 | v3 |
+| `giulio-malatesta-trollope` (1863, v1) | `newer:modern_direct` | 5 | 1,132 | 4 | 3.53 | 0.96–9.05 | v2 |
+| `proud-dishonor-holtzmeyer` (1889, v1) | `newer:modern_direct` | 5 | 1,072 | 0 | 0.00 | 0.00–3.44 | — |
+| `woman-in-the-case-turner` (1875, v1) | `newer:modern_fallback` | 5 | 1,062 | 4 | 3.77 | 1.03–9.64 | v2 |
+| `how-mr-skeltons-sin-found-him-out-harrison` (1888, v1) | `newer:modern_fallback` | 5 | 1,431 | 0 | 0.00 | 0.00–2.58 | — |
+
+### Follow-through
+- All 11 confirmed error diffs (7 distinct spots, plus adjacent `p0056` letter continuation in `woman-in-the-case-turner`) fixed and republished across all 5 affected books (`colonel-ormsby-anon` v2, `ela-delusions-of-the-heart-burke` v3, `giulio-malatesta-trollope` v2, `loyal-traitors-bridgman` v3, `woman-in-the-case-turner` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-018`): **108 confirmed errors** across 1,116 pages (**220,405 words**) = **0.49 / 1,000 words** (only **8** reader-visible word/letter/spelling errors across 220,405 audited words = **0.036 / 1,000 words**). Next audit (`audit-019`, 60 pp.) due at **260 published novels** (next paired multi-model comparison due at `audit-020`).

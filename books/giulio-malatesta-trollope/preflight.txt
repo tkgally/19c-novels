@@ -59,17 +59,16 @@
             - range: range (p0139, p0170, p0177, p1067, p1283, p2014…); rangé (p1209, p1210)
             - scene: scene (p0117, p0121, p0123, p0177, p0182, p0221…); scène (p0325)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0020: “coped” — “copied” is common (60; a letter dropped or transposed?)
-            - p0048: “overgrow” — “overgrown” is common (44; a letter dropped or transposed?)
-            - p0164: “longe” — “longer” is common (2709; a letter dropped or transposed?)
-            - p0164: “tali” — “tall” is common (902)
-            - p0175: “hatting” — “chatting” is common (79; a letter dropped or transposed?)
-            - p0263: “ferent” — “fervent” is common (112; a letter dropped or transposed?)
-            - p0335: “flipping” — “slipping” is common (78)
-            - p1059: “dif” — “dis” is common (67)
-            - p2280: “barer” — “bearer” is common (128; a letter dropped or transposed?)
-            - p2296: “husb” — “hush” is common (137)
+[ look (9)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0048: “overgrow” — “overgrown” is common (72; a letter dropped or transposed?)
+            - p0164: “longe” — “longer” is common (4693; a letter dropped or transposed?)
+            - p0164: “tali” — “tall” is common (1553)
+            - p0167: “blamable” — “blameable” is common (48; a letter dropped or transposed?)
+            - p0175: “hatting” — “chatting” is common (144; a letter dropped or transposed?)
+            - p0263: “ferent” — “fervent” is common (237; a letter dropped or transposed?)
+            - p1059: “dif” — “dis” is common (174)
+            - p2280: “barer” — “bearer” is common (219; a letter dropped or transposed?)
+            - p2296: “husb” — “hush” is common (261)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -88,4 +87,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: giulio-malatesta-trollope v1 — 0 to fix, 0 waived; to look at: hyphen-joins 19, folios 2, quote-balance 1, accents 8, rare-forms 10, serial-commas 4, missing-stop 1, lowercase-after-stop 1, catchwords 1 — tools@826c5ef3f 2026-12-11
+preflight PASS: giulio-malatesta-trollope v2 — 0 to fix, 0 waived; to look at: hyphen-joins 19, folios 2, quote-balance 1, accents 8, rare-forms 9, serial-commas 4, missing-stop 1, lowercase-after-stop 1, catchwords 1 — tools@ee74c2906 2026-12-22

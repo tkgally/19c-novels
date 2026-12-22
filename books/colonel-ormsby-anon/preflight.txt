@@ -33,8 +33,7 @@
 [       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
 [       ok] contents: entries of the printed contents with no matching heading
 [       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
-[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
-            - p0174: after the notes: '[[right]] BEAUMONT.'
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
@@ -60,11 +59,10 @@
             - e: e (p0184, p1053, p1177); è (p1053)
             - eclat: eclat (p0008, p0033, p1166); éclat (p0099)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0003: “couped” — “coupled” is common (48; a letter dropped or transposed?)
-            - p0049: “awkard” — “awkward” is common (254; a letter dropped or transposed?)
-            - p1054: “effets” — “effects” is common (321; a letter dropped or transposed?)
-            - p1080: “loaths” — “cloaths” is common (54; a letter dropped or transposed?)
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0049: “awkard” — “awkward” is common (468; a letter dropped or transposed?)
+            - p1054: “effets” — “effects” is common (863; a letter dropped or transposed?)
+            - p1072: “scorge” — “scourge” is common (78; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -79,4 +77,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: colonel-ormsby-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 1, note-tail 1, openings 13, accents 4, rare-forms 4, serial-commas 3 — tools@a6a2e6c6 2026-12-07
+preflight PASS: colonel-ormsby-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 1, openings 13, accents 4, rare-forms 3, serial-commas 3 — tools@ee74c2906 2026-12-22

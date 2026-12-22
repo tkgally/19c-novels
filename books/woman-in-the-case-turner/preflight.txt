@@ -16,7 +16,7 @@
             - hyphen join at p0018: …e air of a hun-|ter, and was no… (hyphen removed; check)
             - hyphen join at p0021: …re than supple-|mented. Play an… (hyphen removed; check)
             - hyphen join at p0033: … natural inter-|change of vows,… (hyphen removed; check)
-            - hyphen join at p0056: …n Hotel to-mor-|row morning at … (hyphen removed; check)
+            - hyphen join in a quotation at p0056: …n Hotel to-mor-|row morning at … (hyphen removed; check)
             - hyphen join at p0069: …arrow, unventi-|lated, stomach-… (hyphen removed; check)
             - hyphen join at p0109: …cted his watch-|ful attention a… (hyphen removed; check)
             - hyphen join at p0117: …sability of re-|signing his com… (hyphen removed; check)
@@ -51,7 +51,7 @@
             - expose: expose (p0161, p0223); exposé (p0111)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0276: “flippers” — “slippers” is common (108)
+            - p0276: “flippers” — “slippers” is common (119)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -64,4 +64,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: woman-in-the-case-turner v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, folios 2, quote-balance 7, contents 1, openings 1, accents 1, rare-forms 1, catchwords 1 — tools@a8591a695 2026-12-20
+preflight PASS: woman-in-the-case-turner v2 — 0 to fix, 0 waived; to look at: hyphen-joins 9, folios 2, quote-balance 7, contents 1, openings 1, accents 1, rare-forms 1, catchwords 1 — tools@ee74c2906 2026-12-22
