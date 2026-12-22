@@ -1,0 +1,52 @@
+{
+  "id": "beauforts-berkley",
+  "version": 1,
+  "date": "2026-12-22",
+  "title": "The Beauforts",
+  "subtitle": "A Story of the Alleghanies",
+  "short_title": "The Beauforts",
+  "authors": [
+    {
+      "name": "Cora Berkley",
+      "sort": "Berkley, Cora"
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "Peter F. Cunningham",
+  "year": 1866,
+  "volumes": 1,
+  "edition_statement": "1866 issue from 1857 stereotype plates",
+  "setting": "The Allegheny Mountains",
+  "period": "Mid-nineteenth century",
+  "subjects": [
+    "Allegheny Mountains",
+    "Catholicism",
+    "family inheritance",
+    "unbelief"
+  ],
+  "summary": "Set in an estate in the Allegheny Mountains founded by an English Catholic settler, Cora Berkley’s novel follows the descendants of the Beaufort family across generations after the heir abandons his faith. Years later, his twin daughters, Mabel and Anastasia, return from Europe to the mountain homestead, where they meet their cousin Edward and a local seamstress, Catherine Keene, whose family history is tied to their own. Originally copyrighted in 1857 and issued in Philadelphia in 1866.",
+  "source": {
+    "ia_identifier": "beaufortsstoryof00berk",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 177, 178, 179, 180, 181, 182, 183, 184, 185]
+  },
+  "omitted_from_reading": "The blank endpapers and flyleaves are omitted.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "preface"
+    }
+  ]
+}
