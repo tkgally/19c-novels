@@ -5203,9 +5203,11 @@
    "images": 330,
    "setting": "Virginia (Fortress Monroe) and coastal Maine (Ogunquit)",
    "period": "Late 19th century (1890s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-22: original English novel published in 1897 (Boston and New York: Houghton, Mifflin and Company; Clara Louise Burnham, 1854–1927). Complete 500 ppi Boston Public Library scan on Internet Archive (missarcherarcher00burn: 330 images, missarcherarcher00burn_jp2.zip, pp. [1]–312 ending cleanly on p. 312; _scandata.xml shows zero pagination gaps and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org; PG hosts other Burnham novels but not Miss Archer Archer), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL1794417W) and Google Search show only 1897 Houghton Mifflin printings and no post-1914 trade/scholarly print edition or free digital reading text. Published before 1914 (Rule 5 met; Clara Louise Burnham, 1854–1927).",
-   "started": "2026-12-21"
+   "started": "2026-12-21",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "slug": "in-point-of-honor-pratt",
