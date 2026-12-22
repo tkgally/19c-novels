@@ -1,0 +1,62 @@
+{
+  "id": "gentleman-of-leisure-fawcett",
+  "version": 1,
+  "date": "2026-12-22",
+  "title": "A Gentleman of Leisure",
+  "subtitle": "A Novel",
+  "short_title": "A Gentleman of Leisure",
+  "authors": [
+    {
+      "name": "Edgar Fawcett",
+      "sort": "Fawcett, Edgar",
+      "born": 1847,
+      "died": 1904
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Houghton, Mifflin and Company",
+  "year": 1881,
+  "edition_statement": "Seventh edition",
+  "setting": "New York City",
+  "period": "c. 1880",
+  "subjects": [
+    "New York society",
+    "Anglo-American identity",
+    "courtship",
+    "Wall Street"
+  ],
+  "summary": "Edgar Fawcett (1847–1904), an American novelist and poet of New York City, sets this 1881 novel among the wealthy Fifth Avenue circles of late nineteenth-century Manhattan. Clinton Wainwright, an American by birth who has grown up in England, returns to New York to settle an inheritance and is introduced into fashionable society by his acquaintance Townsend Spring and the candid observer Mr. Binghamton. Moving through private dinners, clubs, and balls, Wainwright observes the Anglophilia, snobbery, and speculative excess around him, while forming an attachment to Ruth Cheever, the outspoken younger sister of Spring’s ambitious wife.",
+  "source": {
+    "ia_identifier": "gentlemanofleisu00fawc",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [
+      0,
+      337
+    ]
+  },
+  "ornaments": [
+    "p0007-1.jpg"
+  ],
+  "omitted_from_reading": "The front publisher’s advertisement for A Hopeless Case is in the JSON only.",
+  "notes_on_text": [
+    "Sixteen unmistakable printer’s errors (dropped letters, missing periods, and dropped or mis-set quotation marks) are corrected in the reading editions and recorded with [[corr]] in the JSON.",
+    "During primary drafting, 317 of the 326 transcribed pages (p0009, p0011–p0030, p0032–p0081, and p0086–p0331) were routed through the local Tesseract OCR + Gemini Pro visual-correction fallback after direct drafting triggered an automated recitation filter; all 326 pages then received the standard independent Gemini Flash second pass and blind Gemini Pro judging."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0006",
+      "kind": "advertisements"
+    },
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    }
+  ]
+}
