@@ -5209,6 +5209,97 @@
       "period": "18th century (American Revolutionary era)",
       "status": "queued",
       "eligibility": "Checked 2026-12-22: original English historical novel published in 1904 (Tiptonville, Tenn.: Pratt, Painstaking Printer, copyright Dec. 1904 by John Tinsley Pratt). Complete 300 ppi Library of Congress scan on Internet Archive (inpointofhonorno00prat: 198 images, inpointofhonorno00prat_jp2.zip, pp. [1]–183 ending cleanly 'The sun sank behind the tree-tops; the mock bird hushed his song.'; _scandata.xml shows zero pagination gaps and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library and Google Search show no post-1914 print edition or free digital reading text. Published before 1914 (Rule 5 met)."
+    },
+    {
+      "slug": "brothers-andrews",
+      "title": "The Brothers: A Novel, for Children",
+      "author": "Eliza Andrews",
+      "year": 1794,
+      "volumes": 1,
+      "ia": "brothersnovelfor00andriala",
+      "images": 204,
+      "setting": "England",
+      "period": "Late 18th century (1790s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-22: original English novel published in 1794 (Henley: Printed and sold by G. Norton; sold also by Hookham and Carpenter, London; by Eliza Andrews). Complete 600 ppi UCLA Library scan on Internet Archive (brothersnovelfor00andriala: 204 images, brothersnovelfor00andriala_jp2.zip, pp. [1]–183 ending cleanly with the closing verse quotation; zero Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL7887653W) and Google Search show only the 1794 edition and Hansebooks POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Published before 1914 (Rule 5 met)."
+    },
+    {
+      "slug": "whitehall-maginn",
+      "title": "Whitehall; or, The Days of George IV",
+      "author": "William Maginn",
+      "year": 1827,
+      "volumes": 1,
+      "ia": "whitehallordayso00magi",
+      "images": 350,
+      "setting": "London (Westminster, Whitehall, and Holborn)",
+      "period": "1820s (reign of George IV)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-22: original English satirical novel published anonymously in 1827 (London: William Marsh, 137 Oxford-Street; by William Maginn, 1793–1842). Complete 400 ppi UCLA Library scan on Internet Archive (whitehallordayso00magi: 350 images, whitehallordayso00magi_jp2.zip, pp. [1]–330 ending cleanly with 'THE END.' and Shackell and Baylis colophon; _scandata.xml shows zero pagination gaps, with 6 Delete leaves 18–23 verified to sit between continuous printed pp. 11 and 12). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL100968W / OL25666958W) and Google Search show only the 1827 edition and Forgotten Books POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. William Maginn (1793–1842) died >70 years ago (Rule 5 met)."
+    },
+    {
+      "slug": "through-trials-to-triumph-putnam",
+      "title": "Through Trials to Triumph: A Story of Boys’ School Life",
+      "author": "H. A. Putnam",
+      "year": 1873,
+      "volumes": 1,
+      "ia": "throughtrialstot00putn",
+      "images": 290,
+      "setting": "An American boys’ boarding school ('the Franklin')",
+      "period": "Mid-to-late 19th century (1870s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-22: original English novel published in 1873 (New York: Nelson & Phillips; Cincinnati: Hitchcock & Walden; copyright 1873; by Miss H. A. Putnam). Complete 300 ppi Library of Congress scan on Internet Archive (throughtrialstot00putn: 290 images, throughtrialstot00putn_jp2.zip, pp. [1]–281 ending cleanly with 'THE END.'; _scandata.xml shows zero pagination gaps and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL6464546W) and Google Search show only the 1873 edition and no post-1914 print edition or free digital reading text. Published before 1914 (Rule 5 met)."
+    },
+    {
+      "slug": "gentleman-of-leisure-fawcett",
+      "title": "A Gentleman of Leisure: A Novel",
+      "author": "Edgar Fawcett",
+      "year": 1881,
+      "volumes": 1,
+      "ia": "gentlemanofleisu00fawc",
+      "images": 338,
+      "setting": "New York City (Fifth Avenue society)",
+      "period": "Late 19th century (c. 1880)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-22: original English novel published in 1881 (Boston and New York: Houghton, Mifflin and Company; Edgar Fawcett, 1847–1904). Complete 500 ppi Boston Public Library scan on Internet Archive (gentlemanofleisu00fawc: 338 images, gentlemanofleisu00fawc_jp2.zip, pp. [1]–323 ending cleanly on p. 323; _scandata.xml shows zero pagination gaps and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org; PG #65172 is P. G. Wodehouse’s unrelated novel of the same title, and PG hosts other Fawcett works but not this title), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL5287335W) and Google Search show only 1881 editions and Forgotten Books / BoD POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Edgar Fawcett (1847–1904) died >70 years ago (Rule 5 met)."
+    },
+    {
+      "slug": "princess-of-paris-gunter",
+      "title": "A Princess of Paris: A Novel",
+      "author": "Archibald Clavering Gunter",
+      "year": 1894,
+      "volumes": 1,
+      "ia": "princessofparisn00gunt",
+      "images": 298,
+      "setting": "Paris and France",
+      "period": "Early 18th century (Regency France, c. 1718–1720)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-22: original English historical novel published in 1894 (London: George Routledge and Sons; also New York: Home Publishing Co., 1894; Archibald Clavering Gunter, 1847–1907). Complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (princessofparisn00gunt: 298 images, princessofparisn00gunt_jp2.zip, pp. [1]–289 ending cleanly with 'FINIS.'; _scandata.xml shows zero pagination gaps and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL1528711W) and Google Search show only 1894 editions and Forgotten Books / Hansebooks / Kessinger POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Archibald Clavering Gunter (1847–1907) died >70 years ago (Rule 5 met)."
+    },
+    {
+      "slug": "shadows-cast-before-fuller",
+      "title": "Shadows Cast Before",
+      "author": "Phœbe W. Fuller",
+      "year": 1902,
+      "volumes": 1,
+      "ia": "shadowscastbefor00full",
+      "images": 254,
+      "setting": "Virginia (Richmond and countryside)",
+      "period": "Late 19th / early 20th century",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-22: original English novel published in 1902 (New York, London, and Montreal: The Abbey Press; copyright 1902; by Phœbe W. Fuller). Complete 300 ppi Library of Congress scan on Internet Archive (shadowscastbefor00full: 254 images, shadowscastbefor00full_jp2.zip, pp. [1]–245 ending cleanly 'Shed tears for these — for their doom, sealed by a Nation’s guilt.'; _scandata.xml shows zero pagination gaps and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL17642826W) and Google Search show only the 1902 Abbey Press edition and no post-1914 print edition or free digital reading text. Published before 1914 (Rule 5 met)."
+    },
+    {
+      "slug": "house-of-shame-pidgin",
+      "title": "The House of Shame: A Novel",
+      "author": "Charles Felton Pidgin",
+      "year": 1912,
+      "volumes": 1,
+      "ia": "houseofshamenove00pidg",
+      "images": 258,
+      "setting": "Utah and New England",
+      "period": "Early 20th century (c. 1910s)",
+      "status": "queued",
+      "eligibility": "Checked 2026-12-22: original English novel published in 1912 (New York: The Cosmopolitan Press, copyright 1912; Charles Felton Pidgin, 1844–1923). Complete 300 ppi Library of Congress scan on Internet Archive (houseofshamenove00pidg: 258 images, houseofshamenove00pidg_jp2.zip, pp. [1]–244 ending cleanly with 'THE END'; _scandata.xml shows zero pagination gaps and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org; PG hosts other Pidgin novels but not The House of Shame), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library and Google Search show only the 1912 Cosmopolitan Press edition and no post-1914 print edition or free digital reading text. Charles Felton Pidgin (1844–1923) died >70 years ago (Rule 5 met)."
     }
   ],
   "rejected": [
@@ -6379,6 +6470,27 @@
       "year": 1845,
       "ia": "georgebarnwellno00surriala",
       "why": "Stage 1 contact-sheet inspection (2026-12-21) caught missing printed pp. 10–11 (end of Chapter II and Chapter III) in georgebarnwellno00surriala, replaced by duplicate leaves of pp. 8–9 (p0010–p0011) and pp. 12–13 (p0014–p0015); masked in _page_numbers.json because numbering started at p. 13."
+    },
+    {
+      "title": "The Adventures of a Rupee",
+      "author": "Helenus Scott",
+      "year": 1782,
+      "ia": "adventuresofrupe00scotiala",
+      "why": "Checked 2026-12-22: disqualified under Rule 4 — reset scholarly print edition published in British It-Narratives, 1750–1830, Vol. 1, ed. Mark Blackwell (Pickering & Chatto, 2012; Routledge, 2024)."
+    },
+    {
+      "title": "The Heiress, or, The Mysteries of Brandon Abbey: A Tale of the Olden Time",
+      "author": "Anonymous",
+      "year": 1842,
+      "ia": "heiressormysteri00unse",
+      "why": "Checked 2026-12-22: disqualified under Rule 1 — UNC scan _scandata.xml shows a pagination gap (p. 91 to p. 100 across leaves 259–260) and bound publisher penny-issue ads."
+    },
+    {
+      "title": "The Adventures of Mick Callighin, M.P.: A Story of Home Rule; and The De Burghos: A Romance",
+      "author": "W. R. Ancketill",
+      "year": 1875,
+      "ia": "adventuresofmick00anck",
+      "why": "Checked 2026-12-22: disqualified under Rule 2 — composite volume containing two separate novellas rather than a single novel."
     }
   ]
 }
