@@ -1,0 +1,114 @@
+{
+ "id": "narka-omeara",
+ "version": 1,
+ "date": "2026-12-22",
+ "title": "Narka",
+ "subtitle": "A Novel",
+ "short_title": "Narka",
+ "authors": [
+  {
+   "name": "Kathleen O’Meara",
+   "sort": "O’Meara, Kathleen",
+   "born": 1839,
+   "died": 1888
+  }
+ ],
+ "place": "London",
+ "publisher": "Richard Bentley and Son",
+ "year": 1888,
+ "volumes": 2,
+ "edition_statement": "First British edition, in two volumes",
+ "setting": "Russia (Yrakow and St. Petersburg) and Paris",
+ "period": "Late 19th century",
+ "subjects": [
+  "Russia",
+  "Paris",
+  "Nihilists",
+  "opera singers",
+  "political intrigue",
+  "love and renunciation"
+ ],
+ "summary": "Kathleen O’Meara (1839–1888), an Irish-born writer and biographer who lived in Paris, set this two-volume novel first at Yrakow, the Russian estate of the aristocratic Zorokoff family, and then in Paris during the unrest of the late nineteenth century. Narka Larik, the gifted Jewish daughter of a ruined merchant, has been raised alongside young Prince Basil Zorokoff and his sister Sibyl, now Madame de Beaucrillon. When a corrupt local official is shot and Basil’s former tutor Father Christopher is arrested, Basil secretly pledges himself to Narka before fleeing into exile, while Narka moves to Paris, joins a circle of Russian and French revolutionaries, and discovers her extraordinary singing voice. Caught between revolutionary plots, a police arrest, and Sibyl’s determination to secure a high-born marriage for her brother, Narka must decide what she owes to Basil, to her friend Marguerite, and to herself.",
+ "source": {
+  "ia_identifier": "narkanovel01omea",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0
+  ],
+  "items": [
+   {
+    "ia_identifier": "narkanovel01omea",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "narkanovel02omea",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0
+    ],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "ornaments": [
+  "p0005-1"
+ ],
+ "omitted_from_reading": "The title page of Volume II, the printed tables of contents, the repeating printer’s stock chapter head-pieces and tail-pieces, and the publisher’s advertisements at the end of Volume II are omitted from the reading editions; the Volume II title page, printed tables of contents, and advertisements remain in the JSON.",
+ "notes_on_text": [
+  "Published originally in two volumes by Richard Bentley and Son (1888; earlier issued in one volume in New York by Harper & Brothers in 1887 as Narka, the Nihilist), combined here into a single digital edition with each volume presented as a part keeping its own chapter numbering.",
+  "In Volume I, the printed table of contents lists Chapter VII as “Ivan’s Message,” while the chapter heading itself prints “The Legacy.” (the same title as Chapter VIII); this edition preserves the printed chapter heading.",
+  "Because direct drafting hit automated recitation filters on some pages, 542 of 628 pages were drafted via the Tesseract + Gemini Pro JSONL-correction fallback pipeline (tools/ocr_fallback.py) and then verified in full by Gemini Flash and blind Gemini Pro judging."
+ ],
+ "keep_hyphens": [
+  "p0272",
+  "p1049",
+  "p1111"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-22",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1007",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents (Volume II)"
+  },
+  {
+   "at": "p1319",
+   "kind": "advertisements"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  }
+ ]
+}
