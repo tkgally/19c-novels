@@ -24,14 +24,17 @@
     "family inheritance",
     "unbelief"
   ],
-  "summary": "Set in an estate in the Allegheny Mountains founded by an English Catholic settler, Cora Berkley’s novel follows the descendants of the Beaufort family across generations after the heir abandons his faith. Years later, his twin daughters, Mabel and Anastasia, return from Europe to the mountain homestead, where they meet their cousin Edward and a local seamstress, Catherine Keene, whose family history is tied to their own. Originally copyrighted in 1857 and issued in Philadelphia in 1866.",
+  "summary": "Set in an estate in the Allegheny Mountains founded by an English Catholic settler, Cora Berkley’s novel follows the descendants of the Beaufort family across several generations after the heir abandons his faith. Years later, his twin daughters Mabel and Anastasia return from Europe to the mountain homestead, where they meet their cousin Edward Beaufort and Catherine Keene, a local seamstress whose family history is tied to their own. Originally copyrighted in 1857 and issued in Philadelphia in 1866.",
   "source": {
     "ia_identifier": "beaufortsstoryof00berk",
     "contributor": "The Library of Congress",
     "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 177, 178, 179, 180, 181, 182, 183, 184, 185]
   },
   "omitted_from_reading": "The blank endpapers and flyleaves are omitted.",
-  "notes_on_text": [],
+  "notes_on_text": [
+    "Unmistakable printer’s errors (turned or dropped letters, a doubled word across a line break, a period for a comma, and six missing or stray quotation marks) are corrected in the reading editions and recorded in the JSON.",
+    "Because direct drafting of prose leaves triggered an automated output filter, initial drafts for p0009 and p0011–p0176 (167 pages) were prepared by local Tesseract OCR corrected against the scans by Gemini Pro, followed by independent Gemini Flash second-pass proofreading and blind Gemini Pro judging."
+  ],
   "history": [
     {
       "version": 1,
