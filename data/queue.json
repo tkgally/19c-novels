@@ -5253,9 +5253,11 @@
    "images": 350,
    "setting": "London (Westminster, Whitehall, and Holborn)",
    "period": "1820s (reign of George IV)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-22: original English satirical novel published anonymously in 1827 (London: William Marsh, 137 Oxford-Street; by William Maginn, 1793–1842). Complete 400 ppi UCLA Library scan on Internet Archive (whitehallordayso00magi: 350 images, whitehallordayso00magi_jp2.zip, pp. [1]–330 ending cleanly with 'THE END.' and Shackell and Baylis colophon; _scandata.xml shows zero pagination gaps, with 6 Delete leaves 18–23 verified to sit between continuous printed pp. 11 and 12). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL100968W / OL25666958W) and Google Search show only the 1827 edition and Forgotten Books POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. William Maginn (1793–1842) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-22"
+   "started": "2026-12-22",
+   "version": 1,
+   "published": "2026-12-22"
   },
   {
    "slug": "through-trials-to-triumph-putnam",

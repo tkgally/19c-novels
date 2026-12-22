@@ -1,0 +1,65 @@
+{
+  "id": "whitehall-maginn",
+  "version": 1,
+  "date": "2026-12-22",
+  "title": "Whitehall; or, The Days of George IV",
+  "subtitle": "",
+  "short_title": "Whitehall",
+  "authors": [
+    {
+      "name": "William Maginn",
+      "sort": "Maginn, William",
+      "born": 1793,
+      "died": 1842
+    }
+  ],
+  "place": "London",
+  "publisher": "William Marsh",
+  "year": 1827,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "London (Westminster, Whitehall, the Tower, and Holborn)",
+  "period": "1827 (reign of George IV), framed as a history written in A.D. 2227",
+  "subjects": [
+    "satire",
+    "London",
+    "George IV",
+    "Tower of London",
+    "historical parody"
+  ],
+  "summary": "Published anonymously by the Irish journalist and satirist William Maginn (1793–1842), Whitehall; or, The Days of George IV is a parody of historical romance set in London in April 1827 and written from the mock-antiquarian viewpoint of the year 2227. Soon after arriving in the capital with his servant Cæsar and falling in love with Lucy Hawkins, a young West Indian named John Jeremy Smithers is arrested for treason and imprisoned in the Tower of London under the Duke of Wellington. Amid extravagant anachronisms, mock-scholarly footnotes, and caricatures of contemporary politicians, writers, and public figures, Smithers’s friends lead a motley force of London factions to besiege the fortress and free him, followed by a concluding letter from a friend.",
+  "source": {
+    "ia_identifier": "whitehallordayso00magi",
+    "contributor": "University of California Libraries (UCLA)",
+    "hidden_leaves": [0, 18, 19, 20, 21, 22, 23, 345, 346, 347, 348, 349]
+  },
+  "omitted_from_reading": "The blank endpapers, library bookplates, and six duplicate scan leaves excluded by the Internet Archive are not included.",
+  "notes_on_text": [
+    "Published anonymously in 1827; William Maginn’s authorship is pencilled on the title page of the scanned UCLA copy (handwritten library marks and stamps are omitted).",
+    "Printed page 223 (leaf p0235) is misnumbered “323” in the original; the printed folio is retained in the JSON.",
+    "The footnote reference mark (*) omitted in the body text for the Parry footnote on page 29 (leaf p0041) has been supplied.",
+    "Nineteen unmistakable printer’s errors (dropped or wrong-sort letters and stray or missing quotation marks) have been corrected and marked in the JSON; archaic, dialect, and satirical spellings—including comic Welsh, Irish, Scottish, French, and German passages—are kept as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "titlepage"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0007",
+      "title": "Book I"
+    }
+  ],
+  "keep_hyphens": [
+    "p0157"
+  ]
+}
