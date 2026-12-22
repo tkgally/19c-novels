@@ -1,0 +1,53 @@
+{
+  "id": "my-early-adventures-bunbury",
+  "version": 1,
+  "date": "2026-12-22",
+  "title": "My Early Adventures During the Peninsular Campaigns of Napoleon",
+  "subtitle": "",
+  "short_title": "My Early Adventures",
+  "authors": [
+    {
+      "name": "Selina Bunbury",
+      "sort": "Bunbury, Selina",
+      "born": 1802,
+      "died": 1882
+    }
+  ],
+  "place": "Boston",
+  "publisher": "James Loring",
+  "year": 1834,
+  "volumes": 1,
+  "edition_statement": "American edition (first published in London, 1833)",
+  "setting": "Portugal, Spain, England, and Ireland",
+  "period": "Early 19th century (Peninsular War, 1808–1815)",
+  "subjects": [
+    "Peninsular War",
+    "British Army",
+    "Religious faith",
+    "Friendship"
+  ],
+  "summary": "Written by the Anglo-Irish author and traveller Selina Bunbury (1802–1882) and first published in London in 1833 before this 1834 Boston edition, My Early Adventures During the Peninsular Campaigns of Napoleon is narrated in the first person by Traverston, a British officer looking back on his service in Portugal and Spain during the Peninsular War. After returning to his childhood home following Napoleon’s exile to St. Helena, he recalls his campaigns alongside fellow officers Major Courtenay, his brother-in-law Charles Fitzmorris, and the Irish Catholic officer Devereux, combining military marches and battles with conversations on Christian faith and a retrospective account of Amy Fitzgerald in Ireland.",
+  "source": {
+    "ia_identifier": "myearlyadventure00bunb",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [
+      0,
+      213
+    ]
+  },
+  "omitted_from_reading": "The half-title is in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-22",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    }
+  ]
+}
