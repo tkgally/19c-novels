@@ -293,6 +293,8 @@
 | 2026-12-23 | `sir-john-chiverton-ainsworth` | 1 | 323 | 50,239 | Pro+Flash | 0 | 4 | 3 (3 pp.; 1 draft, 2 verified; `p0176` `[[cont]]` confirmed on scan; crop check overrode `p0127` medium-conf period, fixed `p0287` epigraph italic, centered `p0322` Song numerals; `keep_hyphens` `p0020`; `p0309` original folio typo `290`; 17 `[[corr]]`; `worddiff` 0 dropped) | 17 | PASS (0 fix, 0 waived) |
 | 2026-12-23 | `house-of-shame-pidgin` | 1 | 246 | 43,322 | Pro+Fallback+Flash | 174 | 4 | 1 (1 p.; 1 draft; `p0012` running head `# Preface` removed on scan; `p0121` `[[cont]]` & `p0203` subtitle confirmed; `p0197` false Flash italic removal reverted; `p0009` signature moved outside quote; `keep_hyphens` `p0157`; 9 crops & 12 special pages checked; 2 `[[corr]]`; `worddiff` 0 dropped) | 2 | PASS (0 fix, 0 waived) |
 | 2026-12-23 | `for-the-defence-farjeon` | 1 | 216 | 51,953 | Pro+Flash | 0 | 6 | 6 (5 pp.; 4 draft, 2 verified; crop checks overrode `p0005` uniform caps, reverted bogus `p0102` `[[corr]]` to `’Twas`, kept `p0109` colon & `p0203` broken-`m` `forms.`, kept `p0052` `Mrs Tregartin.` & `p0007`/`p0106` Contents mismatch; harmonized `p0011` subtitle; 23 crops checked; 16 `[[corr]]`; `worddiff` 0 dropped) | 16 | PASS (0 fix, 0 waived) |
+| 2026-12-23 | `libertine-bacon` | 1 | 297 | 30,177 | Pro+Flash | 0 | 13 | 6 (6 pp.; 4 draft, 2 verified; crops overrode `p0132` period & `p0150` uniform caps, reverted 4 Flash markup strips `p0006`/`p0024`/`p0107`/`p0252`, fixed `p0153` smudge, `p0085`/`p0274` opening quotes, `p0099`/`p0192`/`p0193` `[[cont]]`, & 3 ALL-CAPS subtitles; applied all 4 printed 1791 errata + 15 compositor `[[corr]]`; `worddiff` 0 dropped; `f↔s` sweep 0 errors; 8 HTML screenshots checked) | 22 | PASS (0 fix, 0 waived) |
+
 
 
 

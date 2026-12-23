@@ -1,0 +1,75 @@
+{
+ "id": "libertine-bacon",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The Libertine",
+ "subtitle": "A Novel, in a Series of Letters",
+ "short_title": "The Libertine",
+ "authors": [
+  {
+   "name": "James Bacon",
+   "sort": "Bacon, James"
+  }
+ ],
+ "place": "London",
+ "publisher": "W. Miller",
+ "year": 1791,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "England (London and country estates)",
+ "period": "Late 18th century",
+ "subjects": [
+  "epistolary fiction",
+  "libertinism and reform",
+  "courtship and marriage",
+  "eighteenth-century England",
+  "mock marriage"
+ ],
+ "summary": "Published in London in 1791 by William Miller and written by James Bacon of Lincoln’s Inn, this epistolary novel traces the correspondence of Mr. Courtall, a rakish young officer; his friend Mr. Bygrove; Mr. Friendly’s daughters Narcissa and Matilda; their friend Clarissa Alton; Sir Charles Seymour; Mr. Lovemore; and Mr. and Mrs. Belfield across London and English country estates. Courtall lodges with the Friendly family, disrupts Lovemore’s courtship of Narcissa, and pursues Matilda, while his own secret, mock marriage to the abandoned Cleora Hargrave comes to light through Bygrove. Alongside the main correspondence, the letters include Sir Charles’s rescue of farmer Thomas Welford’s family from Lord Gaylove, two cautionary fragments, and an “Ode to Friendship,” concluding with Courtall’s duel, repentance, and reconciliation with Cleora.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-libertine-a-novel-_bacon-james-of-lincoln_1791",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The half-title and the printed errata leaf (whose corrections have been applied to the text) are in the JSON only.",
+ "notes_on_text": [
+  "Occasional long s (ſ) in smaller-type verse and body sorts has been normalized to modern s; bottom-of-page catchwords, running titles, the drop-head title above Letter I, printer’s signatures, and repeated line-start opening quotation marks down the left margin of quotations have been omitted.",
+  "All four entries on the printed 1791 Errata leaf (p0010) have been applied via corrections: “in one of its” to “in its” (Letter IX, p. 57), “in affections” to “in her affections” (Letter XXI, p. 207), “did not” to “did” (Letter XXII, p. 213), and the renumbering of Letters XXV–XXVIII to XXIV–XXVII (pp. 242, 254, 261, and 270).",
+  "Eighteenth-century spellings and forms (such as “cropt,” “falshood,” “secresy,” “transcendant,” “controul,” “doated,” “burthen,” “recompence,” “apprized,” “inclosed,” “shewn,” “refreshened,” “pourtrayed,” “misterious,” “assimulated,” “encrease,” “cloaths,” “accessary,” and “’till”) are retained as printed. In addition to the seven errata-leaf corrections, 15 unmistakable 1791 printer’s errors (9 letter errors, 1 dropped period, and 5 missing, turned, or stray quotation marks) have been corrected in the reading editions and recorded in the JSON (22 corrections in total)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0004",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0006",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0010",
+   "kind": "errata",
+   "reading": false,
+   "title": "Errata"
+  }
+ ]
+}
