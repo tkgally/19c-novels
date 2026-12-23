@@ -4,7 +4,7 @@ IA: `fordefencerealis00farj` (Thomas Fisher Rare Book Library, University of Tor
 Eligibility: re-checked 2026-12-23: original English courtroom mystery novel by B. L. Farjeon (Benjamin Leopold Farjeon, 1833–1903), published in London by Trischler & Company in 1891 (1 vol., “Fifteenth thousand”). Complete 360 ppi `_jp2.zip` scan on IA. Confirmed absent from Project Gutenberg (note Fergus Hume’s different novel of the same title is on PG, not Farjeon’s), Standard Ebooks, Wikisource, and Faded Page; Open Library and Google Search show only 1891 editions (plus microform/POD scan replicas), no post-1914 trade or scholarly print edition. Author died in 1903 (>70 years ago).
 
 ## Status
-Stage reached: Stage 1 complete (scan QA passed, Drive cache uploaded, cover cropped, draft batches prepared) | Next step: Stage 2 Pro drafting (`batch-01.md`..`batch-09.md`).
+Stage reached: Stage 2 complete (216/216 Pro direct drafts complete, 0 blocks, normalized; 9 Flash verify batches prepared) | Next step: Stage 3 Gemini Flash verification (`batch-01.md`..`batch-09.md`).
 
 ## Page map
 - `p0000` IA colour card (hidden)
@@ -37,6 +37,7 @@ Drive cache: 7 parts (`pages-001.zip`..`pages-007.zip`, 47.4 MB) uploaded to Dri
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Fetch, prep, QA, Drive cache, prepare-draft | 2026-12-23 | main (`farjeon`) | `p0003`–`p0218` (216 leaves) | 7 Drive parts; 9 draft batches (`batch-01.md`..`batch-09.md`) |
+| Draft (direct) + normalize + prepare-verify | 2026-12-23 | Gemini Pro (`pro`) | `p0003`–`p0218` (216/216 leaves) | 0 recitation blocks; 71 files normalized; 0 `〓`, 0 folio anomalies; 9 verify batches (`batch-01.md`..`batch-09.md`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
