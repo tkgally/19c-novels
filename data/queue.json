@@ -5595,8 +5595,9 @@
       "images": 176,
       "setting": "United States",
       "period": "Mid-19th century",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-23: original English sensation/mystery novel published anonymously in 1867 (Boston: Loring, 1 vol., first ed.). Complete 300 ppi Library of Congress scan on Internet Archive (baffledschemesno00unse_jp2.zip, 176 images; _page_numbers.json shows continuous pages 4–159 with zero gaps; _scandata.xml shows 2 internal Delete leaves at 94–95 verified harmless between continuous p. 85 on leaf 93 and Chapter p. 86 on leaf 96; ends cleanly with 'THE END.'; middle prose sampled and readable). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, or Penn Online Books Page. Open Library (OL39403703W / OL17650502W) and Google Search (incl. quoted-phrase search) show only the 1867 Loring edition and no post-1914 print edition or free digital reading text. Published 1867 (< 1914) satisfies Rule 5."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-23: original English sensation/mystery novel published anonymously in 1867 (Boston: Loring, 1 vol., first ed.). Complete 300 ppi Library of Congress scan on Internet Archive (baffledschemesno00unse_jp2.zip, 176 images; _page_numbers.json shows continuous pages 4–159 with zero gaps; _scandata.xml shows 2 internal Delete leaves at 94–95 verified harmless between continuous p. 85 on leaf 93 and Chapter p. 86 on leaf 96; ends cleanly with 'THE END.'; middle prose sampled and readable). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, or Penn Online Books Page. Open Library (OL39403703W / OL17650502W) and Google Search (incl. quoted-phrase search) show only the 1867 Loring edition and no post-1914 print edition or free digital reading text. Published 1867 (< 1914) satisfies Rule 5.",
+      "started": "2026-12-23"
     }
   ],
   "rejected": [
