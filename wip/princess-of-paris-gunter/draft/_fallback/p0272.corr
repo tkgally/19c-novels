@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 266]]"}
-{"find": "266 A PRINCESS OF PARIS,\n\n", "replace": ""}
-{"find": "Ratoneau and Pomeéegue;", "replace": "Ratoneau and Pomègue;"}
-{"find": "the city a free port.", "replace": "the city a <i>free port</i>."}
-{"find": "at the Frang¢ais, forgets", "replace": "at the Français, forgets"}
-{"find": "She has wot forgotten,", "replace": "She has <i>not</i> forgotten,"}
-{"find": "bearing, shehas said", "replace": "bearing, she has said"}
-{"find": "to herself: ‘‘The cup", "replace": "to herself: “The cup"}

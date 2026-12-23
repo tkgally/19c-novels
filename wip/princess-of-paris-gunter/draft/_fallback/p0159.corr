@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\npi,\n\nA PRINCESS OF PARIS. 153\n\n", "replace": "[[page 153]]\n\n"}
-{"find": "thinking of the rage", "replace": "[[cont]] thinking of the rage"}
-{"find": "‘Not escaped yet/”", "replace": "“Not escaped <i>yet!</i>”"}
-{"find": "‘‘I’ll teach these canaille to", "replace": "“I’ll teach these <i>canaille</i> to"}
-{"find": "‘‘Have no fear!", "replace": "“Have no fear!"}
-{"find": "fighting for you?”", "replace": "fighting for <i>you?</i>”"}
-{"find": "relentless look\n\n. coming into his dark eyes, as he goes down the bank to\n\nmeet his enemies", "replace": "relentless look coming into his dark eyes, as he goes down the bank to meet his enemies"}
-{"find": "adversaries hors de combat as", "replace": "adversaries <i>hors de combat</i> as"}
