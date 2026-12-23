@@ -1,0 +1,77 @@
+{
+ "id": "history-of-miss-biddy-farmer-anon",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The History of Miss Biddy Farmer; or, Memoirs of My Own Life",
+ "subtitle": "Interspersed with a Variety of Characters, both in High and Low Life",
+ "short_title": "The History of Miss Biddy Farmer",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "Richard Watts",
+ "year": 1760,
+ "setting": "England and Ireland (London, Hertfordshire, and Dublin)",
+ "period": "Mid-eighteenth century",
+ "subjects": [
+  "secret marriage",
+  "parental opposition",
+  "false accusation",
+  "imprisonment",
+  "inheritance",
+  "Dublin"
+ ],
+ "summary": "Published anonymously in Dublin in 1760 by Richard Watts, this first-person novel narrates the life of Biddy Farmer, brought up as a farmer’s daughter and educated by her godmother, Lady Betty, who later marries the Earl of B——n and takes Biddy into her household. After Lady Betty’s death, Biddy secretly marries the Earl’s son, Lord G——r——d. When the Earl’s agent Stringer betrays the union, the Earl tries to dissolve the marriage, has his son carried off, and plots to lure Biddy to Dublin, where she is framed for bigamy and imprisoned. Aided by Mrs. Newburgh, a former servant, and a sympathetic juror, Biddy is acquitted at trial, reunited with her husband and children, reconciled with the Earl, and informed of her true parentage.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-history-of-miss-bidd_1760",
+  "contributor": "Internet Archive",
+  "hidden_leaves": []
+ },
+ "ornaments": [
+  "p0008-1"
+ ],
+ "keep_hyphens": [
+  "p0054",
+  "p0242"
+ ],
+ "omitted_from_reading": "The printed table of contents and the bookseller’s advertisement leaf are in the JSON only.",
+ "notes_on_text": [
+  "Long s (ſ) is rendered as s; eighteenth-century spellings, noun capitalization, and redacted names (such as Lord G——r——d and the Earl of B——n) are preserved as printed.",
+  "Eighty-five unmistakable compositor errors (turned or wrong letters, dropped or doubled letters, misplaced punctuation, and repeated words, including the pen-struck dittography on p. 85) are corrected in the reading editions and recorded with their printed forms in the JSON.",
+  "On p. 136 (leaf p0143), one word obscured by a paper flake is supplied from surviving letter strokes and context (“hasten”).",
+  "In the 1760 print, p. 133 (leaf p0140) is misnumbered “135” between pp. 132 and 134; the text is continuous.",
+  "A later pencil note on the verso of the title page in the Harvard College Library copy reads “By Adolphus Bannac [pseud.?]”; the printed title page names no author."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "contents",
+   "reading": false,
+   "title": "The Contents"
+  },
+  {
+   "at": "p0007",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Books Printed and Sold by Benjamin Gunne"
+  },
+  {
+   "at": "p0008",
+   "kind": "chapter"
+  }
+ ]
+}
