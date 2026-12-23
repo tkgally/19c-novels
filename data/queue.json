@@ -5354,8 +5354,9 @@
    "images": 298,
    "setting": "England (country houses and London)",
    "period": "Late 18th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-22: original English epistolary novel published in 1791 (London: Printed for W. Miller, 1791, single volume; by James Bacon of Lincoln's Inn). Complete 800 ppi Eighteenth-Century microfilm scan on Internet Archive (bim_eighteenth-century_the-libertine-a-novel-_bacon-james-of-lincoln_1791: 298 images, _jp2.zip present, pp. 3–285 = 283 numbered pages ending cleanly with 'FINIS.'; _scandata.xml shows zero pagination gaps, zero duplicate page numbers, and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL9169454W) and Google Search show only the 1791 edition and no post-1914 trade/scholarly print edition or free digital reading text. Published before 1914 (Rule 5 met)."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-22: original English epistolary novel published in 1791 (London: Printed for W. Miller, 1791, single volume; by James Bacon of Lincoln's Inn). Complete 800 ppi Eighteenth-Century microfilm scan on Internet Archive (bim_eighteenth-century_the-libertine-a-novel-_bacon-james-of-lincoln_1791: 298 images, _jp2.zip present, pp. 3–285 = 283 numbered pages ending cleanly with 'FINIS.'; _scandata.xml shows zero pagination gaps, zero duplicate page numbers, and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL9169454W) and Google Search show only the 1791 edition and no post-1914 trade/scholarly print edition or free digital reading text. Published before 1914 (Rule 5 met).",
+   "started": "2026-12-23"
   },
   {
    "slug": "sir-john-chiverton-ainsworth",
