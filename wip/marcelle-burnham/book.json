@@ -1,0 +1,63 @@
+{
+ "id": "marcelle-burnham",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Marcelle",
+ "subtitle": "An Historical Novel",
+ "short_title": "Marcelle",
+ "authors": [
+  {
+   "name": "Hampden Burnham",
+   "sort": "Burnham, Hampden",
+   "born": 1860,
+   "died": 1940
+  }
+ ],
+ "place": "Toronto",
+ "publisher": "William Briggs",
+ "year": 1905,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New France (Quebec and the Great Lakes)",
+ "period": "Late 17th century (under Frontenac)",
+ "subjects": [
+  "New France",
+  "Quebec",
+  "Louis de Buade de Frontenac",
+  "fur trade",
+  "historical fiction"
+ ],
+ "summary": "An historical novel by the Canadian writer and politician John Hampden Burnham (1860–1940), set in New France during the second governorship of the Comte de Frontenac in the late seventeenth century. Marcelle, raised in the wilderness by the outlaw fur-trader Black John and protected by a Huron warrior, is brought to Quebec, where she becomes caught in the political and religious rivalries between Frontenac’s court at the Château St. Louis and Bishop Saint-Vallier, the intrigues of French courtiers, and the English siege of Quebec.",
+ "source": {
+  "ia_identifier": "31383024065990",
+  "contributor": "Vancouver Public Library",
+  "hidden_leaves": [
+   0,
+   419
+  ]
+ },
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0009",
+   "kind": "introduction",
+   "title": "Introduction"
+  }
+ ]
+}
