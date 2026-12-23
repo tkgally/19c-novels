@@ -1,0 +1,19 @@
+{"find": "[[page ?]]", "replace": "[[page 64]]"}
+{"find": "64 A PRINCESS OF PARIS,\n\n", "replace": ""}
+{"find": "and has retired to his linesat Etlingen.", "replace": "[[cont]] and has retired to his lines at Etlingen."}
+{"find": "‘‘would you", "replace": "“would you"}
+{"find": "assault?”’", "replace": "assault?”"}
+{"find": "“As aide-de-camp you", "replace": "“As <i>aide-de-camp</i> you"}
+{"find": "‘‘It may assist", "replace": "“It may assist"}
+{"find": "Trish friend", "replace": "Irish friend"}
+{"find": "‘¢ That means,’”’", "replace": "“That means,”"}
+{"find": "‘‘that Dillon’s", "replace": "“that Dillon’s"}
+{"find": "St. Peter rac", "replace": "St. Peter?”"}
+{"find": "\n\nees\n\n", "replace": "\n\n“Yes.”\n\n"}
+{"find": "‘The one by the gate of Swabia?”;", "replace": "“The one by the gate of Swabia?”"}
+{"find": "** Certainly! —Morbleu!", "replace": "“Certainly!—<i>Morbleu!</i>"}
+{"find": "Monsieur d’Arnac!”’", "replace": "Monsieur d’Arnac!”"}
+{"find": "battlk—AND THAT CHANCE HE MUST GIVE HIM.", "replace": "battle—<sc>and that chance he must give him</sc>."}
+{"find": "CHAP TE RA VIE THE MOUSE AND THE LION.", "replace": "# Chapter VI.\n\n[[subtitle]] The Mouse and the Lion."}
+{"find": "BuT HE arrives", "replace": "B<sc>ut he</sc> arrives"}
+{"find": "“‘Unbar the gate, or I’!l blow the lock of!\"", "replace": "“Unbar the gate, or I’ll blow the lock off!”"}

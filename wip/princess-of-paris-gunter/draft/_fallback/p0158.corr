@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\n152 A PRINCESS OF PARIS.\n\n", "replace": "[[page 152]]\n\n"}
+{"find": "‘* Surrender!”", "replace": "“Surrender!”"}
+{"find": "‘‘Surrender you—NEVER!”", "replace": "“Surrender <i>you</i>—<sc>never</sc>!”"}
+{"find": "‘‘Will you dare this for me a", "replace": "“Will you dare this for me——?”"}
+{"find": "‘‘For you! To any place you go —YeEs!”", "replace": "“For you! To any place you go—Y<sc>es</sc>!”"}
+{"find": "crying: ‘‘He will", "replace": "crying: “He will"}
+{"find": "cries: ‘‘Injure", "replace": "cries: “Injure"}
+{"find": "other débris of", "replace": "other <i>débris</i> of"}
+{"find": "compelled —the", "replace": "compelled—the"}
+{"find": "‘*‘My brave one! To risk this for me—HOw I LovE you!”", "replace": "“My brave one! To risk this for me—<sc>how i love you</sc>!”"}
+{"find": "and _ loose", "replace": "and loose"}
+{"find": "‘The noble animal", "replace": "The noble animal"}
+{"find": "cries: ‘‘We have", "replace": "cries: “We have"}

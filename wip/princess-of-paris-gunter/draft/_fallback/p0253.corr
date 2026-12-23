@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 247]]"}
+{"find": "\n\nA PRINCESS OF PARIS, 247\n\ntain falls", "replace": "\n\n[[cont]] tain falls"}
+{"find": "says: ‘‘AZorbleu! she isawitch!", "replace": "says: “<i>Morbleu!</i> she is a witch!"}
+{"find": "this PAédre has", "replace": "this <i>Phèdre</i> has"}
+{"find": "think //7ppolyfe a", "replace": "think <i>Hippolyte</i> a"}
+{"find": "loving Avicze, the", "replace": "loving <i>Aricie</i>, the"}
+{"find": "of a ¢ragedienne, but those of a comedienne of", "replace": "of a <i>tragedienne</i>, but those of a <i>comedienne</i> of"}
+{"find": "by ‘‘seeing", "replace": "by “seeing"}
+{"find": "die!”’", "replace": "die!”"}
+{"find": "that tragediennes make", "replace": "that <i>tragediennes</i> make"}
+{"find": "gives tc it", "replace": "gives to it"}
+{"find": "as Parope ejaculates, ‘‘She", "replace": "as <i>Parope</i> ejaculates, “She"}
+{"find": "there isa sigh", "replace": "there is a sigh"}
+{"find": "the Hrangais,", "replace": "the Français,"}
+{"find": "of Zhésée is", "replace": "of <i>Thésée</i> is"}
+{"find": "cries ‘‘NOW!”", "replace": "cries “<sc>now</sc>!”"}
+{"find": "below: ‘‘Throw", "replace": "below: “Throw"}

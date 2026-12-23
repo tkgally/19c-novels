@@ -1,0 +1,23 @@
+{"find": "[[page ?]]\n\nA PRINCESS OF PARIS. 127\n\n‘“Just", "replace": "[[page 127]]\n\n“Just"}
+{"find": "nothing down and NOTHING ELSE!”’", "replace": "nothing <i>down</i> and <sc>nothing else!</sc>”"}
+{"find": "“Won't", "replace": "“Won’t"}
+{"find": "‘‘My", "replace": "“My"}
+{"find": "‘Then", "replace": "“Then"}
+{"find": "ENEMY!”", "replace": "<sc>enemy!</sc>”"}
+{"find": "‘Ah,", "replace": "“Ah,"}
+{"find": "“* No,", "replace": "“No,"}
+{"find": "‘Oh,", "replace": "“Oh,"}
+{"find": "lives, I make", "replace": "lives. I make"}
+{"find": "‘to show", "replace": "“to show"}
+{"find": "‘‘But", "replace": "“But"}
+{"find": "‘* By", "replace": "“By"}
+{"find": "JZorbleus”", "replace": "<i>Morbleu!</i>”"}
+{"find": "‘‘By", "replace": "“By"}
+{"find": "to-day. @", "replace": "to-day——”"}
+{"find": "‘So", "replace": "“So"}
+{"find": "babbler?””", "replace": "babbler?”"}
+{"find": "to-night!’", "replace": "to-night!”"}
+{"find": "‘‘That", "replace": "“That"}
+{"find": "““Tt", "replace": "“It"}
+{"find": "senda", "replace": "send a"}
+{"find": "of his\n\nI", "replace": "of his"}

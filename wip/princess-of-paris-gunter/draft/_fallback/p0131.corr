@@ -1,0 +1,17 @@
+{"find": "[[page ?]]\n\nA PRINCESS OF PARIS, 125\n\n‘“Why?”’", "replace": "[[page 125]]\n\n“Why?”"}
+{"find": "‘‘because if we don’t", "replace": "“because if <i>we</i> don’t"}
+{"find": "“We?", "replace": "“W<sc>e</sc>?"}
+{"find": "lesser One", "replace": "lesser one.”"}
+{"find": "““What", "replace": "“What"}
+{"find": "““I mean,”", "replace": "“I mean,”"}
+{"find": "‘‘the scheme", "replace": "“the scheme"}
+{"find": "French ee the control", "replace": "French Colonies—ultimately the control"}
+{"find": "‘“You", "replace": "“You"}
+{"find": "‘‘Charles", "replace": "“Charles"}
+{"find": "them?’’", "replace": "them?”"}
+{"find": "‘‘Because I wil! show", "replace": "“Because I will show"}
+{"find": "meu der", "replace": "member"}
+{"find": "tu ao so!”", "replace": "to do so!”"}
+{"find": "“Morbleu /", "replace": "“<i>Morbleu!</i>"}
+{"find": "‘De Conti", "replace": "“De Conti"}
+{"find": "fora", "replace": "for a"}

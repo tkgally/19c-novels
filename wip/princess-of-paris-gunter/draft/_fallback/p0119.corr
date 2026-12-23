@@ -9,7 +9,7 @@
 {"find": "convent Des Capucines where", "replace": "convent <i>Des Capucines</i> where"}
 {"find": "comedian!”:", "replace": "comedian!”"}
 {"find": "‘* Poisson,", "replace": "“Poisson,"}
-{"find": "the LIAR!”", "replace": "the <sc>liar</sc>!”"}
+{"find": "the Liar!”", "replace": "the <sc>liar</sc>!”"}
 {"find": "‘We must\n\n_ outwit", "replace": "“We must outwit"}
 {"find": "Comedie Frrangaise.", "replace": "<i>Comedie Française</i>."}
 {"find": "with\n\nexcited", "replace": "with excited"}

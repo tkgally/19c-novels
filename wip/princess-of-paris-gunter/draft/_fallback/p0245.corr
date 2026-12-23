@@ -1,0 +1,22 @@
+{"find": "[[page ?]]", "replace": "[[page 239]]"}
+{"find": "\n\nA PRINCESS OF PARIS. 239\n\n", "replace": "\n\n"}
+{"find": "**T hope so,” returns Raymond,", "replace": "“I hope so,” returns Raymond."}
+{"find": "“Diable! Monsieur", "replace": "“<i>Diable!</i> Monsieur"}
+{"find": "Maréchal. ‘‘Doesn’t", "replace": "Maréchal. “Doesn’t"}
+{"find": "‘*Now,’’ continues", "replace": "“Now,” continues"}
+{"find": "warrior, ‘‘I have", "replace": "warrior, “I have"}
+{"find": "make our protégée’s", "replace": "make <i>our</i> protégée’s"}
+{"find": "shall order the", "replace": "shall <i>order</i> the"}
+{"find": "her ev¢rée to", "replace": "her <i>entrée</i> to"}
+{"find": "‘‘Immense!”’ answers Raymond, ‘“‘It", "replace": "“Immense!” answers Raymond, “It"}
+{"find": "De Villars. ‘“‘There", "replace": "De Villars. “There"}
+{"find": "Le Beeuf waves", "replace": "Le Bœuf waves"}
+{"find": "upon its -folds,", "replace": "upon its folds,"}
+{"find": "charginga battery.", "replace": "charging a battery."}
+{"find": "eh, mon garcon 2?”", "replace": "eh, <i>mon garçon?</i>”"}
+{"find": "‘*Nowhere!”’ cries", "replace": "“Nowhere!” cries"}
+{"find": "“* Precisely,” remarks", "replace": "“Precisely,” remarks"}
+{"find": "sighs: ‘‘What", "replace": "sighs: “What"}
+{"find": "What acurious fate", "replace": "What a curious fate"}
+{"find": "‘*Yes, but", "replace": "“Yes, but"}
+{"find": "reward before\n\nthe public, no clue comes to him, 6", "replace": "reward before the public, no clue comes to him."}

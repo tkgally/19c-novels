@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 193]]"}
+{"find": "\n\nA PRINCESS OF PARIS. 193\n\nasound", "replace": "\n\n[[cont]] a sound"}
+{"find": "‘*But all the time", "replace": "“But all the time"}
+{"find": "eyes, dayafter day", "replace": "eyes, day after day"}
+{"find": "‘¢ T was bound", "replace": "“I was bound"}
+{"find": "“Tt was nearly", "replace": "“It was nearly"}
+{"find": "“¢< Faith, your", "replace": "“‘Faith, your"}
+{"find": "«Why, certainly,", "replace": "“‘Why, certainly,"}
+{"find": "noble of. the Empire, ‘and when", "replace": "noble of the Empire, and when"}
+{"find": "‘‘TLanty, too,", "replace": "“Lanty, too,"}
+{"find": "says, ‘‘That he has", "replace": "says, “That he has"}
+{"find": "Monsieur Lass,”", "replace": "Monsieur Lass.”"}

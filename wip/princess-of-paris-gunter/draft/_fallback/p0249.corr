@@ -1,0 +1,18 @@
+{"find": "[[page ?]]", "replace": "[[page 243]]"}
+{"find": "\n\nA PRINCESS OF | PARIS. 243\n\nhe had", "replace": "\n\n[[cont]] he had"}
+{"find": "fromthe stage", "replace": "from the stage"}
+{"find": "first jeune premier of", "replace": "first <i>jeune premier</i> of"}
+{"find": "to him ez masse.", "replace": "to him <i>en masse</i>."}
+{"find": "to Z/éraméene, he", "replace": "to <i>Théramène</i>, he"}
+{"find": "for Phidre. :", "replace": "for <i>Phèdre</i>."}
+{"find": "first eztrée. ‘That", "replace": "first <i>entrée</i>. That"}
+{"find": "stepson /7ppolyte, for", "replace": "stepson <i>Hippolyte</i>, for"}
+{"find": "As Phédre falters", "replace": "As <i>Phèdre</i> falters"}
+{"find": "passion ALSo.", "replace": "passion <sc>also</sc>."}
+{"find": "This réle that", "replace": "This rôle that"}
+{"find": "of aloving,", "replace": "of a loving,"}
+{"find": "and waive ways", "replace": "and <i>naïve</i> ways"}
+{"find": "To 4none's denunciation", "replace": "To <i>Ænone’s</i> denunciation"}
+{"find": "of Hippolyte all", "replace": "of <i>Hippolyte</i> all"}
+{"find": "former PAédres had screamed ‘‘Ah,", "replace": "former <i>Phèdres</i> had <i>screamed</i> “Ah,"}
+{"find": "‘This one sigs it", "replace": "This one <i>sighs</i> it"}

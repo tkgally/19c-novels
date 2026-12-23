@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 250]]"}
+{"find": "\n\n250 A’ PRINCESS + OF. PARIS,\n\n", "replace": "\n\n"}
+{"find": "herself: ‘‘This", "replace": "herself: “This"}
+{"find": "leading tothe stage;", "replace": "leading to the stage;"}
+{"find": "ear: ‘‘The", "replace": "ear: “The"}
+{"find": "“* Tell Monsieur de Villars I'll", "replace": "“Tell Monsieur de Villars I’ll"}
+{"find": "see ye Now.", "replace": "see ye <sc>now</sc>."}
+{"find": "“‘Very well!", "replace": "“Very well!"}
+{"find": "“I'd like to,", "replace": "“I’d like to,"}
+{"find": "servant. ‘‘I’m", "replace": "servant. “I’m"}
+{"find": "whois seated", "replace": "who is seated"}
+{"find": "‘‘Would you like", "replace": "“Would you like"}
+{"find": "general?’’ whispers", "replace": "general?” whispers"}
+{"find": "‘* Anything that", "replace": "“Anything that"}

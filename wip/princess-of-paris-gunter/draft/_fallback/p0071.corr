@@ -1,0 +1,23 @@
+{"find": "[[page ?]]", "replace": "[[page 65]]"}
+{"find": "A PRINCESS OF PARIS. 65\n\n", "replace": ""}
+{"find": "‘‘God saveus!", "replace": "“God save us!"}
+{"find": "‘*No; but open", "replace": "“No; but open"}
+{"find": "King!”’", "replace": "King!”"}
+{"find": "palefaced", "replace": "pale-faced"}
+{"find": "‘‘You will not", "replace": "“You will not"}
+{"find": "‘*No; but I must", "replace": "“No; but I must"}
+{"find": "‘*She cannot", "replace": "“She cannot"}
+{"find": "eight o'clock.", "replace": "eight o’clock."}
+{"find": "‘«She must see me—Nnow!", "replace": "“She must see me—<sc>now</sc>!"}
+{"find": "‘‘This is an", "replace": "“This is an"}
+{"find": "d’Arnac.”’", "replace": "d’Arnac.”"}
+{"find": "‘* Life and", "replace": "“Life and"}
+{"find": "‘¢ What do", "replace": "“What do"}
+{"find": "‘*T wish the", "replace": "“I wish the"}
+{"find": "“*T must have her.”", "replace": "“I <i>must</i> have her.”"}
+{"find": "““Within ten", "replace": "“Within ten"}
+{"find": "‘‘Enter here", "replace": "“Enter here"}
+{"find": "*Jt’s my soul", "replace": "“It’s my soul"}
+{"find": "I must!”", "replace": "I <sc>must</sc>!”"}
+{"find": "‘‘I pray you,", "replace": "“I pray you,"}
+{"find": "mortal sin, ‘Though it is", "replace": "mortal sin. Though it is"}

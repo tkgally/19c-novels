@@ -1,0 +1,7 @@
+{"find": "BOO Keats", "replace": "# Book III."}
+{"find": "AW Princess or Paris:", "replace": "[[subtitle]] A Princess of Paris."}
+{"find": "CHAPT ER ov. THE BIRTH OF MODERN PARIS.", "replace": "# Chapter XV.\n\n[[subtitle]] The Birth of Modern Paris."}
+{"find": "Ir 1s the first day", "replace": "I<sc>t is</sc> the first day"}
+{"find": "twenty and twentythree.", "replace": "twenty and twenty-three."}
+{"find": "he has seenthat service", "replace": "he has seen that service"}
+{"find": "transformed into. a band", "replace": "transformed into a band"}

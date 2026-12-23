@@ -4,7 +4,7 @@ IA: `princessofparisn00gunt` (Thomas Fisher Rare Book Library, University of Tor
 Eligibility: re-checked 2026-12-22: original English historical novel published 1894 (London: George Routledge and Sons, Limited; also New York: Home Publishing Co., 1894; Archibald Clavering Gunter, 1847–1907). Complete scan (`princessofparisn00gunt_jp2.zip`), no free digital reading edition elsewhere, no post-1914 print edition (only POD scan replicas), author died >70 years ago.
 
 ## Status
-Stage reached: Stage 1 (prep, completeness check, Drive cache, cover crop, draft batches) | Next step: Pro drafting waves (`wip/princess-of-paris-gunter/draft/batches/`)
+Stage reached: Stage 2 complete (5 Pro direct + 283 `ocr_fallback.py` pages, 0 skipped patches; normalized; 12 Flash verify batches prepared) | Next step: Stage 3 Flash verification wave (`wip/princess-of-paris-gunter/verify/batches/`)
 
 ## Page map
 - `p0000` colour card / spine & fore-edge (`hidden_leaves: [0]`)
@@ -33,6 +33,8 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`), 14 full-size
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-23 | Gemini Pro | `p0005`–`p0009` (5) | Body pages hit recitation filter; routed remainder to `ocr_fallback.py` |
+| Draft (`ocr_fallback.py`) | 2026-12-23 | Tesseract + Gemini Pro | `p0010`–`p0292` (283) | 9 balanced chunks (`task-01`–`task-09`), 0 skipped patches; `check-draft` 288/288 complete; `normalize.py` changed 3 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

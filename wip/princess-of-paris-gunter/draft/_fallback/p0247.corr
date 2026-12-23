@@ -1,0 +1,18 @@
+{"find": "[[page ?]]", "replace": "[[page 241]]"}
+{"find": "\n\nA PRINCESS OF PARIS. 241\n\nturns on", "replace": "\n\n[[cont]] turns on"}
+{"find": "viciously: ‘‘Why", "replace": "viciously: “Why"}
+{"find": "is over.”’", "replace": "is over.”"}
+{"find": "On the re es he", "replace": "On the doorstep he"}
+{"find": "Mon Seigneur:\n\nMimi", "replace": "<blockquote>\n<i>Mon Seigneur</i>:\n\nMimi"}
+{"find": "for your. PHEDRE.", "replace": "for your\n\n[[right]] P<sc>hèdre</sc>.\n</blockquote>"}
+{"find": "‘«Faix, I", "replace": "“Faix, I"}
+{"find": "goes offand mutters", "replace": "goes off and mutters"}
+{"find": "himself: ‘*He’s", "replace": "himself: “He’s"}
+{"find": "* Any way, you'll", "replace": "“Any way, you’ll"}
+{"find": "Lanty,”’ calls", "replace": "Lanty,” calls"}
+{"find": "‘¢Bedad! Did", "replace": "“Bedad! Did"}
+{"find": "thinks: ‘‘Just", "replace": "thinks: “Just"}
+{"find": "thinking: ‘‘In an hour— in half", "replace": "thinking: “In an hour—in half"}
+{"find": "hour more!”’", "replace": "hour more!”"}
+{"find": "Theatre Francais,", "replace": "Theatre Français,"}
+{"find": "\n\n”", "replace": ""}

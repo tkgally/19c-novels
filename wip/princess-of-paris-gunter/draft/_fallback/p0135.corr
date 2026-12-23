@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\nA PRINCESS OF PARIS, 129\n\nreturn", "replace": "[[page 129]]\n\n[[cont]] return"}
+{"find": "dis- CONversy", "replace": "discover.”"}
+{"find": "“* Adieu,", "replace": "“Adieu,"}
+{"find": "Richelieu! ’", "replace": "Richelieu!”"}
+{"find": "‘‘It", "replace": "“It"}
+{"find": "‘‘Per Bacco /", "replace": "“<i>Per Bacco!</i>"}
+{"find": "veryaffably", "replace": "very affably"}
+{"find": "‘As", "replace": "“As"}
+{"find": "““T", "replace": "“I"}
+{"find": "cognizancé", "replace": "cognizance"}
+{"find": "mademotselle.”", "replace": "<i>mademoiselle</i>.”"}
+{"find": "“*Tt", "replace": "“It"}
+{"find": "‘*It", "replace": "“It"}
+{"find": "“‘Very", "replace": "“Very"}
+{"find": "way.” i", "replace": "way.”"}

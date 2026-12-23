@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 283]]"}
+{"find": "A PRINCESS OF PARIS. 283\n\n", "replace": ""}
+{"find": "hell! then goes", "replace": "[[cont]]hell!” then goes"}
+{"find": "So D'Arnac sits", "replace": "So D’Arnac sits"}
+{"find": "over—this’ man,", "replace": "over—this man,"}
+{"find": "Lass’ féte of", "replace": "Lass’ fête of"}
+{"find": "mutters: ‘‘It is la Quinault! Hehas remembered Aer, he has forgotten me.", "replace": "mutters: “It is la Quinault! He has remembered <i>her</i>, he has forgotten <i>me</i>."}
+{"find": "Raymond— my Raymond—", "replace": "Raymond—<i>my</i> Raymond—"}
+{"find": "FINIS,", "replace": "[[center]] FINIS."}
+{"find": "THE SBOURL TO THIS NOVEL GES\n\n“THE KING’S STOCKBROKER.”", "replace": "[[center]] <i>THE SEQUEL TO THIS NOVEL IS</i>\n\n[[center]] “<i>THE KING’S STOCKBROKER.</i>”"}

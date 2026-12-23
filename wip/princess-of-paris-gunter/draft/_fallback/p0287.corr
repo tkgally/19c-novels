@@ -1,0 +1,18 @@
+{"find": "[[page ?]]", "replace": "[[page 281]]"}
+{"find": "A PRINCESS OF PARIS. 281\n\n", "replace": ""}
+{"find": "to the comzté and", "replace": "to the <i>comité</i> and"}
+{"find": "quick—lI’ll help", "replace": "quick—I’ll help"}
+{"find": "now and nearer—this", "replace": "now and <i>nearer</i>—this"}
+{"find": "but is Zope /", "replace": "but is <i>hope!</i>"}
+{"find": "whispers: ‘‘ToGETHER! OH, GoD oF HEAVEN! SAVE ME!”", "replace": "whispers: “T<sc>ogether</sc>! O<sc>h</sc>, G<sc>od</sc> <sc>of</sc> H<sc>eaven</sc>! <sc>save me</sc>!”"}
+{"find": "God’s sake, stop!”", "replace": "God’s sake, <i>stop!</i>”"}
+{"find": "‘What do you mean? You'll", "replace": "“What do you mean? You’ll"}
+{"find": "“Stop rowing |”", "replace": "“<i>Stop rowing!</i>”"}
+{"find": "“Ts there a bark", "replace": "“Is there a bark"}
+{"find": "Port! Srop rowinc!”’", "replace": "Port! S<sc>top rowing</sc>!”"}
+{"find": "jump! ‘The vessel", "replace": "jump! The vessel"}
+{"find": "‘A galley slave—A forgat?”", "replace": "“A galley slave—A <i>forçat?</i>”"}
+{"find": "“Quick! What's one", "replace": "“Quick! What’s one"}
+{"find": "“Tl explain to", "replace": "“I’ll explain to"}
+{"find": "Besipes, I ORDER IT!”", "replace": "B<sc>esides</sc>, I <sc>order it</sc>!”"}
+{"find": "second oar! iv\n\ndirects Polignac.", "replace": "second oar!” directs Polignac."}

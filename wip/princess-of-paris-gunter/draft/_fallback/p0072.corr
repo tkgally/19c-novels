@@ -1,0 +1,19 @@
+{"find": "[[page ?]]", "replace": "[[page 66]]"}
+{"find": "66 A PRINCESS OF PARIS.\n\n", "replace": ""}
+{"find": "don’t force me", "replace": "[[cont]] don’t force me"}
+{"find": "‘The lives of three hundred men against one of your rules.”", "replace": "The lives of <i>three hundred</i> men against <i>one</i> of your rules.”"}
+{"find": "‘‘You have", "replace": "“You have"}
+{"find": "‘‘Have you", "replace": "“Have you"}
+{"find": "‘‘No! But you", "replace": "“No! But you"}
+{"find": "aaiCS te", "replace": "“Yes!”"}
+{"find": "‘“‘Come with me!", "replace": "“Come with me!"}
+{"find": "frightened?””", "replace": "frightened?”"}
+{"find": "“Not frightened with you /”", "replace": "“Not frightened with <i>you!</i>”"}
+{"find": "as ‘possible", "replace": "as possible"}
+{"find": "medieval streets,", "replace": "mediæval streets,"}
+{"find": "‘“*Musha!", "replace": "“Musha!"}
+{"find": "‘‘Tll take you", "replace": "“I’ll take you"}
+{"find": "thesign of", "replace": "the sign of"}
+{"find": "D’ Arnac", "replace": "D’Arnac"}
+{"find": "“*God bless you,", "replace": "“God bless you,"}
+{"find": "‘‘You want to", "replace": "“You want to"}

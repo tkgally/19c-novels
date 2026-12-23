@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 189]]"}
+{"find": "\n\nA PRINCESS OF PARIS, 189\n\ndressed", "replace": "\n\n[[cont]] dressed"}
+{"find": "couple of garcons I hired", "replace": "couple of <i>garçons</i> I hired"}
+{"find": "greater | dignity,", "replace": "greater dignity,"}
+{"find": "made a sensation!” |. «As indeed they have,", "replace": "made a sensation!”\n\nAs indeed they have,"}
+{"find": "‘*T will be with you ina moment!” answers Raymond. “*Just a word", "replace": "“I will be with you in a moment!” answers Raymond. “Just a word"}
+{"find": "“*T am glad you", "replace": "“I am glad you"}
+{"find": "Charlie, ‘‘as I have", "replace": "Charlie, “as I have"}
+{"find": "Colonel O'Brien Dillon,", "replace": "Colonel O’Brien Dillon,"}
+{"find": "‘““Humph!", "replace": "“Humph!"}
+{"find": "‘““Any quantity of them. He captured the Grand Vizier himself,’’", "replace": "“Any quantity of them. He captured the Grand Vizier himself,”"}
+{"find": "caught: ‘* A note", "replace": "caught: “A note"}
+{"find": "himself: ‘‘Pardieu, he has", "replace": "himself: “<i>Pardieu</i>, he has"}
+{"find": "last ded/e amie of", "replace": "last <i>belle amie</i> of"}

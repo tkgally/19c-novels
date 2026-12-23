@@ -1,0 +1,20 @@
+{"find": "[[page ?]]", "replace": "[[page 183]]"}
+{"find": "\n\nA PRINCESS OF PARIS. 183\n\nis walking", "replace": "\n\n[[cont]] is walking"}
+{"find": "D’Orleans and De\n\n~ Condé.", "replace": "D’Orleans and De Condé."}
+{"find": "lightly: ‘‘Condé, where is Madame la Princess?”:", "replace": "lightly: “Condé, where is Madame la Princess?”"}
+{"find": "‘* Partleu, your Highness", "replace": "“<i>Parbleu</i>, your Highness"}
+{"find": "that Prince. ‘‘This is", "replace": "that Prince. “This is"}
+{"find": "“«Fspecially,”’ chuckles D’Orleans, ‘‘as I", "replace": "“Especially,” chuckles D’Orleans, “as I"}
+{"find": "‘‘Ah, Madeline there!", "replace": "“Ah, Madeline there!"}
+{"find": "early. Thenif your Highness will permit I'll", "replace": "early. Then if your Highness will permit I’ll"}
+{"find": "“Ves, till supper.", "replace": "“Yes, till supper."}
+{"find": "‘“‘Thanks, your Highness,” replies the financier, ‘‘I", "replace": "“Thanks, your Highness,” replies the financier, “I"}
+{"find": "Madame de Locmaria.”’", "replace": "Madame de Locmaria.”"}
+{"find": "‘* Delighted!” remarks D’Orleans. ‘‘There will be but afew more.", "replace": "“Delighted!” remarks D’Orleans. “There will be but a few more."}
+{"find": "would be indeeda famine!", "replace": "would be indeed a famine!"}
+{"find": "‘‘Ves, Hilda told me!’ assents Lass. Then he suddenly says: ‘‘In regard", "replace": "“Yes, Hilda told me!” assents Lass. Then he suddenly says: “In regard"}
+{"find": "to be our friends wow, your", "replace": "to be our friends <i>now</i>, your"}
+{"find": "fix Moncrief!”’ laughs", "replace": "fix Moncrief!” laughs"}
+{"find": "S How 20", "replace": "“How?”"}
+{"find": "“T’ll invite him", "replace": "“I’ll invite him"}
+{"find": "‘¢Tt will make", "replace": "“It will make"}

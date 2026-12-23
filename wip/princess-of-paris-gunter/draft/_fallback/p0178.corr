@@ -1,6 +1,6 @@
 {"find": "[[page ?]]", "replace": "[[page 172]]"}
 {"find": "\n\n17,2 AY PRINCESS, ‘OF PARIS,\n\n‘Invented", "replace": "\n\n“Invented"}
-{"find": "‘Invented by you!”’ laughs", "replace": "“Invented by you!” laughs"}
+{"find": "“Invented by you!”’ laughs", "replace": "“Invented by you!” laughs"}
 {"find": "D’Arnac. ‘‘Have you", "replace": "D’Arnac. “Have you"}
 {"find": "‘*T have always", "replace": "“I have always"}
 {"find": "babbles on: ‘‘How do you like my new'apartments?”’", "replace": "babbles on: “How do you like my new apartments?”"}

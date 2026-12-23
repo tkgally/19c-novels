@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 280]]"}
+{"find": "280 A PRINCESS OF “PARIS,\n\n", "replace": ""}
+{"find": "‘* Mon Diew! I", "replace": "“<i>Mon Dieu!</i> I"}
+{"find": "**You are in", "replace": "“You are in"}
+{"find": "‘‘Very much!", "replace": "“Very much!"}
+{"find": "Order the comité to", "replace": "Order the <i>comité</i> to"}
+{"find": "row on— or die", "replace": "row on—or die"}
+{"find": "word, ‘‘Zagether!”", "replace": "word, “<i>Together!</i>”"}
+{"find": "slaves, ‘TOGETHER!”", "replace": "slaves, “T<sc>ogether</sc>!”"}
+{"find": "wine; acustom not", "replace": "wine; a custom not"}
+{"find": "ears, ‘‘TOGETHER!”", "replace": "ears, “T<sc>ogether</sc>!”"}

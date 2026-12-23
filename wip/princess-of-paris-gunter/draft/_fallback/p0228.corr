@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\n222 A PRINCESS OF PARIS,", "replace": "[[page 222]]"}
+{"find": "beauty atthe Imperial", "replace": "beauty at the Imperial"}
+{"find": "‘‘Parbleu /”", "replace": "“<i>Parbleu!</i>”"}
+{"find": "‘‘that will be", "replace": "“that will be"}
+{"find": "suggests: ‘‘Comtesse", "replace": "suggests: “Comtesse"}
+{"find": "‘*Hereis your coat. AmI not", "replace": "“Here is your coat. Am I not"}
+{"find": "‘‘you will find", "replace": "“you will find"}
+{"find": "Assoon as he", "replace": "As soon as he"}
+{"find": "falters: ‘‘What shall", "replace": "falters: “What shall"}
+{"find": "hears Tam Madame de Sabran—JMon Diew!", "replace": "hears I am Madame de Sabran—<i>Mon Dieu!</i>"}
+{"find": "do to me/” and", "replace": "do to <i>me!</i>” and"}
+{"find": "“‘Do you love him zow?”", "replace": "“Do you love him <i>now?</i>”"}
+{"find": "by him— not well", "replace": "by him—not well"}
+{"find": "have my property coolly taken as #7s—", "replace": "have <i>my</i> property coolly taken as <i>his</i>—"}
+{"find": "** I had supposed", "replace": "“I had supposed"}

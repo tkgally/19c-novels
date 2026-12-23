@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 244]]"}
+{"find": "\n\n244 A PRINCESS OF PARIS.\n\n", "replace": "\n\n"}
+{"find": "other Phédres had", "replace": "other <i>Phèdres</i> had"}
+{"find": "puny, wneffective, pbpAD!—", "replace": "puny, <i>uneffective</i>, <sc>dead</sc>!—"}
+{"find": "eye pursuesher as", "replace": "eye pursues her as"}
+{"find": "Is it Phedre, or", "replace": "Is it <i>Phèdre</i>, or"}
+{"find": "Theatre Francais?", "replace": "Theatre Français?"}
+{"find": "lips: ‘‘At last my RIVAL!”", "replace": "lips: “At last my <sc>rival</sc>!”"}
+{"find": "he hasavoided her.", "replace": "he has avoided her."}
+{"find": "looks upon\n\nHilda’s", "replace": "looks upon Hilda’s"}
+{"find": "will be\n\nhers for", "replace": "will be hers for"}

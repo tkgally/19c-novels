@@ -1,0 +1,23 @@
+{"find": "[[page ?]]\n\n128 A PRINCESS OF PARIS,\n\nage", "replace": "[[page 128]]\n\n[[cont]] age"}
+{"find": "despair!’", "replace": "despair!”"}
+{"find": "‘“‘Certain!", "replace": "“Certain!"}
+{"find": "Tyuital", "replace": "life!”"}
+{"find": "“Sapristi/", "replace": "“<i>Sapristi!</i>"}
+{"find": "‘‘Lenoir", "replace": "“Lenoir"}
+{"find": "put ° him", "replace": "put him"}
+{"find": "escaped ‘the", "replace": "escaped the"}
+{"find": "“*'Ves,", "replace": "“Yes,"}
+{"find": "Take her to", "replace": "Take <i>her</i> to"}
+{"find": "‘‘This settles Comte d’Arnac!”’", "replace": "“This settles Comte d’Arnac!”"}
+{"find": "‘* By", "replace": "“By"}
+{"find": "to Des Capucines,", "replace": "to <i>Des Capucines</i>,"}
+{"find": "“‘VYou", "replace": "“You"}
+{"find": "‘Certainly!", "replace": "“Certainly!"}
+{"find": "Procureur..", "replace": "Procureur."}
+{"find": "‘‘Second,", "replace": "“Second,"}
+{"find": "WO there.", "replace": "go there.”"}
+{"find": "‘Ves, you're", "replace": "“Yes, you’re"}
+{"find": "‘‘Now", "replace": "“Now"}
+{"find": "‘* As", "replace": "“As"}
+{"find": "‘‘but", "replace": "“but"}
+{"find": "‘I'll", "replace": "“I’ll"}

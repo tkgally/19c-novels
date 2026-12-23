@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 251]]"}
+{"find": "\n\nA PRINCESS OF PARIS, 251\n\n", "replace": "\n\n"}
+{"find": "‘¢Well then,", "replace": "“Well then,"}
+{"find": "“Sapristi! what", "replace": "“<i>Sapristi!</i> what"}
+{"find": "“Tt is a delicate", "replace": "“It is a delicate"}
+{"find": "signed ‘* A Friend", "replace": "signed “A Friend"}
+{"find": "“Diable /”’ mutters D'Arnac. ‘‘But the Regent?”’", "replace": "“<i>Diable!</i>” mutters D’Arnac. “But the Regent?”"}
+{"find": "‘The Regent", "replace": "“The Regent"}
+{"find": "Lass is © there", "replace": "Lass is there"}
+{"find": "theatre, tweaty on", "replace": "theatre, twenty on"}
+{"find": "“‘VYou may", "replace": "“You may"}
+{"find": "‘¢Come—I will introduce you to him,’”’", "replace": "“Come—I will introduce you to him,”"}
+{"find": "“‘Vou have made the arrangements?”’", "replace": "“You have made the arrangements?”"}
+{"find": "Duke, aslight tremble", "replace": "Duke, a slight tremble"}

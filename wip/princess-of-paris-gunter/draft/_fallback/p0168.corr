@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n162 A PRINCESS OF PARIS,\n\n", "replace": "[[page 162]]\n\n"}
+{"find": "Monsieur le Duc", "replace": "[[cont]] Monsieur le Duc"}
+{"find": "‘‘a child of nature and un adiable /”", "replace": "“a child of nature and <i>un diable!</i>”"}
+{"find": "occupation —without", "replace": "occupation—without"}

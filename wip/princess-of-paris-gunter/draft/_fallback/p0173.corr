@@ -1,6 +1,7 @@
 {"find": "[[page ?]]", "replace": "[[page 167]]"}
 {"find": "\n\nA PRINCESS OF PARIS. 167\n\n‘*Ves:", "replace": "\n\n“Yes;"}
 {"find": "might get ours?” This", "replace": "might get <i>ours</i>?” This"}
+{"find": "D’Orleans. ‘‘He was", "replace": "D’Orleans. “He was"}
 {"find": "is, parbleuw! what", "replace": "is, <i>parbleu</i>! what"}
 {"find": "muttering: ‘‘What have you done with HER? #", "replace": "muttering: “What have you done with <sc>her</sc>?”"}
 {"find": "who isa fickle man", "replace": "who is a fickle man"}

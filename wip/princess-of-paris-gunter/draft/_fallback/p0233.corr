@@ -8,5 +8,7 @@
 {"find": "service, ‘‘and the", "replace": "service, “and the"}
 {"find": "to a ball!”’", "replace": "to a ball!”"}
 {"find": "by. ‘‘Permit", "replace": "by. “Permit"}
+{"find": "““Very well, hazards", "replace": "“Very well, hazards"}
 {"find": "one hundred “ures /”", "replace": "one hundred <i>livres!</i>”"}
+{"find": "carrying his ‘‘magic wand,”", "replace": "carrying his “magic wand,”"}
 {"find": "“Agreed” replies", "replace": "“Agreed!” replies"}

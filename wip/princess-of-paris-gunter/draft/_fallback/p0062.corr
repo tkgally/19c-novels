@@ -21,3 +21,4 @@
 {"find": "‘‘Sit down,", "replace": "“Sit down,"}
 {"find": "‘‘Back!”", "replace": "“<i>Back!</i>”"}
 {"find": "‘‘Forward!’", "replace": "“<i>Forward!</i>”"}
+{"find": "‘‘This is a new", "replace": "“This is a new"}

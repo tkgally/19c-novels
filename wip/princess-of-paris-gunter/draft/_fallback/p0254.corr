@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 248]]"}
+{"find": "\n\n248 A PRINCESS OF PARIS.\n\n", "replace": "\n\n"}
+{"find": "himself: ‘* Diable! what", "replace": "himself: “<i>Diable!</i> what"}
+{"find": "line in, her", "replace": "line in her"}
+{"find": "ear: ‘‘If you", "replace": "ear: “If you"}
+{"find": "remarked: ‘‘She", "replace": "remarked: “She"}
+{"find": "not a tragedienne /”", "replace": "not a <i>tragedienne!</i>”"}
+{"find": "major: ‘‘Repeat", "replace": "major: “Repeat"}
+{"find": "to-morrow I'll", "replace": "to-morrow I’ll"}
+{"find": "CHAPTER? XXIII. THE FRIEND OF THE ARMY.", "replace": "# Chapter XXIII.\n[[subtitle]] The Friend of the Army."}
+{"find": "But this night,", "replace": "B<sc>ut</sc> this night,"}
+{"find": "lips: ‘* He", "replace": "lips: “He"}
+{"find": "thinks, ‘‘At", "replace": "thinks, “At"}
+{"find": "come,’’—but", "replace": "come,”—but"}
+{"find": "loved protege, keeps", "replace": "loved protégé, keeps"}
+{"find": "men isnot here", "replace": "men is not here"}
+{"find": "to them; isemptyalso.", "replace": "to them, is empty also."}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 234]]"}
+{"find": "\n\n234 A. PRINCESS) OF = PARIS.\n\nthe fascinations", "replace": "\n\n[[cont]] the fascinations"}
+{"find": "the déutante at Le Frangais will", "replace": "the <i>débutante</i> at Le Français will"}
+{"find": "the Crevecceur estates;", "replace": "the Crevecœur estates;"}
+{"find": "and Wall- Street, with", "replace": "and Wall Street, with"}
+{"find": "‘* gad! she’s", "replace": "“Egad! she’s"}
+{"find": "of the Frangais, who", "replace": "of the Français, who"}
+{"find": "pathetically: “‘T’m", "replace": "pathetically: “I’m"}
+{"find": "eOWily seu", "replace": "“Why?”"}
+{"find": "**Clothildei?”", "replace": "“Clothilde?”"}

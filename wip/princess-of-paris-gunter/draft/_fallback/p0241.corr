@@ -1,0 +1,26 @@
+{"find": "[[page ?]]", "replace": "[[page 235]]"}
+{"find": "\n\nA PRINCESS OF PARIS. mgs\n\n", "replace": "\n\n"}
+{"find": "‘Ves; Jeanne", "replace": "“Yes; Jeanne"}
+{"find": "‘‘Wheugh!", "replace": "“Wheugh!"}
+{"find": "‘‘Oh, don’t", "replace": "“Oh, don’t"}
+{"find": "de Crevecceur doesn’t", "replace": "de Crevecœur doesn’t"}
+{"find": "“¢¢What does", "replace": "“‘What does"}
+{"find": "‘« ‘Why,’", "replace": "“‘Why,’"}
+{"find": "‘“Diable!", "replace": "“<i>Diable!</i>"}
+{"find": "‘“‘More,” answers", "replace": "“More,” answers"}
+{"find": "smiling, ‘‘there", "replace": "smiling, “there"}
+{"find": "from theInferno. dZon Diew! what", "replace": "from the Inferno. <i>Mon Dieu!</i> what"}
+{"find": "make uponthe stage!", "replace": "make upon the stage!"}
+{"find": "then—went crazy!", "replace": "then—<sc>went crazy</sc>!"}
+{"find": "would froma pythoness", "replace": "would from a pythoness"}
+{"find": "the tragedienne is", "replace": "the <i>tragedienne</i> is"}
+{"find": "‘‘At present", "replace": "“At present"}
+{"find": "Raymond's eye,", "replace": "Raymond’s eye,"}
+{"find": "“« Diable!”’ cries", "replace": "“<i>Diable!</i>” cries"}
+{"find": "man. ‘‘What", "replace": "man. “What"}
+{"find": "‘<T put it", "replace": "“I put it"}
+{"find": "grandly, ‘‘to go", "replace": "grandly, “to go"}
+{"find": "sin of rehearsal.”", "replace": "sin of <i>rehearsal</i>.”"}
+{"find": "‘‘Then,” she", "replace": "“Then,” she"}
+{"find": "pathetically, ‘‘I changed", "replace": "pathetically, “I changed"}
+{"find": "so I —I could", "replace": "so I—I could"}

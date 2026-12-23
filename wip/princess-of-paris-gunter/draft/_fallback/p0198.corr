@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 192]]"}
+{"find": "\n\n192 A PRINCESS OF PARIS.\n\nThe supper", "replace": "\n\nThe supper"}
+{"find": "Madame de Parabére, who", "replace": "Madame de Parabère, who"}
+{"find": "wild saradande with", "replace": "wild <i>sarabande</i> with"}
+{"find": "crying wildly: ‘‘Oh, if we only had Cupid here zow/”", "replace": "crying wildly: “Oh, if we only had Cupid here <i>now</i>!”"}
+{"find": "‘All the time,” he says, ‘‘I was", "replace": "“All the time,” he says, “I was"}
+{"find": "in ‘Julius Cesar.’ A town", "replace": "in ‘Julius Cæsar.’ A town"}
+{"find": "himself), nota man", "replace": "himself), not a man"}
+{"find": "and without\n\n}", "replace": "and without"}

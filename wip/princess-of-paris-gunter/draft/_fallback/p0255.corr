@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 249]]"}
+{"find": "\n\nA PRINCESS OF PARIS. 249\n\n", "replace": "\n\n"}
+{"find": "‘©T am unable", "replace": "“I am unable"}
+{"find": "face. ‘‘My", "replace": "face. “My"}
+{"find": "“JI presume he—he", "replace": "“I—I presume he—he"}
+{"find": "laughs, * I—I presume", "replace": "laughs, “I—I presume"}
+{"find": "are other ladies", "replace": "are <i>other</i> ladies"}
+{"find": "you, dear Jeanne,”", "replace": "you, <i>dear</i> Jeanne,”"}
+{"find": "“‘Lanty, why", "replace": "“Lanty, why"}
+{"find": "‘‘Faix,” answers Lanty, with jovial “ease, {tits because", "replace": "“Faix,” answers Lanty, with jovial ease, “it’s because"}
+{"find": "“Work detter to", "replace": "“Work <i>better</i> to"}
+{"find": "and-her steps", "replace": "and her steps"}
+{"find": "a tragedienne as", "replace": "a <i>tragedienne</i> as"}
+{"find": "screams: ** They", "replace": "screams: “They"}

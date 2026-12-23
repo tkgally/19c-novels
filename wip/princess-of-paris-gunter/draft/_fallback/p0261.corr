@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 255]]"}
+{"find": "\n\nA PRINCESS OF PARIS. 255\n\n", "replace": "\n\n"}
+{"find": "‘‘Now is our time!’’", "replace": "“Now is our time!”"}
+{"find": "‘Wake up, or I'll", "replace": "“Wake up, or I’ll"}
+{"find": "the coachman. :", "replace": "the coachman."}
+{"find": "Le Boeuf of", "replace": "Le Bœuf of"}
+{"find": "“Pardieu! do", "replace": "“<i>Pardieu!</i> do"}
+{"find": "‘‘Faster!’’ cries", "replace": "“Faster!” cries"}
+{"find": "says: ‘‘Along", "replace": "says: “Along"}
+{"find": "‘“«The other", "replace": "“The other"}
+{"find": "bridge!’’ mutters", "replace": "bridge!” mutters"}
+{"find": "drive myseif!”", "replace": "drive myself!”"}
+{"find": "Theatre Francais", "replace": "Theatre Français"}
+{"find": "affrighted cocher.", "replace": "affrighted <i>cocher</i>."}
+{"find": "they all\n\ncrowd into the supper room of Monsieur d’Orleans. R", "replace": "they all crowd into the supper room of Monsieur d’Orleans."}
