@@ -1,0 +1,71 @@
+{
+ "id": "sir-john-chiverton-ainsworth",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Sir John Chiverton",
+ "subtitle": "A Romance",
+ "short_title": "Sir John Chiverton",
+ "authors": [
+  {
+   "name": "William Harrison Ainsworth",
+   "sort": "Ainsworth, William Harrison",
+   "born": 1805,
+   "died": 1882
+  }
+ ],
+ "place": "London",
+ "publisher": "John Ebers, Old Bond Street",
+ "year": 1826,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Lancashire and Cheshire, England",
+ "period": "16th century (reign of Queen Elizabeth I)",
+ "subjects": [
+  "historical romance",
+  "Elizabethan England",
+  "Lancashire",
+  "Gothic fiction"
+ ],
+ "summary": "Published anonymously in 1826 as William Harrison Ainsworth’s first novel—written in collaboration with his Manchester friend John Partington Aston—Sir John Chiverton is a single-volume historical romance set in Elizabethan Lancashire and Cheshire. (Draft summary; to be refined after full transcription.)",
+ "source": {
+  "ia_identifier": "sirjohnchiverton00ains",
+  "contributor": "Harry Ransom Center, University of Texas at Austin",
+  "hidden_leaves": [
+   0,
+   337
+  ]
+ },
+ "omitted_from_reading": "The internal half-title (p0013) is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "front",
+   "reading": true,
+   "title": "Dedicatory Stanzas"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0014",
+   "kind": "front",
+   "reading": true,
+   "title": "Epigraph"
+  }
+ ]
+}
