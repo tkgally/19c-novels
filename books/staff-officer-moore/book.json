@@ -1,0 +1,120 @@
+{
+ "id": "staff-officer-moore",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "The Staff Officer; or, The Soldier of Fortune: A Tale of Real Life",
+ "subtitle": "",
+ "short_title": "The Staff Officer",
+ "authors": [
+  {
+   "name": "Oliver Moore",
+   "sort": "Moore, Oliver"
+  }
+ ],
+ "place": "London",
+ "publisher": "Cochrane and Pickersgill",
+ "year": 1831,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Ireland (County Meath and Dublin), England, and the West Indies (Martinique, Barbados, and the Leeward Islands)",
+ "period": "1790s (French Revolutionary Wars and the 1798 Irish Rebellion)",
+ "subjects": [
+  "British Army",
+  "Ireland",
+  "West Indies",
+  "military fiction",
+  "French Revolutionary Wars"
+ ],
+ "summary": "Published in 1831 under the pseudonym Oliver Moore, this three-volume novel follows a young Irish gentleman’s son from his schooling in Dublin and a brief stint in the Royal Navy to his career as a recruiting and staff officer in the British Army during the 1790s. Moving through County Meath, Dublin society, English garrison towns, and a West Indies campaign in Martinique and Barbados, the narrator recounts regimental life, duels, yellow fever, a perilous Atlantic crossing, and his long attachment to Maria Temple, whom he meets in Ireland and finds again in England after the 1798 rebellion.",
+ "source": {
+  "ia_identifier": "staffofficerorso01moor",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0],
+  "items": [
+   {
+    "ia_identifier": "staffofficerorso01moor",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "staffofficerorso02moor",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 250, 251, 272, 273],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "staffofficerorso03moor",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 58, 59, 92, 93],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the title pages of Volumes II and III, and the publisher’s advertisements preceding each volume are in the JSON only.",
+ "ornaments": [
+  "p1173-1"
+ ],
+ "keep_hyphens": [
+  "p0084",
+  "p0160",
+  "p1156",
+  "p2142",
+  "p2221"
+ ],
+ "notes_on_text": [
+  "In Volume I, page 306 is misnumbered 184 in the original print.",
+  "Six unmistakable printer’s errors (wrong-sort letters and missing closing quotation marks) are corrected in the reading editions and recorded in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0006",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Advertisements (Volume I)"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}
