@@ -1,0 +1,70 @@
+{
+  "id": "heir-of-charlton-fleming",
+  "version": 1,
+  "date": "2026-12-23",
+  "title": "The Heir of Charlton",
+  "subtitle": "A Novel",
+  "short_title": "The Heir of Charlton",
+  "authors": [
+    {
+      "name": "May Agnes Fleming",
+      "sort": "Fleming, May Agnes",
+      "born": 1840,
+      "died": 1880
+    }
+  ],
+  "place": "New York",
+  "publisher": "G. W. Carleton & Co.",
+  "year": 1879,
+  "volumes": 1,
+  "edition_statement": "First book edition",
+  "setting": "New England coast and country estate; London",
+  "period": "1870s",
+  "subjects": [
+    "country estates",
+    "inheritance",
+    "marriage",
+    "family secrets"
+  ],
+  "summary": "May Agnes Fleming (1840–1880), a Canadian-born writer of popular fiction who lived in New York, published The Heir of Charlton in 1879. Divided into two parts, the novel begins at Shaddeck Light and Charlton Place on the New England coast, where Captain Richard Ffrench, his stepfather Mr. Charlton, and the young Vera Martinez become entangled in questions of inheritance and marriage, before following the characters six years later to London and back to Charlton Place.",
+  "source": {
+    "ia_identifier": "heirofcharltonno00flem_0",
+    "contributor": "University of Toronto",
+    "hidden_leaves": [
+      0
+    ]
+  },
+  "omitted_from_reading": "The front publisher’s advertisement and the printed table of contents are in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-23",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0008",
+      "kind": "advertisements"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0011",
+      "kind": "contents"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0013",
+      "title": "Part First"
+    },
+    {
+      "before": "p0230",
+      "title": "Part Second"
+    }
+  ]
+}
