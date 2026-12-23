@@ -4862,9 +4862,11 @@
    "images": 708,
    "setting": "Bath, England",
    "period": "Regency era (c. 1810s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-21: Rule 1: complete 500 ppi UIUC scans of all 3 volumes on IA with _jp2.zip (bathsatiricalnov01brow: 238 images, pp. 7–219 continuous with 0 gaps, 2 internal Delete retakes at leaves 78–79, ends “END OF VOL. I.”; 02brow: 244 images, pp. 5–227 continuous with 0 gaps, 0 internal Deletes; 03brow: 226 images, pp. 7–209 continuous with 0 gaps, 0 internal Deletes, ends “THE END.” followed by publisher ad; 708 images total). Rule 2: original English satirical novel published in 1818 (London: Printed for the Author, and sold by Sherwood, Neely, and Jones, 3 vols.; pseudonymous, attributed to Thomas Agg). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search (“honour commands my presence, Tom” + “Bath”: 0 hits; Wikimedia Commons hosts only a raw PDF copy of the IA scan). Rule 4: Open Library (OL214596W) and Google Search show only the 1818 London editions and modern POD scan replicas; no post-1914 trade or scholarly print edition found. Rule 5: published before 1914 (pre-1914 rule met).",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "slug": "twice-married-philleo",

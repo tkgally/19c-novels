@@ -1,0 +1,144 @@
+{
+  "id": "bath-satirical-novel-brown",
+  "version": 1,
+  "date": "2026-12-23",
+  "title": "Bath",
+  "subtitle": "A Satirical Novel, with Portraits",
+  "short_title": "Bath",
+  "authors": [
+    {
+      "name": "Thomas Brown, the Elder [pseud.]",
+      "sort": "Brown, Thomas, the Elder"
+    }
+  ],
+  "place": "London",
+  "publisher": "Printed for the Author; and sold by Sherwood, Neely, and Jones",
+  "year": 1818,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "Bath and London, England; Scotland",
+  "period": "1810s",
+  "subjects": [
+    "Bath",
+    "Regency society",
+    "satire",
+    "aristocracy",
+    "roman à clef"
+  ],
+  "summary": "Published pseudonymously by “Thomas Brown, the Elder” (author of Brighton, or the Steyne), this three-volume Regency satirical novel follows the widowed Duke of Glen Eagle and his companion Tom Shuffleton from Glen Eagle Castle in the Scottish Highlands to London and Bath. The plot—centred on the Duke’s attachment to Lady Charlotte Willingfair, her divorce from Lord P—— (later styled Lord Mona), and their eventual marriage—serves as a frame for more than fifty satirical “portraits” of contemporary British aristocrats, politicians, military officers, clergymen, writers, and society figures. Originally issued in three volumes in 1818, the text is combined here into one digital volume.",
+  "source": {
+    "ia_identifier": "bathsatiricalnov01brow",
+    "contributor": "University of Illinois Urbana-Champaign",
+    "hidden_leaves": [
+      0,
+      78,
+      79,
+      237,
+      238,
+      239,
+      240,
+      241
+    ],
+    "items": [
+      {
+        "ia_identifier": "bathsatiricalnov01brow",
+        "first_leaf": "p0000",
+        "hidden_leaves": [
+          0,
+          78,
+          79,
+          237,
+          238,
+          239,
+          240,
+          241
+        ],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "bathsatiricalnov02brow",
+        "first_leaf": "p1000",
+        "hidden_leaves": [
+          0,
+          241,
+          242,
+          243,
+          244,
+          245
+        ],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "bathsatiricalnov03brow",
+        "first_leaf": "p2000",
+        "hidden_leaves": [
+          0,
+          223,
+          224,
+          225,
+          226,
+          227
+        ],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The title pages and versos of Volumes II and III, and the publisher’s advertisement at the end of Volume III, are in the JSON only.",
+  "notes_on_text": [
+    "Originally published in three volumes, combined here into a single digital volume with Volumes I, II, and III as parts.",
+    "In Volume I, the printed chapter numbering jumps from Chapter II to Chapter IV (p. 53) and repeats Chapter IV at p. 191; the original headings are preserved as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-23",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "preface",
+      "title": "Advertisement"
+    },
+    {
+      "at": "p1007",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume II)"
+    },
+    {
+      "at": "p2007",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume III)"
+    },
+    {
+      "at": "p2218",
+      "kind": "advertisements"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0011",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1009",
+      "title": "Volume II"
+    },
+    {
+      "before": "p2009",
+      "title": "Volume III"
+    }
+  ],
+  "keep_hyphens": [
+    "p0118",
+    "p1064",
+    "p1130"
+  ]
+}

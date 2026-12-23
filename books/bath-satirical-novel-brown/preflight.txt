@@ -1,0 +1,114 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (18)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0032: …and Rorie M‘In-|tosh. There wer… (hyphen removed; check)
+            - hyphen join at p0042: …w were prosper-|ous, thriving i… (hyphen removed; check)
+            - hyphen join at p0047: …he retired, un-|interested by a… (hyphen removed; check)
+            - hyphen join at p0056: …s Grace was ne-|cessitated to h… (hyphen removed; check)
+            - hyphen join at p0125: …ray than brain-|less boys and e… (hyphen removed; check)
+            - hyphen join at p0150: …for an unguard-|ed moment of pa… (hyphen removed; check)
+            - hyphen join at p0184: …hing! He conse-|quently fancied… (hyphen removed; check)
+            - hyphen join at p1020: … for other pub-|[[corr ic|lic]]… (hyphen removed; check)
+            - hyphen join at p1022: …r a <i>gal-</i>|<i>loper</i> in… (hyphen removed; check)
+            - hyphen join at p1082: …their love cam-|[[corr aign.|pa… (hyphen removed; check)
+            - hyphen join at p1185: …nt, and he fre-|quents all publ… (hyphen removed; check)
+            - hyphen join at p2039: …ulgi stante co-|rona?” His grac… (hyphen removed; check)
+            - hyphen join at p2041: … to these hire-|lings glances s… (hyphen removed; check)
+            - hyphen join at p2044: …ght Mr. Wilber-|force to believ… (hyphen removed; check)
+            - hyphen join at p2121: …offensively de-|void of sweets,… (hyphen removed; check)
+            - hyphen join at p2154: … as at that re-|mote period. Mo… (hyphen removed; check)
+            - hyphen join at p2191: …n and wife coa-|lesced. But ant… (hyphen removed; check)
+            - (and 63 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1010: page 2 after page 220 (p0232)
+            - p2010: page 2 after page 228 (p1236)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (6)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p1049: unclosed “ (next block does not continue quotation): 'What is creditable, however, to his lordship is, that he sup'
+            - p1225: closing ” with no opening “: '“I don’t want your presents,” said the Duke coldly and haugh'
+            - p1228: closing ” with no opening “: 'was the next consideration; and, on looking over his tablets'
+            - p2015: unclosed “ (next block does not continue quotation): 'The husband shewed evident signs of agitation, and answered '
+            - p2027: unclosed “ (next block does not continue quotation): 'Mr. Quibble, after looking grave, said that he had heard tha'
+            - p2113: unclosed “ (next block does not continue quotation): 'A fool borrows money of a Jew; a man of fashion pleads usury'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (6)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0169: verse continued from p0168: stanzas before [3] | here [6] (a stanza ending at the page foot needs no [[cont]])
+            - p0176: verse continued from p0175: stanzas before [2] | here [2] (a stanza ending at the page foot needs no [[cont]])
+            - p0181: verse continued from p0180: stanzas before [4] | here [9] (a stanza ending at the page foot needs no [[cont]])
+            - p1235: verse continued from p1234: stanzas before [2] | here [9] (a stanza ending at the page foot needs no [[cont]])
+            - p1236: verse continued from p1235: stanzas before [8] | here [3, 1] (a stanza ending at the page foot needs no [[cont]])
+            - p2213: verse continued from p2212: stanzas before [9, 7] | here [2, 9, 9] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (9)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0011, p0012, p0013, p0015…); à (p0101, p0155, p0169, p0175, p0184, p0189…)
+            - abbe: abbè (p1203); abbé (p0053)
+            - aime: aime (p1203); aimè (p1131)
+            - beauvais: beauvais (p0166); beáuvais (p0161)
+            - des: des (p0139, p0164, p0169, p0192, p0226, p1016…); dès (p0164)
+            - forte: forte (p2179); fortè (p0145)
+            - meme: meme (p0007, p0164, p1007, p1050, p1203, p2007); memê (p1079)
+            - roue: rouè (p0174); roué (p1188)
+            - tete: tete (p1056, p1233); tête (p0175, p0189, p2029)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p2100: “th” in …oes Colonel H——— of the —th huzzards sport a fiery r…
+[look (12)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0012: “chafs” — “chaff” is common (69)
+            - p0084: “cookey” — “cookery” is common (47; a letter dropped or transposed?)
+            - p0169: “sentimens” — “sentiments” is common (1473; a letter dropped or transposed?)
+            - p0223: “venis” — “veins” is common (384; a letter dropped or transposed?)
+            - p1018: “offende” — “offended” is common (681; a letter dropped or transposed?)
+            - p1106: “altra” — “altar” is common (568; a letter dropped or transposed?)
+            - p1201: “iners” — “miners” is common (116; a letter dropped or transposed?)
+            - p1203: “revoit” — “revolt” is common (90)
+            - p1203: “vif” — “vis” is common (41)
+            - p1203: “quitte” — “quitted” is common (685; a letter dropped or transposed?)
+            - p1203: “augmente” — “augmented” is common (110; a letter dropped or transposed?)
+            - p2021: “descries” — “describes” is common (66; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[look (16)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0102: “crim. cons” in …es, elopements, and crim. cons. are now becom…
+            - p0128: “crim. con” in …iously divorced for crim. con. What though t…
+            - p0131: “crim. cons” in …te, occurs. We have crim. cons. in the peerag…
+            - p0131: “crim. cons” in …ns. in the peerage; crim. cons. in army and n…
+            - p0131: “crim. con” in …—indeed, scarcely a crim. con. takes place w…
+            - p0131: “crim. cons” in …one and the other: crim. cons. on the turf;…
+            - p0131: “crim. cons” in …cons. on the turf; crim. cons. in the landho…
+            - p0131: “crim. cons” in …Galway to wit; and crim. cons. in the monied…
+            - p2011: “crim. con” in …ght be set off by a crim. con. trial. And la…
+            - p2028: “crim. con” in …on that a trial for crim. con. should be pro…
+            - p2034: “crim. con” in …r columns exhibited crim. con. at their head…
+            - p2053: “crim. con” in …f his taking up the crim. con. causes with s…
+            - p2092: “crim. con” in …in his dress, for a crim. con. trial, which…
+            - p2138: “crim. con” in …cast in a cause for crim. con. So much for t…
+            - p2158: “crim. con” in …en the subject of a crim. con. suit. It was,…
+            - p2173: “crim. con” in …was taken in for a crim. con. formerly by a…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: bath-satirical-novel-brown v1 — 0 to fix, 0 waived; to look at: hyphen-joins 18, folios 2, quote-balance 6, verse-joins 6, accents 9, misprints 1, rare-forms 12, lowercase-after-stop 16 — tools@246f311cc 2026-12-23
