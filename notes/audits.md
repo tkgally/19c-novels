@@ -736,3 +736,30 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 11 confirmed error diffs (7 distinct spots, plus adjacent `p0056` letter continuation in `woman-in-the-case-turner`) fixed and republished across all 5 affected books (`colonel-ormsby-anon` v2, `ela-delusions-of-the-heart-burke` v3, `giulio-malatesta-trollope` v2, `loyal-traitors-bridgman` v3, `woman-in-the-case-turner` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-018`): **108 confirmed errors** across 1,116 pages (**220,405 words**) = **0.49 / 1,000 words** (only **8** reader-visible word/letter/spelling errors across 220,405 audited words = **0.036 / 1,000 words**). Next audit (`audit-019`, 60 pp.) due at **260 published novels** (next paired multi-model comparison due at `audit-020`).
+
+## Audit #19 (`audit-019`, 2026-12-23, 260-novel milestone)
+
+- **Seed:** `audit-019-2026-12-23` · **Sample:** 60 pages across 12 of 260 published books (**12,133 words**; 46/60 exact-match pages before adjudication; 82 merged diff spots; 56 direct Pro + 4 `ocr_fallback.py` pages with 0 skipped) · **Models:** blind Gemini Pro re-transcription + blind Gemini Pro adjudication + magnified crop verification.
+- **Confirmed published errors:** **26** (**2.14 / 1,000 words**; bootstrap 95% CI **0.00–6.03**; Poisson 95% CI **1.40–3.14**; 15 ambiguous, 41 re-transcription errors).
+- **By error type:** `italics-or-sc`: **23**, `punctuation`: **3** (**0** wrong-word, missing-word, extra-word, spelling, or typo errors across all 12,133 words).
+- **By stratum:** `newer:early` 0/1,379w, `newer:modern_direct` 0/2,394w, `newer:modern_fallback` 0/2,420w, `older:modern_fallback` 0/2,134w, `older:modern_direct` 3/1,673w (1.79/1k), `older:early` 23/2,133w (10.78/1k). All 6 newer-half books (6,193 words) and 10 of 12 books overall (10,065 words) had **0** errors.
+
+### Per-book results
+| Book | Stratum | Pages | Words | Confirmed | Rate / 1k | Republished |
+|---|---|---:|---:|---:|---:|---|
+| `story-of-a-life-sherer` (1825, v1) | `older:early` | 5 | 966 | 0 | 0.00 | — |
+| `matchless-rogue-anon` (1725, v1) | `older:early` | 5 | 1,167 | 23 | 19.71 | v2 |
+| `grace-cassidy-blessington` (1833, v1) | `older:modern_direct` | 5 | 772 | 0 | 0.00 | — |
+| `first-of-the-knickerbockers-myers` (1849, v2) | `older:modern_direct` | 5 | 901 | 3 | 3.33 | v3 |
+| `marcia-kirk` (1907, v1) | `older:modern_fallback` | 5 | 1,130 | 0 | 0.00 | — |
+| `country-houses-moore` (1832, v1) | `older:modern_fallback` | 5 | 1,004 | 0 | 0.00 | — |
+| `explanation-anon` (1773, v1) | `newer:early` | 5 | 576 | 0 | 0.00 | — |
+| `ostentation-and-liberality-argus` (1821, v1) | `newer:early` | 5 | 803 | 0 | 0.00 | — |
+| `dalrymple-francis` (1904, v1) | `newer:modern_direct` | 5 | 1,141 | 0 | 0.00 | — |
+| `proud-dishonor-holtzmeyer` (1889, v1) | `newer:modern_direct` | 5 | 1,253 | 0 | 0.00 | — |
+| `manitoban-bashford` (1904, v1) | `newer:modern_fallback` | 5 | 994 | 0 | 0.00 | — |
+| `worshippers-berman` (1906, v1) | `newer:modern_fallback` | 5 | 1,426 | 0 | 0.00 | — |
+
+### Follow-through
+- All 26 confirmed error spots across 6 page files in 2 affected books fixed and republished (`first-of-the-knickerbockers-myers` v3, `matchless-rogue-anon` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-019`): **134 confirmed errors** across 1,176 pages (**232,538 words**) = **0.58 / 1,000 words** (only **8** reader-visible word/letter/spelling errors across 232,538 audited words = **0.034 / 1,000 words**). Next audit (`audit-020`, paired Pro+Flash multi-model comparison, 60 pp.) due at **270 published novels**.

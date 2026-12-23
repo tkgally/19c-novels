@@ -1201,8 +1201,8 @@
    "status": "published",
    "started": "2026-12-02",
    "eligibility": "Checked 2026-12-02: Rule 1: UC Berkeley (CDL) 500 ppi scan on IA with _jp2.zip (252 prepared leaves; 2nd edition, New York: George P. Putnam, 1849, c. 1848; pp. [9]-222 'THE END.'; zero arabic_gaps; all 7 contact sheets and 35+ full-size leaves visually verified 2026-12-02 with zero missing, duplicated, clipped, or obscured pages; internal Delete leaves 242-243 confirmed as rear operator hands/circulation slip after 'THE END.'). Rule 2: Original American historical novel in English by Peter Hamilton Myers (1812-1878). Rule 3: Not in PG, Standard Ebooks, English Wikisource (redlink Index only, 0 pages), Faded Page, Penn Online Books Page, or Wright American Fiction; quoted-phrase Google searches returned 0 hits. Rule 4: Open Library and Google show only 1848-1867 editions and modern POD replicas (Kessinger, Nabu, Hansebooks, Sabin Americana). Rule 5: 1849 <= 1913.",
-   "version": 2,
-   "published": "2026-12-13"
+   "version": 3,
+   "published": "2026-12-23"
   },
   {
    "slug": "bush-girls-romance-nisbet",
@@ -3011,8 +3011,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-11: original English picaresque comic rogue novel published anonymously in 1725 (London: Printed for A. Moore, near St. Paul’s, 1 vol., first ed.). Complete, readable 800 ppi British Library / Eighteenth-Century BIM scan on Internet Archive (bim_eighteenth-century_the-matchless-rogue-or-_1725: 101 images, _jp2.zip present, title page + Preface + Ch. I–X pp. [1]–85 ending with Tom’s speech, epitaph, and “FINIS.” followed by rear Contents ending “THE END.”; zero pagination gaps and zero internal Delete leaves in _scandata.xml). Prose sampled from middle of _djvu.txt confirms lively original 18th-century English picaresque fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase and reprint-publisher checks for Garland, Routledge, Oxford, Cambridge) show only the 1725 London edition and Gale ECCO Print Editions POD scan replicas (2018), with no post-1914 trade/scholarly reset edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
    "started": "2026-12-12",
-   "version": 1,
-   "published": "2026-12-12"
+   "version": 2,
+   "published": "2026-12-23"
   },
   {
    "slug": "sibyl-anon",

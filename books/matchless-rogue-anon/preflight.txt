@@ -28,8 +28,9 @@
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
 [       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
-[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (2)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
             - p0008: opening in small capitals ('T<sc>homas</sc> M<sc>erriman</sc> was bo'); most chapters open in full capitals
+            - p0083: opening in small capitals ('T<sc>he</sc> Love of Liberty is naturall'); most chapters open in full capitals
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
@@ -39,13 +40,13 @@
             - p0025: “th” in …ooking-Glass, or believe th…
             - p0097: “th” in …for which he was put in th…
 [ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0014: “eemed” — “seemed” is common (7437; a letter dropped or transposed?)
-            - p0014: “ressed” — “dressed” is common (941; a letter dropped or transposed?)
-            - p0016: “upport” — “support” is common (917; a letter dropped or transposed?)
-            - p0026: “iable” — “liable” is common (159; a letter dropped or transposed?)
-            - p0026: “rders” — “orders” is common (817; a letter dropped or transposed?)
-            - p0048: “commited” — “committed” is common (459; a letter dropped or transposed?)
-            - p0076: “acquited” — “acquitted” is common (51; a letter dropped or transposed?)
+            - p0014: “eemed” — “seemed” is common (12857; a letter dropped or transposed?)
+            - p0014: “ressed” — “pressed” is common (1653; a letter dropped or transposed?)
+            - p0016: “upport” — “support” is common (1613; a letter dropped or transposed?)
+            - p0026: “iable” — “liable” is common (254; a letter dropped or transposed?)
+            - p0026: “rders” — “orders” is common (1392; a letter dropped or transposed?)
+            - p0048: “commited” — “committed” is common (787; a letter dropped or transposed?)
+            - p0076: “acquited” — “acquitted” is common (103; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -59,4 +60,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: matchless-rogue-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, openings 1, misprints 4, rare-forms 7, serial-commas 2 — tools@5f3a1e4f9 2026-12-12
+preflight PASS: matchless-rogue-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 3, contents 1, openings 2, misprints 4, rare-forms 7, serial-commas 2 — tools@e84daa302 2026-12-23
