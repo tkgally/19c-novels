@@ -1,0 +1,102 @@
+{
+ "id": "tommy-carteret-forman",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Tommy Carteret",
+ "subtitle": "A Novel",
+ "short_title": "Tommy Carteret",
+ "authors": [
+  {
+   "name": "Justus Miles Forman",
+   "sort": "Forman, Justus Miles",
+   "born": 1875,
+   "died": 1915
+  }
+ ],
+ "place": "New York",
+ "publisher": "Doubleday, Page & Company",
+ "year": 1905,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New York City, rural hill country, and Long Island",
+ "period": "Early twentieth century (c. 1900s)",
+ "subjects": [
+  "American fiction",
+  "New York society",
+  "Self-exile",
+  "Supernatural"
+ ],
+ "summary": "Justus Miles Forman (1875–1915), an American novelist and playwright who died in the sinking of the RMS Lusitania, published this novel in March 1905. Draft placeholder summary to be finalized after full transcription and reading verification.",
+ "source": {
+  "ia_identifier": "tommycarteretnov00form",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   375
+  ]
+ },
+ "frontispiece": "p0008-1",
+ "ornaments": [
+  "p0009-1"
+ ],
+ "omitted_from_reading": "The half-title, the list of other books by the author, the printed table of contents, and the list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "First published in March 1905 by Doubleday, Page & Company (New York). The Library of Congress copy digitized here includes the four colour plates by H. H. Foley (frontispiece and three interior plates facing pp. 176, 240, and 248) and the Doubleday, Page & Company device on the title page."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "front",
+   "reading": true,
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "reading": false,
+   "title": "Illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "part",
+   "title": "Book I. The Night of the Devereuxs’ Ball"
+  },
+  {
+   "at": "p0077",
+   "kind": "part",
+   "title": "Book II. The Land of Egypt"
+  },
+  {
+   "at": "p0243",
+   "kind": "part",
+   "title": "Book III. That Which Followed Tommy"
+  }
+ ]
+}
