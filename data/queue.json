@@ -5327,9 +5327,11 @@
    "images": 258,
    "setting": "Utah and New England",
    "period": "Early 20th century (c. 1910s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-22: original English novel published in 1912 (New York: The Cosmopolitan Press, copyright 1912; Charles Felton Pidgin, 1844–1923). Complete 300 ppi Library of Congress scan on Internet Archive (houseofshamenove00pidg: 258 images, houseofshamenove00pidg_jp2.zip, pp. [1]–244 ending cleanly with 'THE END'; _scandata.xml shows zero pagination gaps and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org; PG hosts other Pidgin novels but not The House of Shame), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library and Google Search show only the 1912 Cosmopolitan Press edition and no post-1914 print edition or free digital reading text. Charles Felton Pidgin (1844–1923) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "slug": "history-of-miss-biddy-farmer-anon",

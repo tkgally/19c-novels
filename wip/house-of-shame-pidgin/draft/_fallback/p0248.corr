@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 242]]"}
-{"find": "CHAPTER XXXIII A FINAL RECKONING", "replace": "# Chapter XXXIII\n\n[[subtitle]] A Final Reckoning"}
-{"find": "Riek lay upon the bed in the room in the\n\nBriant home", "replace": "FLORA lay upon the bed in the room in the Briant home"}
-{"find": "and _lilies-of-the-valley,— typical", "replace": "and lilies-of-the-valley,—typical"}
-{"find": "pure in heart ‘“‘shall see God.”", "replace": "pure in heart “shall see God.”"}
-{"find": "illegal wife. The\n\nnotes were brief. To the father:", "replace": "illegal wife. The notes were brief.\n\nTo the father:"}
-{"find": "“T have found your daughter. She is at my father’s house. Do you wish to see her? “FRANKLIN BRIANT.” 242", "replace": "<blockquote>\n“I have found your daughter. She is at my father’s house. Do you wish to see her?\n\n[[right]] “<sc>Franklin Briant</sc>.”\n</blockquote>"}

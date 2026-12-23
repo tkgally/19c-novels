@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 147]]"}
-{"find": "THE CONFIDANTES 147\n\n", "replace": ""}
-{"find": "afresh. ‘“‘Thank God", "replace": "afresh. “Thank God"}
-{"find": "“There is no safety for us, only in being beyond that influence that frightens weak men and ruins the brave ones. “With my undying love for you and faith in you, “Your devoted “FRANKLIN, “P. S. Write me at Boston—General Delivery. I shall be there in a few days.”", "replace": "<blockquote>\n“There is no safety for us, only in being beyond that influence that frightens weak men and ruins the brave ones.\n\n“With my undying love for you and faith in you,\n\n[[center]] “Your devoted\n\n[[right]] “F<sc>ranklin</sc>.\n\n“P. S. Write me at Boston—General Delivery. I shall be there in a few days.”\n</blockquote>"}
-{"find": "he must do SOs", "replace": "he must do so.”"}
-{"find": "“TY will write to him,", "replace": "“I will write to him,"}
-{"find": "him —to everyone,", "replace": "him—to everyone,"}
-{"find": "“* Not like me at all,", "replace": "“Not like me at all,"}

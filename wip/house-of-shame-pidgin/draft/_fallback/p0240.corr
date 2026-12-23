@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 234]]"}
-{"find": "234 THE HOUSE OF SHAME\n\n", "replace": ""}
-{"find": "many times lately", "replace": "[[cont]] many times lately"}
-{"find": "“IT suppose I may", "replace": "“I suppose I may"}
-{"find": "What reason —”", "replace": "What reason—”"}
-{"find": "exclaimed ‘Franklin. ‘‘Gone where?”", "replace": "exclaimed Franklin. “Gone where?”"}
-{"find": "into a gallop.\n\nWith trembling limbs", "replace": "into a gallop.\n\n[[break]]\n\nWith trembling limbs"}

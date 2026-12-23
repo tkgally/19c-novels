@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 230]]"}
-{"find": "CHAPTER XXX\n\nTHE LONE HOUSE", "replace": "# Chapter XXX\n\n[[subtitle]] The Lone House"}
-{"find": "ee met a man early on his way to work. “Will you", "replace": "SHE met a man early on his way to work.\n\n“Will you"}
-{"find": "a plural\n\nwife.", "replace": "a plural wife."}
-{"find": "unlocked. 230", "replace": "unlocked."}
