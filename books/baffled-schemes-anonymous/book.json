@@ -1,0 +1,56 @@
+{
+ "id": "baffled-schemes-anonymous",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Baffled Schemes: A Novel",
+ "subtitle": "",
+ "short_title": "Baffled Schemes",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Loring",
+ "year": 1867,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New York (the Hudson Valley and New York City) and Boston",
+ "period": "Mid-19th century (spanning eighteen years, into the 1860s)",
+ "subjects": [
+  "sensation fiction",
+  "detective fiction",
+  "inheritance",
+  "mistaken identity",
+  "New York"
+ ],
+ "summary": "Published anonymously in Boston by A. K. Loring in 1867, Baffled Schemes opens at Wyckoff Hall on the Hudson River, where New York banker James Graham pushes his co-heir William Moore into the river to claim a six-hundred-thousand-dollar inheritance. Eighteen years later, Graham’s son Vincent falls in love with Ethel Moore, raised in Boston by William’s brother Ebenezer after being left as an infant on a train. When a series of conspiracies, forged letters, a murder at Wyckoff Hall, and a case of mistaken identity draw New York detectives into the family’s past, the schemes of the plotters unravel.",
+ "source": {
+  "ia_identifier": "baffledschemesno00unse",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   94,
+   95
+  ]
+ },
+ "omitted_from_reading": "The outer library binding, blank endpapers, and two uncropped duplicate camera shots between printed pages 85 and 86 are omitted.",
+ "notes_on_text": [
+  "The original 1867 stereotype edition is set in two columns per page; paragraphs continuing across column breaks are joined without alteration.",
+  "Because 154 text pages (p0011–p0023, p0027–p0093, and p0096–p0169) triggered an automated recitation filter during direct drafting, those pages were drafted via local Tesseract OCR (split by column) with Gemini Pro JSONL corrections against the scan, followed by independent Gemini Flash letter-by-letter verification, blind Gemini Pro judging, and scan-crop inspection."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  }
+ ]
+}
