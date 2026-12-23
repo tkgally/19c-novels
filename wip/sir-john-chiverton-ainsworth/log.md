@@ -4,7 +4,7 @@ IA: `sirjohnchiverton00ains` (Harry Ransom Center, University of Texas at Austin
 Eligibility: re-checked 2026-12-23: original English historical romance published anonymously in London by John Ebers in 1826 (single volume; William Harrison Ainsworth’s first novel, written in collaboration with John Partington Aston, both 1805–1882). Complete 360 ppi scan on IA (`sirjohnchiverton00ains_jp2.zip`). No free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, or Faded Page; no post-1914 trade or scholarly print edition.
 
 ## Status
-Stage reached: Stage 1 complete (scan QA passed, Drive cache uploaded, cover cropped, draft batches prepared) | Next step: Pro drafting (`batch-01.md`..`batch-13.md`).
+Stage reached: Stage 2 complete (323/323 Pro draft leaves checked & normalized, 0 recitation blocks; 13 Flash verify batches prepared) | Next step: Flash second-pass verification (`verify/batches/batch-01.md`..`batch-13.md`).
 
 ## Page map
 - `p0000` colour card (hidden)
@@ -42,6 +42,7 @@ Folder: `19C Novels / sir-john-chiverton-ainsworth` (`1jXHjBV_LHqNzdQpvvjZQqSsdh
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, prep, QA, Drive cache, cover, prepare-draft) | 2026-12-23 | worker `chiverton` | `p0007-p0329` (323) | 7 Drive parts; 13 draft batches (`batch-01.md`..`batch-13.md`) |
+| Stage 2 (Pro draft, check-draft, normalize, prepare-verify) | 2026-12-23 | Gemini Pro (`pro`) | `p0007-p0329` (323) | 323/323 direct, 0 recitation blocks; 211 normalized; 13 verify batches (`batch-01.md`..`batch-13.md`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
