@@ -4,7 +4,7 @@ IA: `31383024065990` (Vancouver Public Library; 500 ppi; 420 leaves).
 Eligibility: checked 2026-12-22 in `data/queue.json` (original English Canadian historical novel published 1905 by William Briggs, Toronto; John Hampden Burnham, 1860–1940; complete 500 ppi VPL scan with `_jp2.zip`; no free digital reading edition or post-1914 print edition).
 
 ## Status
-Stage reached: Stage 1 prep (scan verified, Drive cache, crops, draft batches prepared) | Next step: Pro draft OCR wave.
+Stage reached: Stage 2 Pro draft checked & normalized (407/407, 0 refused); verify batches prepared (17 batches) | Next step: Flash second-pass verify wave.
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -33,6 +33,7 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`), 12 full-siz
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-23 | Gemini Pro | 407 (`5-7,9-19,21-413`) | 407/407 direct, 0 refused; `normalize.py` changed 212 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
