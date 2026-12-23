@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 36]]"}
-{"find": "\n\n36 BEFORE BREAKFAST,", "replace": ""}
-{"find": "much. How will", "replace": "[[cont]] much. How will"}
-{"find": "**¢ Alas! how easily things go wrong; A sigh too much, or a kiss too long, And there follows a mist and a sweeping rain, And life is never the same again.’”", "replace": "<verse>\n“‘Alas! how easily things go wrong;\nA sigh too much, or a kiss too long,\nAnd there follows a mist and a sweeping rain,\nAnd life is never the same again.’”\n</verse>"}
-{"find": "must go ¢here and", "replace": "must go <i>there</i> and"}
-{"find": "“Tt is like a dream—like a dream!’’ she whispers, ‘Oh! you great, beantiful, fearful sea!’’", "replace": "“It is like a dream—like a dream!” she whispers, “Oh! you great, beautiful, fearful sea!”"}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 324]]"}
-{"find": "\n\n324 CHARLTON PLACE,", "replace": ""}
-{"find": "\nespecially attentive", "replace": "\n[[cont]] especially attentive"}
-{"find": "herself-—she", "replace": "herself—she"}
-{"find": "she is of his wife.", "replace": "she is <i>not</i> his wife."}
-{"find": "**Cannot come on twenty-third. Must manage the high jinks without me. Obliged to go to Baltimore. Wish you many happy returns all the same,\n\n** DANE FANSHAWE.”", "replace": "<blockquote>\n“Cannot come on twenty-third. Must manage the high jinks without me. Obliged to go to Baltimore. Wish you many happy returns all the same.\n[[right]] “D<sc>ane</sc> F<sc>anshawe</sc>.”\n</blockquote>"}
-{"find": "too bad!’’ she", "replace": "too bad!” she"}
-{"find": "never for_ gets that", "replace": "never forgets that"}
-{"find": "goes with it,", "replace": "goes with it."}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 34]]"}
-{"find": "\n\n34 BEFORE BREAKFAST,", "replace": ""}
-{"find": "reads Ruskin and", "replace": "[[cont]] reads Ruskin and"}
-{"find": "“Tf there is", "replace": "“If there is"}
-{"find": "“RICHARD CARYL FFRENCH.”", "replace": "[[right]] “R<sc>ichard</sc> C<sc>aryl</sc> F<sc>french</sc>.”"}
-{"find": "CHAPTERY Vz BEFORE BREAKFAST.", "replace": "# Chapter V.\n\n[[subtitle]] Before Breakfast."}
-{"find": "gi is lovely,” says Vera, ‘it is delicious,", "replace": "IT is lovely,” says Vera, “it is delicious,"}
-{"find": "Sleeping a} ©6Beauty.", "replace": "Sleeping Beauty."}
-{"find": "that it was hig", "replace": "that it was his"}

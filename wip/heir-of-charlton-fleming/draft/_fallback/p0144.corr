@@ -1,7 +1,0 @@
-{"find": "[[page ?]]\n\n138 A MORNING AT SHADDECK LIGHT,", "replace": "[[page 138]]"}
-{"find": "selle; to Vera", "replace": "[[cont]] selle; to Vera"}
-{"find": "Mrs. Charlton: :", "replace": "Mrs. Charlton:"}
-{"find": "“*A fair good morn to thee love, A fair good morn to thee,\n\nAnd pleasant be thy path love, Though it end not with me.”", "replace": "<verse>\n“A fair good morn to thee love,\nA fair good morn to thee,\nAnd pleasant be thy path love,\nThough it end not with me.”\n</verse>"}
-{"find": "** No vows were ever plighted— We'd no farewell to say;\n\nGay were we when we met first, We parted just as gay.\n\n** A fair good morn to thee love, A fair good morn awhile;\n\nI have no parting signs to give, So take my parting smile!”", "replace": "<verse>\n“No vows were ever plighted—\nWe’d no farewell to say;\nGay were we when we met first,\nWe parted just as gay.\n\n“A fair good morn to thee love,\nA fair good morn awhile;\nI have no parting signs to give,\nSo take my parting smile!”\n</verse>"}
-{"find": "to carolas to breathe.", "replace": "to carol as to breathe."}
-{"find": "‘‘Yes, Mrs. Charlton,", "replace": "“Yes, Mrs. Charlton,"}

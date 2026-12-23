@@ -1,3 +1,0 @@
-{"find": "[[page ?]]\n\n226 VERA.\n\nof St. Ann’s;", "replace": "[[page 226]]\n\n[[cont]] of St. Ann’s;"}
-{"find": "little ‘“Mariana,”", "replace": "little “Mariana,”"}
-{"find": "**Der Husar, Trara! Was ist die Gefahr? Sein Wein—flink! flink! Sabel blink !| Sabel trink— Trink Blut! Trara!\n\nDer Husar, Trara! Was ist die Gefahr? Sein herzliebster Klang, Sein liebgesang, Schlafgesang, Trara!??", "replace": "<verse>\n“Der Husar,\nTrara!\nWas ist die Gefahr?\nSein Wein—flink! flink!\nSäbel blink! Säbel trink—\nTrink Blut! Trara!\n\nDer Husar,\nTrara!\nWas ist die Gefahr?\nSein herzliebster Klang,\nSein liebgesang,\nSchlafgesang. Trara!”\n</verse>"}

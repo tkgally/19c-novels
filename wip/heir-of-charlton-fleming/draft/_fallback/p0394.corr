@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 388]]"}
-{"find": "388 TRAPPED,\n\n", "replace": ""}
-{"find": "“T will call to-morrow,”", "replace": "“I will call to-morrow,”"}
-{"find": "“Tt is all right,", "replace": "“It is all right,"}
-{"find": "It is along one.", "replace": "It is a long one."}
-{"find": "Daggit; “it'll not do", "replace": "Daggit; “it’ll not do"}
-{"find": "None o’ that, either!’", "replace": "None o’ that, either!”"}
-{"find": "himself free. ‘I’m the strongest", "replace": "himself free. “I’m the strongest"}
-{"find": "if you do do it,", "replace": "if you <i>do</i> do it,"}

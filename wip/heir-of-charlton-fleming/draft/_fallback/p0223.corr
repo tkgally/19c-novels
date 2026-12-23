@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 217]]"}
-{"find": "MSWAENGDAY IS DONE? 217\n\n", "replace": ""}
-{"find": "CHAPTER XXII. “WHEN DAY IS DONE.”", "replace": "# Chapter XXII.\n\n[[subtitle]] “When Day Is Done.”"}
-{"find": "—)IOVEMBER is here", "replace": "NOVEMBER is here"}
-{"find": "and mist, Overhead", "replace": "and mist. Overhead"}
-{"find": "low-lying, fastdrifting sky", "replace": "low-lying, fast-drifting sky"}
-{"find": "wrestles with and\n\nbuffets", "replace": "wrestles with and buffets"}
-{"find": "** A wind that shrieks to the window-pane, A wind in the chimney moaning,’’", "replace": "<verse>\n“A wind that shrieks to the window-pane,\nA wind in the chimney moaning.”\n</verse>"}
-{"find": "\n\n10\n", "replace": "\n"}

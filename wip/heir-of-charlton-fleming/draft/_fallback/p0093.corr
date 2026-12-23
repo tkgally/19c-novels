@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 87]]"}
-{"find": "THE END OF THE FAIRY TALE, 87\n\n", "replace": ""}
-{"find": "request, the old time", "replace": "[[cont]]request, the old time"}
-{"find": "** Then slowly, slowly, came she up, And slowly came she nigh him, And all she said, when there she came, ‘Young man, I think you’re dying!’”\n\n”", "replace": "<verse>\n“Then slowly, slowly, came she up,\nAnd slowly came she nigh him,\nAnd all she said, when there she came,\n‘Young man, I think you’re dying!’”\n</verse>"}
-{"find": "“Tt is curious,”", "replace": "“It is curious,”"}
-{"find": "I think you're dying!’", "replace": "I think you’re dying!’"}
-{"find": "pale, passionless —don’t", "replace": "pale, passionless—don’t"}
-{"find": "Captain Ffrench?”’", "replace": "Captain Ffrench?”"}
-{"find": "Captain F french and Mr. Fred Howell", "replace": "Captain Ffrench and Mr. Fred Howell"}
