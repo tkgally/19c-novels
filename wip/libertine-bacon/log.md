@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_the-libertine-a-novel-_bacon-james-of-lincoln_1791` 
 Eligibility: re-checked 2026-12-23 (`ia.py meta` confirms 298 images, `_jp2.zip` 743.3 MB, `_djvu.txt`, `_scandata.xml`; original English epistolary novel published London: Printed for W. Miller, 1791; no free digital reading edition on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, or Penn Online Books; no post-1914 trade/scholarly print edition; published before 1914 -> Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (scan QA passed, Drive cache uploaded, `cover.jpg` cropped, draft batches prepared) | Next step: Pro drafting (`wip/libertine-bacon/draft/batches/batch-01.md`..`batch-12.md`).
+Stage reached: Stage 2 complete (297/297 Pro direct draft leaves checked & normalized, 0 blocks; 12 Flash verify batches prepared) | Next step: Gemini Flash verification (`wip/libertine-bacon/verify/batches/batch-01.md`..`batch-12.md`).
 
 ## Page map
 - `p0000` half-title (“THE LIBERTINE. A NOVEL.”, with manuscript shelfmark `1077.c.11.` top right) · `p0001` blank verso
@@ -53,11 +53,13 @@ Cover & images: `wip/libertine-bacon/images/cover.jpg` (578×1000 px, 83 KB) cro
 - Draft range: `p0000-p0296` (297 leaves, omitting only trailing blank verso `p0297`).
 - Typography: modern round `s` in the body font (with `ct` ligatures); occasional stray long `ſ` in smaller-type verse quotations (e.g., `preſent` on `p0296`). Running opening quotation marks down the left margin of wrapped prose/verse quotations are removed during transcription; catchwords, running titles, drop-head title on `p0012`, and printer’s signatures are omitted.
 - Printed `ERRATA.` (`p0010`, 4 items including Letter XXV–XXVIII renumbering to XXIV–XXVII) will be transcribed on `p0010` (`reading: false`) and applied via `[[corr]]` in Stage 3.
+- Stage 4 harmonization notes from draft inspection: `p0129`, `p0136`, `p0146` have ALL CAPS `[[subtitle]]` lines and an extra blank line between `# Letter …` and `[[subtitle]]`; `p0253`, `p0265`, `p0272` also have an extra blank line before `[[subtitle]]`; verify `p0092` subtitle (`Miss Friendly` vs. `Miss Belfield`) and `p0114`/`p0121`/`p0191` subheadings against scans.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, QA, Drive cache, cover, draft prep) | 2026-12-23 | — | `p0000`–`p0296` (297 leaves) | 8 Drive parts uploaded; 12 draft batches prepared (`batch-01.md`–`batch-12.md`) |
+| Stage 2 (Pro draft + check-draft + normalize + verify prep) | 2026-12-23 | Gemini Pro (`pro`) | `p0000`–`p0296` (297/297, 0 blocks) | `check-draft`: 297/297 complete; `normalize.py`: 173 files changed; 12 Flash verify batches prepared (`batch-01.md`–`batch-12.md`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
