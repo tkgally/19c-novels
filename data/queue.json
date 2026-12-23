@@ -5578,9 +5578,11 @@
    "images": 472,
    "setting": "Morocco (Atlas Mountains, Tangier, Fez) and Cadiz",
    "period": "Late 17th century (reign of Moulay Ismail)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-23: original English adventure novel published in 1850 (New York: G. P. Putnam / London: Richard Bentley, 1 vol., first ed.; by William Starbuck Mayo, 1812–1895). Complete 500 ppi University of California Libraries (CDL) scan on Internet Archive (theberber00mayorich_jp2.zip, 472 images; _page_numbers.json shows continuous pages 11–453 with zero gaps; ends cleanly with 'THE END.'; middle prose sampled and vivid). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource API (only mentioned in Cambridge History of American Literature), Faded Page, or Penn Online Books Page. Open Library (OL24712305W / OL2799211W / OL2799212W) and Google Search (incl. quoted-phrase search) show only 1850 editions, a 1970 microform record, and modern POD scan replicas, no post-1914 reset print edition or free digital reading text. William Starbuck Mayo (1812–1895) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "slug": "baffled-schemes-anonymous",
