@@ -1,0 +1,45 @@
+# The House of Shame — Charles Felton Pidgin (1912)
+
+IA: `houseofshamenove00pidg` (The Library of Congress; 258 leaves, 300 ppi `_jp2.zip`).
+Eligibility: re-checked 2026-12-23: original English novel published in 1912 (New York: The Cosmopolitan Press; Charles Felton Pidgin, 1844–1923, died >70 years ago). Complete LoC scan with `_jp2.zip`. Not in Project Gutenberg, Standard Ebooks, English Wikisource, or Faded Page; no post-1914 print edition found.
+
+## Status
+Stage reached: Stage 1 complete (scan QA passed, Drive cache uploaded, cover cropped, draft batches prepared) | Next step: Pro drafting (`batch-01.md`..`batch-10.md`).
+
+## Page map
+- `p0000` colour card (`hidden_leaves`)
+- `p0001` front cover (burgundy cloth with gold stamped title and author; extracted `--full` colour and cropped to `images/cover.jpg`)
+- `p0002` front pastedown with Library of Congress bookplate
+- `p0003`–`p0004` blank front flyleaf
+- `p0005` half-title (`THE HOUSE OF SHAME`)
+- `p0006` blank verso
+- `p0007` title page (`The House of Shame / A NOVEL / … / BY CHARLES FELTON PIDGIN / NEW YORK / THE COSMOPOLITAN PRESS / 1912`)
+- `p0008` copyright verso (`Copyright, 1912, by The Cosmopolitan Press`, library pencil/stamp omitted)
+- `p0009` dedication (to the memory of Harriett Beecher Stowe, quoting *Uncle Tom’s Cabin*, signed `Chas. Felton Pidgin`)
+- `p0010` blank verso
+- `p0011`–`p0014` Preface (4 unnumbered pages, ending with `PROPOSED AMENDMENT` signed `C. F. P.` / `Winthrop, Mass.,`)
+- `p0015`–`p0016` Contents (Chapters I–XXXIII, pp. 11–242)
+- `p0017`–`p0250` body text, printed pp. 11–244 (offset: `leaf - 6 = printed page`), 33 chapters:
+  - Ch. I `p0017` (11), Ch. II `p0028` (22), Ch. III `p0036` (30), Ch. IV `p0048` (42), Ch. V `p0055` (49), Ch. VI `p0060` (54), Ch. VII `p0067` (61), Ch. VIII `p0073` (67), Ch. IX `p0079` (73), Ch. X `p0090` (84), Ch. XI `p0095` (89), Ch. XII `p0102` (96), Ch. XIII `p0112` (106), Ch. XIV `p0122` (116), Ch. XV `p0127` (121), Ch. XVI `p0135` (129), Ch. XVII `p0142` (136), Ch. XVIII `p0150` (144), Ch. XIX `p0155` (149), Ch. XX `p0164` (158), Ch. XXI `p0175` (169), Ch. XXII `p0180` (174), Ch. XXIII `p0190` (184), Ch. XXIV `p0198` (192), Ch. XXV `p0203` (197), Ch. XXVI `p0210` (204), Ch. XXVII `p0215` (209), Ch. XXVIII `p0219` (213), Ch. XXIX `p0230` (224), Ch. XXX `p0236` (230), Ch. XXXI `p0239` (233), Ch. XXXII `p0243` (237), Ch. XXXIII `p0248` (242), ending cleanly on `p0250` (244) with `THE END`.
+- `p0251`–`p0255` blank rear flyleaves (`p0252` has LoC `DEC 28 1912` receipt stamp)
+- `p0256` rear pastedown with LoC barcode
+- `p0257` rear cover with colour card (`hidden_leaves`)
+
+Scan check: all 7 contact sheets (`sheet-01.jpg`..`sheet-07.jpg`), full-volume pixel-extent/margin/brightness scan, `_scandata.xml` pagination check (0 jumps, 0 missing/duplicated leaves), and 17 full-size leaves (`p0001`, `p0007`–`p0009`, `p0011`, `p0014`–`p0017`, `p0036`, `p0064`, `p0136`, `p0163`, `p0180`, `p0199`, `p0248`, `p0250`) checked 2026-12-23; problems: none.
+
+Drive cache: uploaded 7 zip parts (`pages-001.zip`..`pages-007.zip`, 51.9 MB) to Drive folder `house-of-shame-pidgin` (`1N6FcLIMpwpEKrIEfBZ14tV3uV4Pniu4k`).
+
+## Decisions
+- Transcribed leaf range: `5-250` (246 leaves: half-title through `THE END`).
+- No interior illustrations, plates, head-pieces, or tail-pieces; only `images/cover.jpg` cropped from full-size colour `p0001`.
+- Chapter openings use a two-line drop cap followed by FULL CAPITALS (`MADISON BRIANT`, `FRANKLIN BRIANT`, `WHEN`, `FLORA`), not small capitals; transcribe in full capitals per `notes/lessons.md`.
+- Preserve comma–em-dash (`,—`), `Harriett` on the dedication leaf (`p0009`), and blackletter name as plain text.
+
+## Runs
+| Stage | Date | Model | Pages | Notes |
+|---|---|---|---|---|
+| Prep & Scan QA | 2026-12-23 | — | 0–257 (258 leaves) | Clean LoC scan, 7 Drive parts uploaded, 10 draft batches prepared for `5-250` |
+
+## Versions
+| Version | Date | Preflight stamp | Audit | Notes |
+|---|---|---|---|---|
