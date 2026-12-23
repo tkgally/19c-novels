@@ -5573,19 +5573,6 @@
       "eligibility": "Checked 2026-12-23: original English adventure novel published in 1850 (New York: G. P. Putnam / London: Richard Bentley, 1 vol., first ed.; by William Starbuck Mayo, 1812–1895). Complete 500 ppi University of California Libraries (CDL) scan on Internet Archive (theberber00mayorich_jp2.zip, 472 images; _page_numbers.json shows continuous pages 11–453 with zero gaps; ends cleanly with 'THE END.'; middle prose sampled and vivid). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource API (only mentioned in Cambridge History of American Literature), Faded Page, or Penn Online Books Page. Open Library (OL24712305W / OL2799211W / OL2799212W) and Google Search (incl. quoted-phrase search) show only 1850 editions, a 1970 microform record, and modern POD scan replicas, no post-1914 reset print edition or free digital reading text. William Starbuck Mayo (1812–1895) died >70 years ago (Rule 5 met)."
     },
     {
-      "slug": "louise-elton-herndon",
-      "title": "Louise Elton; or, Things Seen and Heard: A Novel",
-      "author": "Mary Eliza Hicks Herndon",
-      "year": 1853,
-      "volumes": 1,
-      "ia": "louiseeltonorthi00hern",
-      "images": 454,
-      "setting": "American South (Kentucky and Virginia)",
-      "period": "Mid-19th century (antebellum 1850s)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-23: original English novel published in 1853 (Philadelphia: Lippincott, Grambo & Co., 1 vol., first ed.; by Mary Eliza Hicks Herndon, b. 1820). Complete 300 ppi Library of Congress scan on Internet Archive (louiseeltonorthi00hern_jp2.zip, 454 images; _scandata.xml and _page_numbers.json show zero gaps and zero internal Delete leaves across body pp. [13]–406, ending cleanly with 'THE END.' followed by Lippincott book catalogue; middle prose sampled and readable). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL17779807W / OL11427248W) and Google Search (incl. quoted-phrase search) show only the 1853 Lippincott edition and POD scan replicas (Clear Prints leatherbound facsimile), no post-1914 reset print edition or free digital reading text. Published 1853 (< 1914) satisfies Rule 5."
-    },
-    {
       "slug": "baffled-schemes-anonymous",
       "title": "Baffled Schemes: A Novel",
       "author": "Anonymous",
@@ -6866,6 +6853,13 @@
       "year": 1793,
       "ia": "bim_eighteenth-century_simple-facts-or-the-hi_mathews-eliza-kirkham_1793_1",
       "why": "Fails Rule 3 (re-checked 2026-12-23): complete free formatted digital reading edition (117-page full-text transcript of both volumes) hosted by Chawton House Library Novels Online at https://chawtonhouse.org/wp-content/uploads/2012/06/Simple-Facts-or-the-History-of-an-Orphan.pdf."
+    },
+    {
+      "title": "Louise Elton; or, Things Seen and Heard: A Novel",
+      "author": "Mary Eliza Hicks Herndon",
+      "year": 1853,
+      "ia": "louiseeltonorthi00hern",
+      "why": "Fails Rule 1 (incomplete IA scan, checked 2026-12-23 on contact sheets and full-size leaves): louiseeltonorthi00hern is missing printed pp. 220-221 (p0223 is p. 219 ending mid-word, p0224 jumps to p. 222; gap masked in scandata by duplicate pp. 232-233), and no other IA scan exists."
     }
   ]
 }
