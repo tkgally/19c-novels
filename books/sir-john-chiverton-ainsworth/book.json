@@ -1,0 +1,77 @@
+{
+ "id": "sir-john-chiverton-ainsworth",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Sir John Chiverton",
+ "subtitle": "A Romance",
+ "short_title": "Sir John Chiverton",
+ "authors": [
+  {
+   "name": "William Harrison Ainsworth",
+   "sort": "Ainsworth, William Harrison",
+   "born": 1805,
+   "died": 1882
+  }
+ ],
+ "place": "London",
+ "publisher": "John Ebers, Old Bond Street",
+ "year": 1826,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Lancashire and Cheshire, England",
+ "period": "16th century (reign of Queen Elizabeth I)",
+ "subjects": [
+  "historical romance",
+  "Elizabethan England",
+  "Lancashire",
+  "Gothic fiction"
+ ],
+ "summary": "Published anonymously in 1826, Sir John Chiverton was William Harrison Ainsworth’s first novel, written in collaboration with his Manchester friend John Partington Aston (1805–1882). Set during the early reign of Queen Elizabeth I at Chiverton Hall in northern England, the story centres on Sir John Chiverton, who seeks to secure his estate by marrying Isabel, daughter of Sir Gamelyn de Vancouver, while separating his sister Ellice from her former suitor, Reginald Prestwyche, whom she had been led to believe dead. Aided by his physician, Walter Scymel, and the Moorish attendant Mahmood Bali, Chiverton plots against Prestwyche, while Prestwyche and the priest Master Wayword work to expose Chiverton’s designs. Preceded by four dedicatory stanzas, the single-volume narrative moves through hawking scenes, underground vaults, and a bridal feast to the deaths of Chiverton, Ellice, and Scymel and the hall’s later decay.",
+ "source": {
+  "ia_identifier": "sirjohnchiverton00ains",
+  "contributor": "Harry Ransom Center, University of Texas at Austin",
+  "hidden_leaves": [
+   0,
+   337
+  ]
+ },
+ "keep_hyphens": [
+  "p0020"
+ ],
+ "omitted_from_reading": "The internal half-title (p0013) is in the JSON only; no printed table of contents or publisher’s advertisements appear in the scan.",
+ "notes_on_text": [
+  "Published anonymously in 1826 and traditionally attributed to William Harrison Ainsworth, the romance was written in collaboration with John Partington Aston (1805–1882). All 323 leaves (p0007–p0329) were drafted directly by Gemini Pro, independently proofread by Gemini Flash, and verified against the Harry Ransom Center scan.",
+  "Original 1826 spellings (including “shew”, “chesnut”, “banquetting-room”, “wainscotting”, “nighly”, “God’s santy”, “spake”, and “Jerubbäal”) and period punctuation are preserved as printed. Leaf p0309 retains its original compositor’s misprinted page number (290 for 297, between 296 and 298). Seventeen unmistakable printer’s errors confirmed on magnified scan crops are marked with [[corr]] (dropped or turned letters on p0014, p0018, p0041, and p0066; missing, spurious, or mismatched quotation marks on p0118, p0147, p0155, p0231, p0238, p0239, p0241, p0242, p0270, p0281, p0282, and p0284; and a comma for period after the epigraph attribution on p0287)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "front",
+   "reading": true,
+   "title": "Dedicatory Stanzas"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0014",
+   "kind": "front",
+   "reading": true,
+   "title": "Epigraph"
+  }
+ ]
+}
