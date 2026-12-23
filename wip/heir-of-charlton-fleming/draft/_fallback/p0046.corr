@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 40]]"}
+{"find": "\n\n40 BEFORE BREAKFAST,", "replace": ""}
+{"find": "are very formidable", "replace": "[[cont]] are very formidable"}
+{"find": "“Ts Richard", "replace": "“Is Richard"}
+{"find": "resentfully, ‘‘he was", "replace": "resentfully, “he was"}
+{"find": "and avery good", "replace": "and a very good"}
+{"find": "If 7 were in his place now Me", "replace": "If <i>I</i> were in his place now——”"}
+{"find": "mischievously, ‘if you only were! You are not bashful, are you? You wouldn’t", "replace": "mischievously, “if you only were! <i>You</i> are not bashful, are you? <i>You</i> wouldn’t"}
+{"find": "suddenly. ‘I don’t", "replace": "suddenly. “I don’t"}
+{"find": "and I apore explorers.", "replace": "and I <sc>adore</sc> explorers."}
+{"find": "roarings.”’", "replace": "roarings.”"}
+{"find": "* But some one", "replace": "“But some one"}

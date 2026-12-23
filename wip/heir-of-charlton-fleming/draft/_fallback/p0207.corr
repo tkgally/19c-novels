@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 201]]"}
+{"find": "POST-NUPTIAL, 201\n\n", "replace": ""}
+{"find": "deck—the only", "replace": "[[cont]] deck—the only"}
+{"find": "cries, ‘is this my thanks ——", "replace": "cries, “is this my thanks——”"}
+{"find": "Mr. Charlton’s heir, Miss Lightwood", "replace": "Mr. Charlton’s heir. Miss Lightwood"}
+{"find": "she 7s my wife remember it isat once", "replace": "she <i>is</i> my wife remember—it is at once"}
+{"find": "still——’", "replace": "still——”"}
+{"find": "“Tt is the ¢ruth/” she bursts out, ‘and you", "replace": "“It is the <i>truth!</i>” she bursts out, “and you"}
+{"find": "\n\n9*\n\n”\n", "replace": "\n"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 180]]"}
+{"find": "\n\n180 A PRINCESS OF PARIS.\n\nmade him", "replace": "\n\n[[cont]] made him"}
+{"find": "crying: ‘‘Old Cupid", "replace": "crying: “Old Cupid"}
+{"find": "very bad pas seul for", "replace": "very bad <i>pas seul</i> for"}
+{"find": "ladies of the bal de [Opera this", "replace": "ladies of the <i>bal de l’Opera</i> this"}
+{"find": "CHAPTER XVII. THE FIRST BAL DE L’OPERA.", "replace": "# Chapter XVII.\n\n[[subtitle]] The First Bal de l’Opera."}
+{"find": "ASIT TAKES some time", "replace": "A<sc>s it takes</sc> some time"}
+{"find": "‘* Pardiew/ Cousin, probably 1 am", "replace": "“<i>Pardieu</i>! Cousin, probably I am"}

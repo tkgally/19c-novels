@@ -1,0 +1,26 @@
+{"find": "[[page ?]]\n\nA’ PRINCESS’ OF PARIS. 103\n\n“*T", "replace": "[[page 103]]\n\n“I"}
+{"find": "sister!’’", "replace": "sister!”"}
+{"find": "‘*And", "replace": "“And"}
+{"find": "Friburg!””", "replace": "Friburg!”"}
+{"find": "‘‘How", "replace": "“How"}
+{"find": "Chief?”’", "replace": "Chief?”"}
+{"find": "dinner. ,", "replace": "dinner."}
+{"find": "‘‘We", "replace": "“We"}
+{"find": "cousin's", "replace": "cousin’s"}
+{"find": "‘*Yes, I had", "replace": "“Yes, I had"}
+{"find": "public ;—they", "replace": "public;—they"}
+{"find": "Versailles! ’’", "replace": "Versailles!”"}
+{"find": "“‘Letters", "replace": "“Letters"}
+{"find": "** From", "replace": "“From"}
+{"find": "gallantry—_the", "replace": "gallantry—the"}
+{"find": "Monsieur Wenoir!", "replace": "Monsieur Lenoir!”"}
+{"find": "**Yes,", "replace": "“Yes,"}
+{"find": "‘Then breaking", "replace": "Then breaking"}
+{"find": "‘‘Pardieu / 1", "replace": "“<i>Pardieu!</i> I"}
+{"find": "boy!”\n\n_ utters", "replace": "boy!” utters"}
+{"find": "** You!”", "replace": "“You!”"}
+{"find": "‘*Yes, as I", "replace": "“Yes, as I"}
+{"find": "bea general", "replace": "be a general"}
+{"find": "Pardleu /1’m", "replace": "<i>Parbleu!</i> I’m"}
+{"find": "forgetit.", "replace": "forget it."}
+{"find": "““Ves,", "replace": "“Yes,"}

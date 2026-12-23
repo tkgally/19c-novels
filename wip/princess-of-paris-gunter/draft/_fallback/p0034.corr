@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 28]]"}
+{"find": "\n\n28 A PRINCESS OF PARIS.\n\nblood of", "replace": "\n\n[[cont]] blood of"}
+{"find": "we were haying rather", "replace": "we were having rather"}
+{"find": "across the water,\n", "replace": "across the water,——\n"}
+{"find": "‘“T says:", "replace": "“I says:"}
+{"find": "“*He says:", "replace": "“He says:"}
+{"find": "“««Where is it?", "replace": "“‘Where is it?"}
+{"find": "of fire, anda foray", "replace": "of fire, and a foray"}
+{"find": "We were there, reinforced", "replace": "We were there reinforced"}
+{"find": "which | made", "replace": "which made"}
+{"find": "Low Countries,\n", "replace": "Low Countries.\n"}
+{"find": "‘“We left Namur", "replace": "“We left Namur"}
+{"find": "\n\n4\n", "replace": "\n"}

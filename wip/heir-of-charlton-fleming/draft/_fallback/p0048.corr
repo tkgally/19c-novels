@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "\n\n42 BEFORE BREAKFAST.", "replace": ""}
+{"find": "“IT don’t see why not,”’ replies straightforward Vera, ‘‘if you", "replace": "“I don’t see why not,” replies straightforward Vera, “if you"}
+{"find": "glad to But there", "replace": "glad to—— But there"}
+{"find": "good faith, ‘and ~—yes—I think", "replace": "good faith, “and—yes—I think"}
+{"find": "But Iam not", "replace": "But I am not"}
+{"find": "“TI thought you", "replace": "“I thought you"}
+{"find": "kitten. ‘Come just", "replace": "kitten. “Come just"}

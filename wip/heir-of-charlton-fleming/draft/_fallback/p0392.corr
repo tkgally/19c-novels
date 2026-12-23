@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 386]]"}
+{"find": "386 TRAPPED.\n\n", "replace": ""}
+{"find": "\n\nher courage", "replace": "\n\n[[cont]] her courage"}
+{"find": "“TI am married to Vera,", "replace": "“I am married to Vera,"}
+{"find": "with a smile. ‘Vera shall tell", "replace": "with a smile. “Vera shall tell"}
+{"find": "You are about to be married?”", "replace": "<i>You</i> are about to be married?”"}
+{"find": "“J_think so. JI am not sure.", "replace": "“I—think so. I am not sure."}
+{"find": "embarrassed; ‘‘he was there.", "replace": "embarrassed; “he was there."}
+{"find": "“‘We were poor,” she goes on, simply; ‘‘he did not", "replace": "“We were poor,” she goes on, simply; “he did not"}
+{"find": "owing to he: generous", "replace": "owing to her generous"}
+{"find": "mine— that Iam I hope,", "replace": "mine—that I am I hope,"}

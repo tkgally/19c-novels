@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 80]]"}
+{"find": "80 HOW THE GAME WAS MADE.\n\n", "replace": ""}
+{"find": "life, all her hopes", "replace": "[[cont]]life, all her hopes"}
+{"find": "rich Mrs. F french her", "replace": "rich Mrs. Ffrench her"}
+{"find": "when she 7s beaten,", "replace": "when she <i>is</i> beaten,"}
+{"find": "simple ‘yes,’’ and", "replace": "simple “yes,” and"}
+{"find": "is ‘‘scratched,”", "replace": "is “scratched,”"}

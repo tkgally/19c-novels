@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 81]]"}
+{"find": "HOW THE GAME WAS MADE, 81\n\n", "replace": ""}
+{"find": "golden opinions", "replace": "[[cont]]golden opinions"}
+{"find": "she is a/most good", "replace": "she is <i>almost</i> good"}
+{"find": "\n\nae", "replace": ""}

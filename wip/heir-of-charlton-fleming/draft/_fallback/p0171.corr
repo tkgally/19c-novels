@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 165]]"}
+{"find": "A GIRS LETTER, 165\n\n", "replace": ""}
+{"find": "and look after Daddy", "replace": "[[cont]] and look after <i>Daddy</i>"}
+{"find": "I do hope you will come back soon.", "replace": "I <i>do</i> hope you will come back <i>soon</i>."}
+{"find": "It will be aw/f2lly lonesome", "replace": "It will be <i>awfully</i> lonesome"}
+{"find": "are gone,”", "replace": "are gone.”"}
+{"find": "“Let me read 1b!", "replace": "“Let me read it.”"}
+{"find": "“Tt is exquisite,", "replace": "“It is exquisite,"}
+{"find": "“J think I have got", "replace": "“I think I have got"}
+{"find": "musingly. ‘I must tell", "replace": "musingly. “I must tell"}
+{"find": "“Caprain R. C. FFRENCH.”", "replace": "[[center]] “C<sc>aptain</sc> R. C. F<sc>french</sc>.”"}
+{"find": "first loveletter!", "replace": "first love-letter!"}

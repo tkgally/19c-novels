@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 167]]"}
+{"find": "THE DAYS BEFORE, 167\n\n", "replace": ""}
+{"find": "CHAPTER XVIII. THE DAYS BEFORE.", "replace": "# Chapter XVIII.\n[[subtitle]] The Days Before."}
+{"find": "a ND now the days", "replace": "AND now the days"}
+{"find": "Dora f Lightwood", "replace": "Dora Lightwood"}
+{"find": "“Neuralgia!””", "replace": "“Neuralgia!”"}
+{"find": "Iam sorry now;", "replace": "I am sorry now;"}
+{"find": "won't you,", "replace": "won’t you,"}
+{"find": "of me ?_ Why, my pet,’’", "replace": "of me? Why, my pet,”"}
+{"find": "‘‘what had I done?”’", "replace": "“what had I done?”"}

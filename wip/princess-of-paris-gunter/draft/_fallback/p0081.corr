@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 75]]"}
+{"find": "A PRINCESS OF PARIS. aS\n\n", "replace": ""}
+{"find": "‘*Not murder?””", "replace": "“Not murder?”"}
+{"find": "‘Tt was war!”", "replace": "“It was war!”"}
+{"find": "‘“‘War?", "replace": "“War?"}
+{"find": "‘‘Always kind to me’ But, oh! how cruel to others!” “i", "replace": "“Always kind to <i>me!</i> But, oh! how cruel to <i>others!</i>”"}
+{"find": "chamade", "replace": "<i>chamade</i>"}
+{"find": "‘*Thank God!", "replace": "“Thank God!"}
+{"find": "‘‘Musha! ‘twas hard- work", "replace": "“Musha! ’twas hard work"}
+{"find": "‘‘It was not I", "replace": "“It was not I"}
+{"find": "‘* Faith was", "replace": "“Faith was"}
+{"find": "‘‘My little lady,", "replace": "“My little lady,"}
+{"find": "you've preserved", "replace": "you’ve preserved"}
+{"find": "banner!””", "replace": "banner!”"}
+{"find": "** NEVER!”", "replace": "“N<sc>ever</sc>!”"}

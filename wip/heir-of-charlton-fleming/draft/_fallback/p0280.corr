@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n274 A SUMMER AFTERNOON.\n\n“The handsomest", "replace": "[[page 274]]\n\n“The handsomest"}
+{"find": "‘In all", "replace": "“In all"}
+{"find": "“‘and much more", "replace": "“and much more"}
+{"find": "Spanish Dofia than", "replace": "Spanish Doña than"}
+{"find": "returns home. -He does", "replace": "returns home. He does"}
+{"find": "she &zows she", "replace": "she <i>knows</i> she"}

@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 94]]"}
+{"find": "94 Ages A PRINCESS OF PARIS,\n\n", "replace": ""}
+{"find": "vocture", "replace": "<i>voiture</i>"}
+{"find": "brutaland", "replace": "brutal and"}
+{"find": "/ouwet", "replace": "<i>fouet</i>"}
+{"find": "‘‘Hotel", "replace": "“Hotel"}
+{"find": "‘All right!", "replace": "“All right!"}
+{"find": "cocher", "replace": "<i>cocher</i>"}
+{"find": "“* Very well!", "replace": "“Very well!"}
+{"find": "‘‘I have", "replace": "“I have"}
+{"find": "Raymond,”’", "replace": "Raymond,”"}
+{"find": "‘‘ever since", "replace": "“ever since"}
+{"find": "for the dot", "replace": "for the <i>dot</i>"}
+{"find": "‘‘Your", "replace": "“Your"}
+{"find": "““T came", "replace": "“I came"}

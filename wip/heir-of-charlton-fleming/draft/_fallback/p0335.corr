@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nHUSBAND AND WIFE, 329\n\n", "replace": "[[page 329]]\n\n"}
+{"find": "Charlton Place,", "replace": "[[cont]] Charlton Place,"}
+{"find": "road ona sunlit", "replace": "road on a sunlit"}
+{"find": "‘The surf cannonades", "replace": "The surf cannonades"}
+{"find": "wild fail storm", "replace": "wild fall storm"}
+{"find": "‘“Bad for the", "replace": "“Bad for the"}
+{"find": "‘A wild night", "replace": "“A wild night"}
+{"find": "‘‘The greatest charm", "replace": "“The greatest charm"}
+{"find": "@tat three-and-thirty", "replace": "<i>ætat</i> three-and-thirty"}
+{"find": "audacious beauté du diable.", "replace": "audacious <i>beauté du diable</i>."}

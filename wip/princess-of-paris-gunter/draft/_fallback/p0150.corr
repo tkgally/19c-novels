@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\n144 A’ ‘PRINCESS <OR. PARIS,\n\n", "replace": "[[page 144]]\n\n"}
+{"find": "and logs burning", "replace": "[[cont]] and logs burning"}
+{"find": "truly sees * the", "replace": "truly sees the"}
+{"find": "wondrous —immense.", "replace": "wondrous—immense."}
+{"find": "‘*‘You—you are not afraid?”’", "replace": "“You—you are not afraid?”"}
+{"find": "‘‘Afraid ?—no!”", "replace": "“Afraid?—no!”"}
+{"find": "‘‘Are you not the hero of Friburg?”’ %", "replace": "“Are you not the hero of Friburg?”"}
+{"find": "orders: ‘‘Refreshments,", "replace": "orders: “Refreshments,"}
+{"find": "Monsieur wish?”’", "replace": "Monsieur wish?”"}
+{"find": "says: ‘‘Madame", "replace": "says: “Madame"}
+{"find": "am, induty to", "replace": "am, in duty to"}
+{"find": "““Then, like", "replace": "“Then, like"}
+{"find": "manner ot that time,", "replace": "manner of that time,"}
+{"find": "first time nieets hers", "replace": "first time meets hers"}

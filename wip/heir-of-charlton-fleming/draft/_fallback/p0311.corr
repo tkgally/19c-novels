@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 305]]"}
+{"find": "\n\n“0. WE FELL OUT, I KNOW NOT WHY.” 305", "replace": ""}
+{"find": "CHAPTERY VIIE “0, WE FELL OUT, I KNOW NOT WHY.”", "replace": "# Chapter VIII.\n\n[[subtitle]] “O, We Fell Out, I Know Not Why.”"}
+{"find": "\nQUIET scene", "replace": "\nA QUIET scene"}
+{"find": "afternoon sun-\n\nshine shut out,", "replace": "afternoon sunshine shut out,"}
+{"find": "soft frowfrou dear", "replace": "soft <i>frou-frou</i> dear"}
+{"find": "rich—-elegant", "replace": "rich—elegant"}
+{"find": "minutes. ‘There is", "replace": "minutes. There is"}

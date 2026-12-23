@@ -1,0 +1,17 @@
+{"find": "[[page ?]]\n\n132 A PRINCESS OF PARIS.\n\n", "replace": "[[page 132]]\n\n"}
+{"find": "‘‘Why did you marry", "replace": "“Why did you marry"}
+{"find": "““Why?” cries", "replace": "“Why?” cries"}
+{"find": "‘‘Why? Because", "replace": "“Why? Because"}
+{"find": "‘A fighter!”’ gasps", "replace": "“A fighter!” gasps"}
+{"find": "*oDhe grandest “fighter 1) ever’ “saw! a yAh! xyou", "replace": "“The grandest fighter I ever saw! Ah! you"}
+{"find": "““My Irishman", "replace": "“My Irishman"}
+{"find": "as vzposte follows", "replace": "as <i>riposte</i> follows"}
+{"find": "indig- j nation", "replace": "indignation"}
+{"find": "to 4 crush", "replace": "to crush"}
+{"find": "Jaughs: ‘‘Would", "replace": "laughs: “Would"}
+{"find": "for—For A LITTLE WHILE?”", "replace": "for—<sc>for a little while</sc>?”"}
+{"find": "of Des Capucines has", "replace": "of <i>Des Capucines</i> has"}
+{"find": "‘‘It is fortunate", "replace": "“It is fortunate"}
+{"find": "‘* You love this Irish hero still?””", "replace": "“You love this Irish hero still?”"}
+{"find": "“Mon Dieu! Wow", "replace": "“<i>Mon Dieu!</i> How"}
+{"find": "‘‘T have not", "replace": "“I have not"}

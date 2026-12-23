@@ -1,0 +1,28 @@
+{"find": "[[page ?]]", "replace": "[[page 87]]"}
+{"find": "A PRINCESS.\" OR. PARIS. 87\n\n", "replace": ""}
+{"find": "of France, I belave!", "replace": "[[cont]] of France, I belave!"}
+{"find": "herself!” ‘*Madame", "replace": "herself!”\n\n“Madame"}
+{"find": "shrieks\n\nD’Arnac.", "replace": "shrieks D’Arnac."}
+{"find": "returningsays:", "replace": "returning says:"}
+{"find": "‘‘Lanty, never speak\n\nof the power", "replace": "“Lanty, never speak of the power"}
+{"find": "throne —even", "replace": "throne—even"}
+{"find": "‘*Now,”", "replace": "“Now,”"}
+{"find": "‘‘you kept", "replace": "“you kept"}
+{"find": "/owzs", "replace": "<i>louis</i>"}
+{"find": "‘“Not when", "replace": "“Not when"}
+{"find": "you're takin’", "replace": "you’re takin’"}
+{"find": "takin’ it!”’", "replace": "takin’ it!”"}
+{"find": "“‘And it’s", "replace": "“And it’s"}
+{"find": "‘‘Do not fail", "replace": "“Do not fail"}
+{"find": "comrades.", "replace": "<i>comrades</i>."}
+{"find": "1 know he", "replace": "I know he"}
+{"find": "to me Gs", "replace": "to me——”"}
+{"find": "“‘Wirra!", "replace": "“Wirra!"}
+{"find": "anybody?”’", "replace": "anybody?”"}
+{"find": "‘‘that my", "replace": "“that my"}
+{"find": "““God bless", "replace": "“God bless"}
+{"find": "first!”’", "replace": "first!”"}
+{"find": "‘‘Faix, I’m", "replace": "“Faix, I’m"}
+{"find": "night!”:", "replace": "night!”"}
+{"find": "‘‘I hope", "replace": "“I hope"}
+{"find": "thereturn", "replace": "the return"}

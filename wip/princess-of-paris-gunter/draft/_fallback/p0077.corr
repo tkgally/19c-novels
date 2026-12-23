@@ -1,0 +1,23 @@
+{"find": "[[page ?]]", "replace": "[[page 71]]"}
+{"find": "A PRINCESS OF PARIS, qI €\n\n", "replace": ""}
+{"find": "dri!l", "replace": "drill"}
+{"find": "‘‘Faix! This gate", "replace": "“Faix! This gate"}
+{"find": "real gate", "replace": "<i>real</i> gate"}
+{"find": "Lanty,.", "replace": "Lanty."}
+{"find": "FTalf-past seven! E", "replace": "<i>Half-past seven!</i>"}
+{"find": "““Malediction!", "replace": "“Malediction!"}
+{"find": "“V’ll fly", "replace": "“I’ll fly"}
+{"find": "hour's delay", "replace": "hour’s delay"}
+{"find": "medieval", "replace": "mediæval"}
+{"find": "‘‘The child!", "replace": "“The child!"}
+{"find": "‘‘Golden Calf”", "replace": "“Golden Calf”"}
+{"find": "*‘I could", "replace": "“I could"}
+{"find": "Away!’", "replace": "Away!”"}
+{"find": "‘*T— I—", "replace": "“I— I—"}
+{"find": "“*Yes, take", "replace": "“Yes, take"}
+{"find": "‘‘For God’s", "replace": "“For God’s"}
+{"find": "isa cry", "replace": "is a cry"}
+{"find": "‘‘Faix! I have", "replace": "“Faix! I have"}
+{"find": "beastly. stone", "replace": "beastly stone"}
+{"find": "‘‘It is marked", "replace": "“It is marked"}
+{"find": "‘“What trench?”", "replace": "“What trench?”"}

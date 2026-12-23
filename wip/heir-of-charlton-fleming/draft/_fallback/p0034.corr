@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 28]]"}
+{"find": "\n\n28 A MAN'S LETTER.", "replace": ""}
+{"find": "sea. Such has", "replace": "[[cont]] sea. Such has"}
+{"find": "‘¢ « Nothing can be as it has been before, Better so call it, only not the same.’", "replace": "<verse>\n“‘Nothing can be as it has been before.\nBetter so call it, only not the same.’\n</verse>"}
+{"find": "coming, Aas come;", "replace": "coming, <i>has</i> come;"}
+{"find": "at anend.", "replace": "at an end."}
+{"find": "‘I have never", "replace": "“I have never"}
+{"find": "think Ihave.", "replace": "think I have."}
+{"find": "«You must be", "replace": "“‘You must be"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n204 A’ PRINCESS OF PARIS.", "replace": "[[page 204]]"}
+{"find": "To GENERAL CoMTE D’ARNAC, RUE CHRISTINE, Private. Immediate. Paris.", "replace": "<blockquote>\n[[center]] T<sc>o</sc>\n\n[[right]] G<sc>eneral</sc> C<sc>omte</sc> d’A<sc>rnac</sc>,\n\n[[right]] R<sc>ue</sc> C<sc>hristine</sc>,\n\nPrivate. Immediate.\n\n[[right]] P<sc>aris</sc>.\n</blockquote>"}
+{"find": "himself: ‘It will", "replace": "himself: “It will"}
+{"find": "‘‘I wonder if", "replace": "“I wonder if"}
+{"find": "Raymond!”’", "replace": "Raymond!”"}
+{"find": "‘‘I doubt not", "replace": "“I doubt not"}
+{"find": "‘‘Ah! They are", "replace": "“Ah! They are"}
+{"find": "thing ex gentlehomme.", "replace": "thing <i>en gentlehomme</i>."}
+{"find": "heard somuch. ‘‘Parbleu, General,”", "replace": "heard so much. “<i>Parbleu</i>, General,”"}
+{"find": "‘* D’Arnac has", "replace": "“D’Arnac has"}

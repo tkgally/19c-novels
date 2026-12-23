@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n328 HUSBAND AND WIFE.\n\n", "replace": "[[page 328]]\n\n"}
+{"find": "suffering and despair.", "replace": "[[cont]] suffering and despair."}
+{"find": "hang frcm their", "replace": "hang from their"}
+{"find": "of lust souls?", "replace": "of lost souls?"}
+{"find": "such as she P", "replace": "such as she?"}
+{"find": "“No light; so late! and dark and chill the night!”", "replace": "<verse>\n“No light; so late! and dark and chill the night!”\n</verse>"}
+{"find": "“QO, let us in that we may find the light! Too late, too late! Ye cannot enter now,\n\n‘* Have we not heard the bridegroom is so sweet? O, let us in, tho’ late, to kiss his feet! No, no, too late! Ye cannot enter now.”", "replace": "<verse>\n“O, let us in that we may find the light!\nToo late, too late! Ye cannot enter now.\n\n“Have we not heard the bridegroom is so sweet?\nO, let us in, tho’ late, to kiss his feet!\nNo, no, too late! Ye cannot enter now.”\n</verse>"}
+{"find": "“Tt is horrible!", "replace": "“It is horrible!"}
+{"find": "* * * * * * *", "replace": "[[break]]"}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 49]]"}
+{"find": "AFTER BREAKFAST. 49\n\n", "replace": ""}
+{"find": "glance, so full of meaning", "replace": "[[cont]] glance, so full of meaning"}
+{"find": "and afountain—is not", "replace": "and a fountain—is not"}
+{"find": "me—ifI get up", "replace": "me—if I get up"}
+{"find": "Captain F french protests", "replace": "Captain Ffrench protests"}
+{"find": "drawing-board, Not that", "replace": "drawing-board. Not that"}
+{"find": "thoughtful anda littlesad.", "replace": "thoughtful and a little sad."}
+{"find": "\n\n3\n", "replace": "\n"}

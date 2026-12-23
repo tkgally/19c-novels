@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nHUSBAND AND WIFE. 327,\n\n", "replace": "[[page 327]]\n\n"}
+{"find": "Ninon de I’Enclos", "replace": "Ninon de l’Enclos"}
+{"find": "from Vera's room.", "replace": "from Vera’s room."}
+{"find": "** Late, late, so late! and dark the night and chill! Late, late, so late! but we can enter still. Too late, too late! ye cannot enter now,\n\n** No light had we, for that we do repent; And learning this the bridegroom will relent, Too late, too late! ye cannot enter now.”", "replace": "<verse>\n“Late, late, so late! and dark the night and chill!\nLate, late, so late! but we can enter still.\nToo late, too late! ye cannot enter now.\n\n“No light had we, for that we do repent;\nAnd learning this the bridegroom will relent,\nToo late, too late! ye cannot enter now.”\n</verse>"}

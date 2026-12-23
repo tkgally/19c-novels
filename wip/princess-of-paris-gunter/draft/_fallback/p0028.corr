@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 22]]"}
+{"find": "22 A PRINCESS OF PARIS.\n\n", "replace": ""}
+{"find": "““And your father", "replace": "“And your father"}
+{"find": "““My father", "replace": "“My father"}
+{"find": "‘“‘No, doing a triple somersault.”’", "replace": "“No, doing a triple somersault.”"}
+{"find": "“CA what?”", "replace": "“A what?”"}
+{"find": "‘*A triple somersault. My father was an acrobat— my mother", "replace": "“A triple somersault. My father was an acrobat—my mother"}
+{"find": "‘Oh, strolling players!’’", "replace": "“Oh, strolling players!”"}
+{"find": "says: ‘‘You have", "replace": "says: “You have"}
+{"find": "himself: ‘‘She shall", "replace": "himself: “She shall"}
+{"find": "says: ‘‘Get one", "replace": "says: “Get one"}
+{"find": "wives —and let", "replace": "wives—and let"}
+{"find": "at one o'clock have", "replace": "at one o’clock have"}
+{"find": "sobs: ‘‘Don’t leave me here Sorever!”", "replace": "sobs: “Don’t leave me here <i>forever!</i>”"}

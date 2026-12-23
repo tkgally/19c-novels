@@ -1,0 +1,20 @@
+{"find": "[[page ?]]", "replace": "[[page 97]]"}
+{"find": "A PRINCESS OF PARIS. 97\n\n", "replace": ""}
+{"find": "the ladies of the opera,", "replace": "[[cont]] the ladies of the opera,"}
+{"find": "‘‘Brava!", "replace": "“Brava!"}
+{"find": "your day", "replace": "<i>your</i> day"}
+{"find": "Raymond; stiflinga", "replace": "Raymond, stifling a"}
+{"find": "‘‘Apropos", "replace": "“<i>Apropos</i>"}
+{"find": "““A young", "replace": "“A <i>young</i>"}
+{"find": "“*T will!”", "replace": "“I will!”"}
+{"find": "la petite", "replace": "<i>la petite</i>"}
+{"find": "Les filles de la Croix.", "replace": "<i>Les filles de la Croix</i>."}
+{"find": "“T’'ll go", "replace": "“I’ll go"}
+{"find": "instant!’’", "replace": "instant!”"}
+{"find": "‘‘She saved", "replace": "“She saved"}
+{"find": "‘‘Supposing", "replace": "“Supposing"}
+{"find": "myself!”’", "replace": "myself!”"}
+{"find": "Crevecceur;", "replace": "Crevecœur;"}
+{"find": "“*Certainly!", "replace": "“Certainly!"}
+{"find": "‘‘Present", "replace": "“Present"}
+{"find": "‘Hurrah!", "replace": "“Hurrah!"}

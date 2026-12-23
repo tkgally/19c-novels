@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "A PRINCESS OF PARIS. 23\n\n", "replace": ""}
+{"find": "says: ‘‘No, only", "replace": "says: “No, only"}
+{"find": "“Pooh! Ilove you", "replace": "“Pooh! I love you"}
+{"find": "he findsan orderly", "replace": "he finds an orderly"}
+{"find": "marked ‘‘Colonel d’Arnac", "replace": "marked “<i>Colonel</i> d’Arnac"}
+{"find": "thinks: ‘‘Egad!", "replace": "thinks: “Egad!"}
+{"find": "Dillon. Heat least", "replace": "Dillon. He at least"}
+{"find": "savagely. ‘‘On being", "replace": "savagely. “On being"}
+{"find": "Raymond. ‘‘They’ve", "replace": "Raymond. “They’ve"}
+{"find": "“* Impossible!”", "replace": "“<i>Impossible!</i>”"}
+{"find": "“Diyil doubt it!", "replace": "“Divil doubt it!"}

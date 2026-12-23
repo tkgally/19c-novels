@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\nA PRINCESS OF PARIS, 197", "replace": "[[page 197]]"}
+{"find": "the library, and", "replace": "[[cont]] the library, and"}
+{"find": "thelittle Quinault", "replace": "the little Quinault"}
+{"find": "grown intoa woman", "replace": "grown into a woman"}
+{"find": "bright spirit. ;", "replace": "bright spirit."}
+{"find": "“Do [still enjoy", "replace": "“Do I still enjoy"}
+{"find": "she goeson: ‘‘If I return to Des Capucines I go back a nun!", "replace": "she goes on: “If I return to <i>Des Capucines</i> I go back a <sc>nun</sc>!"}
+{"find": "which shail it be", "replace": "which shall it be"}
+{"find": "cries: ‘‘* Answer,", "replace": "cries: “Answer,"}
+{"find": "‘*T think I'll kiss", "replace": "“I think I’ll kiss"}
+{"find": "says: ‘‘No!", "replace": "says: “No!"}
+{"find": "well, Mon Seigneur!”", "replace": "well, <i>Mon Seigneur!</i>”"}
+{"find": "‘“*Not my hand", "replace": "“Not my hand"}
+{"find": "three years!’’ cries", "replace": "three years!” cries"}
+{"find": "‘‘As your guardian—”", "replace": "“As your guardian—”"}

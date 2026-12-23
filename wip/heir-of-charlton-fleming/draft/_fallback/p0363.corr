@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nIN THE DEAD HAND, 357\n\n", "replace": "[[page 357]]\n\n"}
+{"find": "*¢In his absence,", "replace": "“In his absence,"}
+{"find": "attorney l'ere;", "replace": "attorney here;"}
+{"find": "the womenservants will", "replace": "the women-servants will"}
+{"find": "poor friend, e¢cetera.", "replace": "poor friend, <i>etcetera</i>."}
+{"find": "* * % * * * * * *", "replace": "[[break]]"}

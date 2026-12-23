@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "\n\nA FAIRY TALE. 21", "replace": ""}
+{"find": "CHAPTER III. A FAIRY TALE.", "replace": "# Chapter III.\n\n[[subtitle]] A Fairy Tale."}
+{"find": "NCE upon a time", "replace": "ONCE upon a time"}
+{"find": "lived ina | lovely", "replace": "lived in a lovely"}
+{"find": "sixteen. ‘The captious", "replace": "sixteen. The captious"}
+{"find": "voice; “‘and the", "replace": "voice; “and the"}
+{"find": "horrid city Flossy!", "replace": "horrid city—— Flossy!"}
+{"find": "can fall.”’", "replace": "can fall.”"}
+{"find": "“JT ain't!”", "replace": "“I ain’t!”"}
+{"find": "Princess Snowflake v", "replace": "Princess Snowflake——”"}

@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 390]]"}
+{"find": "390 TRAPPED,\n\n", "replace": ""}
+{"find": "\n\nroom. As soon as", "replace": "\n\n[[cont]] room. As soon as"}
+{"find": "with you—-wait a minute", "replace": "with you—wait a minute"}
+{"find": "shavin’’em off.", "replace": "shavin’ ’em off."}
+{"find": "never mind, I'll let you", "replace": "never mind, I’ll let you"}
+{"find": "passed. It'll be a comfort", "replace": "passed. It’ll be a comfort"}
+{"find": "Now ¢hafs what I call", "replace": "Now <i>that’s</i> what I call"}
+{"find": "mournin’ clothes, And then", "replace": "mournin’ clothes. And then"}
+{"find": "wait a minute !—and", "replace": "wait a minute!—and"}
+{"find": "sharp cards,\n\nbut if ever I met", "replace": "sharp cards, but if ever I met"}
+{"find": "mean to keep ¢hat /", "replace": "mean to keep <i>that!</i>"}
+{"find": "And we'll send you up", "replace": "And we’ll send you up"}
+{"find": "living Lord!” % * * * * * *", "replace": "living Lord!”\n\n[[break]]"}
+{"find": "in yourmemory. Thereason", "replace": "in your memory. The reason"}

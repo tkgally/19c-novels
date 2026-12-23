@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 29]]"}
+{"find": "\n\nA MAN’S LETTER. 29", "replace": ""}
+{"find": "you are going", "replace": "[[cont]] you are going"}
+{"find": "say, ‘Good-night, papa.”", "replace": "say, “Good-night, papa.”"}
+{"find": "“T listened,", "replace": "“I listened,"}
+{"find": "“6¢ Mr. Charlton,’", "replace": "“‘Mr. Charlton,’"}
+{"find": "“Dick!”’ my", "replace": "“Dick!” my"}
+{"find": "«Never mind,", "replace": "“‘Never mind,"}
+{"find": "“«Thank you,", "replace": "“‘Thank you,"}
+{"find": "you wouldn't mind,", "replace": "you wouldn’t mind,"}
+{"find": "“¢ Certainly,", "replace": "“‘Certainly,"}
+{"find": "“T need not", "replace": "“I need not"}
+{"find": "All that [have,", "replace": "All that I have,"}

@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 26]]"}
+{"find": "\n\n26 A PRINCESS OF PARIS.\n\ncarried the", "replace": "\n\n[[cont]] carried the"}
+{"find": "‘‘Oh no!", "replace": "“Oh no!"}
+{"find": "his Chief-of Staff,", "replace": "his Chief-of-Staff,"}
+{"find": "Ee enoine", "replace": "“Lenoir?”"}
+{"find": "‘‘Theman!", "replace": "“The man!"}
+{"find": "‘“Why should", "replace": "“Why should"}
+{"find": "““No one!”", "replace": "“No one!”"}
+{"find": "suddenly: ‘‘Who", "replace": "suddenly: “Who"}
+{"find": "know. ‘There is", "replace": "know. There is"}
+{"find": "and she— sometimes", "replace": "and she—sometimes"}
+{"find": "solemnly: ‘‘Last", "replace": "solemnly: “Last"}
+{"find": "that I would teil,", "replace": "that I would tell,"}

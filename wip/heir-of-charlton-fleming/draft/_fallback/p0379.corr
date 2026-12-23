@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 373]]"}
+{"find": "IN THE DARK HOUR. 873\n\n", "replace": ""}
+{"find": "\n\nbetter in this hour", "replace": "\n\n[[cont]] better in this hour"}
+{"find": "I say mo.", "replace": "I say <i>no</i>."}
+{"find": "\n\n1»?\n\n", "replace": "\n\n"}
+{"find": "“Say no more she exclaims; “let me go! It is so The words die away,", "replace": "“Say no more!” she exclaims; “let me go! It is so warm here—I am faint——” The words die away,"}
+{"find": "“T am better—let me go!”", "replace": "“I am better—let me go!”"}
+{"find": "‘“Drive fast, Johnny—it is nearly dark.” '", "replace": "“Drive fast, Johnny—it is nearly dark.”"}
+{"find": "cheerily; ‘“good-night.", "replace": "cheerily; “good-night."}
+{"find": "Ihave much to say.”", "replace": "I have much to say.”"}
+{"find": "her heart 2—she feels", "replace": "her heart?—she feels"}
+{"find": "full of pain. ‘Oh, me!", "replace": "full of pain. “Oh, me!"}
+{"find": "\n\nwarm here—I am faint——~’\n", "replace": "\n"}

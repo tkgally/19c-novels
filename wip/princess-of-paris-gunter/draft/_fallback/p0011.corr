@@ -1,0 +1,12 @@
+{"find": "A PRINCESS OF PARIS\n", "replace": "[[center]] A PRINCESS OF PARIS\n"}
+{"find": "BOOK I.\n", "replace": "# Book I.\n"}
+{"find": "ComRADES OF THE SworD.", "replace": "[[subtitle]] Comrades of the Sword."}
+{"find": "CHARTER YT:", "replace": "# Chapter I."}
+{"find": "THE LONE BASTION AT FRIBURG.", "replace": "[[subtitle]] The Lone Bastion at Friburg."}
+{"find": "‘MONSIEUR LE ComTE,", "replace": "“M<sc>onsieur le</sc> C<sc>omte</sc>,"}
+{"find": "back?”’ whispers", "replace": "back?” whispers"}
+{"find": "‘* About our usual", "replace": "“About our usual"}
+{"find": "opaque as chaos. :", "replace": "opaque as chaos."}
+{"find": "with demt-lunes protecting", "replace": "with <i>demi-lunes</i> protecting"}
+{"find": "the usual coyered-ways,", "replace": "the usual covered-ways,"}
+{"find": "are the medieval streets", "replace": "are the mediæval streets"}

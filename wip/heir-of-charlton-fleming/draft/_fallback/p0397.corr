@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 391]]"}
+{"find": "SHADDECK LIGHT. 391\n\n", "replace": ""}
+{"find": "\n\nmaternal grandparent,", "replace": "\n\n[[cont]] maternal grandparent,"}
+{"find": "He was so handsome, poor fellow, and so interesting, and it was such a pity", "replace": "He was <i>so</i> handsome, poor fellow, and <i>so</i> interesting, and it was <i>such</i> a pity"}
+{"find": "\n\n* * * * * * *\n\n", "replace": "\n\n[[break]]\n\n"}
+{"find": "when Richard F french,", "replace": "when Richard Ffrench,"}
+{"find": "that other world, ‘the world", "replace": "that other world, “the world"}
+{"find": "CHAPTER XVI.\n\nSHADDECK LIGHT.", "replace": "[[break]]\n\n# Chapter XVI.\n\n[[subtitle]] Shaddeck Light."}
+{"find": "\n\nbrown drifts through", "replace": "\n\nA GUSTY November day. Dead leaves swirl in wild brown drifts through"}

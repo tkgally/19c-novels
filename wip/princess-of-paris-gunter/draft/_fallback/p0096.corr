@@ -1,0 +1,24 @@
+{"find": "[[page ?]]", "replace": "[[page 90]]"}
+{"find": "go A PRINCESS OF PARIS.\n\n", "replace": ""}
+{"find": "city’s streets", "replace": "[[cont]] city’s streets"}
+{"find": "Crevecceur, one", "replace": "Crevecœur, one"}
+{"find": "beforeseen", "replace": "before seen"}
+{"find": "Crevecceur, has", "replace": "Crevecœur, has"}
+{"find": "hisneck,", "replace": "his neck,"}
+{"find": "““You", "replace": "“You"}
+{"find": "toa house", "replace": "to a house"}
+{"find": "“* Dead!—my", "replace": "“Dead!—my"}
+{"find": "Crevecoeur", "replace": "Crevecœur"}
+{"find": "““Of course", "replace": "“Of course"}
+{"find": "‘‘but very", "replace": "“but very"}
+{"find": "Crevecceur has ‘been very sick;", "replace": "Crevecœur has been very sick,"}
+{"find": "‘‘Pish!", "replace": "“Pish!"}
+{"find": "‘‘I am", "replace": "“I am"}
+{"find": "“* Diable!", "replace": "“<i>Diable!</i>"}
+{"find": "dead!”’", "replace": "dead!”"}
+{"find": "‘‘But he", "replace": "“But he"}
+{"find": "‘‘However,", "replace": "“However,"}
+{"find": "‘‘Raymond,", "replace": "“Raymond,"}
+{"find": "alwaysliked", "replace": "always liked"}
+{"find": "convent.’", "replace": "convent.”"}
+{"find": "thisa pair", "replace": "this a pair"}

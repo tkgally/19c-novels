@@ -1,0 +1,23 @@
+{"find": "[[page ?]]", "replace": "[[page 79]]"}
+{"find": "A PRINCESS OF PARIS. 79\n\n", "replace": ""}
+{"find": "grand monde,", "replace": "<i>grand monde</i>,"}
+{"find": "Zowis @or,", "replace": "<i>louis d’or</i>,"}
+{"find": "hera proper", "replace": "her a proper"}
+{"find": "protegé— his", "replace": "protégé—his"}
+{"find": "Seégneur,", "replace": "<i>Seigneur</i>,"}
+{"find": "*“Mon Dieu!”", "replace": "“Mon Dieu!”"}
+{"find": "‘‘You talk", "replace": "“You talk"}
+{"find": "ages.”’", "replace": "ages.”"}
+{"find": "‘‘Send Colonel", "replace": "“Send Colonel"}
+{"find": "‘‘D’Arnac,", "replace": "“D’Arnac,"}
+{"find": "““You mean", "replace": "“You mean"}
+{"find": "““Ves!—Answer", "replace": "“Yes!—Answer"}
+{"find": "‘‘Then, as", "replace": "“Then, as"}
+{"find": "Madenaoiselle", "replace": "Mademoiselle"}
+{"find": "‘*And afterwards?”’", "replace": "“And afterwards?”"}
+{"find": "Housed’Arnac.””", "replace": "House d’Arnac.”"}
+{"find": "‘‘My God!", "replace": "“My God!"}
+{"find": "““T think", "replace": "“I think"}
+{"find": "‘‘as a very", "replace": "“as a very"}
+{"find": "Iam delighted", "replace": "I am delighted"}
+{"find": "\n\nr", "replace": ""}

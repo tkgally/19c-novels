@@ -1,0 +1,18 @@
+{"find": "[[page ?]]\n\n198 A PRINCESS OF PARIS,", "replace": "[[page 198]]"}
+{"find": "pleasure, on Seigneur,”", "replace": "pleasure, <i>Mon Seigneur</i>,”"}
+{"find": "thinks: ‘‘On the stage", "replace": "thinks: “On the stage"}
+{"find": "a negro princess than", "replace": "a negro <i>princess</i> than"}
+{"find": "the zodlesse died", "replace": "the <i>noblesse</i> died"}
+{"find": "tact: ‘‘Now you", "replace": "tact: “Now you"}
+{"find": "the convent.”’", "replace": "the convent.”"}
+{"find": "for me?’ cries", "replace": "for me?” cries"}
+{"find": "‘‘Do you wish", "replace": "“Do you wish"}
+{"find": "seclusion forevens", "replace": "seclusion forever?”"}
+{"find": "‘*Oh,” answers", "replace": "“Oh,” answers"}
+{"find": "‘‘a year or two", "replace": "“a year or two"}
+{"find": "we'll bring", "replace": "we’ll bring"}
+{"find": "‘*Tmpossible—I have no dot/”’", "replace": "“Impossible—I have no <i>dot!</i>”"}
+{"find": "‘“Monsieur de Villars", "replace": "“Monsieur de Villars"}
+{"find": "me—to whom?”", "replace": "me—to <i>whom?</i>”"}
+{"find": "face—‘‘ro wHom?” | She", "replace": "face—“<sc>to whom</sc>?” She"}
+{"find": "and grow. pale—", "replace": "and grow pale—"}

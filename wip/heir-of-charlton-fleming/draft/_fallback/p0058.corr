@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 52]]"}
+{"find": "52 AFTER BREAKFAST,\n\n", "replace": ""}
+{"find": "selle—he was", "replace": "[[cont]] selle—he was"}
+{"find": "shade of ‘annoyance", "replace": "shade of annoyance"}
+{"find": "says Vera. — “T said", "replace": "says Vera. “I said"}
+{"find": "and fe said", "replace": "and <i>he</i> said"}
+{"find": "hand. ‘Here is", "replace": "hand. “Here is"}
+{"find": "I ama milliner", "replace": "I am a milliner"}
+{"find": "artistic tastes.’", "replace": "artistic tastes.”"}
+{"find": "** But where", "replace": "“But where"}
+{"find": "elbow, ‘“‘you are", "replace": "elbow, “you are"}
+{"find": "into, @ da Lady Audley?", "replace": "into, <i>à la</i> Lady Audley?"}
+{"find": "My sister -—she is", "replace": "My sister—she is"}
+{"find": "nonsense sometimes, Indeed", "replace": "nonsense sometimes. Indeed"}
+{"find": "of COUTse. © :", "replace": "of course.”"}

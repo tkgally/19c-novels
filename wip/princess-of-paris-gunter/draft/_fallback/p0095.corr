@@ -1,0 +1,9 @@
+{"find": "BOOK II.", "replace": "# Book II."}
+{"find": "Tue SpecuLaTion 1n Beauty.", "replace": "[[subtitle]] The Speculation in Beauty."}
+{"find": "CHAPTER VIII. COUSIN CHARLIE.", "replace": "# Chapter VIII.\n\n[[subtitle]] Cousin Charlie."}
+{"find": "So 17 comes", "replace": "So <sc>it</sc> comes"}
+{"find": "AMusguetaires Woirs,", "replace": "<i>Musquetaires Noirs</i>,"}
+{"find": "congratulated\n\nwith great", "replace": "congratulated with great"}
+{"find": "isa large", "replace": "is a large"}
+{"find": "viva", "replace": "<i>viva</i>"}
+{"find": "‘‘run away", "replace": "“run away"}

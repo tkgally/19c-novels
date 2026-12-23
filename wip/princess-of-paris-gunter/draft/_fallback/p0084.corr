@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 78]]"}
+{"find": "78 A PRINCESS OF PARIS.\n\n", "replace": ""}
+{"find": "between his clinched", "replace": "[[cont]] between his clinched"}
+{"find": "‘‘Though", "replace": "“Though"}
+{"find": "I'll teach", "replace": "I’ll teach"}
+{"find": "FortSt. Peter.", "replace": "Fort St. Peter."}
+{"find": "‘*Three months", "replace": "“Three months"}
+{"find": "honor— that", "replace": "honor—that"}
+{"find": "Iam going", "replace": "I am going"}
+{"find": "twentyeight", "replace": "twenty-eight"}
+{"find": "ina coach", "replace": "in a coach"}
+{"find": "bon bons,", "replace": "<i>bon bons</i>,"}
+{"find": "‘‘We must", "replace": "“We must"}

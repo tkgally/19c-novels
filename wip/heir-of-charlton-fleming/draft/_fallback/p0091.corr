@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 85]]"}
+{"find": "THE END OF THE FAIRY TALE. 85\n\n", "replace": ""}
+{"find": "not these pink roses", "replace": "[[cont]]not these pink roses"}
+{"find": "on poot Captain Dick.” Dot's elfish", "replace": "on poor Captain Dick.” Dot’s elfish"}
+{"find": "CHAPTER X. THE END OF THE FAIRY TALE.", "replace": "# Chapter X.\n\n[[subtitle]] The End of the Fairy Tale."}
+{"find": "29) LOOM has fallen upon the Charlton household. It W} is so dark at half-past six, the dinner hour, that Waa they are forced to light the gas.", "replace": "GLOOM has fallen upon the Charlton household. It is so dark at half-past six, the dinner hour, that they are forced to light the gas."}
+{"find": "sipping vewve cliquot, as though", "replace": "sipping <i>veuve cliquot</i>, as though"}

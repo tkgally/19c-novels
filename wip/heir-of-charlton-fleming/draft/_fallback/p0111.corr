@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 105]]"}
+{"find": "SHADDECK LIGHT. 105\n\n", "replace": ""}
+{"find": "sents her refusal.", "replace": "[[cont]]sents her refusal."}
+{"find": "Richard Ffrench. Ae is in earnest;", "replace": "Richard Ffrench. <i>He</i> is in earnest;"}
+{"find": "thunder-storm., There", "replace": "thunder-storm. There"}
+{"find": "\n\n5", "replace": ""}

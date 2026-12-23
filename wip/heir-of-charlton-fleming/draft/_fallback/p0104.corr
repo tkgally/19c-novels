@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 98]]"}
+{"find": "98 THE END OF THE FAIRY TALE.\n\n", "replace": ""}
+{"find": "check-book, if you", "replace": "[[cont]]check-book, if you"}
+{"find": "farewell to you.”", "replace": "farewell to <i>you</i>.”"}
+{"find": "by Jove I am sorry 2", "replace": "by Jove I am sorry——”"}
+{"find": "‘“Then good-by,", "replace": "“Then good-by,"}

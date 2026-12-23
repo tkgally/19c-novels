@@ -1,0 +1,30 @@
+{"find": "[[page ?]]", "replace": "[[page 93]]"}
+{"find": "A PRINCESS OF PARIS. 93\n\n", "replace": ""}
+{"find": "‘*But", "replace": "“But"}
+{"find": "‘‘Well, I.have", "replace": "“Well, I have"}
+{"find": "“*In what", "replace": "“In what"}
+{"find": "“*T have", "replace": "“I have"}
+{"find": "Les Filles de la Cron!”", "replace": "<i>Les Filles de la Croix!</i>”"}
+{"find": "“* Morbleu!”", "replace": "“<i>Morbleu!</i>”"}
+{"find": "‘‘that is", "replace": "“that is"}
+{"find": "** Precisely!", "replace": "“Precisely!"}
+{"find": "‘L’ Assumption or Saint Cyr.", "replace": "‘<i>L’Assumption</i> or <i>Saint Cyr</i>."}
+{"find": "‘What?", "replace": "“What?"}
+{"find": "She's brazen", "replace": "She’s brazen"}
+{"find": "Crevecceur.", "replace": "Crevecœur."}
+{"find": "‘‘she told", "replace": "“she told"}
+{"find": "‘‘She told me’’— here", "replace": "“She told me”—here"}
+{"find": "superior of Les Filles de la Croix has", "replace": "superior of <i>Les Filles de la Croix</i> has"}
+{"find": "“Tn that", "replace": "“In that"}
+{"find": "‘‘piease", "replace": "“please"}
+{"find": "‘‘Just sit", "replace": "“Just sit"}
+{"find": "*‘T am", "replace": "“I am"}
+{"find": "“Mon Dieu! Would", "replace": "“<i>Mon Dieu!</i> Would"}
+{"find": "‘‘Youmeantfor", "replace": "“You meant for"}
+{"find": "spirit.””.", "replace": "spirit.”"}
+{"find": "“Te Duc", "replace": "“Le Duc"}
+{"find": "her dor.”", "replace": "her <i>dot</i>.”"}
+{"find": "“Mon Dieu! You", "replace": "“<i>Mon Dieu!</i> You"}
+{"find": "myself!’’", "replace": "myself!”"}
+{"find": "adieux.", "replace": "<i>adieux</i>."}
+{"find": "\n\n”", "replace": ""}

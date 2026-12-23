@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 49]]"}
+{"find": "A PRINCESS OF PARIS. 49\n\n", "replace": ""}
+{"find": "he whispered.", "replace": "[[cont]] he whispered."}
+{"find": "Didn't her maid", "replace": "Didn’t her maid"}
+{"find": "German ‘outposts.", "replace": "German outposts."}
+{"find": "‘* With my brain", "replace": "“With my brain"}
+{"find": "“‘T turned", "replace": "“I turned"}
+{"find": "“**T’ll not", "replace": "“‘I’ll not"}
+{"find": "in the light\n\n- coming from", "replace": "in the light coming from"}
+{"find": "‘“By four", "replace": "“By four"}
+{"find": "ex route for Paris", "replace": "<i>en route</i> for Paris"}
+{"find": "“Tt was late", "replace": "“It was late"}
+{"find": "save my money, Up I", "replace": "save my money. Up I"}

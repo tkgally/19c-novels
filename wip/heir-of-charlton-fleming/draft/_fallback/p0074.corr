@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 68]]"}
+{"find": "68 BY THE LIGHT OF THE MOON.\n\n", "replace": ""}
+{"find": "is a fine fellow too—", "replace": "[[cont]] is a fine fellow too—"}
+{"find": "and the day will come\n", "replace": "and the day will come——”\n"}
+{"find": "\n”\n\n", "replace": "\n"}
+{"find": "if he cared forme I", "replace": "if he cared for me I"}
+{"find": "belong to any Onercisens", "replace": "belong to any one else.”"}
+{"find": "““My brave, loyal Nelly!”", "replace": "“My brave, loyal Nelly!”"}

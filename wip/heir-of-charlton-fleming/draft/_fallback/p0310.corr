@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 304]]"}
+{"find": "\n\n304. “WE FELL OUT, MY WIFE AND J,”", "replace": ""}
+{"find": "\nMrs. De Vigne,", "replace": "\n[[cont]] Mrs. De Vigne,"}
+{"find": "“‘T have met", "replace": "“I have met"}
+{"find": "says, ina voice", "replace": "says, in a voice"}
+{"find": "colonel—Ais has", "replace": "colonel—<i>his</i> has"}
+{"find": "\nSoVieranl\n", "replace": "\n“Vera!”\n"}
+{"find": "““T wish to see", "replace": "“I wish to see"}
+{"find": "I must see you!”", "replace": "I <i>must</i> see you!”"}
+{"find": "eyes; ‘I must", "replace": "eyes; “I must"}

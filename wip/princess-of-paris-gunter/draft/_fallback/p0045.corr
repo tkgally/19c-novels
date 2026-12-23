@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 39]]"}
+{"find": "A PRINCESS OF PARIS. 39\n\n", "replace": ""}
+{"find": "should take no more journeys", "replace": "[[cont]] should take no more journeys"}
+{"find": "‘*Then she forwarded", "replace": "“Then she forwarded"}
+{"find": "‘‘Every time", "replace": "“Every time"}
+{"find": "‘* After a few days", "replace": "“After a few days"}
+{"find": "mother-ofpearl", "replace": "mother-of-pearl"}
+{"find": "Have I not rank?", "replace": "Have I not <i>rank</i>?"}
+{"find": "My UNCLE IS THE GREATEST BANKER IN THE WORLD!", "replace": "M<sc>y uncle is the greatest banker in the world</sc>!"}
+{"find": "‘*At which", "replace": "“At which"}
+{"find": "Bankersand the", "replace": "Bankers and the"}
+{"find": "‘“*But Hilda", "replace": "“But Hilda"}

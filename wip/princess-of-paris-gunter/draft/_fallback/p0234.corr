@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 228]]"}
+{"find": "\n\n228 A PRINCESS OF PARIS.\n\n", "replace": "\n\n"}
+{"find": "“‘Parbleu!” remarks", "replace": "“<i>Parbleu!</i>” remarks"}
+{"find": "baron, ‘‘Mine host", "replace": "baron, “Mine host"}
+{"find": "nonchalantly: ‘* Pay", "replace": "nonchalantly: “Pay"}
+{"find": "with the canaille. Let", "replace": "with the <i>canaille</i>. Let"}
+{"find": "thousand /zvres on", "replace": "thousand <i>livres</i> on"}
+{"find": "carelessly: ‘‘By Saint", "replace": "carelessly: “By Saint"}
+{"find": "‘““That is impossible", "replace": "“That is impossible"}
+{"find": "**Very well;", "replace": "“Very well;"}
+{"find": "‘*Not for five thousand dures /”’ cries", "replace": "“Not for five thousand <i>livres!</i>” cries"}
+{"find": "remarks; ‘‘Your ball", "replace": "remarks; “Your ball"}
+{"find": "have torun forward andthen run", "replace": "have to run forward and then run"}
+{"find": "It wouLp BE CONTRARY TO THE LAWS oF Gop!”", "replace": "I<sc>t would be contrary to the laws of</sc> G<sc>od</sc>!”"}
+{"find": "‘“Then see me break the Jaws of God!", "replace": "“Then see me break the laws of God!"}

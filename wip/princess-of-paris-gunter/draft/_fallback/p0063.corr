@@ -1,0 +1,25 @@
+{"find": "[[page ?]]", "replace": "[[page 57]]"}
+{"find": "A PRINCESS OF PARIS. ; 57\n\n", "replace": ""}
+{"find": "uosity of youth: ‘‘I wish", "replace": "[[cont]] uosity of youth: “I wish"}
+{"find": "“* And it shall be!”’", "replace": "“And it shall be!”"}
+{"find": "‘‘Justice", "replace": "“Justice"}
+{"find": "servant!’”’", "replace": "servant!”"}
+{"find": "‘* Major Dillon", "replace": "“Major Dillon"}
+{"find": "acourt martial", "replace": "a court martial"}
+{"find": "an aide-de-camp,", "replace": "an <i>aide-de-camp</i>,"}
+{"find": "‘‘Write instantly", "replace": "“Write instantly"}
+{"find": "no, Colonel O’Brien", "replace": "no, <i>Colonel</i> O’Brien"}
+{"find": "** Colonel?’’", "replace": "“Colonel?”"}
+{"find": "““Of course—you’re a colonel—did the Irishman not do as well as you?”’", "replace": "“Of course—you’re a colonel—did the Irishman not do as well as you?”"}
+{"find": "‘‘From your account", "replace": "“From your account"}
+{"find": "‘“Only", "replace": "“Only"}
+{"find": "‘‘’ The Count", "replace": "“The Count"}
+{"find": "Alsace;”’", "replace": "Alsace;”"}
+{"find": "‘‘Make an order", "replace": "“Make an order"}
+{"find": "‘‘Will", "replace": "“Will"}
+{"find": "‘‘Now Lam", "replace": "“Now I am"}
+{"find": "‘* Except Lanty!”’", "replace": "“Except Lanty!”"}
+{"find": "‘‘This releases", "replace": "“This releases"}
+{"find": "‘‘When you left", "replace": "“When you left"}
+{"find": "peachy. tee:", "replace": "“Very!”"}
+{"find": "\n\nt", "replace": ""}

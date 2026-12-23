@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\n112 A PRINCESS OF PARIS.\n\n‘Monsieur", "replace": "[[page 112]]\n\n“Monsieur"}
+{"find": "‘Though", "replace": "Though"}
+{"find": "mea", "replace": "me a"}
+{"find": "Sfireté,", "replace": "Sûreté,"}
+{"find": "‘‘There", "replace": "“There"}
+{"find": "‘* Have", "replace": "“Have"}
+{"find": "‘Ves, Monsieur d’Argenson.”’ pane W here?", "replace": "“Yes, Monsieur d’Argenson.”\n\n“Where?”"}
+{"find": "“‘Tt", "replace": "“It"}
+{"find": "neverseen", "replace": "never seen"}
+{"find": "““Vou", "replace": "“You"}
+{"find": "‘‘I", "replace": "“I"}
+{"find": "his congé to", "replace": "his <i>congé</i> to"}

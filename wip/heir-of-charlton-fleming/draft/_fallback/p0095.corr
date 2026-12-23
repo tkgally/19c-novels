@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 89]]"}
+{"find": "THE END OF THE FAIRY TAL. 89\n\n", "replace": ""}
+{"find": "exclaims. ‘You look", "replace": "exclaims. “You look"}
+{"find": "coming close. ‘Poor dear", "replace": "coming close. “Poor dear"}
+{"find": "month after month,", "replace": "month <i>after</i> month,"}

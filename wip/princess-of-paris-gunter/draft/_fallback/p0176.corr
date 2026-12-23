@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 170]]"}
+{"find": "\n\n170 A PRINCESS OF PARIS,\n\nthe Spanish", "replace": "\n\n[[cont]] the Spanish"}
+{"find": "opera and the cafés permit", "replace": "opera and the <i>cafés</i> permit"}
+{"find": "all the fé¢es and joyance", "replace": "all the <i>fêtes</i> and joyance"}
+{"find": "and the chateaux of the xodblesse.", "replace": "and the <i>chateaux</i> of the <i>noblesse</i>."}
+{"find": "But the fermiers généraux are", "replace": "But the <i>fermiers généraux</i> are"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 27]]"}
+{"find": "\n\nA MANS LETTER. 27", "replace": ""}
+{"find": "wind-beaten, mudsplashed city", "replace": "wind-beaten, mud-splashed city"}
+{"find": "lies before\n", "replace": "lies before——\n"}
+{"find": "a repturous hug,", "replace": "a rapturous hug,"}
+{"find": "GHAP TER: LY. AMON S (ET TER.", "replace": "# Chapter IV.\n\n[[subtitle]] A Man’s Letter."}
+{"find": "From Captain Richard Ffrench to Dr. Emil Englehart.", "replace": "[[center]] <i>From Captain Richard Ffrench to Dr. Emil Englehart.</i>"}
+{"find": "m| ND so,", "replace": "AND so,"}
+{"find": "St. j/ Petersburg,", "replace": "St. Petersburg,"}
+{"find": "water-spcut,", "replace": "water-spout,"}

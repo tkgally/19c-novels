@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n330 HUSBAND AND WIFE,\n\n", "replace": "[[page 330]]\n\n"}
+{"find": "stately, dark-eyed", "replace": "[[cont]] stately, dark-eyed"}
+{"find": "‘“Beautiful Blue Danube”’", "replace": "“Beautiful Blue Danube”"}
+{"find": "passes ovet his face.", "replace": "passes over his face."}
+{"find": "‘have I come", "replace": "“have I come"}
+{"find": "rapidly. . He stands", "replace": "rapidly. He stands"}
+{"find": "‘‘dancers dancing", "replace": "“dancers dancing"}
+{"find": "woman-servant vassing through", "replace": "woman-servant passing through"}
+{"find": "‘Is she housekeeper", "replace": "“Is she housekeeper"}
+{"find": "“Lord above!’’", "replace": "“Lord above!”"}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\n360 IN THE DEAD HAND,\n\n", "replace": "[[page 360]]\n\n"}
+{"find": "ond morning dawns.", "replace": "[[cont]] ond morning dawns."}
+{"find": "to little. <A man", "replace": "to little. A man"}
+{"find": "for the stableboy,", "replace": "for the stable-boy,"}
+{"find": "about seven o'clock,", "replace": "about seven o’clock,"}
+{"find": "the summerhouse searched,", "replace": "the summer-house searched,"}
+{"find": "to light then. ‘The robbery", "replace": "to light then. The robbery"}
+{"find": "Mr. Charlton's step-son,", "replace": "Mr. Charlton’s step-son,"}
+{"find": "But he was at the house,", "replace": "But he <i>was</i> at the house,"}
+{"find": "How this/last fact", "replace": "How this last fact"}
+{"find": "the only one to profit by her death!", "replace": "<i>the only one to profit by her death!</i>"}
+{"find": "Suspicion —that most awful thing that can look out of human eyes— suspicion", "replace": "<i>Suspicion</i>—that most awful thing that can look out of human eyes—suspicion"}

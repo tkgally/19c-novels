@@ -1,0 +1,19 @@
+{"find": "[[page ?]]", "replace": "[[page 50]]"}
+{"find": "50 A PRINCESS OF PARIS,\n\n", "replace": ""}
+{"find": "Commissary General’s", "replace": "[[cont]] Commissary General’s"}
+{"find": "‘¢« What makes", "replace": "“‘What makes"}
+{"find": "‘“‘* Why,", "replace": "“‘Why,"}
+{"find": "“* Vou know", "replace": "“‘You know"}
+{"find": "‘“* No;", "replace": "“‘No;"}
+{"find": "“¢Then, what", "replace": "“‘Then, what"}
+{"find": "““¢Oh! from", "replace": "“‘Oh! from"}
+{"find": "ever met,", "replace": "ever met.’"}
+{"find": "‘*<Oh yes!’", "replace": "“‘Oh yes!’"}
+{"find": "“¢Then let me", "replace": "“‘Then let me"}
+{"find": "in’ the coach", "replace": "in the coach"}
+{"find": "““« That’s", "replace": "“‘That’s"}
+{"find": "“*But, divil", "replace": "“But, divil"}
+{"find": "‘I'll try", "replace": "‘I’ll try"}
+{"find": "‘“‘Here an idea", "replace": "“Here an idea"}
+{"find": "Isent him", "replace": "I sent him"}
+{"find": "‘But he was", "replace": "“But he was"}

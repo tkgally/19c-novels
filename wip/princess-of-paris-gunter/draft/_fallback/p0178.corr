@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 172]]"}
+{"find": "\n\n17,2 AY PRINCESS, ‘OF PARIS,\n\n‘Invented", "replace": "\n\n“Invented"}
+{"find": "‘Invented by you!”’ laughs", "replace": "“Invented by you!” laughs"}
+{"find": "D’Arnac. ‘‘Have you", "replace": "D’Arnac. “Have you"}
+{"find": "‘*T have always", "replace": "“I have always"}
+{"find": "babbles on: ‘‘How do you like my new'apartments?”’", "replace": "babbles on: “How do you like my new apartments?”"}
+{"find": "‘‘Magnificent! Astounding!’’", "replace": "“Magnificent! Astounding!”"}
+{"find": "‘*How can you", "replace": "“How can you"}
+{"find": "‘How? Because,", "replace": "“How? Because,"}
+{"find": "only the Procureur du Roy, but", "replace": "only the <i>Procureur du Roy</i>, but"}
+{"find": "hundred thousand livres'—and,", "replace": "hundred thousand <i>livres</i>’—and,"}
+{"find": "‘*You—a banker!” ejaculates Raymond, very much astonished,", "replace": "“You—a banker!” ejaculates Raymond, very much astonished."}
+{"find": "Prince de Conti's promise", "replace": "Prince de Conti’s promise"}
+{"find": "be called ‘‘a first-class", "replace": "be called “a first-class"}
+{"find": "advice,” 7. ¢., the power", "replace": "advice,” <i>i. e.</i>, the power"}
+{"find": "general longheadedness, that", "replace": "general long-headedness, that"}
+{"find": "his guest: ‘‘I have", "replace": "his guest: “I have"}

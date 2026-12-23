@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 40]]"}
+{"find": "49 A PRINCESS OF PARIS,\n\n", "replace": ""}
+{"find": "As his opponent", "replace": "[[cont]] As his opponent"}
+{"find": "‘*Sometimes I", "replace": "“Sometimes I"}
+{"find": "““This time", "replace": "“This time"}
+{"find": "officers— dashing", "replace": "officers—dashing"}
+{"find": "“*So a few", "replace": "“So a few"}
+{"find": "Have yeno", "replace": "Have ye no"}
+{"find": "“** No!’", "replace": "“‘No!’"}
+{"find": "“** Done!’", "replace": "“‘Done!’"}
+{"find": "‘Tn five minutes", "replace": "“In five minutes"}
+{"find": "““* Now! cried I,", "replace": "“‘<i>Now!</i>’ cried I,"}
+{"find": "‘“‘Me impetuosity", "replace": "“Me impetuosity"}
+{"find": "“NEITHER HE DID!", "replace": "“N<sc>either he did</sc>!"}

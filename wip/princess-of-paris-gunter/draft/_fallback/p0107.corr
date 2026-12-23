@@ -1,0 +1,22 @@
+{"find": "[[page ?]]\n\nA PRINCESS OF PARIS. IOI\n\nThen", "replace": "[[page 101]]\n\nThen"}
+{"find": "‘‘Tell me, did I rave about ¢zs 2”", "replace": "“Tell me, did I rave about <i>this</i>?”"}
+{"find": "““No,”", "replace": "“No,”"}
+{"find": "‘‘She", "replace": "“She"}
+{"find": "‘‘You", "replace": "“You"}
+{"find": "Parabére,", "replace": "Parabère,"}
+{"find": "‘‘Have", "replace": "“Have"}
+{"find": "*“‘T mean", "replace": "“I mean"}
+{"find": "And _ her facile", "replace": "And her façile"}
+{"find": "‘‘Pish!", "replace": "“Pish!"}
+{"find": "paper,’", "replace": "paper,”"}
+{"find": "““which", "replace": "“which"}
+{"find": "as - she", "replace": "as she"}
+{"find": "Address Monsieur Poisson, Rue Dauphin, Paris.", "replace": "<blockquote>\n<i>Address Monsieur Poisson,</i>\n[[center]] <i>Rue Dauphin,</i>\n[[right]] <i>Paris.</i>\n</blockquote>"}
+{"find": "‘Poisson!", "replace": "“Poisson!"}
+{"find": "‘‘The", "replace": "“The"}
+{"find": "Le Frangais,”", "replace": "Le Français,”"}
+{"find": "‘‘He’s", "replace": "“He’s"}
+{"find": "roles.", "replace": "rôles."}
+{"find": "*“*Crispin!’", "replace": "“‘Crispin!’"}
+{"find": "““T'll", "replace": "“I’ll"}
+{"find": "it.”’", "replace": "it.”"}

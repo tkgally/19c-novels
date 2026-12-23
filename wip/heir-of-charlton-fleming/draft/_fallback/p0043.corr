@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 37]]"}
+{"find": "\n\nBEFORE BREAKFAST. 37", "replace": ""}
+{"find": "go out in you,", "replace": "[[cont]] go out in you,"}
+{"find": "“Tam going out,”", "replace": "“<i>I</i> am going out,”"}
+{"find": "It isa strong", "replace": "It is a strong"}
+{"find": "looks at him, He", "replace": "looks at him. He"}
+{"find": "holds outhishand. ‘Come,’ he says, and she goes.,", "replace": "holds out his hand. “Come,” he says, and she goes."}
+{"find": "“JT wonder what", "replace": "“I wonder what"}
+{"find": "Dot willdo?", "replace": "Dot will do?"}
+{"find": "go fora sail.", "replace": "go for a sail."}
+{"find": "of des convenances as", "replace": "of <i>les convenances</i> as"}
+{"find": "he is very good-looking,", "replace": "he is <i>very</i> good-looking,"}

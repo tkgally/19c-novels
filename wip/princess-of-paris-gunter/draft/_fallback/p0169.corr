@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 163]]"}
+{"find": "\n\nA PRINCESS OF PARIS. 163\n\nnoisy", "replace": "\n\n[[cont]] noisy"}
+{"find": "himself: ‘‘Diadle / who", "replace": "himself: “<i>Diable</i>! who"}
+{"find": "talked about.) ‘‘If so,", "replace": "talked about.) “If so,"}
+{"find": "years of Raymond's absence", "replace": "years of Raymond’s absence"}
+{"find": "He had spent everything on himself", "replace": "He had spent <i>everything</i> on himself"}
+{"find": "sycophants, and zothing on his", "replace": "sycophants, and <i>nothing</i> on his"}
+{"find": "He hadrented out", "replace": "He had rented out"}
+{"find": "France to the fermiers généraux, who", "replace": "France to the <i>fermiers généraux</i>, who"}
+{"find": "Germans, und¢er Bismarck", "replace": "Germans, under Bismarck"}

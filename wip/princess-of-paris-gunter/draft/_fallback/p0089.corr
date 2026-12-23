@@ -1,0 +1,16 @@
+{"find": "[[page ?]]", "replace": "[[page 83]]"}
+{"find": "A PRINCESS OF PARIS. F 83\n\n", "replace": ""}
+{"find": "**To go", "replace": "“To go"}
+{"find": "‘‘They say", "replace": "“They say"}
+{"find": "‘Shure", "replace": "“Shure"}
+{"find": "Catholic!”’", "replace": "Catholic!”"}
+{"find": "‘‘Faith, my", "replace": "“Faith, my"}
+{"find": "*“Impossible!", "replace": "“Impossible!"}
+{"find": "officer. in the French Scimvice.”", "replace": "officer in the French service.”"}
+{"find": "Duke's report", "replace": "Duke’s report"}
+{"find": "goto Paris", "replace": "go to Paris"}
+{"find": "*** Never mind", "replace": "“‘Never mind"}
+{"find": "entre nous.", "replace": "<i>entre nous</i>."}
+{"find": "won't have", "replace": "won’t have"}
+{"find": "‘¢* Faith,", "replace": "“‘Faith,"}
+{"find": "“*1Do you", "replace": "“‘Do you"}

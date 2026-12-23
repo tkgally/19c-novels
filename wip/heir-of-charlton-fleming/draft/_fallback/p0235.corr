@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nVERA. 229\n\nuncovers, and passes", "replace": "[[page 229]]\n\n[[cont]] uncovers, and passes"}
+{"find": "blanc de perle", "replace": "<i>blanc de perle</i>"}
+{"find": "“How long you have kept me waiting,\n\n”\n\nshe says, querulously, ‘and good gracious!", "replace": "“How long you have kept me waiting,” she says, querulously, “and good gracious!"}
+{"find": "you are ill?”’", "replace": "you are ill?”"}
+{"find": "“Tam not ill,”", "replace": "“I am not ill,”"}
+{"find": "Whereis Mr. Fanshawe?”", "replace": "Where is Mr. Fanshawe?”"}
+{"find": "“He keeps me waiting,", "replace": "“<i>He</i> keeps me waiting,"}
+{"find": "still querulously. ‘Oh!", "replace": "still querulously. “Oh!"}

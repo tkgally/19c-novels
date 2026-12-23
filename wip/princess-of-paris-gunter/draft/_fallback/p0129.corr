@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\nA PRINCESS OF PARIS. 123\n\nme", "replace": "[[page 123]]\n\n[[cont]] me"}
+{"find": "D'Argenson", "replace": "D’Argenson"}
+{"find": "Madame.O’Brien", "replace": "Madame O’Brien"}
+{"find": "circumstances?””", "replace": "circumstances?”"}
+{"find": "‘“* There", "replace": "“There"}
+{"find": "powerfol ie", "replace": "powerful!”"}
+{"find": "‘Thank you for your advice!””", "replace": "“Thank you for your advice!”"}
+{"find": "You're", "replace": "You’re"}
+{"find": "“Ves;", "replace": "“Yes;"}
+{"find": "you!’’", "replace": "you!”"}
+{"find": "‘‘Has", "replace": "“Has"}
+{"find": "GHA BRI:\n\nTHE PIE OF THE PRINCE DE CONTI.", "replace": "# Chapter XI.\n[[subtitle]] The Pie of the Prince de Conti."}
+{"find": "A FEW MOMENTS", "replace": "A <sc>few moments</sc>"}
+{"find": "“Moncrief", "replace": "Moncrief"}
+{"find": "business, He thinks: ‘‘Now", "replace": "business. He thinks: “Now"}

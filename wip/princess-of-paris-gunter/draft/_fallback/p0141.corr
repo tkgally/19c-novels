@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\nAc PRINCESS OF | PARIS, 135\n\n", "replace": "[[page 135]]\n\n"}
+{"find": "However, Cousin Charlie", "replace": "[[cont]] However, Cousin Charlie"}
+{"find": "remarking: ‘‘If we", "replace": "remarking: “If we"}
+{"find": "“Sapristi! how", "replace": "“<i>Sapristi!</i> how"}
+{"find": "“* Parbleu! I", "replace": "“<i>Parbleu!</i> I"}
+{"find": "‘“*Then give", "replace": "“Then give"}
+{"find": "‘*With pleasure! ’’", "replace": "“With pleasure!”"}
+{"find": "‘* This will teach", "replace": "“This will teach"}
+{"find": "De Conti’s\n\npicts", "replace": "De Conti’s pie!”\n\n[[break]]"}
+{"find": "CHAPTER XII. THE ELOPEMENT FROM DES CAPUCINES,", "replace": "# Chapter XII.\n\n[[subtitle]] The Elopement from Des Capucines."}
+{"find": "THE OBJECT of these", "replace": "T<sc>he object</sc> of these"}
+{"find": "leaving the _ office", "replace": "leaving the office"}
+{"find": "‘““VYou have seen", "replace": "“You have seen"}
+{"find": "says, ‘‘as you", "replace": "says, “as you"}

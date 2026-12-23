@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 182]]"}
+{"find": "\n\n182 A PRINCESS OF PARIS,\n\nnotable", "replace": "\n\n[[cont]] notable"}
+{"find": "and says: ‘‘There!", "replace": "and says: “There!"}
+{"find": "““Who?”’", "replace": "“Who?”"}
+{"find": "**Monsieur Lass!”’", "replace": "“Monsieur Lass!”"}
+{"find": "“*No! where?”", "replace": "“No! where?”"}
+{"find": "see the ‘‘Uncle Johnny”", "replace": "see the “Uncle Johnny”"}
+{"find": "““There! The tall", "replace": "“There! The tall"}
+{"find": "eyes. ‘The one standing", "replace": "eyes. The one standing"}
+{"find": "Monsieur d’Orleans!”’", "replace": "Monsieur d’Orleans!”"}
+{"find": "‘* Morbleu!”’ remarks the Prince. ‘‘Even old", "replace": "“<i>Morbleu</i>!” remarks the Prince. “Even old"}

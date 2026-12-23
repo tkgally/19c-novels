@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 395]]"}
+{"find": "SHADDECK LIGHT, - 395\n\n", "replace": ""}
+{"find": "fire of your eyes,", "replace": "fire of <i>your</i> eyes,"}
+{"find": "I claim you.", "replace": "I claim <i>you</i>."}
+{"find": "“JT will go with you", "replace": "“I will go with you"}
+{"find": "answers.\n\n* * * * * * *\n\nThere has been", "replace": "answers.\n\n[[break]]\n\nThere has been"}
+{"find": "very first.”\n\n* * * * * * *\n", "replace": "very first.”\n\n[[break]]\n"}
+{"find": "but because a\n", "replace": "but because——”\n"}

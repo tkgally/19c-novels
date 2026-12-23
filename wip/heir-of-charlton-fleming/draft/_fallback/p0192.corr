@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 186]]"}
+{"find": "186 CAPTAIN DICK’S WEDDING.\n\n", "replace": ""}
+{"find": "flurriedly.", "replace": "[[cont]] flurriedly."}
+{"find": "I trust you feel", "replace": "I trust <i>you</i> feel"}
+{"find": "for so s¢rictly private", "replace": "for so <i>strictly</i> private"}
+{"find": "mockingly. ‘Such a pity", "replace": "mockingly. “Such a pity"}
+{"find": "would a/ways be fond", "replace": "would <i>always</i> be fond"}
+{"find": "“T have known", "replace": "“<i>I have</i> known"}
+{"find": "asks. ‘I wonder", "replace": "asks. “I wonder"}
+{"find": "when h: called upon her instead of- 4", "replace": "when he called upon her instead of——”"}
+{"find": "“But, there!’’", "replace": "“But, there!”"}

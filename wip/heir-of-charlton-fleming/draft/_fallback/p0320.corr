@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 314]]"}
+{"find": "\n\n314 CHARLTON PLACE.", "replace": ""}
+{"find": "\nDora mad had", "replace": "\n[[cont]] Dora mad had"}
+{"find": "camel's back", "replace": "camel’s back"}
+{"find": "he does mo¢ come", "replace": "he does <i>not</i> come"}
+{"find": "raises her voice —always", "replace": "raises her voice—always"}
+{"find": "“My angel!’ promptly", "replace": "“My angel!” promptly"}
+{"find": "Mrs, Fanshawe calls in ¢#a¢ tone.", "replace": "Mrs. Fanshawe calls in <i>that</i> tone."}
+{"find": "half diyested of", "replace": "half divested of"}

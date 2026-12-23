@@ -1,0 +1,23 @@
+{"find": "[[page ?]]", "replace": "[[page 62]]"}
+{"find": "62 A PRINCESS OF PARIS,\n\n", "replace": ""}
+{"find": "“Thave done", "replace": "“I have done"}
+{"find": "myself!’’", "replace": "myself!”"}
+{"find": "‘*How?”", "replace": "“How?”"}
+{"find": "“‘By appointing", "replace": "“By appointing"}
+{"find": "extra azde-decamp.", "replace": "extra <i>aide-de-camp</i>."}
+{"find": "histhanks,", "replace": "his thanks,"}
+{"find": "‘‘Business", "replace": "“Business"}
+{"find": "D'’Arnac,", "replace": "D’Arnac,"}
+{"find": "hundred /owzs,", "replace": "hundred <i>louis</i>,"}
+{"find": "O'Brien.", "replace": "O’Brien."}
+{"find": "‘‘Talking", "replace": "“Talking"}
+{"find": "that Iknow?”’", "replace": "that I know?”"}
+{"find": "‘‘the greatest", "replace": "“the greatest"}
+{"find": "1 have seen", "replace": "I have seen"}
+{"find": "thousand évves on", "replace": "thousand <i>livres</i> on"}
+{"find": "playeda bigger", "replace": "played a bigger"}
+{"find": "armin arm", "replace": "arm in arm"}
+{"find": "‘‘That's the best", "replace": "“That’s the best"}
+{"find": "hundred Zowzs to-night!", "replace": "hundred <i>louis</i> to-night!"}
+{"find": "‘This morning, amajor,", "replace": "This morning, a major,"}
+{"find": "an écus in", "replace": "an <i>écus</i> in"}

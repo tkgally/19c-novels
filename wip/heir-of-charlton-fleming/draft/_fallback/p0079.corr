@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 73]]"}
+{"find": "BY THE LIGHT OF THE MOON. 73\n\n", "replace": ""}
+{"find": "“T do not care", "replace": "“I do not care"}
+{"find": "Care forhim!", "replace": "Care for him!"}
+{"find": "three-and twenty,", "replace": "three-and-twenty,"}
+{"find": "like a galleyslave,", "replace": "like a galley-slave,"}
+{"find": "“J will say no.”’", "replace": "“I will say no.”"}
+{"find": "And sucha storm!", "replace": "And such a storm!"}
+{"find": "once, ‘‘for the love", "replace": "once, “for the love"}
+{"find": "passage outside;", "replace": "passage outside:"}
+{"find": "*¢¢ Alas! “how easily things go wrong; A sigh too much, or a kiss too long.”", "replace": "<verse>\n“‘Alas! how easily things go wrong;\nA sigh too much, or a kiss too long.’\n</verse>"}
+{"find": "“T wonder if Nelly is asleep——’ the voice breaks off in 4", "replace": "“I wonder if Nelly is asleep——” the voice breaks off in"}

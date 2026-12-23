@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 296]]"}
+{"find": "\n\n296 “WE FELL OUT, MY WIFE ANDES", "replace": ""}
+{"find": "\nand follow.", "replace": "\n[[cont]] and follow."}
+{"find": "He is the parti of the season", "replace": "He is the <i>parti</i> of the season"}

@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 31]]"}
+{"find": "~ A PRINCESS OF PARIS. 31\n\n", "replace": ""}
+{"find": "‘Just then", "replace": "“Just then"}
+{"find": "“‘T was just", "replace": "“I was just"}
+{"find": "“«They killed", "replace": "“‘They killed"}
+{"find": "full 0’ jewels", "replace": "full o’ jewels"}
+{"find": "well as hisown.", "replace": "well as his own."}
+{"find": "“* However,", "replace": "“However,"}
+{"find": "‘*Tn the next", "replace": "“In the next"}
+{"find": "‘“*Then I heard", "replace": "“Then I heard"}
+{"find": "‘* Again the voice", "replace": "“Again the voice"}
+{"find": "‘#7ve thousand", "replace": "‘<i>Five</i> thousand"}
+{"find": "my prayers.’ —", "replace": "my prayers.’"}
+{"find": "**Still Ducroc’s jeering laugh,", "replace": "“Still Ducroc’s jeering laugh."}
+{"find": "‘**TEN THOUSAND,’", "replace": "“‘T<sc>en thousand</sc>,’"}

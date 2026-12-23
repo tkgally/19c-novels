@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 382]]"}
+{"find": "382 TRACKED.\n\n", "replace": ""}
+{"find": "\n\nhe did was to shave", "replace": "\n\n[[cont]] he did was to shave"}
+{"find": "all the ladies loved’em!", "replace": "all the ladies loved ’em!"}
+{"find": "\n\n‘Sounds familiar,", "replace": "\n\n“Sounds familiar,"}
+{"find": "there he’il stay", "replace": "there he’ll stay"}
+{"find": "You'll like to be", "replace": "You’ll like to be"}
+{"find": "no fear of that —watched", "replace": "no fear of that—watched"}
+{"find": "Colonel Ffrench asks; ‘“you have not", "replace": "Colonel Ffrench asks; “you have not"}
+{"find": "water jump. ‘It’s Mr. Ernest", "replace": "water jump. “It’s Mr. Ernest"}

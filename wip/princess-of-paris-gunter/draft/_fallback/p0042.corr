@@ -1,0 +1,21 @@
+{"find": "[[page ?]]", "replace": "[[page 36]]"}
+{"find": "36 A PRINCESS OF PARIS,\n\n", "replace": ""}
+{"find": "“Tt was", "replace": "“It was"}
+{"find": "‘*T was", "replace": "“I was"}
+{"find": "‘* The glare", "replace": "“The glare"}
+{"find": "ye! ’", "replace": "ye!’"}
+{"find": "‘¢With", "replace": "“With"}
+{"find": "“‘Suddenly", "replace": "“Suddenly"}
+{"find": "on tothe embers", "replace": "on to the embers"}
+{"find": "ex tierce;", "replace": "<i>en tierce</i>;"}
+{"find": "‘‘Disengaging", "replace": "“Disengaging"}
+{"find": "Isteppedto", "replace": "I stepped to"}
+{"find": "‘At the word", "replace": "“At the word"}
+{"find": "if ye were the sister", "replace": "if ye <i>were</i> the sister"}
+{"find": "ANSWERS TO ME WITH HIS Lirs!", "replace": "<sc>answers to me with his life</sc>!"}
+{"find": "ex tHerce.", "replace": "<i>en tierce</i>."}
+{"find": "“*The girl", "replace": "“The girl"}
+{"find": "BEES ie", "replace": "“‘Yes!’"}
+{"find": "*** Vou will", "replace": "“‘You will"}
+{"find": "““* Ves,’", "replace": "“‘Yes,’"}
+{"find": "I'll make ye", "replace": "I’ll make ye"}

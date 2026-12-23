@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 54]]"}
+{"find": "54 AFTER BREAKFAST.\n\n", "replace": ""}
+{"find": "“T did not expect——”", "replace": "“I did not expect——”"}
+{"find": "‘*«T must deliver", "replace": "“I must deliver"}
+{"find": "postmark —Dora", "replace": "postmark—Dora"}
+{"find": "And it closes\n\n", "replace": "And it closes——\n\n<blockquote>\n"}
+{"find": "‘*T know you", "replace": "“I know you"}
+{"find": "I simply mst.", "replace": "I simply <i>must</i>."}
+{"find": "honey frcm another, ED.”", "replace": "honey from another.\n[[right]] E. D.”\n</blockquote>"}

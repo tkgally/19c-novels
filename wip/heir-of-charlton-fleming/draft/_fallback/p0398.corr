@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 392]]"}
+{"find": "392 SHADDECK LIGHT,\n\n", "replace": ""}
+{"find": "\n\nturns out of", "replace": "\n\n[[cont]] turns out of"}
+{"find": "Never has debonair Captain Dick,", "replace": "Never has <i>debonair</i> Captain Dick,"}
+{"find": "pride of —a fallen angel", "replace": "pride of—a fallen angel"}
+{"find": "where fe is concerned,", "replace": "where <i>he</i> is concerned,"}
+{"find": "‘“My love is but a lassie yet.”", "replace": "“My love is but a lassie yet.”"}
+{"find": "swooping down upon hin,", "replace": "swooping down upon him,"}

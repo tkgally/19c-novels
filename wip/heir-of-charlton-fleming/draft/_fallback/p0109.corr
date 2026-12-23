@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 103]]"}
+{"find": "THE END OF THE FAIRY TALE. 103\n\n", "replace": ""}
+{"find": "blotted cheeks,", "replace": "[[cont]]blotted cheeks,"}
+{"find": "about her, ‘my dear", "replace": "about her, “my dear"}
+{"find": "“T hate you.", "replace": "“I hate you."}
+{"find": "wouldn't have gone.", "replace": "wouldn’t have gone."}
+{"find": "she likes him!", "replace": "she likes him!"}
+{"find": "she likes him\n\n“T wouldn’t cry,", "replace": "she likes him——\n\n“I wouldn’t cry,"}
+{"find": "so fond of ——”", "replace": "so fond of——”"}
+{"find": "I’m zot/ Go,", "replace": "I’m <i>not!</i> Go,"}
+{"find": "in her mind—‘And", "replace": "in her mind—“And"}
+{"find": "never came back,”", "replace": "never came back.”"}

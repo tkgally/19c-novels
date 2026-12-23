@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 48]]"}
+{"find": "48 AFTER BREAKFAST.\n\n", "replace": ""}
+{"find": "has been routed this bout", "replace": "[[cont]] has been routed this bout"}
+{"find": "exclaims, ‘‘did you ever", "replace": "exclaims, “did you ever"}
+{"find": "Andall because you happened", "replace": "And all because <i>you</i> happened"}
+{"find": "“Yes,’’ he says", "replace": "“Yes,” he says"}
+{"find": "of that batteringram would", "replace": "of that battering-ram would"}
+{"find": "“To you think so?”", "replace": "“Do you think so?”"}
+{"find": "what wasI todo? Youheard yourself", "replace": "what was I to do? You heard yourself"}
+{"find": "for the——”’ He", "replace": "for the——” He"}

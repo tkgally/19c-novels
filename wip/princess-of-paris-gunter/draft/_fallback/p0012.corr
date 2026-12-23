@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 6]]"}
+{"find": "\n\n6: A PRINCESS OF PARIS.\n\nand crowning", "replace": "\n\n[[cont]] and crowning"}
+{"find": "epoch —the year", "replace": "epoch—the year"}
+{"find": "affair making: one of", "replace": "affair making, one of"}
+{"find": "troops enroute from Italy", "replace": "troops en route from Italy"}
+{"find": "and places d’armes, and", "replace": "and <i>places d’armes</i>, and"}
+{"find": "the two ~ boys,", "replace": "the two boys,"}
+{"find": "_ Fora moment these", "replace": "For a moment these"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nAN EVENING AT SHADDECK LIGHT, 115", "replace": "[[page 115]]"}
+{"find": "present. Take off", "replace": "[[cont]] present. Take off"}
+{"find": "CHAPTER XII. AN EVENING AT SHADDECK LIGHT.", "replace": "# Chapter XII.\n[[subtitle]] An Evening at Shaddeck Light."}
+{"find": "UT why did you come here?” inquires Vera, “such\n\na lonesome, lonesome place to be sick in, Captain]. = Dick.’’", "replace": "BUT why did you come here?” inquires Vera, “such a lonesome, lonesome place to be sick in, Captain Dick.”"}
+{"find": "“Jam not sick,”", "replace": "“<i>I am</i> not sick,”"}
+{"find": "persists Vera, ‘it is dreadfully", "replace": "persists Vera, “it is dreadfully"}
+{"find": "“Don't,” says", "replace": "“Don’t,” says"}
+{"find": "outside of\n\nParadise than you", "replace": "outside of Paradise than you"}
+{"find": "help. You are coming", "replace": "help. <i>You</i> are coming"}
+{"find": "day while Iam here;", "replace": "day while I am here;"}

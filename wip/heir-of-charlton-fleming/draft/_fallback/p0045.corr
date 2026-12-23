@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 39]]"}
+{"find": "\n\nBEFORE BREAKFAST. 39", "replace": ""}
+{"find": "‘“* You know", "replace": "“<i>You</i> know"}
+{"find": "“T have that", "replace": "“I have that"}
+{"find": "‘Captain Ffrench—he 7s a captain, is he not?””", "replace": "“Captain Ffrench—he <i>is</i> a captain, is he not?”"}
+{"find": "french, for some", "replace": "Ffrench, for some"}
+{"find": "“Ts he there", "replace": "“Is he there"}
+{"find": "abashed, “‘I am", "replace": "abashed, “I am"}
+{"find": "to the draw'ngroom then, Very likely it is as Dot says ue", "replace": "to the drawing-room then. Very likely it is as Dot says——”"}
+{"find": "Dot say?”’", "replace": "Dot say?”"}

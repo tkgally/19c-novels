@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 383]]"}
+{"find": "TRAPPED, 383\n\n", "replace": ""}
+{"find": "CHAPTER XV. TRAPPED.", "replace": "# Chapter XV.\n\n[[subtitle]] Trapped."}
+{"find": "N old-fashioned, Moorish-looking mansion, not far from the Rue des Ursulines—a great wilderness of garden, where all luxuriant Southern flowers\n\nbloom and run riot", "replace": "AN old-fashioned, Moorish-looking mansion, not far from the Rue des Ursulines—a great wilderness of garden, where all luxuriant Southern flowers bloom and run riot"}
+{"find": "The pensionnat is very still;", "replace": "The <i>pensionnat</i> is very still;"}
+{"find": "But it is not so, Despite", "replace": "But it is not so. Despite"}
+{"find": "It is avery old affair;", "replace": "It is a very old affair;"}

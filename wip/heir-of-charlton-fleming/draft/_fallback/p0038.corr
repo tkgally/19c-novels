@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 32]]"}
+{"find": "\n\n32 A MAN'S LETTER.", "replace": ""}
+{"find": "I always knew", "replace": "[[cont]] I always knew"}
+{"find": "horsebreaking, cradle-rocking", "replace": "horse-breaking, cradle-rocking"}
+{"find": "yet awhile— % * # * * * *", "replace": "yet awhile—\n\n[[break]]"}
+{"find": "“T left off", "replace": "“I left off"}
+{"find": "light. ‘These half-sisters", "replace": "light. These half-sisters"}
+{"find": "sewing and _ teaching.", "replace": "sewing and teaching."}
+{"find": "poor littke women", "replace": "poor little women"}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 38]]"}
+{"find": "\n\n38 BEFORE BREAKFAST,", "replace": ""}
+{"find": "lashes—tall,", "replace": "[[cont]] lashes—tall,"}
+{"find": "‘¢ My sister.", "replace": "“My sister."}
+{"find": "“JT see.", "replace": "“I see."}
+{"find": "although a lighthouse no", "replace": "although a light-house no"}
+{"find": "there, please?”’", "replace": "there, please?”"}
+{"find": "“Richard Ffrench !—Rich—ard", "replace": "“Richard Ffrench!—Rich—ard"}
+{"find": "wonder. ‘Mr. Charlton’s", "replace": "wonder. “Mr. Charlton’s"}
+{"find": "it is ¢hat Richard", "replace": "it is <i>that</i> Richard"}
+{"find": "Charlton’s stepson.”", "replace": "Charlton’s step-son.”"}
+{"find": "gravely fora moment.", "replace": "gravely for a moment."}

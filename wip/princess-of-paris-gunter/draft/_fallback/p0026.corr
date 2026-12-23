@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 20]]"}
+{"find": "\n\n20 A PRINCESS OF PARIS.\n\nfor ceremony", "replace": "\n\n[[cont]] for ceremony"}
+{"find": "following up .their", "replace": "following up their"}
+{"find": "says: ‘‘Good-bye, my lad", "replace": "says: “Good-bye, my lad"}
+{"find": "“« And you", "replace": "“And you"}
+{"find": "Dillon, ‘‘but the", "replace": "Dillon, “but the"}
+{"find": "I was—’” He", "replace": "I was—” He"}
+{"find": "goes on— “for the last year, If 1 was", "replace": "goes on—“for the last year. If I was"}
+{"find": "make mea gineral", "replace": "make me a gineral"}
+{"find": "suddenly: ‘‘Lanty,", "replace": "suddenly: “Lanty,"}
+{"find": "“‘Begorra!", "replace": "“Begorra!"}
+{"find": "‘*What.do you mean?”’", "replace": "“What do you mean?”"}
+{"find": "‘““Why, I mane", "replace": "“Why, I mane"}
+{"find": "yer Honcr’ll be", "replace": "yer Honor’ll be"}
+{"find": "muttersto himself", "replace": "mutters to himself"}
+{"find": "words: ‘‘It’s the", "replace": "words: “It’s the"}
+{"find": "says: ‘‘Good-bye. I", "replace": "says: “Good-bye. I"}

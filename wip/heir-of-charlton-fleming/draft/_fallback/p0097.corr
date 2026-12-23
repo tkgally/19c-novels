@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 91]]"}
+{"find": "THE END OF THE FAIRY TALE. oI\n\n", "replace": ""}
+{"find": "laugh with everybody", "replace": "[[cont]]laugh with everybody"}
+{"find": "and heayes a sigh", "replace": "and heaves a sigh"}
+{"find": "Itis for Mr. Charlton, and is of the briefest", "replace": "It is for Mr. Charlton, and is of the briefest——"}
+{"find": "**My DEAR GOVERNOR :—Englehart came to-day, and is at the St. Ann’s, He means to stay a week or two, to recruit, having been laid up lately. Knowing your prejudice, I will not, of course, bring him to Charlton, but shall remain with him here instead, Make my apologies to the ladies.\n\n**Ever yours, R. C. F.”", "replace": "<blockquote>\n“M<sc>y</sc> D<sc>ear</sc> G<sc>overnor</sc>:—Englehart came to-day, and is at the St. Ann’s. He means to stay a week or two, to recruit, having been laid up lately. Knowing your prejudice, I will not, of course, bring him to Charlton, but shall remain with him here instead. Make my apologies to the ladies.\n[[right]] “Ever yours, R. C. F.”\n</blockquote>"}

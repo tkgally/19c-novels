@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 66]]"}
+{"find": "66 BY THE LIGHT OF THE MOON.\n\n", "replace": ""}
+{"find": "CHAPTER VIII. BY THE LIGHT OF THE MOON.", "replace": "# Chapter VIII.\n\n[[subtitle]] By the Light of the Moon."}
+{"find": "HE moon of the summer", "replace": "THE moon of the summer"}
+{"find": "with this warm\n\nsae glow on", "replace": "with this warm after-glow on"}
+{"find": "that Eleanoris fixedly", "replace": "that Eleanor is fixedly"}
+{"find": "In Dora's eyes", "replace": "In Dora’s eyes"}
+{"find": "soundless—she must hear.", "replace": "soundless—she <i>must</i> hear."}
+{"find": "low murmur— it is", "replace": "low murmur—it is"}

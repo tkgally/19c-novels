@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 200]]"}
+{"find": "200 POST-NUPTIAL,\n\n", "replace": ""}
+{"find": "do not see through", "replace": "[[cont]] do not see through"}
+{"find": "have done.”’", "replace": "have done.”"}
+{"find": "“And I say,’’ says Dick Ffrench deliberately, “it is a die.”", "replace": "“And I say,” says Dick Ffrench deliberately, “it is a d——d lie.”"}
+{"find": "coolly, ‘a poisonous", "replace": "coolly, “a poisonous"}
+{"find": "Captain F french eyes", "replace": "Captain Ffrench eyes"}
+{"find": "at Shad-\n\nd\n", "replace": "at Shad-\n"}

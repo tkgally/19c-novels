@@ -1,0 +1,15 @@
+{"find": "[[page ?]]\n\nA PRINCESS OF PARIS. 105\n\n‘*Ah!", "replace": "[[page 105]]\n\n“Ah!"}
+{"find": "dicing!”’", "replace": "dicing!”"}
+{"find": "“Ves. Anda", "replace": "“Yes. And a"}
+{"find": "him now.", "replace": "him <i>now</i>."}
+{"find": "‘‘Uncle", "replace": "“Uncle"}
+{"find": "opposite the Comedie Frangaise,", "replace": "opposite the <i>Comedie Française</i>,"}
+{"find": "itsmore", "replace": "its more"}
+{"find": "called ithe Opera:", "replace": "called the “Opera.”"}
+{"find": "founded the Comedie Frangaise,", "replace": "founded the <i>Comedie Française</i>,"}
+{"find": "Moliére", "replace": "Molière"}
+{"find": "‘‘The False", "replace": "“The False"}
+{"find": "her, the Comedie Frangatse", "replace": "her, the <i>Comedie Française</i>"}
+{"find": "Theatre Frangais", "replace": "Theatre Français"}
+{"find": "Francois,", "replace": "François,"}
+{"find": "ina retired", "replace": "in a retired"}

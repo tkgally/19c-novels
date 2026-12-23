@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 19]]"}
+{"find": "\n\nCHARLTON PLACE, 19", "replace": ""}
+{"find": "is to choose", "replace": "[[cont]] is to choose"}
+{"find": "Northern regions: 2", "replace": "Northern regions——”"}
+{"find": "I cannot bear it,’", "replace": "I <i>cannot</i> bear it,”"}
+{"find": "Charlton, ‘hush,", "replace": "Charlton, “hush,"}
+{"find": "Heaven’s sake!’?", "replace": "Heaven’s sake!”"}
+{"find": "rap atthe door,", "replace": "rap at the door,"}
+{"find": "“Master's compliments,", "replace": "“Master’s compliments,"}
+{"find": "‘Thank you,”", "replace": "“Thank you,”"}
+{"find": "suavely. ‘Tell Mr.", "replace": "suavely. “Tell Mr."}
+{"find": "our kind\n\nhost waiting.” * * * * % * *", "replace": "our kind host waiting.”\n\n[[break]]"}

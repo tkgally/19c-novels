@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 319]]"}
+{"find": "\n\nCHARLTON PLACE. 319", "replace": ""}
+{"find": "\ncheck I admit.", "replace": "\n[[cont]] check I admit."}
+{"find": "a man mus? strike", "replace": "a man <i>must</i> strike"}
+{"find": "He is victor. ;", "replace": "He is victor."}
+{"find": "Shrew,’’’ he thinks. ‘Poor soul!", "replace": "Shrew,’” he thinks. “Poor soul!"}
+{"find": "of the sOftyaa", "replace": "of the “softy.”"}
+{"find": "“‘You are sorry 2?’”’ she", "replace": "“You are sorry?” she"}
+{"find": "ain’t [just!”", "replace": "ain’t I just!”"}
+{"find": "witha burst. ‘Lor!", "replace": "with a burst. “Lor!"}
+{"find": "how I ev gone", "replace": "how I <i>hev</i> gone"}

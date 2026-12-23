@@ -1,0 +1,29 @@
+{"find": "[[page ?]]", "replace": "[[page 92]]"}
+{"find": "92 A PRINCESS OF PARIS.\n\n", "replace": ""}
+{"find": "‘““VYes,", "replace": "“Yes,"}
+{"find": "Jd7/ets d'etat", "replace": "<i>billets d’etat</i>"}
+{"find": "‘The country", "replace": "The country"}
+{"find": "“‘What makes", "replace": "“What makes"}
+{"find": "“* Have you", "replace": "“Have you"}
+{"find": "months?”’", "replace": "months?”"}
+{"find": "Nols", "replace": "“No!”"}
+{"find": "“‘T don’t", "replace": "“I don’t"}
+{"find": "‘‘Neither", "replace": "“Neither"}
+{"find": "“*T have", "replace": "“I have"}
+{"find": "‘‘Oh, don’t", "replace": "“Oh, don’t"}
+{"find": "‘‘You've", "replace": "“You’ve"}
+{"find": "thirty— years", "replace": "thirty—years"}
+{"find": "was | nearer", "replace": "was nearer"}
+{"find": "“* Diable!”", "replace": "“<i>Diable!</i>”"}
+{"find": "‘‘Do you", "replace": "“Do you"}
+{"find": "gun- i powder", "replace": "gunpowder"}
+{"find": "‘‘Where is", "replace": "“Where is"}
+{"find": "““No, I was", "replace": "“No, I was"}
+{"find": "her!”’", "replace": "her!”"}
+{"find": "convent.”:", "replace": "convent.”"}
+{"find": "Quinault.”’", "replace": "Quinault.”"}
+{"find": "‘*Oh, that", "replace": "“Oh, that"}
+{"find": "euBrat?", "replace": "“Brat?”"}
+{"find": "**Worse!", "replace": "“Worse!"}
+{"find": "_She—the", "replace": "She—the"}
+{"find": "woman!”’", "replace": "woman!”"}

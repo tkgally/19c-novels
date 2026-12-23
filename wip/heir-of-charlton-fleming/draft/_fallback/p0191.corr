@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 185]]"}
+{"find": "CAPTAIN DICK’?S WEDDING. 185\n\n", "replace": ""}
+{"find": "uninformed as she is,", "replace": "[[cont]] uninformed as she is,"}
+{"find": "Dangerous !~— no need", "replace": "Dangerous!——no need"}
+{"find": "before ex garde is", "replace": "before <i>en garde</i> is"}
+{"find": "“Ts not our bride", "replace": "“Is not our bride"}
+{"find": "“T will be in at", "replace": "“I will be in at"}
+{"find": "ha! ha! here—‘at what hour", "replace": "ha! ha! here—“at what hour"}
+{"find": "Goodmorning, Mr. Charlton.", "replace": "Good-morning, Mr. Charlton."}

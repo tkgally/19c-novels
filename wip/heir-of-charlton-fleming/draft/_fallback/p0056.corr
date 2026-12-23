@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 50]]"}
+{"find": "50 AFTER BREAKFAST,\n\n", "replace": ""}
+{"find": "somewhere within Captain", "replace": "[[cont]] somewhere within Captain"}
+{"find": "and graces And then", "replace": "and graces—— And then"}
+{"find": "fleet of * blubber hunters,”", "replace": "fleet of “blubber hunters,”"}
+{"find": "‘Cand I never suspected", "replace": "“and I never suspected"}
+{"find": "face. He knew that fellow!", "replace": "face. <i>He</i> knew that fellow!"}
+{"find": "“T asked him", "replace": "“I asked him"}
+{"find": "sudden in consequent change", "replace": "sudden inconsequent change"}
+{"find": "don’t youre”", "replace": "don’t you?”"}

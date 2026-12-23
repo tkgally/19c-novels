@@ -1,0 +1,21 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "\n\nA PRINCESS (OF | PARIS. va\n\nyour luck, Faith,", "replace": "\n\n[[cont]] your luck. Faith,"}
+{"find": "curtly: ‘‘No one", "replace": "curtly: “No one"}
+{"find": "““Ah! God", "replace": "“Ah! God"}
+{"find": "‘*Couldn’t you", "replace": "“Couldn’t you"}
+{"find": "bad asall the", "replace": "bad as all the"}
+{"find": "Good- bye until\n", "replace": "Good-bye until——”\n"}
+{"find": "“‘Until this", "replace": "“Until this"}
+{"find": "Raymond, ‘‘The friendship", "replace": "Raymond, “The friendship"}
+{"find": "replies Dillon, ‘Then, looking", "replace": "replies Dillon. Then, looking"}
+{"find": "the cold\n\n-and made picturesque", "replace": "the cold and made picturesque"}
+{"find": "remarks: ‘*T hope", "replace": "remarks: “I hope"}
+{"find": "‘* An Irishman a woman-hater!”’", "replace": "“An Irishman a woman-hater!”"}
+{"find": "a woman-fearer,”’ replies", "replace": "a woman-<i>fearer</i>,” replies"}
+{"find": "for himsel and master", "replace": "for himself and master"}
+{"find": "remarking, ‘‘Excuse", "replace": "remarking, “Excuse"}
+{"find": "timidly— and her", "replace": "timidly—and her"}
+{"find": "reassuringly, ‘‘What", "replace": "reassuringly, “What"}
+{"find": "‘‘Jeanne,” she", "replace": "“Jeanne,” she"}
+{"find": "Jeanne Francoise Quinault.", "replace": "Jeanne Françoise Quinault."}
+{"find": "\n\n”\n", "replace": "\n"}

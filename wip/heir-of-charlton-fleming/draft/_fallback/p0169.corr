@@ -1,0 +1,16 @@
+{"find": "[[page ?]]", "replace": "[[page 163]]"}
+{"find": "A GIRLS LETTER. 163\n\n", "replace": ""}
+{"find": "Vera, after sitting", "replace": "[[cont]] Vera, after sitting"}
+{"find": "‘* CHARLTON PLACE, Aug 11, 18——", "replace": "[[right]] “C<sc>harlton</sc> P<sc>lace</sc>, Aug 11, 18——"}
+{"find": "“Dear CapTaIn Dick:”", "replace": "“D<sc>ear</sc> C<sc>aptain</sc> D<sc>ick</sc>:”"}
+{"find": "That much glides", "replace": "<i>That</i> much glides"}
+{"find": "if it was pffered—she", "replace": "if it was offered—she"}
+{"find": "“*DEAR CapTAIN Dick: Dora hasasked me to marry you, I like", "replace": "“D<sc>ear</sc> C<sc>aptain</sc> D<sc>ick</sc>: Dora has asked me to marry you. I like"}
+{"find": "your wife. Iam very", "replace": "your wife. I am very"}
+{"find": "for wanting me L", "replace": "for wanting me——”"}
+{"find": "“Tt sounds jerky,", "replace": "“It sounds jerky,"}
+{"find": "discontentedly, “‘and it has", "replace": "discontentedly, “and it has"}
+{"find": "“Tf you can do", "replace": "“If you can do"}
+{"find": "sit and laugh iH", "replace": "sit and laugh——”"}
+{"find": "“Tsn’t that right?”", "replace": "“Isn’t that right?”"}
+{"find": "“I am much obliged", "replace": "“I <i>am</i> much obliged"}

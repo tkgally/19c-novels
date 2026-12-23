@@ -1,0 +1,20 @@
+{"find": "[[page ?]]", "replace": "[[page 47]]"}
+{"find": "A PRINCESS OF PARIS, 47\n\n", "replace": ""}
+{"find": "for never in my life", "replace": "[[cont]] for never in my life"}
+{"find": "““She was dressed en princess,", "replace": "“She was dressed <i>en princess</i>,"}
+{"find": "into hers,", "replace": "into hers."}
+{"find": "“**Pooh!", "replace": "“‘Pooh!"}
+{"find": "play pharo, ’", "replace": "play pharo,’"}
+{"find": "** «Faith,", "replace": "“‘Faith,"}
+{"find": "‘“At this", "replace": "“At this"}
+{"find": "‘So we fell", "replace": "“So we fell"}
+{"find": "“¢Faith,’", "replace": "“‘Faith,’"}
+{"find": "enjoy it. _The poorer", "replace": "enjoy it. The poorer"}
+{"find": "he'll be able", "replace": "he’ll be able"}
+{"find": "““«Pshaw!’", "replace": "“‘Pshaw!’"}
+{"find": "I'll make your", "replace": "I’ll make your"}
+{"find": "‘‘That must", "replace": "‘That must"}
+{"find": "to getin.", "replace": "to get in."}
+{"find": "I'll see about", "replace": "I’ll see about"}
+{"find": "**At the door", "replace": "“At the door"}
+{"find": "\n\n; D\n\n‘", "replace": ""}

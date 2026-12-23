@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 44]]"}
+{"find": "44 AFTER BREAKFAST.\n\n", "replace": ""}
+{"find": "CHAP TER sivas AFTER BREAKFAST.", "replace": "# Chapter VI.\n\n[[subtitle]] After Breakfast."}
+{"find": "39) [is two hours later", "replace": "IT is two hours later"}
+{"find": "There isnot a breath", "replace": "There is not a breath"}
+{"find": "the roses 4) droop", "replace": "the roses droop"}
+{"find": "glare. (The sea", "replace": "glare. The sea"}
+{"find": "few who a/ways look cool", "replace": "few who <i>always</i> look cool"}
+{"find": "her eyebrows\n\ncontracted.", "replace": "her eyebrows contracted."}

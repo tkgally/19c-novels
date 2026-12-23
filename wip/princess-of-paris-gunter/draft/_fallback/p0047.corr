@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 41]]"}
+{"find": "A PRINCESS OF PARIS, 4i\n\n", "replace": ""}
+{"find": "and my two days’ honeymoon", "replace": "[[cont]] and my two days’ honeymoon"}
+{"find": "CHAPTER IV.", "replace": "# Chapter IV."}
+{"find": "UNCLE JOHNNY,", "replace": "[[subtitle]] Uncle Johnny."}
+{"find": "A MOMENT after", "replace": "A <sc>moment</sc> after"}
+{"find": "dash of-his hand", "replace": "dash of his hand"}
+{"find": "‘* Pale and trembling", "replace": "“Pale and trembling"}
+{"find": "Of Ele 1s! here 2", "replace": "“‘He is here?’"}
+{"find": "CeVies.:", "replace": "“‘Yes.’"}
+{"find": "**¢ Well, he’s", "replace": "“‘Well, he’s"}
+{"find": "in Mes, vimurmured she;=* he received neither: ct my packets", "replace": "“‘Yes,’ murmured she, ‘he received neither of my packets"}
+{"find": "quickly to me.\n\nDon’t tell him of our marriage!’ _ ‘*Why not?’ said I. ‘Ye’re not ashamed", "replace": "quickly to me. Don’t tell him of our marriage!’\n\n“‘Why not?’ said I. ‘Ye’re not <i>ashamed</i>"}
+{"find": "“**No! but", "replace": "“‘No! but"}
+{"find": "‘* “More ambitious", "replace": "“‘More ambitious"}
+{"find": "“« By this time", "replace": "“By this time"}
+{"find": "I hope I'll never", "replace": "I hope I’ll never"}

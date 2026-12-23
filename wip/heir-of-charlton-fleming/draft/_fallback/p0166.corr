@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 160]]"}
+{"find": "160 A GIRLS LETTER.\n\n", "replace": ""}
+{"find": "it isa secret—yet—but", "replace": "it is a secret—yet—but"}
+{"find": "“Tt must be very soon", "replace": "“It must be very soon"}
+{"find": "a little sorry.”’", "replace": "a little sorry.”"}
+{"find": "tired of Charlton?”’", "replace": "tired of Charlton?”"}
+{"find": "“Tired!’’ Eleanor", "replace": "“Tired!” Eleanor"}
+{"find": "in the grass. ‘‘No, little", "replace": "in the grass. “No, little"}
+{"find": "For she must regret him.", "replace": "For she <i>must</i> regret him."}

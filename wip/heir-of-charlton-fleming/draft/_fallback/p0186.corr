@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 180]]"}
+{"find": "180 THE DAYS BEFORE.\n\n", "replace": ""}
+{"find": "even than her hearty", "replace": "[[cont]] even than her hearty"}
+{"find": "“This way,’’", "replace": "“This way,”"}
+{"find": "Vera—vs it Vera ?—that", "replace": "Vera—<i>is</i> it Vera?—that"}
+{"find": "“What—what is it?”", "replace": "“What—<i>what</i> is it?”"}
+{"find": "“Tt is Vera’s", "replace": "“It is Vera’s"}
+{"find": "wedding-dress,”’", "replace": "wedding-dress,”"}
+{"find": "wedding-day my dear,", "replace": "wedding-day my <i>dear</i>,"}
+{"find": "Ffrench would have it", "replace": "Ffrench <i>would</i> have it"}
+{"find": "Only sixteen— is it not", "replace": "Only sixteen—is it not"}
+{"find": "in the prc fession, as I am, One is", "replace": "in the profession, as I am, one is"}
+{"find": "Ihe veil", "replace": "The veil"}
+{"find": "there was,no time to import a tridal veil.", "replace": "there was no time to import a bridal veil."}

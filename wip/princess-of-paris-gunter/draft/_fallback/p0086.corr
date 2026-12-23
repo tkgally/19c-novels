@@ -1,0 +1,20 @@
+{"find": "[[page ?]]", "replace": "[[page 80]]"}
+{"find": "80 A’ PRINCESS OF PARIS,\n\n", "replace": ""}
+{"find": "well as honor", "replace": "[[cont]] well as honor"}
+{"find": "anarmy.", "replace": "an army."}
+{"find": "Butif", "replace": "But if"}
+{"find": "callon", "replace": "call on"}
+{"find": "’Il help", "replace": "’ll help"}
+{"find": "willthink", "replace": "will think"}
+{"find": "‘‘No wonder", "replace": "“No wonder"}
+{"find": "théy journey", "replace": "they journey"}
+{"find": "sounding. salute", "replace": "sounding salute"}
+{"find": "bya brilliant", "replace": "by a brilliant"}
+{"find": "semi-medizval", "replace": "semi-mediæval"}
+{"find": "courts,", "replace": "courts."}
+{"find": "‘aunt,", "replace": "aunt,"}
+{"find": "Countess’ de Crevecceur, ‘in’ Paris..", "replace": "Countess de Crevecœur, in Paris."}
+{"find": "his protege has", "replace": "his protégé has"}
+{"find": "equiyocal", "replace": "equivocal"}
+{"find": "So da petite", "replace": "So <i>la petite</i>"}
+{"find": "** Adieu,", "replace": "“Adieu,"}

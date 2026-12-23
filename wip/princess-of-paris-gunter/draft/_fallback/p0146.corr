@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n140 A PRINCESS OF PARIS.\n\n", "replace": "[[page 140]]\n\n"}
+{"find": "the old gentleman", "replace": "[[cont]] the old gentleman"}
+{"find": "In this -he guesses", "replace": "In this he guesses"}
+{"find": "““Tf I do not", "replace": "“If I do not"}
+{"find": "‘‘perchance my", "replace": "“perchance my"}
+{"find": "Hotel de Crevecceur,", "replace": "Hotel de Crevecœur,"}
+{"find": "portals of Des Capucines,", "replace": "portals of <i>Des Capucines</i>,"}
+{"find": "‘‘Don’t move", "replace": "“Don’t move"}
+{"find": "brought out!”’", "replace": "brought out!”"}
+{"find": "‘“Ah, trust us,", "replace": "“Ah, trust us,"}
+{"find": "‘*The desecra. tion of a convent!’", "replace": "“The desecration of a convent!”"}

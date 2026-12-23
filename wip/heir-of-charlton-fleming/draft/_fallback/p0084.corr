@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 78]]"}
+{"find": "78 HOW THE GAME WAS MADE,\n\n", "replace": ""}
+{"find": "evenings, is charioteer", "replace": "[[cont]]evenings, is charioteer"}
+{"find": "dainty phaefon,", "replace": "dainty <i>phaeton</i>,"}
+{"find": "comes to ¢haz.", "replace": "comes to <i>that</i>."}
+{"find": "Eleanor's sweet", "replace": "Eleanor’s sweet"}
+{"find": "guesses —those", "replace": "guesses—those"}
+{"find": "avert it—‘“who is stronger than his fate?’”’—and", "replace": "avert it—“who is stronger than his fate?”—and"}
+{"find": "heart ex route to", "replace": "heart <i>en route</i> to"}

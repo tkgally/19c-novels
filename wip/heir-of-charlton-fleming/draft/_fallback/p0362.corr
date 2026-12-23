@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n356 IN THE DEAD HAND.\n\n", "replace": "[[page 356]]\n\n"}
+{"find": "Dora was already dying", "replace": "[[cont]] Dora was already dying"}
+{"find": "or chestnut in color. says the doctor, ‘not his head. There is a marked difference in the texture. Poor\n\n“Torn from a man’s beard,”\n\nlittle woman!”", "replace": "or chestnut in color.\n\n“Torn from a man’s beard,” says the doctor, “not his head. There is a marked difference in the texture. Poor little woman!”"}
+{"find": "coroner. ‘There must", "replace": "coroner. There must"}
+{"find": "jimmy and skeletonkey,", "replace": "jimmy and skeleton-key,"}
+{"find": "so pretty, er seem", "replace": "so pretty, or seem"}
+{"find": "tone, ‘what about", "replace": "tone, “what about"}
+{"find": "his address 2”", "replace": "his address?”"}

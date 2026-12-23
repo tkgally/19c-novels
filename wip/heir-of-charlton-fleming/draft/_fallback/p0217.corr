@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 211]]"}
+{"find": "“7HE CIRE 1 LEFT BEHIND ME” 211\n\n", "replace": ""}
+{"find": "is gone just five days", "replace": "[[cont]] is gone just five days"}
+{"find": "New York era/d is laid", "replace": "New York <i>Herald</i> is laid"}
+{"find": "‘* CHARLTON—LIGHTWOOD,—On the 12th inst., at the Windsor Hotel, the Honorable RoberT RUTHERFORD CHARLTON, ex-Governor of Iowa, to THEODORA ELIZABETH LIGHTWoOOD, of New York.”", "replace": "<blockquote>\n“C<sc>harlton</sc>—L<sc>ightwood</sc>.—On the 12th inst., at the Windsor Hotel, the Honorable R<sc>obert</sc> R<sc>utherford</sc> C<sc>harlton</sc>, ex-Governor of Iowa, to T<sc>heodora</sc> E<sc>lizabeth</sc> L<sc>ightwood</sc>, of New York.”\n</blockquote>"}
+{"find": "for her siste’,", "replace": "for her sister,"}
+{"find": "Dora Lightwood— she and", "replace": "Dora Lightwood—she and"}
+{"find": "*¢ The Crescent City", "replace": "“The Crescent City"}
+{"find": "bride. ‘*I know how", "replace": "bride. “I know how"}
+{"find": "the North— have I not", "replace": "the North—have I not"}
+{"find": "in it. JI quite envy", "replace": "in it. I quite envy"}
+{"find": "Give her our love, At some", "replace": "Give her our love. At some"}
+{"find": "to invite Aer to make", "replace": "to invite <i>her</i> to make"}

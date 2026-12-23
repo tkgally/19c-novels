@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 220]]"}
+{"find": "220 “WHEN DAY LS DONE\n\n", "replace": ""}
+{"find": "me. I grow so tired", "replace": "[[cont]] me. I grow so tired"}
+{"find": "old letters —my head", "replace": "old letters—my head"}
+{"find": "Here isa bundle", "replace": "Here is a bundle"}
+{"find": "gives a greatleap;", "replace": "gives a great leap;"}
+{"find": "legible chirog- * raphy.", "replace": "legible chirography."}
+{"find": "Aug. r2th;”", "replace": "Aug. 12th;”"}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 230]]"}
+{"find": "\n\n230 A PRINCESS OF PARIS.\n\nby a hundred", "replace": "\n\n[[cont]] by a hundred"}
+{"find": "in scarce a second", "replace": "In scarce a second"}
+{"find": "is naked as when born: some", "replace": "is <i>naked as when born</i>: some"}
+{"find": "Ina flash andayell", "replace": "In a flash and a yell"}
+{"find": "tillheis nearly", "replace": "till he is nearly"}
+{"find": "four gargons of", "replace": "four <i>garçons</i> of"}
+{"find": "cries: ‘‘Come in!”", "replace": "cries: “Come in!”"}
+{"find": "pretty Mimianda lovely", "replace": "pretty Mimi and a lovely"}
+{"find": "of that!’ remarks", "replace": "of that!” remarks"}
+{"find": "‘‘But they said ‘BURN HIM!’ they yelled ‘INTO THE SEINE WITH HIM?’”’ answers", "replace": "“But they said ‘<sc>burn him</sc>!’ they yelled ‘<sc>into the seine with him</sc>?’” answers"}
+{"find": "‘“Then I’m with you in aminute,”", "replace": "“Then I’m with you in a minute,”"}

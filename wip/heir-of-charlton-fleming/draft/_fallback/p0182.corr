@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 176]]"}
+{"find": "176 THE DAYS BEFORE.\n\n", "replace": ""}
+{"find": "some time, for certain.", "replace": "[[cont]] some time, for certain."}
+{"find": "“T wonder when", "replace": "“I wonder when"}
+{"find": "“‘Not a day sooner", "replace": "“Not a day sooner"}
+{"find": "Nasty old thing —she", "replace": "Nasty old thing—she"}
+{"find": "« About the housekeeper?”", "replace": "“About the housekeeper?”"}
+{"find": "“T would not demean", "replace": "“I would not demean"}
+{"find": "“I never zwizd/ write", "replace": "“I never <i>will</i> write"}

@@ -1,0 +1,20 @@
+{"find": "[[page ?]]", "replace": "[[page 229]]"}
+{"find": "\n\nA» PRINCESS OF PARIS. 229\n\n", "replace": "\n\n"}
+{"find": "thousand livres gained", "replace": "thousand <i>livres</i> gained"}
+{"find": "young mah.", "replace": "young man."}
+{"find": "proposition. ,", "replace": "proposition."}
+{"find": "say: ‘‘It is", "replace": "say: “It is"}
+{"find": "the coup de theatre, says: ‘‘Behold", "replace": "the <i>coup de theatre</i>, says: “Behold"}
+{"find": "me MY MAGIC WAND!”", "replace": "me <sc>my magic wand</sc>!”"}
+{"find": "““Coming, your", "replace": "“Coming, your"}
+{"find": "‘*This is the magic of it!’ cries", "replace": "“This is the <i>magic</i> of it!” cries"}
+{"find": "Itstops!—Horror! /¢ ts coming back!", "replace": "It stops!—Horror! <i>It is coming back!</i>"}
+{"find": "white. Morror/ macic! HORROR!", "replace": "white. <i>Horror!</i> <sc>magic</sc>! HORROR!"}
+{"find": "‘*T’'ll take", "replace": "“I’ll take"}
+{"find": "Bur NOT FOR LONG!", "replace": "B<sc>ut not for long</sc>!"}
+{"find": "cry’ of horrified", "replace": "cry of horrified"}
+{"find": "shouts of: ‘*‘The wizard!", "replace": "shouts of: “The wizard!"}
+{"find": "of Votre Dame has", "replace": "of <i>Notre Dame</i> has"}
+{"find": "or he'll murder", "replace": "or he’ll murder"}
+{"find": "art!” ‘* Demon!”", "replace": "art!” “Demon!”"}
+{"find": "“Magician!” ‘‘Asteroth/” ‘‘BrrLzEpus!”", "replace": "“Magician!” “<i>Asteroth!</i>” “B<sc>eelzebub</sc>!”"}

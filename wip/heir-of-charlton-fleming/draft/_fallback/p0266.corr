@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n260 AT DAWN OF DAY,\n\nknow all", "replace": "[[page 260]]\n\n[[cont]]know all"}
+{"find": "“T only found", "replace": "“I only found"}
+{"find": "in the Zimes,”", "replace": "in the <i>Times</i>,”"}
+{"find": "“Three days,”", "replace": "“Three days.”"}
+{"find": "steadfast eves of", "replace": "steadfast eyes of"}
+{"find": "“T did not.”", "replace": "“I did not.”"}

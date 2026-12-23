@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 7]]"}
+{"find": "A’ PRINCESS OF PARIS. 7\n\n", "replace": ""}
+{"find": "laughs: ‘‘But if", "replace": "laughs: “But if"}
+{"find": "return a captain, and 1 a major, my", "replace": "return a <i>captain</i>, and I a <i>major</i>, my"}
+{"find": "lieutenant. ‘‘Our regiment", "replace": "lieutenant. “Our regiment"}
+{"find": "Paris. ‘Iwo months", "replace": "Paris. Two months"}
+{"find": "There's very few", "replace": "There’s very few"}
+{"find": "muttered ‘‘Quiet! I", "replace": "muttered “Quiet! I"}
+{"find": "so I'll know", "replace": "so I’ll know"}
+{"find": "ever look on,\n", "replace": "ever look on.\n"}
+{"find": "joyous Paris,\n", "replace": "joyous Paris.\n"}
+{"find": "soft brogue. ofan Irish", "replace": "soft brogue of an Irish"}
+{"find": "in his ear: ‘‘Captain", "replace": "in his ear: “Captain"}
+{"find": "hope you'll do me", "replace": "hope you’ll do me"}
+{"find": "‘‘T have heard", "replace": "“I have heard"}

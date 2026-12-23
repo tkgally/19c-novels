@@ -1,0 +1,22 @@
+{"find": "[[page ?]]\n\n148 A ‘PRINCESS OF PARIS.\n\n", "replace": "[[page 148]]\n\n"}
+{"find": "the point of her", "replace": "[[cont]] the point of her"}
+{"find": "whispers: ‘‘Do I", "replace": "whispers: “Do I"}
+{"find": "“‘Guilty?”’", "replace": "“Guilty?”"}
+{"find": "‘‘You!”", "replace": "“You!”"}
+{"find": "‘‘Not if", "replace": "“Not if"}
+{"find": "“* And yet,”", "replace": "“And yet,”"}
+{"find": "‘‘my husband’s", "replace": "“my husband’s"}
+{"find": "faith to him,", "replace": "faith to him."}
+{"find": "“‘Ah, he has", "replace": "“Ah, he has"}
+{"find": "‘‘Now, I must", "replace": "“Now, I must"}
+{"find": "‘‘Though O’Brien", "replace": "“Though O’Brien"}
+{"find": "doubted by yous”", "replace": "doubted by <i>you!</i>”"}
+{"find": "torn from. him—my", "replace": "torn from him—my"}
+{"find": "as I have!”’", "replace": "as I have!”"}
+{"find": "‘*T have had", "replace": "“I have had"}
+{"find": "“*Ah, yes,", "replace": "“Ah, yes,"}
+{"find": "Whata Paladin", "replace": "What a Paladin"}
+{"find": "‘But Dillon’s", "replace": "“But Dillon’s"}
+{"find": "Austrians!”’", "replace": "Austrians!”"}
+{"find": "““Yes, but.not", "replace": "“Yes, but not"}
+{"find": "‘‘That was", "replace": "“That was"}

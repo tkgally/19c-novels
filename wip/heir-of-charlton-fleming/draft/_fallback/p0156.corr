@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\n150 HOW DORA DOES IT.", "replace": "[[page 150]]"}
+{"find": "“Tt is five in the afternoon,’", "replace": "“It is five in the afternoon,”"}
+{"find": "“T hope you have", "replace": "“I hope you have"}
+{"find": "‘Five! and Captain", "replace": "“Five! and Captain"}
+{"find": "been and gone.’’", "replace": "been and gone.”"}
+{"find": "\n\nGone!\n\n", "replace": "\n\n“Gone!”\n\n"}
+{"find": "‘Gone! and you", "replace": "“Gone! and you"}
+{"find": "“‘T don’t care", "replace": "“I don’t care"}
+{"find": "“and I do—’", "replace": "“and I do——”"}
+{"find": "hat is patent", "replace": "<i>That</i> is patent"}
+{"find": "with him.”:", "replace": "with him.”"}
+{"find": "“1 don’t care!", "replace": "“I don’t care!"}

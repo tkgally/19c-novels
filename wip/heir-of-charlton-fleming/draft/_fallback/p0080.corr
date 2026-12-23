@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 74]]"}
+{"find": "74 BY THE LIGHT OF THE MOON.\n\n", "replace": ""}
+{"find": "soliloquy. “Here", "replace": "[[cont]] soliloquy. “Here"}
+{"find": "‘¢¢ And there follows a mist and a sweeping rain,\n\nAnd life is never the same again,’””", "replace": "<verse>\n“‘And there follows a mist and a sweeping rain,\nAnd life is never the same again,’”\n</verse>"}
+{"find": "brows. ‘Oh! but", "replace": "brows. “Oh! but"}
+{"find": "“‘T assure you,", "replace": "“I assure you,"}
+{"find": "wide. ‘Who then", "replace": "wide. “Who then"}
+{"find": "“T do not understand.”", "replace": "“I do not understand.”"}
+{"find": "letter this morning Captain Ffrench", "replace": "letter this morning—— Captain Ffrench"}
+{"find": "with me—it must have been you.”", "replace": "with me—it <i>must</i> have been you.”"}

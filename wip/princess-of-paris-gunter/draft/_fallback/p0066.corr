@@ -1,0 +1,18 @@
+{"find": "[[page ?]]", "replace": "[[page 60]]"}
+{"find": "60. PRINCESS OF. PARIS,\n\n", "replace": ""}
+{"find": "his compliments", "replace": "[[cont]] his compliments"}
+{"find": "“* Colonel, did ye say?”", "replace": "“<i>Colonel</i>, did ye say?”"}
+{"find": "‘‘But without", "replace": "“But without"}
+{"find": "twentyfive", "replace": "twenty-five"}
+{"find": "‘What do you mean?”", "replace": "“What do you mean?”"}
+{"find": "‘*You command", "replace": "“You command"}
+{"find": "Alsace!”’", "replace": "Alsace!”"}
+{"find": "» ‘Faith, then, I'll", "replace": "“Faith, then, I’ll"}
+{"find": "‘‘God save me!", "replace": "“God save me!"}
+{"find": "“We're about", "replace": "“We’re about"}
+{"find": "suggests D’Arnac,", "replace": "suggests D’Arnac."}
+{"find": "“Deed andI will!", "replace": "“’Deed and I will!"}
+{"find": "‘‘I’ve never", "replace": "“I’ve never"}
+{"find": "‘‘I think", "replace": "“I think"}
+{"find": "appetite,’’", "replace": "appetite,”"}
+{"find": "‘‘He has not succeeded ye¢ in", "replace": "“He has not succeeded <i>yet</i> in"}

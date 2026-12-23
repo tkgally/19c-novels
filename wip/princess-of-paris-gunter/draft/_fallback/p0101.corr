@@ -1,0 +1,24 @@
+{"find": "[[page ?]]", "replace": "[[page 95]]"}
+{"find": "A PRINCESS OF PARIS. 95\n\n", "replace": ""}
+{"find": "voice,", "replace": "[[cont]] voice,"}
+{"find": "‘‘it is expected", "replace": "“it is expected"}
+{"find": "““That’s", "replace": "“That’s"}
+{"find": "“* even", "replace": "“even"}
+{"find": "‘Hush, not soloud!”", "replace": "“Hush, not so loud!”"}
+{"find": "‘‘Cousin", "replace": "“Cousin"}
+{"find": "*“No,", "replace": "“No,"}
+{"find": "one!”’", "replace": "one!”"}
+{"find": "fauteuil", "replace": "<i>fauteuil</i>"}
+{"find": "‘‘Raymond, mon gargon,", "replace": "“Raymond, <i>mon garçon</i>,"}
+{"find": "‘‘Mimi,", "replace": "“Mimi,"}
+{"find": "don't look", "replace": "don’t look"}
+{"find": "health —entre nous, | think", "replace": "health—<i>entre nous</i>, I think"}
+{"find": "pdts", "replace": "pats"}
+{"find": "littie", "replace": "little"}
+{"find": "isno", "replace": "is no"}
+{"find": "‘‘a profession", "replace": "“a profession"}
+{"find": "De Moncrief,”’", "replace": "De Moncrief,”"}
+{"find": "‘** And if", "replace": "“And if"}
+{"find": "young abbe", "replace": "young abbé"}
+{"find": "““In that", "replace": "“In that"}
+{"find": "\n\nG", "replace": ""}

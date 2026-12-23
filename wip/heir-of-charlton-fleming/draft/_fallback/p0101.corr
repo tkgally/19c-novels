@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 95]]"}
+{"find": "THE END OF THE FAIRY TALE. 95\n\n", "replace": ""}
+{"find": "offend you—on", "replace": "[[cont]]offend you—on"}
+{"find": "eight-andtwenty—you", "replace": "eight-and-twenty—you"}
+{"find": "after a moment, ‘‘what am Ito do?", "replace": "after a moment, “what am I to do?"}
+{"find": "I have promised.’", "replace": "I have promised.”"}
+{"find": "“TI cannot go", "replace": "“I cannot go"}

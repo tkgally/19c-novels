@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 55]]"}
+{"find": "A PRINCESS OF PARIS, 55\n\n", "replace": ""}
+{"find": "“My cousin Charles—absurd! impossible!’", "replace": "[[cont]] “My cousin Charles—absurd! impossible!”"}
+{"find": "an aide-de-camp,", "replace": "an <i>aide-de-camp</i>,"}
+{"find": "“* For which", "replace": "“For which"}
+{"find": "last night's", "replace": "last night’s"}
+{"find": "‘‘Show our boy", "replace": "“Show our boy"}
+{"find": "‘‘My boy,", "replace": "“My boy,"}
+{"find": "‘‘Thank you,", "replace": "“Thank you,"}
+{"find": "Ionly ask", "replace": "I only ask"}
+{"find": "*“With pleasure!”", "replace": "“With pleasure!”"}
+{"find": "** Now,”", "replace": "“Now,”"}

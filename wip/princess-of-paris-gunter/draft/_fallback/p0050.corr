@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 44]]"}
+{"find": "44 A PRINCESS OF PARIS.\n\n", "replace": ""}
+{"find": "spirits up,", "replace": "[[cont]] spirits up,"}
+{"find": "O’Brien Dilior will", "replace": "O’Brien Dillon will"}
+{"find": "‘¢< Madame O’Brien", "replace": "“‘<i>Madame</i> O’Brien"}
+{"find": "“«<Paith!’", "replace": "“‘Faith!’"}
+{"find": "‘‘Which,", "replace": "“Which,"}
+{"find": "‘‘Then he laughed,", "replace": "“Then he laughed,"}
+{"find": "arrivedin town.", "replace": "arrived in town."}
+{"find": "‘‘Up Lrose", "replace": "“Up I rose"}
+{"find": "Permit meto conduct", "replace": "Permit me to conduct"}
+{"find": "““Her uncle", "replace": "“Her uncle"}
+{"find": "“Your authority", "replace": "‘Your authority"}
+{"find": "‘*Something in", "replace": "“Something in"}
+{"find": "‘“‘Then another", "replace": "“Then another"}
+{"find": "inaconvent.", "replace": "in a convent."}
+{"find": "of my reason,", "replace": "of my reason."}

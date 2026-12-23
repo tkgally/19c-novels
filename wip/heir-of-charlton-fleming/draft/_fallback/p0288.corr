@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n282 A SUMMER NIGHT.\n\nColonel", "replace": "[[page 282]]\n\nColonel"}
+{"find": "is very dis¢rai¢ and", "replace": "is very <i>distrait</i> and"}
+{"find": "true air noble,", "replace": "true <i>air noble</i>,"}
+{"find": "CHAPTER VI. A SUMMER NIGHT.", "replace": "# Chapter VI.\n\n[[subtitle]] A Summer Night."}
+{"find": "aS it chances", "replace": "AS it chances"}

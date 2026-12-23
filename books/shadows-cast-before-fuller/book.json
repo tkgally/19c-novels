@@ -1,0 +1,171 @@
+{
+ "id": "shadows-cast-before-fuller",
+ "version": 1,
+ "date": "2026-12-23",
+ "title": "Shadows Cast Before",
+ "subtitle": "",
+ "short_title": "Shadows Cast Before",
+ "authors": [
+  {
+   "name": "Phœbe W. Fuller",
+   "sort": "Fuller, Phœbe W."
+  }
+ ],
+ "place": "New York, London, and Montreal",
+ "publisher": "The Abbey Press",
+ "year": 1902,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Virginia (southern Virginia, Lynchburg, and Richmond)",
+ "period": "Late 19th / early 20th century",
+ "subjects": [
+  "Virginia",
+  "temperance",
+  "family",
+  "courtship"
+ ],
+ "summary": "Set in southern Virginia, Lynchburg, and Richmond, Phœbe W. Fuller’s 1902 temperance novel follows Sada Carew, the daughter of a formerly prosperous man ruined by drinking. After her mother’s death, Sada gives up a college scholarship arranged by Professor Randolph Watson to care for her paralyzed father, supporting them by copying until he dies. She works as companion to the harsh Mrs. Barrar in Lynchburg and then as governess in the Richmond household of Dr. Magee, whose son Herbert—already engaged to May Leland—falls in love with her. Sada refuses to interfere with the engagement and leaves, but after the engagement ends Herbert experiences a religious conversion and marries her. Elected to the Virginia legislature, he campaigns publicly against the liquor traffic and is fatally shot after a temperance speech, leaving Sada to raise their surviving son.",
+ "source": {
+  "ia_identifier": "shadowscastbefor00full",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   253
+  ]
+ },
+ "keep_hyphens": [
+  "p0227"
+ ],
+ "ornaments": [
+  "p0246-1"
+ ],
+ "omitted_from_reading": "The copyright page (p0008) is in the JSON only; no printed table of contents or publisher’s advertisements appear in the scan.",
+ "notes_on_text": [
+  "All 240 leaves (p0007–p0246) were drafted directly from the 300 ppi Library of Congress scan by Gemini Pro with zero recitation blocks, independently proofread by Gemini Flash, and verified against zoomed scan crops and the Internet Archive DjVu word stream.",
+  "Original 1902 American spellings, dialect passages, and period punctuation (including occasional unclosed or omitted quotation marks on p0023, p0044, p0098, p0151, and p0202) are preserved as printed. Nineteen unmistakable compositor’s errors confirmed on zoomed scan crops are marked with [[corr]] across 18 pages (p0025, p0027, p0040, p0042, p0082, p0105, p0121, p0136, p0185, p0189, p0192, p0195, p0218, p0220, p0222, p0234, p0242, and p0244)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-23",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0017",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p0023",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p0027",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p0038",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p0044",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p0059",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p0068",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p0082",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p0099",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p0114",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p0127",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p0139",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p0152",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p0167",
+   "kind": "chapter",
+   "title": "Chapter XV"
+  },
+  {
+   "at": "p0183",
+   "kind": "chapter",
+   "title": "Chapter XVI"
+  },
+  {
+   "at": "p0191",
+   "kind": "chapter",
+   "title": "Chapter XVII"
+  },
+  {
+   "at": "p0205",
+   "kind": "chapter",
+   "title": "Chapter XVIII"
+  },
+  {
+   "at": "p0225",
+   "kind": "chapter",
+   "title": "Chapter XIX"
+  },
+  {
+   "at": "p0241",
+   "kind": "chapter",
+   "title": "Chapter XX"
+  }
+ ]
+}

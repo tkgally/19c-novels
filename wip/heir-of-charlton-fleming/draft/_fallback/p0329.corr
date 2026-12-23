@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 323]]"}
+{"find": "\n\nCHARLTON PLACE, 323", "replace": ""}
+{"find": "\nthem.”", "replace": "\n[[cont]] them.”"}
+{"find": "sees hisname.", "replace": "sees his name."}
+{"find": "Allis dead", "replace": "All is dead"}
+{"find": "to gohome.", "replace": "to go home."}
+{"find": "Fanshawe —this", "replace": "Fanshawe—this"}
+{"find": "things that must be", "replace": "things that <i>must</i> be"}

@@ -1,0 +1,24 @@
+{"find": "[[page ?]]", "replace": "[[page 76]]"}
+{"find": "76 A PRINCESS OF PARIS.\n\n", "replace": ""}
+{"find": "‘By the powers!", "replace": "“By the powers!"}
+{"find": "goodhumored", "replace": "good-humored"}
+{"find": "‘‘But you", "replace": "“But you"}
+{"find": "‘* Faith", "replace": "“Faith"}
+{"find": "‘‘Whom", "replace": "“Whom"}
+{"find": "Ais life!”", "replace": "<i>his</i> life!”"}
+{"find": "“¢His!", "replace": "“His!"}
+{"find": "‘‘The hero", "replace": "“The hero"}
+{"find": "guardian!’’", "replace": "guardian!”"}
+{"find": "** Mon Seigneur!”", "replace": "“<i>Mon Seigneur!</i>”"}
+{"find": "CHAPTER =V LL. LOOK FOR ALL THINGS IN PARIS.", "replace": "# Chapter VII.\n\n[[subtitle]] Look for All Things in Paris."}
+{"find": "As THIS happens", "replace": "As <sc>this</sc> happens"}
+{"find": "‘* What new", "replace": "“What new"}
+{"find": "‘‘Have you", "replace": "“Have you"}
+{"find": "you've got", "replace": "you’ve got"}
+{"find": "““You needn’t", "replace": "“You needn’t"}
+{"find": "Monsieur le\n\nDuc!”", "replace": "Monsieur le Duc!”"}
+{"find": "‘* Thank your", "replace": "“Thank your"}
+{"find": "countryman —the", "replace": "countryman—the"}
+{"find": "‘‘If there is any promotion\n\ngive it", "replace": "“If there is any promotion give it"}
+{"find": "‘‘Tell him", "replace": "“Tell him"}
+{"find": "petite!”", "replace": "<i>petite!</i>”"}

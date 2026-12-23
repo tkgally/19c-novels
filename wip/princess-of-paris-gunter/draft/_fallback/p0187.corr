@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 181]]"}
+{"find": "\n\nA PRINCESS OF PARIS. 181\n\nintimate", "replace": "\n\n[[cont]] intimate"}
+{"find": "or Julius Cesar were", "replace": "or Julius Cæsar were"}
+{"find": "figures of dashing men,", "replace": "figures of dashing men."}
+{"find": "There isa great", "replace": "There is a great"}
+{"find": "not the wild can-can of to-day,", "replace": "not the wild <i>can-can</i> of to-day,"}
+{"find": "the stately menuet de la cour, to", "replace": "the stately <i>menuet de la cour</i>, to"}
+{"find": "numbers of Luilliand Mouret,", "replace": "numbers of Luilli and Mouret,"}
+{"find": "and soft woodwind instruments", "replace": "and soft wood-wind instruments"}
+{"find": "anxious to. show his", "replace": "anxious to show his"}

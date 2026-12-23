@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 300]]"}
+{"find": "\n\n300 “WE FELL OUT, MY WIFE AND J?", "replace": ""}
+{"find": "repeats, Startled.", "replace": "repeats, startled."}
+{"find": "“Prefer it,’ Vera", "replace": "“Prefer it,” Vera"}
+{"find": "eyes guite flash,", "replace": "eyes quite flash,"}
+{"find": "All ina moment", "replace": "All in a moment"}
+{"find": "once more alone—tt is", "replace": "once more <i>alone</i>—it is"}
+{"find": "Dot,’ she says,", "replace": "Dot,” she says,"}
+{"find": "wearily. ‘‘Yes,", "replace": "wearily. “Yes,"}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 55]]"}
+{"find": "IN THE COOL OF THE EVENING. 55\n\n", "replace": ""}
+{"find": "CHAPTER VII.\n\nIN THE COOL OF THE EVENING.", "replace": "# Chapter VII.\n\n[[subtitle]] In the Cool of the Evening."}
+{"find": "and the white quivering heat", "replace": "DAY has passed, evening has begun. It is six o’clock, and the white quivering heat"}
+{"find": "sun —who has", "replace": "sun—who has"}
+{"find": "a bow, ‘‘I am afraid", "replace": "a bow, “I am afraid"}
+{"find": "** About Captain Ffrench.", "replace": "“About Captain Ffrench."}
+{"find": "looking at her: What are you laughing at?”’", "replace": "looking at her—— What are you laughing at?”"}
+{"find": "\n\nG BY AY has passed, evening has begun. It is six o’clock,\n", "replace": "\n"}

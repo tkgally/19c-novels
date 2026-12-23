@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "\n\nA FAIRY TALE, 23", "replace": ""}
+{"find": "Mr. Trafton is", "replace": "[[cont]] Mr. Trafton is"}
+{"find": "take a stage »", "replace": "take a stage——”"}
+{"find": "wait very long,", "replace": "wait <i>very</i> long,"}
+{"find": "Tuiresome old thing!", "replace": "Tiresome old thing!"}

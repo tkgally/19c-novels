@@ -1,0 +1,23 @@
+{"find": "[[page ?]]", "replace": "[[page 24]]"}
+{"find": "\n\n24 A PRINCESS OF PARIS.\n\nhold himself", "replace": "\n\n[[cont]] hold himself"}
+{"find": "viz: ‘Conduct", "replace": "viz: “Conduct"}
+{"find": "and rot being with", "replace": "and not being with"}
+{"find": "‘‘Why, you were", "replace": "“Why, you were"}
+{"find": "You were zz front of it!", "replace": "You were <i>in front</i> of it!"}
+{"find": "“‘Yes, too far", "replace": "“Yes, too far"}
+{"find": "Major. ‘‘And then", "replace": "Major. “And then"}
+{"find": "run Mr, Lanty", "replace": "run Mr. Lanty"}
+{"find": "‘This outrage", "replace": "“This outrage"}
+{"find": "‘‘Where are you", "replace": "“Where are you"}
+{"find": "‘To the Duc", "replace": "“To the Duc"}
+{"find": "‘*Then, for God’s", "replace": "“Then, for God’s"}
+{"find": "‘* But I can", "replace": "“But I can"}
+{"find": "Raymond. ‘‘Maréchal", "replace": "Raymond. “Maréchal"}
+{"find": "cowardly enemies i", "replace": "cowardly enemies——”"}
+{"find": "““Knemies—that’s", "replace": "“Enemies—that’s"}
+{"find": "‘Pooh! I haven’t", "replace": "“Pooh! I haven’t"}
+{"find": "world!#’ sneers", "replace": "world!” sneers"}
+{"find": "Raymond, ‘‘unless", "replace": "Raymond, “unless"}
+{"find": "there, asa matter", "replace": "there, as a matter"}
+{"find": "‘“Haven’t you", "replace": "“Haven’t you"}
+{"find": "ye are? 1 think", "replace": "ye are? I think"}

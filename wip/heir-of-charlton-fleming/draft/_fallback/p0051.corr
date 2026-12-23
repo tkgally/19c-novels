@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 45]]"}
+{"find": "AFTER BREAKFAST. 45\n\n", "replace": ""}
+{"find": "Dora’s, who with pale", "replace": "[[cont]] Dora’s, who with pale"}
+{"find": "Mrs. CharIton feels", "replace": "Mrs. Charlton feels"}
+{"find": "“Tama selfish little brute,”", "replace": "“I am a selfish little brute,”"}
+{"find": "tried to, 1 never wanted", "replace": "tried to, I never wanted"}
+{"find": "have been “‘done.’”’", "replace": "have been “done.”"}

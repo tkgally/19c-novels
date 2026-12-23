@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 196]]"}
+{"find": "196 POST-NUPTIAL,\n\n", "replace": ""}
+{"find": "before. She sees", "replace": "[[cont]] before. She sees"}
+{"find": "to outmanceuvre her", "replace": "to outmanœuvre her"}
+{"find": "over it. What is the matter? why has he", "replace": "over it. <i>What</i> is the matter? <i>why</i> has he"}

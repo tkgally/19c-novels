@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 320]]"}
+{"find": "\n\n320 GHARLTON PLACE,", "replace": ""}
+{"find": "\ndrawing one", "replace": "\n[[cont]] drawing one"}
+{"find": "“TJ ain’t", "replace": "“I ain’t"}
+{"find": "“1m kicked", "replace": "“I’m kicked"}
+{"find": "continiwal,’”’ cries", "replace": "continiwal,” cries"}
+{"find": "\n‘““No more,”", "replace": "\n“No more,”"}
+{"find": "at last. she says, gently. ‘Remember, whenever you are in trouble, or in want, come to me. Do not be afraid. Iwill see you always, help you always. I intend to find you a home somewhere; you shall be starved and beaten no longer, my poor, poor Daddy! Ae\n\n“TI won’t detain you any longer,", "replace": "at last.\n\n“I won’t detain you any longer,” she says, gently. “Remember, whenever you are in trouble, or in want, come to me. Do not be afraid. I will see you always, help you always. I intend to find you a home somewhere; you shall be starved and beaten no longer, my poor, poor Daddy! <i>He</i>"}

@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 387]]"}
+{"find": "TRAPPED. 387\n\n", "replace": ""}
+{"find": "\n\nErnest and I", "replace": "\n\n[[cont]] Ernest and I"}
+{"find": "Nowhe has secured,", "replace": "Now he has secured,"}
+{"find": "“Tam so glad!”", "replace": "“I am so glad!”"}
+{"find": "face lighting. ‘Now you will", "replace": "face lighting. “Now you will"}
+{"find": "Colonel F'french, Mr. Dane.”", "replace": "Colonel Ffrench, Mr. Dane.”"}
+{"find": "But 7s it the man", "replace": "But <i>is</i> it the man"}
+{"find": "“T was not mistaken,”", "replace": "“I was not mistaken,”"}
+{"find": "*T have met Mr. Dane before.”", "replace": "“I have met Mr. —— Dane before.”"}
+{"find": "“T_I think not.", "replace": "“I—I think not."}
+{"find": "Mr. Dane—we fave met,’", "replace": "Mr. Dane—we <i>have</i> met,”"}
+{"find": "relentless gaze- immovably", "replace": "relentless gaze immovably"}
+{"find": "fixed upon him. ‘Call to mind", "replace": "fixed upon him. “Call to mind"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 86]]"}
+{"find": "86 THE END OF THE FAIRV TALE.\n\n", "replace": ""}
+{"find": "way ata picture", "replace": "[[cont]]way at a picture"}
+{"find": "‘‘How does she", "replace": "“How does she"}
+{"find": "cared for him\n\n«The moon’s on the lake, and the mist’s on the brae, And the clan has a name that is nameless by day,”", "replace": "cared for him——\n\n<verse>\n“The moon’s on the lake, and the mist’s on the brae,\nAnd the clan has a name that is nameless by day;”\n</verse>"}
+{"find": "atmospheric changeis upon", "replace": "atmospheric change is upon"}
+{"find": "\n\n”", "replace": ""}

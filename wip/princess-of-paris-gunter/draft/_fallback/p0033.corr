@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 27]]"}
+{"find": "A PRINCESS OF PARIS. 27\n\n", "replace": ""}
+{"find": "“Tf it will", "replace": "“If it will"}
+{"find": "‘‘Very well,", "replace": "“Very well,"}
+{"find": "some twentyfive years", "replace": "some twenty-five years"}
+{"find": "nothing bya whirling", "replace": "nothing by a whirling"}
+{"find": "great Zight he", "replace": "great <i>light</i> he"}
+{"find": "Prince of Darkness,", "replace": "Prince of <i>Darkness</i>,"}
+{"find": "‘With Mr. Lanty", "replace": "“With Mr. Lanty"}
+{"find": "to give mea genteel", "replace": "to give me a genteel"}

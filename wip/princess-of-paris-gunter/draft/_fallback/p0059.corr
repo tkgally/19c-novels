@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 53]]"}
+{"find": "A PRINCESS OF PARIS. 83\n\n", "replace": ""}
+{"find": "thousand ¢éws income.", "replace": "[[cont]] thousand <i>écus</i> income."}
+{"find": "‘‘Mother of", "replace": "“Mother of"}
+{"find": "‘‘For God’s sake,", "replace": "“For God’s sake,"}
+{"find": "‘‘But to your", "replace": "“But to your"}
+{"find": "“‘Vou guess that?”", "replace": "“You guess that?”"}
+{"find": "“T know it.”", "replace": "“I <i>know</i> it.”"}
+{"find": "SoWhy? =", "replace": "“Why?”"}
+{"find": "‘‘Because on his", "replace": "“Because on his"}
+{"find": "at the open ing", "replace": "at the opening"}
+{"find": "that I Jost to", "replace": "that I lost to"}
+{"find": "remarks Dilion", "replace": "remarks Dillon"}
+{"find": "‘‘and Iknow", "replace": "“and I know"}

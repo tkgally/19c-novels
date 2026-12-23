@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 369]]"}
+{"find": "IN THE DARK HOUR, 369\n\n", "replace": ""}
+{"find": "\n\naman!", "replace": "\n\n[[cont]] a man!"}
+{"find": "muses again. ‘And that tall", "replace": "muses again. “And that tall"}
+{"find": "is he heir ?—him", "replace": "is he heir?—him"}
+{"find": "“T don’t know what you mean,”", "replace": "“I don’t know what you mean,”"}
+{"find": "more questions, I’m Daggit,", "replace": "more questions. I’m Daggit,"}
+{"find": "And I ave looked him up,", "replace": "And I <i>have</i> looked him up,"}
+{"find": "if I’m shot for nia", "replace": "if I’m shot for it!”"}
+{"find": "forgets him ina moment.", "replace": "forgets him in a moment."}
+{"find": "\n\n16*\n", "replace": "\n"}

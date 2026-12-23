@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 74]]"}
+{"find": "74 A PRINCESS OF PARIS,\n\n", "replace": ""}
+{"find": "‘““My God!", "replace": "“My God!"}
+{"find": "‘‘Fiends", "replace": "“Fiends"}
+{"find": "powder!”’", "replace": "powder!”"}
+{"find": "semidarkness", "replace": "semi-darkness"}
+{"find": "OoNE INCH AND ONE SECOND AHEAD OF THE SPARK OF DEATH! 2", "replace": "<sc>one inch and one second ahead of the spark of death</sc>!"}
+{"find": "‘* The coming", "replace": "“The coming"}
+{"find": "They'll", "replace": "They’ll"}
+{"find": "“*Quiet!”’", "replace": "“Quiet!”"}
+{"find": "‘* Assassin!”’", "replace": "“Assassin!”"}
+{"find": "“‘Don’t", "replace": "“Don’t"}
+{"find": "“‘Let", "replace": "“Let"}
+{"find": "“Tt was not", "replace": "“It was not"}

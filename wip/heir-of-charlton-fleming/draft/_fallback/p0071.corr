@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 65]]"}
+{"find": "IN THE COOL OF THE EVENING, 65\n\n", "replace": ""}
+{"find": "«A quarter after", "replace": "“A quarter after"}
+{"find": "had told mea year", "replace": "had told me a year"}
+{"find": "* * cS * * * * * *", "replace": "[[break]]"}
+{"find": "is singing. Ata table", "replace": "is singing. At a table"}
+{"find": "“Aha!”’ cries", "replace": "“Aha!” cries"}
+{"find": "I wonder whiat he will", "replace": "I wonder what he will"}

@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 43]]"}
+{"find": "BEFORE BREAKFAST. 43\n\n", "replace": ""}
+{"find": "the same, and we will see.", "replace": "[[cont]] the same, and we will see."}
+{"find": "andI am sure I[am very much obliged to you.”", "replace": "and I am sure I am very much obliged to <i>you</i>.”"}
+{"find": "Vera's hat is off", "replace": "Vera’s hat is off"}
+{"find": "the lark—on a lark", "replace": "the lark—<i>on</i> a lark"}
+{"find": "introduce you to Dick", "replace": "introduce <i>you</i> to Dick"}
+{"find": "well be.) ‘No need", "replace": "well be.) “No need"}
+{"find": "not met him —my son", "replace": "not met him—my son"}
+{"find": "upon Vera—tke deception", "replace": "upon Vera—the deception"}
+{"find": "“You—youare a wretch /”", "replace": "“You—you are a <i>wretch!</i>”"}

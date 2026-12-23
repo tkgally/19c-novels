@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 17]]"}
+{"find": "\n\nCHARLTON PLACE, 17", "replace": ""}
+{"find": "and its name is”", "replace": "[[cont]] and its name is——”"}
+{"find": "It’s name is\n", "replace": "It’s name is——”\n"}
+{"find": "‘Richard Caryl Ffrench.”’", "replace": "“Richard Caryl Ffrench.”"}
+{"find": "‘“‘Captain Ffrench", "replace": "“Captain Ffrench"}
+{"find": "everything, everything/”", "replace": "everything, <i>everything!</i>”"}
+{"find": "Howcouldhe?", "replace": "How could he?"}
+{"find": "“But, mother. a", "replace": "“But, mother——”"}
+{"find": "‘Oh! mother,", "replace": "“Oh! mother,"}
+{"find": "faded; alook", "replace": "faded; a look"}
+{"find": "nervously. ‘You are", "replace": "nervously. “You are"}
+{"find": "\n\n”", "replace": ""}

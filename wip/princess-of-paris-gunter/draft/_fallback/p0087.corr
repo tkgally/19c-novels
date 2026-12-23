@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 81]]"}
+{"find": "A PRINCESS OF PARIS. 81\n\n", "replace": ""}
+{"find": "fe/es", "replace": "<i>fêtes</i>"}
+{"find": "‘‘I presume", "replace": "“I presume"}
+{"find": "Zenta!’’ — referring", "replace": "Zenta!”—referring"}

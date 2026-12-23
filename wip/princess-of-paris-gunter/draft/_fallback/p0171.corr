@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 165]]"}
+{"find": "\n\nA PRINCESS OF PARIS. 165\n\nquestioned", "replace": "\n\n[[cont]] questioned"}
+{"find": "He didn’t beliéve in", "replace": "He didn’t believe in"}
+{"find": "under the /eftres de cachet of his", "replace": "under the <i>lettres de cachet</i> of his"}
+{"find": "his arrival in. Paris,", "replace": "his arrival in Paris,"}
+{"find": "a solitary owdliette, on bread", "replace": "a solitary <i>oubliette</i>, on bread"}
+{"find": "did release allarrested under the J/eétres de cachet of", "replace": "did release all arrested under the <i>lettres de cachet</i> of"}
+{"find": "was of an easygoing, careless,", "replace": "was of an easy-going, careless,"}
+{"find": "debts of his’ country,", "replace": "debts of his country,"}
+{"find": "the Budget of 'rance showed", "replace": "the Budget of France showed"}
+{"find": "million /vves—an enormous", "replace": "million <i>livres</i>—an enormous"}

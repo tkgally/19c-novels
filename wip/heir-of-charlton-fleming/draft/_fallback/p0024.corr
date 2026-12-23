@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 18]]"}
+{"find": "\n\n18 CHARLTON PLACE,", "replace": ""}
+{"find": "should Mr. Charlton", "replace": "[[cont]] should Mr. Charlton"}
+{"find": "Cap} tain Ffrench", "replace": "Captain Ffrench"}
+{"find": "And besides”", "replace": "And besides——”"}
+{"find": "and besides?’’", "replace": "and besides?”"}
+{"find": "aus-| terely;", "replace": "austerely;"}
+{"find": "flushing guiltily.'", "replace": "flushing guiltily."}
+{"find": "no ‘besides,’’’", "replace": "no ‘besides,’”"}
+{"find": "austerely. ‘And I", "replace": "austerely. “And I"}
+{"find": "sort of draganchor,", "replace": "sort of drag-anchor,"}
+{"find": "noble estate i", "replace": "noble estate——”"}
+{"find": "to me,’’ Eleanor", "replace": "to me,” Eleanor"}
+{"find": "as well as we”", "replace": "as well as we——”"}
+{"find": "calmly. ‘Richard", "replace": "calmly. “Richard"}
+{"find": "in the family, Very", "replace": "in the family. Very"}
+{"find": "does it run, Richard", "replace": "does it run. Richard"}

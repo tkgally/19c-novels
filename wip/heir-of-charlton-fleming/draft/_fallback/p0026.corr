@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 20]]"}
+{"find": "\n\n20 CHARLTON PLACE,", "replace": ""}
+{"find": "ture, set in", "replace": "[[cont]] ture, set in"}
+{"find": "whistling; ‘“‘so they", "replace": "whistling; “so they"}
+{"find": "reconnoitres. ‘The trio", "replace": "reconnoitres. The trio"}
+{"find": "sense of humor, And", "replace": "sense of humor. And"}
