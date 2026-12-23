@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 213]]"}
+{"find": "CHAPTER XXVIII HER DEFENDER", "replace": "# Chapter XXVIII\n\n[[subtitle]] Her Defender"}
+{"find": "FRANELIN BRIANT stood on the steps of\n\na Chicago hotel.", "replace": "FRANKLIN BRIANT stood on the steps of a Chicago hotel."}
+{"find": "‘The senior partner", "replace": "The senior partner"}
+{"find": "A streetcar stopped", "replace": "A street-car stopped"}
+{"find": "\n\n213\n", "replace": "\n"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 64]]"}
+{"find": "64 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "“‘Samson believes", "replace": "“Samson believes"}
+{"find": "Gentiles. ‘The President", "replace": "Gentiles. The President"}
+{"find": "said God commanded.", "replace": "said God <i>commanded</i>."}
+{"find": "substituted advised.", "replace": "substituted <i>advised</i>."}

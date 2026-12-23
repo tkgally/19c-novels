@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nIDA 195\n\nbrought by", "replace": "[[page 195]]\n\n[[cont]] brought by"}
+{"find": "“T do not know.”", "replace": "“I do not know.”"}
+{"find": "‘‘Are you a Mormon?”", "replace": "“Are you a Mormon?”"}
+{"find": "“ce Yes.”’", "replace": "“Yes.”"}

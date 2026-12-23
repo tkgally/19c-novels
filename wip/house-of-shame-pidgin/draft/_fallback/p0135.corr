@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 129]]"}
+{"find": "CHAPTER XVI\n\nTHE MAJESTY OF THE LAW", "replace": "# Chapter XVI\n\n[[subtitle]] The Majesty of the Law"}
+{"find": "OR Monday morning", "replace": "ON Monday morning"}
+{"find": "seat\n\nand the court", "replace": "seat and the court"}
+{"find": "‘The judge was", "replace": "The judge was"}
+{"find": "[he magistrate", "replace": "The magistrate"}
+{"find": "‘‘a woman.” ‘The prosecutor", "replace": "“a woman.” The prosecutor"}
+{"find": "crossexamine", "replace": "cross-examine"}
+{"find": "Madison Briant.” 129", "replace": "Madison Briant.”"}

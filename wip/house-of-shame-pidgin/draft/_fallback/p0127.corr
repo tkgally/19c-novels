@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 121]]"}
+{"find": "CHAPTER XV WHO CAUSED THE ARREST?", "replace": "# Chapter XV\n\n[[subtitle]] Who Caused the Arrest?"}
+{"find": "qpee accused", "replace": "THE accused"}
+{"find": "magistrate\n\nand charged", "replace": "magistrate and charged"}
+{"find": "\n\nI21I", "replace": ""}

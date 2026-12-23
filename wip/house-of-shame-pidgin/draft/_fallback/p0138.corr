@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 132]]"}
+{"find": "132 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "person only,”", "replace": "person only.”"}
+{"find": "ex- Cusedsene", "replace": "excused."}
+{"find": "““Where did he", "replace": "“Where did he"}
+{"find": "case?”’", "replace": "case?”"}
+{"find": "“T am sure", "replace": "“I am sure"}
+{"find": "that the Star printed", "replace": "that the <i>Star</i> printed"}

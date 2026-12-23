@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 237]]"}
+{"find": "CHAPTER XXXII “A WIFE AT LAST”", "replace": "# Chapter XXXII\n\n[[subtitle]] “A Wife at Last”"}
+{"find": "RANKLIN had met the old woman with the\n\nbundle of fagots", "replace": "FRANKLIN had met the old woman with the bundle of fagots"}
+{"find": "““Come and help", "replace": "“Come and help"}
+{"find": "by the hair,— that golden hair, — and swam", "replace": "by the hair,—that golden hair,—and swam"}
+{"find": "\n\n237", "replace": ""}

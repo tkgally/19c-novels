@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nEUTHANASIA 199\n\n", "replace": "[[page 199]]\n\n"}
+{"find": "““T am not an oculist", "replace": "“I am not an oculist"}
+{"find": "doctor,— not one", "replace": "doctor,—not one"}
+{"find": "‘“* Primarily, yes;", "replace": "“Primarily, yes;"}

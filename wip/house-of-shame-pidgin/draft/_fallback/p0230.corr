@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 224]]"}
+{"find": "CHAPTER XXIX THE TRIAL", "replace": "# Chapter XXIX\n\n[[subtitle]] The Trial"}
+{"find": "RANKLIN demanded a trial, and the demand\n\nwas supported", "replace": "FRANKLIN demanded a trial, and the demand was supported"}
+{"find": "in the Star, written", "replace": "in the <i>Star</i>, written"}
+{"find": "He was “‘a high official", "replace": "He was “a high official"}
+{"find": "determined to subpena Flora’s", "replace": "determined to <i>subpœna</i> Flora’s"}
+{"find": "defense.\n\nFor that reason the Star had", "replace": "defense. For that reason the <i>Star</i> had"}
+{"find": "in its 224", "replace": "in its"}

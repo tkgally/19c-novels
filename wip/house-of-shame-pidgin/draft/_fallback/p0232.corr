@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 226]]"}
+{"find": "226 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "““Why should not", "replace": "“Why should not"}
+{"find": "replied: ‘‘Your Honor", "replace": "replied: “Your Honor"}
+{"find": "overruled. ‘The affidavit", "replace": "overruled. The affidavit"}

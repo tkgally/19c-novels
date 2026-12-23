@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 11]]"}
+{"find": "The House of Shame\n\nCHAPTER I A GENTILE HOME", "replace": "# Chapter I\n\n[[subtitle]] A Gentile Home"}
+{"find": "ADISON BRIANT was born in Connecticut\n\nwhere,", "replace": "MADISON BRIANT was born in Connecticut where,"}
+{"find": "that the nomen ‘“‘land", "replace": "that the <i>nomen</i> “land"}
+{"find": "He had _ four brothers,— Washington,", "replace": "He had four brothers,—Washington,"}
+{"find": "and Monroe,— who were", "replace": "and Monroe,—who were"}
+{"find": "spirit of wanderlust permeated", "replace": "spirit of <i>wanderlust</i> permeated"}
+{"find": "swine. He\n\nwould be a prodigal son, but he would return II", "replace": "swine. He would be a prodigal son, but he would return"}

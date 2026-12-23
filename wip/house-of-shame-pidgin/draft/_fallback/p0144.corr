@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 138]]"}
+{"find": "138 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "reins, Sukey cried ‘‘Get up!”", "replace": "[[cont]]reins, Sukey cried “Get up!”"}
+{"find": "“Tt’s a good", "replace": "“It’s a good"}
+{"find": "‘“‘but we'll give", "replace": "“but we’ll give"}
+{"find": "sealevel.”", "replace": "sea-level.”"}
+{"find": "“T don’t mean", "replace": "“I don’t mean"}
+{"find": "‘“What I mean", "replace": "“What I mean"}
+{"find": "“Ts it as big", "replace": "“Is it as big"}
+{"find": "““No, it covers", "replace": "“No, it covers"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 158]]"}
+{"find": "CHAPTER XX\n\nCOMPROMISED", "replace": "# Chapter XX\n\n[[subtitle]] Compromised"}
+{"find": "AMSON and his companion,", "replace": "SAMSON and his companion,"}
+{"find": "“celestial marriage.’ ‘To this Samson", "replace": "“celestial marriage.” To this Samson"}
+{"find": "no comment. ‘This apathy", "replace": "no comment. This apathy"}
+{"find": "“Brother, if you\n\ndidn’t spend so much time trying to make a plural- 158", "replace": "“Brother, if you didn’t spend so much time trying to make a plural-"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 12]]"}
+{"find": "12 THE HOUSE OF SHAME\n\nwith gifts,", "replace": "[[cont]] with gifts,"}
+{"find": "old fortyniners with", "replace": "old forty-niners with"}
+{"find": "‘‘Pay dirt,’ much", "replace": "“Pay dirt,” much"}

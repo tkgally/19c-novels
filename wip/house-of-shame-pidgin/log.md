@@ -4,7 +4,7 @@ IA: `houseofshamenove00pidg` (The Library of Congress; 258 leaves, 300 ppi `_jp2
 Eligibility: re-checked 2026-12-23: original English novel published in 1912 (New York: The Cosmopolitan Press; Charles Felton Pidgin, 1844–1923, died >70 years ago). Complete LoC scan with `_jp2.zip`. Not in Project Gutenberg, Standard Ebooks, English Wikisource, or Faded Page; no post-1914 print edition found.
 
 ## Status
-Stage reached: Stage 1 complete (scan QA passed, Drive cache uploaded, cover cropped, draft batches prepared) | Next step: Pro drafting (`batch-01.md`..`batch-10.md`).
+Stage reached: Stage 2 complete (246/246 drafted and normalized; verify batches prepared) | Next step: Gemini Flash second-pass verification (`verify/batches/batch-01.md`..`batch-10.md`).
 
 ## Page map
 - `p0000` colour card (`hidden_leaves`)
@@ -34,11 +34,14 @@ Drive cache: uploaded 7 zip parts (`pages-001.zip`..`pages-007.zip`, 51.9 MB) to
 - No interior illustrations, plates, head-pieces, or tail-pieces; only `images/cover.jpg` cropped from full-size colour `p0001`.
 - Chapter openings use a two-line drop cap followed by FULL CAPITALS (`MADISON BRIANT`, `FRANKLIN BRIANT`, `WHEN`, `FLORA`), not small capitals; transcribe in full capitals per `notes/lessons.md`.
 - Preserve comma–em-dash (`,—`), `Harriett` on the dedication leaf (`p0009`), and blackletter name as plain text.
+- Recitation fallback (`tools/ocr_fallback.py`, local Tesseract + Gemini Pro JSONL corrections) used on 174 leaves: `p0012`–`p0014`, `p0017`–`p0029`, `p0045`–`p0054`, `p0070`–`p0079`, `p0105`–`p0129`, `p0135`–`p0139`, `p0143`–`p0250` (0 skipped patches; to be noted in `book.json` `notes_on_text`).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Prep & Scan QA | 2026-12-23 | — | 0–257 (258 leaves) | Clean LoC scan, 7 Drive parts uploaded, 10 draft batches prepared for `5-250` |
+| Draft (direct) | 2026-12-23 | Gemini Pro | 72 leaves (`p0005`–`p0011`, `p0015`–`p0016`, `p0030`–`p0044`, `p0055`–`p0069`, `p0080`–`p0104`, `p0130`–`p0134`, `p0140`–`p0142`) | Remaining 174 leaves hit recitation filter / fast-bailed |
+| Draft (OCR fallback) | 2026-12-23 | Tesseract + Gemini Pro | 174 leaves (`p0012`–`p0014`, `p0017`–`p0029`, `p0045`–`p0054`, `p0070`–`p0079`, `p0105`–`p0129`, `p0135`–`p0139`, `p0143`–`p0250`) | `ocr_fallback.py apply`: 174/174 applied with 0 skipped patches; `check-draft`: 246/246 complete; `normalize.py`: 15 files updated; 0 folio mismatches |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

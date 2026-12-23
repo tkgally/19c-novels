@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 123]]"}
+{"find": "WHO CAUSED THE ARREST? 123\n\n", "replace": ""}
+{"find": "left I think,", "replace": "[[cont]]left I think,"}
+{"find": "“You're joking", "replace": "“You’re joking"}
+{"find": "send her? I'll give", "replace": "send her? I’ll give"}
+{"find": "“Of course, I'll go.", "replace": "“Of course, I’ll go."}
+{"find": "“Td rather not.", "replace": "“I’d rather not."}
+{"find": "then. I'll have", "replace": "then. I’ll have"}
+{"find": "** Did you see", "replace": "“Did you see"}
+{"find": "‘That she wasn’t", "replace": "That she wasn’t"}

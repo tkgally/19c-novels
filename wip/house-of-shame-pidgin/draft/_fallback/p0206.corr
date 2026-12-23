@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n200 THE HOUSE OF SHAME\n\n", "replace": "[[page 200]]\n\n"}
+{"find": "eat. That is the only", "replace": "[[cont]]eat. That is the only"}
+{"find": "starvation —a long", "replace": "starvation—a long"}
+{"find": "‘The little body", "replace": "The little body"}
+{"find": "horrible! —and a few", "replace": "horrible!—and a few"}
+{"find": "Would > the man", "replace": "Would the man"}

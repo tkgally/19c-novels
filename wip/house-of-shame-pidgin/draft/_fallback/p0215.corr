@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 209]]"}
+{"find": "CHAPTER XXVII “7 AM GUILTY”", "replace": "# Chapter XXVII\n\n[[subtitle]] “I Am Guilty”"}
+{"find": "“Mf RS.— Flora,”", "replace": "“MRS.—Flora,”"}
+{"find": "“Yes, Flora,— that", "replace": "“Yes, Flora,—that"}
+{"find": "““T have come to be", "replace": "“I have come to be"}
+{"find": "““T am very sorry", "replace": "“I am very sorry"}
+{"find": "\n\n209\n", "replace": "\n"}

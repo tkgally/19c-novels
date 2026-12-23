@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 100]]"}
+{"find": "100 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "ant is Sukey’s uncle.", "replace": "[[cont]] ant is Sukey’s uncle."}
+{"find": "“‘T asked you what", "replace": "“I asked you what"}
+{"find": "You've had a different", "replace": "You’ve had a different"}
+{"find": "pardon, and -if I catch", "replace": "pardon, and if I catch"}
+{"find": "again, I'll give you", "replace": "again, I’ll give you"}
+{"find": "“Tf Robert has no", "replace": "“If Robert has no"}
+{"find": "““Who is this Robert?”", "replace": "“Who is this Robert?”"}

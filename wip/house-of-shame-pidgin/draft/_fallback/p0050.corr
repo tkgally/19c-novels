@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 44]]"}
+{"find": "44 THE HOUSE OF SHAME\n\nhad, true", "replace": "[[cont]] had, true"}
+{"find": "“Tf you will go", "replace": "“If you will go"}
+{"find": "“* Flora likes", "replace": "“Flora likes"}
+{"find": "‘“‘T must go.", "replace": "“I must go."}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 148]]"}
+{"find": "148 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "“‘T wish she was—no, forgive me. I did not mean that—but I wish —”", "replace": "“I wish she was—no, forgive me. I did not mean that—but I wish—”"}
+{"find": "““T wish I had some one to love all the time, and to love me—that I could take in my arms and press to my bosom —”", "replace": "“I wish I had some one to love all the time, and to love me—that I could take in my arms and press to my bosom—”"}
+{"find": "as Amy does men", "replace": "as Amy does me.”"}
+{"find": "“Has he been here again?”", "replace": "“Has <i>he</i> been here again?”"}
+{"find": "“No. Ikeep my door", "replace": "“No. I keep my door"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 104]]"}
+{"find": "104 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "““T am a Methodist.”", "replace": "“I am a Methodist.”"}
+{"find": "““T was a Methodist", "replace": "“I was a Methodist"}
+{"find": "children. ‘They cannot", "replace": "children. They cannot"}
+{"find": "Heaven. ‘Their father", "replace": "Heaven. Their father"}
+{"find": "she exclaimed: ‘I", "replace": "she exclaimed: “I"}

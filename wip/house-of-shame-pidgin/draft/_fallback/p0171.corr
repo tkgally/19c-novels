@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 165]]"}
+{"find": "COMPROMISED 165\n\n", "replace": ""}
+{"find": "** Yes, and a child.”", "replace": "“Yes, and a child.”"}
+{"find": "and never shall.”’", "replace": "and never shall.”"}
+{"find": "“Yes, she is dark,— but not beautiful", "replace": "“Yes, she is dark,—but not beautiful"}
+{"find": "““T never saw a woman", "replace": "“I never saw a woman"}

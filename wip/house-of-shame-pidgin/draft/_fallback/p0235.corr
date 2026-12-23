@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 229]]"}
+{"find": "THE TRIAL 229\n\n", "replace": ""}
+{"find": "“TI prefer", "replace": "“I prefer"}
+{"find": "‘‘Good morning,”", "replace": "“Good morning,”"}
+{"find": "‘‘Good-by.”", "replace": "“Good-by.”"}

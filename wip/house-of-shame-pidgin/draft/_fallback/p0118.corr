@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 112]]"}
+{"find": "112 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "“* She has not", "replace": "“She has not"}
+{"find": "‘“‘T am going", "replace": "“I am going"}
+{"find": "“IT do this,”", "replace": "“I do this,”"}
+{"find": "honor,— one, I confess,", "replace": "honor,—one, I confess,"}
+{"find": "“T wish that I could", "replace": "“I wish that I could"}
+{"find": "earth,— the President, —and he —”", "replace": "earth,—the President,—and he—”"}

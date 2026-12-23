@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 204]]"}
+{"find": "CHAPTER XXVI THE CONFESSION", "replace": "# Chapter XXVI\n\n[[subtitle]] The Confession"}
+{"find": "HEY entered the room. “Ts he coming", "replace": "THEY entered the room.\n\n“Is <i>he</i> coming"}
+{"find": "“* But was he not", "replace": "“But was he not"}
+{"find": "““Not even that", "replace": "“Not even that"}
+{"find": "“Ts father coming?”", "replace": "“Is father coming?”"}
+{"find": "that, and I —”", "replace": "that, and I—”"}
+{"find": "\n\n204\n", "replace": "\n"}

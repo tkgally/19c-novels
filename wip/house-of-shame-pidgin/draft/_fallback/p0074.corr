@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 68]]"}
+{"find": "68 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "““Then I won’t", "replace": "“Then I won’t"}
+{"find": "heresy. ~ One morning", "replace": "heresy.\n\nOne morning"}
+{"find": "sister. ‘They had been", "replace": "sister. They had been"}

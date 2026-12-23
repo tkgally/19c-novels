@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 143]]"}
+{"find": "HILDA’S BABY 143\n\n", "replace": ""}
+{"find": "““What’s the matter", "replace": "“What’s the matter"}
+{"find": "“TI wanted to see", "replace": "“I wanted to see"}
+{"find": "“* Get some", "replace": "“Get some"}
+{"find": "and rense your", "replace": "and <i>rense</i> your"}
+{"find": "for dinneta", "replace": "for dinner.”"}

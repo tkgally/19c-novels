@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 166]]"}
+{"find": "166 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "their sweetness.", "replace": "[[cont]]their sweetness."}
+{"find": "“T tried to return", "replace": "“I tried to return"}
+{"find": "““T locked it,”’ said Samson,", "replace": "“I locked it,” said Samson,"}
+{"find": "said Samson. ‘I swear to you", "replace": "said Samson. “I swear to you"}
+{"find": "‘““Who told you that?”", "replace": "“Who told you that?”"}

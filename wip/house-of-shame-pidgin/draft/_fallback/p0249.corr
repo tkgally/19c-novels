@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 243]]"}
+{"find": "A FINAL RECKONING 243 To the President:", "replace": "To the President:"}
+{"find": "“T have found the daughter of Jason Orme. She is at my father’s house. Do you wish to see her?\n\n“FRANKLIN BRIANT.”", "replace": "<blockquote>\n“I have found the daughter of Jason Orme. She is at my father’s house. Do you wish to see her?\n\n[[right]] “<sc>Franklin Briant</sc>.”\n</blockquote>"}
+{"find": "‘There she is,” said Franklin.", "replace": "“There she is,” said Franklin."}
+{"find": "What could they say? — the father", "replace": "What could they say?—the father"}

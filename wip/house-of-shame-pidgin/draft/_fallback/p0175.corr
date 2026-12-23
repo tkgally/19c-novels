@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 169]]"}
+{"find": "CHAPTER XXI A LAPSE OF TIME", "replace": "# Chapter XXI\n\n[[subtitle]] A Lapse of Time"}
+{"find": "HE reader must stand with us now and take\n\na look backward. Six years have elapsed\n\nsince Franklin Briant began his legal studies.", "replace": "THE reader must stand with us now and take a look backward. Six years have elapsed since Franklin Briant began his legal studies."}
+{"find": "in which they lived. Upon receiving assurances", "replace": "in which they lived.\n\nUpon receiving assurances"}
+{"find": "a ward ‘‘boss”; each ruler of a “‘stake of Zion”", "replace": "a ward “boss”; each ruler of a “stake of Zion”"}
+{"find": "\n\n169", "replace": ""}

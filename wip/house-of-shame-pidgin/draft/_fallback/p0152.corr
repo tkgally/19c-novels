@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 146]]"}
+{"find": "146 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "died rather than become the thing that I am.” ““What did he say?” “You may read it.’ She took it from her bosom—and Hilda read:", "replace": "[[cont]]died rather than become the thing that I am.”\n\n“What did he say?”\n\n“You may read it.” She took it from her bosom—and Hilda read:"}
+{"find": "“My Darling:", "replace": "<blockquote>\n“<i>My Darling:</i>"}
+{"find": "“JT am not going", "replace": "“I am not going"}
+{"find": "as they may Samson some day —”", "replace": "as they may Samson some day—”\n</blockquote>"}
+{"find": "“‘T don’t fear that,", "replace": "“I don’t fear that,"}
+{"find": "““Some day ’—yes, that is where I left off “and then we would both be miserable.’”", "replace": "“‘Some day’—yes, that is where I left off ‘and then we would both be miserable.’”"}

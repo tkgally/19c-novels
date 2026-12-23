@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 20]]"}
+{"find": "20 THE HOUSE OF SHAME\n\nand women", "replace": "[[cont]] and women"}
+{"find": "home. ‘The father", "replace": "home. The father"}
+{"find": "atmosphere, —a beloved", "replace": "atmosphere,—a beloved"}
+{"find": "love. ‘There is", "replace": "love. There is"}
+{"find": "acquaintances, ‘‘This is", "replace": "acquaintances, “This is"}
+{"find": "polygamy,— the system", "replace": "polygamy,—the system"}
+{"find": "marriage,— which", "replace": "marriage,—which"}

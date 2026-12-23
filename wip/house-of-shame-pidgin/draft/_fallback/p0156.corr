@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 150]]"}
+{"find": "150 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "there are vacancies above which must be filled.”", "replace": "[[cont]]there are vacancies above which must be filled.”"}
+{"find": "““T work for the good", "replace": "“I work for the good"}
+{"find": "‘The Church will not be ungrateful,”", "replace": "“The Church will not be ungrateful,”"}
+{"find": "into a new field.”’", "replace": "into a new field.”"}
+{"find": "““What do you think", "replace": "“What do you think"}
+{"find": "women, but the men —”", "replace": "women, but the men—”"}
+{"find": "“‘And what is the reason?”", "replace": "“And what is the reason?”"}
+{"find": "said the Bishop, ‘“they prefer", "replace": "said the Bishop, “they prefer"}

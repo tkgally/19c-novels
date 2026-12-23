@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 120]]"}
+{"find": "120 THE HOUSE OF SHAME\n\n", "replace": ""}
+{"find": "tried to scream,", "replace": "[[cont]]tried to scream,"}
+{"find": "“* Are you not", "replace": "“Are you not"}
+{"find": "ill, Iam on my way", "replace": "ill. I am on my way"}
+{"find": "‘[hen came a loud", "replace": "Then came a loud"}
