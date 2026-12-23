@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 121]]"}
+{"find": "DELILAH OF HARLEM, 12t\n\n", "replace": ""}
+{"find": "Anyletters?”", "replace": "Any letters?”"}
+{"find": "Monday night.\n\nI will give you a week, and one day’s grace, to accept my offer. If you don’t come to time, the story of the yacht will be sold. Don’t be afool! This is the last call. Address;\n\nMe ay 286 Bowery.", "replace": "<blockquote>\n[[right]] Monday night.\n\nI will give you a week, and one day’s grace, to accept my offer. If you don’t come to time, the story of the yacht will be sold. Don’t be a fool! This is the last call. Address:\n\n[[right]] X. Y. Z.,\n\n[[right]] 286 B<sc>owery</sc>.\n</blockquote>"}
+{"find": "ordered. “I'll drive", "replace": "ordered. “I’ll drive"}
+{"find": "butler: “I'll be here", "replace": "butler: “I’ll be here"}
+{"find": "oO Morton’s brow lightened. Driving past his florist’s, he sent two exquisite baskets of flowers—one to the\n\nreturned. Will be down this morning.", "replace": "<blockquote>\nO—— returned. Will be down this morning.\n</blockquote>\n\nMorton’s brow lightened. Driving past his florist’s, he sent two exquisite baskets of flowers—one to the"}

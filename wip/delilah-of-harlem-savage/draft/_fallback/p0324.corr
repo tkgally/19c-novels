@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 318]]"}
+{"find": "318 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "“T brought them", "replace": "“I brought them"}
+{"find": "“JT will replace", "replace": "“I will replace"}
+{"find": "Spaniardvand Riley", "replace": "Spaniard and Riley"}
+{"find": "a-brief notice in the New Works sHeraldis", "replace": "a brief notice in the New York “Herald.”"}
+{"find": "Lost—in a cyclone off Cuba—the American schooner Restless, and her entire crew. :", "replace": "<blockquote>\nLost—in a cyclone off Cuba—the American schooner Restless, and her entire crew.\n</blockquote>"}
+{"find": "to-morrow,’ Seth", "replace": "to-morrow,” Seth"}
+{"find": "own fwture?”’ Seth", "replace": "own <i>future</i>?” Seth"}

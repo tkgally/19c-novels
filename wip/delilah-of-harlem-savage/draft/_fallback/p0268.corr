@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 262]]"}
+{"find": "262 DELILAH OF HARLEM,\n\n", "replace": ""}
+{"find": "United States Consul", "replace": "[[cont]] United States Consul"}
+{"find": "“Mrs. Eleanor Laurence sailed for Alexandria, Egypt, three days ago. ‘VERNON, Consul.”", "replace": "<blockquote>\n“Mrs. Eleanor Laurence sailed for Alexandria, Egypt, three days ago.\n[[right]] “V<sc>ernon</sc>, <i>Consul</i>.”\n</blockquote>"}
+{"find": "“Tt’s a very", "replace": "“It’s a very"}
+{"find": "Seth. ‘“She will", "replace": "Seth. “She will"}
+{"find": "“Tf she will", "replace": "“If she will"}
+{"find": "in a trap,’ Maxwell", "replace": "in a trap,” Maxwell"}
+{"find": "the scribe'’s epistle.", "replace": "the scribe’s epistle."}
+{"find": "I'll write in full", "replace": "I’ll write in full"}
+{"find": "Now, I'll take a run", "replace": "Now, I’ll take a run"}

@@ -1,0 +1,7 @@
+{"find": "BOOK III.", "replace": "# Book III."}
+{"find": "A BLIND TRAIL", "replace": "[[subtitle]] A Blind Trail."}
+{"find": "CHAPTER XI.", "replace": "# Chapter XI."}
+{"find": "ON THE BLUE CARIBBEAN. PARTED BY FATE, IN THE HONDURAS MOUNTAINS. NEARING HIS ENEMY.", "replace": "[[subtitle]] On the Blue Caribbean. Parted by Fate. In the Honduras Mountains. Nearing His Enemy."}
+{"find": "Wuite Harry Morton,", "replace": "W<sc>hile</sc> Harry Morton,"}
+{"find": "amused the d/asé swells", "replace": "amused the <i>blasé</i> swells"}
+{"find": "\n\n-\n", "replace": "\n"}

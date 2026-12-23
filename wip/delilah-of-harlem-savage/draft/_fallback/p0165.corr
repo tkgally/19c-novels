@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 159]]"}
+{"find": "DELILAH OF HARLEM. 159\n\n", "replace": ""}
+{"find": "Wise’s- face", "replace": "Wise’s face"}
+{"find": "‘“Here we are,”", "replace": "“Here we are,”"}
+{"find": "electric button,", "replace": "electric button."}
+{"find": "all the déris of", "replace": "all the <i>débris</i> of"}
+{"find": "feast @ deux,", "replace": "feast <i>à deux</i>,"}
+{"find": "by Haggetty, who", "replace": "by Haggerty, who"}
+{"find": "this?”’ he", "replace": "this?” he"}
+{"find": "tottéred,", "replace": "tottered,"}
+{"find": "“JT will let", "replace": "“I will let"}

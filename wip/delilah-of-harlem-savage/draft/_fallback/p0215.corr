@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 209]]"}
+{"find": "DELILAH OF HARLEM. 200\n\n", "replace": ""}
+{"find": "\nthrust ashore.", "replace": "\n[[cont]]thrust ashore."}
+{"find": "“Tt is very strange,”", "replace": "“It is very strange,”"}
+{"find": "“I'll look into it.", "replace": "“I’ll look into it."}
+{"find": "respectable Sefior José", "replace": "respectable Señor José"}
+{"find": "“JT will have this", "replace": "“I will have this"}
+{"find": "“My dear sir,’”’ said", "replace": "“My dear sir,” said"}
+{"find": "“Sefior Oliviera is", "replace": "“Señor Oliviera is"}
+{"find": "The tugowner is allright.", "replace": "The tug-owner is all right."}
+{"find": "\n\n14\n", "replace": "\n"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 70]]"}
+{"find": "7° DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "journeyed into fairyland.", "replace": "[[cont]]journeyed into fairyland."}
+{"find": "whispered: ‘“You have", "replace": "whispered: “You have"}
+{"find": "party of convives were", "replace": "party of <i>convives</i> were"}
+{"find": "Overton of Denver.”:", "replace": "Overton of Denver.”"}
+{"find": "a dinner @ Ja Jinancicre.", "replace": "a dinner <i>à la financière</i>."}

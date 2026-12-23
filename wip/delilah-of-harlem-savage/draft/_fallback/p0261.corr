@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 255]]"}
+{"find": "DELILAH OF HARLEM. 255\n\n", "replace": ""}
+{"find": "Riley. ‘This fellow", "replace": "Riley. “This fellow"}
+{"find": "“T can now", "replace": "“I can now"}
+{"find": "her chadse-longue, she", "replace": "her <i>chaise-longue</i>, she"}
+{"find": "the glass.. “I am", "replace": "the glass. “I am"}
+{"find": "Paris. Ill go", "replace": "Paris. I’ll go"}
+{"find": "East. Ill try", "replace": "East. I’ll try"}
+{"find": "Mediterranean. I'll see", "replace": "Mediterranean. I’ll see"}
+{"find": "South —some one,", "replace": "South—some one,"}
+{"find": "these things, But I", "replace": "these things. But I"}
+{"find": "have anew name,”", "replace": "have a new name,”"}
+{"find": "registry, “‘and it", "replace": "registry, “and it"}

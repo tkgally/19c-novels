@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 22]]"}
+{"find": "22 DELILAH OF HARLEM,\n\n", "replace": ""}
+{"find": "CHAPTER Il\n\nLOVE IN THE PARK. AT THE BANK. MR. THOMAS OVERs TON’S AFTERNOON CALL.", "replace": "# Chapter II.\n[[subtitle]] Love in the Park. At the Bank. Mr. Thomas Overton’s Afternoon Call."}
+{"find": "TRINITY bells", "replace": "T<sc>rinity</sc> bells"}
+{"find": "down Broadway ’—the", "replace": "down Broadway”—the"}
+{"find": "only au revoir /”", "replace": "only <i>au revoir!</i>”"}
+{"find": "“The chief's been", "replace": "“The chief’s been"}
+{"find": "“'That’s Burnham’s bell!”’", "replace": "“That’s Burnham’s bell!”"}
+{"find": "house, as Mr, Abel", "replace": "house, as Mr. Abel"}
+{"find": "of the “‘House”!", "replace": "of the “House”!"}

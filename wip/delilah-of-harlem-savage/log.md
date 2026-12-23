@@ -4,7 +4,7 @@ IA: `delilahofharlems00sava` (Fisher - University of Toronto; 348 leaves, 360 pp
 Eligibility: checked 2026-12-22 in `data/queue.json`: original English novel published in 1893 (London: George Routledge & Sons, Limited; Richard Henry Savage, 1846–1903); complete 348-leaf scan on IA (`_jp2.zip`); no free digital reading edition elsewhere; no post-1914 trade/scholarly print edition; author died >70 years ago.
 
 ## Status
-Stage reached: Stage 1 (scan verified, Drive cached, cover extracted, draft batches prepared) | Next step: Pro drafting waves.
+Stage reached: Stage 2 complete (328/328 drafted: 10 Pro direct + 318 `ocr_fallback.py` with 0 skipped patches; normalized; 14 Flash verify batches prepared) | Next step: Flash second-pass verification waves.
 
 ## Page map
 - `p0000`: colour card (IA hidden)
@@ -29,11 +29,13 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`), 17 full-size
 ## Decisions
 - Cover image: pictorial yellowback front cover (`p0001`), title and author clearly readable.
 - Bound-in Brooke’s Soap advertising slip (`p0013`–`p0014`), front/back commercial endpaper and wrapper ads (`p0002`–`p0004`, `p0343`–`p0346`), blank verso (`p0010`), and rear publisher’s ads (`p0336`–`p0342`) excluded from OCR batches (`--pages 5-9,11-12,15-335`, 328 leaves).
-- No interior illustrations or decorative ornaments in the novel text.
+- Engraved calling cards on `p0047` (p. 41, Mr. Thomas Overton) and `p0120` (p. 114, Edward Haggerty) cropped in greyscale (`images/p0047-1.jpg`, `images/p0120-1.jpg`, 800 px wide, visually verified).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-23 | Gemini Pro | 10 (`p0005`–`p0009`, `p0011`–`p0012`, `p0015`–`p0017`) | Batch 01 hit recitation filter on `p0018`–`p0019` |
+| Draft (fallback) | 2026-12-23 | Tesseract + Gemini Pro | 318 (`p0018`–`p0335`) | `ocr_fallback.py` across 10 chunks; 0 skipped patches; `check-draft` 328/328 complete |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

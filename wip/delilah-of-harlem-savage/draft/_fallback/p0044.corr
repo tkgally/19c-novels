@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 38]]"}
+{"find": "38 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "CEN eal HERSatele\n\nOVERTON’S ACCOUNT OPENED. IN THE POOL-ROOM. THE MOTH AND THE CANDLE,", "replace": "# Chapter III.\n[[subtitle]] Overton’s Account Opened. In the Pool-Room. The Moth and the Candle."}
+{"find": "Mr. THomas Overton’s", "replace": "M<sc>r</sc>. T<sc>homas</sc> Overton’s"}
+{"find": "Street débu¢.", "replace": "Street <i>début</i>."}
+{"find": "“madding crowd ’’—Thomas", "replace": "“madding crowd”—Thomas"}
+{"find": "Notawhimper!", "replace": "Not a whimper!"}
+{"find": "Well, I'll pull", "replace": "Well, I’ll pull"}
+{"find": "ceremony— Thomas the", "replace": "ceremony—Thomas the"}

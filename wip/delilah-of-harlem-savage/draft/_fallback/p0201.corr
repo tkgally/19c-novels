@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 195]]"}
+{"find": "DELILAH OF HARLEM. 195\n\n", "replace": ""}
+{"find": "\ntry and please", "replace": "\n[[cont]] try and please"}
+{"find": "Robert Randalllaughed. “I’ma little", "replace": "Robert Randall laughed. “I’m a little"}
+{"find": "quarter-deck. ‘“What a racket", "replace": "quarter-deck. “What a racket"}
+{"find": "“He won't squeal.", "replace": "“He won’t squeal."}
+{"find": "the ass!’’ Overton chuckled,", "replace": "the ass!” Overton chuckled."}
+{"find": "twinkled mertily, as", "replace": "twinkled merrily, as"}
+{"find": "\n\nChurch bells were ringing", "replace": "\n\n[[break]]\n\nChurch bells were ringing"}

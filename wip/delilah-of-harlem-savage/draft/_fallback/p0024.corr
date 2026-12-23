@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 18]]"}
+{"find": "18 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "the Park! Elegant", "replace": "[[cont]]the Park! Elegant"}
+{"find": "concluded Maxwell. hy", "replace": "concluded Maxwell."}
+{"find": "“Mrs. Ashton,’ began", "replace": "“Mrs. Ashton,” began"}
+{"find": "“Thope I am not", "replace": "“I hope I am not"}
+{"find": "fluttering fan,", "replace": "fluttering fan."}
+{"find": "“T live very quietly,”", "replace": "“I live very quietly,”"}
+{"find": "very much ’’—a pause", "replace": "very much”—a pause"}
+{"find": "say good-night |! My", "replace": "say good-night! My"}
+{"find": "\n\n”\n", "replace": "\n"}

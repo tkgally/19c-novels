@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 234]]"}
+{"find": "234 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "\nor winding through", "replace": "\n[[cont]]or winding through"}
+{"find": "flirtations —for he was", "replace": "flirtations—for he was"}
+{"find": "the old city— Morton learned,", "replace": "the old city—Morton learned,"}
+{"find": "a /adssez-passer passport", "replace": "a <i>laissez-passer</i> passport"}
+{"find": "tongue. ‘Beware, my amigos,", "replace": "tongue. “Beware, my <i>amigos</i>,"}
+{"find": "By our ¢e/egrafo we hear", "replace": "By our <i>telegrafo</i> we hear"}

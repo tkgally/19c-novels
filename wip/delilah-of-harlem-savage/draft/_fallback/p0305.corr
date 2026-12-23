@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 299]]"}
+{"find": "DELILAH OF HARLEM. 299\n\n", "replace": ""}
+{"find": "\ntect the beautiful", "replace": "\n[[cont]]tect the beautiful"}
+{"find": "singlehanded", "replace": "single-handed"}
+{"find": "tinseHed", "replace": "tinselled"}
+{"find": "of ‘Trinity", "replace": "of Trinity"}

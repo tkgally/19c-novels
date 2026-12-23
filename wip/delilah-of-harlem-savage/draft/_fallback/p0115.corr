@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 109]]"}
+{"find": "DELILAH OF HARLEM. 109\n\n", "replace": ""}
+{"find": "Babel caps New", "replace": "[[cont]] Babel caps New"}
+{"find": "weary dilettante—", "replace": "weary <i>dilettante</i>—"}
+{"find": ", cum grano salis,", "replace": ", <i>cum grano salis</i>,"}
+{"find": "aspiring— wasp", "replace": "aspiring—wasp"}
+{"find": "THRILLING ADVENTURE ON THE EAST RIVER!", "replace": "<blockquote>\n[[center]] THRILLING ADVENTURE ON THE EAST RIVER!"}
+{"find": "SINKING OF Mr. Henry Morrton’s STEAM YACHT FANTINE.", "replace": "[[center]] <sc>Sinking of Mr. Henry Morton’s Steam Yacht</sc>\n\n[[center]] F<sc>antine.</sc>"}
+{"find": "MIDNIGHT COLLISION IN HELL GATE!", "replace": "[[center]] MIDNIGHT COLLISION IN HELL GATE!"}
+{"find": "Gallant Rescue of an Unknown Lady by Mr. Harry Morton.", "replace": "[[center]] <i>Gallant Rescue of an Unknown Lady by</i>\n\n[[center]] <i>Mr. Harry Morton.</i>"}
+{"find": "The ‘‘Universe,”", "replace": "The “Universe,”"}
+{"find": "bottom of the\n", "replace": "bottom of the\n</blockquote>\n"}

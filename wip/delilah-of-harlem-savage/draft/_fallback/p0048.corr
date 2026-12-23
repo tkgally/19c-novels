@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "42 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "of Mr, Abel Cram.", "replace": "of Mr. Abel Cram."}
+{"find": "means! J am a man", "replace": "means! I am a man"}
+{"find": "leisure. Ill await", "replace": "leisure. I’ll await"}
+{"find": "Overton teplied—studying", "replace": "Overton replied—studying"}
+{"find": "Cram. “I'll give", "replace": "Cram. “I’ll give"}
+{"find": "regalia. “I'll keep", "replace": "regalia. “I’ll keep"}
+{"find": "“Mr.— Mr.—”", "replace": "“Mr.—Mr.—”"}
+{"find": "Colorado. “TI had", "replace": "Colorado. “I had"}
+{"find": "office. I'll join", "replace": "office. I’ll join"}
+{"find": "\n\n”\n", "replace": "\n"}

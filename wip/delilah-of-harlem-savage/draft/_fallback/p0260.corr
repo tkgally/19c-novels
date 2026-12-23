@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 254]]"}
+{"find": "254 DELILAH OF HARLEM,\n\n", "replace": ""}
+{"find": "Indians unpacked", "replace": "[[cont]] Indians unpacked"}
+{"find": "“Zsté muy enfermo.”", "replace": "“<i>Está muy enfermo.</i>”"}
+{"find": "“27 vomito.”", "replace": "“<i>El vomito.</i>”"}
+{"find": "three cronies,\n", "replace": "three cronies.\n"}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 122]]"}
+{"find": "122 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "darkened sick-room", "replace": "[[cont]] darkened sick-room"}
+{"find": "sapphireeyed", "replace": "sapphire-eyed"}
+{"find": "“Now for the Bowery!”’", "replace": "“Now for the Bowery!”"}
+{"find": "The police?’", "replace": "The police?”"}
+{"find": "who’ did * not", "replace": "who did not"}
+{"find": "CAPTAIN Morris, Steam-yacht Fantine, Greenpoint, L. I.\n\nCome instantly to the bank.—MorrTon.", "replace": "<blockquote>\n[[right]] C<sc>aptain</sc> M<sc>orris</sc>,\n\n[[right]] Steam-yacht Fantine,\n\n[[right]] Greenpoint, L. I.\n\nCome instantly to the bank.—M<sc>orton</sc>.\n</blockquote>"}
+{"find": "“T’ll keep", "replace": "“I’ll keep"}

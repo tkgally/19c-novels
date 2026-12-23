@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 17]]"}
+{"find": "DELILAH OF HARLEM. 35/\n\n", "replace": ""}
+{"find": "their ¢é¢e-d-¢éte,", "replace": "their <i>téte-à-tête</i>."}
+{"find": "Paradise !— Man", "replace": "Paradise!—Man"}
+{"find": "veteran faneur, Burnham's", "replace": "veteran <i>flaneur</i>, Burnham’s"}
+{"find": "of the convenances, sought", "replace": "of the <i>convenances</i>, sought"}
+{"find": "\n\n2\n", "replace": "\n"}

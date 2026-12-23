@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 111]]"}
+{"find": "DELILAH OF HARLEM. Iir\n\n", "replace": ""}
+{"find": "cousin. Don’t forget that!’? Throwing", "replace": "[[cont]] cousin. Don’t forget that!” Throwing"}
+{"find": "scrawl! also,”", "replace": "scrawl also,”"}
+{"find": "386 MADISON AVENUE, Monday, II A.M.", "replace": "<blockquote>\n[[right]] 386 M<sc>adison</sc> A<sc>venue</sc>,\n\n[[right]] Monday, 11 <sc>a.m.</sc>"}
+{"find": "I. H. ATKINSON, M.D.", "replace": "[[right]] I. H. A<sc>tkinson</sc>, M.D.\n</blockquote>"}
+{"find": "news too,’”’ Morton", "replace": "news too,” Morton"}
+{"find": "bill. ‘Call a coupé", "replace": "bill. “Call a coupé"}
+{"find": "“T'll be down", "replace": "“I’ll be down"}
+{"find": "_At the bank door", "replace": "At the bank door"}
+{"find": "then. Don't talk", "replace": "then. Don’t talk"}
+{"find": "carriage. Fora dozen", "replace": "carriage. For a dozen"}
+{"find": "“Tt’s all a pack of lies,’ Morton fairly yelled. ‘The", "replace": "“It’s all a pack of lies,” Morton fairly yelled. “The"}
+{"find": "“I'll sue them", "replace": "“I’ll sue them"}

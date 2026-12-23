@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 222]]"}
+{"find": "222 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "\nBesides the rum,", "replace": "\n[[cont]]Besides the rum,"}
+{"find": "Cristales Springs tonight,", "replace": "Cristales Springs to-night,"}
+{"find": "last social entrée as Robert", "replace": "last social <i>entrée</i> as Robert"}
+{"find": "newer order, Knight and cadal/ero,", "replace": "newer order. Knight and <i>caballero</i>,"}
+{"find": "its cracked beils.", "replace": "its cracked bells."}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 199]]"}
+{"find": "DELILAH OF HARLEM. 199\n\n", "replace": ""}
+{"find": "\nlocks off, sir.”", "replace": "\n[[cont]] locks off, sir.”"}
+{"find": "in his voice,", "replace": "in his voice."}
+{"find": "turned ovet here!", "replace": "turned over here!"}
+{"find": "in U.S. bonds", "replace": "in U. S. bonds"}
+{"find": "bronze. ‘We must", "replace": "bronze. “We must"}

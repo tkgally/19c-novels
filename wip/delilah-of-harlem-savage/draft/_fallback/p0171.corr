@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 165]]"}
+{"find": "DELILAH OF HARLEM, 165\n\n", "replace": ""}
+{"find": "ton’s ready wit.", "replace": "[[cont]] ton’s ready wit."}
+{"find": "“I'll find", "replace": "“I’ll find"}
+{"find": "“T don’t know,”", "replace": "“I don’t know,”"}
+{"find": "hurt you,”", "replace": "hurt <i>you</i>,”"}
+{"find": "suffers —but—I", "replace": "suffers—but—I"}
+{"find": "Iam sure", "replace": "I am sure"}
+{"find": "“Vour wife,’ she", "replace": "“Your wife,” she"}

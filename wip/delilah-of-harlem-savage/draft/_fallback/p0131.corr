@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 125]]"}
+{"find": "DELILAH OF HARLEM. 125\n\n", "replace": ""}
+{"find": "‘Invaluable!””", "replace": "“Invaluable!”"}
+{"find": "are rare,’’", "replace": "are rare,”"}
+{"find": "eye— seized", "replace": "eye—seized"}
+{"find": "“You're going out?", "replace": "“You’re going out?"}
+{"find": "excited. _", "replace": "excited."}
+{"find": "with sang-froid,", "replace": "with <i>sang-froid</i>."}
+{"find": "said, “‘Why am I denied access to your wife, sir?”’ in a fierce tone. :", "replace": "said, “Why am I denied access to your wife, sir?” in a fierce tone."}
+{"find": "replied. ‘“Doctor Atkinson", "replace": "replied. “Doctor Atkinson"}
+{"find": "answered. ‘I’ve been", "replace": "answered. “I’ve been"}
+{"find": "room. ‘“Where’s Burnham?”", "replace": "room. “Where’s Burnham?”"}
+{"find": "trifling!””", "replace": "trifling!”"}
+{"find": "Claire! I'll see her soon. Il probe this,”", "replace": "Claire! I’ll see her soon. I’ll probe this.”"}

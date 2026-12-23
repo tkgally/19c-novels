@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 101]]"}
+{"find": "DELILAH OF HARLEM. Tor\n\n", "replace": ""}
+{"find": "wife of a bosom", "replace": "[[cont]] wife of a bosom"}
+{"find": "“JT found this", "replace": "“I found this"}
+{"find": "-“Excellent!”” cried", "replace": "“Excellent!” cried"}
+{"find": "I'll give you", "replace": "I’ll give you"}
+{"find": "imperative carte blanche,", "replace": "imperative <i>carte blanche</i>,"}
+{"find": "Iam pleased", "replace": "I am pleased"}
+{"find": "Not a soul, sir,’", "replace": "Not a soul, sir,”"}
+{"find": "“I'll follow your wishes,”", "replace": "“I’ll follow your wishes.”"}

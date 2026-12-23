@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 204]]"}
+{"find": "204 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "\ntelegram. The Denver", "replace": "\n[[cont]]telegram. The Denver"}
+{"find": "said Wise. ‘“Here!", "replace": "said Wise. “Here!"}
+{"find": "and I'll give you", "replace": "and I’ll give you"}
+{"find": "heard, ““Nonews!”", "replace": "heard, “No news!”"}
+{"find": "the halfwhispered gossip", "replace": "the half-whispered gossip"}
+{"find": "skilful help,”", "replace": "skilful help.”"}

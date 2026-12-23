@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 39]]"}
+{"find": "DELILAH OF HARLEM, 39\n\n", "replace": ""}
+{"find": "family, sir?’’ ‘Thomas", "replace": "family, sir?” Thomas"}
+{"find": "business, fer se.", "replace": "business, <i>per se</i>."}
+{"find": "Third Avenue,", "replace": "Third Avenue."}
+{"find": "to Mr, Jacobs,", "replace": "to Mr. Jacobs,"}

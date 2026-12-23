@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 305]]"}
+{"find": "DELILAH OF HARLEM. 305\n\n", "replace": ""}
+{"find": "\nmade by my client", "replace": "\n[[cont]]made by my client"}
+{"find": "Tiis demand", "replace": "This demand"}
+{"find": "‘he brassy O'Hara.", "replace": "the brassy O’Hara."}
+{"find": "said, ‘I have", "replace": "said, “I have"}
+{"find": "ring init.", "replace": "ring in it."}
+{"find": "O Hara was", "replace": "O’Hara was"}
+{"find": "“T will not", "replace": "“I will not"}
+{"find": "His quick\n\n‘eye had noted", "replace": "His quick eye had noted"}
+{"find": "\n\n20\n", "replace": "\n"}

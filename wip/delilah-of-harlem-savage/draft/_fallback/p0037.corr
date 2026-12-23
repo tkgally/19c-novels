@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 31]]"}
+{"find": "DELILAH OF HARLEM. 31\n\n", "replace": ""}
+{"find": "and the nameless thrill", "replace": "[[cont]]and the nameless thrill"}
+{"find": "“good night,’ when", "replace": "“good night,” when"}
+{"find": "Beneath _ her fringed", "replace": "Beneath her fringed"}
+{"find": "a smile— a command", "replace": "a smile—a command"}
+{"find": "I thank you.’”’", "replace": "I thank you.”"}
+{"find": "“Vo ME RECUERDO.”", "replace": "[[center]]“Y<sc>o</sc> M<sc>e</sc> R<sc>ecuerdo</sc>.”"}
+{"find": "Yon star which far above me gleams,\n\nBut speaks, my own, of thee!\n\nThe night winds whispering soft and low, In murmured melody;\n\nThe thrill which my fond bosom owns, Beloved as thou art,\n\nIs life blood pulsing true to thee— Within my faithful heart!\n\nCome to my arms! They wait for thee! May thy dear head soon rest,\n\nIn dreamless slumber, still beloved,\n\nUpon this lonely breast!\n\nThe hour we loved; that star we’ve watched; The breezes sighing low,\n\nBring back our love, eternal sworn—\n\nThe bliss we only know!", "replace": "<verse>\nYon star which far above me gleams,\nBut speaks, my own, of thee!\nThe night winds whispering soft and low,\nIn murmured melody;\nThe thrill which my fond bosom owns,\nBeloved as thou art,\nIs life blood pulsing true to thee—\nWithin my faithful heart!\n\nCome to my arms! They wait for thee!\nMay thy dear head soon rest,\nIn dreamless slumber, still beloved,\nUpon this lonely breast!\nThe hour we loved; that star we’ve watched;\nThe breezes sighing low,\nBring back our love, eternal sworn—\nThe bliss we only know!\n</verse>"}

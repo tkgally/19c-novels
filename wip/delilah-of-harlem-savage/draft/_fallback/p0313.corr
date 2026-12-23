@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 307]]"}
+{"find": "DELILAH OF HARLEM. 307\n\n", "replace": ""}
+{"find": "\nton, pointing to", "replace": "\n[[cont]]ton, pointing to"}
+{"find": "“Ido not care", "replace": "“I do not care"}
+{"find": "“Mr. O'Hara,”", "replace": "“Mr. O’Hara,”"}
+{"find": "from the room. >", "replace": "from the room."}
+{"find": "opened acorner snuggery", "replace": "opened a corner snuggery"}
+{"find": "reéntered.", "replace": "reëntered."}

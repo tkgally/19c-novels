@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 78]]"}
+{"find": "78 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "days of Overton's", "replace": "[[cont]] days of Overton’s"}
+{"find": "“I'll have", "replace": "“I’ll have"}
+{"find": "“Yes, sir,’", "replace": "“Yes, sir,”"}
+{"find": "“Isee Mr.", "replace": "“I see Mr."}
+{"find": "able deus ex machina,", "replace": "able <i>deus ex machina</i>,"}
+{"find": "“Tf I do", "replace": "“If I do"}

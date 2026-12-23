@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 321]]"}
+{"find": "DELILAH OF HARLEM. get\n\n", "replace": ""}
+{"find": "“JT will go up", "replace": "“I will go up"}
+{"find": "you'll never", "replace": "you’ll never"}
+{"find": "Asthe day", "replace": "As the day"}
+{"find": "“on business”’ in", "replace": "“on business” in"}
+{"find": "abroad fora visit.", "replace": "abroad for a visit."}
+{"find": "“Mr, Maxwell", "replace": "“Mr. Maxwell"}
+{"find": "\n\nar\n", "replace": "\n"}

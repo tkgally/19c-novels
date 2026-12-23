@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 200]]"}
+{"find": "200 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "of a messenger, The", "replace": "of a messenger. The"}
+{"find": "a telegram,", "replace": "a telegram."}
+{"find": "BELLEVUE HospPITAL.", "replace": "<blockquote>\nB<sc>ellevue</sc> H<sc>ospital</sc>."}
+{"find": "private articles—~no papers. Send detec-\n\ntive up here at once. JANEWAY, Surgeon-in- Charge.", "replace": "private articles—no papers. Send detective up here at once.\n\n[[right]] J<sc>aneway</sc>,\n\n[[right]] <i>Surgeon-in-Charge</i>.\n</blockquote>"}
+{"find": "Cram well. You!’’—he", "replace": "Cram well. You!”—he"}
+{"find": "of the firm, ‘‘I will", "replace": "of the firm, “I will"}
+{"find": "hands. ‘Thisis clear:", "replace": "hands. This is clear:"}
+{"find": "stand it,’’ Seth energetically said, “We", "replace": "stand it,” Seth energetically said. “We"}

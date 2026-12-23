@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 274]]"}
+{"find": "274 DELILAH OF HARLEM.\n\n", "replace": ""}
+{"find": "her room, as the", "replace": "[[cont]] her room, as the"}
+{"find": "vacancy— till the", "replace": "vacancy—till the"}
+{"find": "“Tam not as helpless", "replace": "“I am not as helpless"}
+{"find": "punish me, We will", "replace": "punish me. We will"}
+{"find": "We will see.””", "replace": "We will see.”"}
+{"find": "little notebook.", "replace": "little note-book."}
+{"find": "We've got the", "replace": "We’ve got the"}
+{"find": "“T’'ll be a little", "replace": "“I’ll be a little"}
+{"find": "hung ona hair.", "replace": "hung on a hair."}
+{"find": "Walton died yesterday at Leadville of consumption. (Signed) MERRIMAN.", "replace": "<blockquote>\nWalton died yesterday at Leadville of consumption.\n[[right]] (Signed) M<sc>erriman</sc>.\n</blockquote>"}
