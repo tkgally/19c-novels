@@ -4,7 +4,7 @@ IA: `heirofcharltonno00flem_0` (University of Toronto / Thomas Fisher Rare Book 
 Eligibility: checked 2026-12-22 in `data/queue.json`: original English novel published 1879 (New York: G. W. Carleton & Co.; London: S. Low & Co.; copyright 1878); May Agnes Fleming (1840–1880); no free digital reading edition elsewhere; no post-1914 trade/scholarly print edition.
 
 ## Status
-Stage reached: Stage 1 (scan verified, Drive cached, cover cropped, draft batches prepared) | Next step: Stage 2 (Pro draft wave).
+Stage reached: Stage 2 complete (9 Pro direct + 386 `ocr_fallback.py` pages, 0 skipped patches; normalized; 16 Flash verify batches prepared) | Next step: Stage 3 (Flash verification wave).
 
 ## Page map
 - `p0000`: colour card
@@ -35,6 +35,8 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`), 12 full-siz
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-23 | Gemini Pro | 9 (`p0008`–`p0012`, `p0133`–`p0136`) | Body pages hit recitation filter; routed remaining 386 leaves to `ocr_fallback.py` |
+| Draft (fallback) | 2026-12-23 | Tesseract + Gemini Pro | 386 (`p0013`–`p0132`, `p0137`–`p0402`) | 11 parallel JSONL correction chunks; 0 skipped patches; `check-draft` 395/395 complete |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
