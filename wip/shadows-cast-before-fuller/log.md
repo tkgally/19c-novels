@@ -4,7 +4,7 @@ IA: `shadowscastbefor00full` (The Library of Congress; 254 leaves, 300 ppi).
 Eligibility: checked 2026-12-22 (per `data/queue.json`): original English novel published in 1902 (New York, London, and Montreal: The Abbey Press); complete 300 ppi Library of Congress scan with `_jp2.zip`; not in Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page; no post-1914 real print edition or free digital reading text. Published before 1914 (Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 (prep, scan check, Drive cache, crops, draft batches) | Next step: Stage 2 (Pro drafting)
+Stage reached: Stage 2 complete (240/240 Pro direct draft normalized; 10 verify batches prepared) | Next step: Stage 3 (Flash verification wave)
 
 ## Page map
 - `p0000`: Color card (`hidden_leaves: [0, 253]`)
@@ -52,6 +52,7 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), 14 full-size
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (fetch, prep, scan check, Drive cache, crops, draft prep) | 2026-12-23 | fuller | p0000–p0253 (text p0007–p0246) | Clean 300 ppi LC scan; 0 defects |
+| Stage 2 (Pro direct draft + normalize + verify prep) | 2026-12-23 | pro | p0007–p0246 (240 leaves) | 240/240 direct draft, 0 recitation blocks; 102 files normalized; 10 verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
