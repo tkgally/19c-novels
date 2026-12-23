@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 23]]"}
-{"find": "DELILAH OF HARLEM. 23\n\n", "replace": ""}
-{"find": "his lamblike innocence—", "replace": "[[cont]]his lamblike innocence—"}
-{"find": "Burnham. ‘The ‘Co.’", "replace": "Burnham. The ‘Co.’"}
-{"find": "“TI shall be here", "replace": "“I shall be here"}
-{"find": "ought to be!”:", "replace": "ought to be!”"}
-{"find": "386 MADISON AVENUE, NEw YorK, August 20, 1889.\n\nDerAr CousIn RAtpH: Both Harry and your old playmate feel that you neglect us. Have you not a moment to spare for the woman who does not forget that she was Claire Burnham, even if\n\nshe does now sign herself CLAIRE MORTON.", "replace": "<blockquote>\n[[right]]386 M<sc>adison</sc> A<sc>venue</sc>,\n[[right]]N<sc>ew</sc> Y<sc>ork</sc>, <i>August</i> 20, 1889.\nD<sc>ear</sc> C<sc>ousin</sc> R<sc>alph</sc>: Both Harry and your old playmate feel that you neglect us. Have you not a moment to spare for the woman who does not forget that she was Claire Burnham, even if she does now sign herself\n[[right]]C<sc>laire</sc> M<sc>orton</sc>.\n</blockquote>"}
-{"find": "boat-race,", "replace": "boat-race."}

@@ -5429,9 +5429,11 @@
    "images": 348,
    "setting": "New York City (Harlem and Manhattan)",
    "period": "Early 1890s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-22: original English novel published in 1893 (London: George Routledge & Sons; New York: The American News Company, 1893, single volume; Richard Henry Savage, 1846–1903). Complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (delilahofharlems00sava: 348 images, delilahofharlems00sava_jp2.zip, pp. 4–339 = 338 numbered pages with novel text ending cleanly on p. 329 followed by Routledge advertisements; _scandata.xml shows zero pagination gaps, zero duplicate page numbers, and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource (only a Wikimedia Commons raw scan PDF), Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL1492282W) and Google Search show only 1893 Routledge / American News Company editions (plus 1970 microform and 2019 Wentworth Press POD scan replica), no post-1914 trade/scholarly print edition or free digital reading text. Richard Henry Savage (1846–1903) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-23"
   },
   {
    "slug": "marcelle-burnham",

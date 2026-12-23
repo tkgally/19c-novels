@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 27]]"}
-{"find": "DELILAH OF HARLEM. 27\n\n", "replace": ""}
-{"find": "at her beautiful", "replace": "[[cont]]at her beautiful"}
-{"find": "Once, as I told in glee\n\nTales of the land and sea,\n\nSoft eyes did gaze on me,\n\nBurning yet tender ;—\n\nAnd as the white stars shine\n\nOn the dark Norway pine,\n\nSo on this heart of mine\n\nFell their soft splendor,", "replace": "<verse>\nOnce, as I told in glee\nTales of the land and sea,\nSoft eyes did gaze on me,\nBurning yet tender;—\nAnd as the white stars shine\nOn the dark Norway pine,\nSo on this heart of mine\nFell their soft splendor.\n</verse>"}
-{"find": "New Work)!”", "replace": "New York!”"}
-{"find": "only au revoir!”", "replace": "only <i>au revoir!</i>”"}
-{"find": "the fortiere, Burnham's", "replace": "the <i>portière</i>, Burnham’s"}
-{"find": "my own ‘Temple of", "replace": "my own Temple of"}
-{"find": "sculptured facades!", "replace": "sculptured façades!"}

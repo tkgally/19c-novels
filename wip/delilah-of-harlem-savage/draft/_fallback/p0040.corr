@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 34]]"}
-{"find": "34 DELILAH OF HARLEM.\n\n", "replace": ""}
-{"find": "nod here and there", "replace": "[[cont]]nod here and there"}
-{"find": "“Overton’s way down", "replace": "“Overton’s ’way down"}
-{"find": "Assets * $2.53. A watch and chain. Several diamonds, rings, etc.\n\nLiabilities: Not worth mentioning.\n\nFigures fatigued Overton.\n\nFuture + Dark and gloomy.", "replace": "<blockquote>\n<i>Assets</i>: $2.53.\nA watch and chain.\nSeveral diamonds, rings, etc.\n<i>Liabilities</i>: Not worth mentioning.\n</blockquote>\n\nFigures fatigued Overton.\n\n<blockquote>\n<i>Future</i>: Dark and gloomy.\n</blockquote>"}
-{"find": "38 calibre, 3% barrel,", "replace": "38 calibre, 3½ barrel,"}
-{"find": "I'll win adinnerif I", "replace": "I’ll win a dinner if I"}
-{"find": "personal enthusiasm,", "replace": "personal enthusiasm."}
-{"find": "Mr, Thomas Overton", "replace": "Mr. Thomas Overton"}
