@@ -5529,14 +5529,15 @@
         },
         {
           "label": "vol. 3",
-          "ia_identifier": "maidsofhonourtal03will"
+          "ia_identifier": "maidshonouratal03willgoog"
         }
       ],
-      "images": 1004,
+      "images": 1003,
       "setting": "London (St. James’s Palace, Hampton Court, and Richmond)",
       "period": "Early 18th century (reign of George I, 1714–1727)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-23: original English historical novel published in 1845 (London: Henry Colburn, printed by Schulze and Co., 3 vols., first ed.; preface signed 'Frank Ranelagh', by Robert Folkestone Williams, c. 1805–1872). Complete 500 ppi UIUC scans on Internet Archive with _jp2.zip for all 3 volumes: Vol. I (maidsofhonourtal01will: 324 images, pp. [1]–301, 'END OF VOL. I.'), Vol. II (maidsofhonourtal02will: 340 images, pp. [1]–322, 'END OF VOL. II.'), Vol. III (maidsofhonourtal03will: 340 images, pp. [1]–324, 'THE END.'); zero scandata gaps and zero internal Delete leaves across all 3 volumes; middle prose sampled and lively. Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, or Penn Online Books Page. Open Library (OL16762113W / OL18122046W) and Google Search (incl. quoted-phrase search) show only 1845 editions and POD scan replicas (Palala Press, HardPress), no post-1914 reset print edition or free digital reading text. Robert Folkestone Williams (c. 1805–1872) died >70 years ago (Rule 5 met)."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-23: original English historical novel published in 1845 (London: Henry Colburn, printed by Schulze and Co., 3 vols., first ed.; preface signed 'Frank Ranelagh', by Robert Folkestone Williams, c. 1805–1872). Complete 500 ppi UIUC scans on Internet Archive with _jp2.zip for all 3 volumes: Vol. I (maidsofhonourtal01will: 324 images, pp. [1]–301, 'END OF VOL. I.'), Vol. II (maidsofhonourtal02will: 340 images, pp. [1]–322, 'END OF VOL. II.'), Vol. III (maidsofhonourtal03will: 340 images, pp. [1]–324, 'THE END.'); zero scandata gaps and zero internal Delete leaves across all 3 volumes; middle prose sampled and lively. Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, or Penn Online Books Page. Open Library (OL16762113W / OL18122046W) and Google Search (incl. quoted-phrase search) show only 1845 editions and POD scan replicas (Palala Press, HardPress), no post-1914 reset print edition or free digital reading text. Robert Folkestone Williams (c. 1805–1872) died >70 years ago (Rule 5 met).",
+      "started": "2026-12-24"
     },
     {
       "slug": "leonie-vermont-murray",
