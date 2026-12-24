@@ -1,0 +1,104 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0025: …ready to sympa-|thize with and … (hyphen removed; check)
+            - hyphen join at p0203: …n of his lover-|like attentions… (hyphen removed; check)
+            - hyphen join in a quotation at p0402: …e wholly unpro-|fessional and a… (hyphen removed; check)
+            - (and 24 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p0115: page 209 after page 108 (p0114)
+            - p0116: page 110 after page 209 (p0115)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (13)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0068: closing ” with no opening “: '“It would seem as if it must be so,” replied Paul, and proba'
+            - p0069: unclosed “ (next block does not continue quotation): '“No,” said Paul, hesitating and coloring slightly as he vent'
+            - p0109: closing ” with no opening “: '“The which perceptions and powers,” she said, with one of th'
+            - p0110: closing ” with no opening “: '“Very diplomatically stated!” said the princess, quietly, an'
+            - p0135: closing ” with no opening “: '“Oh, delightful, delightful!” suddenly interrupted Miss Firk'
+            - p0168: unclosed “ (next block does not continue quotation): '“Why, of course, the man will be very happy indeed to accept'
+            - p0184: closing ” with no opening “: '“Then you found Mr. Ashly at home?” asked Paul, as the becko'
+            - p0208: closing ” with no opening “: '“Pardon me!—one more distinction!” persisted Mr. Ashly. It i'
+            - p0237: closing ” with no opening “: 'His sitter seemed mystified, but waited silently, with a ver'
+            - p0308: closing ” with no opening “: '“It is not the common family pride, that would seek honor by'
+            - p0316: closing ” with no opening “: 'When we conversed last upon the embarrassments in the matter'
+            - p0351: closing ” with no opening “: 'And, apropos of Sybil and my brother, Mr. Fane,” said Miss A'
+            - p0352: closing ” with no opening “: '“I gave you proof, I believe,” said Paul, with a smile, that'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (35)] contents: entries of the printed contents with no matching heading
+            - p0009: 'Paul’s Return Home from a Party—His Secret Admission by his Mother—The'
+            - p0009: 'Description of the Party at the Cleverlys—The English Travellers for w'
+            - p0009: 'Paul’s Meeting with Mary Evenden, the Pastor’s Daughter, the next day—'
+            - p0009: 'Change of Scene to Europe—Paul’s Meeting with his College Chum, Blivin'
+            - p0009: 'The Studies of the two Friends at Florence, and their Model Giulietta—'
+            - p0010: 'The Afternoon Siesta, and Advantage taken of it to explain why Paul’s '
+            - p0010: 'Evening Parting of Paul and Bosh for their different Engagements—Paul’'
+            - p0010: 'Describing the Firkin Family of Ohio, in their Palace at Florence—Miss'
+            - p0010: 'A Ball at the Pitti Palace—The Grand Duke’s Choice of a Partner—The Na'
+            - p0010: 'A Sunrise Breakfast-Party after a Ball—Portrait of a very distinguishe'
+            - p0010: 'An Artist-Morning of Italy—Paul’s Pencil called to correct the confuse'
+            - p0010: 'Exciting Event at the Studio—Preparations by Blivins for a Sitter—Mrs.'
+            - p0011: 'The Artist-Easel for once neglected—Waiting for the Princess’s Britzka'
+            - p0011: 'A Dilemma—Simple Request interfering with a Secret Vow—Description of '
+            - p0011: 'Double Ministration of a Letter—Stranger’s Necessity of a Heart-Home—P'
+            - p0011: 'A Birth-Day Breakfast Party—Café Appointment with a Friend—Tetherly’s '
+            - p0011: 'Continuance of Birth-Day Breakfast-Party—Style and Pleasure without Ex'
+            - p0011: 'Bosh and his two-fold October—Paul’s apparent Inconstancy—The Princess'
+            - p0012: 'Search for the unknown Artist—New Sitter arriving from England—Seizing'
+            - p0012: 'Philosophy of Sitting for Portrait—Painter studied in his Turn—Inner a'
+            - p0012: 'Dilemma of a mis-sent Love-Letter—Surprise while tête-à-tête with a Po'
+            - p0012: 'A Morning in the Princess’s Studio—Paul with a Secret or two to Unburd'
+            - p0012: 'Impossibility of representing the Character fully in a Portrait—Chance'
+            - p0012: 'Arrival of Mary Evenden in Florence—Astonishment of Paul at the Arriva'
+            - p0013: 'Tea-Table Gathering, Preparatory to a Court-Reception and Ball—Effect '
+            - p0013: 'Curiosity as to the unknown Artist—Accidental Oil upon a Wound—Whether'
+            - p0013: 'Temporary Lull of Events—Step taken to escape oppressive Thoughts—Unex'
+            - p0013: 'Secret still kept—Arrangements for the “sitting” of Casa G—— —Paul’s C'
+            - p0013: 'Doubts as to what had become of Miss Winifred Ashly—Sudden News—Letter'
+            - p0013: 'Success of Paul’s delicate Commission—Difficulty of painting with too '
+            - p0014: 'Paul’s Leave-Takings—Miss Ashly seeing the Last of the Tetherlys and b'
+            - p0014: 'Paul waiting for a Sitter—Reading a forgotten Letter—’Phia Firkin’s Ac'
+            - p0014: 'Paul’s Visit with the Tetherlys to Raven Park—The Meeting with Miss As'
+            - p0014: 'Paul’s proposed Return to America—A Letter of Adieu from the Princess—'
+            - p0014: 'Paul’s waiting in London for Mrs. Cleverly and Mary Evenden—His shutti'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0011, p0012, p0013, p0089, p0155, p0161…)
+            - fiesole: fiesole (p0050); fiesolé (p0100, p0155)
+            - how: how (p0010, p0024, p0030, p0035, p0051, p0052…); hów (p0286)
+            - soiree: soiree (p0078); soirée (p0011, p0168, p0169)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0219: “tive” — “five” is common (3747)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0217: “incog. reasons” in …the sculptress, for incog. reasons of her own, as…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: paul-fane-willis v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 2, quote-balance 13, contents 35, accents 4, rare-forms 1, lowercase-after-stop 1 — tools@572b72ad9 2026-12-24

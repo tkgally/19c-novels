@@ -5892,9 +5892,11 @@
    "images": 424,
    "setting": "Boston, London, Paris, and Florence",
    "period": "Mid-19th century (c. 1850s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-23: original English novel by Nathaniel Parker Willis (1806–1867; his sole full-length novel), published in 1857 (New York: C. Scribner / Boston: A. Williams, 1 vol., copyright 1856). Complete 500 ppi UC Berkeley / CDL scan on Internet Archive (paulfaneparts00willrich_jp2.zip, 424 images): _page_numbers.json confirms zero offset changes across all 391 numbered leaves (pp. [11]–402, with Contents pp. [5]–8 and Ch. I beginning p. 9), ending cleanly on p. 402 with “THE END.” followed by Scribner ads (zero Delete leaves, middle prose sampled and readable). Not in Project Gutenberg (/tmp/novels/vetting/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, or Penn Online Books Page (which lists Willis’s poems and sketches but not Paul Fane). Open Library (OL4870448W / OL4870410W) and Google Search (incl. quoted-phrase and Valancourt/Garland checks) show only 1857 editions and POD scan replicas (Legare Street Press), with no post-1914 reset print edition or free digital reading text. Nathaniel Parker Willis (1806–1867) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "slug": "clare-lincoln-wade",
