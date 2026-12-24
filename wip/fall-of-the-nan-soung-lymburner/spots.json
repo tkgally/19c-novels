@@ -1,0 +1,112 @@
+{
+ "p0146": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "island abounds,<sup>77</sup>",
+   "replace": "island abounds,”<sup>77</sup>",
+   "draft": "and abounds,<sup>77</sup",
+   "verified": "and abounds,”<sup>77</sup",
+   "context": " alms to one of the old villanous sorceresses with whom the island abounds,<sup>77</sup> who for this pronounced a curse upon me. I heeded it not, a"
+  }
+ ],
+ "p0320": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "is the source of all good",
+   "replace": "is the souree of all good",
+   "draft": "is the source of all goo",
+   "verified": "is the souree of all goo",
+   "context": "itiated customs, (Gro. iv. 369.) It maintains that religion is the source of all good, (Ibid. 375,) and that filial piety is the source of all vi"
+  }
+ ],
+ "p0334": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "le taire prisonnière. La nuit",
+   "replace": "le taire prisonniere. La nuit",
+   "draft": "ire prisonnière. La nuit",
+   "verified": "ire prisonniere. La nuit",
+   "context": "[cont]]rassa les pieds et tomba. Weiko n’eut pas de peine à le taire prisonnière. La nuit suivante, il vit en songe un vieillard qui lui dit: Je suis"
+  }
+ ],
+ "p1266": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "nose off.”<sup>197</sup>",
+   "replace": "nose off.’”<sup>197</sup>",
+   "draft": "nose off.”<sup>197</s",
+   "verified": "nose off.’”<sup>197</s",
+   "context": "ot.[[fnref *]] Indulge in no vain hopes, I shall not cut my nose off.”<sup>197</sup> ⏎  ⏎ “Fear not,” said the jeweller, “you will not find it requi"
+  }
+ ],
+ "p1280": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“Hujumsin.”",
+   "replace": "“Hajumsin.”",
+   "draft": "“Hujumsin.”",
+   "verified": "“Hajumsin.”",
+   "context": "ec. et Peines, 455.) ⏎  ⏎ N<sc>ote</sc> 147, p. <pref>54</pref>—“Hujumsin.”—A Chinese saint, who has a temple at Nanchiang-fu. He was a"
+  }
+ ],
+ "p1281": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "par injurie et",
+   "replace": "par injure et",
+   "draft": "par injurie et",
+   "verified": "par injure et",
+   "context": " “dont les Tartares ont accoûtumé de les (Chinese) appeller par injurie et par moquerie. Le mot Manjin signifie en leur langue des hom"
+  }
+ ],
+ "p1285": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "never hovers.”—J’y",
+   "replace": "never hovers.’—J’y",
+   "draft": "ever hovers.”—J’y",
+   "verified": "ever hovers.’—J’y",
+   "context": "p. 13.) ⏎  ⏎ N<sc>ote</sc> 181, p. <pref>180</pref>—“The locust never hovers.”—J’y remarquai beaucoup de sauterelles, et particulièrement deux"
+  }
+ ],
+ "p2162": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Mouyangtse had accepted a military",
+   "replace": "Mouyangtse had acepted a military",
+   "draft": "ngtse had accepted a mili",
+   "verified": "ngtse had acepted a mili",
+   "context": "he Tatars; Linpeytsin had rejoined her friend Luseynah; and Mouyangtse had accepted a military commission in the Chinese service, but with the tacit under"
+  }
+ ],
+ "p2243": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "that it seems, when",
+   "replace": "that it seèms, when",
+   "draft": "that it seems, when",
+   "verified": "that it seèms, when",
+   "context": "hia, “so evil is the intelligence of which I am the bearer, that it seems, when I announce it, I were guilty of some crime, nay, almost of "
+  }
+ ],
+ "p2286": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "laid upon a heap",
+   "replace": "laid a heap",
+   "draft": "laid upon a heap",
+   "verified": "laid a heap",
+   "context": "hough he had been his son or brother. ⏎  ⏎ Having seen Tkanghia laid upon a heap of cushions, Luseufu turned to depart, but he perceived tha"
+  }
+ ]
+}

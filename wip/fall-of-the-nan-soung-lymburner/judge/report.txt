@@ -1,0 +1,9 @@
+judge gemini-pro: 10 spots on 10 pages: {'draft': 6, 'verified': 4}
+p0146 #1 [draft, sure: high] draft 'and abounds,<sup>77</sup' | verified 'and abounds,”<sup>77</sup' | judge reads 'and abounds,<sup>77</sup'
+p0320 #1 [verified, sure: medium] draft 'is the source of all goo' | verified 'is the souree of all goo' | judge reads 'is the souree of all goo'
+p1266 #1 [draft, sure: medium] draft 'nose off.”<sup>197</s' | verified 'nose off.’”<sup>197</s' | judge reads 'nose off.”<sup>197</s'
+p1280 #1 [verified, sure: low] draft '“Hujumsin.”' | verified '“Hajumsin.”' | judge reads '“Hajumsin.”'
+p1281 #1 [draft, sure: high] draft 'par injurie et' | verified 'par injure et' | judge reads 'par injurie et'
+p1285 #1 [draft, sure: low] draft 'ever hovers.”—J’y' | verified 'ever hovers.’—J’y' | judge reads 'ever hovers.”—J’y'
+p2162 #1 [draft, sure: high] draft 'ngtse had accepted a mili' | verified 'ngtse had acepted a mili' | judge reads 'ngtse had accepted a mili'
+p2286 #1 [draft, sure: high] draft 'laid upon a heap' | verified 'laid a heap' | judge reads 'laid upon a heap'
