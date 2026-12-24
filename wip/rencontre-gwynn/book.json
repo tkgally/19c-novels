@@ -1,0 +1,83 @@
+{
+ "id": "rencontre-gwynn",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "The Rencontre: Or, Transition of a Moment",
+ "subtitle": "A Novel, in a Series of Letters",
+ "short_title": "The Rencontre",
+ "authors": [
+  {
+   "name": "Albinia Gwynn",
+   "sort": "Gwynn, Albinia"
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "Messrs. Price, White, Moncrieffe, Jenkin, Beatty, Burton, Exshaw, Parker, Byrne, and Cash",
+ "year": 1785,
+ "volumes": 2,
+ "edition_statement": "Dublin edition, in two volumes",
+ "setting": "England",
+ "period": "1780s",
+ "subjects": [
+  "epistolary novel",
+  "family relations",
+  "marriage",
+  "English country society"
+ ],
+ "summary": "Published anonymously “By a Lady” in 1785 and attributed to Albinia Gwynn, The Rencontre is a two-volume epistolary novel set in late eighteenth-century England. Maria Belville, neglected by her mother in favour of her vain sister Harriet, is forced into an unhappy marriage with Mr. Mordant after Lord Frederick Alston—betrothed to Harriet—falls in love with Maria and leaves for the continent. Through letters exchanged among Maria, her confidante Louisa Fermor, Harriet, Lord Frederick, Charles Seymour, and Caroline Temple, the novel follows Maria’s endurance of her husband’s debts and misconduct, her flight into poverty in London, and an unexpected chance meeting that alters her prospects.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-rencontre-or-trans_gwynn-albinia_1785_1",
+  "contributor": "Internet Archive (Eighteenth Century collection / British Museum copy)",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-rencontre-or-trans_gwynn-albinia_1785_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-rencontre-or-trans_gwynn-albinia_1785_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title page of Volume II is in the JSON only.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0008",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ]
+}
