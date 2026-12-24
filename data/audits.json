@@ -30260,6 +30260,1677 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-021",
+   "date": "2026-12-24",
+   "seed": "audit-021-2026-12-24",
+   "corpus_books": 281,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 13479,
+    "published_errors": 24,
+    "ambiguous": 1,
+    "retrans_errors": 20,
+    "rate_per_1000": 1.781,
+    "ci95_low": 0.0,
+    "ci95_high": 5.44,
+    "poisson_ci95": [
+     1.141,
+     2.649
+    ],
+    "bootstrap_ci95": [
+     0.0,
+     5.44
+    ],
+    "by_category": {
+     "punctuation": 1,
+     "italics-or-sc": 22,
+     "structure-or-markup": 1
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1519,
+      "errors": 20,
+      "rate_per_1000": 13.167,
+      "ci95": [
+       8.042,
+       20.335
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2293,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.609
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2858,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.291
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 2041,
+      "errors": 1,
+      "rate_per_1000": 0.49,
+      "ci95": [
+       0.012,
+       2.73
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 2742,
+      "errors": 3,
+      "rate_per_1000": 1.094,
+      "ci95": [
+       0.226,
+       3.197
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2026,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.821
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "year": 1825,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1003,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.997,
+     "ci95_low": 0.025,
+     "ci95_high": 5.555
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 2,
+     "year": 1740,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1038,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.554
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 2,
+     "year": 1863,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1051,
+     "published_errors": 3,
+     "ambiguous": 0,
+     "retrans_errors": 6,
+     "rate_per_1000": 2.854,
+     "ci95_low": 0.589,
+     "ci95_high": 8.342
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 2,
+     "year": 1838,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1691,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.181
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "year": 1912,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1082,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.409
+    },
+    {
+     "slug": "romance-of-a-jesuit-mission-sanford",
+     "version": 1,
+     "year": 1897,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 944,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.908
+    },
+    {
+     "slug": "microcosm-lewis",
+     "version": 1,
+     "year": 1801,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 770,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.791
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "version": 1,
+     "year": 1753,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 749,
+     "published_errors": 20,
+     "ambiguous": 0,
+     "retrans_errors": 9,
+     "rate_per_1000": 26.702,
+     "ci95_low": 16.31,
+     "ci95_high": 41.239
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "year": 1910,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1128,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.27
+    },
+    {
+     "slug": "death-trust-halstead",
+     "version": 1,
+     "year": 1889,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1165,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.166
+    },
+    {
+     "slug": "tommy-carteret-forman",
+     "version": 1,
+     "year": 1905,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1417,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.603
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "year": 1906,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1441,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.56
+    }
+   ],
+   "errors": [
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0028",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": "",
+     "print": "——",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Visibly double-length 2-em dash (——) between Night. and Here., matching the 2-em dashes on p0005."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "past!—— But dear, dear",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Italic continues across the 2-em dash: But dear, dear Creature, is printed in italic, so </i> must not close after past!."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "<i>Creature,</i> said I,",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Creature, is italic (including its slanted comma) and said I, is upright roman, so </i> closes right after Creature,."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "for—— Aye, aye,",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Italic continues after the 2-em dash through Aye, aye, I warrant, you…, so </i> must not close after for."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>I warrant, you</i>",
+     "print": "I warrant, you",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "All of Aye, aye, I warrant, you are longing to… is continuously italic (including slanted I); A keeps it inside the open <i> run rather than fragmenting it."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>longing</i>",
+     "print": "longing",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "are, longing, and to are all printed in italic; B keeps longing inside the continuous open <i> run instead of leaving are and to roman."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>know what</i>",
+     "print": "know what",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "to, know what, and my Lady says to you are all printed in italic; B keeps know what inside the continuous open <i> run."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>She bids me tell you her</i>",
+     "print": "She bids me tell you her",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "says to you—— She bids me tell you her Name is is continuously italic (only Abina. is roman); B keeps it inside the open <i> run."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>",
+     "print": "Name is",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Both Name and is are printed in italic with no roman break, so no <i> tag should open between them."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "Well, I can’t help",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "On line 14 (visible in p0005_10 and p0005_17; p0005_9 shows lines 1–3), I after Well, is slanted italic, so </i> must not close after Well,."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>",
+     "print": "Well, I can’t help",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "I after Well, on line 14 is slanted italic, continuous with Well, and can’t help, so no <i> tag should open after I."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "so—— But to the",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "But to the after the 2-em dash is printed in italic, continuous with Women so, so </i> must not close after so."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>Busi</i> ness",
+     "print": "Business",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Line-end hyphenated word Busi- / ness is wholly italic and rejoins as Business with no space; B splits the word with a space and leaves ness outside italics."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "</i>",
+     "print": "her—— But,",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "But, after the 2-em dash is printed in italic, continuous with for her, so </i> must not close after her."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>as</i>",
+     "print": "as",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "But, (with comma), as, I, and was saying, her Name is are all printed in italic; B keeps as inside the continuous open <i> run."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>was saying, her</i>",
+     "print": "was saying, her",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "I (slanted italic), was saying, her, and Name is are continuously italic; A keeps was saying, her inside the open <i> run."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>is</i> Abina. <i>She</i>",
+     "print": "is</i> Abina. <i>She",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Name and is are both italic, Abina. is roman, and She is the Daughter of is continuously italic; B matches the exact italic transitions."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0042",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<i>",
+     "print": "She is the Daughter of",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "She, is, and the Daughter of are all printed in italic with no roman break, so no <i> tag belongs between is and the."
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "page": "p1175",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "Henry",
+     "print": "<sc>Henry</sc>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed with full-capital H and small-caps ENRY (matching small-caps HENRY in line 3 above and contrasting with lowercase Henry in body text below)."
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "page": "p1164",
+     "stratum": "older:modern_direct",
+     "category": "structure-or-markup",
+     "published": "[[cont]]",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "First line (\"Dirai—dunque...\") is indented as a new paragraph (matching \"Then again,\" and \"Those were\" below), not flush left as a continuation."
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "page": "p1164",
+     "stratum": "older:modern_direct",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "!",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The exclamation mark after \"mia\" slants right (italic, matching \"Addio!\" and \"Viva l'Italia!\" rather than the upright roman \"!\" after \"Francesca\"), so it belongs inside <i>mia!</i>."
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "page": "p1164",
+     "stratum": "older:modern_direct",
+     "category": "italics-or-sc",
+     "published": "!",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "No roman \"!\" after </i> because the italic exclamation mark belongs inside <i>mia!</i>."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0182",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "</sc>",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "\"If he could prove that, I am happy.\" is one continuous small-caps sentence with full-cap pronoun \"I\" (same convention as keeping <sc> open across full-cap M and F in \"Marseilles, in France\"); splitting around \", I \" renders identically."
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "page": "p0182",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "<sc>",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Same continuous <sc> span across \", I am happy\" (no need to reopen <sc> after full-cap pronoun \"I\"); splitting renders identically."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "sophia-shakespear-anon",
+     "version": 1,
+     "page": "p0028",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 161,
+     "diffs": 5,
+     "published_errors": 1,
+     "retrans_errors": 4,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 2,
+     "page": "p1027",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 204,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tommy-carteret-forman",
+     "version": 1,
+     "page": "p0255",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 334,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 2,
+     "page": "p0302",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 254,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "version": 1,
+     "page": "p0042",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 169,
+     "diffs": 18,
+     "published_errors": 17,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-a-jesuit-mission-sanford",
+     "version": 1,
+     "page": "p0124",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 101,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 2,
+     "page": "p1243",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 220,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0261",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 340,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0315",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 251,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0069",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 234,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1115",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 213,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0086",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 121,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "microcosm-lewis",
+     "version": 1,
+     "page": "p0170",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 160,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 2,
+     "page": "p0192",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 272,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0256",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1175",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 180,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0040",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 269,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tommy-carteret-forman",
+     "version": 1,
+     "page": "p0072",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 286,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-a-jesuit-mission-sanford",
+     "version": 1,
+     "page": "p0298",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tommy-carteret-forman",
+     "version": 1,
+     "page": "p0290",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 236,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-a-jesuit-mission-sanford",
+     "version": 1,
+     "page": "p0073",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 233,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0225",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 232,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "microcosm-lewis",
+     "version": 1,
+     "page": "p4062",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 165,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 2,
+     "page": "p1250",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 236,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p0019",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 208,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "death-trust-halstead",
+     "version": 1,
+     "page": "p0261",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 234,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 2,
+     "page": "p0027",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 345,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "story-of-a-life-sherer",
+     "version": 1,
+     "page": "p1300",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 208,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "death-trust-halstead",
+     "version": 1,
+     "page": "p0321",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 220,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0317",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 253,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0164",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 249,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tommy-carteret-forman",
+     "version": 1,
+     "page": "p0162",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 249,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 2,
+     "page": "p0171",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 364,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "microcosm-lewis",
+     "version": 1,
+     "page": "p1259",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 127,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0247",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 77,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0151",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 272,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 2,
+     "page": "p0130",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 353,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 2,
+     "page": "p1088",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 196,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-a-jesuit-mission-sanford",
+     "version": 1,
+     "page": "p0264",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 263,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "version": 1,
+     "page": "p0030",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 173,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "microcosm-lewis",
+     "version": 1,
+     "page": "p3085",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 156,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "microcosm-lewis",
+     "version": 1,
+     "page": "p1076",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 162,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "heart-of-us-sullivan",
+     "version": 1,
+     "page": "p0281",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 269,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 2,
+     "page": "p1164",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 56,
+     "diffs": 7,
+     "published_errors": 3,
+     "retrans_errors": 4,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 2,
+     "page": "p1084",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 212,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0018",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 252,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "version": 1,
+     "page": "p0182",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 146,
+     "diffs": 6,
+     "published_errors": 2,
+     "retrans_errors": 4,
+     "ambiguous": 0
+    },
+    {
+     "slug": "giulio-malatesta-trollope",
+     "version": 2,
+     "page": "p2322",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 233,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "death-trust-halstead",
+     "version": 1,
+     "page": "p0237",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 242,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0109",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 297,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 2,
+     "page": "p0090",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 311,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "romance-of-a-jesuit-mission-sanford",
+     "version": 1,
+     "page": "p0062",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 216,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "death-trust-halstead",
+     "version": 1,
+     "page": "p0214",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 224,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0134",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 272,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "tommy-carteret-forman",
+     "version": 1,
+     "page": "p0333",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 312,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "death-trust-halstead",
+     "version": 1,
+     "page": "p0080",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 245,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "worshippers-berman",
+     "version": 1,
+     "page": "p0175",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 263,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-le-brun-cross",
+     "version": 2,
+     "page": "p1039",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 206,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sophia-shakespear-anon",
+     "version": 1,
+     "page": "p0145",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 100,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "david-dumps-bayly",
+     "version": 2,
+     "page": "p0022",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 318,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

@@ -808,3 +808,11 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 3 confirmed errors fixed and republished across both affected books (`history-of-lavinia-rawlins-gd` v4, `royal-legend-anon` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-020`): **137 confirmed errors** across 1,236 pages (**244,493 words**) = **0.56 / 1,000 words** (still only **8** reader-visible word/letter/spelling errors across 244,493 audited words = **0.033 / 1,000 words**). Next audit (`audit-021`, 60 pp., Pro-only) due at **280 published novels** (next paired multi-model comparison due at `audit-025`).
+
+## Audit #21 — `audit-021` (2026-12-24, Pro-only, 280-novel milestone)
+
+- **Seed:** `audit-021-2026-12-24` · **Corpus at draw:** 281 published novels · **Sample:** 60 pages (12 books × 5 pages; **13,479 words**; 55 Pro direct + 5 `ocr_fallback.py`, `missing=0`).
+- **Result:** **24 confirmed published errors** = **1.78 / 1,000 words** (cluster bootstrap 95% CI `0.00–5.44`, Poisson CI `1.14–2.65`), `1` ambiguous, `20` re-transcription errors, `49/60` exact-match pages.
+- **By category:** `italics-or-sc`: **22** (20 clustered on 1753 `sophia-shakespear-anon` dense italic speech with roman proper-name/punctuation toggles, 1 on `story-of-a-life-sherer`, 1 on `giulio-malatesta-trollope`), `punctuation`: **1** (2-em dash `——` vs `—` on `sophia-shakespear-anon`), `structure-or-markup`: **1** (`[[cont]]` on `giulio-malatesta-trollope`), **0** reader-visible word/letter/spelling/dropped-word/modernized-spelling errors across all 13,479 words!
+- **By stratum:** `newer:modern_direct` **0.00/1k** (0/2,293), `newer:modern_fallback` **0.00/1k** (0/2,858), `newer:early` 13.17/1k (20/1,519 — all on 1753 `sophia-shakespear-anon`). **9 of 12 books** had 0 errors of any kind.
+- **Cumulative (`audit-001`–`audit-021`):** **161 confirmed errors** across 1,296 pages (**257,972 words**) = **0.62 / 1,000 words**; still only **8** reader-visible word/letter/spelling errors (**0.031 / 1,000 words**). Next audit (`audit-022`, 60 pp., Pro-only) due at **290 published novels**.
