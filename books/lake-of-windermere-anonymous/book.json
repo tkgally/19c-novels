@@ -1,0 +1,134 @@
+{
+ "id": "lake-of-windermere-anonymous",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "The Lake of Windermere",
+ "subtitle": "A Novel",
+ "short_title": "The Lake of Windermere",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "W. Lane, at the Minerva",
+ "year": 1791,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "England (Lake Windermere, Umphreville Castle, Warwickshire, and London), North America, and Tunis",
+ "period": "Late 18th century (1780s, after the American Revolutionary War)",
+ "subjects": [
+  "eighteenth-century fiction",
+  "epistolary novel",
+  "Minerva Press",
+  "Lake District",
+  "family secrets"
+ ],
+ "summary": "Published anonymously in two volumes in London in 1791 by William Lane at the Minerva Press (“By the Editor of the Letters of Maria,” attributed in some library catalogues to “Miss Street”), The Lake of Windermere is an English epistolary novel set chiefly in northern England and London in the years after the American Revolutionary War. Having secretly married Cecilia, whom he rescued as an orphan during the war in America, young officer Edward Umphreville is pressured by his debt-ridden father into marrying the heiress Letitia Gandon. Through letters exchanged among Edward, Cecilia, Cecilia’s brother Lieutenant Henry Montgomery, the betrayed Louisa Sackville, the schemers George Hatton and Sir Edward Sackville, and the returned East India merchant Humphrey Clarendon, the novel follows their separations, imprisonments, and reconciliations, including an embedded medieval tale, Sir Alan. The two original volumes are combined here into a single digital edition.",
+ "source": {
+  "ia_identifier": "bp_605291",
+  "contributor": "University of Alberta Library",
+  "hidden_leaves": [
+   0,
+   251,
+   252,
+   525
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the blank title-page versos, and the title page of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously in two volumes in London in 1791 by W. Lane at the Minerva Press (“By the Editor of the Letters of Maria”; a pencil flyleaf note in the University of Alberta copy and Cambridge University Library’s catalogue record for The Letters of Maria attribute the work to “Miss Street”). Combined here into a single digital volume with Volumes I and II as parts; letter numbering runs continuously from Letter I to Letter CXLVIII across both volumes.",
+  "Long s (ſ) has been normalized to modern s; bottom-of-page catchwords, running heads (“LAKE OF WINDERMERE.”), drop-head titles (“THE LAKE OF WINDERMERE.”) at the opening of each volume, printer’s signatures (“VOL. I. B”, “B 2”, etc.), library bookplates, and old manuscript marks (including reader scribbles across Volume II pp. 210–211 and 254, which leave every printed letter legible) have been omitted.",
+  "Ten blank endpapers, untitled leather covers, and the Volume II library bookplate separating the two physical volumes inside the single combined Internet Archive scan (p0247–p0250 and p0253–p0258) are omitted.",
+  "Original pagination misprints are recorded as printed in the page headers: Volume I p. 58 is printed “38” (p0068), Volume I p. 159 is printed “259” (p0169), and the final three pages of Volume II (pp. 253–255, p0515–p0517) are printed “197”, “252”, and “253”.",
+  "Eighteenth-century spellings (such as “shew”, “honor”, “favor”, “dispair”, “delerium”, “extacy”, “gallary”, “recompence”, “suspence”, “intreat”, “chear”, “desart”, “burthen”, “crouded”, “your’s”, “their’s”, “tète-á-tète”, “mal-á-propos”, and “ennoyèe”), period grammar, and the printer’s French orthography on Volume II p. 126 (p0388) are preserved as printed. Fifty-five unmistakable printer’s errors (dropped, doubled, or transposed letters, wrong-sort accents, repeated words, misnumbered letter headings, and missing or inverted quotation marks) are corrected and recorded in the corrections table."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0247: no page file",
+   "why": "Blank rear endpaper of Volume I between the two physical volumes scanned sequentially in bp_605291."
+  },
+  {
+   "check": "leaves",
+   "match": "p0248: no page file",
+   "why": "Blank rear endpaper of Volume I between the two physical volumes scanned sequentially in bp_605291."
+  },
+  {
+   "check": "leaves",
+   "match": "p0249: no page file",
+   "why": "Blank rear endpaper of Volume I between the two physical volumes scanned sequentially in bp_605291."
+  },
+  {
+   "check": "leaves",
+   "match": "p0250: no page file",
+   "why": "Untitled leather back cover of Volume I between the two physical volumes scanned sequentially in bp_605291."
+  },
+  {
+   "check": "leaves",
+   "match": "p0253: no page file",
+   "why": "Untitled leather front cover of Volume II between the two physical volumes scanned sequentially in bp_605291."
+  },
+  {
+   "check": "leaves",
+   "match": "p0254: no page file",
+   "why": "Inside front cover and University of Alberta Library bookplate of Volume II."
+  },
+  {
+   "check": "leaves",
+   "match": "p0255: no page file",
+   "why": "Blank front flyleaf of Volume II."
+  },
+  {
+   "check": "leaves",
+   "match": "p0256: no page file",
+   "why": "Blank front flyleaf of Volume II."
+  },
+  {
+   "check": "leaves",
+   "match": "p0257: no page file",
+   "why": "Blank front flyleaf of Volume II."
+  },
+  {
+   "check": "leaves",
+   "match": "p0258: no page file",
+   "why": "Blank front flyleaf of Volume II."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0259",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0011",
+   "title": "Volume I"
+  },
+  {
+   "before": "p0263",
+   "title": "Volume II"
+  }
+ ]
+}
