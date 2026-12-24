@@ -1,9 +1,0 @@
-{"find": "[[page ?]]\n\nSELF-CONDEMNED. 173\n\n", "replace": "[[page 173]]\n\n"}
-{"find": "void—any longing", "replace": "[[cont]] void—any longing"}
-{"find": "‘Tt is half-past", "replace": "‘It is half-past"}
-{"find": "‘Tt would be", "replace": "‘It would be"}
-{"find": "“JT am not entirely", "replace": "‘I am not entirely"}
-{"find": "Vl say good-night", "replace": "I’ll say good-night"}
-{"find": "CHAPTER XXIV.", "replace": "# Chapter XXIV."}
-{"find": "¢ Nie kommt das Ungliick ohne sein Gefolge.’” HEE. ‘My desolation does begin to make A better life.’ Antony and Cleopatra.", "replace": "<verse>\n‘Nie kommt das Unglück ohne sein Gefolge.’\n</verse>\n[[right]] H<sc>eine</sc>.\n\n<verse>\n‘My desolation does begin to make\nA better life.’\n</verse>\n[[right]] <i>Antony and Cleopatra</i>."}
-{"find": "AT half-past six", "replace": "A<sc>t</sc> half-past six"}

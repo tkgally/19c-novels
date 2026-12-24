@@ -1,0 +1,58 @@
+{
+  "id": "self-condemned-hunt",
+  "version": 1,
+  "date": "2026-12-24",
+  "title": "Self-Condemned",
+  "subtitle": "A Novel",
+  "short_title": "Self-Condemned",
+  "authors": [
+    {
+      "name": "Margaret Raine Hunt",
+      "sort": "Hunt, Margaret Raine",
+      "born": 1831,
+      "died": 1912
+    }
+  ],
+  "place": "London",
+  "publisher": "Chatto and Windus",
+  "year": 1884,
+  "volumes": 1,
+  "edition_statement": "A New Edition (originally published in three volumes in 1883)",
+  "setting": "London and County Durham",
+  "period": "1880s",
+  "subjects": [
+    "courtship",
+    "domestic realism",
+    "London society",
+    "County Durham"
+  ],
+  "summary": "Margaret Raine Hunt (1831–1912), who published fiction as Mrs. Alfred W. Hunt and translated Grimm’s Household Tales, originally issued Self-Condemned in three volumes in 1883; this edition follows Chatto and Windus’s 1884 single-volume “New Edition.” Set in London, Berkshire, and County Durham during the 1880s, the novel follows Katherine Carey, the sheltered daughter of a Westminster blacking manufacturer, whose engagement to her father’s wealthy partner’s son is disrupted by her attachment to the journalist and playwright Lewis Barrington. After the broken engagement brings ruin and bereavement upon her family, Katherine takes work as companion to the eccentric Mrs. Wilbraham at Chilworth Hall, where Barrington’s pursuit and Mrs. Wilbraham’s son Wentworth precipitate a fatal confrontation in the colliery dene.",
+  "source": {
+    "ia_identifier": "selfcondemnednov00hunt",
+    "contributor": "Fisher - University of Toronto",
+    "hidden_leaves": [
+      0
+    ]
+  },
+  "ornaments": [
+    "p0007-1"
+  ],
+  "omitted_from_reading": "The front and back commercial advertisements and the 32-page Chatto & Windus publisher’s catalogue (dated March 1896) bound at the end of the volume are omitted.",
+  "notes_on_text": [
+    "Because direct drafting hit the model’s recitation filter, 327 pages (p0009, p0012–p0031, and p0042–p0347) were drafted via local Tesseract OCR followed by Gemini Pro line-by-line JSONL corrections against the scan, then independently verified by Gemini Flash and judged by Gemini Pro.",
+    "Twelve unmistakable printer’s errors confirmed on the scans were corrected and marked in the JSON (missing quotation marks on p0124, p0169, and p0284; dropped type at battered margins on p0141 and p0268; a missing full stop and turned letter on p0171; turned or wrong letters on p0182 and p0301)."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    }
+  ]
+}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 267]]"}
-{"find": "SELF-CONDEMNED. 267\n\n", "replace": ""}
-{"find": "courtly old Jady.", "replace": "courtly old lady."}
-{"find": "fascinated her, ‘Yes, I will do it, said she;", "replace": "fascinated her.\n\n‘Yes, I will do it,’ said she;"}
-{"find": "CHAPTER XXXV.\n\n' How hard it is to hide the sparks of Nature!’ Cymbeline.\n\nTHAT same", "replace": "# Chapter XXXV.\n\n<verse>\n‘How hard it is to hide the sparks of Nature!’\n</verse>\n[[right]] <i>Cymbeline.</i>\n\nT<sc>hat</sc> same"}
-{"find": "to suppress, She knew", "replace": "to suppress. She knew"}
-{"find": "‘Come in, said", "replace": "‘Come in,’ said"}
-{"find": "as if she _ should fall,", "replace": "as if she should fall,"}
-{"find": "‘Oh, Roger! you here? He answered firmly enough: ‘J was told that this was your room, and ag I wanted", "replace": "‘Oh, Roger! you here?’\n\nHe answered firmly enough:\n\n‘I was told that this was your room, and as I wanted"}
