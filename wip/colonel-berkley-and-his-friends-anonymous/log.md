@@ -4,7 +4,7 @@ IA: `colonelberkleyhi01unse`, `colonelberkleyhi02unse`, `colonelberkleyhi03unse`
 Eligibility: re-checked 2026-12-23: original English novel published anonymously in 1825 (New York: W. B. Gilley; London: Reprinted for A. K. Newman & Co., 3 vols., printed by J. Darling, Leadenhall-Street, London). Complete 300 ppi Library of Congress `_jp2.zip` scans for all three volumes verified on title pages (`VOL. I.`, `VOL. II.`, `VOL. III.`) and across all 22 contact sheets (`sheet-01.jpg`–`sheet-22.jpg`). No free digital reading edition found on Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Indiana/UVA early American fiction collections, or Google quoted-phrase searches (`"if queen Mab be a sovereign of any taste and discretion"`, `"without going out of Hopewell Hall"`, `"Miss Mary Hopewell" "Mrs. Belcour"`). Open Library (`OL17904896W`) and Google Search confirm no post-1914 reset print edition. Published 1825 (< 1914) satisfies Rule 5.
 
 ## Status
-Stage reached: Stage 1 complete (eligibility verified, scans checked, Drive cache uploaded, cover cropped, Pro draft batches prepared) | Next step: Gemini Pro draft transcription (34 batches, 826 leaves).
+Stage reached: Stage 2 complete (826/826 Pro draft leaves complete, 0 recitation blocks, normalized; 34 Flash verify batches prepared) | Next step: Gemini Flash second-pass verification (34 batches, 826 leaves).
 
 ## Page map
 - **Volume I (`colonelberkleyhi01unse`, 308 leaves, `p0000`–`p0307`, offset 0):**
@@ -40,6 +40,7 @@ Scan check: all 22 contact sheets (`sheet-01.jpg`–`sheet-22.jpg`), 22 full-siz
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-24 | Gemini Pro | 826 (`p0007`–`p0300`, `p1007`–`p1292`, `p2007`–`p2252`) | 34 batches, 0 recitation blocks, 0 fallback pages; `check-draft` 826/826 complete; `normalize.py` changed 465 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
