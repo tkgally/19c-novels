@@ -1,0 +1,16 @@
+{"find": "[[page ?]]\n\n202 SELF-CONDEMNED.\n\n", "replace": "[[page 202]]\n\n[[cont]] "}
+{"find": "Dangling, indeed! she", "replace": "Dangling, indeed!’ she"}
+{"find": "‘Vil not let", "replace": "‘I’ll not let"}
+{"find": "to that man!", "replace": "to that man!’"}
+{"find": "©That man’", "replace": "‘That man’"}
+{"find": "«A man dead", "replace": "‘A man dead"}
+{"find": "to religion, observed", "replace": "to religion,’ observed"}
+{"find": "CHAPTER XXVII.", "replace": "# Chapter XXVII."}
+{"find": "‘To-morrow shall you know our mind at full.’ King Henry V. ‘The moon shines fair, you may away by night.’ King Henry IV.", "replace": "<verse>\n‘To-morrow shall you know our mind at full.’\n</verse>\n[[right]] <i>King Henry V.</i>\n\n<verse>\n‘The moon shines fair, you may away by night.’\n</verse>\n[[right]] <i>King Henry IV.</i>"}
+{"find": "PERHAPS it was", "replace": "P<sc>erhaps</sc> it was"}
+{"find": "so wakeful.;", "replace": "so wakeful;"}
+{"find": "bighpitched roofs.", "replace": "high-pitched roofs."}
+{"find": "to tind anything", "replace": "to find anything"}
+{"find": "“Come, darling!", "replace": "‘Come, darling!"}
+{"find": "sufliciently awake", "replace": "sufficiently awake"}
+{"find": "sky like eee Don’t you think we ought to get the servants up to have a,\n\nook?", "replace": "sky like that! Don’t you think we ought to get the servants up to have a look?’"}

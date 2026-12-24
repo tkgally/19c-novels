@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nSELF-CONDEMNED. 339\n\n", "replace": "[[page 339]]\n\n"}
+{"find": "*T don’t miss her!’", "replace": "‘I don’t miss her!’"}
+{"find": "You will tell me", "replace": "‘You will tell me"}
+{"find": "said she. <I see", "replace": "said she. ‘I see"}
+{"find": "knew to be aduty.", "replace": "knew to be a duty."}
+{"find": "more noble thav they", "replace": "more noble than they"}
+{"find": "What asad history", "replace": "What a sad history"}
+{"find": "did but know it?\n", "replace": "did but know it!’\n"}
+{"find": "\nTHE END.\n", "replace": "\n[[center]] THE END.\n"}
+{"find": "\nBILLING AND SONS, PRINTERS, GUILDFORD.\n", "replace": "\n[[center]] BILLING AND SONS, PRINTERS, GUILDFORD.\n"}

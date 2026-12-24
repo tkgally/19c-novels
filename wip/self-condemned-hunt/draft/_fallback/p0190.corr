@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\n182 SELF-CONDEMNED.\n\n", "replace": "[[page 182]]\n\n"}
+{"find": "you have been tome!", "replace": "you have been to me!"}
+{"find": "Youdeserve all f say,", "replace": "You deserve all I say,"}
+{"find": "of it,so", "replace": "of it, so"}
+{"find": "you area good", "replace": "you are a good"}
+{"find": "knowledge has been tome!", "replace": "knowledge has been to me!"}
+{"find": "Now I'll die", "replace": "Now I’ll die"}
+{"find": "my witness, said", "replace": "my witness,’ said"}
+{"find": "‘that Ido not", "replace": "‘that I do not"}
+{"find": "CHAPTER XXV.", "replace": "# Chapter XXV."}
+{"find": "‘Sure ’tis not he? This is some woeful thing, Wrapped up in grief—some shadow of a man.’ Forp. ‘Loo. What dost thouthinkon? Flam. Nothing, of nothing; leave thy idle questions, Iam i’ the way to study a long silence.’ WEBSTER. ‘Why, here’s plain dealing; I commend thee for 't, And all the worst I wish thee is, Heaven bless thee!’ Forp.", "replace": "<verse>\n‘Sure ’tis not he? This is some woeful thing,\nWrapped up in grief—some shadow of a man.’\n</verse>\n[[right]] F<sc>ord.</sc>\n\n<verse>\n‘<i>Loo.</i> What dost thou think on?\n<i>Flam.</i> Nothing, of nothing: leave thy idle questions.\nI am i’ the way to study a long silence.’\n</verse>\n[[right]] W<sc>ebster.</sc>\n\n<verse>\n‘Why, here’s plain dealing; I commend thee for ’t,\nAnd all the worst I wish thee is, Heaven bless thee!’\n</verse>\n[[right]] F<sc>ord.</sc>"}
+{"find": "Mrs. Carey lingered", "replace": "M<sc>rs.</sc> C<sc>arey</sc> lingered"}
+{"find": "from mother,’", "replace": "from mother.’"}
+{"find": "Of course Mr, Carey", "replace": "Of course Mr. Carey"}

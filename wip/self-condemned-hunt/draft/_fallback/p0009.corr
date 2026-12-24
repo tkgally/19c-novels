@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 1]]"}
+{"find": "SELF-CONDEMNED.", "replace": "[[center]] SELF-CONDEMNED."}
+{"find": "CHAPTER I.", "replace": "# Chapter I."}
+{"find": "‘Who ever loved, that loved not at first sight!’ SHAKESPEARE. ‘He never saw, never before to-day, What was able to take his breath away, A face to lose youth for, to occupy age With the dream of, meet death with—’ R. Brownina,", "replace": "<verse>\n‘Who ever loved, that loved not at first sight!’\n</verse>\n[[right]] S<sc>hakespeare</sc>.\n\n<verse>\n‘He never saw, never before to-day,\nWhat was able to take his breath away,\nA face to lose youth for, to occupy age\nWith the dream of, meet death with—’\n</verse>\n[[right]] <i>R. B<sc>rowning</sc>.</i>"}
+{"find": "‘Ir ever I marry", "replace": "‘I<sc>f</sc> ever I marry"}
+{"find": "‘Dramatis Persone’", "replace": "‘Dramatis Personæ’"}
+{"find": "week’s Spectator—he", "replace": "week’s <i>Spectator</i>—he"}
+{"find": "her, Frank! again", "replace": "her, Frank!’ again"}
+{"find": "is it? inquired", "replace": "is it?’ inquired"}
+{"find": "common life, If", "replace": "common life. If"}
+{"find": "of selfforgetfulness which", "replace": "of self-forgetfulness which"}
+{"find": "enjoying? There\n\n1", "replace": "enjoying? There"}

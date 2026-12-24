@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 297]]"}
+{"find": "SELF-CONDEMNED. 297\n\n", "replace": ""}
+{"find": "CHAPTER XXXVIII.", "replace": "# Chapter XXXVIII."}
+{"find": "*« Toes the road wind uphill all the way?” ‘Yes, to the very end.” “Will the day’s journey take the whole long day?” “From morn to night, my friend.”’ Curistina Rossetti.", "replace": "<verse>\n‘“Does the road wind uphill all the way?”\n“Yes, to the very end.”\n“Will the day’s journey take the whole long day?”\n“From morn to night, my friend.”’\n</verse>\n[[right]] C<sc>hristina</sc> R<sc>ossetti</sc>."}
+{"find": "* Prometheus. 'Tis an easy matter for anyone that hath his foot unentangled by suffering, both to exhort and admonish him that is in evil case.’ WENTWORTH saw", "replace": "<blockquote>\n‘<i>Prometheus</i>. ’Tis an easy matter for anyone that hath his foot unentangled by suffering, both to exhort and admonish him that is in evil case.’\n</blockquote>\n\nW<sc>entworth</sc> saw"}
+{"find": "announced, Angry", "replace": "announced. Angry"}
+{"find": "Barby! said he", "replace": "Barby!’ said he"}
+{"find": "said,‘Who", "replace": "said, ‘Who"}
+{"find": "water-lilies? for", "replace": "water-lilies?’ for"}
+{"find": "“T gave a boy", "replace": "‘I gave a boy"}
+{"find": "the lane’", "replace": "the lane.’"}
+{"find": "© Yes,", "replace": "‘Yes,"}
+{"find": "“Yes, my dear,", "replace": "‘Yes, my dear,"}
+{"find": "on the shore!", "replace": "on the shore!’"}
+{"find": "“The same key", "replace": "‘The same key"}

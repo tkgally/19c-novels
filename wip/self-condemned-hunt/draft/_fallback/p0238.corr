@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 230]]"}
+{"find": "230 SELF-CONDEMNED.\n\ngarden.", "replace": "[[cont]] garden."}
+{"find": "the diningroom,", "replace": "the dining-room,"}
+{"find": "the drawingroom.", "replace": "the drawing-room."}
+{"find": "Woald every day", "replace": "Would every day"}
+{"find": "‘Sheis unhappy", "replace": "‘She is unhappy"}
+{"find": "‘I'll go to her.’", "replace": "‘I’ll go to her.’"}
+{"find": "she supposed. she must", "replace": "she supposed she must"}
+{"find": "‘Let us go to bed, said", "replace": "‘Let us go to bed,’ said"}
+{"find": "will she? inquired", "replace": "will she?’ inquired"}
+{"find": "‘She'll think", "replace": "‘She’ll think"}
+{"find": "like him, Katherine?”", "replace": "like him, Katherine?’"}
+{"find": "* Oh, I think", "replace": "‘Oh, I think"}
+{"find": "‘I wish I did? said", "replace": "‘I wish I did!’ said"}
+{"find": "family! Iam going to love", "replace": "family! I am going to love"}
+{"find": "to do? Iam going to send", "replace": "to do? I am going to send"}
+{"find": "Isn't it a splendid idea? :", "replace": "Isn’t it a splendid idea?’"}

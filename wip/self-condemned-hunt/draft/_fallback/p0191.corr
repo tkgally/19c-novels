@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nSELF-CONDEMNED., 183\n\n", "replace": "[[page 183]]\n\n[[cont]] "}
+{"find": "‘T have nothing", "replace": "‘I have nothing"}
+{"find": "‘{ am going", "replace": "‘I am going"}
+{"find": "let me try?", "replace": "let me try?’"}
+{"find": "without you?", "replace": "without you?’"}
+{"find": "‘T have been", "replace": "‘I have been"}
+{"find": "comehome by this time?", "replace": "come home by this time?’"}

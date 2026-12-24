@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 302]]"}
+{"find": "302 SELF-CONDEMNED,\n\nyou.", "replace": "[[cont]] you."}
+{"find": "TI can only", "replace": "I can only"}
+{"find": "leads into Oh, Mr.", "replace": "leads into——Oh, Mr."}
+{"find": "Where is this wick?", "replace": "Where is this wick——’"}
+{"find": "lane ;—be", "replace": "lane;—be"}
+{"find": "sufliciently", "replace": "sufficiently"}
+{"find": "the onty safe", "replace": "the only safe"}
+{"find": "do that?", "replace": "do that!’"}
+{"find": "particular\n\nthere;", "replace": "particular there;"}
+{"find": "the other?", "replace": "the other.’"}

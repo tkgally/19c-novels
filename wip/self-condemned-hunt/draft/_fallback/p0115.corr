@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 107]]"}
+{"find": "SELF-CONDEMNED, 107\n\nCHAPTER XVI.", "replace": "# Chapter XVI."}
+{"find": "§ Duchess, Out upon pictures! If they be so tedious, Give me things with some lite.’ Mrippurton’s Witches. ‘T yield to the necessity which translates itself into crown pieces for me,’— Barzac’s Letters to his Sister.", "replace": "<verse>\n‘<i>Duchess.</i> Out upon pictures! If they be so tedious,\nGive me things with some life.’\n</verse>\n[[right]] M<sc>iddleton’s</sc> <i>Witches.</i>\n\n<blockquote>\n‘I yield to the necessity which translates itself into crown pieces for me.’—B<sc>alzac’s</sc> <i>Letters to his Sister.</i>\n</blockquote>"}
+{"find": "PoETs and painters,", "replace": "P<sc>oets</sc> and painters,"}
+{"find": "search as heartrending.", "replace": "search as heart-rending."}
+{"find": "ven when two people", "replace": "Even when two people"}
+{"find": "Te began his search", "replace": "He began his search"}
+{"find": "dvessed in the very", "replace": "dressed in the very"}

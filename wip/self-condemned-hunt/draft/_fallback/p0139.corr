@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 131]]"}
+{"find": "SELF-CONDEM NED, 131\n\n", "replace": ""}
+{"find": "CHAPTER XIX.", "replace": "# Chapter XIX."}
+{"find": "‘It is very good for strength To know that some one needs you to be strong.’ Aurora Leigh,", "replace": "<verse>\n‘It is very good for strength\nTo know that some one needs you to be strong.’\n</verse>\n\n[[right]] <i>Aurora Leigh</i>."}
+{"find": "KATHERINE only", "replace": "K<sc>atherine</sc> only"}
+{"find": "“T suppose you know", "replace": "‘I suppose you know"}
+{"find": "thought of bim as", "replace": "thought of him as"}
+{"find": "‘T think you", "replace": "‘I think you"}
+{"find": "seen Roger, said 9—2%", "replace": "seen Roger,’ said"}

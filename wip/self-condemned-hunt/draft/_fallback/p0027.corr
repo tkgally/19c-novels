@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 19]]"}
+{"find": "SELT=CONDEMNED. 19\n\nCarey was", "replace": "[[cont]] Carey was"}
+{"find": "the ring! thought", "replace": "the ring!’ thought"}
+{"find": "on her finger and,", "replace": "on her finger!’ and,"}
+{"find": "on by me?", "replace": "on by me!’"}
+{"find": "CHAPTER III.", "replace": "# Chapter III."}
+{"find": "‘On th’ other part love so constrained him, that the power thereof surmounted both honour and truth. —Frotssart.", "replace": "<blockquote>\n‘On th’ other part love so constrained him, that the power thereof surmounted both honour and truth.’—F<sc>roissart</sc>.\n</blockquote>"}
+{"find": "NEXT morning", "replace": "N<sc>ext</sc> morning"}
+{"find": "half-past seven. a", "replace": "half-past seven a"}
+{"find": "he coulddo.", "replace": "he could do."}
+{"find": "in evening-dress", "replace": "in evening dress"}
+{"find": "early inthe morning.", "replace": "early in the morning."}
+{"find": "been an\n\nio}\n\nas", "replace": "been an"}

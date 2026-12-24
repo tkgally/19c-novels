@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nSELF-CONDEMNED. 333\n\n", "replace": "[[page 333]]\n\n"}
+{"find": "patient’s spirits,\n", "replace": "patient’s spirits.\n"}
+{"find": "much better, said Nancy", "replace": "much better,’ said Nancy"}
+{"find": "he is better, was Nancy’s salutation.", "replace": "he is better,’ was Nancy’s salutation."}
+{"find": "another step, was Nancy’s report", "replace": "another step,’ was Nancy’s report"}
+{"find": "to her own, :\n", "replace": "to her own.\n"}

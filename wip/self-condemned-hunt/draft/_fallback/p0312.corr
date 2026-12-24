@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 304]]"}
+{"find": "304 SELF-CONDEMNED.\n\nhe.", "replace": "[[cont]] he."}
+{"find": "cool place,", "replace": "cool place.’"}
+{"find": "“Now you must", "replace": "‘Now you must"}
+{"find": "as the gate,", "replace": "as the gate;"}
+{"find": "so atraid", "replace": "so afraid"}
+{"find": "There isa large", "replace": "There is a large"}
+{"find": "certain te be", "replace": "certain to be"}
+{"find": "‘T hope", "replace": "‘I hope"}
+{"find": "‘T have let", "replace": "‘I have let"}
+{"find": "‘[t is so cruel", "replace": "‘It is so cruel"}
+{"find": "so often,’", "replace": "so often.’"}
+{"find": "what can you expect?", "replace": "what can you expect?’"}
+{"find": "and thougit:", "replace": "and thought:"}
+{"find": "‘Ts that", "replace": "‘Is that"}
+{"find": "dear? she asked.", "replace": "dear?’ she asked."}
+{"find": "‘IT am go glad to see you taking it, said she;", "replace": "‘I am so glad to see you taking it,’ said she;"}

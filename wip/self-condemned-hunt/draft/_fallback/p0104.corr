@@ -1,0 +1,16 @@
+{"find": "[[page ?]]", "replace": "[[page 96]]"}
+{"find": "96 SELF-CONDEMNED.\n\nCHAPTER XIV.", "replace": "# Chapter XIV."}
+{"find": "6For many men that stumble at the threshold, Are well foretold that danger lurks within.’; King Henry VI,", "replace": "<verse>\n‘For many men that stumble at the threshold,\nAre well foretold that danger lurks within.’\n</verse>\n[[right]] <i>King Henry VI.</i>"}
+{"find": "‘Riddling confession finds but riddling shrift.’ Romeo and Juliet.", "replace": "<verse>\n‘Riddling confession finds but riddling shrift.’\n</verse>\n[[right]] <i>Romeo and Juliet.</i>"}
+{"find": "KATHERINE crept", "replace": "K<sc>atherine</sc> crept"}
+{"find": "After sume time,", "replace": "After some time,"}
+{"find": "‘T want no luncheon, she said. ‘I want nothing; be quiet.’", "replace": "‘I want no luncheon,’ she said. ‘I want nothing; only let me be quiet.’"}
+{"find": "frightened girl, ‘What", "replace": "frightened girl. ‘What"}
+{"find": "where you are?\n", "replace": "where you are?’\n"}
+{"find": "am ill, Iam not ill, Promise", "replace": "am ill. I am not ill. Promise"}
+{"find": "which he nad spoken.", "replace": "which he had spoken."}
+{"find": "said he leved", "replace": "said he loved"}
+{"find": "‘T'o-day she", "replace": "To-day she"}
+{"find": "in the world,\n", "replace": "in the world.\n"}
+{"find": "\n\nonly let me\n", "replace": "\n"}
+{"find": "to her —dearer", "replace": "to her—dearer"}

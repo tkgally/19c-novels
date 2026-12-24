@@ -1,0 +1,24 @@
+{"find": "[[page ?]]", "replace": "[[page 99]]"}
+{"find": "SELF-CONDEMNED, 99 him.", "replace": "[[cont]] him."}
+{"find": "at once, I mean?\n", "replace": "at once, I mean?’\n"}
+{"find": "nothing particul ing a little", "replace": "nothing particular, she was only forecasting a little"}
+{"find": "thinking hard, She loved Barrington,\n\nShe did not love Roger. Now that she had at last learnt what love\n\nwas, she knew", "replace": "thinking hard. She loved Barrington. She did not love Roger. Now that she had at last learnt what love was, she knew"}
+{"find": "was rathér surprised", "replace": "was rather surprised"}
+{"find": "“Come, Katherine", "replace": "‘Come, Katherine"}
+{"find": "Iam sure", "replace": "I am sure"}
+{"find": "tired of waiting,’", "replace": "tired of waiting.’"}
+{"find": "I must write? murmured", "replace": "I must write!’ murmured"}
+{"find": "said Mrs, Hackblock, and ghe kissed her tenderly, and went,", "replace": "said Mrs. Hackblock, and she kissed her tenderly, and went."}
+{"find": "said to Roger? repeated", "replace": "said to Roger?’ repeated"}
+{"find": "and said: ¢ Oh,", "replace": "and said: ‘Oh,"}
+{"find": "glad to sce you!", "replace": "glad to see you!"}
+{"find": "TI almost drove", "replace": "I almost drove"}
+{"find": "to tell all,", "replace": "to tell all."}
+{"find": "“It is such a pity you went!", "replace": "‘It is such a pity you went!’"}
+{"find": "stayed in?\n", "replace": "stayed in!’\n"}
+{"find": "‘Mother, said she", "replace": "‘Mother,’ said she"}
+{"find": "about somethin g —something I can’t help makin g myself", "replace": "about something—something I can’t help making myself"}
+{"find": "unhappy, [mean.", "replace": "unhappy, I mean."}
+{"find": "anything bad,\n", "replace": "anything bad.’\n"}
+{"find": "“It is about Roger; sometimes I am afraid I do es love him\n\n—2\n\nar, she was only forecast-\n", "replace": "‘It is about Roger; sometimes I am afraid I do not love him\n"}
+{"find": "Katherine's sad heart.", "replace": "Katherine’s sad heart."}

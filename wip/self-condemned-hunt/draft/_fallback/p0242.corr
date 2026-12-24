@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 234]]"}
+{"find": "234 SELF-CONDEMNED.\n\nhave tried", "replace": "[[cont]] have tried"}
+{"find": "spark of it", "replace": "spark of it!’"}
+{"find": "‘T shall live", "replace": "‘I shall live"}
+{"find": "there isa man", "replace": "there is a man"}
+{"find": "outside the window!", "replace": "outside the window!’"}
+{"find": "‘Itis I.", "replace": "‘It is I."}
+{"find": "beautiful picture,’", "replace": "beautiful picture.’"}
+{"find": "‘Coventry! exclaimed", "replace": "‘Coventry!’ exclaimed"}
+{"find": "of him tv remind", "replace": "of him to remind"}
+{"find": "‘Stay, dear, said that lady, ‘This is", "replace": "‘Stay, dear,’ said that lady. ‘This is"}
+{"find": "said Mrs. Wilbraham,", "replace": "said Mrs. Wilbraham."}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 123]]"}
+{"find": "SELF-CONDEMNED, 123\n\n", "replace": ""}
+{"find": "CHAPTER XVIII.", "replace": "# Chapter XVIII."}
+{"find": "©Palamon. You love her, then? Arcite. Who would not?\n\nPal. I saw her first.\n\nAre. That's nothing.\n\nPal. But it shall be.\n\nAre. I saw her too.\n\nPal, Yes, but you must not love.’\n\nBEauMont anv Freronzr.", "replace": "<verse>\n‘<i>Palamon.</i> You love her, then?\n<i>Arcite.</i> Who would not?\n<i>Pal.</i> I saw her first.\n<i>Arc.</i> That’s nothing.\n<i>Pal.</i> But it shall be.\n<i>Arc.</i> I saw her too.\n<i>Pal.</i> Yes, but you must not love.’\n</verse>\n\n[[right]] B<sc>eaumont and</sc> F<sc>letcher</sc>."}
+{"find": "Mrs, Canny,", "replace": "M<sc>rs.</sc> C<sc>arey</sc>,"}
+{"find": "what she'll do, I have known", "replace": "what she’ll do. I have known"}
+{"find": "such a thing\n\nOn this", "replace": "such a thing!’\n\nOn this"}
+{"find": "stay in bed?", "replace": "stay in bed?’"}
+{"find": "at the most,’", "replace": "at the most.’"}
+{"find": "dreadful pain?", "replace": "dreadful pain?’"}

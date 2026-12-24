@@ -1,0 +1,19 @@
+{"find": "[[page ?]]\n\n200 SELF-CONDEMNED,\n\n", "replace": "[[page 200]]\n\n[[cont]] "}
+{"find": "‘T’ve been thinking", "replace": "‘I’ve been thinking"}
+{"find": "open air.”", "replace": "open air.’"}
+{"find": "‘Tt will be pleasant", "replace": "‘It will be pleasant"}
+{"find": "‘Hm. They dou’t", "replace": "‘H’m. They don’t"}
+{"find": "makethem doso.", "replace": "make them do so."}
+{"find": "about flowers?", "replace": "about flowers?’"}
+{"find": "flowers, ma’am?", "replace": "flowers, ma’am!’"}
+{"find": "‘And the birds——", "replace": "‘And the birds——’"}
+{"find": "and J never get", "replace": "and I never get"}
+{"find": "up—lI mean", "replace": "up—I mean"}
+{"find": "passing svhile", "replace": "passing while"}
+{"find": "hour or two? said", "replace": "hour or two?’ said"}
+{"find": "ago! sed seem to me to be always going out!", "replace": "ago! You seem to me to be always going out!’"}
+{"find": "“Oh no, ma’am.", "replace": "‘Oh no, ma’am."}
+{"find": "better stay in.", "replace": "better stay in.’"}
+{"find": "“Oh, didI?", "replace": "‘Oh, did I?"}
+{"find": "you may go.", "replace": "you may go.’"}
+{"find": "high wind,", "replace": "high wind."}

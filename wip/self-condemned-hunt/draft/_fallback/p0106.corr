@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 98]]"}
+{"find": "98 SELF-CONDEMNED.\n\n", "replace": ""}
+{"find": "“We can have", "replace": "‘We can have"}
+{"find": "\nNot to-day;", "replace": "\n‘Not to-day;"}
+{"find": "‘T’ll put some", "replace": "‘I’ll put some"}
+{"find": "sal volatile?\n", "replace": "sal volatile?’\n"}
+{"find": "‘T dare say", "replace": "‘I dare say"}
+{"find": "if itis only", "replace": "if it is only"}
+{"find": "Iam old,", "replace": "I am old,"}
+{"find": "; ae are not old; you are very good,’ murmured the unhappy girl. Oh, I’m no good", "replace": "‘You are not old; you are very good,’ murmured the unhappy girl.\n\n‘Oh, I’m no good"}
+{"find": "little letters? she", "replace": "little letters?’ she"}
+{"find": "‘No, I can’t to-day, Katherine", "replace": "‘No, I can’t to-day,’ Katherine"}
+{"find": "‘1 know you can’t.", "replace": "‘I know you can’t."}

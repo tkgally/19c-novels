@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 104]]"}
+{"find": "lo4 SELF-CONDEMNED.\n\nmuch amiss", "replace": "[[cont]] much amiss"}
+{"find": "‘T hate", "replace": "‘I hate"}
+{"find": "very ill——\n", "replace": "very ill——’\n"}
+{"find": "had_ been", "replace": "had been"}
+{"find": "because “he didn’t", "replace": "because ‘he didn’t"}
+{"find": "Mr, Hackblock", "replace": "Mr. Hackblock"}
+{"find": "I'll not", "replace": "I’ll not"}
+{"find": "take half-\n\nmicen: : Katherine detested", "replace": "take half-price!’\n\nKatherine detested"}
+{"find": "“TI hope he will lose them? exclaimed", "replace": "‘I hope he will lose them!’ exclaimed"}
+{"find": "‘TI should offend", "replace": "‘I should offend"}
+{"find": "“Why should you", "replace": "‘Why should you"}
+{"find": "“TI? Oh no, not in the office?", "replace": "‘I? Oh no, not in the office!’"}
+{"find": "“Yes, you are.’", "replace": "‘Yes, you are.’"}

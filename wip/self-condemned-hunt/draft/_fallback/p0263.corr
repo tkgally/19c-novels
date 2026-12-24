@@ -1,0 +1,25 @@
+{"find": "[[page ?]]", "replace": "[[page 255]]"}
+{"find": "SELF-CONDEMNED,. 255 hear of", "replace": "[[cont]] hear of"}
+{"find": "““Supposed to have", "replace": "‘“Supposed to have"}
+{"find": "What do you mean?", "replace": "What do you mean?’"}
+{"find": "“T mean, of course,", "replace": "‘I mean, of course,"}
+{"find": "share his troubles,’", "replace": "share his troubles.’"}
+{"find": "“Well, that is quite", "replace": "‘Well, that is quite"}
+{"find": "of pity, do you?", "replace": "of pity, do you?’"}
+{"find": "“In some respects,", "replace": "‘In some respects,"}
+{"find": "worth living for’", "replace": "worth living for.’"}
+{"find": "“Very hard, if she", "replace": "‘Very hard, if she"}
+{"find": "her busband has", "replace": "her husband has"}
+{"find": "that is evident,’", "replace": "that is evident.’"}
+{"find": "painful things, said", "replace": "painful things,’ said"}
+{"find": "Wilbraham, ‘I never", "replace": "Wilbraham. ‘I never"}
+{"find": "would marry him,’", "replace": "would marry him.’"}
+{"find": "to Mis. Wilbraham’s", "replace": "to Mrs. Wilbraham’s"}
+{"find": "“My dear, yes,", "replace": "‘My dear, yes,"}
+{"find": "‘And Mr, Coventry?", "replace": "‘And Mr. Coventry?’"}
+{"find": "“He is the exception", "replace": "‘He is the exception"}
+{"find": "the rule, Barbara", "replace": "the rule. Barbara"}
+{"find": "on him. Tl give", "replace": "on him. I’ll give"}
+{"find": "in such matters?", "replace": "in such matters?’"}
+{"find": "clever, and I am,’", "replace": "clever, and I am.’"}
+{"find": "but Mrs, Wilbraham silenced her in a moment, by sayin:\n\ne0 Ss", "replace": "but Mrs. Wilbraham silenced her in a moment, by saying:"}

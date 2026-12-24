@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "42 SELF-CONDEMNED.\n\n«put I really", "replace": "[[cont]] ‘but I really"}
+{"find": "sacrificed te a", "replace": "sacrificed to a"}
+{"find": "her father’s?", "replace": "her father’s!’"}
+{"find": "sacrificed !_ She", "replace": "sacrificed! She"}
+{"find": "«Yes, I dare", "replace": "‘Yes, I dare"}
+{"find": "she won't.’", "replace": "she won’t.’"}
+{"find": "T can assure", "replace": "I can assure"}
+{"find": "think of her?", "replace": "think of her?’"}
+{"find": "generous soul, ‘I", "replace": "generous soul. ‘I"}
+{"find": "should not! T will", "replace": "should not! I will"}
+{"find": "did meet her,’", "replace": "did meet her.’"}
+{"find": "“Now you are", "replace": "‘Now you are"}
+{"find": "‘Yes, Pl do", "replace": "‘Yes, I’ll do"}
+{"find": "possibly can,", "replace": "possibly can.’"}

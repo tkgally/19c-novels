@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 299]]"}
+{"find": "SELF-CONDEMNED. 299\n\nknew that", "replace": "[[cont]] knew that"}
+{"find": "written. to ask", "replace": "written to ask"}
+{"find": "afterwards, Mrs.", "replace": "afterwards. Mrs."}
+{"find": "on hand, She", "replace": "on hand. She"}
+{"find": "outof-the-way", "replace": "out-of-the-way"}
+{"find": "‘Impossible! said", "replace": "‘Impossible!’ said"}
+{"find": "if [had but", "replace": "if I had but"}
+{"find": "‘TI don’t suffer", "replace": "‘I don’t suffer"}
+{"find": "* Aunt is very tiresome.’", "replace": "‘Aunt is very tiresome.’"}

@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 287]]"}
+{"find": "SELF-CONDEMNED. 287\n\nsend her letter", "replace": "[[cont]] send her letter"}
+{"find": "Miss Barbara? asked", "replace": "Miss Barbara?’ asked"}
+{"find": "Barbava could", "replace": "Barbara could"}
+{"find": "thinking !? was Barbara's", "replace": "thinking!’ was Barbara’s"}
+{"find": "Barrington— Barbara", "replace": "Barrington—Barbara"}
+{"find": "Mr, Barrington.", "replace": "Mr. Barrington."}
+{"find": "Madame de Staél, “Je pardonne @ ses terribles bonnes mmtentions.”", "replace": "Madame de Staël, “<i>Je pardonne à ses terribles bonnes intentions</i>.”"}
+{"find": "I'll send", "replace": "I’ll send"}
+{"find": "*T do wonder", "replace": "‘I do wonder"}
+{"find": "“You are not", "replace": "‘You are not"}
+{"find": "“Clever!", "replace": "‘Clever!"}
+{"find": "seriously, and?", "replace": "seriously, and——’"}

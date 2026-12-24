@@ -1,0 +1,21 @@
+{"find": "[[page ?]]\n\nSELF-CONDEMNED, 201\n\n", "replace": "[[page 201]]\n\n"}
+{"find": "‘Mary! cried", "replace": "‘Mary!’ cried"}
+{"find": "‘TI wish", "replace": "‘I wish"}
+{"find": "You,should dress", "replace": "You should dress"}
+{"find": "“It means taking", "replace": "‘It means taking"}
+{"find": "the hall, said", "replace": "the hall,’ said"}
+{"find": "and I'll find", "replace": "and I’ll find"}
+{"find": "years ago,’", "replace": "years ago.’"}
+{"find": "that, Mary? asked", "replace": "that, Mary?’ asked"}
+{"find": "quite clear?", "replace": "quite clear?’"}
+{"find": "“Yes, ma’am.", "replace": "‘Yes, ma’am."}
+{"find": "“Mary, you are", "replace": "‘Mary, you are"}
+{"find": "clever girl! said", "replace": "clever girl!’ said"}
+{"find": "or value, said", "replace": "or value,’ said"}
+{"find": "evening?”", "replace": "evening?’"}
+{"find": "our dinner?", "replace": "our dinner?’"}
+{"find": "leastways,as long", "replace": "leastways, as long"}
+{"find": "Larpool, ma’am,\n\nand the minister", "replace": "Larpool, ma’am, and the minister"}
+{"find": "by the\n\nicture. na Oh, but T do", "replace": "by the picture.\n\n‘Oh, but I do"}
+{"find": "for myself?", "replace": "for myself.’"}
+{"find": "as that, said", "replace": "as that,’ said"}

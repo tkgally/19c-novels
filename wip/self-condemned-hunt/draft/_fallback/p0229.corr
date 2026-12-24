@@ -1,0 +1,20 @@
+{"find": "[[page ?]]", "replace": "[[page 221]]"}
+{"find": "SELF-CONDEMNED. 221\n\nof her room.", "replace": "[[cont]] of her room."}
+{"find": "journey?", "replace": "journey?’"}
+{"find": "‘T have come from London, replied", "replace": "‘I have come from London,’ replied"}
+{"find": "‘Oh. Ts it the first time you have been out?”", "replace": "‘Oh. Is it the first time you have been out?’"}
+{"find": "‘Well, you have got", "replace": "‘Well, you <i>have</i> got"}
+{"find": "first go off! observed", "replace": "first go off!’ observed"}
+{"find": "you like her? continued", "replace": "you like her?’ continued"}
+{"find": "‘T like Mrs. Wilbraham", "replace": "‘I like Mrs. Wilbraham"}
+{"find": "haughtily; “she has", "replace": "haughtily; ‘she has"}
+{"find": "that she'll always", "replace": "that she’ll always"}
+{"find": "when youcamein!", "replace": "when you came in!"}
+{"find": "‘Tt is not right", "replace": "‘It is not right"}
+{"find": "‘All right!” said", "replace": "‘All right!’ said"}
+{"find": "of opportunities?", "replace": "of opportunities!’"}
+{"find": "work to do, She was", "replace": "work to do. She was"}
+{"find": "‘My dear, said", "replace": "‘My dear,’ said"}
+{"find": "Katherine's. arrival,", "replace": "Katherine’s arrival,"}
+{"find": "do but speak?", "replace": "do but speak.’"}
+{"find": "did but, make Katherine uncomfortable, She had ouly been", "replace": "did but make Katherine uncomfortable. She had only been"}

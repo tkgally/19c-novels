@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 286]]"}
+{"find": "286 SELF-CONDEMNED.\n\nletter.", "replace": "[[cont]] letter."}
+{"find": "‘Impossible! she", "replace": "‘Impossible!’ she"}
+{"find": "Ican give", "replace": "I can give"}
+{"find": "‘The Wild Hawk Inn, Little Chilworth.", "replace": "[[right]] ‘The Wild Hawk Inn, Little Chilworth."}
+{"find": "“My DEAR KATHERINE,", "replace": "‘M<sc>y dear</sc> K<sc>atherine</sc>,"}
+{"find": "‘Mrs, Wilbraham", "replace": "‘Mrs. Wilbraham"}
+{"find": "Iam so far", "replace": "I am so far"}
+{"find": "months,’", "replace": "months.’"}
+{"find": "“It’s true", "replace": "‘It’s true"}
+{"find": "F ‘orgive—oh,", "replace": "Forgive—oh,"}
+{"find": "girl Tam!", "replace": "girl I am!"}
+{"find": "catalozues.", "replace": "catalogues."}
+{"find": "what a life!", "replace": "what a life!’"}

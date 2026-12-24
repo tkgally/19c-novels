@@ -1,0 +1,22 @@
+{"find": "[[page ?]]", "replace": "[[page 253]]"}
+{"find": "SELF-CONDEMNED. 253\n\nthat whatever", "replace": "[[cont]] that whatever"}
+{"find": "‘Iam sure they", "replace": "‘I am sure they"}
+{"find": "now, though, In two", "replace": "now, though. In two"}
+{"find": "‘T am afraid time", "replace": "‘I am afraid time"}
+{"find": "difference in that.", "replace": "difference in that.’"}
+{"find": "“Oh yes, it will;", "replace": "‘Oh yes, it will;"}
+{"find": "“They may meet", "replace": "‘They may meet"}
+{"find": "and fiud out", "replace": "and find out"}
+{"find": "and it isa sign", "replace": "and it is a sign"}
+{"find": "have a noblenature.", "replace": "have a noble nature."}
+{"find": "your Hackblocks”", "replace": "your Hackblocks!’"}
+{"find": "*“My” Hackblocks!", "replace": "‘“My” Hackblocks!"}
+{"find": "“I was just going", "replace": "‘I was just going"}
+{"find": "you, Mrs, Wilbraham,", "replace": "you, Mrs. Wilbraham,"}
+{"find": "* Hateful cold creature?", "replace": "‘Hateful cold creature!’"}
+{"find": "Would anything?", "replace": "Would anything?’"}
+{"find": "“Yes. She was once very angry with me,’", "replace": "‘Yes. She was once very angry with me.’"}
+{"find": "“But not in a grand", "replace": "‘But not in a grand"}
+{"find": "ironical, [am sure.", "replace": "ironical, I am sure."}
+{"find": "old Webster's lines:", "replace": "old Webster’s lines:"}
+{"find": "‘As in this world there are degrees of evils, So in this world there are degrees of devils.” Such a woman", "replace": "<verse>\n‘“As in this world there are degrees of evils,\nSo in this world there are degrees of devils.”\n</verse>\n\nSuch a woman"}

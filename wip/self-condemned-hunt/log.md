@@ -9,7 +9,7 @@ Eligibility: re-checked 2026-12-23:
 - Rule 5 (public domain): Published 1884 (pre-1914); author died 1912 (> 70 years ago).
 
 ## Status
-Stage reached: Stage 1 (scan verified, cached to Drive, draft batches prepared) | Next step: Pro draft transcription (`p0007`–`p0347`).
+Stage reached: Stage 2 (Pro draft + ocr_fallback complete, 341/341 normalized; Flash verify batches prepared) | Next step: Flash second-pass verification (`p0007`–`p0347`).
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves: [0]`)
@@ -35,6 +35,8 @@ Scan check: all 10 contact sheets (`sheet-01.jpg`–`sheet-10.jpg`), 14 full-siz
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-23 | Gemini Pro | 14 | `p0007`, `p0008`, `p0010`, `p0011`, `p0032`–`p0041`; batches 1–6 hit consecutive recitation blocks and fast-bailed |
+| Draft (`ocr_fallback.py`) | 2026-12-24 | Tesseract + Gemini Pro | 327 | `p0009`, `p0012`–`p0031`, `p0042`–`p0347` in 10 chunks (`task-01`–`task-10`); 0 skipped patches, 0 blocks; 341/341 complete & normalized (6 files changed) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

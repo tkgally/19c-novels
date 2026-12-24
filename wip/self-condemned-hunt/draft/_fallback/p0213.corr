@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nSELF-CONDEM NED. 205\n\n", "replace": "[[page 205]]\n\n[[cont]] "}
+{"find": "would bea better", "replace": "would be a better"}
+{"find": "what you will do. ‘HANNAH SMITH. “Mary HESLopP. ‘ELIZA CRUDDAS, ‘JESSIE CLARK.’", "replace": "what you will do.\n\n[[right]] ‘H<sc>annah</sc> S<sc>mith.</sc>\n\n[[right]] ‘M<sc>ary</sc> H<sc>eslop.</sc>\n\n[[right]] ‘E<sc>liza</sc> C<sc>ruddas.</sc>\n\n[[right]] ‘J<sc>essie</sc> C<sc>lark.</sc>’"}
+{"find": "comical side, Crying? Ido", "replace": "comical side. Crying? I do"}
+{"find": "‘T dare say", "replace": "‘I dare say"}
+{"find": "registry-oflices,", "replace": "registry-offices,"}

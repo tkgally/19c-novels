@@ -1,0 +1,18 @@
+{"find": "[[page ?]]", "replace": "[[page 276]]"}
+{"find": "276 SELF-CONDEMNED.\n\n", "replace": ""}
+{"find": "accept it. ° Yours faithfully, ‘HesTER WILBRAHAM.", "replace": "accept it.\n\n[[right]] ‘Yours faithfully,\n[[right]] ‘H<sc>ester</sc> W<sc>ilbraham</sc>.’"}
+{"find": "CHAPTER XXXVI.\n\n‘If your mind dislike anything, obey it not a whit—we defy augury.’\n\nHamlet. ‘I can’? give", "replace": "# Chapter XXXVI.\n\n<blockquote>\n‘If your mind dislike anything, obey it not a whit—we defy augury.’\n[[right]] <i>Hamlet.</i>\n</blockquote>\n\n‘I <sc>can’t</sc> give"}
+{"find": "going Lack to", "replace": "going back to"}
+{"find": "terrifies me, I am", "replace": "terrifies me. I am"}
+{"find": "‘Impossible! replied", "replace": "‘Impossible!’ replied"}
+{"find": "I have tixed", "replace": "I have fixed"}
+{"find": "‘This time was", "replace": "This time was"}
+{"find": "London camein.", "replace": "London came in."}
+{"find": "a little, ‘Katherine saw", "replace": "a little, Katherine saw"}
+{"find": "‘Just to think, said", "replace": "‘Just to think,’ said"}
+{"find": "And youarethin?", "replace": "And you <i>are</i> thin!’"}
+{"find": "better. A. pretty", "replace": "better. A pretty"}
+{"find": "that ’'d be", "replace": "that I’d be"}
+{"find": "Mrs, Tallmadge", "replace": "Mrs. Tallmadge"}
+{"find": "buy me the World, and the Whitehall,", "replace": "buy me the <i>World</i>, and the <i>Whitehall</i>,"}
+{"find": "back toit?'", "replace": "back to it?”"}

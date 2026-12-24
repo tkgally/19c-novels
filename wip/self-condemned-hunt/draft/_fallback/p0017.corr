@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 9]]"}
+{"find": "SELF-CONDEMNED. 9\n\nindeed", "replace": "[[cont]] indeed"}
+{"find": "there are. some", "replace": "there are some"}
+{"find": "but T could not make him outa bit", "replace": "but I could not make him out a bit"}
+{"find": "ever since? or,", "replace": "ever since;’ or,"}
+{"find": "our hero's character", "replace": "our hero’s character"}
+{"find": "‘The Open Secret, which", "replace": "‘The Open Secret,’ which"}

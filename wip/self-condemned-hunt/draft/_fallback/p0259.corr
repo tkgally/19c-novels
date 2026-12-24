@@ -1,0 +1,17 @@
+{"find": "[[page ?]]", "replace": "[[page 251]]"}
+{"find": "SELF-CONDEMNED. 251\n\n", "replace": ""}
+{"find": "“Let me read it, said", "replace": "‘Let me read it,’ said"}
+{"find": "string of pames.", "replace": "string of names."}
+{"find": "who secon tired", "replace": "who soon tired"}
+{"find": "most, Goon, dear.", "replace": "most. Go on, dear."}
+{"find": "find it ?— she said", "replace": "find it?’—she said"}
+{"find": "“Come, dear,’", "replace": "‘Come, dear,’"}
+{"find": "*“Cleveland Hotel", "replace": "‘“Cleveland Hotel"}
+{"find": "those names,\n\nKatherine stopped.", "replace": "those names, Katherine stopped."}
+{"find": "sure—won’t you?", "replace": "sure—won’t you?’"}
+{"find": "looks ill” said", "replace": "looks ill,’ said"}
+{"find": "‘Tl read the rest.’", "replace": "‘I’ll read the rest.’"}
+{"find": "CHAPTER XXXITI.\n\n‘The thorns that pierce most deep are prest\n\nOnly the closer to the breast;\n\nTo dwell on them is now relief,\n\nAnd tears alone are balm to grief.”\n\nLanpor. ‘KATHERINE,", "replace": "# Chapter XXXIII.\n\n<verse>\n‘The thorns that pierce most deep are prest\nOnly the closer to the breast;\nTo dwell on them is now relief,\nAnd tears alone are balm to grief.’\n</verse>\n[[right]] L<sc>andor</sc>.\n\n‘K<sc>atherine</sc>,"}
+{"find": "the table-d’héte.", "replace": "the <i>table-d’hôte</i>."}
+{"find": "drinking it. Ever since", "replace": "drinking it.’\n\nEver since"}
+{"find": "was now\n\nnearly a week, she had been longing to tell Mrs, Wilbraham", "replace": "was now nearly a week, she had been longing to tell Mrs. Wilbraham"}

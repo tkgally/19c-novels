@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\n176 SELF-CONDEMNED.\n\n", "replace": "[[page 176]]\n\n"}
+{"find": "he found them,", "replace": "[[cont]] he found them,"}
+{"find": "both Mr, Barrington", "replace": "both Mr. Barrington"}
+{"find": "‘perkisites’” At", "replace": "‘perkisites.’ At"}
+{"find": "relief tome!", "replace": "relief to me!"}
+{"find": "Is mother ill?", "replace": "Is mother ill?’"}
+{"find": "“Yes; don’t you", "replace": "‘Yes; don’t you"}
+{"find": "Didn't Mrs. Hackblock", "replace": "Didn’t Mrs. Hackblock"}
+{"find": "came away! What did she say to you?", "replace": "came away? What did she say to you?’"}
+{"find": "go home, replied", "replace": "go home,’ replied"}
+{"find": "Until I_ got", "replace": "Until I got"}
+{"find": "this morning,’", "replace": "this morning.’"}
+{"find": "his telegram?”", "replace": "his telegram?’"}
+{"find": "nothing more? inquired", "replace": "nothing more?’ inquired"}

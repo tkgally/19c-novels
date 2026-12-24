@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 91]]"}
+{"find": "SELF-CONDEMNED. 91\n\nalready than", "replace": "[[cont]] already than"}
+{"find": "‘awfull y kind", "replace": "‘awfully kind"}
+{"find": "herself.’\n\n_ Just as this thought was passing through her mind for the\n\nthousandth time", "replace": "herself.’ Just as this thought was passing through her mind for the thousandth time"}
+{"find": "“What do you think!’", "replace": "‘What do you think!’"}
+{"find": "first saw you!\n", "replace": "first saw you!’\n"}
+{"find": "“Then we have known", "replace": "‘Then we have known"}
+{"find": "a whole year! and", "replace": "a whole year!’ and"}
+{"find": "“It was at our house,’", "replace": "‘It was at our house,’"}
+{"find": "into Mrs.\n\n| Dalrymple’s head to bring you ?", "replace": "into Mrs. Dalrymple’s head to bring you?’"}

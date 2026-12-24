@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 138]]"}
+{"find": "138 SELF-CONDEMNED,\n\n", "replace": ""}
+{"find": "Roger, your word", "replace": "[[cont]] Roger, your word"}
+{"find": "promise ine solemnly", "replace": "promise me solemnly"}
+{"find": "It must be, said he,", "replace": "It must be,’ said he,"}
+{"find": "hesitated. ;", "replace": "hesitated."}
+{"find": "led away from Roger, said", "replace": "led away from Roger,’ said"}
+{"find": "which’ begins", "replace": "which begins"}
+{"find": "a goed opinion", "replace": "a good opinion"}
+{"find": "for ber deliverance", "replace": "for her deliverance"}
+{"find": "CHAPTER XX,", "replace": "# Chapter XX."}
+{"find": "‘Long. Nay, my choler’s ended, She is a most sweet lady.’ Love's Labour's Lost. “On my soul Lies such an infinite clog of massy dulness.’ Forp.", "replace": "<verse>\n‘<i>Long.</i> Nay, my choler’s ended,\nShe is a most sweet lady.’\n</verse>\n\n[[right]] <i>Love’s Labour’s Lost</i>.\n\n<verse>\n‘On my soul\nLies such an infinite clog of massy dulness.’\n</verse>\n\n[[right]] F<sc>ord</sc>."}
+{"find": "RoGER was", "replace": "R<sc>oger</sc> was"}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 122]]"}
+{"find": "122 SELFeCONDEMNED.\n\n", "replace": ""}
+{"find": "vather by far", "replace": "[[cont]] rather by far"}
+{"find": "impossibility?", "replace": "impossibility!’"}
+{"find": "‘Then you are going? said she,", "replace": "‘Then you <i>are</i> going?’ said she,"}
+{"find": "‘Answer—am [I to go, or not?", "replace": "‘Answer—am I to go, or not?’"}
+{"find": "“You will let me see you?", "replace": "‘You will let me see you?’"}
+{"find": "‘Twill see you", "replace": "‘I will see you"}
+{"find": "Will that do?", "replace": "Will that do?’"}
+{"find": "‘That will do, said he,", "replace": "‘That will do,’ said he,"}
+{"find": "to-morrow, will you?", "replace": "to-morrow, will you?’"}
+{"find": "unhappiness was over,", "replace": "unhappiness was over."}
