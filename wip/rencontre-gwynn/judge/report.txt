@@ -1,0 +1,8 @@
+judge gemini-pro: 26 spots on 24 pages: {'verified': 25, 'draft': 1}
+p0061 #1 [verified, sure: medium] draft 'he contrary——for I can se' | verified 'he contrary—for I can se' | judge reads 'he contrary—for I can se'
+p0071 #1 [verified, sure: medium] draft 'e ever yours,' | verified 'e ever yours.' | judge reads 'e ever yours.'
+p0077 #1 [verified, sure: medium] draft 'her sister——her delicac' | verified 'her sister—her delicac' | judge reads 'her sister—her delicac'
+p0117 #1 [verified, sure: medium] draft 'olete old-fashioned' | verified 'olete old-fa-' | judge reads 'olete old-fa-'
+p1031 #2 [draft, sure: high] draft ' of Heaven.—' | verified ' of Heaven.——' | judge reads ' of Heaven.—'
+p1046 #1 [verified, sure: medium] draft 'ted me to do—I will tell' | verified 'ted me to do,—I will tell' | judge reads 'ted me to do,—I will tell'
+p1056 #1 [verified, sure: medium] draft 'fate——eternally' | verified 'fate—eternally' | judge reads 'fate—eternally'
