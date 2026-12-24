@@ -1,0 +1,189 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0334: …u-hoei s’embar-|rassa les pieds… (hyphen removed; check)
+            - hyphen join at p1191: …nds of the ban-|ditti, or the j… (hyphen removed; check)
+            - hyphen join at p1287: …f <i>singu-</i>|<i>larities.</i… (hyphen removed; check)
+            - hyphen join at p2115: …m, as they mis-|took them for T… (hyphen removed; check)
+            - hyphen join at p2124: …ient to annihi-|late the Tatar … (hyphen removed; check)
+            - (and 94 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1012: page 2 after page 323 (p0343)
+            - p2010: page 2 after page 279 (p1289)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (15)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0093: unclosed “ (next block does not continue quotation): '“Son of a mandarin, your conduct has been worthy the represe'
+            - p0284: closing ” with no opening “: '“My intention may be perilous, but Tyen will applaud and sec'
+            - p0285: closing ” with no opening “: '“Lady, after my mother, to you I shall always feel the great'
+            - p0313: unclosed “ (next block does not continue quotation): 'Note 22, p. 35—“Tatar.”—The Tatars were a tribe of Mogul aff'
+            - p0318: unclosed “ (next block does not continue quotation): 'Note 32, p. 46—“Priests of Fo.”—The brother of the emperor M'
+            - p1178: closing ” with no opening “: '“Rather let us mourn, sister,” replied Linpeytsin, “that it '
+            - p1218: unclosed “ (next block does not continue quotation): 'Kyatsetao having entered the private apartments of Leeyunnia'
+            - p1245: closing ” with no opening “: '“Cease, presumptuous man! Think you that I be ignorant of th'
+            - p1256: unclosed “ (next block does not continue quotation): 'The eunuch paused some minutes before he replied. He seemed '
+            - p1259: closing ” with no opening “: '“Wife,” said the jeweller, our worthy god will presently be '
+            - p1283: closing ” with no opening “: 'Note 165, p. 109—“Lyheng.”—A Mogul general, slain by a poiso'
+            - p1288: closing ” with no opening “: 'Note 197, p. 256—“I shall not cut my nose off.”—Une veuve, d'
+            - p2093: closing ” with no opening “: '“Let the miscreant dog howl before me,” replied Ouen-siang.—'
+            - p2128: closing ” with no opening “: '“Oh, genius of the north!” continued Oulintse, I have doubly'
+            - p2153: unclosed “ (next block does not continue quotation): '“On shore,” replied Kaohe, with a cunning look, “I ever trim'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (43)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0312, p0313, p0316, p0317, p0321, p0328…); á (p0331)
+            - age: age (p0055, p0154, p0205, p0313, p0318, p0324…); âge (p0332)
+            - arrete: arrête (p0330); arrêté (p2304)
+            - beyan: beyan (p0015, p1091, p2056, p2062, p2063, p2064); béyan (p1214)
+            - bona: bona (p0319); bonâ (p0232)
+            - ceremonies: ceremonies (p0205, p0206, p0207, p0217, p0232, p0233…); cérémonies (p1282)
+            - compose: compose (p0225, p0249, p0262, p0340, p1285); composé (p0340)
+            - crane: crane (p1159); crâne (p1282)
+            - dependent: dependent (p0052); dépendent (p0312)
+            - desert: desert (p0030, p0078, p0108, p0128, p0132, p0196…); désert (p0321)
+            - desire: desire (p0042, p0083, p0108, p0116, p0212, p0240…); désire (p0333)
+            - e: e (p0182, p0313, p0322, p1181, p1196, p1280…); è (p0322); é (p0313, p1196)
+            - entrepot: entrepot (p0095); entrepôt (p2171)
+            - especes: especes (p1283); espèces (p1285)
+            - etant: etant (p0333); étant (p0328, p2304)
+            - facade: facade (p0116); façade (p0101)
+            - general: general (p0009, p0011, p0026, p0033, p0085, p0156…); général (p0333, p2279)
+            - grieves: grieves (p1186); griéves (p0333)
+            - houkuang: houkuang (p0273, p0325, p1178); houkúang (p1214)
+            - jeune: jeune (p0332); jeûne (p0333)
+            - kublai: kublai (p0013, p0014, p0130, p1086, p1104, p1130…); kublaï (p0125, p1127)
+            - la: la (p0310, p0312, p0313, p0314, p0316, p0321…); là (p0318, p0321, p1285)
+            - livre: livre (p0331, p0332); livré (p2304)
+            - mahometans: mahometans (p0146, p2277, p2307); mahométans (p1282)
+            - melee: melée (p1174); mêlée (p2264)
+            - metal: metal (p0029, p0036, p0069, p0137, p0155, p0213…); métal (p2306)
+            - ne: ne (p0040, p0314, p0321, p0322, p0328, p0339…); né (p0332)
+            - nomme: nomme (p0321, p0339); nommé (p0328)
+            - ou: ou (p0302, p0317, p0330, p0332, p0333, p0334…); où (p0313, p0321, p0332, p0334, p1281)
+            - pere: pere (p1284); père (p0333, p0334)
+            - piu: piu (p2290); più (p2069)
+            - presage: presage (p0317); présage (p0322, p1285)
+            - pretend: pretend (p0277, p0296, p0336, p1265, p1267, p2164); prétend (p0315)
+            - qua: qua (p0319); quâ (p0324, p0325)
+            - reserve: reserve (p0239); réservé (p0328, p2304)
+            - resident: resident (p0310); résident (p0330)
+            - retire: retire (p1138, p1259, p1265, p2024, p2025, p2185…); retiré (p0321)
+            - sepulchres: sepulchres (p0068, p0170, p0177, p0248, p0312, p1085…); sépulchres (p0335)
+            - so: so (p0010, p0012, p0029, p0033, p0035, p0037…); sõ (p1288)
+            - thankun: thankun (p2225); thankún (p2306)
+            … 3 more (-v)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (37)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0033: “pou” — “pon” is common (53)
+            - p0040: “subsiste” — “subsisted” is common (119; a letter dropped or transposed?)
+            - p0081: “chiu” — “chin” is common (433)
+            - p0147: “fung” — “sung” is common (404)
+            - p0311: “cornes” — “corners” is common (311; a letter dropped or transposed?)
+            - p0312: “soui” — “soul” is common (6223)
+            - p0314: “sedes” — “seeds” is common (144; a letter dropped or transposed?)
+            - p0319: “illas” — “villas” is common (64; a letter dropped or transposed?)
+            - p0319: “artes” — “rates” is common (43; a letter dropped or transposed?)
+            - p0322: “contro” — “control” is common (937; a letter dropped or transposed?)
+            - p0323: “hostes” — “hostess” is common (518; a letter dropped or transposed?)
+            - p0328: “invit” — “invite” is common (347; a letter dropped or transposed?)
+            - p0330: “portes” — “porters” is common (63; a letter dropped or transposed?)
+            - p0330: “rende” — “render” is common (1452; a letter dropped or transposed?)
+            - p0331: “sive” — “five” is common (3703)
+            - p0333: “appela” — “appeal” is common (746; a letter dropped or transposed?)
+            - p0333: “maries” — “marries” is common (134; a letter dropped or transposed?)
+            - p0334: “instrumens” — “instruments” is common (235; a letter dropped or transposed?)
+            - p0334: “servent” — “fervent” is common (253)
+            - p0339: “attribut” — “attribute” is common (193; a letter dropped or transposed?)
+            - p0339: “talens” — “talents” is common (558; a letter dropped or transposed?)
+            - p0339: “forma” — “formal” is common (437; a letter dropped or transposed?)
+            - p0339: “manifestatio” — “manifestation” is common (80; a letter dropped or transposed?)
+            - p0339: “resplendet” — “resplendent” is common (107; a letter dropped or transposed?)
+            - p0342: “refusa” — “refusal” is common (486; a letter dropped or transposed?)
+            - p0343: “expectat” — “expectant” is common (106; a letter dropped or transposed?)
+            - p1028: “fong” — “song” is common (1224)
+            - p1196: “valle” — “valley” is common (757; a letter dropped or transposed?)
+            - p1280: “signe” — “signed” is common (318; a letter dropped or transposed?)
+            - p1281: “injurie” — “injuries” is common (188; a letter dropped or transposed?)
+            - p2069: “assai” — “assail” is common (68; a letter dropped or transposed?)
+            - p2253: “ruses” — “rushes” is common (103; a letter dropped or transposed?)
+            - p2302: “orage” — “orange” is common (292; a letter dropped or transposed?)
+            - p2303: “univers” — “universe” is common (354; a letter dropped or transposed?)
+            - p2306: “siu” — “sin” is common (1054)
+            - p2306: “chefs” — “chess” is common (179)
+            - p2307: “kiu” — “kin” is common (211)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json notes_on_text: …e I, Volume II, and Volume III, keeping each volume’s chapter numbering and author’s endnotes.…
+            - book.json notes_on_text: …author’s spelling, punctuation, French and Latin quotations, an…
+            - book.json notes_on_text: …n, French and Latin quotations, and romanizations of Chinese and Mongol names are pre…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[look (60)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0306: “Mem. iv” in …reproaches, (Amiot, Mem. iv. 95; Grosier,…
+            - p0308: “Thev. rel” in …asses, and mules, (Thev. rel.) The Chinese…
+            - p0311: “Rit. et” in …intercedit,” (Noel, Rit. et Cer. p. 57.)…
+            - p0311: “Rit. et” in …ntia calet.” (Noel, Rit. et Cer. p. 58.)…
+            - p0312: “Recom. et” in …n his countenance, (Recom. et Peines, p. 84,…
+            - p0313: “Rec. et” in …s over the waters, (Rec. et Peines, p. 11.…
+            - p0313: “His. des” in …Note 27, (D’ohsson His. des Mon.); but, th…
+            - p0313: “Pet. de” in …name of Sou Mogul, (Pet. de la Croix, His.…
+            - p0313: “His. de” in …(Pet. de la Croix, His. de Gen. p. 16,) y…
+            - p0313: “Pet. de” in …f the Yeka Moguls, (Pet. de la Croix, His.…
+            - p0313: “His. de” in …(Pet. de la Croix, His. de Gen. i. 16,) a…
+            - p0314: “Rec. et” in …n a black buffalo, (Rec. et Peines, vi.) H…
+            - p0314: “Staun. ii” in …nd devoid of care, (Staun. ii. 350; De Guign…
+            - p0316: “Staun. ii” in …its own gravity,” (Staun. ii. 450-1.) The i…
+            - p0316: “His. des” in …Tchina, (D’ohsson, His. des Mon. p. 23.) T…
+            - p0316: “Pal. iv” in …ilok and Tschikoi, (Pal. iv. 364,) was gen…
+            - p0317: “Gro. vii” in …celestial empire, (Gro. vii. 178.)…
+            - p0317: “Mars. ed” in …pear from M. Polo, (Mars. ed. 745,) the Chi…
+            - p0318: “Gro. iv” in …a white elephant, (Gro. iv. 446.) At the…
+            - p0318: “Gro. iv” in …ity of the public, (Gro. iv. 461.) Though…
+            - p0319: “Gro. iv” in …vitiated customs, (Gro. iv. 369.) It main…
+            - p0319: “Gro. iv” in …d integral purity, (Gro. iv. 393.)…
+            - p0320: “Gro. vi” in …ost Chinese works, (Gro. vi. 15.)…
+            - p0321: “Dic. des” in …uest de la Chine,” (Dic. des Villes Chinois…
+            - p0322: “Cir. de” in …déese de l’amour,” (Cir. de Craie, 108.)…
+            - p0322: “His. ii” in …winter, (D’Ohsson, His. ii. 614-15.) Scho…
+            - p0324: “Rit. et” in …ollocat, &c. (Noel, Rit. et Cer. Sin. 47.)…
+            - p0327: “Staun. ii” in …een unimpeachable, (Staun. ii. 493.) The chi…
+            - p0328: “Rec. et” in …ait, et s’enfuit,” (Rec. et Peines, p. 36-…
+            - p0330: “Rec. et” in …crimes men commit, (Rec. et Peines, 11.) “…
+            - p0330: “Cir. de” in …ueil à quelqu’un,” (Cir. de Craie, xv.) Wh…
+            - p0331: “Staun. ii” in …rom right to left, (Staun. ii. 95.) It was i…
+            - p0332: “Cir. de” in …ts en jade blanc,” (Cir. de Craie, 112.)…
+            - p0333: “Rec. et” in …ified in the work, “Rec. et Peines.” Du Ha…
+            - p0333: “Cir. de” in …tés de votre père, (Cir. de Craie, 112.) T…
+            - p0336: “Mem. iv” in …his hands, (Amiot, Mem. iv. 441—446.)…
+            - p0338: “Rec. et” in …put in practice,” (Rec. et Peines, 109.)…
+            - p0338: “Rec. et” in …unt of their fees, (Rec. et Peines, 190.)…
+            - p0338: “Rec. et” in …eir accounts out,” (Rec. et Peines, 333-4.…
+            - p0339: “Rit. et” in …l inspirat,” (Noel, Rit. et Cer. 21.)…
+            … 20 more (-v)
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: fall-of-the-nan-soung-lymburner v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, folios 2, quote-balance 15, accents 43, rare-forms 37, serial-commas 3, lowercase-after-stop 60 — tools@78f094064 2026-12-24

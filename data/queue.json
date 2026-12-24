@@ -5874,9 +5874,11 @@
    "images": 970,
    "setting": "China (Hangzhou / Hancheyu-fu and the Southern Song Empire)",
    "period": "13th century (Mongol conquest of the Southern Song Dynasty under Kublai Khan)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-23: original English historical novel by A. L. Lymburner, published in 1846 (London: Saunders and Otley, 3 vols., first ed.). Complete 500 ppi UIUC scans on Internet Archive (_jp2.zip present for all 3; 352+300+318 = 970 images): Vol. I Preface + pp. [1]–323 (incl. author’s notes) ending cleanly with “END OF VOL. I.” and T. C. Savill colophon (front-matter Delete pair at leaves 16–17, zero body gaps); Vol. II pp. [1]–279 ending cleanly with “END OF VOL. II.” and colophon (zero Delete leaves, zero gaps); Vol. III pp. [1]–300 ending cleanly with “THE END.” and colophon (zero Delete leaves, zero gaps; middle prose sampled and readable across all 3 vols.). Not in Project Gutenberg (/tmp/novels/vetting/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, or Penn Online Books Page. Open Library (OL15310223W) and Google Search (incl. quoted-phrase and Valancourt/Garland/Routledge checks) show only the 1846 edition and POD scan replicas, with no post-1914 reset print edition or free digital reading text. Publication in 1846 satisfies Rule 5.",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "slug": "paul-fane-willis",
