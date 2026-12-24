@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 20]]"}
+{"find": "20 DELMORE,\n\nreturn,", "replace": "[[cont]]return,"}
+{"find": "family.” This reciprocal", "replace": "family.”\n\nThis reciprocal"}

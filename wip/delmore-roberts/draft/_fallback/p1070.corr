@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 60]]"}
+{"find": "60 DELMORE,\n\nderive", "replace": "[[cont]]derive"}
+{"find": "afflictions: of", "replace": "afflictions of"}
+{"find": "‘© Youth", "replace": "“Youth"}
+{"find": "elated, —and", "replace": "elated,—and"}
+{"find": "hope*and joy; — your", "replace": "hope and joy;—your"}
+{"find": "and’ strewed", "replace": "and strewed"}
+{"find": "roses: —should' you", "replace": "roses:—should you"}
+{"find": "nettles ;— you", "replace": "nettles;—you"}
+{"find": "‘‘The rational", "replace": "“The rational"}

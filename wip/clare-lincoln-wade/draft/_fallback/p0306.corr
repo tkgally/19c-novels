@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 300]]"}
+{"find": "300 CLARE LINCOLN.\n\n", "replace": ""}
+{"find": "“JT forgive you?", "replace": "“I forgive you?"}
+{"find": "«But you have", "replace": "“But you have"}
+{"find": "«And you saved", "replace": "“And you saved"}
+{"find": "‘Be it so", "replace": "“Be it so"}
+{"find": "“Tam happy.", "replace": "“I am happy."}
+{"find": "and Iam calm.", "replace": "and I am calm."}
+{"find": "** God be praised,", "replace": "“God be praised,"}
+{"find": "‘¢ Yes, but", "replace": "“Yes, but"}
+{"find": "“T am content", "replace": "“I am content"}
+{"find": "\n\nba", "replace": ""}

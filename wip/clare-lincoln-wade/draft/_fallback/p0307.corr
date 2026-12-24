@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 301]]"}
+{"find": "RICHARD. 301\n\n", "replace": ""}
+{"find": "CHAPTER XXVI. RICHARD.", "replace": "# Chapter XXVI.\n\n[[subtitle]] Richard."}
+{"find": "RICHARD was still", "replace": "R<sc>ichard</sc> was still"}
+{"find": "found a ‘solace for", "replace": "found a solace for"}

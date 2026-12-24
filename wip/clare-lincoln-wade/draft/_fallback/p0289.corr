@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 283]]"}
+{"find": "BERLIN. 283\n\n", "replace": ""}
+{"find": "thunderbolt. At length", "replace": "[[cont]]thunderbolt. At length"}
+{"find": "said: ‘‘My dear friend,", "replace": "said: “My dear friend,"}
+{"find": "consid- _ ering it.”", "replace": "considering it.”"}

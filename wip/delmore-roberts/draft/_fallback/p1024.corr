@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 14]]"}
+{"find": "j4. a DELMORE,, talents,", "replace": "[[cont]]talents,"}
+{"find": "splendour. of", "replace": "splendour of"}
+{"find": "fortune; —to", "replace": "fortune;—to"}
+{"find": "community; — of", "replace": "community;—of"}
+{"find": "country; — and", "replace": "country;—and"}
+{"find": "fellow-citizens. Lord Henry Delmore", "replace": "fellow-citizens.\n\nLord Henry Delmore"}
+{"find": "ata popular election, — ei", "replace": "at a popular election,—"}
+{"find": "or Where every one enjoys ‘© His freedom, property, and noise.”", "replace": "<verse>\n“Where every one enjoys\nHis freedom, property, and noise.”\n</verse>"}
+{"find": "adyancement", "replace": "advancement"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 53]]"}
+{"find": "OR MODERN FRIENDSHIP. 53\n\n“and a slight acquaimtance with his ** son, to recommend his lovely pro- ** tegée to her Ladyshtp’s considera- ‘* tion.”", "replace": "[[cont]]and a slight acquaintance with his son, to recommend his lovely <i>protegée</i> to her Ladyship’s consideration.”"}
+{"find": "Bondstreet. — He", "replace": "Bond-street.—He"}
+{"find": "Delmore_ instantaneously", "replace": "Delmore instantaneously"}
+{"find": "bookseller, —He", "replace": "bookseller.—He"}
+{"find": "address.\n\nD 3", "replace": "address."}

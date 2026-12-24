@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 24]]"}
+{"find": "24 DELMORE,\n\nby danger; nor diverted from his pur-\n\n_poses", "replace": "[[cont]]by danger; nor diverted from his purposes"}
+{"find": "attainment ;—perseverance", "replace": "attainment;—perseverance"}
+{"find": "obstacles; —and", "replace": "obstacles;—and"}
+{"find": "———_-—— * Chance may spoil\n\ns* A single aim; but perseverance must\n\n*¢ Prosperatlast. For, chanceand fate are words; ‘© Persistive wisdom is the fate of man.”", "replace": "<verse>\n———“Chance may spoil\nA single aim; but perseverance must\nProsper at last. For, chance and fate are words;\nPersistive wisdom is the fate of man.”\n</verse>"}
+{"find": "attentions :—her", "replace": "attentions:—her"}
+{"find": "that naiveté which", "replace": "that <i>naïveté</i> which"}
+{"find": "should be her —", "replace": "should be her"}

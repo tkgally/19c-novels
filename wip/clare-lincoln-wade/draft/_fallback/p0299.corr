@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 293]]"}
+{"find": "THE ANSWER. 293\n\n", "replace": ""}
+{"find": "the philosophy of life,", "replace": "[[cont]]the philosophy of life,"}
+{"find": "and neyer until", "replace": "and never until"}
+{"find": "that ‘“‘Evergreen Home”", "replace": "that “Evergreen Home”"}
+{"find": "said: ‘¢I will live", "replace": "said: “I will live"}
+{"find": "‘« Palorave is my", "replace": "“Palgrave is my"}
+{"find": "Doctor, “‘but neither", "replace": "Doctor, “but neither"}
+{"find": "“T can never", "replace": "“I can never"}
+{"find": "“Tn every new", "replace": "“In every new"}

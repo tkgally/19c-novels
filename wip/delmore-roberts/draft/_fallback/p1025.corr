@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 15]]"}
+{"find": "OR MODERN FRIENDSHIP. 15\n\nof his son’s", "replace": "[[cont]]of his son’s"}
+{"find": "precarious: health", "replace": "precarious health"}
+{"find": "Arlington. —Delmore", "replace": "Arlington.—Delmore"}
+{"find": "‘‘My expectations", "replace": "“My expectations"}
+{"find": "‘“‘are by no means sanguine: — his", "replace": "“are by no means sanguine:—his"}
+{"find": "no appearance of", "replace": "no appearanee of"}
+{"find": "danger;— but", "replace": "danger;—but"}
+{"find": ",conyiction,", "replace": "conviction,"}

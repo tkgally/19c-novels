@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 59]]"}
+{"find": "OR MODERN FRIENDSHIP. 59.\n\nillusive", "replace": "[[cont]]illusive"}
+{"find": "‘You wrong", "replace": "“You wrong"}
+{"find": "intellects\n\n}", "replace": "intellects"}

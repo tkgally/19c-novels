@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 297]]"}
+{"find": "THE ANSWER. 297\n\n", "replace": ""}
+{"find": "day after day,", "replace": "[[cont]]day after day,"}
