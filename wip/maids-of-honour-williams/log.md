@@ -5,7 +5,7 @@ Note: UIUC Vol. III (`maidsofhonourtal03will`) was found during Stage 1 visual i
 Eligibility: re-checked 2026-12-23 in `data/queue.json` (1845 London first edition, original English historical novel, no free digital reading edition, no post-1914 reset print edition, author d. 1872).
 
 ## Status
-Stage reached: Stage 1 complete (scans verified, Drive cached, cover cropped, draft batches prepared) | Next step: Pro drafting (`draft/batches/batch-01.md`–`batch-39.md`).
+Stage reached: Stage 2 Pro draft complete (957/957, 0 blocks; normalized; 39 verify batches prepared) | Next step: Flash second-pass verification (`verify/batches/batch-01.md`–`batch-39.md`).
 
 ## Page map
 - **Volume I (`maidsofhonourtal01will`, offset 0, 326 leaves `p0000`–`p0325`):**
@@ -36,6 +36,7 @@ Scan check: all contact sheets (17 for Vols. I–II + 9 for replacement Vol. III
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-24 | Gemini Pro | 957 (`p0007-p0313,p1007-p1330,p2005-p2330`) | 39 batches; 957/957 complete, 0 missing, 0 recitation blocks; `normalize.py` updated 687 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
