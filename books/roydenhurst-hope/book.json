@@ -1,0 +1,78 @@
+{
+  "id": "roydenhurst-hope",
+  "version": 1,
+  "date": "2026-12-24",
+  "title": "Roydenhurst",
+  "subtitle": "A Novel",
+  "short_title": "Roydenhurst",
+  "authors": [
+    {
+      "name": "Hester Hope",
+      "sort": "Hope, Hester"
+    }
+  ],
+  "place": "London",
+  "publisher": "Remington and Co.",
+  "year": 1878,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "Roydenhurst (Cheshire), Longworth (Devon), and Kemberton Hall",
+  "period": "1870s",
+  "subjects": [
+    "English country estates",
+    "inheritance",
+    "family fortunes",
+    "courtship",
+    "Australian goldfields"
+  ],
+  "summary": "Sir Godfrey Culverton’s racing debts leave his ancestral estate of Roydenhurst in the hands of his creditor, Mr. Fortiswood, who seeks to marry the Baronet’s elder daughter, Jane. After Sir Godfrey’s son, Richard, quarrels with Fortiswood and flees to Australia, Sir Godfrey dies, and Jane and her younger sister, Laura, retire with their nurse, Mrs. Tims, to a cottage in Longworth under the assumed name of Godfrey. Befriended by the Rector, Mr. Hartleigh, and his wife, the sisters meet Philip Moreton of Kemberton Hall, who is searching for Richard’s family to deliver a packet from the Australian goldfields. While Fortiswood’s lawyer’s clerk and a scheming couple attempt to claim the inheritance by fraud, Moreton uncovers the truth, purchases Roydenhurst, marries Laura, and reunites the sisters with their surviving brother.",
+  "source": {
+    "ia_identifier": "roydenhurstnovel01hope",
+    "contributor": "University of Illinois Urbana-Champaign",
+    "hidden_leaves": [0, 277, 278, 279, 280, 281],
+    "items": [
+      {
+        "ia_identifier": "roydenhurstnovel01hope",
+        "first_leaf": "p0000",
+        "hidden_leaves": [0, 277, 278, 279, 280, 281],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "roydenhurstnovel02hope",
+        "first_leaf": "p1000",
+        "hidden_leaves": [0, 301, 302, 303, 304, 305],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "roydenhurstnovel03hope",
+        "first_leaf": "p2000",
+        "hidden_leaves": [0, 305, 306, 307, 308, 309],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The publisher’s advertisements facing each volume’s title page and the title pages of Volumes II and III are in the JSON only.",
+  "notes_on_text": [
+    "Because direct model drafting triggered an automated recitation filter on this text, 838 of the 847 transcribed leaves (p0012–p0031, p0033, p0035, p0037, p0039–p0272, p1006–p1007, p1009–p1294, p2006–p2007, and p2009–p2299) were drafted via the OCR fallback workflow (local Tesseract OCR corrected against the scan images by Gemini Pro) and then proofread independently by Gemini Flash and blind-judged by Gemini Pro.",
+    "Six unmistakable printer’s errors confirmed on the scan have been corrected and marked in the text (p0028, p0075, p0257, p1111, p1225, and p2290); original Victorian spellings, dialect forms, and quotation-mark conventions have been retained as printed."
+  ],
+  "keep_hyphens": ["p0047"],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0006", "kind": "advertisements", "reading": false},
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p1006", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+    {"at": "p2006", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"}
+  ],
+  "parts": [
+    {"before": "p0009", "title": "Volume I"},
+    {"before": "p1009", "title": "Volume II"},
+    {"before": "p2009", "title": "Volume III"}
+  ]
+}

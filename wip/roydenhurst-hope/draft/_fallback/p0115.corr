@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 107]]"}
-{"find": "ROYDENHURST. 107\n\n", "replace": ""}
-{"find": "from ‘“Miss Jane", "replace": "from “Miss Jane"}
-{"find": "* Dear me!", "replace": "“Dear me!"}
-{"find": "““why I shall", "replace": "“why I shall"}
-{"find": "« J am so", "replace": "“I am so"}
-{"find": "‘* Thank you", "replace": "“Thank you"}

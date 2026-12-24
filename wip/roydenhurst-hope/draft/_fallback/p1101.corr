@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 93]]"}
-{"find": "ROYDENHURST. 93\n\n", "replace": ""}
-{"find": "salute with the", "replace": "[[cont]] salute with the"}
-{"find": "“JT heard no", "replace": "“I heard no"}
-{"find": "quite convalescent?””", "replace": "quite convalescent?”"}
-{"find": "after yesterday's rain,’ said Mrs. Hartleigh. ‘I think", "replace": "after yesterday’s rain,” said Mrs. Hartleigh. “I think"}
-{"find": "“The morning shines, and the fresh fields Call us; we lose the prime, to mark how spring Our tender plants, how blows the citron grove, What drops the myrrh, and what the balmy reed, How nature paints her colours, how the bee Sits on the bloom, extracting liquid sweet.”", "replace": "<verse>\n“The morning shines, and the fresh fields\nCall us; we lose the prime, to mark how spring\nOur tender plants, how blows the citron grove,\nWhat drops the myrrh, and what the balmy reed,\nHow nature paints her colours, how the bee\nSits on the bloom, extracting liquid sweet.”\n</verse>"}

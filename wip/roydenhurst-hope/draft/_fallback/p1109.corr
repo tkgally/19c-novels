@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 101]]"}
-{"find": "ROYDENHURST. 101\n\n", "replace": ""}
-{"find": "but she ran to", "replace": "[[cont]] but she ran to"}
-{"find": "‘The very thing,”", "replace": "“The very thing,”"}
-{"find": "here, Cravenfield?”’", "replace": "here, Cravenfield?”"}
-{"find": "replied, “‘and I", "replace": "replied, “and I"}
-{"find": "** Nor have I,”", "replace": "“Nor have I,”"}
-{"find": "* Well, Cravenfield,’’ he", "replace": "“Well, Cravenfield,” he"}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 245]]"}
-{"find": "ROYDENHURST. 245\n\n", "replace": ""}
-{"find": "a visit to Roydenhurst?”", "replace": "[[cont]]a visit to Roydenhurst?”"}
-{"find": "“© Why, Philip!", "replace": "“Why, Philip!"}
-{"find": "into your head P”’", "replace": "into your head?”"}
-{"find": "* But do you know", "replace": "“But do you know"}
-{"find": "*“How very strange,”", "replace": "“How very strange,”"}
-{"find": "** My dear, I know", "replace": "“My dear, I know"}
-{"find": "**Do you really,", "replace": "“Do you really,"}

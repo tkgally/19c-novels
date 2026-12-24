@@ -1,5 +1,0 @@
-judge gemini-pro: 9 spots on 9 pages: {'draft': 4, 'verified': 5}
-p0012 #1 [draft, sure: medium] draft 're his bills. to be' | verified 're his bills to be' | judge reads 're his bills. to be'
-p1202 #1 [draft, sure: high] draft '“M<sc>y</sc> J<sc>ournal</sc>, R.C.' | verified '[[center]] “M<sc>y</sc> J<sc>ournal</sc>, <sc>r.c.</sc>' | judge reads '“M<sc>y</sc> J<sc>ournal</sc>, R.C.'
-p2028 #1 [draft, sure: medium] draft 'thought as-how ’twas' | verified 'thought as how ’twas' | judge reads 'thought as-how ’twas'
-p2225 #1 [draft, sure: high] draft 'you and 1, won’t we?' | verified 'you and I, won’t we?' | judge reads 'you and 1, won’t we?'

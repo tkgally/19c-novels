@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 123]]"}
-{"find": "ROYDENHURST. 123\n\n", "replace": ""}
-{"find": "thing to have", "replace": "[[cont]]thing to have"}
-{"find": "‘* Then,”", "replace": "“Then,”"}
-{"find": "bit,or", "replace": "bit, or"}
-{"find": "‘*humour", "replace": "“humour"}

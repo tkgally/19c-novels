@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 250]]"}
-{"find": "250 ROYDENHURST.\n\n", "replace": ""}
-{"find": "*‘Then I am sure", "replace": "“Then I am sure"}
-{"find": "“I suppose: I must not", "replace": "“I suppose I must not"}
-{"find": "to the: lady", "replace": "to the lady"}
-{"find": "opened the: door", "replace": "opened the door"}
-{"find": "**No one here,”", "replace": "“No one here,”"}
-{"find": "“TI don’t well", "replace": "“I don’t well"}
-{"find": "said, ‘“‘How very long", "replace": "said, “How very long"}

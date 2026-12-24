@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 100]]"}
-{"find": "100 ROYDENHURST.\n\n", "replace": ""}
-{"find": "coming, Mary!", "replace": "[[cont]] coming, Mary!"}
-{"find": "*“Then do", "replace": "“Then do"}
-{"find": "well,’ said", "replace": "well,” said"}
-{"find": "“I'll tell", "replace": "“I’ll tell"}

@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 180]]"}
-{"find": "180 ROYDENHURST.\n\n", "replace": ""}
-{"find": "Sir,’ said Mr. Moreton, sternly. ‘* My business here to day is yours.”", "replace": "“Sir,” said Mr. Moreton, sternly. “My business here to day <i>is</i> yours.”"}
-{"find": "“Tam, sir;", "replace": "“I am, sir;"}
-{"find": "‘‘Dear me!", "replace": "“Dear me!"}
-{"find": "stiff one,’ said", "replace": "stiff one,” said"}
-{"find": "Yes, sir, here,’ and", "replace": "Yes, sir, here,” and"}

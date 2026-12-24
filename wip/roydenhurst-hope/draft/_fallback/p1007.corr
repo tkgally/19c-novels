@@ -1,6 +1,0 @@
-{"find": "Poy DENHURST: A Hovel.", "replace": "[[center]] ROYDENHURST:\n\n[[center]] A Novel."}
-{"find": "\nBY\n", "replace": "\n[[center]] BY\n"}
-{"find": "favo | Ek LOPE.", "replace": "[[center]] HESTER HOPE."}
-{"find": "IN THREE VOLS.", "replace": "[[center]] IN THREE VOLS."}
-{"find": "VOL... II: London: RAP Ms N-GlO:N VAIN DD sC1Ox, 5, ARUNDEL Street, STRAND, W.C. 1878.", "replace": "[[center]] VOL. II.\n\n[[break]]\n\n[[center]] London:\n\n[[center]] REMINGTON AND CO.,\n\n[[center]] 5, A<sc>rundel</sc> S<sc>treet</sc>, S<sc>trand</sc>, W.C.\n\n[[center]] 1878."}
-{"find": "[All Rights Reserved. |", "replace": "[[center]] [<i>All Rights Reserved.</i>]"}
