@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 155]]"}
-{"find": "ihe DEBDATEVACROSS The BAR (155\n\n", "replace": ""}
-{"find": "an’ Jock Taylor,", "replace": "[[cont]] an’ Jock Taylor,"}
-{"find": "that'll be zs line, as ye callit,", "replace": "that’ll be <i>his line</i>, as ye call it,"}
-{"find": "I guess we'll have", "replace": "I guess we’ll have"}
-{"find": "“Qh, father,”", "replace": "“Oh, father,”"}
-{"find": "concealed—* oh, father", "replace": "concealed—“oh, father"}
-{"find": "what Imean.", "replace": "what I mean."}
-{"find": "father— how I’ve", "replace": "father—how I’ve"}

@@ -1,0 +1,77 @@
+{
+  "id": "handicap-knowles",
+  "version": 1,
+  "date": "2026-12-24",
+  "title": "The Handicap",
+  "subtitle": "A Novel of Pioneer Days",
+  "short_title": "The Handicap",
+  "authors": [
+    {
+      "name": "Robert E. Knowles",
+      "sort": "Knowles, Robert E.",
+      "born": 1868,
+      "died": 1946
+    }
+  ],
+  "place": "New York",
+  "publisher": "Fleming H. Revell Company",
+  "year": 1910,
+  "edition_statement": "First edition",
+  "setting": "Pioneer Ontario (Liddel’s Corners and Glen Ridge), Canada",
+  "period": "Mid-to-late nineteenth century",
+  "subjects": [
+    "Canadian frontier",
+    "Irish immigrants",
+    "temperance",
+    "Presbyterian church",
+    "Ontario politics"
+  ],
+  "summary": "Set in pioneer Ontario around Liddel’s Corners and Glen Ridge, this novel follows Dinny Riley, a warm-hearted Irish tavern-keeper raising his daughter Nora, alongside the Scottish Presbyterian community, its stern minister Dr. Leitch, young Arthur Ainslie, and Irwin. As local politics, courtship, family secrets, and the temperance campaign collide—drawing even Sir John A. Macdonald into the town’s affairs—Dinny faces the cost of his trade and his devotion to Nora.",
+  "source": {
+    "ia_identifier": "handicapnovelofp00knowuoft",
+    "contributor": "Robarts - University of Toronto",
+    "hidden_leaves": [0, 1, 2, 3, 4, 10, 389, 390, 391, 392, 393, 394, 395, 396, 397]
+  },
+  "keep_hyphens": ["p0053"],
+  "omitted_from_reading": "The half-title, the list of works by the author, the copyright page, and the printed table of contents are in the JSON only.",
+  "notes_on_text": [
+    "Because 368 pages (p0021–p0388) triggered an automated recitation filter during direct drafting, those pages were drafted via local Tesseract OCR with Gemini Pro JSONL corrections against the scan (tools/ocr_fallback.py); the remaining 15 front and opening pages (p0005–p0009 and p0011–p0020) were drafted directly by Gemini Pro. All 383 pages were independently proofread by Gemini Flash and disputed spots judged blindly by Gemini Pro.",
+    "The two illustrated tavern signs on printed pp. 329–330 (p0331 and p0332) are reproduced as images (p0331-1.jpg and p0332-1.jpg). Four unmistakable printer’s errors are marked and corrected: wtih → with (p0124), vistor’s → visitor’s (p0202), usuaily → usually (p0335), and Paraphase → Paraphrase (p0348). Irish and Scots dialect spellings and Dinny Riley’s intentionally misspelled notices (pp. 298 and 329) are preserved as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0006",
+      "kind": "front",
+      "reading": false,
+      "title": "By Robert E. Knowles"
+    },
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0009",
+      "kind": "contents",
+      "reading": false
+    }
+  ]
+}
