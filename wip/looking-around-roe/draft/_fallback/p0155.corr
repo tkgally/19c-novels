@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 151]]"}
+{"find": "LOOKING AROUND. 151\n\n", "replace": ""}
+{"find": "around there", "replace": "[[cont]]around there"}
+{"find": "which one. who", "replace": "which one who"}
+{"find": "-promontories", "replace": "promontories"}
+{"find": "afew", "replace": "a few"}
+{"find": "mountainsside", "replace": "mountain side"}

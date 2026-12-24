@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 101]]"}
+{"find": "x\n\nLOOKING AROUND 101\n\n", "replace": ""}
+{"find": "also deferential", "replace": "[[cont]] also deferential"}
+{"find": "there has heen a", "replace": "there has been a"}
+{"find": "man of yourage", "replace": "man of your age"}
+{"find": "govern yourself ‘accordingly.", "replace": "govern yourself accordingly."}
+{"find": "of the young\n\n- lady,", "replace": "of the young lady,"}

@@ -1,0 +1,20 @@
+{"find": "[[page ?]]", "replace": "[[page 26]]"}
+{"find": "¥\n\n26 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "you referred.", "replace": "[[cont]] you referred."}
+{"find": "have youa person", "replace": "have you a person"}
+{"find": "name of: Herbert?”", "replace": "name of Herbert?”"}
+{"find": "“T have,", "replace": "“I have,"}
+{"find": "“TI do not,", "replace": "“I do not,"}
+{"find": "he ever tind his", "replace": "he ever find his"}
+{"find": "“T found him,", "replace": "“I found him,"}
+{"find": "the cireumstances which", "replace": "the circumstances which"}
+{"find": "then Mrs. G opened", "replace": "then Mrs. G—— opened"}
+{"find": "“Any secrets?”;", "replace": "“Any secrets?”"}
+{"find": "Mr. Ransom! + Oh, ny rejoiced Iam.", "replace": "Mr. Ransom! Oh, how rejoiced I am."}
+{"find": "does he know it\n", "replace": "does he know it?”\n"}
+{"find": "Brother G smay I ask", "replace": "Brother G——, may I ask"}
+{"find": "case, itis highly", "replace": "case, it is highly"}
+{"find": "all the cireumtances.”. ;", "replace": "all the circumstances.”"}
+{"find": "“Then Mrs. G- will", "replace": "“Then Mrs. G—— will"}
+{"find": "than Iam. She", "replace": "than I am. She"}
+{"find": "the lady. at once", "replace": "the lady at once"}

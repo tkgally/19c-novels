@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n288 LOOKING AROUND.\n\ning some", "replace": "[[page 288]]\n\n[[cont]] ing some"}
+{"find": "require,— perhaps", "replace": "require,—perhaps"}
+{"find": "« And you know", "replace": "“And <i>you</i> know"}
+{"find": "“T know nothing", "replace": "“I know nothing"}
+{"find": "don’t lie to me.”", "replace": "don’t lie to <i>me</i>.”"}
+{"find": "“T shall not do it,", "replace": "“I shall not do it,"}
+{"find": "hear me —yes", "replace": "hear me—yes"}
+{"find": "shan’t do it——I shan’t", "replace": "shan’t do it—I shan’t"}
+{"find": "warn you— do you hear!", "replace": "warn you—do you hear!"}
+{"find": "her’persecutor,", "replace": "her persecutor,"}

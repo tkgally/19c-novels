@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n284 LOOKING AROUND.\n\n“You see,", "replace": "[[page 284]]\n\n“You see,"}
+{"find": "‘To use my power", "replace": "To use my power"}
+{"find": "this I will do. I\n\n_will accompany", "replace": "this I will do. I will accompany"}
+{"find": ": : Good, good, sir. Now let us hurry off as fast as possible. :", "replace": "“Good, good, sir. Now let us hurry off as fast as possible.”"}
+{"find": "CHAPTER XVII.", "replace": "# Chapter XVII."}

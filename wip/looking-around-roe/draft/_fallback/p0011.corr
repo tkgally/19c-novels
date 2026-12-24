@@ -1,0 +1,19 @@
+{"find": "[[page ?]]", "replace": "[[page 7]]"}
+{"find": "LOOKING AROUND. 7\n\n", "replace": ""}
+{"find": "at the apparition", "replace": "[[cont]] at the apparition"}
+{"find": "& My boy,", "replace": "“My boy,"}
+{"find": "«I should like", "replace": "“I should like"}
+{"find": "doubt- . less", "replace": "doubtless"}
+{"find": "“T have no right,”", "replace": "“I have no right,”"}
+{"find": "interfere ' with", "replace": "interfere with"}
+{"find": "procure lodgin", "replace": "procure lodgings?”"}
+{"find": "“T have a little", "replace": "“I have a little"}
+{"find": "*JT do not like,", "replace": "“I do not like,"}
+{"find": "sir, 1 am not", "replace": "sir, I am not"}
+{"find": "“JT don’t think", "replace": "“I don’t think"}
+{"find": "God will take care of me will he not,", "replace": "<i>God will take care of me</i> will he not,"}
+{"find": "as to the \\ ; propriety", "replace": "as to the propriety"}
+{"find": "perfect stran ae", "replace": "perfect stranger."}
+{"find": "I thank 1% but", "replace": "I thank you, but"}
+{"find": "do not { like to", "replace": "do not like to"}
+{"find": "“Tt will trouble", "replace": "“It will trouble"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n220 LOOKING AROUND.\n\n", "replace": "[[page 220]]\n\n"}
+{"find": "déar, brother", "replace": "dear, brother"}
+{"find": "I willmind", "replace": "I <i>will</i> mind"}
+{"find": "I wil/ put", "replace": "I <i>will</i> put"}
+{"find": "I will curb", "replace": "I <i>will</i> curb"}
+{"find": "I will read", "replace": "I <i>will</i> read"}
+{"find": "what it gays.”", "replace": "what it says.”"}
+{"find": "“T will see her.”", "replace": "“I will see her.”"}
+{"find": "upon herneck", "replace": "upon her neck"}
+{"find": "“T cannot part so.", "replace": "“I cannot part so."}

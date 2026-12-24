@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 9]]"}
+{"find": "LOOKING AROUND. 9\n\n", "replace": ""}
+{"find": "the very fact that", "replace": "[[cont]] the very fact that"}
+{"find": "for -some reason", "replace": "for some reason"}
+{"find": "indicated refine, ment", "replace": "indicated refinement"}
+{"find": "comfortable cireumstances", "replace": "comfortable circumstances"}
+{"find": "supposed good, orthe", "replace": "supposed good, or the"}
+{"find": "counteracting manne against", "replace": "counteracting influence against"}
+{"find": "\n\n*\n\n‘", "replace": ""}

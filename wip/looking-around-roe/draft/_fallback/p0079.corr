@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 75]]"}
+{"find": "“LOOKING AROUND. 75\n\n", "replace": ""}
+{"find": "his wisdom fo be", "replace": "[[cont]] his wisdom to be"}
+{"find": "care. 2", "replace": "care."}
+{"find": "mind of-Mr. Herbert", "replace": "mind of Mr. Herbert"}
+{"find": "perception of _ the ways", "replace": "perception of the ways"}
+{"find": "in all probabiligy during", "replace": "in all probability during"}
+{"find": "sphere —the world", "replace": "sphere—the world"}
+{"find": "“My Vury Drar Sir:—I", "replace": "“M<sc>y</sc> V<sc>ery</sc> D<sc>ear</sc> S<sc>ir</sc>:—I"}

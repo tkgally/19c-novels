@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\nLOOKING AROUND. 67\n\nen benches", "replace": "[[page 67]]\n\n[[cont]]en benches"}
+{"find": "eating food «hat is", "replace": "eating food that is"}
+{"find": "«“¢ What is", "replace": "“‘What is"}
+{"find": "«¢T think", "replace": "“‘I think"}
+{"find": "«¢Why not,", "replace": "“‘Why not,"}
+{"find": "“¢If you had heard", "replace": "“‘If you had heard"}
+{"find": "this evening —how the carpets had been worn —how", "replace": "this evening—how the carpets had been worn—how"}
+{"find": "one woman said —and she", "replace": "one woman said—and she"}
+{"find": "knew I\n\n. could hear it, too — “that", "replace": "knew I could hear it, too—“that"}
+{"find": "care of she would", "replace": "care of <i>she</i> would"}
+{"find": "dependent onapeople.", "replace": "dependent on a people."}
+{"find": "“T must heartily", "replace": "“I must heartily"}
+{"find": "‘old candlestick,”", "replace": "‘old candlestick.’”"}

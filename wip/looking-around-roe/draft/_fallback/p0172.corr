@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 168]]"}
+{"find": "168 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "his father, he", "replace": "[[cont]]his father, he"}
+{"find": "management.” ~ :", "replace": "management.”"}
+{"find": "lady, at. the head", "replace": "lady, at the head"}
+{"find": "was afarmer.", "replace": "was a farmer."}
+{"find": "to be\n\naid in kind,", "replace": "to be paid in kind,"}
+{"find": "which had\n\neen formerly", "replace": "which had been formerly"}

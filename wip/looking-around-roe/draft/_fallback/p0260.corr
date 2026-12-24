@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 256]]"}
+{"find": "256; LOOKING AROUND.\n\n", "replace": ""}
+{"find": "\n\nreligious exercises.", "replace": "\n\n[[cont]] religious exercises."}
+{"find": "house should -be the", "replace": "house should be the"}
+{"find": "falsehood of * this rumor.", "replace": "falsehood of this rumor."}
+{"find": "burst out erying.", "replace": "burst out crying."}
+{"find": "ati do believe you men don’t care whether he goes or not. ;", "replace": "“I do believe you men don’t care whether he goes or not.”"}
+{"find": "anyhow.. After", "replace": "anyhow. After"}

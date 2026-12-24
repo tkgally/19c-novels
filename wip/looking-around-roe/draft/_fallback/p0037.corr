@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 33]]"}
+{"find": "“4\n\nLOOKING AROUND. . : 33\n\n", "replace": ""}
+{"find": "“T believe I do,", "replace": "“I believe I do,"}
+{"find": "“T can assure", "replace": "“I can assure"}
+{"find": "«“Oh, no sir, I know I do not.” '", "replace": "“Oh, no sir, I know I do not.”"}
+{"find": "“TI might, my dear", "replace": "“I might, my dear"}
+{"find": "‘the spirit of repentance is the token of forgiveness.”", "replace": "‘<i>the spirit of repentance is the token of forgiveness</i>.’”"}
+{"find": "“T have much", "replace": "“I have much"}
+{"find": "taken upon\n\n_you, and", "replace": "taken upon you, and"}
+{"find": "but he begged\n\nme at the same", "replace": "but he begged me at the same"}
+{"find": "his mind is inclin- 2*", "replace": "his mind is inclin-"}

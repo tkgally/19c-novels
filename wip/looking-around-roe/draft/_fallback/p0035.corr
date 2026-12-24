@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 31]]"}
+{"find": "LOOKING AROUND. 8\n\n", "replace": ""}
+{"find": "night.’ ‘No, sir, he replied,", "replace": "[[cont]] night.’ ‘No, sir,’ he replied,"}
+{"find": "take care of me.”", "replace": "take care of me.’”"}
+{"find": "did not attempt\n\n* to allay", "replace": "did not attempt to allay"}
+{"find": "merely designed to.give as", "replace": "merely designed to give as"}
+{"find": "its torments,— a foretaste", "replace": "its torments,—a foretaste"}
+{"find": "short time since —the\n\nresult", "replace": "short time since—the result"}

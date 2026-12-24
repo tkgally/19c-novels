@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 150]]"}
+{"find": "150 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "Blanchard, as", "replace": "[[cont]]Blanchard, as"}
+{"find": "‘‘we have had", "replace": "“we have had"}
+{"find": "to the deck,", "replace": "to the deck."}
+{"find": "Mrs, Sandford", "replace": "Mrs. Sandford"}
+{"find": "“J hope", "replace": "“I hope"}
+{"find": "CHAPTER IX.", "replace": "# Chapter IX."}

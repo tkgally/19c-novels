@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 110]]"}
+{"find": "110 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "me of their", "replace": "[[cont]] me of their"}
+{"find": "and.now perhaps", "replace": "and now perhaps"}
+{"find": "spoken of? and", "replace": "spoken of,’ and"}
+{"find": "andif I had", "replace": "and if I had"}
+{"find": "near to him. before,", "replace": "near to him before,"}
+{"find": "him asa sister", "replace": "him as a sister"}
+{"find": "trouble —to", "replace": "trouble—to"}
+{"find": "consequence —“it", "replace": "consequence—“it"}
+{"find": "CHAPTER VII.", "replace": "# Chapter VII."}

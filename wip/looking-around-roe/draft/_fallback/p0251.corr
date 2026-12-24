@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 247]]"}
+{"find": "LOOKING AROUND. 247\n\n", "replace": ""}
+{"find": "\n\nshould have heard", "replace": "\n\n[[cont]] should have heard"}
+{"find": "don’t you see, sir?”:", "replace": "don’t you see, sir?”"}
+{"find": "“TI believe", "replace": "“I believe"}
+{"find": "I~ should think", "replace": "I should think"}
+{"find": "minister.”:", "replace": "minister.”"}
+{"find": "in general —I say", "replace": "in general—I say"}
+{"find": "«“But there are", "replace": "“But there are"}
+{"find": "churches. scattered", "replace": "churches scattered"}
+{"find": "separated by ~ such", "replace": "separated by such"}
+{"find": "would be ~ puzzled", "replace": "would be puzzled"}
+{"find": "making.a choice", "replace": "making a choice"}

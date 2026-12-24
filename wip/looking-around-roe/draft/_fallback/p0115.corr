@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 111]]"}
+{"find": "LOOKING AROUND. 111°\n\n", "replace": ""}
+{"find": "ence of spring", "replace": "[[cont]] ence of spring"}
+{"find": "summer heat. only", "replace": "summer heat only"}
+{"find": "“JT am about", "replace": "“I am about"}
+{"find": "have con-— cluded", "replace": "have concluded"}
+{"find": "continued. ‘", "replace": "continued."}
+{"find": "“T could with", "replace": "“I could with"}
+{"find": "own means’ to", "replace": "own means to"}
+{"find": "think best, Had I lived", "replace": "think best. Had I lived"}

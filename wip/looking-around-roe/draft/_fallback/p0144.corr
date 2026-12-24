@@ -1,0 +1,13 @@
+{"find": "[[page ?]]\n\n140 LOOKING AROUND.\n\ndoubt", "replace": "[[page 140]]\n\n[[cont]]doubt"}
+{"find": "oblig-\n\ned", "replace": "obliged"}
+{"find": "peals of\n\nthunder", "replace": "peals of thunder"}
+{"find": "he thought,\n\nvery low.", "replace": "he thought, very low."}
+{"find": "gentle-\n\n*man;", "replace": "gentleman;"}
+{"find": "the cabin\n\nwould", "replace": "the cabin would"}
+{"find": "something of\n\nthe quickest;", "replace": "something of the quickest;"}
+{"find": "“Me, madam?”", "replace": "“<i>Me</i>, madam?”"}
+{"find": "it is.only", "replace": "it is only"}
+{"find": "bids it ;.some people", "replace": "bids it; some people"}
+{"find": "I’ve seen,\n\n. jump", "replace": "I’ve seen, jump"}
+{"find": "always tell’em", "replace": "always tell ’em"}
+{"find": "will catch’em", "replace": "will catch ’em"}

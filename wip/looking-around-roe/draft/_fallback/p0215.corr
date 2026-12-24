@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 211]]"}
+{"find": "LOOKING AROUND. 211\n\n", "replace": ""}
+{"find": "could of the matter,", "replace": "[[cont]] could of the matter,"}
+{"find": "not all, of them", "replace": "not all of them"}
+{"find": "CHAPTER XIII.", "replace": "# Chapter XIII."}
+{"find": ". “May I see it?”", "replace": "“May I see it?”"}
+{"find": "dear Eva?”.", "replace": "dear Eva?”"}
+{"find": "“TI cannot imagine, nor doI care. Business! and per-sonal", "replace": "“I cannot imagine, nor do I care. Business! and personal"}
+{"find": "“T cannot say what I wish. My mind is in a whirl—every thing is dark about me —life is getting to bea burden.”:", "replace": "“I cannot say what I wish. My mind is in a whirl—every thing is dark about me—life is getting to be a burden.”"}
+{"find": "You must not feel-so,", "replace": "You must not feel so,"}

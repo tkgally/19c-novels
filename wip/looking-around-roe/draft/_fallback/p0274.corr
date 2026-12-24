@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 270]]"}
+{"find": "270 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "\n\ncient; but", "replace": "\n\n[[cont]] cient; but"}
+{"find": "be laid. aside", "replace": "be laid aside"}
+{"find": "of duty maybe.", "replace": "of duty may be."}
+{"find": "congregation.. I", "replace": "congregation. I"}
+{"find": "authority to. speak", "replace": "authority to speak"}

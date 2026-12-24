@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nLOOKING AROUND. 293\n\nby a", "replace": "[[page 293]]\n\n[[cont]] by a"}
+{"find": "the upperrailing.", "replace": "the upper railing."}
+{"find": "the dooris closed,", "replace": "the door is closed,"}
+{"find": "and what, was worse,", "replace": "and what was worse,"}
+{"find": "after-several", "replace": "after several"}

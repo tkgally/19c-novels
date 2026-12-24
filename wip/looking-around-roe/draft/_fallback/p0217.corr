@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 213]]"}
+{"find": "LOOKING AROUND. 213\n\n", "replace": ""}
+{"find": "stories that I hear", "replace": "[[cont]] stories that I hear"}
+{"find": "“TI suppose I know", "replace": "“I suppose I know"}
+{"find": "injustice bythe mere", "replace": "injustice by the mere"}
+{"find": "Iam sorry I did not", "replace": "I am sorry I did not"}
+{"find": "a lone-and friendless one as Iam.", "replace": "a lone and friendless one as I am."}
+{"find": "a rich man.”:", "replace": "a rich man.”"}
+{"find": "“T have never thought", "replace": "“I have never thought"}
+{"find": "fifteen thousand dollars.’", "replace": "fifteen thousand dollars.”"}

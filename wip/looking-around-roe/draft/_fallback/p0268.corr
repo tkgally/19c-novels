@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 264]]"}
+{"find": "264 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "\n\nnected with", "replace": "\n\n[[cont]] nected with"}
+{"find": "“Tm afraid", "replace": "“I’m afraid"}
+{"find": "I ama very", "replace": "I am a very"}
+{"find": "Only to.think", "replace": "Only to think"}
+{"find": "go away —I want", "replace": "go away—I want"}
+{"find": "seems.”:", "replace": "seems.”"}
+{"find": "forthe past", "replace": "for the past"}
+{"find": "my property.", "replace": "my property.”"}

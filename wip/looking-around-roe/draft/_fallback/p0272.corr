@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 268]]"}
+{"find": ", 268 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "\n\nthe eye and", "replace": "\n\n[[cont]] the eye and"}
+{"find": "attachedto her", "replace": "attached to her"}
+{"find": "there Was no", "replace": "there was no"}
+{"find": "to control.)", "replace": "to control."}
+{"find": "“You will not leave us!”", "replace": "“You will <i>not</i> leave us!”"}

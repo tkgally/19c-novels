@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 260]]"}
+{"find": "260 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "\n\ning one sinner", "replace": "\n\n[[cont]] ing one sinner"}
+{"find": "church itself”", "replace": "church itself.”"}
+{"find": "money —at least", "replace": "money—at least"}
+{"find": "power — “it", "replace": "power—“it"}
+{"find": "“JT don’t believe", "replace": "“I don’t believe"}
+{"find": "Mr. Sampson. ‘", "replace": "Mr. Sampson."}
+{"find": "believe that, brother Graham.", "replace": "believe <i>that</i>, brother Graham."}
+{"find": "his ‘own accord", "replace": "his own accord"}
+{"find": "“T am not acquainted", "replace": "“I am not acquainted"}
+{"find": "Glad to _ see you", "replace": "Glad to see you"}
+{"find": "he .grasped", "replace": "he grasped"}

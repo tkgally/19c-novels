@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 278]]"}
+{"find": "278 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "\n\nlarge in person", "replace": "\n\n[[cont]] large in person"}
+{"find": "to thatend.", "replace": "to that end."}
+{"find": "of the Street church", "replace": "of the —— Street church"}
+{"find": "organized,— you", "replace": "organized,—you"}
+{"find": "“T know that,", "replace": "“I know that,"}

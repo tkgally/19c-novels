@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 179]]"}
+{"find": "LOOKING AROUND. 179\n\n", "replace": ""}
+{"find": "the: world", "replace": "the world"}
+{"find": "in the ecg view", "replace": "in the poetical view"}
+{"find": "nature,\n\nut I", "replace": "nature, but I"}
+{"find": "present. Mow I", "replace": "present. <i>Now</i> I"}
+{"find": "“T can", "replace": "“I can"}
+{"find": "a good wife.", "replace": "a good wife.”"}
+{"find": "“JT should", "replace": "“I should"}

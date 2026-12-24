@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 258]]"}
+{"find": "258 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "\n\nsanguine that", "replace": "\n\n[[cont]] sanguine that"}
+{"find": "be accepted’ Donald", "replace": "be accepted.’ Donald"}
+{"find": "«“¢ Mr. Bellows,", "replace": "“‘Mr. Bellows,"}
+{"find": "will double it,”", "replace": "will double it.’”"}
+{"find": "Inever saw", "replace": "I never saw"}
+{"find": "from milla short", "replace": "from mill a short"}
+{"find": "I heatd with", "replace": "I heard with"}
+{"find": "out_of Nazareth!’", "replace": "out of Nazareth!’"}
+{"find": "“«Squire, says he, ‘what haye", "replace": "“‘Squire,’ says he, ‘what have"}
+{"find": "“J don’t know", "replace": "“‘I don’t know"}
+{"find": "“* Why, Joe Sanders", "replace": "“‘Why, Joe Sanders"}

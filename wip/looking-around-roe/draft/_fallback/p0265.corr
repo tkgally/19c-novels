@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 261]]"}
+{"find": "LOOKING AROUND. 261\n\n", "replace": ""}
+{"find": "\n\nman had astronger", "replace": "\n\n[[cont]] man had a stronger"}
+{"find": "“TI suppose", "replace": "“I suppose"}
+{"find": "the news!”’", "replace": "the news!”"}
+{"find": "avery quick", "replace": "a very quick"}
+{"find": "“T think it is", "replace": "“I think it is"}
+{"find": "“TI think, Mr. Barnes", "replace": "“I think, Mr. Barnes"}
+{"find": "opinion —“that", "replace": "opinion—“that"}
+{"find": "know of —but” —", "replace": "know of—but”—"}
+{"find": "No geod at all", "replace": "No good at all"}
+{"find": "If money ll keep him Td share", "replace": "If money ’ll keep him I’d share"}
+{"find": "Money wouldnt do", "replace": "Money would’nt do"}
+{"find": "at the _time", "replace": "at the time"}

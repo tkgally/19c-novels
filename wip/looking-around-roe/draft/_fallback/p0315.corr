@@ -1,0 +1,14 @@
+{"find": "[[page ?]]\n\nLOOKING AROUND. 311\n\nait,", "replace": "[[page 311]]\n\n[[cont]] gait,"}
+{"find": "Mr..Tremain", "replace": "Mr. Tremain"}
+{"find": "encounter him. ’", "replace": "encounter him."}
+{"find": "“TI demand", "replace": "“I demand"}
+{"find": "« All true,", "replace": "“All true,"}
+{"find": "come in here—here,”", "replace": "come in here—<i>here</i>,”"}
+{"find": "taken off.", "replace": "taken off.”"}
+{"find": "any how—so P’ll", "replace": "any how—so I’ll"}
+{"find": "morning papers —", "replace": "morning papers—"}
+{"find": "MARRIED.\n\nAt the village of Woodburn on the morning of the 26th June 18—by the Rev. Doctor Ransom, Mr. ‘William Randolph Herbert, of the firm of Tremain & Co., to Miss Evaline Stanley, daughter of the late Robert Stanley, Esq., all of this city.’*", "replace": "<blockquote>\n[[center]]MARRIED.\nAt the village of Woodburn on the morning of the 26th June 18—by the Rev. Doctor Ransom, Mr. William Randolph Herbert, of the firm of Tremain & Co., to Miss Evaline Stanley, daughter of the late Robert Stanley, Esq., all of this city.”\n</blockquote>"}
+{"find": "« And for this", "replace": "“And for this"}
+{"find": "“T advise you,", "replace": "“I advise you,"}
+{"find": "prejudice youin the", "replace": "prejudice you in the"}
+{"find": "your hands. Zake", "replace": "your hands. <i>Take</i>"}

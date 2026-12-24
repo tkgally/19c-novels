@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 10]]"}
+{"find": "10 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "with which he was surrounded in the quiet, unruffled\n\nsteady movement", "replace": "[[cont]] with which he was surrounded in the quiet, unruffled steady movement"}
+{"find": "country life. . ~~ He had stayed", "replace": "country life.\n\nHe had stayed"}
+{"find": "return home;*the evening", "replace": "return home; the evening"}
+{"find": "he had. known for some years. i", "replace": "he had known for some years."}
+{"find": "boy still asieep,", "replace": "boy still asleep,"}
+{"find": "circumstances. in which", "replace": "circumstances in which"}
+{"find": "“Tf you will get", "replace": "“If you will get"}
+{"find": "wish to haye some", "replace": "wish to have some"}

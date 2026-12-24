@@ -4,7 +4,7 @@ IA: `lookingaroundnov00roeaiala` (University of California Libraries; 324 leaves
 Eligibility: re-checked 2026-12-23: original English novel by A. S. (Azel Stevens) Roe (1798–1886), published 1865 (New York: Carleton, 1 vol., first edition). Complete, crisp 400 ppi University of California Libraries scan on IA (`lookingaroundnov00roeaiala_jp2.zip`, 324 images). Confirmed absent from Project Gutenberg, Standard Ebooks, Wikisource, Faded Page, Online Books Page, and Google Search (including quoted-phrase searches of middle and closing text). Open Library (`OL16277130W`, `OL13115081W`) and Google Search show only the 1865 Carleton edition and POD scan replicas; no post-1914 reset print edition. Author died 1886 (>70 years ago; Rule 5 met).
 
 ## Status
-Stage reached: Stage 1 complete (eligibility verified, scan checked, Drive cache uploaded, cover/ornaments cropped, draft batches prepared) | Next step: Gemini Pro draft transcription.
+Stage reached: Stage 2 complete (311/311 draft leaves complete and normalized; 13 Flash verify batches prepared) | Next step: Gemini Flash independent second-pass verification.
 
 ## Page map
 - `p0001`: front cover (blind-stamped cloth, Carleton emblem, no title)
@@ -14,7 +14,7 @@ Stage reached: Stage 1 complete (eligibility verified, scan checked, Drive cache
 - `p0007`: title page (*Looking Around. A Novel.* by A. S. Roe, Carleton’s Arabic-calligraphy publisher device `p0007-1.jpg`, New York: Carleton, Publisher, 413 Broadway, 1865; also used as `images/cover.jpg`)
 - `p0008`: copyright verso (Entered 1865 by G. W. Carleton)
 - `p0009`–`p0316`: novel text, printed pp. [5]–312 (308 pages; `printed_page = leaf_num - 4`), Chapters I–XVIII + author’s closing note on p. 312 (`p0316`):
-  - Ch. I `p0009` (p. [5]) · Ch. II `p0022` (p. 18) · Ch. III `p0039` (p. 35) · Ch. IV `p0075` (p. 71) · Ch. V `p0086` (p. 82) · Ch. VI `p0106` (p. 102) · Ch. VII `p0115` (p. 111) · Ch. VIII `p0119` (p. 115) · Ch. IX `p0154` (p. 150) · Ch. X `p0160` (p. 156) · Ch. XI `p0169` (p. 165) · Ch. XII `p0200` (p. 196) · Ch. XIII `p0215` (p. 211) · Ch. XIV `p0225` (p. 221) · Ch. XV `p0246` (p. 242) · Ch. XVI `p0278` (p. 274) · Ch. XVII `p0288` (p. 284) · Ch. XVIII `p0300` (p. 296) · Author’s closing note `p0316` (p. 312)
+  - Ch. I `p0009` (p. [5]) · Ch. II `p0022` (p. 18) · Ch. III `p0039` (p. 35) · Ch. IV `p0075` (p. 71) · Ch. V `p0086` (p. 82) · Ch. VI `p0106` (p. 102) · Ch. VII `p0115` (p. 111) · Ch. VIII `p0119` (p. 115) · Ch. IX `p0154` (p. 150) · Ch. X `p0160` (p. 156) · Ch. XI `p0170` (p. [166]) · Ch. XII `p0199` (p. [195]) · Ch. XIII `p0215` (p. 211) · Ch. XIV `p0225` (p. [221]) · Ch. XV `p0246` (p. 242) · Ch. XVI `p0278` (p. 274) · Ch. XVII `p0288` (p. 284) · Ch. XVIII `p0300` (p. 296) · Author’s closing note `p0316` (p. 312)
 - `p0317`: blank back flyleaf
 - `p0318`: UCLA date-due slip
 - `p0319`: UCLA barcode and book pocket
@@ -33,6 +33,8 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`) and 15 full-s
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-23 | Gemini Pro | 14 | `p0006`–`p0008`, `p0056`–`p0057`, `p0081`–`p0089`; recitation filter triggered on 4 tested batches |
+| Draft (`ocr_fallback.py`) | 2026-12-23 | Tesseract + Gemini Pro | 297 | `p0009`–`p0055`, `p0058`–`p0080`, `p0090`–`p0316`; 9 chunks × 33 pp., 0 skipped patches, 0 blocks; `check-draft` 311/311 complete, normalized |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

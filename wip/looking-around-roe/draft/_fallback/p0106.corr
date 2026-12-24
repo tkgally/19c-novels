@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 102]]"}
+{"find": "102 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "be in the store", "replace": "[[cont]] be in the store"}
+{"find": "Itis a common", "replace": "It is a common"}
+{"find": "nor expect 1. favors", "replace": "nor expect any favors"}
+{"find": "t might perhaps", "replace": "It might perhaps"}
+{"find": "many asad disaster", "replace": "many a sad disaster"}
+{"find": "CHAPTER VI.", "replace": "# Chapter VI."}

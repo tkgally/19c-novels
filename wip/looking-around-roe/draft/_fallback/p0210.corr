@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 206]]"}
+{"find": "206 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "“J did not see", "replace": "“I did not see"}
+{"find": "who is it she-has gone", "replace": "who is it she has gone"}
+{"find": "“TI think you had better", "replace": "“I think you had better"}
+{"find": "stopped—it shall be stopped!", "replace": "stopped—it <i>shall</i> be stopped!"}
+{"find": "and I'll have you all prosecuted for conspiracy. Iam her lawful guardian, and” —", "replace": "and I’ll have you all prosecuted for conspiracy. I am her lawful guardian, and”—"}

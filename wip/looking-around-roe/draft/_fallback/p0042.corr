@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n38: LOOKING AROUND.\n\nso doing;", "replace": "[[page 38]]\n\n[[cont]]so doing;"}
+{"find": "allowed to. exist", "replace": "allowed to exist"}
+{"find": "hold of the heart,", "replace": "hold of the <i>heart</i>,"}
+{"find": "his audienée by himself;", "replace": "his audience by himself;"}
+{"find": "of the-session,", "replace": "of the session,"}
+{"find": "“Mr, Ransom,", "replace": "“Mr. Ransom,"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 100]]"}
+{"find": "100 LOOKING AROUND.\n\n", "replace": ""}
+{"find": "cumstances, Mr.", "replace": "[[cont]] cumstances, Mr."}
+{"find": "“T have told you,", "replace": "“I have told you,"}
+{"find": "details of- business.", "replace": "details of business."}
+{"find": "with all’ your might.’", "replace": "with all your might.’"}
+{"find": "themselves— but I", "replace": "themselves—but I"}
+{"find": "‘look around ’ well,", "replace": "‘look around’ well,"}
