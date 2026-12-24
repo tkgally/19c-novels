@@ -1,0 +1,73 @@
+{
+  "id": "roydenhurst-hope",
+  "version": 1,
+  "date": "2026-12-24",
+  "title": "Roydenhurst",
+  "subtitle": "A Novel",
+  "short_title": "Roydenhurst",
+  "authors": [
+    {
+      "name": "Hester Hope",
+      "sort": "Hope, Hester"
+    }
+  ],
+  "place": "London",
+  "publisher": "Remington and Co.",
+  "year": 1878,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "Roydenhurst (English country estate) and provincial England",
+  "period": "1870s",
+  "subjects": [
+    "English country estates",
+    "inheritance",
+    "family fortunes",
+    "courtship"
+  ],
+  "summary": "Draft placeholder summary to be replaced after transcription in Stage 4.",
+  "source": {
+    "ia_identifier": "roydenhurstnovel01hope",
+    "contributor": "University of Illinois Urbana-Champaign",
+    "hidden_leaves": [0, 277, 278, 279, 280, 281],
+    "items": [
+      {
+        "ia_identifier": "roydenhurstnovel01hope",
+        "first_leaf": "p0000",
+        "hidden_leaves": [0, 277, 278, 279, 280, 281],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "roydenhurstnovel02hope",
+        "first_leaf": "p1000",
+        "hidden_leaves": [0, 301, 302, 303, 304, 305],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "roydenhurstnovel03hope",
+        "first_leaf": "p2000",
+        "hidden_leaves": [0, 305, 306, 307, 308, 309],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The publisher’s advertisements facing each volume’s title page and the title pages of Volumes II and III are in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0006", "kind": "advertisements", "reading": false},
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p1006", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
+    {"at": "p2006", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"}
+  ],
+  "parts": [
+    {"before": "p0009", "title": "Volume I"},
+    {"before": "p1009", "title": "Volume II"},
+    {"before": "p2009", "title": "Volume III"}
+  ]
+}
