@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 242]]"}
+{"find": "242, ROYDENHURST.\n\n", "replace": ""}
+{"find": "health, and perhaps", "replace": "[[cont]]health, and perhaps"}
+{"find": "** Ah!", "replace": "“Ah!"}
+{"find": "‘There are", "replace": "“There are"}
+{"find": "«JT wish", "replace": "“I wish"}
+{"find": "‘* you’ve", "replace": "“you’ve"}
+{"find": "‘‘I wonder", "replace": "“I wonder"}
+{"find": "difference tome!", "replace": "difference to me!"}
+{"find": "the heir is dead, J mean Richard Culverton?”’", "replace": "the heir <i>is</i> dead, I mean Richard Culverton?”"}
+{"find": "«“Yes, I know heis.”", "replace": "“Yes, I know he is.”"}
+{"find": "«« What makes", "replace": "“What makes"}

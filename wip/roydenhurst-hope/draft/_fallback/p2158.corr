@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n150 ROYDENHURST.", "replace": "[[page 150]]"}
+{"find": "“A yisitor, miss;", "replace": "“A visitor, miss;"}
+{"find": "“Mr. Moretoa, Miss Jane.”", "replace": "“Mr. Moreton, Miss Jane.”"}
+{"find": "**Come, my dear,” said Jane, whose back\n\nwas turned", "replace": "“Come, my dear,” said Jane, whose back was turned"}

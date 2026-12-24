@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 122]]"}
+{"find": "122 ROYDENHOURST.\n\n", "replace": ""}
+{"find": "CHAPTER XIV.", "replace": "# Chapter XIV."}
+{"find": "A great deal", "replace": "A <sc>great</sc> deal"}

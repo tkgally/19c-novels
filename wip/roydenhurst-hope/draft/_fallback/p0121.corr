@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 113]]"}
+{"find": "ROYDENHURST. 113\n\n", "replace": ""}
+{"find": "for breakfast is ready,", "replace": "[[cont]] for breakfast is ready,"}
+{"find": "‘Yes, Tims and I", "replace": "“Yes, Tims and I"}
+{"find": "“Tt is getting late", "replace": "“It is getting late"}
+{"find": "*““T shall be glad", "replace": "“I shall be glad"}
+{"find": "“Tf the weather", "replace": "“If the weather"}
+{"find": "“The Hsplanade is", "replace": "“The Esplanade is"}
+{"find": "houses there.’’*", "replace": "houses there.”"}
+{"find": "\n\nVOL. I. I", "replace": ""}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 206]]"}
+{"find": "206 ROYDENHURST.\n\n", "replace": ""}
+{"find": "CHAPTER XXII.", "replace": "# Chapter XXII."}
+{"find": "Tue sisters were", "replace": "T<sc>he</sc> sisters were"}
+{"find": "through the, packet", "replace": "through the packet"}
+{"find": "what appeareda continuation", "replace": "what appeared a continuation"}
+{"find": "** After poor Jasper’s", "replace": "“After poor Jasper’s"}
+{"find": "all I had toa neighbour", "replace": "all I had to a neighbour"}
+{"find": "*“When I got", "replace": "“When I got"}
+{"find": "(not haying the", "replace": "(not having the"}

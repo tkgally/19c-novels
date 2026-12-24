@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n66 ROYDENHURST.", "replace": "[[page 66]]"}
+{"find": "\n\nCHAPTER IX.", "replace": "\n\n# Chapter IX."}
+{"find": "\n\nWuat a shock", "replace": "\n\nW<sc>hat</sc> a shock"}
+{"find": "for his loss,\n\n2\n\nand sympathy", "replace": "for his loss, and sympathy"}

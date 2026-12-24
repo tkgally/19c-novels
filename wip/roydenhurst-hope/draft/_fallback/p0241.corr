@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 233\n\n", "replace": "[[page 233]]\n\n"}
+{"find": "I ‘don’t", "replace": "I don’t"}
+{"find": "has:taken", "replace": "has taken"}
+{"find": "«Yes,", "replace": "“Yes,"}
+{"find": "**Then", "replace": "“Then"}
+{"find": "I'll", "replace": "I’ll"}
+{"find": "* As to", "replace": "“As to"}
+{"find": "wasadoor", "replace": "was a door"}

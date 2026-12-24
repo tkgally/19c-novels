@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 7]]"}
+{"find": "ROYDENHURST. 7\n\n", "replace": ""}
+{"find": "‘Won't you", "replace": "“Won’t you"}
+{"find": "* Are you", "replace": "“Are you"}
+{"find": "* Not practically.”", "replace": "“Not practically.”"}
+{"find": "*«* Yes,”", "replace": "“Yes,”"}
+{"find": "‘‘T am sure", "replace": "“I am sure"}
+{"find": "“T seldom", "replace": "“I seldom"}

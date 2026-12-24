@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n190 ROYDENHURST.\n\n", "replace": "[[page 190]]\n\n"}
+{"find": "CHAPTER XXIII.", "replace": "# Chapter XXIII."}
+{"find": "“Tg he dead?”", "replace": "“Is he dead?”"}
+{"find": "“T don’t know, sir,", "replace": "“I don’t know, sir,"}
+{"find": "death-like\n\nin face,", "replace": "death-like in face,"}

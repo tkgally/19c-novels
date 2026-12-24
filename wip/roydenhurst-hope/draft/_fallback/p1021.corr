@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 13]]"}
+{"find": "ROYDENHURST. 13\n\n", "replace": ""}
+{"find": "mind. When", "replace": "[[cont]]mind. When"}
+{"find": "**My father", "replace": "“My father"}
+{"find": "back in a\n\nblack eye.", "replace": "back in a black eye."}

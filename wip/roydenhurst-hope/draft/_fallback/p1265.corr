@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 257]]"}
+{"find": "ROYDENHURST. Pays\n\n", "replace": ""}
+{"find": "“T am", "replace": "“I am"}
+{"find": "name?”’", "replace": "name?”"}
+{"find": "‘No; I don’t", "replace": "“No; I don’t"}
+{"find": "‘“Mary,", "replace": "“Mary,"}
+{"find": "‘My dear", "replace": "“My dear"}
+{"find": "[don’t", "replace": "I don’t"}
+{"find": "** Oh,", "replace": "“Oh,"}
+{"find": "\n\nVOL. I. s", "replace": ""}

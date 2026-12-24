@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 256]]"}
+{"find": "256 ROYDENHURST.\n\n", "replace": ""}
+{"find": "Hartleigh.", "replace": "[[cont]]Hartleigh."}
+{"find": "‘I suppose", "replace": "“I suppose"}
+{"find": "‘“‘and he was", "replace": "“and he was"}
+{"find": "thirtythree", "replace": "thirty-three"}
+{"find": "book?”’", "replace": "book?”"}

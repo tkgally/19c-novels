@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 157\n\n“Yes, sir;", "replace": "[[page 157]]\n\n“Yes, sir;"}
+{"find": "‘“*T believe, sir,”", "replace": "“I believe, sir,”"}
+{"find": "“‘that 1 have", "replace": "“that I have"}
+{"find": "name is Penhorn, Pray", "replace": "name is Penhorn. Pray"}
+{"find": "“Tam come to you,", "replace": "“I am come to you,"}
+{"find": "«That notice,’ said", "replace": "“That notice,” said"}
+{"find": "Penhorn, ‘has been", "replace": "Penhorn, “has been"}
+{"find": "Shuffles, “‘the parties", "replace": "Shuffles, “the parties"}
+{"find": "enquired Mr, Penhorn.", "replace": "enquired Mr. Penhorn."}

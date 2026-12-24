@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 66]]"}
+{"find": "66 ROYDENHURST.\n\n", "replace": ""}
+{"find": "ance, I know", "replace": "[[cont]] ance, I know"}
+{"find": "*“See! dear Jane,", "replace": "“See! dear Jane,"}
+{"find": "“JT am very fond", "replace": "“I am very fond"}
+{"find": "oldfashioned", "replace": "old-fashioned"}
+{"find": "sister. ‘But, Laura,", "replace": "sister. “But, Laura,"}

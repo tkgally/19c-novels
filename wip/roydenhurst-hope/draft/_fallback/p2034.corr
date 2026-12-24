@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 26]]"}
+{"find": "26 ROYDENHURST.\n\n", "replace": ""}
+{"find": "of mind drew", "replace": "[[cont]] of mind drew"}
+{"find": "‘Well done, Bob;", "replace": "“Well done, Bob;"}
+{"find": "Cravenfield. ‘Is he", "replace": "Cravenfield. “Is he"}
+{"find": "“‘No, sir; p’raps", "replace": "“No, sir; p’raps"}
+{"find": "ropes. ‘Does he", "replace": "ropes. “Does he"}
+{"find": "* Aye, sir,", "replace": "“Aye, sir,"}
+{"find": "dangers as Ido;", "replace": "dangers as I do;"}
+{"find": "Diggings?”’ asked", "replace": "Diggings?” asked"}
+{"find": "“T was, sir;", "replace": "“I was, sir;"}
+{"find": "I fell\n\nin with was", "replace": "I fell in with was"}

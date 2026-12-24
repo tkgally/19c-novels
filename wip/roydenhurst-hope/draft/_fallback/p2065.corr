@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 57]]"}
+{"find": "ROYDENHURST. 57\n\n", "replace": ""}
+{"find": "for Mr. Moreton’s", "replace": "[[cont]] for Mr. Moreton’s"}
+{"find": "“Tf you please,", "replace": "“If you please,"}
+{"find": "* Certainly, Mrs.", "replace": "“Certainly, Mrs."}
+{"find": "* Oh, dear, yes", "replace": "“Oh, dear, yes"}
+{"find": "it's for Miss Laura.\n\nThey’ve", "replace": "it’s for Miss Laura. They’ve"}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 181]]"}
+{"find": "ROYDENHURST. 181\n\n", "replace": ""}
+{"find": "*‘Here is", "replace": "“Here is"}
+{"find": "* Enough, enough,’", "replace": "“Enough, enough,”"}
+{"find": "delightful!’ thought", "replace": "delightful!” thought"}
+{"find": "over,’ and", "replace": "over,” and"}
+{"find": "“‘The country,", "replace": "“The country,"}
+{"find": "Shufiles.", "replace": "Shuffles."}
+{"find": "shall: be obliged", "replace": "shall be obliged"}
+{"find": "Shuffies!", "replace": "Shuffles!"}
+{"find": "dilemma! _ where", "replace": "dilemma! where"}
+{"find": "“* Oh—I—came—’”", "replace": "“Oh—I—came—”"}

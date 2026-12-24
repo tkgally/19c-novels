@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n270 ROYDENHURST.\n\n‘he makes", "replace": "[[page 270]]\n\n[[cont]] “he makes"}
+{"find": "favoured one?”’", "replace": "favoured one?”"}
+{"find": "« And become very", "replace": "“And become very"}
+{"find": "«That of course,”", "replace": "“That of course,”"}
+{"find": "«Ah! I expect John,”", "replace": "“Ah! I expect John,”"}
+{"find": "“?Tis hard I cannot venture out, Or go to anybody’s route, And with a pretty girl to flirt, For there I really am expert; And ’tis an art to keep within The limits of being taken in, For very often have I thought, Dear me! perhaps she thinks I’m caught.’", "replace": "<verse>\n“’Tis hard I cannot venture out,\nOr go to anybody’s route,\nAnd with a pretty girl to flirt,\nFor there I really am expert;\nAnd ’tis an art to keep within\nThe limits of being taken in,\nFor very often have I thought,\nDear me! perhaps she thinks I’m caught.’\n</verse>"}

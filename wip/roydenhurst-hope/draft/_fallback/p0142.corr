@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n134 ROYDENHURST.\n\ncall up Tims;", "replace": "[[page 134]]\n\n[[cont]] call up Tims;"}
+{"find": "that was ‘‘how she", "replace": "that was “how she"}
+{"find": "if only Pd been", "replace": "if only I’d been"}

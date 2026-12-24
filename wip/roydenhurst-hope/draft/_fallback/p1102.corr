@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 94]]"}
+{"find": "94, ROYDENHURST.\n\n", "replace": ""}
+{"find": "Miss Laura,’ exclaimed", "replace": "Miss Laura,” exclaimed"}
+{"find": "the ‘Divine Poets", "replace": "the ‘Divine Poet!’”"}
+{"find": "“TJ am afraid,”", "replace": "“I am afraid,”"}
+{"find": "‘No, indeed, Miss", "replace": "“No, indeed, Miss"}
+{"find": "“‘For ofttimes, nothing profits more, Than self-esteem grounded on just and right— Well managed.’”", "replace": "<verse>\n“‘For ofttimes, nothing profits more,\nThan self-esteem grounded on just and right—\nWell managed.’”\n</verse>"}

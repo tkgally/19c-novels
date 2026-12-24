@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 231]]"}
+{"find": "ROYDENHURST. 231\n\n", "replace": ""}
+{"find": "handsome carriage", "replace": "[[cont]]handsome carriage"}
+{"find": "“Dearest Laura,\n\n9\n\nhe said,", "replace": "“Dearest Laura,” he said,"}
+{"find": ". “For contemplation he, and valour formed.\n\nFor softness she, and sweet attractive grace. He for God only; she for God in him.”", "replace": "<verse>\n“For contemplation he, and valour formed.\nFor softness she, and sweet attractive grace.\nHe for God only; she for God in him.”\n</verse>"}

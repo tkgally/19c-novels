@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n120 ROYDENHURST.", "replace": "[[page 120]]"}
+{"find": "“that Frank ought", "replace": "[[cont]] “that Frank ought"}
+{"find": "** No, indeed,”", "replace": "“No, indeed,”"}
+{"find": "her hand, ‘‘you must", "replace": "her hand, “you must"}
+{"find": "“Tt ¢s a surprise,", "replace": "“It <i>is</i> a surprise,"}
+{"find": "to go. ‘“We don’t", "replace": "to go. “We don’t"}
+{"find": "the table d’héte.", "replace": "the <i>table d’hôte</i>."}

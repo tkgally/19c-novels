@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 25]]"}
+{"find": "ROYDENHURST. 25\n\n", "replace": ""}
+{"find": "CHAPTER IIT.", "replace": "# Chapter III."}
+{"find": "“© How gracefully", "replace": "“How gracefully"}
+{"find": "round ‘the point", "replace": "round the point"}
+{"find": "Sea Cove,watching", "replace": "Sea Cove, watching"}
+{"find": "the sea ‘in a sleepy", "replace": "the sea in a sleepy"}
+{"find": "Such presence *", "replace": "Such presence"}

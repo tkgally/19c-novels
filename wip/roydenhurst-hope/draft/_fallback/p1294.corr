@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n286 ‘“ROYDENHURST.\n\nfisherman,", "replace": "[[page 286]]\n\n[[cont]] fisherman,"}
+{"find": "«Tf fine", "replace": "“If fine"}
+{"find": "‘END OF VOL. II.", "replace": "[[center]] END OF VOL. II."}
+{"find": "Printed by Remineton & Co., 5, Arundel Street, Strand, W.C.", "replace": "[[center]] Printed by R<sc>emington</sc> & Co., 5, Arundel Street, Strand, W.C."}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 134]]"}
+{"find": "134 ROYDENHURST.\n\n", "replace": ""}
+{"find": "to hin.", "replace": "to him."}
+{"find": "hishand. Heexclaimed—", "replace": "his hand. He exclaimed—"}
+{"find": "** What is it, Bart P”’", "replace": "“What is it, Bart?”"}
+{"find": "* Listen to this—", "replace": "“Listen to this—"}
+{"find": "** Dear Sir,—", "replace": "<blockquote>\n“‘D<sc>ear</sc> S<sc>ir</sc>,—"}
+{"find": "«<7 am, sir, yours faithfully, ‘°C, Pennorn.’”", "replace": "“‘I am, sir, yours faithfully,\n[[right]] “‘C. P<sc>enhorn</sc>.’”\n</blockquote>"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 199]]"}
+{"find": "ROYDENHURST. 199\n\n", "replace": ""}
+{"find": "I[should not", "replace": "I should not"}
+{"find": "him, J am gure.”", "replace": "him, I am sure.”"}
+{"find": "“* My dear,", "replace": "“My dear,"}
+{"find": "‘Well, I hope", "replace": "“Well, I hope"}
+{"find": "to Foxhoe,’’ and", "replace": "to Foxhoe,” and"}
+{"find": "heartily. ‘I had", "replace": "heartily. “I had"}

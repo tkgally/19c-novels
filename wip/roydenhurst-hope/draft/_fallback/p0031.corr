@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "ROYDENHURST. 23\n\nas her father", "replace": "[[cont]] as her father"}
+{"find": "side. ‘“‘Pray don’t", "replace": "side. “Pray don’t"}
+{"find": "he wag riding", "replace": "he was riding"}
+{"find": "*T dare say,", "replace": "“I dare say,"}
+{"find": "But, *pon my soul,", "replace": "But, ’pon my soul,"}
+{"find": "end allin smoke", "replace": "end all in smoke"}
+{"find": "very prudent\n\npeople,", "replace": "very prudent people,"}

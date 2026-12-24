@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 13]]"}
+{"find": "ROYDENHURST. 13\n\n", "replace": ""}
+{"find": "“TI fear,", "replace": "“I fear,"}
+{"find": "now, sir?’”’", "replace": "now, sir?”"}
+{"find": "‘Bless me!", "replace": "“Bless me!"}
+{"find": "That's rigbt,", "replace": "That’s right,"}
+{"find": "knew I'd have", "replace": "knew I’d have"}
+{"find": "what itis,", "replace": "what it is,"}

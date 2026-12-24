@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 168]]"}
+{"find": "168 ROYDENHURST.\n\n", "replace": ""}
+{"find": "opened on the table.", "replace": "[[cont]]opened on the table."}
+{"find": "quite\n\nlost to them", "replace": "quite lost to them"}

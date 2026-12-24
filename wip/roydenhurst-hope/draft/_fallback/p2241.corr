@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 233]]"}
+{"find": "ROYDENHURST. 233\n\n", "replace": ""}
+{"find": "must not come in", "replace": "[[cont]]must not come in"}
+{"find": "ended ina dance.", "replace": "ended in a dance."}
+{"find": "possible\n\nway.", "replace": "possible way."}

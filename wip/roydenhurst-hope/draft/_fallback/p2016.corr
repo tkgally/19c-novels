@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 8]]"}
+{"find": "8 ROYDENHURST.\n\n", "replace": ""}
+{"find": "told them a gentleman", "replace": "[[cont]] told them a gentleman"}
+{"find": "**You knows", "replace": "“You knows"}
+{"find": "*¢ Oh, Mr.", "replace": "“Oh, Mr."}
+{"find": "** What could", "replace": "“What could"}
+{"find": "counties! Jam very", "replace": "counties! I am very"}

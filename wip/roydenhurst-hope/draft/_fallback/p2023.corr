@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 15]]"}
+{"find": "ROYDENHURST. 15\n\n", "replace": ""}
+{"find": "‘I do, indeed,", "replace": "“I do, indeed,"}
+{"find": "‘that there is", "replace": "“that there is"}

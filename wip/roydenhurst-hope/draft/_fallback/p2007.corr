@@ -1,0 +1,8 @@
+{"find": "meo,rDENHURST:", "replace": "[[center]] ROYDENHURST:"}
+{"find": "A Hobel.", "replace": "[[center]] A Novel.\n\n[[center]] BY"}
+{"find": "Men tik HOPE.", "replace": "[[center]] HESTER HOPE."}
+{"find": "IN THREE VOLS", "replace": "[[center]] IN THREE VOLS"}
+{"find": "VOL. Iif.", "replace": "[[center]] VOL. III."}
+{"find": "London:", "replace": "[[center]] London:"}
+{"find": "REMINGTON AND .CO., 5, ARUNDEL STREET, STRAND, W.C. 1878.", "replace": "[[center]] REMINGTON AND CO.,\n\n[[center]] 5, A<sc>rundel</sc> S<sc>treet</sc>, S<sc>trand</sc>, W.C.\n\n[[center]] 1878."}
+{"find": "[AU Rights Reserved. |", "replace": "[[center]] [<i>All Rights Reserved.</i>]"}

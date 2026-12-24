@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 78]]"}
+{"find": "78 ROYDENHURST.\n\n", "replace": ""}
+{"find": "as Mrs. Grove", "replace": "[[cont]] as Mrs. Grove"}
+{"find": "* Oh, Jane,", "replace": "“Oh, Jane,"}
+{"find": "‘** What is the", "replace": "“What is the"}
+{"find": "** My dear Laura! You must be making a\n\nmistake.", "replace": "“My dear Laura! You must be making a mistake."}

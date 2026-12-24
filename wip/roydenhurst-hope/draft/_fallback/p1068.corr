@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n60 ROYDENHURST.\n\n", "replace": "[[page 60]]\n\n"}
+{"find": "money for the boy,", "replace": "[[cont]]money for the boy,"}
+{"find": "son, “Jamns Purxins.”", "replace": "son,\n\n[[right]]“J<sc>ames</sc> P<sc>erkins</sc>.”"}
+{"find": "“T think you", "replace": "“I think you"}
+{"find": "“T do indeed", "replace": "“I do indeed"}
+{"find": "boy?”” asked", "replace": "boy?” asked"}

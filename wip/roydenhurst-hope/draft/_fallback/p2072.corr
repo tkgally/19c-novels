@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 64]]"}
+{"find": "64 ROYDENHURST.\n\n", "replace": ""}
+{"find": "Tims heard of it", "replace": "[[cont]] Tims heard of it"}
+{"find": "extremely pleased,,", "replace": "extremely pleased,"}
+{"find": "‘they up at the Rectory,”", "replace": "“they up at the Rectory,”"}
+{"find": "‘our young lady”", "replace": "“our young lady”"}
+{"find": "all perfect. since", "replace": "all perfect, since"}
+{"find": "undertaken it— but", "replace": "undertaken it—but"}
+{"find": "* Miss Jane,”’", "replace": "“Miss Jane,”"}
+{"find": "anxiously, ‘Miss Laura", "replace": "anxiously, “Miss Laura"}
+{"find": "like\n\nother young ladies.", "replace": "like other young ladies."}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 125.", "replace": "[[page 125]]"}
+{"find": "words, ‘‘Some one else", "replace": "words, “Some one else"}
+{"find": "that all\n\nthe credit of it", "replace": "that all the credit of it"}
+{"find": "“little wife!”’", "replace": "“little wife!”"}

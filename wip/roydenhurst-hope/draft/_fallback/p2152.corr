@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n144, ROYDENHURST.", "replace": "[[page 144]]"}
+{"find": "‘* How long,”", "replace": "“How long,”"}
+{"find": "Mr. Moreton, ‘do you", "replace": "Mr. Moreton, “do you"}
+{"find": "excitable con-dition?”", "replace": "excitable condition?”"}
+{"find": "* That must depend", "replace": "“That must depend"}
+{"find": "‘¢ And,” said", "replace": "“And,” said"}
+{"find": "‘**T am glad,", "replace": "“I am glad,"}

@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 125]]"}
+{"find": "ROYDENHURST. 125.\n\n", "replace": ""}
+{"find": "she said, stooping", "replace": "[[cont]]she said, stooping"}
+{"find": "“Ts that", "replace": "“Is that"}
+{"find": "“T never can,", "replace": "“I never can,"}
+{"find": "‘Very well,", "replace": "“Very well,"}
+{"find": "andif", "replace": "and if"}
+{"find": "No, nor\n\n29\n\na cotton", "replace": "No, nor a cotton"}
+{"find": "either,’ he said", "replace": "either,” he said"}
+{"find": "** Here, just", "replace": "“Here, just"}
+{"find": "Julia,”\n\ngoing soothingly", "replace": "Julia,” going soothingly"}
+{"find": "*‘Your admiring", "replace": "“Your admiring"}

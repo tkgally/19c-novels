@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 11]]"}
+{"find": "ROYDENHURST. 11\n\n", "replace": ""}
+{"find": "* Polite, yes;", "replace": "“Polite, yes;"}
+{"find": "*T am sure", "replace": "“I am sure"}
+{"find": "where —he", "replace": "where—he"}
+{"find": "“‘very much.”", "replace": "“very much.”"}
+{"find": "* Your opinion,", "replace": "“Your opinion,"}
+{"find": "‘‘I assure you", "replace": "“I assure you"}
+{"find": "«TI dare say", "replace": "“I dare say"}
+{"find": "Well, look! here is a-friend", "replace": "“Well, look! here is a friend"}

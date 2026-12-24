@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 99]]"}
+{"find": "ROYDENHURST. 99\n\n", "replace": ""}
+{"find": "Are they related", "replace": "[[cont]] Are they related"}
+{"find": "“‘for I", "replace": "“for I"}
+{"find": "** Which you", "replace": "“Which you"}
+{"find": "‘‘Depend upon", "replace": "“Depend upon"}
+{"find": "present life.”’", "replace": "present life.”"}
+{"find": "‘“¢] wish", "replace": "“I wish"}

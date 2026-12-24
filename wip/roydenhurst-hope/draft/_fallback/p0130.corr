@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 122]]"}
+{"find": "122 ROYDENHURST.\n\n", "replace": ""}
+{"find": "a sunny little room", "replace": "[[cont]] a sunny little room"}
+{"find": "seaside excursion,,", "replace": "seaside excursion,"}
+{"find": "*T am going", "replace": "“I am going"}
+{"find": "now I think that\n\n9\n\nI have made", "replace": "now I think that I have made"}
+{"find": "‘Yes, indeed", "replace": "“Yes, indeed"}
+{"find": "‘Everything is", "replace": "“Everything is"}
+{"find": "‘““we must thank", "replace": "“we must thank"}
+{"find": "“‘No, thank you, Tims, and we hope that.", "replace": "“No, thank you, Tims, and we hope that"}

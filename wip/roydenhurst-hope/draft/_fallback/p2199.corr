@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 191]]"}
+{"find": "ROYDENHURST. 191\n\n", "replace": ""}
+{"find": "they were connected", "replace": "[[cont]] they were connected"}
+{"find": "wafting “‘midway *twixt", "replace": "wafting “midway ’twixt"}
+{"find": "**When our young", "replace": "“When our young"}
+{"find": "* Again,” he added, ‘‘and", "replace": "“Again,” he added, “and"}

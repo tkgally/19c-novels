@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 35]]"}
+{"find": "ROYDENHURST. 35\n\n", "replace": ""}
+{"find": "should go, too,", "replace": "[[cont]] should go, too,"}
+{"find": "went back,not to", "replace": "went back, not to"}
+{"find": "“<«Jack, I’ve made", "replace": "“‘Jack, I’ve made"}

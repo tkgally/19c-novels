@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 129]]"}
+{"find": "ROYDENHURST. 129\n\n", "replace": ""}
+{"find": "and neighbour,", "replace": "[[cont]]and neighbour,"}
+{"find": "wite’s", "replace": "wife’s"}
+{"find": "\n\nVOL. IL. K", "replace": ""}

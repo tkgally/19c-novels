@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 119", "replace": "[[page 119]]"}
+{"find": "hotel, when Captain Cravenfield,", "replace": "[[cont]] hotel, when Captain Cravenfield,"}
+{"find": "* Laura, I have", "replace": "“Laura, I have"}
+{"find": "**He went to another", "replace": "“He went to another"}
+{"find": "* Moreton is here", "replace": "“Moreton is here"}
+{"find": "welcome him.” |", "replace": "welcome him.”"}
+{"find": "** How do you do,", "replace": "“How do you do,"}
+{"find": "Mr. Moreton,’’ said she. ** You", "replace": "Mr. Moreton,” said she. “You"}
+{"find": "** Ah, I am afraid,”", "replace": "“Ah, I am afraid,”"}

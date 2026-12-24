@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 132]]"}
+{"find": "132 ROYDENHURST.\n\n", "replace": ""}
+{"find": "softly unlocked it,", "replace": "[[cont]] softly unlocked it,"}
+{"find": "«* And when I", "replace": "“And when I"}

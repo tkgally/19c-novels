@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 243]]"}
+{"find": "ROYDENHURST. 243\n\n", "replace": ""}
+{"find": "poor old mother", "replace": "[[cont]]poor old mother"}
+{"find": "** Has he not", "replace": "“Has he not"}
+{"find": "replied Laura, ** will he", "replace": "replied Laura, “will he"}

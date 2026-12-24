@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 100]]"}
+{"find": "100 ROYDENHURST.\n\n", "replace": ""}
+{"find": "pleasant visits", "replace": "[[cont]] pleasant visits"}
+{"find": "ereat difficulty", "replace": "great difficulty"}
+{"find": "«Why, Phil,", "replace": "“Why, Phil,"}
+{"find": "‘Oh, yes, uncle,", "replace": "“Oh, yes, uncle,"}
+{"find": "V’ll tell", "replace": "I’ll tell"}
+{"find": "we'll have", "replace": "we’ll have"}

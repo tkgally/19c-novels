@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 112]]"}
+{"find": "112 ROYDENHURST.\n\n", "replace": ""}
+{"find": "feverish ex-\n\ncitement,", "replace": "feverish excitement,"}
+{"find": "“When Nature rests—of’t in her absence, Mimic Fancy wakes to imitate her.”", "replace": "<verse>\n“When Nature rests—of’t in her absence,\nMimic Fancy wakes to imitate her.”\n</verse>"}
+{"find": "«¢ Laura, where", "replace": "“Laura, where"}
+{"find": "happy, Laura.\n\nI hope", "replace": "happy, Laura. I hope"}

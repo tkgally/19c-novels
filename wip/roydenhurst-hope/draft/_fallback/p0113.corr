@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 105]]"}
+{"find": "ROYDENHURST. 105\n\n", "replace": ""}
+{"find": "* Mrs. Hartleigh", "replace": "“Mrs. Hartleigh"}
+{"find": "‘‘old Tims", "replace": "“old Tims"}
+{"find": "good, oldfashioned", "replace": "good, old-fashioned"}

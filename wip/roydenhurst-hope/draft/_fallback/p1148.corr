@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 140]]"}
+{"find": "140 ROYDENHURST.\n\n", "replace": ""}
+{"find": "whole room", "replace": "[[cont]]whole room"}
+{"find": "“T have", "replace": "“I have"}
+{"find": "I[am sure,", "replace": "I am sure,"}

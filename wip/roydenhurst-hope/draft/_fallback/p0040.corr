@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 32]]"}
+{"find": "34 ROYDENHURST.\n\nmy horse will", "replace": "[[cont]] my horse will"}
+{"find": "and consulting” his", "replace": "and consulting his"}
+{"find": "at last the\n\nmorning on which", "replace": "at last the morning on which"}

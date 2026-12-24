@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 43]]"}
+{"find": "ROYDENHURST. 43\n\n", "replace": ""}
+{"find": "children. I will", "replace": "[[cont]] children. I will"}
+{"find": "dated, “‘October", "replace": "dated, “October"}
+{"find": "£200, “‘for immediate use”? written", "replace": "£200, “for immediate use” written"}

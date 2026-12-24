@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 65]]"}
+{"find": "ROYDENHURST. 65\n\n", "replace": ""}
+{"find": "means, Miss Jane—", "replace": "[[cont]] means, Miss Jane—"}
+{"find": "right’s and _ left’s,", "replace": "right’s and left’s."}
+{"find": "Miss Jane.”’", "replace": "Miss Jane.”"}
+{"find": "‘new ways.”", "replace": "‘new ways.’”"}
+{"find": "** Well, so she", "replace": "“Well, so she"}
+{"find": "\n\nVOL. Il. F", "replace": ""}

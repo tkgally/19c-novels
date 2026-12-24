@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 75]]"}
+{"find": "ROYDENHURST. 75\n\n", "replace": ""}
+{"find": "* Indeed, I don’t", "replace": "“Indeed, I don’t"}
+{"find": "Iam sure it", "replace": "I am sure it"}
+{"find": "Johnnie,’ she said,", "replace": "Johnnie,” she said,"}
+{"find": "* You must feel", "replace": "“You must feel"}
+{"find": "** T do indeed,", "replace": "“I do indeed,"}
+{"find": "doctor says.’”", "replace": "doctor says.”"}
+{"find": "**T do not think", "replace": "“I do not think"}

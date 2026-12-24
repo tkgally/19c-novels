@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 74]]"}
+{"find": "74 ROYDENHURST.\n\n", "replace": ""}
+{"find": "to take my Johnnie,", "replace": "[[cont]] to take my Johnnie,"}
+{"find": "howsomever, T suppose", "replace": "howsomever, I suppose"}
+{"find": "Dear me,. miss,", "replace": "Dear me, miss,"}
+{"find": "send fora doctor.” “Who", "replace": "send for a doctor.”\n\n“Who"}

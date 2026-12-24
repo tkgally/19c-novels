@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 55]]"}
+{"find": "ROYDENHURST. 55\n\n", "replace": ""}
+{"find": "settled respecting", "replace": "[[cont]] settled respecting"}
+{"find": "there’’— and she", "replace": "there”—and she"}
+{"find": "* And I dare’say", "replace": "“And I dare say"}

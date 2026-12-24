@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 194]]"}
+{"find": "194 ROYDENHURST.\n\n", "replace": ""}
+{"find": "a good deal of manuscript,", "replace": "[[cont]] a good deal of manuscript,"}
+{"find": "following pages :—", "replace": "following pages:—"}
+{"find": "“My Journat, R.C. “January, 18—. *‘Now that I am in the wilderness with no\n\nbooks, no mental", "replace": "“M<sc>y</sc> J<sc>ournal</sc>, R.C.\n\n[[right]] “January, 18—.\n\n“Now that I am in the wilderness with no books, no mental"}

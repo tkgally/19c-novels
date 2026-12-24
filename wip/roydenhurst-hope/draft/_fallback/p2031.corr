@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "ROYDENHURST. 23\n\n", "replace": ""}
+{"find": "nephew has been", "replace": "[[cont]] nephew has been"}
+{"find": "“Tt really is", "replace": "“It really is"}
+{"find": "straitened,’ said", "replace": "straitened,” said"}
+{"find": "“JT think about", "replace": "“I think about"}
+{"find": "“T wish I could", "replace": "“I wish I could"}
+{"find": "Jane, ** which", "replace": "Jane, “which"}

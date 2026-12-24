@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 41\n\n", "replace": "[[page 41]]\n\n"}
+{"find": "** Oh, Richard!", "replace": "“Oh, Richard!"}
+{"find": "‘* What have", "replace": "“What have"}
+{"find": "* What!”", "replace": "“What!”"}
+{"find": "‘‘you ‘don’t", "replace": "“you don’t"}
+{"find": "‘* Oh, no", "replace": "“Oh, no"}
+{"find": "** No, but", "replace": "“No, but"}

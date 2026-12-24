@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 5]]"}
+{"find": "ROYDENHURST. 5\n\n", "replace": ""}
+{"find": "venerable-looking man.", "replace": "[[cont]] venerable-looking man."}
+{"find": "been laid ap?”", "replace": "been laid up?”"}
+{"find": "luncheon, said —", "replace": "luncheon, said—"}

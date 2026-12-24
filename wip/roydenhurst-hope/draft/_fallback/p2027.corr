@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 19]]"}
+{"find": "ROYDENHURST. 19\n\n", "replace": ""}
+{"find": "‘“*T have had", "replace": "“I have had"}
+{"find": "** Why, where", "replace": "“Why, where"}
+{"find": "been, John?”’", "replace": "been, John?”"}
+{"find": "she said aithos!", "replace": "she said ‘Thos.’"}
+{"find": "*** How do you", "replace": "“‘How do you"}
+{"find": "peel Hous:", "replace": "“‘T.h.o.s.’"}
+{"find": "««<There’s no", "replace": "“‘There’s no"}
+{"find": "«Yes, sir, she seth there be be sucha\n\nname,", "replace": "“‘Yes, sir, she seth there be be such a name,"}

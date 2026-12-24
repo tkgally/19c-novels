@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 255]]"}
+{"find": "ROYDENHURST. 255\n\n", "replace": ""}
+{"find": "mediately attacked", "replace": "[[cont]]mediately attacked"}
+{"find": "** After", "replace": "“After"}
+{"find": "‘* now Tam", "replace": "“now I am"}
+{"find": "me, afd told", "replace": "me, and told"}
+{"find": "«¢ All I can", "replace": "“‘All I can"}

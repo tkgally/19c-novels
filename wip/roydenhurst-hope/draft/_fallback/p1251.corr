@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 243]]"}
+{"find": "ROYDENHURST. 243\n\n", "replace": ""}
+{"find": "«¢ The old", "replace": "“The old"}
+{"find": "* Only a", "replace": "“Only a"}
+{"find": "* Hang it", "replace": "“Hang it"}
+{"find": "mind, my ‘advantage’", "replace": "mind, <i>my</i> ‘advantage’"}
+{"find": "Eh, Shuff?.”", "replace": "Eh, Shuff?”"}
+{"find": "sar-castic", "replace": "sarcastic"}

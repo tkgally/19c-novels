@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 79]]"}
+{"find": "ROYDENHURST. 79\n\n", "replace": ""}
+{"find": "one, “‘she is", "replace": "one, “she is"}
+{"find": "tall ficure, and", "replace": "tall figure, and"}
+{"find": "** Half an hour", "replace": "“Half an hour"}

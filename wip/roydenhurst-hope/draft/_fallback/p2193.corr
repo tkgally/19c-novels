@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 185]]"}
+{"find": "ROYDENHURST. 185\n\n", "replace": ""}
+{"find": "out that evening", "replace": "[[cont]] out that evening"}
+{"find": "“* Oh, sir,", "replace": "“Oh, sir,"}
+{"find": "“T assure you,", "replace": "“I assure you,"}
+{"find": "not forget at,", "replace": "not forget it.”"}
+{"find": "Then tis coming,”", "replace": "Then ’tis coming,”"}
+{"find": "ask youa favour, Mrs. ‘Tims,", "replace": "ask you a favour, Mrs. Tims,"}
+{"find": "have the great pleasure", "replace": "have the <i>great</i> pleasure"}
+{"find": "that she'll value", "replace": "that she’ll value"}
+{"find": "**T do, very much.”", "replace": "“I do, very much.”"}
+{"find": "«Then I hope,", "replace": "“Then I hope,"}

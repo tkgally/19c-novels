@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 155]]"}
+{"find": "ROYDENHURST. 155\n\n", "replace": ""}
+{"find": "begin to ‘get into", "replace": "begin to get into"}
+{"find": "* Julia, my dear, have you any refreshment ?P", "replace": "“Julia, my dear, have you any refreshment?"}
+{"find": "‘is coming on;", "replace": "“is coming on;"}
+{"find": "‘* What shall I", "replace": "“What shall I"}
+{"find": "* Ah! ah!”", "replace": "“Ah! ah!”"}
+{"find": "‘that’s very well", "replace": "“that’s very well"}
+{"find": "at Royden-\n\nhurst,", "replace": "at Roydenhurst,"}

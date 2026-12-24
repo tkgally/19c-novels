@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 10]]"}
+{"find": "10 ROYDENHOURST.\n\n", "replace": ""}
+{"find": "“Tam afraid,’", "replace": "“I am afraid,”"}
+{"find": "‘*‘that we do: not", "replace": "“that we do not"}
+{"find": "letter somewhere.’", "replace": "letter somewhere.”"}
+{"find": "ladyhater,. —as", "replace": "ladyhater,—as"}
+{"find": "“Here it is!”’", "replace": "“Here it is!”"}
+{"find": "“«* My brother,", "replace": "“‘My brother,"}
+{"find": "December.’”’", "replace": "December.’”"}
+{"find": "“T have added", "replace": "“I have added"}
+{"find": "you. JI hope", "replace": "you. I hope"}

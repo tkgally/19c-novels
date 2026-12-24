@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 38]]"}
+{"find": "38 ROYDENHURST.\n\n", "replace": ""}
+{"find": "bourne, and there,", "replace": "[[cont]] bourne, and there,"}
+{"find": "my money—”’", "replace": "my money—”"}
+{"find": "“* You mentioned his watch and chain P?”", "replace": "“You mentioned his watch and chain?”"}
+{"find": "“I did sir;”?", "replace": "“I did sir;”"}
+{"find": "called, ‘“Dorothy,”", "replace": "called, “Dorothy,”"}
+{"find": "* Tgn’t it there now, father ?P”’", "replace": "“Isn’t it there now, father?”"}
+{"find": "* No, child,", "replace": "“No, child,"}
+{"find": "‘* Father, I gave", "replace": "“Father, I gave"}
+{"find": "** Smash my timbers,”", "replace": "“Smash my timbers,”"}
+{"find": "sailor, ‘‘but where", "replace": "sailor, “but where"}

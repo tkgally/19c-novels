@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 75]]"}
+{"find": "ROYDENHURST. 71>\n\n", "replace": ""}
+{"find": "not this lovely?”", "replace": "[[cont]] not this lovely?”"}
+{"find": "«Tt is, indeed,", "replace": "“It is, indeed,"}
+{"find": "“T wish, Jane,", "replace": "“I wish, Jane,"}
+{"find": "**T shall enjoy", "replace": "“I shall enjoy"}
+{"find": "** And dear me,", "replace": "“And dear me,"}
+{"find": "‘‘this is the same", "replace": "“this is the same"}
+{"find": "and now,. dear Laura,", "replace": "and now, dear Laura,"}
+{"find": "“‘Take care!", "replace": "“Take care!"}
+{"find": "Miss Laura,” said:", "replace": "Miss Laura,” said"}

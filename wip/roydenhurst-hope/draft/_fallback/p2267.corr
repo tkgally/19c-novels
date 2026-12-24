@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 259]]"}
+{"find": "ROYDENHURST. 259\n\n", "replace": ""}
+{"find": "him, for he deliberately", "replace": "[[cont]] him, for he deliberately"}
+{"find": "« Ah,”", "replace": "“Ah,”"}
+{"find": "most awiul nature", "replace": "most awful nature"}
+{"find": "as if to be\n\nsure the words", "replace": "as if to be sure the words"}
+{"find": "‘*Srr,—Perhaps", "replace": "“S<sc>ir</sc>,—Perhaps"}
+{"find": "“T am, Sir, ‘** Yours faithfully, *‘Txomas Drumonp.”", "replace": "“I am, Sir,\n\n[[right]] “Yours faithfully,\n\n[[right]] “T<sc>homas</sc> D<sc>rummond</sc>.”"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 47]]"}
+{"find": "ROYDENHURST. 47\n\n", "replace": ""}
+{"find": "CHAPTER V.", "replace": "# Chapter V."}
+{"find": "Putte Mornton was", "replace": "P<sc>hilip</sc> M<sc>oreton</sc> was"}
+{"find": "liked to watch\n\nher beautiful", "replace": "liked to watch her beautiful"}

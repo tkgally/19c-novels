@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 32]]"}
+{"find": "32 ROYDENHURST.\n\n", "replace": ""}
+{"find": "some young girl;", "replace": "[[cont]] some young girl;"}
+{"find": "‘* He is not come", "replace": "“He is not come"}
+{"find": "he said, ‘‘Take your", "replace": "he said, “Take your"}
+{"find": "« Are those your", "replace": "“Are those your"}
+{"find": "dear master,’ and here", "replace": "dear master,” and here"}
+{"find": "weather-beaten\n\nman heaved", "replace": "weather-beaten man heaved"}

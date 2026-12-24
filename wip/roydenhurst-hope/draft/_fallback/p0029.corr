@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "ROYDENHURST. Pal\n\nof a whip,", "replace": "[[cont]] of a whip,"}
+{"find": "to open the gate,", "replace": "to “open the gate,"}
+{"find": "“Halloa,’ he exclaimed. ‘This is luck.", "replace": "“Halloa,” he exclaimed. “This <i>is</i> luck."}
+{"find": "for him. <A good", "replace": "for him. A good"}
+{"find": "with the\n\nnew.”", "replace": "with the new.”"}

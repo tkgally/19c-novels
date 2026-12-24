@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n56 ROYDENHURST.\n\n", "replace": "[[page 56]]\n\n"}
+{"find": "is nota pretty", "replace": "is not a pretty"}
+{"find": "““Where", "replace": "“Where"}
+{"find": "* Longworth,", "replace": "“Longworth,"}
+{"find": "old manif he", "replace": "old man if he"}

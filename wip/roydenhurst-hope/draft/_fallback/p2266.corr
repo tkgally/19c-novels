@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 258]]"}
+{"find": "258 ROYDENHURST.\n\n", "replace": ""}
+{"find": "the centre of his", "replace": "[[cont]] the centre of his"}
+{"find": "the business,", "replace": "the business."}
+{"find": "write his\n\nletter, which", "replace": "write his letter, which"}

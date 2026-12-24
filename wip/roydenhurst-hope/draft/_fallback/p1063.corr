@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 55\n\n", "replace": "[[page 55]]\n\n"}
+{"find": "«“«Tf you", "replace": "“‘If you"}
+{"find": "you'll go", "replace": "you’ll go"}
+{"find": "** Was it", "replace": "“Was it"}
+{"find": "porter?”’ asked", "replace": "porter?” asked"}
+{"find": "** No, my", "replace": "“No, my"}
+{"find": "Aunt Hleanor,”", "replace": "Aunt Eleanor,”"}
+{"find": "“Tf I am,”", "replace": "“If I am,”"}
+{"find": "gaily, “‘only", "replace": "gaily, “only"}
+{"find": "breakfast, “‘you", "replace": "breakfast, “you"}

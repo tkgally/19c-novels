@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n220 ROYDENHURST.\n\nfive thousand", "replace": "[[page 220]]\n\n[[cont]] five thousand"}
+{"find": "** And give", "replace": "“And give"}
+{"find": "** Entirely, sir,", "replace": "“Entirely, sir,"}
+{"find": "under ‘a new name, ‘Drummond, late Catchall.’”’", "replace": "under a new name, ‘Drummond, late Catchall.’”"}
+{"find": "“Tl think about it;", "replace": "“I’ll think about it;"}
+{"find": "«That is just what", "replace": "“That is just what"}
+{"find": "I ‘dare say,", "replace": "I dare say,"}
+{"find": "«Yes, sir,", "replace": "“Yes, sir,"}

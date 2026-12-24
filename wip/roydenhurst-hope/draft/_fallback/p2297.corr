@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 289\n\nhailed by Adam,", "replace": "[[page 289]]\n\n[[cont]] hailed by Adam,"}
+{"find": "her sense\n\nof unworthiness", "replace": "her sense of unworthiness"}
+{"find": "“To whom thus Eve with sad demeanour meek: Ill worthy I, such title should belong To me, transgressor; who, for thee ordained A help, became thy snare; to me reproach Rather belongs, distrust, and all dispraise; But infinite in pardon was my Judge, That I, who first brought death on all, am graced The source of Life.”", "replace": "<verse>\n“To whom thus Eve with sad demeanour meek:\nIll worthy I, such title should belong\nTo me, transgressor; who, for thee ordained\nA help, became thy snare; to me reproach\nRather belongs, distrust, and all dispraise;\nBut infinite in pardon was my Judge,\nThat I, who first brought death on all, am graced\nThe source of Life.”\n</verse>"}
+{"find": "** Well, there is", "replace": "“Well, there is"}
+{"find": "* Mr. Courtley; I maythank him", "replace": "“Mr. Courtley; I may thank him"}
+{"find": "\n\nVOL. III. Ww", "replace": ""}

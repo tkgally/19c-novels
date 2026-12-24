@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 105]]"}
+{"find": "ROYDENHURST. 105\n\n", "replace": ""}
+{"find": "arms. ‘The Farmer", "replace": "arms. The Farmer"}
+{"find": "standing for ‘some time", "replace": "standing for some time"}
+{"find": "“T see, sir,", "replace": "“I see, sir,"}

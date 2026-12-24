@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n66 ROYDENHURST.\n\n", "replace": "[[page 66]]\n\n"}
+{"find": "the same county.", "replace": "[[cont]]the same county."}
+{"find": "reached.Sea Cove.", "replace": "reached Sea Cove."}
+{"find": "he pickéd it up", "replace": "he picked it up"}
+{"find": "\n\n‘", "replace": ""}

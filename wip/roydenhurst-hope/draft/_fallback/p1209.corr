@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 201]]"}
+{"find": "ROYDENHURST. 201\n\n", "replace": ""}
+{"find": "have been able to", "replace": "[[cont]] have been able to"}
+{"find": "** When we had", "replace": "“When we had"}
+{"find": "Jasper’s Ingenuity and", "replace": "Jasper’s ingenuity and"}
+{"find": "“March 17th.—-The tree", "replace": "“March 17th.—The tree"}
+{"find": "another sheet. |", "replace": "another sheet.]"}

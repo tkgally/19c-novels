@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 27]]"}
+{"find": "ROYDENHURST. Die\n\n", "replace": ""}
+{"find": "isn’t one in", "replace": "[[cont]] isn’t one in"}
+{"find": "* You see, sir,", "replace": "“You see, sir,"}

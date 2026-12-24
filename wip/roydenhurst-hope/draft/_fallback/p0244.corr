@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n236 ROYDENHURST.\n\n", "replace": "[[page 236]]\n\n"}
+{"find": "CHAPTER XXVI.", "replace": "# Chapter XXVI."}
+{"find": "“Miss Goprrey,", "replace": "“M<sc>iss</sc> G<sc>odfrey</sc>,"}
+{"find": "you,’ said", "replace": "you,” said"}
+{"find": "‘Laura has", "replace": "“Laura has"}
+{"find": "* Well,", "replace": "“Well,"}

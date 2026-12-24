@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 81]]"}
+{"find": "ROYDENHURST. 81\n\n", "replace": ""}
+{"find": "CHAPTER X.", "replace": "# Chapter X."}
+{"find": "Tue following Sunday", "replace": "T<sc>he</sc> following Sunday"}
+{"find": "\n\nVOL. II. G", "replace": ""}

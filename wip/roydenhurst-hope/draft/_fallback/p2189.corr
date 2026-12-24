@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 181]]"}
+{"find": "ROYDENHURST. 181\n\n", "replace": ""}
+{"find": "heir to a baronetcy.", "replace": "[[cont]] heir to a baronetcy."}
+{"find": "Baronet as “‘his uncle,”", "replace": "Baronet as “his uncle,”"}
+{"find": "“Am too late", "replace": "“Am I too late"}
+{"find": "Laura, ‘‘not by an hour, and Tam sure", "replace": "Laura, “not by an hour, and I am sure"}

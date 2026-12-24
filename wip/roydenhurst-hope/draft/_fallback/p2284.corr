@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 276]]"}
+{"find": "276 \" ROYDENHURST.\n\n", "replace": ""}
+{"find": "*‘Well,”", "replace": "“Well,”"}
+{"find": "that: all old", "replace": "that all old"}
+{"find": "believe,a very", "replace": "believe, a very"}
+{"find": "* Well, but", "replace": "“Well, but"}
+{"find": "expects. to get", "replace": "expects to get"}
+{"find": "‘‘yes, we", "replace": "“yes, we"}
+{"find": "** Possibly,”", "replace": "“Possibly,”"}
+{"find": "‘‘but have", "replace": "“but have"}
+{"find": "Sir Richard\n\nCulverton?”’", "replace": "Sir Richard Culverton?”"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nAA, ROYDENHURST.\n\n", "replace": "[[page 44]]\n\n"}
+{"find": "“T mean,”", "replace": "“I mean,”"}
+{"find": "said, ‘Richard,", "replace": "said, “Richard,"}
+{"find": "life.”’", "replace": "life.”"}
+{"find": "‘* No,", "replace": "“No,"}
+{"find": "month?”’", "replace": "month?”"}

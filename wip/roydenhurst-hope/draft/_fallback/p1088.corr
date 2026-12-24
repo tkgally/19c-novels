@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 80]]"}
+{"find": "80 ROYDENHOURST.\n\n", "replace": ""}
+{"find": "of course should be", "replace": "[[cont]] of course should be"}
+{"find": "says he * send him", "replace": "says he ‘send him"}

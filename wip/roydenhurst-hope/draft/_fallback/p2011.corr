@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 3\n\nthe Rector said,", "replace": "[[page 3]]\n\n[[cont]] the Rector said,"}
+{"find": "** Come, then,”", "replace": "“Come, then,”"}
+{"find": "Rector, ‘“jump out.", "replace": "Rector, “jump out."}
+{"find": "each fulfillmg in its", "replace": "each fulfilling in its"}
+{"find": "“TI suppose,”", "replace": "“I suppose,”"}
+{"find": "around him, that\n\nmade Milton say—", "replace": "around him, that made Milton say—"}
+{"find": "““«To the heart inspires, vernal delight and joy Able to deprive all sadness but—Despair,’”", "replace": "<verse>\n“‘To the heart inspires, vernal delight and joy\nAble to deprive all sadness but—Despair.’”\n</verse>"}
+{"find": "‘To the pure in heart,", "replace": "“To the pure in heart,"}

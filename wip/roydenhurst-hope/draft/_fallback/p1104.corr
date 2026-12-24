@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 96]]"}
+{"find": "96 ROYDENHURST.\n\n", "replace": ""}
+{"find": "turned the end", "replace": "[[cont]] turned the end"}
+{"find": "at last she said— é?", "replace": "at last she said—"}
+{"find": "“Tf you please", "replace": "“If you please"}
+{"find": "‘* [—I—+really—can’t", "replace": "“I—I—really—can’t"}
+{"find": "‘Say something, sir!”", "replace": "“Say something, sir!”"}
+{"find": "At last Rade", "replace": "At last he said—"}
+{"find": "« But we have met, where ills of every form, Where passions rage, and hurricanes descend. Say, shall we nurse the rage, assist the storm, And guide them to the bosom of a friend?”", "replace": "<verse>\n“But we have met, where ills of every form,\nWhere passions rage, and hurricanes descend.\nSay, shall we nurse the rage, assist the storm,\nAnd guide them to the bosom of a friend?”\n</verse>"}
+{"find": "“Tam afraid, Aunt", "replace": "“I am afraid, Aunt"}
+{"find": "«What!” exclaimed", "replace": "“What!” exclaimed"}
+{"find": "\n\npi", "replace": ""}

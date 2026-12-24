@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 190]]"}
+{"find": "190 ROYDENHURST.\n\n", "replace": ""}
+{"find": "yet never fails", "replace": "[[cont]] yet never fails"}
+{"find": "George Herbert, “‘that ’tis", "replace": "George Herbert, “that ’tis"}

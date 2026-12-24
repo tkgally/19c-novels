@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 5]]"}
+{"find": "ROYDENHURST. 5\n\n", "replace": ""}
+{"find": "has no lady friends,", "replace": "[[cont]]has no lady friends,"}
+{"find": "in the’ society", "replace": "in the society"}
+{"find": "centre of ring of", "replace": "centre of a ring of"}
+{"find": "due toa lady,", "replace": "due to a lady,"}

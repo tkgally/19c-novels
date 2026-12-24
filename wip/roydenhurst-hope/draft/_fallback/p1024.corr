@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 16]]"}
+{"find": "16 ROYDENHURST.\n\n", "replace": ""}
+{"find": "steward. We", "replace": "[[cont]]steward. We"}
+{"find": "felt: my temper", "replace": "felt my temper"}
+{"find": "sobbed out, ‘‘Mary died!”", "replace": "sobbed out, “Mary died!”"}

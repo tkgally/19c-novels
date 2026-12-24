@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n. ROYDENHURST. 65\n\n", "replace": "[[page 65]]\n\n"}
+{"find": "CHAPTER VIII.", "replace": "# Chapter VIII."}
+{"find": "Mrs. Prumury had", "replace": "M<sc>rs</sc>. P<sc>lumley</sc> had"}
+{"find": "forgotten ‘em,", "replace": "forgotten ’em,"}
+{"find": "till’ he was", "replace": "till he was"}
+{"find": "\n\nVOL. ll. F", "replace": ""}

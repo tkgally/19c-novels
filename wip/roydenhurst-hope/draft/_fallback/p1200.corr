@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 192]]"}
+{"find": "192 ROYDENHURST.\n\n", "replace": ""}
+{"find": "‘They will be,", "replace": "“They will be,"}
+{"find": "* Ah, that’sall right; a capitalstory.", "replace": "“Ah, that’s all right; a capital story."}
+{"find": "as he left\n\nhim to retire", "replace": "as he left him to retire"}

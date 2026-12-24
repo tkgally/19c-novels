@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 170]]"}
+{"find": "170 ROYDENHURST.\n\n", "replace": ""}
+{"find": "“‘Never mind,", "replace": "“Never mind,"}
+{"find": "it; tis because", "replace": "it; ’tis because"}
+{"find": "«Ah, sir,", "replace": "“Ah, sir,"}
+{"find": "“T think we", "replace": "“I think we"}
+{"find": "‘*Good afternoon.”", "replace": "“Good afternoon.”"}
+{"find": "said,’ remarked", "replace": "said,” remarked"}
+{"find": "father?”’ she", "replace": "father?” she"}

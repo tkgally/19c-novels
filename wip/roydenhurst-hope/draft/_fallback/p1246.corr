@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 238]]"}
+{"find": "238 ROYDENHURST.\n\n", "replace": ""}
+{"find": "CHAPTER XXYV.", "replace": "# Chapter XXV."}
+{"find": "We left Mr.", "replace": "W<sc>e</sc> left Mr."}
+{"find": "the “advantage’”’ had", "replace": "the “advantage” had"}
+{"find": "he said, ‘‘I see", "replace": "he said, “I see"}
+{"find": "discovered, eh P”", "replace": "discovered, eh?”"}
+{"find": "«Yes, I suppose", "replace": "“Yes, I suppose"}
+{"find": "muttered, ‘It was", "replace": "muttered, “It was"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 295\n\n", "replace": "[[page 225]]\n\n"}
+{"find": "CHAPTER XXV.", "replace": "# Chapter XXV."}
+{"find": "\n\nFor some days", "replace": "\n\nF<sc>or</sc> some days"}
+{"find": "“‘T have come over", "replace": "“I have come over"}
+{"find": "\n\nVOL. I. Q", "replace": ""}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 202]]"}
+{"find": "202 ROYDENHURST.\n\n", "replace": ""}
+{"find": "‘*It is a capital", "replace": "“It is a capital"}
+{"find": "* How far is", "replace": "“How far is"}
+{"find": "* About eleven", "replace": "“About eleven"}
+{"find": "I must. write my", "replace": "I must write my"}
+{"find": "JI wonder what", "replace": "I wonder what"}
+{"find": "JI am afraid", "replace": "I am afraid"}
+{"find": "“T believe he", "replace": "“I believe he"}

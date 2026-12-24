@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n250 ROYDENHURST.\n\n", "replace": "[[page 250]]\n\n"}
+{"find": "“Tam come", "replace": "“I am come"}
+{"find": "‘to endeavour", "replace": "“to endeavour"}
+{"find": "«Hang it!", "replace": "“Hang it!"}
+{"find": "die or\n\n’\n\nnot;", "replace": "die or not;"}

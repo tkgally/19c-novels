@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 51]]"}
+{"find": "ROYDENHURST. 51\n\n", "replace": ""}
+{"find": "a sense of gratitude", "replace": "[[cont]] a sense of gratitude"}
+{"find": "* We will not", "replace": "“We will not"}
+{"find": "* But, Jane,”", "replace": "“But, Jane,”"}
+{"find": "“Yes; Iam sure", "replace": "“Yes; I am sure"}
+{"find": "now were not\n\ndisposed to", "replace": "now were not disposed to"}
+{"find": "\n\nLIBRARY: UNIVERSITY OF ILLINOIS", "replace": ""}

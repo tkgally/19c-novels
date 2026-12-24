@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 205]]"}
+{"find": "ROYDENHURST. 205\n\n", "replace": ""}
+{"find": "patience as quite", "replace": "[[cont]] patience as quite"}
+{"find": "often did: he say", "replace": "often did he say"}
+{"find": "his mother ‘that he", "replace": "his mother that he"}
+{"find": "‘HERBERT JASPER, AGED 24,\n\nDiep Aveust, 18—.’”", "replace": "[[center]] ‘H<sc>erbert</sc> J<sc>asper</sc>,\n\n[[center]] AGED 24.\n\n[[center]] D<sc>ied</sc> A<sc>ugust</sc>, 18—.’”"}

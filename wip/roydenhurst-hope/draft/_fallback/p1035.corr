@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nROYDENHURST. 27\n\n", "replace": "[[page 27]]\n\n"}
+{"find": "his head,” containing", "replace": "[[cont]] his head,” containing"}
+{"find": "** Halloa!’”’? he", "replace": "“Halloa!” he"}
+{"find": "aloud. ‘What have", "replace": "aloud. “What have"}
