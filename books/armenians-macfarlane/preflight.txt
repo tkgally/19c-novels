@@ -1,0 +1,142 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (18)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0041: …ire, ou Ca-</i>|<i>tholique com… (hyphen removed; check)
+            - hyphen join at p0140: …aterial depart-|ment of the ars… (hyphen removed; check)
+            - hyphen join at p0159: …le diploma-</i>|<i>tique</i> of… (hyphen removed; check)
+            - hyphen join at p0163: …tired and exas-|perated, he was… (hyphen removed; check)
+            - hyphen join at p0191: …pride as he ac-|knowledges her … (hyphen removed; check)
+            - hyphen join at p0199: …gress from Rou-|meli-hissar, ot… (hyphen removed; check)
+            - hyphen join at p1071: … retreat of Du-|muzderé, and th… (hyphen removed; check)
+            - hyphen join at p1106: …m disputes, se-|parations of fr… (hyphen removed; check)
+            - hyphen join at p1155: … than one hand-|somer than she—… (hyphen removed; check) — the book hyphenates other “hand-” words: keep_hyphens?
+            - hyphen join at p2104: …ing to feel in-|sulted by the d… (hyphen removed; check)
+            - hyphen join at p2191: …of the two pre-|tenders to Vero… (hyphen removed; check)
+            - hyphen join at p2239: …er, the precur-|sor of convales… (hyphen removed; check)
+            - hyphen join at p2240: … project of be-|setting the Arm… (hyphen removed; check)
+            - hyphen join at p2269: …ersia, (Yezded-|jerd II.) of ex… (hyphen removed; check)
+            - hyphen join at p2279: …tians were per-|petrating in ot… (hyphen removed; check)
+            - hyphen join at p2282: …ree, and of ex-|pelling the inf… (hyphen removed; check)
+            - hyphen join at p2354: …venience of de-|riving it throu… (hyphen removed; check)
+            - (and 92 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1010: page 2 after page 328 (p0342)
+            - p2010: page 2 after page 329 (p1337)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (13)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0288: closing ” with no opening “: 'The next morning at an early hour, as our restless hero was '
+            - p0294: unclosed “ (next block does not continue quotation): '“For having admitted a Moslem within his tavern, and giving '
+            - p0308: unclosed “ (next block does not continue quotation): '“In the families of a few Greek princes at Zerapia, I found '
+            - p0313: unclosed “ (next block does not continue quotation): '“Lest the veracity of our author should be suspected, when h'
+            - p0319: 2 quotations left open: '“Ce sont les mékhitaristes de Saint Lazare à Venise, qui, bi'
+            - p1126: unclosed “ (next block does not continue quotation): '“6. Stuff, of mixed silk and cotton, for an enterré or long '
+            - p1127: closing ” with no opening “: '7. A tootoon-kessè, or tobacco-pouch, most elaborately ornam'
+            - p1164: closing ” with no opening “: 'I had not seen the full height of the disorder until the eve'
+            - p1178: unclosed “ (next block does not continue quotation): '“Ho! ho! then, they are all back to Pera! but what can this '
+            - p2116: closing ” with no opening “: 'The Greek primate understood his cue, and stepping across th'
+            - p2313: unclosed “ (next block does not continue quotation): '“Besides grammar and rhetoric, they are instructed in geogra'
+            - p2326: unclosed “ (next block does not continue quotation): '“The view of this city, which appeared intersected by groves'
+            - p2345: unclosed “ (next block does not continue quotation): 'But the same excellent authority informs us that the old Jul'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (62)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0015…); à (p0040, p0319, p0320, p0323, p0324, p0325…)
+            - agha: agha (p0339, p1183, p1227, p1228, p1229, p1239…); aghà (p0143, p0270, p1329, p2110, p2112, p2113…)
+            - armeniens: armeniens (p1326, p1327); armeníens (p1327); arméniens (p0320, p0321, p0323, p1324)
+            - arnaut: arnaut (p0179, p0285, p1050, p1090, p1091, p1204); arnaüt (p0028, p0221, p0228, p2234, p2235, p2237); arnäut (p0172, p0193, p0194, p0202, p0204)
+            - arrange: arrange (p0083, p1088, p1194, p1279, p2024, p2059…); arrangé (p0304)
+            - aruba: aruba (p2085); arubà (p1106, p1107, p1108, p1114, p2155, p2160…)
+            - baba: babà (p0309); babâ (p1329)
+            - batir: batir (p1323); bâtir (p1323)
+            - buyukdere: buyukderè (p0041, p2319); buyukderé (p1070, p1274, p1277, p1278, p1279, p1280…)
+            - caimac: caimac (p1072, p1310, p2095, p2331); caïmac (p0340)
+            - cantine: cantine (p0290); cantiné (p0285, p0294)
+            - cause: cause (p0064, p0087, p0098, p0120, p0133, p0136…); causé (p1327)
+            - chiaoush: chiaoush (p1317); chiáoush (p1122)
+            - coeffure: coeffure (p0325, p0335); coêffure (p1115, p1147); coëffure (p2093)
+            - consume: consume (p0197, p0315); consumé (p1323)
+            - cosi: cosi (p2322); così (p0322)
+            - costi: costi (p0262); costì (p0262, p0263, p0264, p0265, p0266, p0267…)
+            - cote: côte (p0330); côté (p0335)
+            - different: different (p0052, p0076, p0087, p0088, p0098, p0109…); diffèrent (p0335)
+            - donne: donne (p2322); donné (p0319)
+            - e: e (p0300, p0316, p0320, p0322, p1106, p1126…); è (p2103, p2322)
+            - eclat: eclât (p2045); éclat (p1106, p1234)
+            - ere: ere (p0023, p0044, p0083, p0086, p0108, p0121…); ère (p0320)
+            - espece: espèce (p1337); espéce (p1312)
+            - etat: ètat (p0324); état (p0335, p2305)
+            - eutychean: eutychean (p0126, p0132, p0183, p0185, p0317, p0325…); eutychéan (p2349)
+            - gloria: gloria (p2041); gloriâ (p2246)
+            - hissar: hissar (p0028, p0195, p0199, p0200, p0201, p0289…); hïssar (p2183)
+            - idol: idol (p0047, p0231, p2059, p2126); idôl (p0291)
+            - israelites: israelites (p0039, p0146); israëlites (p0300)
+            - kaiemena: kaiémena (p0046); kaïemena (p0300, p0339)
+            - keui: keui (p0172, p0179, p0193, p0194, p0202, p0204…); keuì (p0028)
+            - lacredi: lacredi (p2228, p2339); lacrédi (p0337)
+            - maitre: maitre (p0212); maître (p0323)
+            - marque: marque (p2106); marqué (p0330)
+            - merite: merité (p1323); mérite (p0304)
+            - minarely: minarely (p1330); minarély (p1228)
+            - mosque: mosque (p0062, p0117, p0155, p0156, p1226, p1294…); mosqué (p1337)
+            - narghile: narghile (p1313); narghilè (p0177); narghilé (p1087, p1088, p1203, p1313)
+            - ne: ne (p0320, p0324, p0325, p0335, p1326, p1327…); nè (p2322)
+            … 22 more (-v)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (20)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0288: “tragi” — “tragic” is common (192; a letter dropped or transposed?)
+            - p0319: “outre” — “outer” is common (441; a letter dropped or transposed?)
+            - p0320: “mariages” — “marriages” is common (179; a letter dropped or transposed?)
+            - p0323: “avances” — “advances” is common (223; a letter dropped or transposed?)
+            - p0323: “offre” — “offer” is common (2727; a letter dropped or transposed?)
+            - p0323: “avantages” — “advantages” is common (638; a letter dropped or transposed?)
+            - p0328: “imminet” — “imminent” is common (198; a letter dropped or transposed?)
+            - p0335: “myrte” — “myrtle” is common (56; a letter dropped or transposed?)
+            - p1312: “soie” — “sole” is common (700)
+            - p1326: “couvent” — “convent” is common (716)
+            - p1327: “receut” — “recent” is common (628)
+            - p1327: “anciens” — “ancients” is common (64; a letter dropped or transposed?)
+            - p1327: “revenu” — “revenue” is common (90; a letter dropped or transposed?)
+            - p1336: “agreable” — “agreeable” is common (2288; a letter dropped or transposed?)
+            - p1336: “monter” — “monster” is common (384; a letter dropped or transposed?)
+            - p1337: “consiste” — “consisted” is common (458; a letter dropped or transposed?)
+            - p2045: “fonts” — “fronts” is common (40; a letter dropped or transposed?)
+            - p2246: “natio” — “nation” is common (791; a letter dropped or transposed?)
+            - p2322: “altre” — “alter” is common (333; a letter dropped or transposed?)
+            - p2346: “poure” — “poured” is common (785; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …Charles MacFarlane (1799–1858), an English travel writer and historian who spent …
+            - book.json summary: …daughter of an Armenian banker, whose secret attachment crosses sectarian and communal lines under…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (2)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0306: “Cantemir. book” in …ied to his prince.”—Cantemir. book 3. ch. 4.…
+            - p0319: “Ve. et” in …les traducteurs, au Ve. et au VIe. siècle…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: armenians-macfarlane v1 — 0 to fix, 24 waived; to look at: hyphen-joins 18, folios 2, quote-balance 13, accents 62, rare-forms 20, serial-commas 2, lowercase-after-stop 2 — tools@fec9efa25 2026-12-24
