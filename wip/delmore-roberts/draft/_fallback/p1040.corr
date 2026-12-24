@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 30]]"}
-{"find": "30 DELMORE, organization and perpetuation ;—and", "replace": "[[cont]]organization and perpetuation;—and"}
-{"find": "Naturalist: «* How the young rose, in beauty’s damask pride, s© Drinks the warm blushes of his bashful bride; ‘© With honey’d lips enamour’d woodbines meet,\n\n‘© Clasp with fond arms, and mix their kisses ‘© sweet.”", "replace": "Naturalist:\n\n<verse>\n“How the young rose, in beauty’s damask pride,\nDrinks the warm blushes of his bashful bride;\nWith honey’d lips enamour’d woodbines meet,\nClasp with fond arms, and mix their kisses sweet.”\n</verse>"}
-{"find": "science ;— and", "replace": "science;—and"}
-{"find": "Autnor of", "replace": "A<sc>uthor</sc> of"}
-{"find": "mortality, — when", "replace": "mortality,—when"}

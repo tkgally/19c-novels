@@ -1,0 +1,87 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (13)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0024: … and artful in-|ticements of bo… (hyphen removed; check)
+            - hyphen join at p0040: …and was submis-|sively subservi… (hyphen removed; check)
+            - hyphen join at p0163: … secure the un-|wearied exertio… (hyphen removed; check)
+            - hyphen join at p0214: …as greatly per-|turbed at their… (hyphen removed; check)
+            - hyphen join at p1089: …ed, in an indi-|rect manner, ob… (hyphen removed; check)
+            - hyphen join at p1161: …them with exag-|gerations to th… (hyphen removed; check)
+            - hyphen join at p1209: …sent at the so-|lemnization of … (hyphen removed; check)
+            - hyphen join at p1248: …s and grace in-|spiring affecti… (hyphen removed; check)
+            - hyphen join at p2076: …and guarded se-|cresy, that her… (hyphen removed; check)
+            - hyphen join at p2168: … the almost un-|controllable in… (hyphen removed; check)
+            - hyphen join at p2174: …ores of Hindos-|tan, and antici… (hyphen removed; check)
+            - hyphen join at p2243: …by the benedic-|tions of the be… (hyphen removed; check)
+            - (and 148 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p0189: page 179 after page 170 (p0188)
+            - p0190: page 172 after page 179 (p0189)
+            - p1012: page 2 after page 228 (p0246)
+            - p2012: page 2 after page 236 (p1250)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (15)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0053: closing ” with no opening “: '“Lord Henry Delmore,” sarcastically observed Miss Emma Ossin'
+            - p0065: closing ” with no opening “: 'If the amusing varieties and eccentric entertainments that f'
+            - p0224: closing ” with no opening “: 'The peculiar and mysterious appearances,” said Mrs. Lascelle'
+            - p0225: unclosed “ (next block does not continue quotation): '“The troops of the Republic were successful; and their leade'
+            - p0226: closing ” with no opening “: 'From this scene of devastation and ruin, I removed to the ha'
+            - p0234: unclosed “ (next block does not continue quotation): '“When I awoke to reason and recollection, the same expedient'
+            - p1164: closing ” with no opening “: 'Amidst this dazzling lustre and enthusiastic display, Mr. Ai'
+            - p1226: unclosed “ (next block does not continue quotation): '“Should he attempt even to leave his bed,” replied the surge'
+            - p1230: unclosed “ (next block does not continue quotation): 'He then informed Mrs. Lascelles of the perilous situation of'
+            - p1233: unclosed “ (next block does not continue quotation): '“If you persist in your determination to proceed on your jou'
+            - p1243: unclosed “ (next block does not continue quotation): '“I hope,” continued he, “that the considerate kindness which'
+            - p2051: unclosed “ (next block does not continue quotation): '“I would recommend you,” she continued, “to refrain from any'
+            - p2075: unclosed “ (next block does not continue quotation): '“My servant informed me yesterday morning,” resumed the Majo'
+            - p2088: unclosed “ (next block does not continue quotation): '“They mentioned my deplorable condition to a relation, who i'
+            - p2089: closing ” with no opening “: 'On the following morning, the amiable girl called at my wret'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p1083: verse continued from p1082: stanzas before [4] | here [2] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0012, p0019, p0020, p0022, p0023…); à (p1171, p2060)
+            - dejeune: déjeune (p0124); déjeuné (p0088)
+            - etiquette: etiquette (p1119); étiquette (p1228)
+            - protegee: protegée (p1063, p1073, p1085, p1091, p1125, p1144…); protégée (p0100)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0122: “fring” — “firing” is common (231; a letter dropped or transposed?)
+            - p1192: “thron” — “thrown” is common (2174; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …med name. Across three volumes, the novel traces Mansell’s duplicity and betrayals, the misfo…
+            - book.json summary: …sell’s duplicity and betrayals, the misfortunes of Miss Byron and Major Belford, and t…
+            - book.json summary: …f Miss Byron and Major Belford, and the eventual exposure of Mansell’s schemes and reconciliation of th…
+            - book.json omitted_from_reading: … page, the List of Subscribers, and the title pages and printer’s imprints o…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: delmore-roberts v1 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 4, quote-balance 15, verse-joins 1, accents 4, rare-forms 2, serial-commas 4 — tools@2bded100e 2026-12-24

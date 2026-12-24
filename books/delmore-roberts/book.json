@@ -1,0 +1,124 @@
+{
+ "id": "delmore-roberts",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Delmore, or Modern Friendship",
+ "subtitle": "A Novel",
+ "short_title": "Delmore",
+ "authors": [
+  {
+   "name": "Margaret Wade Roberts",
+   "sort": "Roberts, Margaret Wade"
+  }
+ ],
+ "place": "London",
+ "publisher": "Printed for the Author, and Sold by R. Faulder",
+ "year": 1806,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "England (Castle of Melrose, London, Dover), France, Russia, and Italy",
+ "period": "Early 19th century (c. 1800s)",
+ "subjects": [
+  "nineteenth-century fiction",
+  "Regency fiction",
+  "friendship",
+  "society novel"
+ ],
+ "summary": "Published in three volumes in London in 1806 by R. Faulder for the author, Mrs. Margaret Wade Roberts, “Delmore, or Modern Friendship” follows Lord Henry Delmore from the Castle of Melrose and London society to France, Russia, and Italy. Trusted by his father, the Marquis of Melrose, and his circle, Delmore forms a close friendship with Captain Mansell, an ambitious companion who secretly schemes against him while Delmore falls in love with Maria Lascelles, the daughter of an impoverished Italian noblewoman living in England under an assumed name. Across three volumes, the novel traces Mansell’s duplicity and betrayals, the misfortunes of Miss Byron and Major Belford, and the eventual exposure of Mansell’s schemes and reconciliation of the Delmore and Dorville families. The three original volumes are combined here into a single digital edition.",
+ "source": {
+  "ia_identifier": "delmoreormodernf01robe",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 255, 256, 257, 258, 259],
+  "items": [
+   {
+    "ia_identifier": "delmoreormodernf01robe",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 255, 256, 257, 258, 259],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "delmoreormodernf02robe",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 92, 93, 212, 213, 259, 260, 261, 262, 263],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "delmoreormodernf03robe",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 253, 254, 255, 256, 257],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The printer’s imprint facing Volume I’s title page, the List of Subscribers, and the title pages and printer’s imprints of Volumes II and III are in the JSON only.",
+ "notes_on_text": [
+  "Published in three volumes in London in 1806 (“Printed for the Author, and Sold by R. Faulder, New Bond-Street”); combined here into a single digital volume with Volumes I, II, and III as parts.",
+  "Because direct model drafting triggered an automated recitation filter on fifty pages in Volume II (p1024–p1045, p1062–p1070, and p1154–p1172), those leaves were drafted via the OCR fallback workflow (local Tesseract OCR corrected against the scan images by Gemini Pro), and all 713 transcribed leaves were proofread independently by Gemini Flash and blind-judged by Gemini Pro.",
+  "Early nineteenth-century spellings, punctuation, and running quotation marks have been preserved as printed (including the author’s slip “Dunstan” for Thomas Becket at Volume II, p. 236). In Volume I, page 171 (p0189) is misnumbered “179” in the original printing. Nineteen unmistakable printer’s errors confirmed on magnified scan crops (such as “sprightliliness”, “exultiug”, “fuffused”, and “ntmost”) are marked in the JSON and corrected in the reading editions."
+ ],
+ "keep_hyphens": [
+  "p0068",
+  "p2025"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer imprint (Volume I)"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0014",
+   "kind": "front",
+   "reading": false,
+   "title": "List of Subscribers"
+  },
+  {
+   "at": "p1009",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2009",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  },
+  {
+   "at": "p2245",
+   "kind": "back",
+   "title": "Additional Subscribers"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0019",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2011",
+   "title": "Volume III"
+  }
+ ]
+}
