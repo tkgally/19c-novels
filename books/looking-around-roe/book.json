@@ -1,0 +1,65 @@
+{
+ "id": "looking-around-roe",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Looking Around",
+ "subtitle": "A Novel",
+ "short_title": "Looking Around",
+ "authors": [
+  {
+   "name": "A. S. Roe",
+   "sort": "Roe, A. S.",
+   "born": 1798,
+   "died": 1886
+  }
+ ],
+ "place": "New York",
+ "publisher": "Carleton",
+ "year": 1865,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New York City and the Hudson Valley",
+ "period": "Mid-19th century",
+ "subjects": [
+  "New York City",
+  "Hudson Valley",
+  "Presbyterian ministry",
+  "guardianship",
+  "courtship",
+  "family"
+ ],
+ "summary": "Published in New York by Carleton in 1865, Looking Around is a novel by the American writer A. S. (Azel Stevens) Roe (1798–1886), set in New York City and the Hudson Valley. On a June night in Manhattan, the Rev. Robert Ransom of Woodburn befriends a runaway boy, William Randolph Herbert, takes him into his parsonage, and later helps place him with the New York merchant Robert Stanley. After Stanley dies, his daughter Evaline and her fortune pass under the guardianship of the speculator Mr. Blanchard at his country estate of Woodbend, overseen by his cousin Mrs. Jemima Richards. Alongside Dr. Ransom’s ministry in Woodburn, the story follows Evaline’s struggle against Blanchard’s designs and her reunion with William, closing with the author’s note promising a sequel.",
+ "source": {
+  "ia_identifier": "lookingaroundnov00roeaiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "ornaments": [
+  "p0006-1",
+  "p0007-1"
+ ],
+ "omitted_from_reading": "The publisher’s advertisement leaf facing the title page (p0006) is in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1865 first edition (New York: Carleton).",
+  "Two hundred and ninety-seven leaves (p0009–p0055, p0058–p0080, and p0090–p0316) were drafted via local Tesseract OCR with scan-verified Gemini Pro corrections (ocr_fallback.py) after an automated recitation filter intervened during direct drafting; all 311 leaves were independently verified letter-by-letter against the scans by Gemini Flash, with disagreements adjudicated blindly by Gemini Pro.",
+  "Sixty-seven unmistakable printer’s errors (26 wrong, turned, transposed, or dropped letters and words such as “bnt,” “aud,” “commou,” “honse,” “exereise,” “undersfand,” “shówn,” “becausè,” “lóver,” “barbarains,” “judgmenty,” and “Mr. Jemima” for “Mrs. Jemima”; 3 doubled words; 2 full stops set for commas; and 36 missing, stray, or mismatched quotation marks, including six continuation paragraphs of multi-paragraph speeches and letters on p0031, p0084, p0085, p0274, p0276, and p0277 supplied with opening quotation marks under modern convention) are corrected and recorded in the JSON. Period American spellings and usages (such as honor, parlor, labor, neighbor, to-day, to-night, to-morrow, any how, every thing, any thing, some one, good bye, mattrass, panneling, whippowils, and would’nt) and original punctuation are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "advertisements",
+   "title": "A. S. Roe’s Popular Novels"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  }
+ ]
+}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 8]]"}
-{"find": "8 LOOKING AROUND.\n\n", "replace": ""}
-{"find": "to me if you will consent,", "replace": "[[cont]] to me if you will consent,"}
-{"find": "“Do.you think", "replace": "“Do you think"}
-{"find": "“T do indeed.”", "replace": "“I do indeed.”"}
-{"find": "“T have not Mr.", "replace": "“I have not Mr."}
-{"find": "“T do madam.”", "replace": "“I do madam.”"}
-{"find": "“Tt shall be ready in a few minutes.”;", "replace": "“It shall be ready in a few minutes.”"}
-{"find": "announcement of histitle", "replace": "announcement of his title"}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 248]]"}
-{"find": "248 LOOKING AROUND.\n\n", "replace": ""}
-{"find": "\n\neasy for many", "replace": "\n\n[[cont]] easy for many"}
-{"find": "how that works.", "replace": "how <i>that</i> works."}
-{"find": "build up your church", "replace": "build up <i>your</i> church"}
-{"find": "wide open.” ‘", "replace": "wide open.”"}
-{"find": "able-openly", "replace": "able openly"}
-{"find": "“« You know", "replace": "“You know"}
-{"find": "“T tell you", "replace": "“I tell you"}

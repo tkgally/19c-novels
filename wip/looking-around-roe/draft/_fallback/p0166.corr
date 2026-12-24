@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 162]]"}
-{"find": "162 LOOKING AROUND.\n\n", "replace": ""}
-{"find": "happy scenes", "replace": "[[cont]]happy scenes"}
-{"find": "eye,a single", "replace": "eye, a single"}
-{"find": "doing this, and afraid of saying that,", "replace": "doing <i>this</i>, and afraid of saying <i>that</i>,"}
-{"find": "‘come for,”", "replace": "‘come for.’”"}

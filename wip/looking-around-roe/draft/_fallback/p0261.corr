@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 257]]"}
-{"find": "LOOKING AROUND. 257\n\n", "replace": ""}
-{"find": "\n\nhave plenty", "replace": "\n\n[[cont]] have plenty"}
-{"find": "‘by your leave.”", "replace": "‘by your leave.’”"}
-{"find": "“Tt is a common", "replace": "“It is a common"}
-{"find": "“Ts it a right", "replace": "“Is it a right"}
-{"find": "know as. much", "replace": "know as much"}
-{"find": "“T have heard", "replace": "“I have heard"}
-{"find": "“TI fear it is true,”", "replace": "“I fear it is true,”"}
