@@ -12,6 +12,6 @@ Built by `tools/build_site.py` into `_site/` and deployed to Cloudflare by `.git
 | `authors.html` | novels grouped alphabetically by author surname (written once more than 30 novels are published) | `authors[0].sort` |
 | `about.html`, `json-format.html` | project explanation, editorial rules, Display settings, and JSON schema | `site/about.md`, `site/json-format.md` |
 | `books/<id>/…` | novel index page (`index.html`), reading pages (`01.html`…), `<id>.json`, `images/` | `books/<id>/` |
-| GitHub Releases (`book-<id>`) | `<id>-v<N>.epub` and `<id>-v<N>.odt` uploaded and removed from `_site/` by `tools/releases.py` so the site stays small (Cloudflare: 100,000 files, none over 25 MiB) | `_site/` during Actions build |
+| GitHub Releases (`book-<id>`) | `<id>-v<N>.epub` and `<id>-v<N>.odt` uploaded and removed from `_site/` by `tools/releases.py` so the site stays small (Cloudflare currently allows 100,000 files, none over 25 MiB; Tom expects to be able to raise the file limit by changing his hosting plan, and Gemini should tell him if the deploy workflow warns that the site has passed 90,000 files) | `_site/` during Actions build |
 
 Each novel line in the lists shows `<cite>Short Title</cite>, Author (Year)` and on the second line `<span class="meta">Setting · Period</span>`.

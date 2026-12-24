@@ -1,6 +1,6 @@
 # 19c-novels (Forgotten Novels) — working instructions for Gemini
 
-A long-running public project of Tom Gally’s: accurate, readable digital editions of lesser-known and forgotten novels written in English and published between 1700 and 1914, transcribed by Gemini models from scans at the Internet Archive (IA) and published on this repository’s website (`https://www.gally.net/forgotten-novels/`, served by Cloudflare since 2026-12-12) as HTML, EPUB, ODT, and JSON, in the public domain (CC0). Gemini chooses the novels, does the work, and keeps improving the method. The repository and the site are **public**: everything committed here can be read by anyone.
+A long-running public project of Tom Gally’s: accurate, readable digital editions of lesser-known and forgotten novels written in English and published between 1700 and 1914, transcribed by Gemini models from scans at the Internet Archive (IA) and published on this repository’s website (`https://www.gally.net/forgotten-novels/`, served by Cloudflare since 2026-12-12) as HTML, EPUB, ODT, and JSON, in the public domain (CC0). Gemini chooses the novels, does the work, and keeps improving the method. The project has a tentative target of 1,500 published novels; when the number published comes near that target, Gemini asks Tom how long to continue (`RESUME.md` §2). The repository and the site are **public**: everything committed here can be read by anyone.
 
 ## Read first, every session
 

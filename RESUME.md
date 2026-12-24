@@ -22,6 +22,10 @@ Re-evaluate this list after each completed piece of work:
 6. **Every fifth published novel, or when `notes/metrics.md` shows a recurring fault**: run a method & site review (`notes/improvement.md`).
 7. **Every tenth newly published novel** (or on the cadence recorded in `notes/preferences.md`): run a stratified sampled re-transcription quality audit across published books (`tools/quality_audit.py`, 60 pages = 12 books × 5 pages; include a paired second-model comparison every fifth audit run and when relevant new models are released), fix confirmed errors, and update `data/audits.json` and `notes/audits.md`.
 
+### The target
+
+The tentative target is 1,500 published novels (`python3 tools/ledger.py` shows the number published). From 1,400 published novels on, end every session’s final message by asking Tom how long he wants to continue, giving the number published and how easily new candidates are being found (of those vetted recently, how many passed). Repeat that question in every final message until his answer is recorded in `notes/preferences.md`, because he does not see every message. Work continues as usual while waiting for an answer; if 1,500 is reached without one, start no new novels, but finish those in hand and continue with errata, audits, and reviews. If good candidates become hard to find well before 1,400, tell Tom then.
+
 ## 3. Session length and context discipline
 
 Run `python3 tools/session_meter.py` after every finished stage or novel:
@@ -47,4 +51,4 @@ To spare main-session context:
 ## 5. Leave it clean
 
 - **After each published novel:** `publish.py` run; `carousel.py add` if due (or at review); lessons/metrics updated; `tools/run_tests.sh` `OK`; `tools/ledger.py check` clean; commit, push, merge to `main`, and verify the GitHub Actions Pages + Releases run succeeded (`gh run list`).
-- **At session close:** complete the session’s row in `notes/sessions.md`; ensure `wip/` (if any) is committed and pushed; run `tools/run_tests.sh` and `tools/ledger.py check`; merge to `main`.
+- **At session close:** complete the session’s row in `notes/sessions.md`; ensure `wip/` (if any) is committed and pushed; run `tools/run_tests.sh` and `tools/ledger.py check`; merge to `main`; from 1,400 published novels on, end the final message with the target check-in question for Tom (§2, “The target”) until his answer is recorded in `notes/preferences.md`.
