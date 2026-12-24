@@ -1,0 +1,101 @@
+{
+ "p0012": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "How are his bills. to be",
+   "replace": "How are his bills to be",
+   "draft": "re his bills. to be",
+   "verified": "re his bills to be",
+   "context": "d your son’s Oxford debts have brought affairs to a crisis! How are his bills. to be honoured?” ⏎  ⏎ “By Jove!” angrily exclaimed the Baronet, “you "
+  }
+ ],
+ "p0075": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the solemn stillness",
+   "replace": "the solemu stillness",
+   "draft": "the solemn stillness",
+   "verified": "the solemu stillness",
+   "context": "n the house, the old clock cheerfully chimed on in spite of the solemn stillness around. ⏎  ⏎ The funeral was attended by a numerous circle of t"
+  }
+ ],
+ "p0167": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Professionally, eh?”? asked Drum.",
+   "replace": "“Professionally, eh?” asked Drum.",
+   "draft": "onally, eh?”? asked Drum.",
+   "verified": "onally, eh?” asked Drum.",
+   "context": "I say, where are you going now, Shuff?” ⏎  ⏎ “To see a place.” ⏎  ⏎ “Professionally, eh?”? asked Drum. ⏎  ⏎ “Well—yes—no—not exactly—a little business on my own accou"
+  }
+ ],
+ "p1074": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "due time reached Sea Cove.",
+   "replace": "due time reached. Sea Cove.",
+   "draft": "time reached Sea Cove.",
+   "verified": "time reached. Sea Cove.",
+   "context": "finding his uncle continued well, he left Kemberton, and in due time reached Sea Cove. ⏎  ⏎ He did not notice that Mrs. Plumley had quite forgotten hi"
+  }
+ ],
+ "p1125": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "and no mistake.”",
+   "replace": "and no mistake.’",
+   "draft": " no mistake.”",
+   "verified": " no mistake.’",
+   "context": "gal adviser, I am satisfied that they are the right people, and no mistake.” ⏎  ⏎ “Very well, then if that be the case, I ⏎ "
+  }
+ ],
+ "p1202": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“M<sc>y</sc> J<sc>ournal</sc>, R.C.",
+   "replace": "[[center]] “M<sc>y</sc> J<sc>ournal</sc>, <sc>r.c.</sc>",
+   "draft": "“M<sc>y</sc> J<sc>ournal</sc>, R.C.",
+   "verified": "[[center]] “M<sc>y</sc> J<sc>ournal</sc>, <sc>r.c.</sc>",
+   "context": " selected the old copybook, and read the following pages:— ⏎  ⏎ “M<sc>y</sc> J<sc>ournal</sc>, R.C. ⏎  ⏎ [[right]] “January, 18—. ⏎  ⏎ “Now that I am in the wilderness"
+  }
+ ],
+ "p2028": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "thought as-how ’twas",
+   "replace": "thought as how ’twas",
+   "draft": "thought as-how ’twas",
+   "verified": "thought as how ’twas",
+   "context": "[[page 20]] ⏎  ⏎ [[cont]]Bridgeton—“Thos. Hams, grocer”—and she thought as-how ’twas a very purty name, and her then and there said if ’twere a "
+  }
+ ],
+ "p2200": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "said the househeeper, the",
+   "replace": "said the housekeeper, the",
+   "draft": "id the househeeper, the",
+   "verified": "id the housekeeper, the",
+   "context": "caused quite a commotion in the servants’ hall. ⏎  ⏎ “Dear me,” said the househeeper, the worthy Mrs. Humphry. “How sing’lar ’tis, when one event hap"
+  }
+ ],
+ "p2225": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "you and 1, won’t we?",
+   "replace": "you and I, won’t we?",
+   "draft": "you and 1, won’t we?",
+   "verified": "you and I, won’t we?",
+   "context": "ummond’s hand, and said— ⏎  ⏎ “Drummond, we will work together, you and 1, won’t we?” ⏎ "
+  }
+ ]
+}
