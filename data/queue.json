@@ -5767,9 +5767,11 @@
    "images": 615,
    "setting": "England and northern Britain / Scotland",
    "period": "Early 18th century (1715 Jacobite rising)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-23: original English novel by Edward Kimber (1719–1769), first published anonymously in 1755 (London: Printed for R. Baldwin, 2 vols., first ed.; full title The Life and Adventures of James Ramble, Esq; Interspersed, with the Various Fortunes of Certain Noble Personages Deeply Concerned in the Northern Commotions in the Year 1715). Complete 800 ppi Internet Archive Eighteenth Century microfilm scans of Harvard College Library copies (_jp2.zip present for both; 307+308 = 615 images): Vol. I pp. [1]–289 ending cleanly with “The END of VOL. I.” (duplicate exposures of pp. 54–55 at leaves 69–70 and pp. 85–86 at leaves 102–103, zero missing pages, zero Delete leaves); Vol. II pp. [1]–300 ending cleanly with “The END.” (zero gaps, zero Delete leaves; 0/18 bad OCR slices in both vols., middle prose sampled and readable). Not in Project Gutenberg (/tmp/novels/vetting/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, Chawton House, or Penn Online Books Page. Open Library (OL2695506W) and Google Search (incl. quoted-phrase and Garland/Broadview/Oxford/Routledge reprint checks) show only 1755 and 1770 London editions, subscription ECCO, and Gale ECCO Print Editions POD scan replicas, with no post-1914 reset print edition or free digital reading text. Edward Kimber (1719–1769) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "slug": "rencontre-gwynn",

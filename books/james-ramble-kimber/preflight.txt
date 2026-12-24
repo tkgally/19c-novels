@@ -1,0 +1,129 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (13)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0041: …over, they pro-|ceded to the be… (hyphen removed; check)
+            - hyphen join at p0049: …tion to his as-|sertions that i… (hyphen removed; check)
+            - hyphen join at p0078: …f from her dum-|pish groans, an… (hyphen removed; check)
+            - hyphen join at p0081: … present blind-|ed his eyes wit… (hyphen removed; check)
+            - hyphen join at p0249: …hole set of oc-|currences too p… (hyphen removed; check)
+            - hyphen join at p0272: …ness and large-|ness of the apa… (hyphen removed; check)
+            - hyphen join at p0273: …aking and foam-|ing upon the sh… (hyphen removed; check)
+            - hyphen join at p1060: …in their under-|standings, too … (hyphen removed; check)
+            - hyphen join at p1095: … home the trea-|sures of the <i… (hyphen removed; check)
+            - hyphen join at p1119: …e. Strange fan-|tastick passion… (hyphen removed; check)
+            - hyphen join at p1147: …h friendly fra-|ternity cannot … (hyphen removed; check)
+            - hyphen join at p1156: … and honest un-|dertakings, mak… (hyphen removed; check)
+            - (and 77 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (5)] folios: printed page numbers that break the sequence
+            - p0015: page 2 after page 4 (p0005)
+            - p0275: page 254 after page 257 (p0274)
+            - p0276: page 249 after page 254 (p0275)
+            - p0277: page 260 after page 249 (p0276)
+            - p1009: page 2 after page 289 (p0306)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (4)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0289: unclosed “ (next block does not continue quotation): 'IN our return to Ware-Hall, we had very little conversation,'
+            - p1025: unclosed “ (next block does not continue quotation): 'We had got about twelve Miles from Edinburgh, when, at some '
+            - p1059: unclosed “ (next block does not continue quotation): '“I have been thinking, gentlemen, for sometime, with no litt'
+            - p1094: unclosed “ (next block does not continue quotation): 'No accident befel us in our journey, which was beguiled by t'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0007: 'We make further progress in our learning—Acquire the Greek tongue—A wo'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[look (18)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0055: opening in full capitals ('MY courage would support me no longer; a'); most chapters open in small capitals
+            - p0062: opening in full capitals ('HORTENSIUS, a widower, who possessed an '); most chapters open in small capitals
+            - p0073: opening in full capitals ('BY the time Goodman had finished this st'); most chapters open in small capitals
+            - p0080: opening in full capitals ('IT was now about one o’clock at noon, wh'); most chapters open in small capitals
+            - p0086: opening in full capitals ('MY comrade and I, overjoyed with our tre'); most chapters open in small capitals
+            - p0093: opening in full capitals ('THE first salutation over, an additional'); most chapters open in small capitals
+            - p0104: opening in full capitals ('AT the close of the evening, we took our'); most chapters open in small capitals
+            - p0222: opening in full capitals ('REST never lull’d me to repose the remai'); most chapters open in small capitals
+            - p0289: opening in full capitals ('IN our return to Ware-Hall, we had very '); most chapters open in small capitals
+            - p1008: opening in full capitals ('IN the evening we entered the antient ci'); most chapters open in small capitals
+            - p1085: opening in full capitals ('MR <i>Parr</i>, our worthy surgeon, afte'); most chapters open in small capitals
+            - p1166: opening in full capitals ('HIS grace, during every day of our journ'); most chapters open in small capitals
+            - p1225: opening in full capitals ('WE were so happy, by mixing as little as'); most chapters open in small capitals
+            - p1230: opening in full capitals ('WE continued some weeks after our return'); most chapters open in small capitals
+            - p1241: opening in full capitals ('WE left my man in the charge of all our '); most chapters open in small capitals
+            - p1248: opening in full capitals ('NOT many minutes afterwards, the governo'); most chapters open in small capitals
+            - p1270: opening in full capitals ('WE were now ready to depart, to the deli'); most chapters open in small capitals
+            - p1302: opening in full capitals ('AT length the wish’d for hour was told, '); most chapters open in small capitals
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p1129: verse continued from p1128: stanzas before [4] | here [13] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0000, p0002, p0003, p0004, p0005, p0006…); à (p0057)
+            - eclaircissement: eclaircissement (p1168); éclaircissement (p1109)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (37)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0022: “slating” — “slanting” is common (51; a letter dropped or transposed?)
+            - p0044: “anther” — “another” is common (11993; a letter dropped or transposed?)
+            - p0051: “neighbouriug” — “neighbouring” is common (447)
+            - p0096: “reered” — “revered” is common (141; a letter dropped or transposed?)
+            - p0111: “engaing” — “engaging” is common (424; a letter dropped or transposed?)
+            - p0126: “rapes” — “grapes” is common (104; a letter dropped or transposed?)
+            - p0136: “onamented” — “ornamented” is common (214; a letter dropped or transposed?)
+            - p0180: “concieve” — “conceive” is common (552; a letter dropped or transposed?)
+            - p0180: “percieving” — “perceiving” is common (628; a letter dropped or transposed?)
+            - p0186: “villians” — “villains” is common (116; a letter dropped or transposed?)
+            - p0213: “asistance” — “assistance” is common (1955; a letter dropped or transposed?)
+            - p0213: “whieh” — “which” is common (106219)
+            - p0214: “influenc” — “influence” is common (2864; a letter dropped or transposed?)
+            - p0241: “preposessed” — “prepossessed” is common (68; a letter dropped or transposed?)
+            - p0251: “elaps” — “elapse” is common (87; a letter dropped or transposed?)
+            - p0264: “posessed” — “possessed” is common (2147; a letter dropped or transposed?)
+            - p0275: “strem” — “stream” is common (1216; a letter dropped or transposed?)
+            - p0275: “sheperd” — “shepherd” is common (128; a letter dropped or transposed?)
+            - p0276: “maims” — “maxims” is common (106; a letter dropped or transposed?)
+            - p0301: “iritate” — “irritate” is common (59; a letter dropped or transposed?)
+            - p1032: “rooked” — “crooked” is common (88; a letter dropped or transposed?)
+            - p1041: “embraeed” — “embraced” is common (470)
+            - p1057: “quere” — “queer” is common (588; a letter dropped or transposed?)
+            - p1118: “veuture” — “venture” is common (887)
+            - p1126: “unwholsome” — “unwholesome” is common (46; a letter dropped or transposed?)
+            - p1159: “acknowledgmeuts” — “acknowledgments” is common (126)
+            - p1212: “unintelligble” — “unintelligible” is common (116; a letter dropped or transposed?)
+            - p1220: “cpatain” — “captain” is common (1513; a letter dropped or transposed?)
+            - p1230: “occuring” — “occurring” is common (56; a letter dropped or transposed?)
+            - p1237: “captial” — “capital” is common (877; a letter dropped or transposed?)
+            - p1244: “amunition” — “ammunition” is common (112; a letter dropped or transposed?)
+            - p1246: “govenor” — “governor” is common (652; a letter dropped or transposed?)
+            - p1249: “eflection” — “reflection” is common (1306; a letter dropped or transposed?)
+            - p1255: “snfficient” — “sufficient” is common (2391)
+            - p1264: “peices” — “pieces” is common (853; a letter dropped or transposed?)
+            - p1299: “posessor” — “possessor” is common (285; a letter dropped or transposed?)
+            - p1304: “placc” — “place” is common (14683)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (2)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0288: “you The” in …aper, we will leave with you The farmer was somet…
+            - p1205: “between Our” in …m the former connections between Our worthy parents,…
+[ look (2)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p1241: “Knt. of” in …guel de Salvalatra, Knt. of the order of C…
+            - p1252: “and. seeing” in …nce happened to me, and. seeing me all attenti…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: james-ramble-kimber v1 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 5, quote-balance 4, contents 1, openings 18, verse-joins 1, accents 2, rare-forms 37, missing-stop 2, lowercase-after-stop 2 — tools@d688203c0 2026-12-24

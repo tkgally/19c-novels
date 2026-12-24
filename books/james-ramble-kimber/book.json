@@ -1,0 +1,97 @@
+{
+ "id": "james-ramble-kimber",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "The Life and Adventures of James Ramble, Esq.",
+ "subtitle": "Interspersed, with the various Fortunes of certain noble Personages Deeply concerned in the Northern Commotions in the Year 1715. From his own Manuscript.",
+ "short_title": "James Ramble",
+ "authors": [
+  {
+   "name": "Edward Kimber",
+   "sort": "Kimber, Edward",
+   "born": 1719,
+   "died": 1769
+  }
+ ],
+ "place": "London",
+ "publisher": "Printed for R. Baldwin",
+ "year": 1755,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "England and northern Britain / Scotland",
+ "period": "Early 18th century (1715 Jacobite rising)",
+ "subjects": [
+  "1715 Jacobite rising",
+  "England",
+  "Scotland",
+  "memoirs"
+ ],
+ "summary": "First published anonymously in 1755, this two-volume novel by Edward Kimber is presented as the manuscript memoirs of James Ramble, a gentleman whose life becomes intertwined with noble families involved in the 1715 Jacobite rising in northern Britain and Scotland. Following Ramble from his rural childhood and education through travels in England, Edinburgh, the Scottish borders, and later service abroad, the narrative combines domestic episodes, adventures, and the political fortunes of his companions.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-life-and-adventures-_kimber-edward_1755_1",
+  "contributor": "Internet Archive (microfilm of Harvard College Library copies)",
+  "hidden_leaves": [1, 13, 69, 70, 101, 102],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-life-and-adventures-_kimber-edward_1755_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [1, 13, 69, 70, 101, 102],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-life-and-adventures-_kimber-edward_1755_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [1],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "keep_hyphens": ["p0228", "p0257"],
+ "omitted_from_reading": "The Harvard College Library bookplate leaves, the blank verso of Volume I’s contents, two duplicate microfilm exposures in Volume I (pp. 54–55 and 84–85), the title page of Volume II, and the printed tables of contents are in the JSON only (or excluded as duplicates/blanks).",
+ "notes_on_text": [
+  "Printed with the long s (ſ), which is transcribed as s. Bottom-of-page catchwords, running headers, and printer’s signatures are omitted.",
+  "Volume I p0112 (printed p. 95) was drafted via local Tesseract OCR with Gemini Pro JSONL corrections against the scan after hitting an automated recitation filter.",
+  "Two pages in Volume I are misnumbered in the original print: p0275 is printed 254 (for 258), and p0276 is printed 249 (for 259).",
+  "Nine unmistakable printer’s errors and damaged-type spots (marked [[corr …]]) were corrected after checking the scan (p0025, p0092, p0180 ×3, p0181, p1049, p1206, and p1228)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0006",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents (Volume I)"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0014",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1008",
+   "title": "Volume II"
+  }
+ ]
+}
