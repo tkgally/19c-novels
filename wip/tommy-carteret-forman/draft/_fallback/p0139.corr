@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 123]]"}
+{"find": "TOMMY FINDS A FELLOW 123\n\n", "replace": ""}
+{"find": "at all in the way", "replace": "[[cont]]at all in the way"}
+{"find": "for T have forgotten", "replace": "for I have forgotten"}
+{"find": "mare oyer to Jared", "replace": "mare over to Jared"}

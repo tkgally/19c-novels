@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 311]]"}
+{"find": "I COME BETWEEN 311\n\n", "replace": ""}
+{"find": "\n\nfar too lazy", "replace": "\n\n[[cont]] far too lazy"}
+{"find": "you're safe.”", "replace": "you’re safe.”"}
+{"find": "danger-signal— or a thing", "replace": "danger-signal—or a thing"}

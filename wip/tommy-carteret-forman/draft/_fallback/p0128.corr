@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 112]]"}
+{"find": "112 TOMMY CARTERET\n\n", "replace": ""}
+{"find": "smells and thinking", "replace": "[[cont]]smells and thinking"}
+{"find": "and ‘Tommy found", "replace": "and Tommy found"}
+{"find": "queries —did not", "replace": "queries—did not"}
+{"find": "a closemouthed, silent", "replace": "a close-mouthed, silent"}
+{"find": "tall, closegrowing hedge", "replace": "tall, close-growing hedge"}

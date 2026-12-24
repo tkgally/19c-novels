@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 303]]"}
+{"find": "WHAT OLD TOMMY DOES 303\n\n", "replace": ""}
+{"find": "\n\nsure that we need", "replace": "\n\n[[cont]] sure that we need"}
+{"find": "good—yvery strong", "replace": "good—very strong"}
+{"find": "T have no doubt", "replace": "I have no doubt"}

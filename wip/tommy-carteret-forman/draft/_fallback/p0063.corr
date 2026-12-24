@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nTOMMY DOES NOT FAIL 47\n\n", "replace": "[[page 47]]\n\n"}
+{"find": "croak. His eyes", "replace": "[[cont]] croak. His eyes"}
+{"find": "interloper. ‘You don’t", "replace": "interloper. “You don’t"}
+{"find": "said he. ‘God knows", "replace": "said he. “God knows"}
+{"find": "boy though he is?", "replace": "boy though he is——”"}
+{"find": "whisper. ‘‘No, you", "replace": "whisper. “No, you"}
+{"find": "Iam glad old Tommy", "replace": "I am glad old Tommy"}
+{"find": "appears to be my party.”", "replace": "appears to be <i>my</i> party.”"}

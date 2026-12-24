@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 231]]"}
+{"find": "MARIANA KEEPS HER WORD 231\n\n", "replace": ""}
+{"find": "turned me out", "replace": "[[cont]] turned me out"}
+{"find": "I took it.’", "replace": "I took it.”"}
+{"find": "window—‘how", "replace": "window—“how"}
+{"find": "She said, “We're", "replace": "She said, ‘We’re"}
+{"find": "I tell you I won’t leave", "replace": "I tell you I <i>won’t</i> leave"}
+{"find": "I'll come to you", "replace": "I’ll come to you"}
+{"find": "“T said she came", "replace": "“I said she came"}
+{"find": "‘She kept her word", "replace": "“She kept her word"}
+{"find": "what you're thinking.", "replace": "what you’re thinking."}

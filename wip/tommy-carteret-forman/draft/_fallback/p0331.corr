@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 309]]"}
+{"find": "CHAPTER XXIII I Come Brerween Waren Yr Laven anp LEAN", "replace": "# Chapter XXIII\n\n[[subtitle]] I Come Between When Ye Laugh and Lean"}
+{"find": "La nuit porte conseil.", "replace": "<i>La nuit porte conseil</i>."}
+{"find": "“T wither the rose and I spoil the song, And death is not strong to save—\n\nFor I shall creep while your mourners weep, And wait for you in your grave.”", "replace": "<verse>\n“I wither the rose and I spoil the song,\nAnd death is not strong to save—\nFor I shall creep while your mourners weep,\nAnd wait for you in your grave.”\n</verse>"}
+{"find": "peace— tranquillity—courage", "replace": "peace—tranquillity—courage"}
+{"find": "curtains— a sweet", "replace": "curtains—a sweet"}
+{"find": "early— before either", "replace": "early—before either"}
+{"find": "\n\n309\n", "replace": "\n"}

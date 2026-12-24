@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 242]]"}
+{"find": "CHAPTER XVII Srpyz Buckies on Her Armour", "replace": "# Chapter XVII\n\n[[subtitle]] Sibyl Buckles on Her Armour"}
+{"find": "Comine out of", "replace": "C<sc>oming</sc> out of"}
+{"find": "to her. ‘You are such", "replace": "to her. “You are such"}
+{"find": "“T have news", "replace": "“I have news"}
+{"find": "“News you'll be glad", "replace": "“News you’ll be glad"}
+{"find": "“Tf it’s about", "replace": "“If it’s about"}
+{"find": "““you may spare", "replace": "“you may spare"}
+{"find": "youdo. Ishould", "replace": "you do. I should"}
+{"find": "‘‘and drive about", "replace": "“and drive about"}
+{"find": "\n\n242", "replace": ""}

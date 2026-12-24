@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 296]]"}
+{"find": "296 TOMMY CARTERET\n\n", "replace": ""}
+{"find": "\n\nunder hypnotic control,", "replace": "\n\n[[cont]] under hypnotic control,"}
+{"find": "went to— only that", "replace": "went to—only that"}
+{"find": "“Tm coming!", "replace": "“I’m coming!"}
+{"find": "\n\n12?\n", "replace": "\n"}

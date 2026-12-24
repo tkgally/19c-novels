@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 310]]"}
+{"find": "310 TOMMY CARTERET\n\n", "replace": ""}
+{"find": "\n\nthe leaves and turf,", "replace": "\n\n[[cont]] the leaves and turf,"}
+{"find": "came to him— Sibyl,", "replace": "came to him—Sibyl,"}
+{"find": "No! ‘Tommy", "replace": "No! Tommy"}
+{"find": "“T’m the early bird,", "replace": "“I’m the early bird,"}
+{"find": "“T am not a worm!”", "replace": "“I am <i>not</i> a worm!”"}
+{"find": "“T hope everybody", "replace": "“I hope everybody"}
+{"find": "exception,’ said", "replace": "exception,” said"}
+{"find": "“ajter he has", "replace": "“<i>after</i> he has"}
+{"find": "“T think so,”", "replace": "“I think so,”"}

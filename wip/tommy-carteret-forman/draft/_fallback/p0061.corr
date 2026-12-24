@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nTOMMY DOES NOT FAIL 45\n\n", "replace": "[[page 45]]\n\n"}
+{"find": "“T do not——”", "replace": "“I do not——”"}
+{"find": "he said. ‘No, I’m", "replace": "he said. “No, I’m"}
+{"find": "“T didn’t know,”", "replace": "“I didn’t know,”"}
+{"find": "coolness —this", "replace": "coolness—this"}
+{"find": "unconcern?”’ The", "replace": "unconcern?” The"}
+{"find": "he said. ‘There was", "replace": "he said. There was"}
+{"find": "“T mean this,”", "replace": "“I mean this,”"}
+{"find": "\n\n”\n", "replace": "\n"}

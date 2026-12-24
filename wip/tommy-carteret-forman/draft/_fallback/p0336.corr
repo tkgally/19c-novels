@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 314]]"}
+{"find": "314 TOMMY CARTERET\n\n", "replace": ""}
+{"find": "to go through, but I’ll be a blackguard no longer.\n\nLepers should herd by themselves. I'll go away again,\n\nor you must go back to town. I will not go on seeing ou.”", "replace": "[[cont]] to go through, but I’ll be a blackguard no longer. Lepers should herd by themselves. I’ll go away again, or you must go back to town. I will not go on seeing you.”"}
+{"find": "dear!”’ said she,", "replace": "dear!” said she,"}
+{"find": "‘‘I do not know", "replace": "“I do not know"}
+{"find": "T have been", "replace": "I have been"}
+{"find": "“ve no hope", "replace": "“I’ve no hope"}
+{"find": "Maybe Thad at", "replace": "Maybe I had at"}
+{"find": "‘IT come between when ye laugh and lean, I burn in the tears ye weep:\n\nI am there when ye wake in the gray day-break From the gold of a lovers’ sleep.\n\nI wither the rose and I spoil the song, And death is not strong to save—\n\nFor I shall creep while your mourners weep, And wait for you in your grave.’", "replace": "<verse>\n‘I come between when ye laugh and lean,\nI burn in the tears ye weep:\nI am there when ye wake in the gray day-break\nFrom the gold of a lovers’ sleep.\nI wither the rose and I spoil the song,\nAnd death is not strong to save—\nFor I shall creep while your mourners weep,\nAnd wait for you in your grave.’\n</verse>"}
+{"find": "“Tt’s like that,", "replace": "“It’s like that,"}
+{"find": "It'll wait", "replace": "It’ll wait"}
+{"find": "Oh, T’d rather", "replace": "Oh, I’d rather"}

@@ -9,7 +9,7 @@ Eligibility: re-checked 2026-12-23:
 - Rule 5: Published before 1914; Justus Miles Forman (1875–1915) died more than 70 years ago.
 
 ## Status
-Stage reached: Stage 1 (scan verified, Drive cached, images cropped, draft batches prepared) | Next step: Stage 2 (Pro drafting)
+Stage reached: Stage 2 complete (365/365 drafted, normalized, 15 Flash verify batches prepared) | Next step: Stage 3 (Flash verify)
 
 ## Page map
 - `p0000`: IA colour card (`hidden_leaves`)
@@ -62,6 +62,7 @@ Scan check: all 10 contact sheets (`sheet-01.jpg`–`sheet-10.jpg`), pixel-exten
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | 1. Gatekeeping & prep | 2026-12-23 | `carteret` | 376 scanned / 365 to transcribe (`p0005`–`p0369`) | Eligibility re-verified; all 10 contact sheets + 18 full leaves + pixel-extent check clean except single-leaf top tear on `p0209`/`p0210` (coordinator approved `[[gap]]`/`[[supplied]]`); Drive cache + colour crops prepared |
+| 2. Draft + fallback | 2026-12-24 | Gemini Pro | 365/365 (16 direct + 349 `ocr_fallback.py`) | `batch-01`/`batch-02` hit recitation filter after 16 pages (`p0005`–`p0018`, `p0020`–`p0021`); remaining 349 leaves pre-OCR’d with parallel `OMP_THREAD_LIMIT=1` Tesseract and corrected by Pro in 11 chunks (`task-01`–`task-11`), `ocr_fallback.py apply` 0 skipped patches; `check-draft` 365/365; `normalize.py` changed 1 file; 15 Flash verify batches prepared |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

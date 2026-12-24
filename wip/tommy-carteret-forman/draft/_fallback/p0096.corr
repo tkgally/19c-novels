@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n80 TOMMY CARTERET\n\nand made lights", "replace": "[[page 80]]\n\n[[cont]] and made lights"}
+{"find": "at his writingtable,", "replace": "at his writing-table,"}
+{"find": "“TI want you to know", "replace": "“I want you to know"}
+{"find": "“Now you are a dear", "replace": "“Now you <i>are</i> a dear"}

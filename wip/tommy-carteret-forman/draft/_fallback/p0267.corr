@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 247]]"}
+{"find": "SIBYL AND HER ARMOUR 247\n\n", "replace": ""}
+{"find": "was in the drawing-room", "replace": "[[cont]] was in the drawing-room"}
+{"find": "I'll just go up", "replace": "I’ll just go up"}
+{"find": "Yes, it is a fine day", "replace": "Yes, it <i>is</i> a fine day"}
+{"find": "you may talk that over", "replace": "you may talk <i>that</i> over"}
+{"find": "“Tl get up", "replace": "“I’ll get up"}
+{"find": "kiss you ina moment.", "replace": "kiss you in a moment."}
+{"find": "“Tf you’re fishing,”", "replace": "“If you’re fishing,”"}
+{"find": "goldenbrown one,", "replace": "golden-brown one,"}

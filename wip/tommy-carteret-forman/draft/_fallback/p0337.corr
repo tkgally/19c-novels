@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 315]]"}
+{"find": "I COME BETWEEN 315\n\n", "replace": ""}
+{"find": "\n\nhands together", "replace": "\n\n[[cont]] hands together"}
+{"find": "this—she would", "replace": "this—<i>she</i> would"}
+{"find": "coincidence. She said", "replace": "coincidence. <i>She</i> said"}

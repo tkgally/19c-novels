@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nTOMMY DOES NOT FAIL 59\n\n", "replace": "[[page 59]]\n\n"}
+{"find": "to me of your digging", "replace": "[[cont]] to me of your digging"}
+{"find": "this facer. “Good bye, “Tommy CARTERET.”", "replace": "this facer.\n\n[[right]] “Good bye,\n\n[[right]] “T<sc>ommy</sc> C<sc>arteret</sc>.”"}
+{"find": "in that,’ he said. ‘It might", "replace": "in that,” he said. “It might"}

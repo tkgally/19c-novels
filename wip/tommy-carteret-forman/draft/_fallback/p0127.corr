@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 111]]"}
+{"find": "CHAPTER IX Tommy Frnps A Feitiow in Eayet LAnp", "replace": "# Chapter IX\n[[subtitle]] Tommy Finds a Fellow in Egypt Land"}
+{"find": "I am firmly convinced", "replace": "I <sc>am</sc> firmly convinced"}
+{"find": "\n\n11\n", "replace": "\n"}

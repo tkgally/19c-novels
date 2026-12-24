@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 117]]"}
+{"find": "TOMMY FINDS A FELLOW 117\n\n", "replace": ""}
+{"find": "even if it’s only", "replace": "[[cont]]even if it’s only"}
+{"find": "“T must confess,”", "replace": "“I must confess,”"}
+{"find": "young Tommy, “‘is not", "replace": "young Tommy, “is not"}
+{"find": "I am ‘Thomas Carteret", "replace": "I am Thomas Carteret"}
+{"find": "nodded. ‘Thank you!”", "replace": "nodded. “Thank you!”"}
+{"find": "“TJ wish to be", "replace": "“I wish to be"}
+{"find": "younger man. “T do not", "replace": "younger man. “I do not"}
+{"find": "against his\n\n”\n", "replace": "against his\n"}

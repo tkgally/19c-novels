@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 133]]"}
+{"find": "A WENCH WITH CALLING EYES 133\n\n", "replace": ""}
+{"find": "“““Hfe cometh not,’ she said. She said: ‘I am aweary, aweary— I would that I were dead.’’’", "replace": "<verse>\n“‘He cometh not,’ she said.\nShe said: ‘I am aweary, aweary—\nI would that I were dead.’”\n</verse>"}
+{"find": "same woman. ‘Tell me about her.", "replace": "same woman. Tell me about her."}
+{"find": "“T can’t tell things,”", "replace": "“I can’t tell things,”"}
+{"find": "“TI haven’t a tongue.", "replace": "“I haven’t a tongue."}
+{"find": "“T reckon she—cared", "replace": "“I reckon she—cared"}
+{"find": "“Tyeckon,” said Mariana", "replace": "“I reckon,” said Mariana"}

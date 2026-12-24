@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nMARIANA SAYS GOOD-BYE 343\n\na few steps", "replace": "[[page 343]]\n\n[[cont]] a few steps"}
+{"find": "she said—after all", "replace": "she said—“after all"}
+{"find": "“Ts she—still", "replace": "“Is she—still"}
+{"find": "room?” ‘Tommy", "replace": "room?” Tommy"}
+{"find": "“___An’ so I’m through!”", "replace": "“—An’ so I’m through!”"}
+{"find": "venomously. ‘‘Hyuh", "replace": "venomously. “Hyuh"}
+{"find": "whisper. ‘‘What", "replace": "whisper. “What"}
+{"find": "going to— leave", "replace": "going to—leave"}
+{"find": "“TI reckon it’ll", "replace": "“I reckon it’ll"}
+{"find": "said. ‘Yes, I am a-goin’", "replace": "said. “Yes, I <i>am</i> a-goin’"}

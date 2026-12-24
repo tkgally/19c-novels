@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n64 TOMMY CARTERET\n\n", "replace": "[[page 64]]\n\n"}
+{"find": "shall be left alone", "replace": "[[cont]] shall be left alone"}
+{"find": "you must laugh! Home!", "replace": "you must laugh! <i>Home!</i>"}
+{"find": "“T have written", "replace": "“I have written"}
+{"find": "for all this too, I know.", "replace": "for all this too, <i>I</i> know."}
+{"find": "“Tt shall be to me,", "replace": "“It shall be to me,"}

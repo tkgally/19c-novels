@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n40 TOMMY CARTERET\n\n", "replace": "[[page 40]]\n\n"}
+{"find": "light or uncertain", "replace": "[[cont]] light or uncertain"}
+{"find": "Yousee,” said old Tommy", "replace": "You see,” said old Tommy"}
+{"find": "smile, ‘‘you see, I’m", "replace": "smile, “you see, I’m"}
+{"find": "“Tittle Tommy!” said he, shaking a melancholy head. ‘Little Tommy!", "replace": "“<i>Little Tommy!</i>” said he, shaking a melancholy head. “<i>Little Tommy!</i>"}
+{"find": "pram. J remember", "replace": "p’ram. I remember"}
+{"find": "indignantly. ‘And her eyes", "replace": "indignantly. “And her eyes"}
+{"find": "they’re darkbrown—bronze.””", "replace": "they’re dark-brown—bronze.”"}
+{"find": "“JT was—er—speaking", "replace": "“I was—er—speaking"}
+{"find": "laughing. ‘‘Nobody, governor.", "replace": "laughing. “Nobody, governor."}

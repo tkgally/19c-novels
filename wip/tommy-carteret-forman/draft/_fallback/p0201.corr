@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nNIGHT ON HALF-BREED HILL 183\n\nTommy’s left", "replace": "[[page 183]]\n\n[[cont]] Tommy’s left"}
+{"find": "“T told you to go!”", "replace": "“I told you to go!”"}
+{"find": "“You'll never get him alive!’’ she said, “and you'll have", "replace": "“You’ll never get him alive!” she said, “and you’ll have"}
+{"find": "begin, you— you—cowards!”” Tommy", "replace": "begin, you—you—cowards!” Tommy"}
+{"find": "for you! Won't you go?”", "replace": "for you! <i>Won’t</i> you go?”"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 299]]"}
+{"find": "WHAT OLD TOMMY DOES 299\n\n", "replace": ""}
+{"find": "\n\nhad begun to bore", "replace": "\n\n[[cont]] had begun to bore"}
+{"find": "charm.’”’ But", "replace": "charm.” But"}
+{"find": "“Tf only——’ ete.,", "replace": "“If only——” etc.,"}
+{"find": "and [noticed", "replace": "and I noticed"}

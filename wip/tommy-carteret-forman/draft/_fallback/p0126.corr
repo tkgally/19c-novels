@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 110]]"}
+{"find": "110 TOMMY CARTERET\n\n", "replace": ""}
+{"find": "hat off all the time", "replace": "[[cont]]hat off all the time"}
+{"find": "I wonder— I wonder", "replace": "I wonder—I wonder"}
+{"find": "“T reckon he had", "replace": "“I reckon he had"}
+{"find": "“T reckon he did", "replace": "“I reckon he did"}
+{"find": "“JT wonder what?”", "replace": "“I wonder what?”"}
+{"find": "“T don’t care,” she said. ‘What", "replace": "“I don’t care,” she said. “What"}
+{"find": "“T didn’t want", "replace": "“I didn’t want"}
+{"find": "defiance. “JT wanted", "replace": "defiance. “I wanted"}
+{"find": "look at you,” she said at last, shaking her head. ‘‘He’ll", "replace": "look at <i>you</i>,” she said at last, shaking her head. “He’ll"}
+{"find": "“T want him to come again, him to come again.”\n\n”? she said. “I want", "replace": "“I want him to come again,” she said. “I want him to come again.”"}

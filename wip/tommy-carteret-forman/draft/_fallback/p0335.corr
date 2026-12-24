@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 313]]"}
+{"find": "I COME BETWEEN 313\n\n", "replace": ""}
+{"find": "\n\narm. ‘They were", "replace": "\n\n[[cont]] arm. They were"}
+{"find": "“T shall answer", "replace": "“I shall answer"}
+{"find": "she. said.", "replace": "she said."}
+{"find": "“TI cannot stop", "replace": "“I cannot stop"}
+{"find": "“TI cannot unsay", "replace": "“I cannot unsay"}
+{"find": "but——_ Oh, Sib, Sib, you know!", "replace": "but—— Oh, Sib, Sib, <i>you</i> know!"}
+{"find": "answer me. You know, dear.”", "replace": "answer me. <i>You</i> know, dear.”"}
+{"find": "“Tf only I were a man", "replace": "“If only I were a man"}
+{"find": "what Iam.", "replace": "what I am."}

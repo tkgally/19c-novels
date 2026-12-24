@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 195]]"}
+{"find": "THE LAST DAYS OF CARTER 195\n\n", "replace": ""}
+{"find": "You wouldn’.", "replace": "[[cont]] <i>You</i> wouldn’."}
+{"find": "J know a man", "replace": "<i>I</i> know a man"}
+{"find": "thought: Well,", "replace": "thought—— Well,"}
+{"find": "to’call her", "replace": "to call her"}
+{"find": "‘Twenty-three!", "replace": "Twenty-three!"}

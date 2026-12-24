@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 295]]"}
+{"find": "“BRIG O’ DREAD” 295\n\n", "replace": ""}
+{"find": "\n\nwords again,", "replace": "\n\n[[cont]] words again,"}
+{"find": "disheveled,", "replace": "dishevelled,"}
+{"find": "Tommy, T think,", "replace": "Tommy, I think,"}
+{"find": "scent? ‘Tommy’s eyes", "replace": "scent? Tommy’s eyes"}
+{"find": "“QOn’y—come!”", "replace": "“On’y—come!”"}
+{"find": "“Why not?” said Tommy", "replace": "“<i>Why not?</i>” said Tommy"}
+{"find": "stare. “Why not?” and", "replace": "stare. “<i>Why not?</i>” and"}
+{"find": "“You'll come?", "replace": "“You’ll come?"}

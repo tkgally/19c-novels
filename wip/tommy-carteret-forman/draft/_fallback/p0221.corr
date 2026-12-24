@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 203]]"}
+{"find": "CHAPTER XV Tue REAPING OF THE WHIRLWIND", "replace": "# Chapter XV\n\n[[subtitle]] The Reaping of the Whirlwind"}
+{"find": "A man’s", "replace": "A <sc>man’s</sc>"}
+{"find": "(Ill wager", "replace": "(I’ll wager"}
+{"find": "realises what zs on", "replace": "realises what <i>is</i> on"}
+{"find": "‘To-morrow", "replace": "To-morrow"}
+{"find": "rise.as awful,", "replace": "rise as awful,"}
+{"find": "weddingmarch", "replace": "wedding-march"}
+{"find": "Carteret 2nd— alias", "replace": "Carteret 2nd—alias"}
+{"find": "\n\n203", "replace": ""}

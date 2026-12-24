@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nJIMMY AND I MAKE A JOURNEY 333\n\nful, dog-like", "replace": "[[page 333]]\n\n[[cont]] ful, dog-like"}
+{"find": "friends of his,", "replace": "friends of <i>his</i>,"}
+{"find": "I left ° Jimmy", "replace": "I left Jimmy"}
+{"find": "breath, “‘yes,", "replace": "breath, “yes,"}
+{"find": "that she was", "replace": "that <i>she</i> was"}

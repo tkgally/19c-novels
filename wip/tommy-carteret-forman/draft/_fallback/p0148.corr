@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 132]]"}
+{"find": "CHAPTER X A WeEnc# witH Catiine EyEs", "replace": "# Chapter X\n[[subtitle]] A Wench with Calling Eyes"}
+{"find": "Manrtiana, of the", "replace": "M<sc>ariana</sc>, of the"}
+{"find": "strange lights— green", "replace": "strange lights—green"}
+{"find": "again, softly— under", "replace": "again, softly—under"}
+{"find": "\n\n132\n", "replace": "\n"}

@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 253]]"}
+{"find": "SIBYL AND HER ARMOUR 253\n\n", "replace": ""}
+{"find": "Eliot looked at", "replace": "[[cont]] Eliot looked at"}
+{"find": "Arabella! So sweet", "replace": "Arabella! <i>So</i> sweet"}
+{"find": "only Friday ?—Three", "replace": "only Friday?—Three"}
+{"find": "I’m —less—pretty", "replace": "I’m—less—pretty"}
+{"find": "think he'll think so?", "replace": "think he’ll think so?"}
+{"find": "as— we do,", "replace": "as—we do,"}
+{"find": "No, no! We'll save", "replace": "No, no! We’ll save"}
+{"find": "Do you? —Oh, we shall", "replace": "Do you?—Oh, we shall"}

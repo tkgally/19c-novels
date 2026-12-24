@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nMARIANA SAYS GOOD-BYE 345 ¢\n\nupon my honour,", "replace": "[[page 345]]\n\n[[cont]] upon my honour,"}
+{"find": "at itsend.", "replace": "at its end."}
+{"find": "\n\nENVOY\n\nAnp here,", "replace": "\n\n## Envoy\n\nA<sc>nd</sc> here,"}
