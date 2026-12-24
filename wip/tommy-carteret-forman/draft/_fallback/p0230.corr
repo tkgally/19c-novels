@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 212]]"}
-{"find": "212 TOMMY CARTERET\n\n", "replace": ""}
-{"find": "Tommy Carteret. “Couldn’t", "replace": "[[cont]] Tommy Carteret. “Couldn’t"}
-{"find": "“You're a miserable", "replace": "“You’re a miserable"}
-{"find": "envelope. ‘The message", "replace": "envelope. The message"}
-{"find": "“John Hartwell died last night in street. Heart failure. Come. ARABELLA CROWLEY.”", "replace": "<blockquote>\n“John Hartwell died last night in street. Heart failure. Come. A<sc>rabella</sc> C<sc>rowley</sc>.”\n</blockquote>"}
-{"find": "wagonwheel", "replace": "wagon-wheel"}

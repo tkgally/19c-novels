@@ -5739,9 +5739,11 @@
    "images": 376,
    "setting": "United States (New York) and England / rural retreat",
    "period": "Early 20th century (c. 1900s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-23: original English novel by Justus Miles Forman (1875–1915), published in 1905 (New York: Doubleday, Page & Company, 1 vol., first ed., illustrated by H. H. Foley). Complete 300 ppi Library of Congress scan on Internet Archive (tommycarteretnov00form_jp2.zip, 376 images; leaf-to-page offset check confirms zero missing pages and zero Delete leaves across pp. [3]–347, 26 chapters + Envoy, with the three 2-leaf unnumbered insertions at pp. 176–177, 240–241, and 248–249 corresponding to the three interior plates alongside the frontispiece; middle prose sampled and readable). Not in Project Gutenberg (/tmp/pg_catalog.csv; PG hosts Jason, The Quest, and The Island of Enchantment, not Tommy Carteret), Standard Ebooks, English Wikisource (only Book Review Digest 1905 mention), or Faded Page; Penn Online Books Page links only to HathiTrust page images. Open Library (OL13409476W / OL45899846W) and Google Search (incl. quoted-phrase search) show only 1905 editions, no post-1914 reset print edition or free digital reading text. Justus Miles Forman (1875–1915) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-23"
+   "started": "2026-12-23",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "slug": "james-ramble-kimber",

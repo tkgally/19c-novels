@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 3]]"}
-{"find": "CHAPTER I\n\nTse Two Tommirs\n\nwatching these young people", "replace": "# Chapter I\n\n[[subtitle]] The Two Tommies\n\n“I <sc>find</sc> nothing dull, Henry,” said Miss Vyse, “in watching these young people"}
-{"find": "Imean.", "replace": "I mean."}
-{"find": "man with a woman!", "replace": "man with a <i>woman</i>!"}
-{"find": "‘‘Who said", "replace": "“Who said"}
-{"find": "‘I was not.", "replace": "“I was not."}
-{"find": "\n\n‘| FIND nothing dull, Henry,” said Miss Vyse, “in\n\n3", "replace": ""}

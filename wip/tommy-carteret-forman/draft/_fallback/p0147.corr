@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 131]]"}
-{"find": "TOMMY FINDS A FELLOW 131\n\n", "replace": ""}
-{"find": "bore him farther away", "replace": "[[cont]]bore him farther away"}
-{"find": "“Forty —fifty!”", "replace": "“Forty—fifty!”"}
-{"find": "“‘Here’s to good Old Yale!\n\nDrink her down, Drink her down!”", "replace": "<verse>\n“Here’s to good Old Yale!\nDrink her down,\nDrink her down!”\n</verse>"}
-{"find": "at the cabin door,\n", "replace": "at the cabin door.\n"}

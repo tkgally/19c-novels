@@ -1,0 +1,105 @@
+{
+ "id": "tommy-carteret-forman",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Tommy Carteret",
+ "subtitle": "A Novel",
+ "short_title": "Tommy Carteret",
+ "authors": [
+  {
+   "name": "Justus Miles Forman",
+   "sort": "Forman, Justus Miles",
+   "born": 1875,
+   "died": 1915
+  }
+ ],
+ "place": "New York",
+ "publisher": "Doubleday, Page & Company",
+ "year": 1905,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New York City, southern Illinois, Geneva, and Long Island Sound",
+ "period": "Early twentieth century (c. 1905)",
+ "subjects": [
+  "American fiction",
+  "New York society",
+  "Self-exile",
+  "Supernatural"
+ ],
+ "summary": "Justus Miles Forman (1875–1915), an American novelist and playwright who later died in the sinking of the RMS Lusitania, published this novel in March 1905. On the night of a New York ball, young Tommy Carteret takes the blame for his father’s affair to spare the elder man’s life and accepts exile under an assumed name in the backwoods of southern Illinois (“Egypt”). There he becomes entangled with Mariana Canfield, a local woman whose marriage to him ends in violence during a thunderstorm. Returning east after a year in Europe, Tommy tries to rebuild his life beside Long Island Sound with Sibyl Eliot, only to be haunted by Mariana’s apparition until his friends intervene.",
+ "source": {
+  "ia_identifier": "tommycarteretnov00form",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   375
+  ]
+ },
+ "frontispiece": "p0008-1",
+ "ornaments": [
+  "p0009-1"
+ ],
+ "omitted_from_reading": "The half-title, the list of other books by the author, the printed table of contents, and the list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "First published in March 1905 by Doubleday, Page & Company (New York). The Library of Congress copy digitized here includes the four colour plates by H. H. Foley (the frontispiece and three interior plates facing pp. 176, 240, and 248) and the Doubleday, Page & Company device on the title page.",
+  "A small top-edge paper tear on a single leaf (p0209–p0210, printed pp. 191–192) removes approximately three to four words on line 1 of each side (shown as […] in the reading editions and marked as a gap in the JSON) and grazes one word on line 2 of p0209 (supplied from context as “embarrassment”). No alternate scan of the 1905 edition was available on the Internet Archive to supply the missing words.",
+  "Seven unmistakable printer’s errors confirmed on the scan are marked as corrections (p0104, p0216, p0257, p0263, p0264, p0298, and p0323).",
+  "Because direct drafting triggered automated recitation filters on most leaves, 349 of the 365 transcribed leaves (p0019 and p0022–p0369) were drafted via local Tesseract OCR corrected against the scans by Gemini Pro via JSONL patches, then proofread independently by Gemini Flash and blind-judged by Gemini Pro alongside the rest of the book."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "front",
+   "reading": true,
+   "title": "Dedication"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "reading": false,
+   "title": "Illustrations"
+  },
+  {
+   "at": "p0017",
+   "kind": "part",
+   "title": "Book I. The Night of the Devereuxs’ Ball"
+  },
+  {
+   "at": "p0077",
+   "kind": "part",
+   "title": "Book II. The Land of Egypt"
+  },
+  {
+   "at": "p0243",
+   "kind": "part",
+   "title": "Book III. That Which Followed Tommy"
+  }
+ ]
+}
