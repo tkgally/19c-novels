@@ -1,0 +1,132 @@
+{
+  "id": "maids-of-honour-williams",
+  "version": 1,
+  "date": "2026-12-24",
+  "title": "Maids of Honour",
+  "subtitle": "A Tale of the Court of George I",
+  "short_title": "Maids of Honour",
+  "authors": [
+    {
+      "name": "Robert Folkestone Williams",
+      "sort": "Williams, Robert Folkestone",
+      "born": 1805,
+      "died": 1872
+    }
+  ],
+  "place": "London",
+  "publisher": "Henry Colburn",
+  "year": 1845,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "London (St. James’s Palace, Hampton Court, and Richmond)",
+  "period": "Early 18th century (reign of George I, 1714–1727)",
+  "subjects": [
+    "George I",
+    "British court",
+    "Maids of Honour",
+    "historical fiction",
+    "London"
+  ],
+  "summary": "Published anonymously in 1845 with a dedication signed “Frank Ranelagh” by the English historian and novelist Robert Folkestone Williams (c. 1805–1872), Maids of Honour is a historical novel set at the court of George I. It follows Mary Lepel and her fellow Maids of Honour—Mary Bellenden, Sophy Howe, and Fanny Meadows—through their introduction to St. James’s Palace, Hampton Court, and Richmond amid the rivalries of the King, the Prince and Princess of Wales, the South Sea Bubble, Jacobite intrigues, and literary and aristocratic figures including Alexander Pope, Lady Mary Wortley Montagu, Sir Robert Walpole, and Lord Hervey. Originally published in three volumes, the novel is presented here as a single combined edition.",
+  "source": {
+    "ia_identifier": "maidsofhonourtal01will",
+    "contributor": "University of Illinois Urbana-Champaign (Vols. I–II); Princeton University (Vol. III)",
+    "hidden_leaves": [
+      0,
+      321,
+      322,
+      323,
+      324,
+      325
+    ],
+    "items": [
+      {
+        "ia_identifier": "maidsofhonourtal01will",
+        "first_leaf": "p0000",
+        "hidden_leaves": [
+          0,
+          321,
+          322,
+          323,
+          324,
+          325
+        ],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "maidsofhonourtal02will",
+        "first_leaf": "p1000",
+        "hidden_leaves": [
+          0,
+          337,
+          338,
+          339,
+          340,
+          341
+        ],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "maidshonouratal03willgoog",
+        "first_leaf": "p2000",
+        "hidden_leaves": [
+          0
+        ],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The title pages and imprint versos of Volumes II and III are in the JSON only.",
+  "notes_on_text": [
+    "Originally published in three volumes, combined here into a single digital volume with each volume’s chapter numbering preserved under its Volume heading.",
+    "Nineteenth-century British spellings and punctuation (including forms such as “shew”, “canvass”, and “wont” without apostrophe on the title page) are retained as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p1007",
+      "kind": "front",
+      "reading": false,
+      "title": "Front Matter (Volume II)"
+    },
+    {
+      "at": "p2005",
+      "kind": "front",
+      "reading": false,
+      "title": "Front Matter (Volume III)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0013",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1009",
+      "title": "Volume II"
+    },
+    {
+      "before": "p2007",
+      "title": "Volume III"
+    }
+  ],
+  "keep_hyphens": [
+    "p0246",
+    "p1158"
+  ]
+}
