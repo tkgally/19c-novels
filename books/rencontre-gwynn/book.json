@@ -1,0 +1,89 @@
+{
+ "id": "rencontre-gwynn",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "The Rencontre: Or, Transition of a Moment",
+ "subtitle": "A Novel, in a Series of Letters",
+ "short_title": "The Rencontre",
+ "authors": [
+  {
+   "name": "Albinia Gwynn",
+   "sort": "Gwynn, Albinia"
+  }
+ ],
+ "place": "Dublin",
+ "publisher": "Messrs. Price, White, Moncrieffe, Jenkin, Beatty, Burton, Exshaw, Parker, Byrne, and Cash",
+ "year": 1785,
+ "volumes": 2,
+ "edition_statement": "Dublin edition, in two volumes",
+ "setting": "England",
+ "period": "1780s",
+ "subjects": [
+  "epistolary novel",
+  "family relations",
+  "marriage",
+  "English country society"
+ ],
+ "summary": "Published anonymously “By a Lady” in 1785 and attributed to Albinia Gwynn, The Rencontre is a two-volume epistolary novel set in late eighteenth-century England. Maria Belville, neglected by her mother in favour of her vain sister Harriet, is forced into an unhappy marriage with Mr. Mordant after Lord Frederick Alston—betrothed to Harriet—falls in love with Maria and leaves for the continent. Through letters exchanged among Maria, her confidante Louisa Fermor, Harriet, Lord Frederick, Charles Seymour, and Caroline Temple, the novel follows Maria’s endurance of her husband’s misconduct, her flight into poverty in London, and an unexpected chance meeting that alters her prospects.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-rencontre-or-trans_gwynn-albinia_1785_1",
+  "contributor": "Internet Archive (Eighteenth Century collection / British Museum copy)",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-rencontre-or-trans_gwynn-albinia_1785_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-rencontre-or-trans_gwynn-albinia_1785_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title page of Volume II is in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously “By a Lady” in 1785 and attributed to Albinia Gwynn (Halkett & Laing; ESTC T69359). This edition is transcribed from the 1785 two-volume Dublin printing, in which Volume II continues the pagination of Volume I (pp. [123]–255 following pp. [1]–120).",
+  "Eighteenth-century long s (ſ) is transcribed as modern s, while the author’s and printer’s spellings (such as “surprize,” “cloaths,” “expences,” “intreaties,” “chearful,” “inchanting,” and “Maynard’s” / “Maynerd’s”), capitals, and punctuation are kept as printed. Catchwords, printer’s signatures, running titles, and drop-head titles are omitted.",
+  "Twenty-three unmistakable printer’s errors (dropped letters at margins, turned or wrong sorts, and a stray closing quotation mark on p. 130) are corrected in the reading editions and recorded with the printed reading in the JSON.",
+  "A folded lower-right corner on Volume II, p. 151 (p1030) obscures a few letters at the ends of the last two lines; “m” in “co[m]pliments” and “rmer,” in “my cha[rmer,]” have been supplied from context and marked in the text.",
+  "Seventy pages triggered an automated recitation filter during direct drafting (p0016, p0023, p0047–p0051, p0054–p0076, p0103, p0107, p0109, p0112, p0121–p0126, p1026–p1050, p1075, p1111, and p1122–p1124) and were drafted via local OCR corrected against the scan by Gemini Pro before the standard independent second-pass verification and blind judging."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0008",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ]
+}

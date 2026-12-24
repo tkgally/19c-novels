@@ -24,7 +24,7 @@
   "Southern Song dynasty",
   "historical fiction"
  ],
- "summary": "Set in China in the final years of the Southern Song dynasty, this historical novel follows the fall of the imperial capital of Hangzhou (Hancheyu-fu) and the last resistance of the Song court against Kublai Khan’s Mongol forces. Alongside military and political intrigue involving the minister Kyasetao, the loyalist minister Liusuyfa, the officer Thanghin, and Liusuyfa’s daughter Liusyeyun, the narrative draws on European sinological sources to depict Chinese customs, religion, courts, and maritime warfare, supplemented by extensive historical endnotes.",
+ "summary": "Set in China in the final years of the Southern Song dynasty, this historical novel follows the fall of the imperial capital of Hangzhou (Hancheyu-fu) and the last resistance of the Song court against Kublai Khan’s Mongol forces. Alongside military and political intrigue involving the minister Kyatsetao, the loyalist minister Luseufu, the officer Tkanghia, and Luseufu’s daughter Luseynah, the narrative draws on European sinological sources to depict Chinese customs, religion, courts, and maritime warfare, supplemented by extensive historical endnotes.",
  "source": {
   "ia_identifier": "fallofnansoungta01lymb",
   "contributor": "University of Illinois Urbana-Champaign",
@@ -50,8 +50,12 @@
    }
   ]
  },
- "omitted_from_reading": "The Volume I errata slip, the Volume II half-title, and the title pages of Volumes II and III are in the JSON only.",
- "notes_on_text": [],
+ "keep_hyphens": ["p1115"],
+ "omitted_from_reading": "The Volume I errata slip (whose seven corrections are applied in the text), the Volume II half-title, and the later volume title pages are in the JSON only.",
+ "notes_on_text": [
+  "Originally published in three volumes (London: Saunders and Otley, 1846), the novel is presented here as a single reading edition divided into Volume I, Volume II, and Volume III, keeping each volume’s chapter numbering and author’s endnotes.",
+  "The author’s spelling, punctuation, French and Latin quotations, and romanizations of Chinese and Mongol names are preserved as printed. Twenty-five unmistakable printer’s errors (including all seven entries from the tipped-in errata slip in Volume I) are corrected and recorded in the JSON."
+ ],
  "history": [
   {
    "version": 1,
@@ -71,9 +75,14 @@
   },
   {
    "at": "p0019",
-   "kind": "front",
+   "kind": "errata",
    "reading": false,
    "title": "Errata"
+  },
+  {
+   "at": "p0305",
+   "kind": "notes",
+   "title": "Notes to Volume I"
   },
   {
    "at": "p1007",
@@ -82,10 +91,20 @@
    "title": "Front Matter (Volume II)"
   },
   {
+   "at": "p1279",
+   "kind": "notes",
+   "title": "Notes to Volume II"
+  },
+  {
    "at": "p2007",
    "kind": "front",
    "reading": false,
    "title": "Front Matter (Volume III)"
+  },
+  {
+   "at": "p2301",
+   "kind": "notes",
+   "title": "Notes to Volume III"
   }
  ],
  "parts": [
