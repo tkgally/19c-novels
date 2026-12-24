@@ -2,7 +2,7 @@
 
 ## 2026-11-26 (project set-up)
 
-- **Purpose:** a public, open-ended digital-editions project making lesser-known and forgotten novels written in English available to a wider public in readable, reliable formats (HTML web pages, EPUB, ODT, and JSON), dedicated to the public domain (CC0 1.0).
+- **Purpose:** a public, open-ended digital-editions project making lesser-known and forgotten novels written in English available to a wider public in readable, reliable formats (HTML web pages, EPUB, ODT, and JSON), dedicated to the public domain (CC0 1.0). (Updated 2026-12-24: now has a tentative target of 1,500 published novels; see below.)
 - **Site name:** **Forgotten Novels** (`https://tkgally.github.io/19c-novels/`), covering novels published between 1700 and 1914 and echoing Tom’s July 14, 2021 Internet Archive blog post, [“Forgotten Novels of the 19th Century”](https://blog.archive.org/2021/07/14/forgotten-novels-of-the-19th-century/).
 - **Starting seed list:** the fifty 19th-century novels in Tom’s 2021 Internet Archive blog post serve as a starting point **if they still qualify** under the four selection conditions (unlike JATSI in `travel-books`, the blog-post list is not an exemption from the eligibility rules).
 - **Selection conditions (all required):**
@@ -32,6 +32,13 @@
   6. Maintain a running audit log in the repository (`data/audits.json`, `notes/audits.md`) and display the latest error rate, trend, and a short plain explanation of the method on the public About page (`site/about.md` / `tools/build_site.py`).
 - **Sample size and cadence:** **96 pages (12 books × 8 pages)** for Audit #1 (baseline) and **60 pages (12 books × 5 pages)** every 10 newly published novels thereafter (subject to adjustment after Audit #1’s findings, balancing accurate transcriptions and adding more books equally).
 - **Multi-model comparison to probe correlated blind spots:** in Audit #1 and once every five audit runs thereafter (and whenever Google releases relevant new models), re-transcribe using both **Gemini Pro** and a second model/tier (**Gemini Flash**) to compare speed, cost, and accuracy and check for model-specific correlated errors, deciding which model or models to use going forward based on the evidence.
+
+## 2026-12-24 (tentative target and hosting limit)
+
+- **Tentative target:** the project now has a tentative target of 1,500 published novels (previously open-ended).
+- **Checking in near the target:** when the number of published novels starts to approach 1,500, ask Tom how long he wants to continue the project.
+- **No end dates:** do not mention or calculate an end date anywhere in the repository or on the site; Tom will adjust the rate at which novels are added from time to time based on his token budget.
+- **Flexible hosting limit:** treat Cloudflare’s current 100,000-file limit as flexible. Tom expects to be able to raise it by changing his hosting plan, so it is not a reason to stop adding novels or to choose novels with fewer volumes, chapters, or pictures.
 
 ## Questions for Tom
 
