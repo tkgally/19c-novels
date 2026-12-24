@@ -1,0 +1,82 @@
+{
+  "id": "armenians-macfarlane",
+  "version": 1,
+  "date": "2026-12-24",
+  "title": "The Armenians: A Tale of Constantinople",
+  "subtitle": "A Tale of Constantinople",
+  "short_title": "The Armenians",
+  "authors": [
+    {
+      "name": "Charles MacFarlane",
+      "sort": "MacFarlane, Charles",
+      "born": 1799,
+      "died": 1858
+    }
+  ],
+  "place": "London",
+  "publisher": "Saunders and Otley",
+  "year": 1830,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "Constantinople (Pera, the Bosphorus) and the Ottoman Empire",
+  "period": "Early 19th century (c. 1820s)",
+  "subjects": [
+    "Constantinople",
+    "Ottoman Empire",
+    "Armenians",
+    "Phanariot Greeks",
+    "Historical fiction"
+  ],
+  "summary": "Charles MacFarlane (1799–1858), an English travel writer and historian who spent sixteen months in the Ottoman Empire, published this three-volume novel shortly after his travel book Constantinople in 1828. Set in Constantinople and along the Bosphorus during the 1820s, the story follows Constantine Ghika, a young Phanariot Greek prince, and Veronica, the daughter of an Armenian banker, whose secret attachment crosses sectarian and communal lines under Ottoman rule. Each volume concludes with the author’s historical and ethnographic notes.",
+  "source": {
+    "ia_identifier": "armenianstaleofc01macf",
+    "contributor": "University of Illinois Urbana-Champaign",
+    "hidden_leaves": [0, 349, 350, 351, 352, 353],
+    "items": [
+      {
+        "ia_identifier": "armenianstaleofc01macf",
+        "first_leaf": "p0000",
+        "hidden_leaves": [0, 349, 350, 351, 352, 353],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "armenianstaleofc02macf",
+        "first_leaf": "p1000",
+        "hidden_leaves": [0, 345, 346, 347, 348, 349],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "armenianstaleofc03macf",
+        "first_leaf": "p2000",
+        "hidden_leaves": [0, 367, 368, 369, 370, 371],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The title pages and printer’s imprints of Volumes II and III, the half-title to the Volume III notes, and the publisher’s advertisements at the end of Volume III are in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p0009", "kind": "dedication", "title": "Dedication"},
+    {"at": "p0299", "kind": "notes", "title": "Notes to Volume I"},
+    {"at": "p1007", "kind": "front", "reading": false, "title": "Front matter (Volume II)"},
+    {"at": "p1303", "kind": "notes", "title": "Notes to Volume II"},
+    {"at": "p1338", "kind": "back", "reading": false, "title": "Imprint (Volume II)"},
+    {"at": "p2007", "kind": "front", "reading": false, "title": "Front matter (Volume III)"},
+    {"at": "p2317", "kind": "back", "reading": false, "title": "Notes half-title (Volume III)"},
+    {"at": "p2319", "kind": "notes", "title": "Notes to Volume III"},
+    {"at": "p2359", "kind": "advertisements", "reading": false, "title": "Publisher’s advertisements"}
+  ],
+  "parts": [
+    {"before": "p0015", "title": "Volume I"},
+    {"before": "p1009", "title": "Volume II"},
+    {"before": "p2009", "title": "Volume III"}
+  ]
+}
