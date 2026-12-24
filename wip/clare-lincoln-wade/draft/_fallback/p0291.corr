@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 285]]"}
-{"find": "THE ANSWER. 285\n\n", "replace": ""}
-{"find": "CHAPTER XXvV. THE ANSWER.", "replace": "# Chapter XXV.\n\n[[subtitle]] The Answer."}
-{"find": "A WEEK passed.", "replace": "A <sc>week</sc> passed."}
-{"find": "love ' that", "replace": "love that"}
-{"find": "reason.g#Blessed Hope!", "replace": "reason. Blessed Hope!"}
-{"find": "this troubled\n\nQ\n\nworld. R", "replace": "this troubled world."}

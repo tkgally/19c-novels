@@ -1,0 +1,67 @@
+{
+  "id": "clare-lincoln-wade",
+  "version": 1,
+  "date": "2026-12-24",
+  "title": "Clare Lincoln",
+  "subtitle": "A Novel",
+  "short_title": "Clare Lincoln",
+  "authors": [
+    {
+      "name": "Decius S. Wade",
+      "sort": "Wade, Decius S.",
+      "born": 1835,
+      "died": 1905
+    }
+  ],
+  "place": "Cambridge, Mass.",
+  "publisher": "Printed at the Riverside Press",
+  "year": 1876,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Coastal New England",
+  "period": "Mid-to-late 19th century",
+  "subjects": [
+    "New England",
+    "wills and inheritance",
+    "courtroom drama",
+    "family fortunes",
+    "American Civil War"
+  ],
+  "summary": "Set along the Massachusetts coast between Plymouth and Boston from 1840 through the American Civil War and its aftermath, this 1876 novel by Decius S. Wade follows Richard Pembroke, a farmer’s son turned lawyer, and Clare Lincoln, a fisherman’s daughter whose family becomes entangled in a conspiracy to forge a will and seize the Pembroke estate. The story moves from New England to Europe and back to a courtroom trial over the disputed inheritance.",
+  "source": {
+    "ia_identifier": "clarelincolnnove00wade",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 12, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467]
+  },
+  "omitted_from_reading": "The front and back endpapers, the blank leaf before Chapter I, the original cloth spine and cover bound at the back, the library bookplate, and the colour cards are omitted from the reading editions.",
+  "notes_on_text": [
+    "Twenty-five leaves (p0283–p0307, printed pp. 277–301) were blocked by an automated output filter during direct drafting and were prepared using local Tesseract OCR with Gemini Pro JSONL corrections verified against the scan images, followed by independent Gemini Flash proofreading and blind spot judging.",
+    "Five unmistakable printer’s errors were corrected and marked in the text: “delighful” for “delightful” (p. 277, p0283), “earnesly” for “earnestly” (p. 312, p0318), “spead” for “spread” (p. 417, p0423), “tò” for “to” (p. 426, p0432), and a turned “n” printing as “uever” for “never” (p. 451, p0457). The drop-head title above Chapter I (p0013) was omitted from the reading editions."
+  ],
+  "keep_hyphens": ["p0109", "p0429"],
+  "waivers": [
+    {
+      "check": "spacing",
+      "match": "“ Oct. 15, 1775.",
+      "why": "Ditto mark under “Born” in the Bowker Family Record table on p. 438 (p0444), printed as an opening double quotation mark followed by a space."
+    },
+    {
+      "check": "spacing",
+      "match": "“ Dec. 3, 1777.",
+      "why": "Ditto mark under “Born” in the Bowker Family Record table on p. 438 (p0444), printed as an opening double quotation mark followed by a space."
+    }
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-24",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p0008", "kind": "front", "reading": false, "title": "Copyright"},
+    {"at": "p0009", "kind": "contents"},
+    {"at": "p0011", "kind": "dedication"}
+  ]
+}
