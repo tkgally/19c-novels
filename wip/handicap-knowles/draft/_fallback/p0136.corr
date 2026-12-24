@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 134]]"}
+{"find": "134 THE HANDICAP\n\n", "replace": ""}
+{"find": "but all as if", "replace": "[[cont]] but all as if"}
+{"find": "‘Till—one by one,", "replace": "Till—one by one,"}

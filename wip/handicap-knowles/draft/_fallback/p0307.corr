@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 305]]"}
+{"find": "WHEN A WOMAN PLEADS _ 305\n\n", "replace": ""}
+{"find": "take this to Hanton’s;", "replace": "[[cont]] take this to Hanton’s;"}
+{"find": "fetch them wid\n\n_ ye, bring them", "replace": "fetch them wid ye, bring them"}

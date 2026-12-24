@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 130]]"}
+{"find": "130 TB cA NPC lA Pp\n\n", "replace": ""}
+{"find": "approaching duty yawned", "replace": "[[cont]] approaching duty yawned"}
+{"find": "‘sOh, blessed is the man whose sins The Lord hath covered o’er; And the transgressions of whose life Remembered are no more’’", "replace": "<verse>\n“Oh, blessed is the man whose sins\nThe Lord hath covered o’er;\nAnd the transgressions of whose life\nRemembered are no more”\n</verse>"}

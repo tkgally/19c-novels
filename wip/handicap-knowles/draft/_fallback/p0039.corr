@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nDINNY’S TREAT 37\n\nyou?”", "replace": "[[page 37]]\n\n[[cont]] you?”"}
+{"find": "‘No, I", "replace": "“No, I"}
+{"find": "abides,” his", "replace": "abides,’” his"}
+{"find": "“T’m afraid", "replace": "“I’m afraid"}
+{"find": "won't be", "replace": "won’t be"}
+{"find": "« She'll be", "replace": "“She’ll be"}
+{"find": "so you'll have", "replace": "so you’ll have"}
+{"find": "there,’ he", "replace": "there,” he"}

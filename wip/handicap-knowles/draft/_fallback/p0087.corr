@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nThe VICTORY of SURRENDER 8%\n\nthe dead", "replace": "[[page 85]]\n\n[[cont]] the dead"}
+{"find": "heart. ‘Bide", "replace": "heart. “Bide"}
+{"find": "“we'll hae", "replace": "“we’ll hae"}
+{"find": "«Yes, like", "replace": "“Yes, like"}
+{"find": "used to,’ he", "replace": "used to,” he"}
+{"find": "used to,’ Margaret", "replace": "used to,” Margaret"}
+{"find": "«“Ye'll hae", "replace": "“Ye’ll hae"}
+{"find": "“T’ll tak’", "replace": "“I’ll tak’"}
+{"find": "“we'll sing", "replace": "“we’ll sing"}
+{"find": "¢« After Thy lovingkindness, Lord Have mercy upon me; For Thy compassions great blot out All mine iniquity.’”’", "replace": "<verse>\n“‘After Thy lovingkindness, Lord\nHave mercy upon me;\nFor Thy compassions great blot out\nAll mine iniquity.’”\n</verse>"}

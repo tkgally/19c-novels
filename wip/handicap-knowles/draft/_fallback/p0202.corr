@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n200 THE HANDICAP\n\ndid not", "replace": "[[page 200]]\n\n[[cont]] did not"}
+{"find": "yawn,", "replace": "yawn."}
+{"find": "onhis", "replace": "on his"}
+{"find": "his vistors", "replace": "his vistor’s"}
+{"find": "thinkin’ 0’ the", "replace": "thinkin’ o’ the"}
+{"find": "« That,”", "replace": "“That,”"}
+{"find": "Ainslie?”’ moving", "replace": "Ainslie?” moving"}
+{"find": "for,’ acknowledged", "replace": "for,” acknowledged"}
+{"find": "“that’s speerits,in yon bottle, Mr,", "replace": "“that’s <i>speerits</i>, in yon bottle, Mr."}
+{"find": "what it\n\nis,", "replace": "what it is,"}

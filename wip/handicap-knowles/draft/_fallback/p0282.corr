@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n280 DHE HANDICAP\n\nlager,", "replace": "[[page 280]]\n\n[[cont]]lager,"}
+{"find": "John Collinses,\n\n”\n\nan’\n\n,”\n\n, came from a quiet but most genial looking man in the corner.\n\n«“Ye're repeatin’, Andra", "replace": "John Collinses, an’——”\n\n“Ye’re repeatin’, Andra’,” came from a quiet but most genial looking man in the corner."}
+{"find": "«] dinna’ like them,”", "replace": "“I dinna’ like them,”"}
+{"find": "We're indebted", "replace": "We’re indebted"}
+{"find": "a generic term, Moderator,’", "replace": "a <i>generic</i> term, Moderator,”"}
+{"find": "“aterm that covers", "replace": "“a term that covers"}
+{"find": "Dr. Leitch—* but that’s", "replace": "Dr. Leitch—“but that’s"}

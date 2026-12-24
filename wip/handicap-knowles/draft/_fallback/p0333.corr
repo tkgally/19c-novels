@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 331]]"}
+{"find": "XXIV AN HEIR BY HONOUR BOUND", "replace": "# XXIV\n[[subtitle]] An Heir by Honour Bound"}
+{"find": "ORA was at the door, gazing down the N street. The sun was setting, and she\n\nknew it was time", "replace": "NORA was at the door, gazing down the street. The sun was setting, and she knew it was time"}
+{"find": "inthe foundry.", "replace": "in the foundry."}
+{"find": "\n\n33%", "replace": ""}

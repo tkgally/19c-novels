@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 301]]"}
+{"find": "WHEN A WOMAN PLEADS _ 301\n\n", "replace": ""}
+{"find": "« Sartin sure,”", "replace": "“Sartin sure,”"}
+{"find": "vultures,’ Nora", "replace": "vultures,” Nora"}
+{"find": "tense— “especially", "replace": "tense—“especially"}
+{"find": "“T was at Hanton’s last night,’", "replace": "“I was at Hanton’s last night,”"}
+{"find": "« They have a little boy,", "replace": "“They have a little boy,"}
+{"find": "I think —some", "replace": "I think—some"}
+{"find": "father >—do you know,", "replace": "father?—do you know,"}

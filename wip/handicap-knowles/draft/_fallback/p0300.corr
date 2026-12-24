@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 298]]"}
+{"find": "298 THEME AN DI CAP\n\n", "replace": ""}
+{"find": "suggested reconciliation", "replace": "[[cont]] suggested reconciliation"}
+{"find": "adjourned szue die.", "replace": "adjourned <i>sine die</i>."}
+{"find": "In regards to the illection", "replace": "<blockquote>\nIn regards to the illection"}
+{"find": "Dinny RILEY Propryetor", "replace": "[[right]] D<sc>inny</sc> R<sc>iley</sc>\n[[right]] Propryetor"}
+{"find": "P.S.—In regards to that their yarn Jock Taylor\n\nstarted agin Dr, Leitch Jock Taylor is a liar D.R.", "replace": "P. S.—In regards to that their yarn Jock Taylor started agin Dr. Leitch Jock Taylor is a liar\n\n[[right]] D. R.\n</blockquote>"}

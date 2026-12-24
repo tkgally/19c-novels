@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nSIR JOHN A’YS HANDIWORK 369\n\nI'll", "replace": "[[page 369]]\n\n[[cont]] I’ll"}
+{"find": "he~put", "replace": "he put"}
+{"find": "Sir John,’ he", "replace": "Sir John,” he"}
+{"find": "“do you mean that—do you really mean you uow?”", "replace": "“do you <i>mean</i> that—do you really mean you <i>know?</i>”"}
+{"find": "think you're happy.", "replace": "think you’re happy."}
+{"find": "You've captured", "replace": "You’ve captured"}
+{"find": "You've only", "replace": "You’ve only"}
+{"find": "then you'll know", "replace": "then you’ll know"}
+{"find": "ever see her,", "replace": "ever <i>see</i> her,"}
+{"find": "saw her —talked", "replace": "saw her—talked"}

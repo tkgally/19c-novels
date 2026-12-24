@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 320]]"}
+{"find": "320 THE HANDICAP\n\n", "replace": ""}
+{"find": "the counter,", "replace": "[[cont]] the counter,"}
+{"find": "Suddenly hestopped;", "replace": "Suddenly he stopped;"}
+{"find": "way toa half-open", "replace": "way to a half-open"}

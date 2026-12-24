@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 300]]"}
+{"find": "300 THE HANDICAP\n\n", "replace": ""}
+{"find": "“they're goin’", "replace": "“they’re goin’"}
+{"find": "they'll give me time.", "replace": "they’ll give me time."}
+{"find": "used to be— that’s", "replace": "used to be—that’s"}
+{"find": "all I've got", "replace": "all I’ve got"}
+{"find": "Av coorse,’", "replace": "Av coorse,”"}
+{"find": "put us outo’ business", "replace": "put us out o’ business"}
+{"find": "think we'll mash", "replace": "think we’ll mash"}
+{"find": "“Tf you keep on", "replace": "“If you keep on"}

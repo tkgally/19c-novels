@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 297]]"}
+{"find": "DINNY The DEBATER 297\n\n", "replace": ""}
+{"find": "take it to Dr. Leitch.", "replace": "[[cont]] take it to Dr. Leitch."}
+{"find": "father —his name", "replace": "father—his name"}
+{"find": "it was —an’", "replace": "it was—an’"}
+{"find": "Did ye know ¢hat?”", "replace": "Did ye know <i>that</i>?”"}
+{"find": "“That's all right,’", "replace": "“That’s all right,”"}
+{"find": "had to eat —an’", "replace": "had to eat—an’"}
+{"find": "“Ye'll do the trick, will ye ?—I’ll", "replace": "“Ye’ll do the trick, will ye?—I’ll"}
+{"find": "have ye ?—I'll prove ye", "replace": "have ye?—I’ll prove ye"}
