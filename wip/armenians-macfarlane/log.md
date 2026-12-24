@@ -4,7 +4,7 @@ IA: `armenianstaleofc01macf`, `armenianstaleofc02macf`, `armenianstaleofc03macf`
 Eligibility: checked 2026-12-23 (`data/queue.json`): original English historical novel by Charles MacFarlane (1799–1858), first edition 1830 (London: Saunders and Otley, 3 vols., dedicated to Thomas Hope). Complete 500 ppi UIUC scans with `_jp2.zip` for all three volumes. No free digital reading edition elsewhere (checked PG, Standard Ebooks, Wikisource, Faded Page, Penn Online Books Page) and no post-1914 reset print edition. Author died >70 years ago.
 
 ## Status
-Stage reached: Stage 1 (scan check, Drive cache, cover crop, draft batches prepared) | Next step: Gemini Pro drafting (`draft/batches/batch-01.md`–`batch-41.md`).
+Stage reached: Stage 2 (Pro draft 1,017/1,017 complete, 0 blocks, normalized; verify batches prepared) | Next step: Gemini Flash verification (`verify/batches/batch-01.md`–`batch-41.md`).
 
 ## Page map
 
@@ -46,6 +46,7 @@ Scan check: all 27 contact sheets (1,076 leaves), 14 full-size leaves across all
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-24 | Gemini Pro | 1,017 | 41 batches (`batch-01`–`batch-41`), 0 recitation blocks; `check-draft` 1,017/1,017; `normalize.py` changed 691 files. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
