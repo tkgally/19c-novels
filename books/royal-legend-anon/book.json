@@ -1,7 +1,7 @@
 {
   "id": "royal-legend-anon",
-  "version": 1,
-  "date": "2026-12-19",
+  "version": 2,
+  "date": "2026-12-24",
   "title": "The Royal Legend",
   "subtitle": "A Tale",
   "short_title": "The Royal Legend",
@@ -41,6 +41,11 @@
       "version": 1,
       "date": "2026-12-19",
       "note": "First publication."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-24",
+      "note": "Quality audit #20: removed spurious paragraph break and retained running quotation mark before “............Still thou sleepest!” on p0180."
     }
   ],
   "divisions": [

@@ -43,13 +43,11 @@
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0059: “civily” — “civilly” is common (91; a letter dropped or transposed?)
-            - p0135: “disolved” — “dissolved” is common (94; a letter dropped or transposed?)
-            - p1021: “emerg” — “emerge” is common (70; a letter dropped or transposed?)
-            - p1073: “privater” — “privateer” is common (40; a letter dropped or transposed?)
-            - p1119: “hereto” — “thereto” is common (44; a letter dropped or transposed?)
-            - p1126: “lingring” — “lingering” is common (248; a letter dropped or transposed?)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0059: “civily” — “civilly” is common (111; a letter dropped or transposed?)
+            - p0135: “disolved” — “dissolved” is common (132; a letter dropped or transposed?)
+            - p1073: “privater” — “privateer” is common (45; a letter dropped or transposed?)
+            - p1126: “lingring” — “lingering” is common (404; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -63,4 +61,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: history-of-lavinia-rawlins-gd v3 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 1, rare-forms 6, serial-commas 1, catchwords 1 — tools@4321f16dc 2026-12-16
+preflight PASS: history-of-lavinia-rawlins-gd v4 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 1, rare-forms 4, serial-commas 1, catchwords 1 — tools@926ebfb84 2026-12-24

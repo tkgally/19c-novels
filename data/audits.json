@@ -28730,6 +28730,1536 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-020",
+   "date": "2026-12-24",
+   "seed": "audit-020-2026-12-24",
+   "corpus_books": 270,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 11955,
+    "published_errors": 3,
+    "ambiguous": 16,
+    "retrans_errors": 11,
+    "rate_per_1000": 0.251,
+    "ci95_low": 0.0,
+    "ci95_high": 0.733,
+    "poisson_ci95": [
+     0.052,
+     0.733
+    ],
+    "bootstrap_ci95": [
+     0.0,
+     0.71
+    ],
+    "by_category": {
+     "italics-or-sc": 2,
+     "structure-or-markup": 1
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1391,
+      "errors": 1,
+      "rate_per_1000": 0.719,
+      "ci95": [
+       0.018,
+       4.005
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2270,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.625
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2963,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.245
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1437,
+      "errors": 2,
+      "rate_per_1000": 1.392,
+      "ci95": [
+       0.169,
+       5.028
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1700,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.17
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2194,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.681
+      ]
+     }
+    }
+   },
+   "model_comparison": {
+    "paired_pages": 60,
+    "paired_words": 11955,
+    "pub_err_both": 3,
+    "pub_err_pro_only": 0,
+    "pub_err_flash_only": 0,
+    "retrans_err_pro": 4,
+    "retrans_err_flash": 4,
+    "retrans_err_both": 3,
+    "ambiguous_paired": 16
+   },
+   "by_book": [
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "year": 1822,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 636,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.8
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 3,
+     "year": 1756,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 801,
+     "published_errors": 2,
+     "ambiguous": 3,
+     "retrans_errors": 3,
+     "rate_per_1000": 2.497,
+     "ci95_low": 0.302,
+     "ci95_high": 9.02
+    },
+    {
+     "slug": "lovers-grave-rowlatt",
+     "version": 1,
+     "year": 1840,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 808,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.565
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "year": 1841,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 892,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.136
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 2,
+     "year": 1869,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 570,
+     "published_errors": 0,
+     "ambiguous": 2,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.472
+    },
+    {
+     "slug": "shipmates-in-sunshine-moore",
+     "version": 1,
+     "year": 1903,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1624,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.271
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 1,
+     "year": 1808,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 363,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 2.755,
+     "ci95_low": 0.07,
+     "ci95_high": 15.349
+    },
+    {
+     "slug": "captain-in-love-anon",
+     "version": 1,
+     "year": 1768,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1028,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.588
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "year": 1900,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1063,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.47
+    },
+    {
+     "slug": "marcelle-burnham",
+     "version": 1,
+     "year": 1905,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1207,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.056
+    },
+    {
+     "slug": "marty-winter",
+     "version": 1,
+     "year": 1903,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1472,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.506
+    },
+    {
+     "slug": "vestal-gray",
+     "version": 1,
+     "year": 1830,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1491,
+     "published_errors": 0,
+     "ambiguous": 10,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.474
+    }
+   ],
+   "errors": [
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "page": "p1069",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "</i>",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Comma after Robinson’s is upright roman (matching Children, and ill,), so </i> closes before it; the s of ’s also appears upright roman."
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "page": "p1069",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "</i>",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Comma after italic Gentle is upright roman (matching Woman, and Life,), so </i> closes before it."
+    },
+    {
+     "slug": "royal-legend-anon",
+     "page": "p0180",
+     "stratum": "newer:early",
+     "category": "structure-or-markup",
+     "published": "⏎ \"",
+     "print": "",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Override (crop + pixel count): full scan p0057.jpg and 3x crop confirm line 7 runs flush right, line 8 has the standard margin running quote with no paragraph indent (x=264 vs b=246, E=243), and has exactly 12 dots — matching Pro ('') rather than published ('⏎ \"') or Flash ('.', 13 dots)."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "captain-in-love-anon",
+     "version": 1,
+     "page": "p0028",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 213,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 3,
+     "page": "p1069",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 179,
+     "diffs": 4,
+     "published_errors": 2,
+     "retrans_errors": 0,
+     "ambiguous": 2
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 3,
+     "page": "p1102",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 171,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "shipmates-in-sunshine-moore",
+     "version": 1,
+     "page": "p0181",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 357,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "shipmates-in-sunshine-moore",
+     "version": 1,
+     "page": "p0355",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 296,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p2129",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 112,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0329",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 225,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p0028",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 148,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vestal-gray",
+     "version": 1,
+     "page": "p0229",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 331,
+     "diffs": 7,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 7
+    },
+    {
+     "slug": "lovers-grave-rowlatt",
+     "version": 1,
+     "page": "p1231",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 172,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p0052",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 126,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p0152",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 142,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marty-winter",
+     "version": 1,
+     "page": "p0260",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 283,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 1,
+     "page": "p0131",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 50,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 1,
+     "page": "p0203",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 65,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 3,
+     "page": "p0174",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p1182",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 129,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p2272",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 191,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0207",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 219,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vestal-gray",
+     "version": 1,
+     "page": "p0010",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 338,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 2
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 1,
+     "page": "p0013",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 68,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 2,
+     "page": "p0013",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 3,
+     "page": "p0197",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 136,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "shipmates-in-sunshine-moore",
+     "version": 1,
+     "page": "p0233",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 337,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 1,
+     "page": "p0020",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 80,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 2,
+     "page": "p0131",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 140,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p1279",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 174,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-lavinia-rawlins-gd",
+     "version": 3,
+     "page": "p1116",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 152,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 3,
+     "ambiguous": 0
+    },
+    {
+     "slug": "captain-in-love-anon",
+     "version": 1,
+     "page": "p1060",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 231,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcelle-burnham",
+     "version": 1,
+     "page": "p0132",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 202,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 2,
+     "page": "p1089",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 44,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "marty-winter",
+     "version": 1,
+     "page": "p0181",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 303,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vestal-gray",
+     "version": 1,
+     "page": "p0190",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 238,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "captain-in-love-anon",
+     "version": 1,
+     "page": "p0066",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 177,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0261",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 211,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vestal-gray",
+     "version": 1,
+     "page": "p0137",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 295,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "marty-winter",
+     "version": 1,
+     "page": "p0061",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 296,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcelle-burnham",
+     "version": 1,
+     "page": "p0234",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 253,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "captain-in-love-anon",
+     "version": 1,
+     "page": "p0051",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 192,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0257",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 198,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcelle-burnham",
+     "version": 1,
+     "page": "p0226",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 210,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "captain-in-love-anon",
+     "version": 1,
+     "page": "p0074",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 215,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcelle-burnham",
+     "version": 1,
+     "page": "p0120",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 273,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vestal-gray",
+     "version": 1,
+     "page": "p0150",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 289,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marty-winter",
+     "version": 1,
+     "page": "p0131",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 282,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "shipmates-in-sunshine-moore",
+     "version": 1,
+     "page": "p0286",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 301,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "lovers-grave-rowlatt",
+     "version": 1,
+     "page": "p0258",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marcelle-burnham",
+     "version": 1,
+     "page": "p0069",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 269,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 2,
+     "page": "p1194",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 95,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 1
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p2143",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 199,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "lovers-grave-rowlatt",
+     "version": 1,
+     "page": "p1236",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 174,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "lovers-grave-rowlatt",
+     "version": 1,
+     "page": "p1233",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 173,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0236",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 210,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "shipmates-in-sunshine-moore",
+     "version": 1,
+     "page": "p0056",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 333,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marty-winter",
+     "version": 1,
+     "page": "p0130",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 308,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "netherton-on-sea-alford",
+     "version": 2,
+     "page": "p0165",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 1,
+     "page": "p0180",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 100,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stanley-thorn-cockton",
+     "version": 2,
+     "page": "p2165",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 180,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "lovers-grave-rowlatt",
+     "version": 1,
+     "page": "p1134",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "vargas-dallas",
+     "version": 1,
+     "page": "p0254",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 127,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

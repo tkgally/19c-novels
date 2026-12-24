@@ -66,4 +66,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: royal-legend-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 19, verse-joins 4, serial-commas 1, missing-stop 1 — tools@0b9ab457c 2026-12-19
+preflight PASS: royal-legend-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 19, verse-joins 4, serial-commas 1, missing-stop 1 — tools@926ebfb84 2026-12-24

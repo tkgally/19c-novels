@@ -21,6 +21,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-013` | 2026-12-16 | `audit-013-2026-12-16` | 191 | 60 pp. (12 books × 5) | 10,954 | 3 (0 reader-visible word/spelling; 1 punct, 1 `<sc>`, 1 accent) | 1 | **0.27** (0.00–0.80) | Pro (60 pp.) |
 | `audit-014` | 2026-12-17 | `audit-014-2026-12-17` | 200 | 60 pp. (12 books × 5) | 11,057 | 2 (0 reader-visible word/spelling; 2 2-em dashes) | 0 | **0.18** (0.00–0.65) | Pro (60 pp.) |
 | `audit-015` | 2026-12-21 | `audit-015-2026-12-21` | 224 | 60 pp. (12 books × 5) | 11,884 | 7 (1 word space `hisown`, 2 colons, 1 italic `?`, 3 break/`[[cont]]`) | 12 | **0.59** (0.10–1.22) | Pro (60 pp.) + Flash paired (60 pp.) |
+| `audit-020` | 2026-12-24 | `audit-020-2026-12-24` | 270 | 60 pp. (12 books × 5) | 11,955 | 3 (0 reader-visible word/letter/punct; 2 italics, 1 para break) | 16 | **0.25** (0.00–0.73) | Pro (60 pp.) + Flash paired (60 pp.) |
 
 ---
 
@@ -763,3 +764,47 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - All 26 confirmed error spots across 6 page files in 2 affected books fixed and republished (`first-of-the-knickerbockers-myers` v3, `matchless-rogue-anon` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-019`): **134 confirmed errors** across 1,176 pages (**232,538 words**) = **0.58 / 1,000 words** (only **8** reader-visible word/letter/spelling errors across 232,538 audited words = **0.034 / 1,000 words**). Next audit (`audit-020`, paired Pro+Flash multi-model comparison, 60 pp.) due at **270 published novels**.
+
+---
+
+## Audit #20 (`audit-020`, 2026-12-24 — 270-novel milestone, paired Pro + Flash comparison)
+
+- **Seed:** `audit-020-2026-12-24` (reproducible via `tools/quality_audit.py sample --id audit-020 --seed audit-020-2026-12-24 --date 2026-12-24 --books-per-stratum 2 --pages-per-book 5 --flash-pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 270 published books (**11,955 words**), 100% paired across **Gemini Pro** (`60/60` direct, `0` recitation blocks; `47/60` = `78.3%` exact full-markup match; `23` raw spots) and **Gemini Flash** (`58/60` direct + `2/60` = `3.3%` `ocr_fallback.py` on `p0023`/`p0024` with `0` skipped patches; `48/60` = `80.0%` exact full-markup match; `24` raw spots; `30` merged diff spots adjudicated blind by Pro).
+- **Overall result:** **3 confirmed published errors** in **11,955 audited words = 0.25 / 1,000 words** (95% CI **0.00–0.73**; exact Poisson `0.05–0.73`, book-level cluster bootstrap `0.00–0.71`; `16` ambiguous, `11` re-transcription errors). **0** reader-visible word, letter, spelling, dropped/added-word, unmarked-`[[corr]]`, or substantive punctuation errors across all 11,955 words; 10 of 12 books (`10,791` words) and all 4 modern strata (`9,127` words) had **0** errors.
+  - **Italics (`italics-or-sc`):** **2** — both on 1756 `history-of-lavinia-rawlins-gd` `p1069` (`<i>Robinson’s,</i>` → `<i>Robinson</i>’s,` and `<i>Gentle,</i>` → `<i>Gentle</i>,`).
+  - **Structure/markup (`structure-or-markup`):** **1** — `royal-legend-anon` `p0180` (spurious paragraph break and retained margin running quote before `............Still thou sleepest!`).
+- **Adjudication verification:** All 21 `to_verify.json` items independently verified on magnified crops, pixel measurements, adjacent pages, and book logs; 10 overrides applied (`history-of-lavinia-rawlins-gd` `p1116` 3× pixel measurement proved `S E N T` = 95 px matching full-cap `A` = 98 px vs. 62–65 px x-height → `retrans_error`; `royal-legend-anon` `p0180` pixel column count confirmed exactly 12 dots matching Pro `""` over Flash’s 13-dot `'.'`; `p0002#2`/`#4` paired italic-tag halves → `ambiguous`; `vestal-gray` `p0229` `[[center]]` single-line Statius quotation matching `p0010`/`p0227`, `p0137` book-wide `<sup>1</sup>`…`<sup>46</sup>` back-of-book endnote markup, `royal-legend-anon` `p0131` intentional `##` inset-tale hierarchy matching `p0115`, and `netherton-on-sea-alford` `p1089`/`p1194` stock floral ornaments omitted per `log.md` → `ambiguous`).
+
+### Paired model comparison: Gemini Pro vs. Gemini Flash (60 paired pages, 11,955 words)
+
+| Metric | Gemini Pro | Gemini Flash |
+|---|---|---|
+| Pages re-transcribed | 60 paired | 60 paired |
+| Recitation-filter blocks (routed to `ocr_fallback.py`) | 0 / 60 (0.0%) | 2 / 60 (3.3%) |
+| Exact full-markup match pages | 47 / 60 (78.3%) | 48 / 60 (80.0%) |
+| Confirmed published errors caught (of 3) | **3 / 3** (3 shared + 0 Pro-only; exact 12-dot count on `p0180`) | **3 / 3** (3 shared + **0** Flash-only; miscounted 13 dots on `p0180`) |
+| Re-transcription errors (false alarms) | **7** (4 Pro-only + 3 shared; 0.59 / 1k words) | **7** (4 Flash-only + 3 shared; 0.59 / 1k words) |
+
+**Decision:** Keep **Gemini Pro** as the primary drafter and primary audit re-transcriber (100% recall of all 3 confirmed errors with zero recitation blocks and exact typography/dot counts; 0 Pro blind spots found), and keep **Gemini Flash** as the fast independent second-pass verifier (matched 3/3 catches and 0.59/1k false alarms). Repeat the paired multi-model comparison at `audit-025` (or upon relevant new model releases).
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `vargas-dallas` (1822, v1) | `older:early` | 5 | 636 | 0 | 0.00 | 0.00–5.80 | — |
+| `history-of-lavinia-rawlins-gd` (1756, v3) | `older:early` | 5 | 801 | 2 | 2.50 | 0.30–9.02 | v4 |
+| `lovers-grave-rowlatt` (1840, v1) | `older:modern_direct` | 5 | 808 | 0 | 0.00 | 0.00–4.57 | — |
+| `stanley-thorn-cockton` (1841, v2) | `older:modern_direct` | 5 | 892 | 0 | 0.00 | 0.00–4.14 | — |
+| `netherton-on-sea-alford` (1869, v2) | `older:modern_fallback` | 5 | 570 | 0 | 0.00 | 0.00–6.47 | — |
+| `shipmates-in-sunshine-moore` (1903, v1) | `older:modern_fallback` | 5 | 1,624 | 0 | 0.00 | 0.00–2.27 | — |
+| `royal-legend-anon` (1808, v1) | `newer:early` | 5 | 363 | 1 | 2.75 | 0.07–15.35 | v2 |
+| `captain-in-love-anon` (1768, v1) | `newer:early` | 5 | 1,028 | 0 | 0.00 | 0.00–3.59 | — |
+| `will-and-the-way-belser` (1900, v1) | `newer:modern_direct` | 5 | 1,063 | 0 | 0.00 | 0.00–3.47 | — |
+| `marcelle-burnham` (1905, v1) | `newer:modern_direct` | 5 | 1,207 | 0 | 0.00 | 0.00–3.06 | — |
+| `marty-winter` (1903, v1) | `newer:modern_fallback` | 5 | 1,472 | 0 | 0.00 | 0.00–2.51 | — |
+| `vestal-gray` (1830, v1) | `newer:modern_fallback` | 5 | 1,491 | 0 | 0.00 | 0.00–2.47 | — |
+
+### Follow-through
+- All 3 confirmed errors fixed and republished across both affected books (`history-of-lavinia-rawlins-gd` v4, `royal-legend-anon` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-020`): **137 confirmed errors** across 1,236 pages (**244,493 words**) = **0.56 / 1,000 words** (still only **8** reader-visible word/letter/spelling errors across 244,493 audited words = **0.033 / 1,000 words**). Next audit (`audit-021`, 60 pp., Pro-only) due at **280 published novels** (next paired multi-model comparison due at `audit-025`).

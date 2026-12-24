@@ -2811,8 +2811,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-09: Rule 1: complete 2-volume 800 ppi IA Eighteenth-Century BIM scans (201 + 185 = 386 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Printed for the Editor; and Sold by W. Owen, at Temple-Bar, 1756; catalogued under G. D.). Zero pagination gaps, zero duplicates, zero offset jumps, and zero internal Delete leaves in both volumes: Vol. I pp. 2–192 (leaves 9–199) ends “The End of the FIRST VOLUME.”; Vol. II pp. 2–180 (leaves 5–183) ends cleanly with Letter LXXXV signed “LAV. WILLOUGHBY.” followed by tailpiece and blank rear leaf 184. Rule 2: original English epistolary novel, 1756 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“it is palpable to me, the Delay cannot lie on Gatty's Side”: 0 hits). Rule 4: Open Library and Google searches show only the 1756 London edition (no post-1914 print edition). Rule 5: published before 1914 (1756).",
    "started": "2026-12-10",
-   "version": 3,
-   "published": "2026-12-16"
+   "version": 4,
+   "published": "2026-12-24"
   },
   {
    "slug": "mask-of-fashion-anon",
@@ -4643,8 +4643,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-19: original English satirical novel published anonymously in 1808 (London: Printed by Ballintine and Law for Effingham Wilson, Paternoster-Row). Complete, crisp 600 ppi University of California (UCLA) scan on Internet Archive (royallegendtale00londiala: 216 images, _jp2.zip present, _page_numbers.json shows continuous pages 2–195 ending cleanly on p. 195 “To conclude.” followed by publisher ads; sampled middle of _djvu.txt confirms English prose novel). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Penn Online Books Page. Open Library (OL16288483W / OL32882434W) and Google searches (incl. quoted-phrase and reprint checks) show only the 1808 edition, with no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
    "started": "2026-12-19",
-   "version": 1,
-   "published": "2026-12-19"
+   "version": 2,
+   "published": "2026-12-24"
   },
   {
    "slug": "young-traveller-hoare",

@@ -54,3 +54,4 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`) and 14 full-s
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-19 | `preflight PASS: royal-legend-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 19, verse-joins 4, serial-commas 1, missing-stop 1 — tools@0b9ab457c 2026-12-19` | — | Ready for first publication |
+| 2 | 2026-12-24 | `preflight PASS: royal-legend-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 19, verse-joins 4, serial-commas 1, missing-stop 1 — tools@926ebfb84 2026-12-24` | `audit-020` | Audit #20 (`audit-020`) fix: removed spurious paragraph break and retained margin running quote before `............Still thou sleepest!` on `p0180` |
