@@ -1,0 +1,61 @@
+{
+ "id": "paul-fane-willis",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Paul Fane; or, Parts of a Life Else Untold",
+ "subtitle": "A Novel",
+ "short_title": "Paul Fane",
+ "authors": [
+  {
+   "name": "Nathaniel Parker Willis",
+   "sort": "Willis, Nathaniel Parker",
+   "born": 1806,
+   "died": 1867
+  }
+ ],
+ "place": "New York",
+ "publisher": "C. Scribner",
+ "year": 1857,
+ "volumes": 1,
+ "edition_statement": "First edition (New York: C. Scribner; Boston: A. Williams & Co.; London: Sampson Low, Son & Co., 1857; copyright 1856)",
+ "setting": "Boston, London, Paris, and Florence",
+ "period": "Mid-19th century (c. 1830s–1850s)",
+ "subjects": [
+  "American painters",
+  "Florence",
+  "European travel",
+  "courtship",
+  "social class"
+ ],
+ "summary": "Paul Fane, a young American painter from Boston, leaves home for Europe after an encounter with an English visitor exposes the gap between his artistic ambitions and old-world social rank. In Florence, London, and Paris, he studies art, meets fellow Americans abroad—including his pragmatic college friend Wabosh Blivins—and forms complicated attachments with a Russian princess, a sheltered English heiress, and the Englishwoman whose indifference first spurred him to travel. The novel follows his efforts to balance pride, patronage, and artistic independence before returning to America.",
+ "source": {
+  "ia_identifier": "paulfaneparts00willrich",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 422, 423, 424, 425]
+ },
+ "omitted_from_reading": "The front and back covers, library bookplate and circulation slips, blank flyleaves, printed table of contents, and six pages of publisher’s advertisements at the end are omitted from the reading editions.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright and imprint"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  }
+ ]
+}
