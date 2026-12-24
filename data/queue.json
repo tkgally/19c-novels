@@ -5478,9 +5478,11 @@
    "images": 1086,
    "setting": "England (Truckleborough Hall, a parliamentary borough, and London)",
    "period": "1820s (pre-Reform Regency politics)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-23: original English political-satirical novel published anonymously in 1827 (London: Henry Colburn, 3 vols., first ed.; by William Pitt Scargill, 1787–1836). Complete 500 ppi UIUC scans on Internet Archive with _jp2.zip for all 3 volumes: Vol. I (truckleboroughha01scar: 382 images, pp. [1]–368, 'END OF VOL. I.', zero scandata gaps, zero internal Deletes), Vol. II (truckleboroughha02scar: 372 images, pp. [1]–359, 'END OF VOL. II.', zero scandata gaps; 3 internal Delete pairs at leaves 124–125, 158–159, 204–205 verified continuous between pp. 117–118, 149–150, and 193–194), Vol. III (truckleboroughha03scar: 332 images, pp. [1]–313, 'THE END.', zero scandata gaps, zero internal Deletes); middle prose sampled and readable. Not in Project Gutenberg (/tmp/pg_catalog.csv hosts only Blue-Stocking Hall, Penelope, and Rank and Talent), Standard Ebooks, English Wikisource API (only DNB entry and Edgeworth letters mention it), or Faded Page; Penn Online Books Page links only to HathiTrust page images. Open Library (OL16785754W / OL24514655W) and Google Search (incl. quoted-phrase search) show only 1827 editions, Wikimedia Commons IA PDF mirror, and Google Play Books scan, with no post-1914 trade/scholarly print edition or free digital reading text. William Pitt Scargill (1787–1836) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "slug": "staff-officer-moore",
