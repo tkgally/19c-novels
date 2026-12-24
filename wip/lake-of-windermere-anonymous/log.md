@@ -4,7 +4,7 @@ IA: `bp_605291` (University of Alberta Library, Bruce Peel Special Collections; 
 Eligibility: re-checked 2026-12-23: original English epistolary novel published anonymously (“By the Editor of the Letters of Maria”; attributed in a library pencil note on `p0003` and Cambridge University Library’s record for *The Letters of Maria* to “Miss Street”) in 1791 (London: Printed for W. Lane, at the Minerva, Leadenhall-Street, 2 vols., first ed.). Complete, crisp 500 ppi University of Alberta scan (`bp_605291_jp2.zip`, 526 leaves: Vol. I pp. [1]–236 “END OF THE FIRST VOLUME.” and Vol. II pp. [1]–255 [final three leaves misnumbered 197, 252, 253 by the 1791 printer] “FINIS.”). Not in Project Gutenberg (`site:gutenberg.org`), Standard Ebooks, English Wikisource API, Faded Page, Chawton House, or Penn Online Books Page; quoted-phrase search (`"Will dissipation for a moment pause"`) returns zero results; Open Library (`OL32009307W`) and web search show only the 1791 Minerva Press edition and no post-1914 print edition or free digital reading text (Cambridge University Library’s Oates.506 note even assumed *The Lake of Windermere* lost). Published 1791 (< 1914) satisfies Rule 5.
 
 ## Status
-Stage reached: Stage 1 (scan verified, Drive cached, cover cropped, draft batches prepared) | Next step: Pro draft transcription via `@coordinator`.
+Stage reached: Stage 2 (Pro draft 499/499 complete & normalized, Flash verify batches prepared) | Next step: Flash verification via `@coordinator`.
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -44,6 +44,7 @@ Scan check: all 14 contact sheets (`sheet-01.jpg`–`sheet-14.jpg`) and 18 full-
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-23 | Gemini Pro | 499 (`p0007`–`p0246`, `p0259`–`p0517`) | 20 batches, 0 recitation blocks; normalized (260 files touched) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
