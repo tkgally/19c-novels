@@ -1,0 +1,134 @@
+{
+ "id": "colonel-berkley-and-his-friends-anonymous",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "Colonel Berkley and His Friends",
+ "subtitle": "Containing Sketches of Life South of the Potomac. A Tale",
+ "short_title": "Colonel Berkley and His Friends",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "Printed for W. B. Gilley, 92, Broadway; Reprinted for A. K. Newman & Co., Leadenhall-Street",
+ "year": 1825,
+ "volumes": 3,
+ "edition_statement": "In three volumes",
+ "setting": "Virginia (south of the Potomac)",
+ "period": "Early nineteenth century",
+ "subjects": [
+  "Virginia",
+  "country life",
+  "courtship",
+  "Methodism",
+  "social satire"
+ ],
+ "summary": "Published anonymously in 1825, Colonel Berkley and His Friends is a three-volume novel set in Virginia south of the Potomac in the early nineteenth century. Opening at a country tavern where Colonel Berkley encounters the Quaker Basil Roberts, an elderly Methodist preacher, and a mysterious young stranger, the story moves between Rosemount, Indian Spring Valley, Hopewell Hall, Norborne Lodge, and Berkley Park. Its plot follows the fashionable Mrs. Belcour and her daughters, Maria and Eliza; the visiting English peer Lord Umberdale and his estranged brother, Percy; the eccentric lawyer Mr. Courtal; and the clergyman Mr. Scott through religious disputes, courtship, misadventures, and family reconciliations. Originally issued in three volumes; this digital edition combines all three into a single volume.",
+ "source": {
+  "ia_identifier": "colonelberkleyhi01unse",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   307
+  ],
+  "items": [
+   {
+    "ia_identifier": "colonelberkleyhi01unse",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     307
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "colonelberkleyhi02unse",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     299
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "colonelberkleyhi03unse",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     259
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "keep_hyphens": [
+  "p1112",
+  "p1173",
+  "p1277"
+ ],
+ "omitted_from_reading": "The half-title of Volume I, the title pages of Volumes II and III, and the A. K. Newman & Co. publisher’s advertisements at the end of Volumes I and III are in the JSON only.",
+ "notes_on_text": [
+  "Published originally in three volumes; combined here into a single digital volume with each volume’s own chapter numbering preserved under Volume I, Volume II, and Volume III.",
+  "Original 1825 spellings (such as “shew”, “barbacue”, “to-day”, “honour”, “parlour”, and “chamber of Daïs”) and period rustic, nautical, and plantation dialect are preserved as printed.",
+  "Seven unmistakable printer’s errors (a doubled line-break syllable, wrong sorts/letters, dropped letters, a mismatched quotation mark, and a homophone misprint) have been corrected in the reading text and recorded in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0300",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "New Publications (Volume I)"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  },
+  {
+   "at": "p2252",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "New Publications (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0011",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}
