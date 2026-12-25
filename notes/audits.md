@@ -22,6 +22,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-014` | 2026-12-17 | `audit-014-2026-12-17` | 200 | 60 pp. (12 books × 5) | 11,057 | 2 (0 reader-visible word/spelling; 2 2-em dashes) | 0 | **0.18** (0.00–0.65) | Pro (60 pp.) |
 | `audit-015` | 2026-12-21 | `audit-015-2026-12-21` | 224 | 60 pp. (12 books × 5) | 11,884 | 7 (1 word space `hisown`, 2 colons, 1 italic `?`, 3 break/`[[cont]]`) | 12 | **0.59** (0.10–1.22) | Pro (60 pp.) + Flash paired (60 pp.) |
 | `audit-020` | 2026-12-24 | `audit-020-2026-12-24` | 270 | 60 pp. (12 books × 5) | 11,955 | 3 (0 reader-visible word/letter/punct; 2 italics, 1 para break) | 16 | **0.25** (0.00–0.73) | Pro (60 pp.) + Flash paired (60 pp.) |
+| `audit-022` | 2026-12-25 | `audit-022-2026-12-25` | 290 | 60 pp. (12 books × 5) | 13,143 | 5 (0 word/letter/spelling; 3 2-em dashes, 2 paired italic `;`) | 0 | **0.38** (0.00–1.02) | Pro (60 pp.) |
 
 ---
 
@@ -816,3 +817,12 @@ Running log of periodic stratified sampled re-transcription audits across publis
 - **By category:** `italics-or-sc`: **22** (20 clustered on 1753 `sophia-shakespear-anon` dense italic speech with roman proper-name/punctuation toggles, 1 on `story-of-a-life-sherer`, 1 on `giulio-malatesta-trollope`), `punctuation`: **1** (2-em dash `——` vs `—` on `sophia-shakespear-anon`), `structure-or-markup`: **1** (`[[cont]]` on `giulio-malatesta-trollope`), **0** reader-visible word/letter/spelling/dropped-word/modernized-spelling errors across all 13,479 words!
 - **By stratum:** `newer:modern_direct` **0.00/1k** (0/2,293), `newer:modern_fallback` **0.00/1k** (0/2,858), `newer:early` 13.17/1k (20/1,519 — all on 1753 `sophia-shakespear-anon`). **9 of 12 books** had 0 errors of any kind.
 - **Cumulative (`audit-001`–`audit-021`):** **161 confirmed errors** across 1,296 pages (**257,972 words**) = **0.62 / 1,000 words**; still only **8** reader-visible word/letter/spelling errors (**0.031 / 1,000 words**). Next audit (`audit-022`, 60 pp., Pro-only) due at **290 published novels**.
+
+## Audit #22 — `audit-022` (2026-12-25, Pro-only, 290-novel milestone)
+
+- **Seed:** `audit-022-2026-12-25` · **Corpus at draw:** 290 published novels · **Sample:** 60 pages (12 books × 5 pages; **13,143 words**; **60/60 Pro direct, 0 recitation blocks**, `missing=0`).
+- **Result:** **5 confirmed published errors** = **0.38 / 1,000 words** (cluster bootstrap 95% CI `0.00–1.02`, Poisson CI `0.12–0.89`), `0` ambiguous, `9` re-transcription errors, **`54/60` (90.0%) exact full-markup match pages**.
+- **By category:** `punctuation`: **3** (all 2-em dashes `——` flattened to `—` on `valentine-anon`: `p1019` `efface——but`/`heart——I`, `p1096` `Iſabella?——`), `italics-or-sc`: **2** (paired diff halves of the single slanted italic semicolon `<i>here;</i>` on `like-master-like-man-palmer` `p0163`, verified on magnified crop `p0050_1.png`), **0** word/letter/spelling/dropped-word/modernized-spelling errors across all 13,143 words!
+- **Per-book highlights:** **10 of 12 books** had **0** errors of any kind across all 5 sampled pages (`confessions-of-sir-henry-longueville-gillies`, `anne-sherwood-aikin-kortright`, `stoner-family-fulton`, `x-jewel-moncreiff`, `at-daybreak-kimball`, `history-of-miss-biddy-farmer-anon`, `will-and-the-way-belser`, `waldemar-harrison`, `true-to-him-ever-rankin`, `beautiful-rebel-campbell`).
+- **Cumulative (`audit-001`–`audit-022`):** **166 confirmed errors** across 1,356 pages (**271,115 words**) = **0.61 / 1,000 words**; still only **8** reader-visible word/letter/spelling errors (**0.030 / 1,000 words**). Next audit (`audit-023`, 60 pp., Pro-only) due at **300 published novels** (next paired multi-model comparison due at `audit-025`).
+

@@ -31931,6 +31931,1429 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-022",
+   "date": "2026-12-25",
+   "seed": "audit-022-2026-12-25",
+   "corpus_books": 290,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 13143,
+    "published_errors": 5,
+    "ambiguous": 0,
+    "retrans_errors": 9,
+    "rate_per_1000": 0.38,
+    "ci95_low": 0.0,
+    "ci95_high": 1.016,
+    "poisson_ci95": [
+     0.124,
+     0.888
+    ],
+    "bootstrap_ci95": [
+     0.0,
+     1.016
+    ],
+    "by_category": {
+     "punctuation": 3,
+     "italics-or-sc": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 2343,
+      "errors": 2,
+      "rate_per_1000": 0.854,
+      "ci95": [
+       0.103,
+       3.084
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2327,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.585
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2524,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.462
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1219,
+      "errors": 3,
+      "rate_per_1000": 2.461,
+      "ci95": [
+       0.508,
+       7.192
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 2306,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.6
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2424,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.522
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "confessions-of-sir-henry-longueville-gillies",
+     "version": 1,
+     "year": 1814,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 592,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 6.231
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 2,
+     "year": 1790,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 627,
+     "published_errors": 3,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 4.785,
+     "ci95_low": 0.987,
+     "ci95_high": 13.983
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "year": 1857,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 970,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.803
+    },
+    {
+     "slug": "stoner-family-fulton",
+     "version": 1,
+     "year": 1901,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1336,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.761
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "year": 1896,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1126,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.276
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 2,
+     "year": 1884,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1298,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.842
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "year": 1811,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 975,
+     "published_errors": 2,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 2.051,
+     "ci95_low": 0.248,
+     "ci95_high": 7.41
+    },
+    {
+     "slug": "history-of-miss-biddy-farmer-anon",
+     "version": 1,
+     "year": 1760,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1368,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 5,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.697
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "year": 1900,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1072,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.441
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 2,
+     "year": 1833,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1255,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.939
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "year": 1874,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1179,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.129
+    },
+    {
+     "slug": "beautiful-rebel-campbell",
+     "version": 1,
+     "year": 1909,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1345,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.743
+    }
+   ],
+   "errors": [
+    {
+     "slug": "valentine-anon",
+     "page": "p1019",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": "",
+     "print": "—",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clearly a 2-em dash (efface——but), twice the length of the 1-em dash in mine—I near the foot of the same page."
+    },
+    {
+     "slug": "valentine-anon",
+     "page": "p1019",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": "",
+     "print": "—",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clearly a 2-em dash (heart——I), spanning roughly the width of 'and' above it and twice the length of mine—I lower on the same page."
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "page": "p0163",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": ";",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The semicolon after 'here' leans visibly right (top dot shifted right of lower bulb, parallel to italic 'e'), unlike the upright roman semicolons in 'said he;' (comparison crop) and 'business;' lower on the page; belongs inside <i>...</i>."
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "page": "p0163",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": ";",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Paired with p0050#1: the semicolon after 'here' is italic (slanted right), contrasting with the upright roman semicolon in 'said he;' in the lower crop, so there is no roman semicolon after </i>."
+    },
+    {
+     "slug": "valentine-anon",
+     "page": "p1096",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": "",
+     "print": "—",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clearly a 2-em dash (Iſabella?——), spanning roughly the width of 'or-' above it and matching the 2-em dashes in the same book on p0014."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 151,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p0286",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 186,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "confessions-of-sir-henry-longueville-gillies",
+     "version": 1,
+     "page": "p0116",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 129,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0031",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 231,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-miss-biddy-farmer-anon",
+     "version": 1,
+     "page": "p0129",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 270,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "confessions-of-sir-henry-longueville-gillies",
+     "version": 1,
+     "page": "p0028",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 134,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "beautiful-rebel-campbell",
+     "version": 1,
+     "page": "p0125",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 251,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stoner-family-fulton",
+     "version": 1,
+     "page": "p0053",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 281,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0241",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 235,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0175",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 233,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 2,
+     "page": "p0226",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 260,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 2,
+     "page": "p0201",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 258,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0142",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 230,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 2,
+     "page": "p1019",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 116,
+     "diffs": 2,
+     "published_errors": 2,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "beautiful-rebel-campbell",
+     "version": 1,
+     "page": "p0176",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 262,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-miss-biddy-farmer-anon",
+     "version": 1,
+     "page": "p0162",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 294,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stoner-family-fulton",
+     "version": 1,
+     "page": "p0210",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 241,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0278",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p0289",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 223,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0066",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 239,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "confessions-of-sir-henry-longueville-gillies",
+     "version": 1,
+     "page": "p1186",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 109,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 2,
+     "page": "p0088",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 253,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-miss-biddy-farmer-anon",
+     "version": 1,
+     "page": "p0274",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 251,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0185",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stoner-family-fulton",
+     "version": 1,
+     "page": "p0122",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 266,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 2,
+     "page": "p0278",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 275,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0167",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 218,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 2,
+     "page": "p0261",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 266,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0022",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 249,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 2,
+     "page": "p1148",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 128,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 2,
+     "page": "p0235",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 279,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p1091",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 169,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 2,
+     "page": "p0114",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 251,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 2,
+     "page": "p1149",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 132,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-miss-biddy-farmer-anon",
+     "version": 1,
+     "page": "p0161",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 282,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 3,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0094",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 204,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stoner-family-fulton",
+     "version": 1,
+     "page": "p0168",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 256,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p0246",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 190,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "beautiful-rebel-campbell",
+     "version": 1,
+     "page": "p0264",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 264,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "history-of-miss-biddy-farmer-anon",
+     "version": 1,
+     "page": "p0073",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 271,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p0063",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 196,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stoner-family-fulton",
+     "version": 1,
+     "page": "p0102",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 292,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 2,
+     "page": "p0137",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 274,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "beautiful-rebel-campbell",
+     "version": 1,
+     "page": "p0292",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 280,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0112",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 220,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "waldemar-harrison",
+     "version": 2,
+     "page": "p0190",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p0150",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 184,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "anne-sherwood-aikin-kortright",
+     "version": 1,
+     "page": "p0040",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 210,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "at-daybreak-kimball",
+     "version": 2,
+     "page": "p0275",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 259,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p0163",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 4,
+     "published_errors": 2,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "confessions-of-sir-henry-longueville-gillies",
+     "version": 1,
+     "page": "p0155",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 113,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 2,
+     "page": "p1096",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 139,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0042",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 241,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0202",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 243,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "confessions-of-sir-henry-longueville-gillies",
+     "version": 1,
+     "page": "p1059",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 107,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "valentine-anon",
+     "version": 2,
+     "page": "p0066",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 112,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "beautiful-rebel-campbell",
+     "version": 1,
+     "page": "p0300",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 288,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "will-and-the-way-belser",
+     "version": 1,
+     "page": "p0120",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 252,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p0014",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 242,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "x-jewel-moncreiff",
+     "version": 1,
+     "page": "p0154",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 241,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }
