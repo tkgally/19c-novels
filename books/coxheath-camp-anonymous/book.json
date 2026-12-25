@@ -1,0 +1,100 @@
+{
+  "id": "coxheath-camp-anonymous",
+  "version": 1,
+  "date": "2026-12-25",
+  "title": "Coxheath-Camp: A Novel, in a Series of Letters",
+  "subtitle": "",
+  "short_title": "Coxheath-Camp",
+  "authors": [
+    {
+      "name": "Anonymous",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "London",
+  "publisher": "Fielding and Walker",
+  "year": 1779,
+  "volumes": 2,
+  "edition_statement": "First edition, in two volumes",
+  "setting": "Coxheath military encampment near Maidstone (Kent), Mildmay-Hall, and Somersetshire",
+  "period": "1778–1779 (American Revolutionary War invasion scare)",
+  "subjects": [
+    "epistolary novel",
+    "military camp",
+    "Coxheath",
+    "Kent",
+    "courtship",
+    "American Revolutionary War"
+  ],
+  "summary": "Published anonymously (“By a Lady”) in 1779, Coxheath-Camp is an epistolary novel set during the 1778 military encampment at Coxheath near Maidstone in Kent. Writing chiefly from Mildmay-Hall and the camp to her correspondent Caroline Fletcher in Somersetshire, Ella Rivers describes camp society, military reviews, and the affairs of her family and friends—including her sister Lydia, her brother Ferdinand, the wealthy widow Mrs. Mildmay, Captain Melvin, and the intrusive Lord Brazen—culminating in a royal review and a series of reconciliations and marriages.",
+  "source": {
+    "ia_identifier": "bim_eighteenth-century_coxheath-camp-a-novel-_lady_1779_1",
+    "contributor": "Internet Archive",
+    "hidden_leaves": [],
+    "items": [
+      {
+        "ia_identifier": "bim_eighteenth-century_coxheath-camp-a-novel-_lady_1779_1",
+        "first_leaf": "p0000",
+        "hidden_leaves": [],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "bim_eighteenth-century_coxheath-camp-a-novel-_lady_1779_2",
+        "first_leaf": "p1000",
+        "hidden_leaves": [],
+        "label": "Volume II"
+      }
+    ]
+  },
+  "omitted_from_reading": "The title page of Volume II, the blank versos, and the publisher’s advertisements at the end of each volume are not included in the reading editions; the Volume II title page is retained in the JSON.",
+  "notes_on_text": [
+    "Published anonymously (“By a Lady”) in 1779. Manuscript ownership signatures (“Jane Duff”) and pencil shelfmarks on the scanned title pages and opening leaves are omitted.",
+    "All 547 printed pages were drafted directly by Gemini Pro with zero recitation blocks (plus 3 blank verso leaves), proofread independently by Gemini Flash (42 edits), adjudicated by a blind Gemini Pro judge (24 spots), and checked against magnified scan crops.",
+    "Eighteenth-century long s (ſ) is modernized to s; catchwords, running titles, drop-head titles, and printer’s signatures are omitted.",
+    "In Volume II, the letters are numbered I–IV and then continue from Volume I’s sequence as XXIX–LI; the printed numbering is retained.",
+    "A footnote on Volume II, page 267 (p1268) mentions a folding plan of Coxheath Camp from the Westminster Magazine prefixed to the edition; no plan is present in the scanned copy.",
+    "Sixteen unmistakable printer’s errors (wrong-sort letters, missing or stray quotation marks, a missing period, a stray period, a missing space, a misplaced acute accent, and a duplicated catchword at the top of Volume II, page 3) have been corrected and marked in the JSON; eighteenth-century spellings and punctuation are otherwise kept as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-25",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0000",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0002",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p1000",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume II)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0004",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1002",
+      "title": "Volume II"
+    }
+  ],
+  "keep_hyphens": [
+    "p0016",
+    "p0043",
+    "p0215",
+    "p0241",
+    "p1094",
+    "p1139"
+  ]
+}
