@@ -1,0 +1,121 @@
+{
+  "id": "saint-mammon-freeman",
+  "version": 1,
+  "date": "2026-12-25",
+  "title": "Saint Mammon",
+  "subtitle": "A Novel of American Society",
+  "short_title": "Saint Mammon",
+  "authors": [
+    {
+      "name": "William Neely Freeman",
+      "sort": "Freeman, William Neely",
+      "born": 1860
+    }
+  ],
+  "place": "New York",
+  "publisher": "The Broadway Publishing Co.",
+  "year": 1908,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "New York and a fictional country town called Heathdale",
+  "period": "1890s–1900s",
+  "subjects": [
+    "American society",
+    "satire",
+    "wealth",
+    "courtship"
+  ],
+  "summary": "William Neely Freeman’s satirical novel follows Roosevelt Willoughby, a status-conscious gentleman of Heathdale, and his niece Madge after she finishes school and enters New York society. Willoughby hopes to secure his family’s place among the wealthy elite ruled by Mrs. Snubbody-Jones, while Madge navigates rival suitors—including Jack Allers, Hamilton Bloodgood, and Stacey Mansfield—amid club rivalries, family secrets, and the Spanish–American War. Set across nine books at the turn of the twentieth century, the novel pairs romance with commentary on money, social climbing, and American manners.",
+  "source": {
+    "ia_identifier": "saintmammonnovel00free",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 453]
+  },
+  "omitted_from_reading": "The front cover, blank endpapers, library copyright deposit stamps, back cover, and preservation slip are omitted from the reading editions.",
+  "notes_on_text": [
+    "Because an automated output filter blocked direct page drafting on 438 of the 443 transcribed leaves (p0009–p0106, p0108, and p0110–p0448), initial drafts for those leaves were generated locally with Tesseract OCR and corrected by Gemini Pro against the scan images, followed by an independent Gemini Flash second pass and blind Gemini Pro judging of disagreements.",
+    "Original American spellings and typographical conventions (such as “favor,” “color,” “humor,” “to-day,” and “worshiping”) are retained as printed; unmistakable printer’s errors are corrected in place and recorded in the JSON.",
+    "The book’s four line-drawing illustrations (the frontispiece and drawings on pp. 1, 435, and 440) and the title-page lyre ornament are reproduced from the Library of Congress scan. The author’s name does not appear on the printed title page of the copy (only in a penciled library note) but is printed in the copyright statement on its verso."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-25",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Frontispiece"
+    },
+    {
+      "at": "p0009",
+      "kind": "preface",
+      "title": "The Author’s Best Bow"
+    },
+    {
+      "at": "p0015",
+      "kind": "part",
+      "title": "Book I"
+    },
+    {
+      "at": "p0067",
+      "kind": "part",
+      "title": "Book II"
+    },
+    {
+      "at": "p0147",
+      "kind": "part",
+      "title": "Book III"
+    },
+    {
+      "at": "p0216",
+      "kind": "part",
+      "title": "Book IV"
+    },
+    {
+      "at": "p0253",
+      "kind": "part",
+      "title": "Book V"
+    },
+    {
+      "at": "p0305",
+      "kind": "part",
+      "title": "Book VI"
+    },
+    {
+      "at": "p0336",
+      "kind": "part",
+      "title": "Book VII"
+    },
+    {
+      "at": "p0391",
+      "kind": "part",
+      "title": "Book VIII"
+    },
+    {
+      "at": "p0425",
+      "kind": "part",
+      "title": "Book IX"
+    },
+    {
+      "at": "p0443",
+      "kind": "chapter",
+      "title": "Conclusion"
+    }
+  ],
+  "frontispiece": "p0008-1",
+  "keep_hyphens": [
+    "p0221"
+  ],
+  "ornaments": [
+    "p0005-1.jpg"
+  ]
+}

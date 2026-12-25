@@ -6286,9 +6286,11 @@
    "images": 454,
    "setting": "American high society (New York and Europe)",
    "period": "Early 20th century (1900s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-25: original English novel by William Neely Freeman (b. 1860), published in 1908 (New York: The Broadway Publishing Co., 1 vol., first ed., illustrated). Complete 300 ppi Library of Congress scan on Internet Archive (saintmammonnovel00free: 454 images, _jp2.zip, _scandata.xml, and _djvu.txt present; zero Delete leaves; numbered pp. 1–443 continuous, ending “The End”; middle prose sampled from _djvu.txt confirms original English satirical novel). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource (API check), Faded Page, or The Online Books Page. Quoted-phrase Google search (“Mrs. Saltearth had buried herself on the continent”) returns zero hits. Open Library (OL7863946W, OL12246692W) and Google Search show only the 1908 Broadway Publishing Co. edition (LOC copyright deposit), no post-1914 print edition and no free digital reading text. Published before 1914 -> Rule 5 met.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   }
  ],
  "rejected": [
