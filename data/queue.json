@@ -6195,6 +6195,85 @@
    "started": "2026-12-25",
    "version": 1,
    "published": "2026-12-25"
+  },
+  {
+   "slug": "society-in-a-garrison-town-robertson",
+   "title": "Society in a Garrison Town: A Novel",
+   "author": "Anne J. Robertson",
+   "year": 1869,
+   "volumes": 3,
+   "ia": "societyingarriso01robe",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "societyingarriso01robe"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "societyingarriso02robe"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "societyingarriso03robe"
+    }
+   ],
+   "images": 1086,
+   "setting": "An English garrison town and County Donegal, Ireland",
+   "period": "Mid-19th century (1860s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-25: original English novel published in 1869 by the author of Myself and My Relatives [Anne J. Robertson] (London: T. Cautley Newby, 3 vols., first ed.). Complete 500 ppi UIUC scans on Internet Archive with _jp2.zip, _scandata.xml, and _djvu.txt for all three volumes (societyingarriso01robe: 352 images, numbered pp. 2–332, zero gaps; 02robe: 348 images, numbered pp. 2–333, zero gaps; 03robe: 386 images, numbered pp. 2–371 ending “THE END.”, zero gaps; 1,086 images total; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource (API check), Faded Page, A Celebration of Women Writers, or The Online Books Page. Quoted-phrase Google search (“wild regions of Donegal, in the land of Erin”) returns zero hits. Open Library (OL16781543W, OL28536010W) and Google Search show only the 1869 Newby edition and Hansebooks / British Library Historical Print Editions POD scan replicas, no post-1914 trade or scholarly print edition and no free digital reading text. Published before 1914 -> Rule 5 met."
+  },
+  {
+   "slug": "fair-saxon-mccarthy",
+   "title": "A Fair Saxon: A Novel",
+   "author": "Justin McCarthy",
+   "year": 1890,
+   "volumes": 1,
+   "ia": "fairsaxonnovel00mcca",
+   "images": 434,
+   "setting": "London and Ireland",
+   "period": "1860s–1870s (Fenian rising and parliamentary politics)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-25: original English novel by Justin McCarthy (1830–1912), first published 1873; single-volume Chatto & Windus Piccadilly Novels edition (London, 1890). Complete 500 ppi UIUC scan on Internet Archive (fairsaxonnovel00mcca: 434 images, _jp2.zip, _scandata.xml, and _djvu.txt present; numbered pp. 2–386 continuous with zero gaps through “CHAPTER THE LAST.”, followed by 32-page Chatto & Windus rear catalogue; 2 unnumbered internal Delete leaves 294–295 leave zero gaps in page numbering; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource (API check; author page lists only external IA link), Faded Page, or The Online Books Page (lists only HathiTrust/IA scans for his novels). Quoted-phrase Google search (“punish that wretched woman. I was madly in love with her”) returns zero hits. Open Library (OL44995374W, OL17724371W) and Google Search show only 19th-century editions (1873, 1878, 1890), no post-1914 print edition and no free digital reading text. Published before 1914 -> Rule 5 met."
+  },
+  {
+   "slug": "wonderful-wheel-earle",
+   "title": "The Wonderful Wheel",
+   "author": "Mary Tracy Earle",
+   "year": 1896,
+   "volumes": 1,
+   "ia": "wonderfulwheelan00earl",
+   "images": 176,
+   "setting": "Potosi, a Creole pottery village in Louisiana",
+   "period": "Late 19th century (1890s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-25: original English novel by Mary Tracy Earle (1864–1955), published in 1896 (New York: The Century Co., 1 vol., first ed.). Complete 300 ppi UIUC scan on Internet Archive (wonderfulwheelan00earl: 176 images, _jp2.zip, _scandata.xml, and _djvu.txt present; zero Delete leaves; numbered pp. 1–157 continuous, ending “THE END.”; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource (API check), Faded Page, A Celebration of Women Writers, or The Online Books Page (Wikimedia Commons holds only cover/signature images). Quoted-phrase Google search (“wheel of the bon Dieu”) returns zero hits. Open Library (OL4638260W) and Google Search show only the 1896 Century Co. edition, no post-1914 print edition and no free digital reading text. Published before 1914 -> Rule 5 met."
+  },
+  {
+   "slug": "lords-courtship-meriwether",
+   "title": "A Lord’s Courtship: A Novel",
+   "author": "Lee Meriwether",
+   "year": 1900,
+   "volumes": 1,
+   "ia": "lordscourtshipan00meri",
+   "images": 320,
+   "setting": "Europe, the Atlantic, and the United States",
+   "period": "Turn of the 20th century (c. 1900)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-25: original English novel by Lee Meriwether (1862–1966), published in 1900 (Chicago: Laird & Lee, 1 vol., first ed.). Complete 300 ppi Library of Congress scan on Internet Archive (lordscourtshipan00meri: 320 images, _jp2.zip, _scandata.xml, and _djvu.txt present; zero Delete leaves; numbered pp. 7–293 continuous, ending “THE END.”; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource (API check; author page lists only external IA link and Wikimedia Commons mirrors only raw IA PDF scan), Faded Page, or The Online Books Page. Quoted-phrase Google searches (“Mr. Gassaway promises to survey those incidents”, “Montrose Morton's eulogy of English society”) return zero hits. Open Library (OL7423855W) and Google Search show only the 1900 Laird & Lee edition and POD scan replicas, no post-1914 print edition and no free digital reading text. Published before 1914 -> Rule 5 met."
+  },
+  {
+   "slug": "saint-mammon-freeman",
+   "title": "Saint Mammon: A Novel of American Society",
+   "author": "William Neely Freeman",
+   "year": 1908,
+   "volumes": 1,
+   "ia": "saintmammonnovel00free",
+   "images": 454,
+   "setting": "American high society (New York and Europe)",
+   "period": "Early 20th century (1900s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-25: original English novel by William Neely Freeman (b. 1860), published in 1908 (New York: The Broadway Publishing Co., 1 vol., first ed., illustrated). Complete 300 ppi Library of Congress scan on Internet Archive (saintmammonnovel00free: 454 images, _jp2.zip, _scandata.xml, and _djvu.txt present; zero Delete leaves; numbered pp. 1–443 continuous, ending “The End”; middle prose sampled from _djvu.txt confirms original English satirical novel). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource (API check), Faded Page, or The Online Books Page. Quoted-phrase Google search (“Mrs. Saltearth had buried herself on the continent”) returns zero hits. Open Library (OL7863946W, OL12246692W) and Google Search show only the 1908 Broadway Publishing Co. edition (LOC copyright deposit), no post-1914 print edition and no free digital reading text. Published before 1914 -> Rule 5 met."
   }
  ],
  "rejected": [
@@ -7512,6 +7591,13 @@
    "year": 1857,
    "ia": "seymourhisfriend01will",
    "why": "Fails Rule 1 (incomplete IA scan, checked 2026-12-25): UIUC Vol. II (seymourhisfriend02will) is missing printed pp. 295–298 in _scandata.xml, and no alternate clean IA scan exists."
+  },
+  {
+   "title": "Wrecked in Port: A Novel",
+   "author": "Edmund Yates",
+   "year": 1869,
+   "ia": "wreckedinportnov00yate",
+   "why": "Fails Rule 3 (free digital reading edition exists, checked 2026-12-25): full text is hosted on English Wikisource (Wrecked in Port)."
   }
  ]
 }
