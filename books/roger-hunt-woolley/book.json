@@ -1,0 +1,69 @@
+{
+ "id": "roger-hunt-woolley",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Roger Hunt",
+ "subtitle": "",
+ "short_title": "Roger Hunt",
+ "authors": [
+  {
+   "name": "Celia Parker Woolley",
+   "sort": "Woolley, Celia Parker",
+   "born": 1848,
+   "died": 1918
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1892,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Xenophon, Italy, Garrison, and Monroe",
+ "period": "Late nineteenth century",
+ "subjects": [
+  "marriage",
+  "divorce and elopement",
+  "university towns",
+  "moral responsibility",
+  "American society"
+ ],
+ "summary": "Roger Hunt, a scholar and writer in the university town of Xenophon, leaves his estranged wife Annie and his young son Charles to elope to Europe with Eleanor Thayer. After three years abroad, Roger and Eleanor settle in Garrison, a town on the Mississippi, where their daughter Estella grows up alongside a neighbor’s daughter, Nina Clarke. When Estella leaves home to attend the university at Monroe, she meets her half-brother Charles Watson—now a young instructor—along with Roger’s former friends Kitty Somers and Mortimer Gray. The past Roger has tried to put behind him resurfaces as Eleanor’s health declines, forcing each member of the household to confront the consequences of his choices.",
+ "source": {
+  "ia_identifier": "rogerhuntanovel00wool",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   395
+  ]
+ },
+ "omitted_from_reading": "The front publisher’s list, the copyright notice, and the rear publisher’s advertisements are omitted from the reading editions; the copyright notice is preserved in the JSON.",
+ "notes_on_text": [
+  "Transcribed from the 1892 Houghton, Mifflin and Company first edition (Boston Public Library copy on the Internet Archive, rogerhuntanovel00wool; 374 leaves from title page p0009 through p0382, including blank verso p0012). Primary drafts were produced by Gemini Pro on 368 pages and by local Tesseract OCR with Gemini Pro scan-verified JSONL corrections on 5 recitation-filtered pages (p0090–p0094), followed by independent Gemini Flash second-pass proofreading (8 edits), blind Gemini Pro spot judging (5 spots), and magnified scan-crop verification.",
+  "Eight unmistakable printer’s errors were corrected in the reading editions (with original readings preserved in the JSON): “for.” → “for” (p0071), “wtih” → “with” (p0075), “undertakn” → “undertaken” (p0116), “peeople” → “people” (p0126), “Vigil” → “Virgil” (p0158), “commerical” → “commercial” (p0176), “realling” → “recalling” (p0233), and “the” → “she” (p0371).",
+  "Spaced contractions characteristic of the Riverside Press (such as “did n’t” and “It ’s”) are closed up to modern spacing, while original spelling, punctuation, and dialect forms (“dif’rent”, “upsettin’”, “cemet’ry”) are retained as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright notice"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  }
+ ]
+}
