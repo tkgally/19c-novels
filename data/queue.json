@@ -6077,9 +6077,11 @@
    "images": 354,
    "setting": "Rural Pennsylvania (Silveryville and Winterville) and Philadelphia",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-25: original English novel published in 1861 (Philadelphia: J. S. McCalla, Printer, 1 vol., first ed.). Complete 300 ppi Library of Congress scan on Internet Archive (wefourvillagerst00fort: 354 images, _jp2.zip, _scandata.xml, and _djvu.txt present; numbered pp. 5–345 continuous with zero gaps, zero repeated pages, and zero internal Delete leaves; novel opens at Ch. I p. 5 and ends cleanly on p. 339 “THE END.”; middle prose sampled from _djvu.txt confirms original English domestic novel). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (API check), Faded Page, A Celebration of Women Writers, or The Online Books Page. Quoted-phrase Google searches (“gentle, soothing words of the cradle ditty”, “Mrs. Bridd” “We Four Villagers”) return zero hits. Open Library (OL11428005W, OL39407855W) and Google Search show only the 1861 McCalla edition and its Lost Cause Press / Wright American Fiction microform records (1967/1970), no post-1914 trade or scholarly print edition and no free digital reading text. Published 1861 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "slug": "diamond-cross-phillips",
