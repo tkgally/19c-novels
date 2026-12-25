@@ -6190,9 +6190,11 @@
    "images": 368,
    "setting": "Chicago, Illinois",
    "period": "Turn of the 20th century (c. 1900)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-25: original English novel published in 1901 (Boston and New York: Houghton, Mifflin and Company / The Riverside Press, 1 vol., first ed.; by Will Payne, 1865–1954). Complete 360 ppi Boston Public Library scan on Internet Archive (storyofevanovel00payn: 368 images, _jp2.zip, _scandata.xml, and _djvu.txt present; numbered pp. 2–356 continuous with zero gaps, zero repeated pages, and zero internal Delete leaves; novel runs pp. [1]–340 ending cleanly at the closing scene followed by the Riverside Press colophon and Houghton, Mifflin ads; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (API check), Faded Page, A Celebration of Women Writers, or The Online Books Page (note Wikimedia Commons mirrors only the raw IA PDF scan storyofevanovel00payn, not a formatted reading edition). Quoted-phrase Google search (“saw the carriage swing up to the curb”) hits only the raw IA scan PDF on Wikimedia Commons. Open Library (OL22123775W, OL18538951W, OL171328W) and Google Search (incl. Oxford, Penguin, Broadview, Virago, Valancourt, Garland, Routledge, Cambridge Library Collection, AMS, Arno) show only the 1901 Houghton, Mifflin edition and a 1979 Research Publications American Fiction IV microfilm record, no post-1914 print edition and no free digital reading text. Will Payne (1865–1954) died >70 years ago and published before 1914 (Rule 5 met).",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   }
  ],
  "rejected": [

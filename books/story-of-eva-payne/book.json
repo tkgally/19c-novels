@@ -1,0 +1,81 @@
+{
+ "id": "story-of-eva-payne",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "The Story of Eva",
+ "subtitle": "A Novel",
+ "short_title": "The Story of Eva",
+ "authors": [
+  {
+   "name": "Will Payne",
+   "sort": "Payne, Will",
+   "born": 1865,
+   "died": 1954
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1901,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Chicago, Illinois",
+ "period": "Turn of the 20th century (c. 1900)",
+ "subjects": [
+  "Chicago",
+  "working women",
+  "unmarried couples",
+  "social class",
+  "marriage and divorce"
+ ],
+ "summary": "Will Payne (1865–1954) was an American journalist and novelist whose earlier books included “Jerry the Dreamer” (1896) and “The Money Captain” (1898). Set in Chicago around 1900, “The Story of Eva” (1901) follows Eva Soden, a young woman from Nebraska who has left her unfaithful husband Emory without a divorce and works in a publishing house and a restaurant while sharing a room with her friend Sarah White. Eva falls in love with Philip Marvin, an eastern-educated clerk at the publishing house. Unable to marry legally, they live together as husband and wife—first in a shabby lodging-house, and later at the Hotel Marlborough after Philip’s promotion. Their union is tested by social scrutiny, Philip’s growing estrangement, Emory’s reappearance and death, Eva’s pregnancy, and a fire at the hotel.",
+ "source": {
+  "ia_identifier": "storyofevanovel00payn",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [0, 367]
+ },
+ "omitted_from_reading": "The copyright page and the printer’s colophon are in the JSON only.",
+ "notes_on_text": [
+  "The author’s American spellings, colloquial dialogue, and period forms (such as “good-by,” “to-day,” “to-night,” “wall-paper,” and “polities”) are kept as printed.",
+  "Two unmistakable printer’s errors are corrected and marked: a transposed comma in “But, after, all” (p. 295, leaf p0305) and a wrong-sort period in “As a matter of course. if” (p. 315, leaf p0325).",
+  "The repeated drop-head title “THE STORY OF EVA” above Book I, Chapter I (p. [1]) is omitted so that the reading editions open with the title page.",
+  "Of the 346 leaves (p0007–p0352), 3 were drafted directly by Gemini Pro, 4 are blank leaves (p0010, p0180, p0182, and p0351), and 339 pages blocked by an automated output filter during direct drafting were transcribed from local Tesseract OCR and proofread against the page scans with Gemini Pro JSONL corrections, followed by independent Gemini Flash second-pass verification (16 edits), blind Gemini Pro judging of 8 disagreements, magnified scan-crop verification of all flagged items, and a full-book word-stream comparison against Internet Archive OCR."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0009",
+   "kind": "part",
+   "title": "Book I"
+  },
+  {
+   "at": "p0181",
+   "kind": "part",
+   "title": "Book II"
+  },
+  {
+   "at": "p0352",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  }
+ ],
+ "ornaments": [
+  "p0007-1"
+ ]
+}
