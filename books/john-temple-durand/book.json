@@ -1,0 +1,130 @@
+{
+ "id": "john-temple-durand",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "John Temple, Merchant Adventurer, Convict and Conquistador",
+ "subtitle": "A Novel",
+ "short_title": "John Temple",
+ "authors": [
+  {
+   "name": "Ralph Anthony Durand",
+   "sort": "Durand, Ralph Anthony",
+   "born": 1876,
+   "died": 1945
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Macmillan Company",
+ "year": 1911,
+ "volumes": 1,
+ "edition_statement": "First American edition",
+ "setting": "Goa, South-East Africa (Sofala, Sena, and the kingdom of Monomatapa), and the Indian Ocean",
+ "period": "16th century (1569–1575 Portuguese expedition of Francisco Barreto)",
+ "subjects": [
+  "historical adventure",
+  "Portuguese Africa",
+  "colonial expeditions",
+  "Mozambique",
+  "shipwreck"
+ ],
+ "summary": "A historical adventure novel based on Francisco Barreto’s 1569–1575 Portuguese expedition from Goa into South-East Africa in search of the gold-mines of Monomatapa. John Temple, an Englishman imprisoned in Goa after being captured on the seas, wins his release through resourcefulness and is drawn into the rivalries of Portuguese officials, soldiers, and missionaries as the expedition sails south, suffers shipwreck, marches overland, and faces disease, treachery, and armed resistance along the Zambesi.",
+ "source": {
+  "ia_identifier": "johntemplemercha00dura",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   12,
+   14,
+   18,
+   21,
+   22,
+   41,
+   65,
+   227,
+   261,
+   353,
+   371,
+   403,
+   408,
+   410,
+   411,
+   412,
+   413,
+   414,
+   415,
+   416,
+   417,
+   418,
+   419,
+   420,
+   421,
+   422,
+   423,
+   424,
+   425
+  ],
+  "items": [
+   {
+    "ia_identifier": "johntemplemercha00dura",
+    "first_leaf": "p0000",
+    "last_leaf": "p0425",
+    "label": "vol. 1"
+   }
+  ]
+ },
+ "omitted_from_reading": "Endpapers, half-titles, blank backs of illustration plates, Macmillan publisher advertisements (p0411–p0417), Library of Congress barcode leaf, and color cards are omitted.",
+ "notes_on_text": [
+  "Transcribed from the Internet Archive Library of Congress scan (`johntemplemercha00dura`) using Gemini Pro for primary drafting (24 pages) and `ocr_fallback.py` (local Tesseract OCR with Gemini Pro JSONL corrections against the scan images, 354 pages where direct drafting encountered automated recitation filters), followed by independent Gemini Flash second-pass verification and blind Gemini Pro judging of all disagreements.",
+  "Fallback pages (`ocr_fallback.py`, 354 pages): `p0013`, `p0015`–`p0017`, `p0019`–`p0020`, `p0023`–`p0040`, `p0043`–`p0059`, `p0061`–`p0064`, `p0067`–`p0139`, `p0142`–`p0226`, `p0229`–`p0260`, `p0263`, `p0274`–`p0343`, `p0356`–`p0370`, `p0373`–`p0402`, `p0405`–`p0407`.",
+  "Includes the frontispiece plate, seven full-page illustrations, and the map of South-East Africa. Original spellings and forms (such as British -our/-ise alongside occasional American spellings, early-modern letter orthography, and Portuguese names without tildes as printed) are retained; unmistakable printer’s errors are marked with [[corr]] tags."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0010",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "preface",
+   "title": "Foreword"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0409",
+   "kind": "appendix",
+   "title": "Map of Part of South-East Africa"
+  }
+ ],
+ "keep_hyphens": [
+  "p0107"
+ ]
+}
