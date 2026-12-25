@@ -1,0 +1,64 @@
+{
+ "id": "roger-hunt-woolley",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "Roger Hunt",
+ "subtitle": "",
+ "short_title": "Roger Hunt",
+ "authors": [
+  {
+   "name": "Celia Parker Woolley",
+   "sort": "Woolley, Celia Parker",
+   "born": 1848,
+   "died": 1918
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1892,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Xenophon, an American university town, Italy, and the Midwest",
+ "period": "Late nineteenth century",
+ "subjects": [
+  "marriage",
+  "university towns",
+  "moral responsibility",
+  "American society"
+ ],
+ "summary": "Draft placeholder summary: Roger Hunt, a gifted but self-absorbed scholar in the university town of Xenophon, abandons his troubled first marriage and elopes to Europe with Eleanor Thayer. Returning to America with their daughter Estella, they build a quiet life that is gradually tested by the return of Roger’s past, the arrival of his son from his first marriage, and Eleanor’s declining health. (To be refined in Stage 4 after full transcription.)",
+ "source": {
+  "ia_identifier": "rogerhuntanovel00wool",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   395
+  ]
+ },
+ "omitted_from_reading": "The front publisher’s list, copyright notice, and rear publisher’s advertisements are omitted from the reading editions; the copyright notice is preserved in the JSON.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright notice"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication",
+   "title": "Dedication"
+  }
+ ]
+}
