@@ -31,3 +31,8 @@ Stage 1 (scan verification, cover, & Drive cache) complete; 9 draft batches prep
 ## Preflight
 `preflight PASS: we-four-villagers-fort v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, quote-balance 11, openings 1, verse-joins 1, rare-forms 8, missing-stop 2, lowercase-after-stop 2, catchwords 1 — tools@dfcba2537 2026-12-25`
 
+## v2 (2026-12-25 — GitHub issue #9)
+- Changed `[[center]] “Ane’s ain fireside,”` on `p0011.txt` to `<verse>…</verse>` so `to enjoy its fleeting pleasures.` renders flush left (`class="first"`).
+- `preflight PASS: we-four-villagers-fort v2 — 0 to fix, 0 waived; to look at: hyphen-joins 9, quote-balance 11, openings 1, verse-joins 1, rare-forms 2, missing-stop 2, lowercase-after-stop 2, catchwords 1 — tools@e572835c5 2026-12-25`
+
+

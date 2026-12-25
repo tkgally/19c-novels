@@ -1,6 +1,6 @@
 {
  "id": "we-four-villagers-fort",
- "version": 1,
+ "version": 2,
  "date": "2026-12-25",
  "title": "We Four Villagers",
  "subtitle": "A Tale of Domestic Life in Pennsylvania",
@@ -52,6 +52,11 @@
    "version": 1,
    "date": "2026-12-25",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-25",
+   "note": "Marked the one-line verse quotation in Chapter I (“Ane’s ain fireside,” on p. 1) as verse so the following prose line renders flush left (GitHub issue #9)."
   }
  ],
  "divisions": [

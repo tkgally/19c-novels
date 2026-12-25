@@ -51,15 +51,9 @@
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0024: “equiped” — “equipped” is common (136; a letter dropped or transposed?)
-            - p0047: “religous” — “religious” is common (1102; a letter dropped or transposed?)
-            - p0097: “setted” — “settled” is common (2205; a letter dropped or transposed?)
-            - p0120: “suprised” — “surprised” is common (2528; a letter dropped or transposed?)
-            - p0152: “piered” — “pierced” is common (270; a letter dropped or transposed?)
-            - p0192: “etherael” — “ethereal” is common (70; a letter dropped or transposed?)
-            - p0263: “seck” — “seek” is common (1939)
-            - p0329: “stified” — “stifled” is common (223)
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0263: “seck” — “seek” is common (1954)
+            - p0329: “stified” — “stifled” is common (225)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -76,4 +70,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: we-four-villagers-fort v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, quote-balance 11, openings 1, verse-joins 1, rare-forms 8, missing-stop 2, lowercase-after-stop 2, catchwords 1 — tools@dfcba2537 2026-12-25
+preflight PASS: we-four-villagers-fort v2 — 0 to fix, 0 waived; to look at: hyphen-joins 9, quote-balance 11, openings 1, verse-joins 1, rare-forms 2, missing-stop 2, lowercase-after-stop 2, catchwords 1 — tools@e572835c5 2026-12-25
