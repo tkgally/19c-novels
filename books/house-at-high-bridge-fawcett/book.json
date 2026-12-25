@@ -1,0 +1,83 @@
+{
+ "id": "house-at-high-bridge-fawcett",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "The House at High Bridge",
+ "subtitle": "A Novel",
+ "short_title": "The House at High Bridge",
+ "authors": [
+  {
+   "name": "Edgar Fawcett",
+   "sort": "Fawcett, Edgar",
+   "born": 1847,
+   "died": 1904
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Ticknor and Company",
+ "year": 1886,
+ "volumes": 1,
+ "edition_statement": "Second edition",
+ "setting": "Upper Manhattan (High Bridge on the Harlem River) and New York City",
+ "period": "1880s",
+ "subjects": [
+  "literary fraud",
+  "authorship",
+  "New York City",
+  "courtship"
+ ],
+ "summary": "Herbert Coggeshal, a struggling New York novelist living with his wife and daughters in a house at High Bridge, is persuaded by his friend Carolan to publish another man’s manuscript novel as his own. The book becomes an unexpected triumph, bringing Coggeshal sudden fame and growing dread. When his devoted daughter Isabel meets Lloyd Brockholst, the unassuming author of the stolen work, and a vindictive woman named Mrs. Bondurant learns the secret, Coggeshal’s deception unravels with consequences for everyone involved.",
+ "source": {
+  "ia_identifier": "houseathighbridg00fawc",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   409
+  ]
+ },
+ "omitted_from_reading": "The copyright verso is in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1886 Ticknor and Company second edition scan (393 leaves: 62 pages drafted directly by Gemini Pro and 331 pages via local Tesseract OCR with Gemini Pro JSONL correction against the scan after recitation-filter blocks), followed by a full Gemini Flash letter-by-letter verification pass (24 edits), blind Gemini Pro spot judging (4 spots), full-book word-stream comparison against Internet Archive OCR, and scan-crop checks of all flagged spots. Six unmistakable printer’s errors are marked and corrected."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  }
+ ],
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p0231:",
+   "why": "Ticknor and Company house-style two-dot ellipsis (“ . .”) printed before closing quotation mark on p. 227 (p0231), confirmed on magnified scan crop."
+  },
+  {
+   "check": "spacing",
+   "match": "p0286:",
+   "why": "Ticknor and Company house-style two-dot ellipsis (“ . .?”) printed before question mark on p. 282 (p0286), confirmed on magnified scan crop."
+  },
+  {
+   "check": "spacing",
+   "match": "p0297:",
+   "why": "Ticknor and Company house-style two-dot ellipsis (“ . .?”) printed before question mark on p. 293 (p0297), confirmed on magnified scan crop."
+  },
+  {
+   "check": "spacing",
+   "match": "p0311:",
+   "why": "Ticknor and Company house-style two-dot ellipsis (“ . .?”) printed before question mark on p. 307 (p0311), confirmed on magnified scan crop."
+  }
+ ]
+}
