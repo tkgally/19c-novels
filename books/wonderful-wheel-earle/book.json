@@ -1,0 +1,71 @@
+{
+ "id": "wonderful-wheel-earle",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "The Wonderful Wheel",
+ "subtitle": "",
+ "short_title": "The Wonderful Wheel",
+ "authors": [
+  {
+   "name": "Mary Tracy Earle",
+   "sort": "Earle, Mary Tracy",
+   "born": 1864,
+   "died": 1955
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Century Co.",
+ "year": 1896,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Potosi, a Creole pottery village in Louisiana",
+ "period": "Late 19th century",
+ "subjects": [
+  "Louisiana",
+  "Creoles",
+  "Potters",
+  "Children",
+  "Yellow fever"
+ ],
+ "summary": "Mary Tracy Earle (1864–1955) was an American novelist and short-story writer born in Illinois. Published in 1896, The Wonderful Wheel is set in the Creole pottery village of Potosi, Louisiana. Giacomo Barse, a solitary potter shunned by his neighbors as a “hoodoo,” lives with his young daughter, Troululu, whose mother died when she was an infant. When Giacomo breaks his leg, a local doctor brings in Clothilde, a fourteen-year-old girl from Cypress Creek, to care for the child. The story follows Clothilde’s growing affection for the potter and his daughter, the townspeople’s suspicion of a strange light on Giacomo’s wheel at night, and the village’s struggle during a yellow fever outbreak.",
+ "source": {
+  "ia_identifier": "wonderfulwheelan00earl",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 7, 8, 169, 170, 171, 172, 173, 174, 175]
+ },
+ "omitted_from_reading": "The covers, library plates and slips, blank endpapers, inscribed flyleaf, and both half-titles are omitted from the reading editions; the half-titles are kept in the JSON only.",
+ "notes_on_text": [
+  "One hundred thirty-seven leaves (p0017–p0108, p0110–p0158, and p0161) were blocked by an automated recitation filter during direct drafting and were prepared using local Tesseract OCR with Gemini Pro JSONL corrections against the scan, followed by independent Gemini Flash proofreading and blind Gemini Pro spot judging.",
+  "Creole and regional dialect spellings are preserved as printed.",
+  "Printed printer’s signatures at the foot of pages (such as 2*, 4, 4*, 5*, and 9) are omitted."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  }
+ ],
+ "ornaments": [
+  "p0011-1"
+ ],
+ "keep_hyphens": [
+  "p0051"
+ ]
+}
