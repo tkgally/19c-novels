@@ -1,0 +1,153 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0032: …bay in a wedge-|like shape, lik… (hyphen removed; check)
+            - hyphen join at p0044: … majestic snow-|capped peaks, a… (hyphen removed; check) — the book prints “snow-capped” elsewhere: keep_hyphens?
+            - hyphen join at p0078: … the accommoda-|tion of visitor… (hyphen removed; check)
+            - hyphen join at p0108: …s Risley’s pre-|tentions and im… (hyphen removed; check)
+            - hyphen join at p0143: …sun’s rays per-|meates through … (hyphen removed; check)
+            - hyphen join at p0352: … certain finan-|cial schemes he… (hyphen removed; check)
+            - (and 37 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (28)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0090: unclosed “ (next block does not continue quotation): '“I am not acquainted with the lady, who, I understand, is Mi'
+            - p0091: unclosed “ (next block does not continue quotation): '““I see,” said Mosely, “some of our friends are conversing w'
+            - p0112: unclosed “ (next block does not continue quotation): '“This man is an enigma,” thought Mosely, for his keen eye pe'
+            - p0114: closing ” with no opening “: '“I will accompany you with pleasure,” said Mosely, for we ha'
+            - p0124: closing ” with no opening “: 'Mosely had not been many minutes in the house before Miss Ho'
+            - p0132: unclosed “ (next block does not continue quotation): '“On the contrary,” responded Mosely, “I am more happy when a'
+            - p0139: unclosed “ (next block does not continue quotation): 'The “golden hours flew over Mosely, as he walked with Miss H'
+            - p0161: unclosed “ (next block does not continue quotation): 'When leaving, Mr. and Mrs. Howard parted with Mosely as if h'
+            - p0185: unclosed “ (next block does not continue quotation): '“I can not conceive what his object could be,” replied Mosel'
+            - p0185: closing ” with no opening “: 'It is possible he might have been visiting friends in the ne'
+            - p0188: closing ” with no opening “: 'My home, my once happy home, where I had never known a sorro'
+            - p0193: closing ” with no opening “: '“Still you have that fine taste which quickly perceives trai'
+            - p0239: closing ” with no opening “: '“I do not doubt it, Madam,” Mosely answered, for all Mr. O’D'
+            - p0242: closing ” with no opening “: '“Ah!” she exclaimed with astonishment.” Mercier! Did you say'
+            - p0247: unclosed “ (next block does not continue quotation): '“I have a favor to solicit of you sir,” he said, “which is o'
+            - p0248: closing ” with no opening “: 'You remember, probably, Mr. O’Donnell evinced some anxiety a'
+            - p0249: unclosed “ (next block does not continue quotation): '“Mr. O’Donnell knew, undoubtedly, the child’s parentage; but'
+            - p0249: closing ” with no opening “: 'I am satisfied, however, that his strange proceedings relati'
+            - p0254: unclosed “ (next block does not continue quotation): '“Some thought Washington might grow up to be a place of comm'
+            - p0255: closing ” with no opening “: 'The government of the United States is purely representative'
+            - p0278: closing ” with no opening “: 'Louis was proceeding in this strain, forgetting the presence'
+            - p0278: 2 quotations left open: '“Ah, sir, he replied, “It caused a great deal of trouble, an'
+            - p0279: closing ” with no opening “: '“Well, Louis, I shall depend upon you,” Mosely added, and yo'
+            - p0283: unclosed “ (next block does not continue quotation): '“She is a charming young lady, and I feel deeply interested '
+            - p0328: unclosed “ (next block does not continue quotation): '“It was necessary to consummate our purpose without delay, a'
+            - p0337: closing ” with no opening “: '“She is alive,” Laura replied, but that is all I can say. Th'
+            - p0345: unclosed “ (next block does not continue quotation): '“No doubt remains on my mind now,” Lanabere remarked, after '
+            - p0345: closing ” with no opening “: 'Although there be a moral certainty in the chain of evidence'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+            - p0009: centered text 'THE DIAMOND CROSS.' above '# Chapter I.'
+[ look (4)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0211: opening in full capitals ('AT the time Mosely was expecting Laura t'); most chapters open in small capitals
+            - p0222: opening in full capitals ('“FATE seemed to sport with me as a wanto'); most chapters open in small capitals
+            - p0233: opening in full capitals ('AS the magnetic needle inclines to one p'); most chapters open in small capitals
+            - p0246: opening in full capitals ('MOSELY having no doubt that Mr. O’Donnel'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - besides: besides (p0037, p0040, p0048, p0065, p0067, p0077…); besidés (p0088)
+            - creme: creme (p0029); créme (p0029)
+            - egalite: egalité (p0014); égalite (p0169)
+            - extreme: extreme (p0012, p0052, p0264, p0321); extremé (p0089)
+[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0136: “aud” in …ions of private feeling, aud about personal experienc…
+            - p0152: “aud” in …dislike, to their sister aud nephew for he was their…
+            - p0157: “tbe” in …ispelled. Yes, I will be tbe sunlight of your existen…
+[look (43)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0014: “ntimacy” — “intimacy” is common (748; a letter dropped or transposed?)
+            - p0021: “possesed” — “possessed” is common (2285; a letter dropped or transposed?)
+            - p0023: “acquaintaces” — “acquaintances” is common (510; a letter dropped or transposed?)
+            - p0024: “prevously” — “previously” is common (688; a letter dropped or transposed?)
+            - p0027: “defered” — “deferred” is common (204; a letter dropped or transposed?)
+            - p0033: “posses” — “possess” is common (1058; a letter dropped or transposed?)
+            - p0034: “acquaintanee” — “acquaintance” is common (3080)
+            - p0037: “gentieman” — “gentleman” is common (7859)
+            - p0043: “continous” — “continuous” is common (111; a letter dropped or transposed?)
+            - p0045: “unsually” — “unusually” is common (364; a letter dropped or transposed?)
+            - p0048: “motly” — “mostly” is common (301; a letter dropped or transposed?)
+            - p0115: “nced” — “need” is common (4726)
+            - p0125: “ingenousness” — “ingenuousness” is common (57; a letter dropped or transposed?)
+            - p0134: “expcting” — “expecting” is common (601; a letter dropped or transposed?)
+            - p0136: “aud” — “and” is common (718533)
+            - p0138: “extremly” — “extremely” is common (1477; a letter dropped or transposed?)
+            - p0139: “limid” — “limpid” is common (50; a letter dropped or transposed?)
+            - p0139: “sufficently” — “sufficiently” is common (1620; a letter dropped or transposed?)
+            - p0139: “seinor” — “senior” is common (235; a letter dropped or transposed?)
+            - p0139: “eompanionable” — “companionable” is common (50)
+            - p0140: “bosted” — “boasted” is common (247; a letter dropped or transposed?)
+            - p0142: “granduer” — “grandeur” is common (372; a letter dropped or transposed?)
+            - p0145: “familiary” — “familiarly” is common (112; a letter dropped or transposed?)
+            - p0145: “unconcious” — “unconscious” is common (1081; a letter dropped or transposed?)
+            - p0146: “melanchoiy” — “melancholy” is common (2099)
+            - p0151: “undecieve” — “undeceive” is common (64; a letter dropped or transposed?)
+            - p0157: “tbe” — “the” is common (1188835)
+            - p0158: “tailsman” — “talisman” is common (59; a letter dropped or transposed?)
+            - p0159: “unusally” — “unusually” is common (364; a letter dropped or transposed?)
+            - p0161: “futnre” — “future” is common (4520)
+            - p0164: “colums” — “columns” is common (243; a letter dropped or transposed?)
+            - p0167: “enthuiastic” — “enthusiastic” is common (417; a letter dropped or transposed?)
+            - p0175: “assil” — “assail” is common (69; a letter dropped or transposed?)
+            - p0179: “faries” — “fairies” is common (49; a letter dropped or transposed?)
+            - p0181: “suceeed” — “succeed” is common (736)
+            - p0181: “counection” — “connection” is common (692)
+            - p0182: “influcnces” — “influences” is common (308)
+            - p0193: “diu” — “din” is common (139)
+            - p0194: “gratifyiug” — “gratifying” is common (280)
+            - p0194: “concious” — “conscious” is common (1701; a letter dropped or transposed?)
+            … 3 more (-v)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (5)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0175: “as The” in …de of my adopted country as The grand America.…
+            - p0189: “unravel The” in …around me which I cannot unravel The apprehension of future…
+            - p0222: “information He” in …r object in seeking this information He merely said at f…
+            - p0230: “happiness But” in …secret that hinders our happiness But should that be l…
+            - p0280: “mind The” in …roblem that occupied his mind The dark future in…
+[look (16)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0094: “which. if” in …en, I have society, which. if not so intelle…
+            - p0104: “respect. and” in …of service in this respect. and seemed to stud…
+            - p0113: “fast. literary” in …althy, fashionable, fast. literary and scientific…
+            - p0127: “thought. and” in …emained absorbed in thought. and retired early…
+            - p0134: “day. especially” in …t upon leaving that day. especially as he could no…
+            - p0135: “lady. whoever” in …convinced that this lady. whoever she was, contr…
+            - p0158: “regret. but” in …ll leave with great regret. but duty calls me…
+            - p0160: “implied. whether” in …hatever was ment or implied. whether there was any…
+            - p0160: “disappointed. as” in …tified in not being disappointed. as well as at the…
+            - p0178: “too. by” in …ity were increased, too. by observing one…
+            - p0179: “all. might” in …r. O Donnell, after all. might have a latent…
+            - p0182: “that. our” in …a former occasion, that. our conversation s…
+            - p0193: “men. particularly” in …re to women than to men. particularly to those who a…
+            - p0195: “annoyance. and” in …would be exposed to annoyance. and might be to pe…
+            - p0202: “than. temporary” in …nds no other effect than. temporary bad feeling, s…
+            - p0202: “enigma. than” in …or that fashionable enigma. than for her husban…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: diamond-cross-phillips v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, quote-balance 28, drop-head-title 1, openings 4, accents 4, misprints 3, rare-forms 43, missing-stop 5, lowercase-after-stop 16 — tools@7c9d17dd3 2026-12-25

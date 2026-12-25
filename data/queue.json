@@ -6093,9 +6093,11 @@
    "images": 364,
    "setting": "Aboard the Atlantic steamship Canada, Virginia, Louisiana, New York, and Philadelphia",
    "period": "Mid-19th century (opens 1849)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-25: original English novel published in 1866 (New York: Hilton & Company; Philadelphia: J. B. Lippincott & Co., 1 vol., first ed.; also later issued as Wooed and Won). Complete 300 ppi Library of Congress scan on Internet Archive (diamondcrosstale00phil: 364 images, _jp2.zip, _scandata.xml, and _djvu.txt present; numbered pp. 3–355 continuous with zero gaps, zero repeated pages, and zero internal Delete leaves; novel ends cleanly on p. 353 “THE END.”; middle prose sampled from _djvu.txt confirms original English novel). Neither The Diamond Cross nor Wooed and Won is in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (API check), Faded Page, A Celebration of Women Writers, or The Online Books Page. Quoted-phrase Google searches (“mysterious movements and the Bouverie estate”, “Diamond Cross” “Bouverie”) return zero hits. Open Library (OL7860927W, listing the 1866 Hilton/Lippincott edition and a 1970 Hilton microfilm catalog entry) and Google Search (incl. Garland, Valancourt, Broadview, Virago, Oxford, Penguin, Routledge, Arno, AMS) show only 1866 editions and Kessinger/facsimile POD scan replicas, no post-1914 reset/scholarly print edition and no free digital reading text. Published 1866 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "slug": "garden-at-monkholme-armitt",

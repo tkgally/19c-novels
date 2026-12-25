@@ -1,0 +1,63 @@
+{
+ "id": "diamond-cross-phillips",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "The Diamond Cross",
+ "subtitle": "A Tale of American Society",
+ "short_title": "The Diamond Cross",
+ "authors": [
+  {
+   "name": "William Barnet Phillips",
+   "sort": "Phillips, William Barnet"
+  }
+ ],
+ "place": "New York",
+ "publisher": "Hilton & Company",
+ "year": 1866,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "United States (New Orleans, Virginia, Baltimore, Washington, and New York)",
+ "period": "Mid-19th century",
+ "subjects": [
+  "American society",
+  "domestic fiction",
+  "New Orleans",
+  "family secrets",
+  "romance"
+ ],
+ "summary": "A novel of American society in the mid-nineteenth century moving among New Orleans, Virginia, Baltimore, Washington, and New York. It follows the French visitor Lanabere, the wealthy Mr. Mosely, Laura, and their circle through questions of inheritance, courtship, European revolutionary ideals, social rivalry, and a concealed family history tied to a diamond cross across thirty-three chapters.",
+ "source": {
+  "ia_identifier": "diamondcrosstale00phil",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   363
+  ],
+  "items": [
+   {
+    "ia_identifier": "diamondcrosstale00phil",
+    "first_leaf": "p0000",
+    "last_leaf": "p0363",
+    "label": "vol. 1"
+   }
+  ]
+ },
+ "omitted_from_reading": "Color cards, boards, blank endpapers, blank verso (p0008), blank leaf (p0358), the superseded duplicate leaf (p0054, printed p. 48, bound directly before the corrected reset on p0055, printed p. 49), repeating stock decorative tail-pieces, and rear barcode leaves are omitted.",
+ "notes_on_text": [
+  "Transcribed from the Internet Archive Library of Congress scan (`diamondcrosstale00phil`) using `ocr_fallback.py` (local Tesseract OCR + surgical Gemini Pro JSONL corrections on 342 pages; 9 pages drafted directly with Gemini Pro) due to automated recitation filtering during direct drafting, followed by independent Gemini Flash second-pass verification (118 corrections across 351 pages) and blind Gemini Pro judging of all 72 disagreements across 65 pages.",
+  "This edition prints many compositor errors, variant proper-name spellings (such as Mosely/Mosley, Lanabere/Lanebere, Roland/Rowland, and Risley/Risely), and mixed British/American spellings; unmistakable printer’s errors are marked with [[corr]] tags and unusual spellings are retained as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  }
+ ]
+}
