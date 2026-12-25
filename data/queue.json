@@ -6038,9 +6038,11 @@
    "images": 410,
    "setting": "Ireland and England (cavalry garrisons and country estates)",
    "period": "Late 19th century (c. 1870s–1880s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-24: original English novel published in 1890 as “By Colonel Rowan Hamilton” (London: F. V. White & Co., 2 vols., first ed.; by Anglo-Irish author Colonel Gawin William Rowan Hamilton, 1844–1930). Complete 500 ppi UIUC scans on Internet Archive with _jp2.zip, _scandata.xml, and _djvu.txt for both volumes (lastofcornetsnov01hami: 206 images, numbered pp. 2–181 ending “END OF VOL. I.”, zero gaps, zero internal Delete leaves; lastofcornetsnov02hami: 204 images, numbered pp. 2–184 with novel ending “THE END.” followed by Colston & Co. colophon and F. V. White publisher catalog, zero gaps, zero internal Delete leaves; 410 images total; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, Faded Page, A Celebration of Women Writers, or The Online Books Page; English Wikisource Author:Gawin_William_Rowan_Hamilton lists the title unlinked (no text hosted). Quoted-phrase Google searches (“conned over the medals he was collecting, and of which he had a goodly store”, “receipt from Mat O’Halloran for forty pounds”) return zero hits. Open Library (OL248858W / OL23309733M) and Google Search (incl. Oxford, Penguin, Broadview, Virago, Valancourt, Garland, Routledge, Cambridge Library Collection, Victorian Secrets, AMS, Arno) show only the 1890 F. V. White edition and POD scan replicas, no post-1914 trade or scholarly print edition and no free digital reading text. Gawin William Rowan Hamilton (1844–1930) died >70 years ago and published before 1914 (Rule 5 met).",
-   "started": "2026-12-24"
+   "started": "2026-12-24",
+   "version": 1,
+   "published": "2026-12-24"
   },
   {
    "slug": "force-of-nature-anonymous",
