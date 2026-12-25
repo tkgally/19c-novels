@@ -1,0 +1,72 @@
+{
+ "id": "shadow-in-the-house-saunders",
+ "version": 1,
+ "date": "2026-12-24",
+ "title": "The Shadow in the House",
+ "subtitle": "A Novel",
+ "short_title": "The Shadow in the House",
+ "authors": [
+  {
+   "name": "John Saunders",
+   "sort": "Saunders, John",
+   "born": 1810,
+   "died": 1895
+  }
+ ],
+ "place": "New York",
+ "publisher": "M. Doolady",
+ "year": 1861,
+ "volumes": 1,
+ "edition_statement": "First American edition",
+ "setting": "England (Leatham, Norworth, and Bletchworth Hall) and Chatham",
+ "period": "Mid-19th century",
+ "subjects": [
+  "domestic fiction",
+  "English country life",
+  "marriage",
+  "military garrison life",
+  "family secrets"
+ ],
+ "summary": "An English domestic novel set at Bletchworth Hall near Leatham and in the garrison town of Chatham during the mid-nineteenth century. When a young gentlewoman marries the older master of the Hall, the household is drawn into the tension between duty, past attachment, and a concealed scandal involving her brother-in-law Archibald Cairn, a soldier accused of theft and driven into hiding. Across thirty-one chapters, the story moves between the quiet estate, its neighboring cottage, and the barracks at Chatham as Mrs. Dell, Grace Addersley, and Jean Cairn confront the consequences of secrecy and impulse.",
+ "source": {
+  "ia_identifier": "shadowinhousenov00saun",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   413
+  ],
+  "items": [
+   {
+    "ia_identifier": "shadowinhousenov00saun",
+    "first_leaf": "p0000",
+    "last_leaf": "p0413",
+    "label": "vol. 1"
+   }
+  ]
+ },
+ "omitted_from_reading": "Library of Congress color cards, outer boards, blank endpapers, blank versos (p0010, p0014), and the Library of Congress barcode leaf (p0412) are omitted.",
+ "notes_on_text": [
+  "Transcribed from the Internet Archive Library of Congress scan (`shadowinhousenov00saun`) using Gemini Pro for primary drafting, Gemini Flash for independent second-pass verification, and blind Gemini Pro judging of all disagreements, with magnified scan-crop verification of uncertain spots and preflight observe lists.",
+  "Original spellings, mixed American and British forms (such as color/colour, neighbor/neighbourhood, realize/recognise, secresy, and to-day), dialect, and punctuation are retained as printed; unmistakable printer’s errors are marked with [[corr]] tags."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-24",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ],
+ "keep_hyphens": [
+  "p0164"
+ ]
+}
