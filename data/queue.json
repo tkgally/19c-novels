@@ -6178,9 +6178,11 @@
    "images": 512,
    "setting": "Blankhampton, an English cathedral city",
    "period": "Late 19th century (c. 1890s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-25: original English novel published in 1893 under the pseudonym “John Strange Winter” (London: F. V. White & Co., 2 vols., first ed.; by Henrietta Eliza Vaughan Stannard, 1856–1911; distinct from H. G. Wells’s unrelated 1917 novel The Soul of a Bishop). Complete 500 ppi UIUC scans on Internet Archive with _jp2.zip, _scandata.xml, and _djvu.txt for both volumes (soulofbishopnove01wint: 260 images, numbered pp. 2–235 ending “END OF VOL. I” + Kelly & Co. colophon, zero gaps, zero internal Delete leaves; soulofbishopnove02wint: 252 images, numbered pp. 2–224 ending “THE END.” followed by 8 pp. F. V. White publisher catalog, zero gaps, internal Delete pair at leaves 116–117 sits cleanly between continuous numbered p. 103 on leaf 115 and p. 104 on leaf 118; 512 images total; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, Faded Page, A Celebration of Women Writers, or The Online Books Page (author page lists other Winter works, not this novel); English Wikisource Author:Henrietta_Eliza_Vaughan_Stannard lists the title unlinked (no text hosted). Quoted-phrase Google searches (“from the same instinct that the wounded deer speeds”, “Soul of the Bishop” “Lady Vivian”) return zero hits. Open Library (OL4859601W, OL45189773W, OL16781948W) and Google Search (incl. Oxford, Penguin, Broadview, Virago, Valancourt, Garland, Routledge, Cambridge Library Collection, Victorian Secrets, AMS, Arno) show only 1893–1894 editions (F. V. White / J. S. Tait) and British Library Historical Print POD scan replicas, no post-1914 trade or scholarly print edition and no free digital reading text. Henrietta Eliza Vaughan Stannard (1856–1911) died >70 years ago and published before 1914 (Rule 5 met).",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "slug": "story-of-eva-payne",
