@@ -6270,9 +6270,11 @@
    "images": 320,
    "setting": "Europe, the Atlantic, and the United States",
    "period": "Turn of the 20th century (c. 1900)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-25: original English novel by Lee Meriwether (1862–1966), published in 1900 (Chicago: Laird & Lee, 1 vol., first ed.). Complete 300 ppi Library of Congress scan on Internet Archive (lordscourtshipan00meri: 320 images, _jp2.zip, _scandata.xml, and _djvu.txt present; zero Delete leaves; numbered pp. 7–293 continuous, ending “THE END.”; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource (API check; author page lists only external IA link and Wikimedia Commons mirrors only raw IA PDF scan), Faded Page, or The Online Books Page. Quoted-phrase Google searches (“Mr. Gassaway promises to survey those incidents”, “Montrose Morton's eulogy of English society”) return zero hits. Open Library (OL7423855W) and Google Search show only the 1900 Laird & Lee edition and POD scan replicas, no post-1914 print edition and no free digital reading text. Published before 1914 -> Rule 5 met.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "slug": "saint-mammon-freeman",

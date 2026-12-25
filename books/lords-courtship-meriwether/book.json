@@ -1,0 +1,80 @@
+{
+ "id": "lords-courtship-meriwether",
+ "version": 1,
+ "date": "2026-12-25",
+ "title": "A Lord’s Courtship",
+ "subtitle": "A Novel",
+ "short_title": "A Lord’s Courtship",
+ "authors": [
+  {
+   "name": "Lee Meriwether",
+   "sort": "Meriwether, Lee",
+   "born": 1862,
+   "died": 1966
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "Laird & Lee",
+ "year": 1900,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "The Atlantic, London, the English countryside, the Tyrol, and Italy",
+ "period": "c. 1900",
+ "subjects": [
+  "American travelers in Europe",
+  "British aristocracy",
+  "courtship",
+  "satire",
+  "Alabama"
+ ],
+ "summary": "Lee Meriwether (1862–1966), an American lawyer, travel writer, and diplomat, published this comic novel in 1900. Widowed Mrs. Ballington Barton and her daughters, Grace and Clara, leave Alabama for Europe, where they share their Atlantic crossing with Lord Asquith Apohaqui, a debt-ridden English peer hoping to marry an American fortune, and Rhett Calhoun, a young Southern lawyer traveling second class. In England and later in the Tyrol and northern Italy, the Bartons encounter rival suitors, a fake nobleman, a traveling showman, an aspiring novelist, and an impoverished Italian count. Their travels also involve a wrongful shoplifting charge in London before the family’s courtships are settled and the Bartons plan to return to Alabama.",
+ "source": {
+  "ia_identifier": "lordscourtshipan00meri",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0
+  ]
+ },
+ "frontispiece": "p0010-1",
+ "ornaments": [
+  "p0011-1"
+ ],
+ "omitted_from_reading": "The half-title, the copyright page, the printed table of contents, and the blank plate versos are in the JSON only; the frontispiece is displayed after the title page in the reading editions.",
+ "notes_on_text": [
+  "First published in 1900 by Laird & Lee (Chicago). The Library of Congress copy digitized here contains the frontispiece (p0010), eight unnumbered interior plates (p0025, p0067, p0103, p0151, p0191, p0229, p0271, p0297), and the publisher’s emblem on the title page (p0011). The rebound cloth front cover carries no title lettering, so cover.jpg reproduces the title page.",
+  "Because direct drafting hit automated recitation-filter blocks on body pages, 282 leaves (p0015–p0312, excluding the eight plates and blank plate versos) were transcribed via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan images (tools/ocr_fallback.py), then checked by an independent Gemini Flash second pass, blind Gemini Pro judging of disagreements, and magnified scan-crop inspection. Printed spellings, dialect, and quotation irregularities are retained as printed.",
+  "The Library of Congress routing stamp “RD 7.4” at the foot of p. 288 (p0312) and faint pencil markings on the title and copyright pages are omitted."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-25",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "contents"
+  }
+ ],
+ "keep_hyphens": [
+  "p0179"
+ ]
+}
