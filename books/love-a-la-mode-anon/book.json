@@ -1,0 +1,53 @@
+{
+  "id": "love-a-la-mode-anon",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "Love a la Mode: Or, The Amours of Florella and Phillis",
+  "subtitle": "Being the Memoirs of two celebrated Ladies under those Names: In which the whole Circle of modern Gallantry is display’d",
+  "short_title": "Love a la Mode",
+  "authors": [
+    {
+      "name": "Anonymous",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "London",
+  "publisher": "J. Roberts",
+  "year": 1732,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "London",
+  "period": "Early 18th century (1730s)",
+  "subjects": [
+    "London",
+    "scandal chronicle",
+    "memoirs",
+    "songs"
+  ],
+  "summary": "An anonymous 1732 London pamphlet novella presenting the scandalous memoirs of two fashionable women, Florella and Phillis, interspersed with satirical songs. Written as a sequence of episodes about marriages, intrigues, lawsuits, and financial ruin among polite society in early eighteenth-century London, the text concludes with a final song and two pages of publisher’s advertisements for new pamphlets.",
+  "source": {
+    "ia_identifier": "lovelamodeoramou00unse",
+    "contributor": "Thomas Fisher Rare Book Library, University of Toronto",
+    "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 8, 71, 72, 73, 74, 75, 76, 77]
+  },
+  "omitted_from_reading": "The publisher’s advertisements at the end (two pages of new pamphlets) are in the JSON only.",
+  "notes_on_text": [
+    "Long s (ſ) is rendered as modern s. Printed catchwords and printer’s signatures at the foot of pages are omitted."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First publication."
+    }
+  ],
+  "ornaments": ["p0009-1", "p0011-1"],
+  "divisions": [
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p0009", "kind": "preface", "title": "The Epistle to the Readers"},
+    {"at": "p0010", "kind": "preface", "title": "The Preface"},
+    {"at": "p0011", "kind": "chapter", "title": "Love a-la-mode"},
+    {"at": "p0068", "kind": "back", "title": "A Song"},
+    {"at": "p0069", "kind": "advertisements", "reading": false, "title": "New Pamphlets"}
+  ]
+}
