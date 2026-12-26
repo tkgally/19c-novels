@@ -1,0 +1,112 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (15)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0141: …he manifest to-|kens that she m… (hyphen removed; check)
+            - hyphen join at p0284: …ses of an impe-|tuous temperame… (hyphen removed; check)
+            - hyphen join at p0341: …ed with the mo-|difying jargon … (hyphen removed; check)
+            - hyphen join at p0348: …ith the sudden-|ness of the lig… (hyphen removed; check)
+            - hyphen join at p0352: …hby felt an un-|willingness to … (hyphen removed; check)
+            - hyphen join at p0377: …y indented out-|line, and its b… (hyphen removed; check)
+            - hyphen join at p0386: …rs in the hand-|writing of Mr. … (hyphen removed; check)
+            - hyphen join at p1036: …d even to iden-|tify their inte… (hyphen removed; check)
+            - hyphen join at p1061: …s for the cham-|bers,” she felt… (hyphen removed; check)
+            - hyphen join at p1185: …on her drawing-|table. The “dom… (hyphen removed; check) — the book hyphenates other “drawing-” words: keep_hyphens?
+            - hyphen join at p1230: …beautiful sure-|footed pony for… (hyphen removed; check)
+            - hyphen join at p1342: …naturally tena-|cious of her si… (hyphen removed; check)
+            - hyphen join at p1344: … no more feast-|ings; no second… (hyphen removed; check)
+            - hyphen join at p2060: … her. The over-|whelmingness of… (hyphen removed; check) — the book hyphenates other “over-” words: keep_hyphens?
+            - (and 137 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p1010: page 2 after page 392 (p0400)
+            - p2010: page 2 after page 348 (p1356)
+            - p2262: page 542 after page 253 (p2261)
+            - p2263: page 255 after page 542 (p2262)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (44)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0031: closing ” with no opening “: '“Better than she does herself, poor innocent!” replied Mr. L'
+            - p0035: closing ” with no opening “: '“My dear Isabella,” said Mr. Willoughby,” as he sat playing '
+            - p0113: closing ” with no opening “: '“Now, my dear, this is a tone that will never do,” said Mrs.'
+            - p0122: closing ” with no opening “: 'The lucid fairness of Isabella’s complexion became instantly'
+            - p0131: unclosed “ (next block does not continue quotation): '“Oh,” said Mrs. Nesbitt, “I declare for the superb, without '
+            - p0137: closing ” with no opening “: '“Shew us then the way to the ball-room,” said Mr. Willoughby'
+            - p0222: closing ” with no opening “: 'Is it not my duty,” cried Isabella eagerly, “to do every thi'
+            - p0232: closing ” with no opening “: 'Of what then do you complain?” said Lady Rachel. “Has any of'
+            - p0237: closing ” with no opening “: '“I believe,” said Isabella, with a conscious dropping of her'
+            - p0247: closing ” with no opening “: 'Ah! thought she, Harriet little knows that matrimony is no s'
+            - p0273: unclosed “ (next block does not continue quotation): '“His inducement to such exertions,” returned Lady Rachel, “b'
+            - p0384: closing ” with no opening “: '“But when my master comes,” said Mrs. Evans, there will not '
+            - p1051: closing ” with no opening “: 'The note of rumour was again changed: Mrs. Willoughby was co'
+            - p1073: unclosed “ (next block does not continue quotation): 'She replied, with as little embarrassment and as much frankn'
+            - p1088: closing ” with no opening “: '“Oh, my father!” said Catherine, whom should I like to talk '
+            - p1097: unclosed “ (next block does not continue quotation): '“How, madam, shall I tell you such a tale?—how shall I wound'
+            - p1178: unclosed “ (next block does not continue quotation): 'It was in the moment of transport which his success had occa'
+            - p1189: unclosed “ (next block does not continue quotation): '“My dearest love! I trust you will do me the justice to beli'
+            - p1191: closing ” with no opening “: 'Ever yours, F. W.”'
+            - p1198: closing ” with no opening “: '“At least,” said Mr. Willoughby, casting no very kind eye on'
+            - p1223: closing ” with no opening “: 'And you are sure, that he has never insinuated into your min'
+            - p1239: unclosed “ (next block does not continue quotation): '“Perhaps you don’t know that Willoughby has been living a gr'
+            - p1263: unclosed “ (next block does not continue quotation): '“And was it possible that Mr. Willoughby could be aware of s'
+            - p1269: closing ” with no opening “: '“And the first shall be an inquiry after Lord Burghley,” sai'
+            - p1269: unclosed “ (next block does not continue quotation): '“I desire to know no one who would not,” said Mr. Burghley, '
+            - p1313: closing ” with no opening “: '“Ha, ha,” said Lady Charlotte, these northern solitudes, I p'
+            - p1329: unclosed “ (next block does not continue quotation): '“This thought discomposed her more than all Mrs. Evans’s sed'
+            - p1341: closing ” with no opening “: 'Oh, Willoughby!” cried Isabella; “but forgive me: I would no'
+            - p2034: unclosed “ (next block does not continue quotation): '“It is impossible but that I should soon see you again,” sai'
+            - p2056: closing ” with no opening “: '“Secure in our innocence,” said Lady Charlotte, locking her '
+            - p2094: closing ” with no opening “: '“Dearest Isabella,” talk not so strangely,” said Mr. Willoug'
+            - p2099: closing ” with no opening “: '“And if you will take my advice,” said Lady Charlotte, withd'
+            - p2129: unclosed “ (next block does not continue quotation): '“I do not wonder that you have suffered much from the alarm '
+            - p2129: closing ” with no opening “: '“We must resume all our studies,” said Isabella, with a smil'
+            - p2166: closing ” with no opening “: '“In vain, in vain,” cried Isabella, endeavouring to disengag'
+            - p2170: closing ” with no opening “: '“In danger!—in danger from such a reptile as that!” cried Mr'
+            - p2187: closing ” with no opening “: 'It will be but a starving triumph,” returned Sir Charles.'
+            - p2211: closing ” with no opening “: '“Mean spirited, cowardly Willoughby!” cried she, interruptin'
+            - p2252: closing ” with no opening “: '“Willoughby,” said Lord Burghley, compose yourself. You have'
+            - p2253: closing ” with no opening “: '“You cannot,” said he, fiercely, mean to insult me?”'
+            … 4 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0010, p0011, p0012, p0013, p0014…); à (p0160, p1217, p1230, p1233, p1251, p1252…)
+            - la: la (p0030, p0078, p1237); là (p1354)
+            - tete: téte (p1217, p1335, p1340, p2012); tête (p1217, p1230, p1233, p1251, p1252, p2117…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p1295: “overbear” — “overhear” is common (71)
+            - p1354: “marle” — “marble” is common (704; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …n the early nineteenth century, the story follows Isabella and her circle through c…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p1101: “family. with” in …t! I acquainted her family. with what had happe…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p2234→p2235: …and for ever?” | “For ever shall…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: isabella-moore v1 — 0 to fix, 0 waived; to look at: hyphen-joins 15, folios 4, quote-balance 44, accents 3, rare-forms 2, serial-commas 1, lowercase-after-stop 1, catchwords 1 — tools@8920f127f 2026-12-26
