@@ -1,0 +1,53 @@
+{
+  "id": "wise-woman-burnham",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "The Wise Woman",
+  "subtitle": "A Novel",
+  "short_title": "The Wise Woman",
+  "authors": [
+    {
+      "name": "Clara Louise Burnham",
+      "sort": "Burnham, Clara Louise",
+      "born": 1854,
+      "died": 1927
+    }
+  ],
+  "place": "Boston and New York",
+  "publisher": "Houghton Mifflin Company",
+  "year": 1895,
+  "volumes": 1,
+  "edition_statement": "First edition plates (copyright 1895; ca. 1919 impression)",
+  "setting": "American town and summer resort society",
+  "period": "1890s",
+  "subjects": [
+    "New England",
+    "summer resort",
+    "courtship",
+    "social comedy"
+  ],
+  "summary": "A novel by Clara Louise Burnham (1854–1927), first published in 1895 by Houghton, Mifflin and Company. Set in an American town and a summer resort community in the 1890s, the story follows young women navigating social expectations, courtship, and family friendships under the quiet guidance of an older mentor.",
+  "source": {
+    "ia_identifier": "wisewomannovel00burn_0",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [0, 1, 2, 3, 4, 5, 10, 441, 442, 443, 444, 445]
+  },
+  "omitted_from_reading": "The front advertisement list of Clara Louise Burnham’s novels and the printed table of contents are in the JSON only.",
+  "notes_on_text": [
+    "The scan is from a later Houghton Mifflin reprint struck from the 1895 plates (copyright 1895; the list facing the title page includes titles through 1919)."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First publication."
+    }
+  ],
+  "ornaments": ["p0007-1"],
+  "divisions": [
+    {"at": "p0006", "kind": "advertisements", "reading": false, "title": "By Clara Louise Burnham"},
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p0009", "kind": "contents"},
+    {"at": "p0011", "kind": "chapter", "title": "Chapter I"}
+  ]
+}

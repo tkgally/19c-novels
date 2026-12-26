@@ -6333,9 +6333,11 @@
    "images": 446,
    "setting": "American town and summer resort society",
    "period": "1890s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English novel published in 1895 (Boston and New York: Houghton, Mifflin and Co.; Clara Louise Burnham, 1854–1927). Complete 500 ppi Boston Public Library scan on IA (wisewomannovel00burn_0_jp2.zip, 446 images, numbered pp. 2–433 ending with final scene; zero scandata gaps, zero internal Delete leaves). Not in Project Gutenberg (/tmp/novels/pg_catalog.csv), English Wikisource API, Online Books Page listing, Faded Page, or web search (Google Books hosts page scans only). Open Library (single 1960 Houghton Mifflin entry appears to be a misdated catalog record) and web search show no post-1914 trade/scholarly print edition or free digital reading text. Author died 1927 (>70 years ago; Rule 5 met).",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "slug": "transatlantic-chatelaine-prince",
@@ -6391,8 +6393,9 @@
    "images": 375,
    "setting": "England (London and country estates)",
    "period": "Late 18th century (c. 1780s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-26: original English epistolary novel published anonymously ('By a Young Lady') in 1784 (Dublin: Printed for S. Price, W. & H. Whitestone, et al., 3 vols. continuously paginated). Complete 800 ppi IA ECCO-derived microfilm scans (_jp2.zip present for all 3): Vol. I 145 images (pp. 6–143, 'END OF THE FIRST VOLUME.'), Vol. II 129 images (pp. 157–262, 'END OF THE SECOND VOLUME.'), Vol. III 101 images (pp. 281–371); zero scandata gaps and zero internal Delete leaves in all three volumes (note Stage 1 should visually confirm pp. 144–156 / 263–280 and final leaf of Vol. III since OCR on microfilm is noisy). Not in Project Gutenberg (/tmp/novels/pg_catalog.csv), English Wikisource API, Faded Page, or web search. No post-1914 trade/scholarly print edition or free digital reading text found. Published 1784 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-26: original English epistolary novel published anonymously ('By a Young Lady') in 1784 (Dublin: Printed for S. Price, W. & H. Whitestone, et al., 3 vols. continuously paginated). Complete 800 ppi IA ECCO-derived microfilm scans (_jp2.zip present for all 3): Vol. I 145 images (pp. 6–143, 'END OF THE FIRST VOLUME.'), Vol. II 129 images (pp. 157–262, 'END OF THE SECOND VOLUME.'), Vol. III 101 images (pp. 281–371); zero scandata gaps and zero internal Delete leaves in all three volumes (note Stage 1 should visually confirm pp. 144–156 / 263–280 and final leaf of Vol. III since OCR on microfilm is noisy). Not in Project Gutenberg (/tmp/novels/pg_catalog.csv), English Wikisource API, Faded Page, or web search. No post-1914 trade/scholarly print edition or free digital reading text found. Published 1784 satisfies Rule 5.",
+   "started": "2026-12-26"
   },
   {
    "slug": "isabella-moore",
