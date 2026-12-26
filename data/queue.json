@@ -6242,9 +6242,11 @@
    "images": 434,
    "setting": "London and Ireland",
    "period": "1860s–1870s (Fenian rising and parliamentary politics)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-25: original English novel by Justin McCarthy (1830–1912), first published 1873; single-volume Chatto & Windus Piccadilly Novels edition (London, 1890). Complete 500 ppi UIUC scan on Internet Archive (fairsaxonnovel00mcca: 434 images, _jp2.zip, _scandata.xml, and _djvu.txt present; numbered pp. 2–386 continuous with zero gaps through “CHAPTER THE LAST.”, followed by 32-page Chatto & Windus rear catalogue; 2 unnumbered internal Delete leaves 294–295 leave zero gaps in page numbering; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource (API check; author page lists only external IA link), Faded Page, or The Online Books Page (lists only HathiTrust/IA scans for his novels). Quoted-phrase Google search (“punish that wretched woman. I was madly in love with her”) returns zero hits. Open Library (OL44995374W, OL17724371W) and Google Search show only 19th-century editions (1873, 1878, 1890), no post-1914 print edition and no free digital reading text. Published before 1914 -> Rule 5 met.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "slug": "wonderful-wheel-earle",

@@ -1,0 +1,67 @@
+{
+  "id": "fair-saxon-mccarthy",
+  "version": 1,
+  "date": "2026-12-25",
+  "title": "A Fair Saxon",
+  "subtitle": "A Novel",
+  "short_title": "A Fair Saxon",
+  "authors": [
+    {
+      "name": "Justin McCarthy",
+      "sort": "McCarthy, Justin",
+      "born": 1830,
+      "died": 1912
+    }
+  ],
+  "place": "London",
+  "publisher": "Chatto & Windus",
+  "year": 1890,
+  "volumes": 1,
+  "edition_statement": "A new edition (first published 1873)",
+  "setting": "London and Ireland",
+  "period": "Late 1860s",
+  "subjects": [
+    "Irish politics",
+    "Fenianism",
+    "House of Commons",
+    "courtship"
+  ],
+  "summary": "Justin McCarthy (1830–1912), an Irish journalist, historian, and Member of Parliament, first published A Fair Saxon in 1873; this digital edition is transcribed from the 1890 single-volume Chatto & Windus edition. Set mainly in London and Ireland during the late 1860s, the novel follows Maurice Fitz Hugh Tyrone, a young Irish Member of Parliament from an old but impoverished family, as he falls in love with Jennie Aspar, the sheltered daughter of a prosperous London gentleman. Tyrone’s parliamentary career, his acquaintance with the American soldier of fortune Colonel Philip Quentin, and his entanglement with Fenian conspirators test his loyalties and complicate his courtship of Jennie.",
+  "source": {
+    "ia_identifier": "fairsaxonnovel00mcca",
+    "contributor": "University of Illinois Urbana-Champaign",
+    "hidden_leaves": [
+      0,
+      8,
+      294,
+      295,
+      435
+    ]
+  },
+  "omitted_from_reading": "The front cover, library bookplate, front publisher’s advertisements (“The Piccadilly Novels”), duplicate uncropped scans of pp. 286–287 (leaves 294–295), rear publisher’s device, and the thirty-two-page Chatto & Windus rear catalogue are omitted from the reading editions.",
+  "notes_on_text": [
+    "Because of automated recitation-filter refusals during direct drafting, pages p0009–p0293 and p0296–p0396 were initially read by local Tesseract OCR (tools/ocr_fallback.py), corrected against the scan images by Gemini Pro via JSONL patches, and independently proofread by Gemini Flash; a blind Gemini Pro judge then reviewed all wording and punctuation disagreements.",
+    "Two uncropped duplicate scans of printed pages 286–287 (leaves p0294–p0295, marked Delete in Internet Archive scandata) were omitted in favor of the clean cropped scans at leaves p0296–p0297.",
+    "Printer’s signatures at the foot of gathering openings and pencil library markings on p0009 were omitted. Authorial spelling, capitalization, and punctuation are preserved as printed; unmistakable printer’s errors confirmed on the scans are corrected and marked inline in the JSON edition."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-25",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    }
+  ],
+  "ornaments": [
+    "p0007-1"
+  ],
+  "keep_hyphens": [
+    "p0163",
+    "p0309"
+  ]
+}
