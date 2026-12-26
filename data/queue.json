@@ -6067,9 +6067,11 @@
    "images": 532,
    "setting": "England (London and country estates)",
    "period": "Mid-18th century (c. 1760s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-25: original English epistolary novel published anonymously (“By the Editor of the Wanderer”) in 1768 (London: Printed for Francis Noble, at his Circulating Library, near Middle-Row, Holborn, and John Noble, at his Circulating Library, in St. Martin’s Court, near Leicester Square, MDCCLXVIII, 2 vols., first ed.). Complete 800 ppi British Library / Internet Archive bim_eighteenth-century microfilm scans with _jp2.zip, _scandata.xml, and _djvu.txt for both volumes (vol. 1: 265 images, Preface pp. [iii]–iv + letters pp. [1]–256 ending “End of the FIRST VOLUME.”, zero gaps, zero internal Delete leaves; vol. 2: 267 images, pp. [1]–259 ending with moral conclusion and ERRATUM., zero missing pages, duplicate microfilm exposure of pp. 12–13 at leaves 17–18 verified continuous with p. 14 on leaf 19; 532 images total; middle prose sampled from _djvu.txt confirms original English epistolary novel). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (API check), Faded Page, A Celebration of Women Writers, or The Online Books Page. Open Library and Google Search (incl. title/subtitle, Garland, Broadview, Pickering & Chatto, Chawton, Oxford, Penguin) return no post-1914 reset/scholarly print edition and no free digital reading text. Published 1768 (before 1914) -> Rule 5 met.",
-   "started": "2026-12-25"
+   "started": "2026-12-25",
+   "version": 1,
+   "published": "2026-12-25"
   },
   {
    "slug": "we-four-villagers-fort",

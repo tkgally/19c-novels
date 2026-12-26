@@ -1,0 +1,121 @@
+{
+  "id": "force-of-nature-anonymous",
+  "version": 1,
+  "date": "2026-12-25",
+  "title": "The Force of Nature; or, The History of Charles Lord Sommers",
+  "subtitle": "",
+  "short_title": "The Force of Nature",
+  "authors": [
+    {
+      "name": "Anonymous",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "London",
+  "publisher": "Francis Noble and John Noble",
+  "year": 1768,
+  "volumes": 2,
+  "edition_statement": "First edition, in two volumes",
+  "setting": "England (London and country estates) and France",
+  "period": "Mid-18th century (c. 1760s)",
+  "subjects": [
+    "epistolary fiction",
+    "courtship",
+    "aristocracy",
+    "England"
+  ],
+  "summary": "An anonymous English epistolary novel published in 1768 as “By the Editor of the Wanderer” and issued in two volumes by the circulating-library publishers Francis and John Noble. Through a sequence of letters dated from May to September of the following year, it follows Mr. Gower (later revealed as Charles Lord Sommers), Miss Charlotte Carleton, Miss Arabella Hale, Captain Seymour, Lady Isabella Vere, and a circle of London libertines and schemers including the Earl of M**** and Robert Leland. As plots of abduction, deception, and forced marriage unfold across London, country estates, and France, the correspondents test questions of honour, virtue, and family obligation. The original printing contains several duplicate and skipped letter numbers, preserved verbatim, and ends with a single-line erratum applied in this edition.",
+  "source": {
+    "ia_identifier": "bim_eighteenth-century_the-force-of-nature-or-_editor-of-the-wanderer_1768_1",
+    "contributor": "Internet Archive (British Library microfilm)",
+    "hidden_leaves": [
+      1,
+      261,
+      263,
+      264
+    ],
+    "items": [
+      {
+        "ia_identifier": "bim_eighteenth-century_the-force-of-nature-or-_editor-of-the-wanderer_1768_1",
+        "first_leaf": "p0000",
+        "hidden_leaves": [
+          1,
+          261,
+          263,
+          264
+        ],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "bim_eighteenth-century_the-force-of-nature-or-_editor-of-the-wanderer_1768_2",
+        "first_leaf": "p1000",
+        "hidden_leaves": [
+          3,
+          17,
+          18
+        ],
+        "label": "Volume II"
+      }
+    ]
+  },
+  "omitted_from_reading": "The publisher’s advertisement at the end of Volume I, the two-page publisher’s catalogue before Volume II, and the title page of Volume II are preserved in the JSON only.",
+  "notes_on_text": [
+    "Originally published in two volumes; combined here into a single digital volume with Volume I and Volume II as part divisions.",
+    "Long s (ſ) is rendered as s. Printed catchwords, running titles, drop-head titles above Letters I and XLI, and printer’s signatures are omitted.",
+    "Running quotation marks repeated down the left margin of quoted passages are converted to modern multi-paragraph quotation conventions.",
+    "Several irregular letter numbers in the original printing are preserved as printed: Letter XI appears twice (Vol. I), Letter XV appears twice (Vol. I), Letter XXIV appears twice (Vol. I), numbering jumps from XXXIV to XXXVI (Vol. I), Letter LXVII is printed as LXXVI (Vol. II), and Letter XCVIII is printed as XVCIII (Vol. II).",
+    "The final page of Volume I omits the digits “25” from page number 257, printing only “7”.",
+    "The single-line ERRATUM printed at the end of Volume II (p. 260) has been applied to Letter XLI line 1 (p1004) with [[corr]]: “IT is” corrected to “IS it”.",
+    "Duplicate microfilm exposures of Volume II pp. 12–13 (leaves 17–18) are omitted."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-25",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0000",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0002",
+      "kind": "preface",
+      "title": "The Preface"
+    },
+    {
+      "at": "p0262",
+      "kind": "advertisements",
+      "reading": false,
+      "title": "Advertisement (Volume I)"
+    },
+    {
+      "at": "p1000",
+      "kind": "advertisements",
+      "reading": false,
+      "title": "Catalogue (Volume II)"
+    },
+    {
+      "at": "p1002",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume II)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0004",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1004",
+      "title": "Volume II"
+    }
+  ],
+  "keep_hyphens": [
+    "p0128",
+    "p0182"
+  ]
+}
