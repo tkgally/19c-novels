@@ -6719,8 +6719,9 @@
    "images": 340,
    "setting": "Rural Virginia",
    "period": "c. 1900",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-26: original English novel published in 1901 (New York and London: Harper & Brothers, 1 vol.; Henry Burnham Boone and Kenneth Brown, b. 1868). Complete 500 ppi Boston Public Library scan on Internet Archive (eastovercourthou00boon: 340 images, _jp2.zip present, _scandata.xml shows 342 leaves with only end leaves 0 and 337 marked Delete, continuous printed pages 1–317, zero gaps; _djvu.txt sampled mid-book confirms readable English prose). Not in Project Gutenberg (/tmp/pg_catalog.csv; PG #41963 only mentions it in a Harper ad list), Standard Ebooks, English Wikisource, Faded Page (0 showbook links), or Penn Online Books Page (0 matches). Open Library (OL226853W) and web search show only 1901 Harper & Brothers editions and no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-26: original English novel published in 1901 (New York and London: Harper & Brothers, 1 vol.; Henry Burnham Boone and Kenneth Brown, b. 1868). Complete 500 ppi Boston Public Library scan on Internet Archive (eastovercourthou00boon: 340 images, _jp2.zip present, _scandata.xml shows 342 leaves with only end leaves 0 and 337 marked Delete, continuous printed pages 1–317, zero gaps; _djvu.txt sampled mid-book confirms readable English prose). Not in Project Gutenberg (/tmp/pg_catalog.csv; PG #41963 only mentions it in a Harper ad list), Standard Ebooks, English Wikisource, Faded Page (0 showbook links), or Penn Online Books Page (0 matches). Open Library (OL226853W) and web search show only 1901 Harper & Brothers editions and no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+   "started": "2026-12-26"
   },
   {
    "slug": "leaven-of-love-burnham",
