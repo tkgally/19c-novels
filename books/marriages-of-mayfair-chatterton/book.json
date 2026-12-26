@@ -1,0 +1,69 @@
+{
+  "id": "marriages-of-mayfair-chatterton",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "The Marriages of Mayfair: A Novel",
+  "subtitle": "Adapted from the Drury Lane Drama of Cecil Raleigh and Henry Hamilton",
+  "short_title": "The Marriages of Mayfair",
+  "authors": [
+    {
+      "name": "E. Keble Chatterton",
+      "sort": "Chatterton, E. Keble",
+      "born": 1878,
+      "died": 1944
+    }
+  ],
+  "place": "Toronto",
+  "publisher": "The Copp, Clark Co., Limited",
+  "year": 1909,
+  "volumes": 1,
+  "edition_statement": "Drury Lane Novels series; printed by Miller, Son, and Compy., Ltd., Finsbury Circus Buildings, E.C.",
+  "setting": "London (Mayfair, St. James’s, and the Tower of London), Berkshire, and Switzerland",
+  "period": "Early 20th century (Edwardian, c. 1908)",
+  "subjects": [
+    "Mayfair society",
+    "gambling",
+    "Crown jewels",
+    "Tower of London",
+    "marriage",
+    "dramatic adaptation"
+  ],
+  "summary": "Adapted from the 1908 Drury Lane drama by Cecil Raleigh and Henry Hamilton, this Edwardian novel follows Nigel Villiers, a young soldier whose fortunes are entangled with the aristocratic family of Deerminster, the young gambler Dudley Gore, and the scheming bookmaker Jim Callender. Moving from London’s clubs and drawing-rooms to a Berkshire country estate, the Tower of London, and the Swiss Alps, the plot turns on secret marriages, social disgrace, and a conspiracy to steal from the Crown jewels.",
+  "source": {
+    "ia_identifier": "marriagesofmayfa00chat",
+    "contributor": "Thomas Fisher Rare Book Library, University of Toronto",
+    "hidden_leaves": [0, 1, 2, 3, 4, 6, 8, 10, 12, 262, 263, 264, 265]
+  },
+  "omitted_from_reading": "The half-title, the advertisement facing the title page, and the printed table of contents are omitted from the reading editions (the half-title and contents are preserved in the JSON).",
+  "notes_on_text": [
+    "Unmistakable compositor errors in punctuation and quotation marks (e.g., “Sée” for “See” on p. 111, “mother. hoping” on p. 55, “’eavens.’ ” on p. 240, and missing or mismatched quotation marks on pp. 74, 79, 97, 143, 183, 236, 247, 248, and 254) have been corrected with [[corr]] markers, preserving the printed text in the JSON."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "contents"
+    },
+    {
+      "at": "p0011",
+      "kind": "dedication",
+      "title": "Dedication"
+    }
+  ]
+}
