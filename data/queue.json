@@ -6589,9 +6589,11 @@
    "images": 330,
    "setting": "Northern India (Delhi, Meerut, and the Himalayan Terai)",
    "period": "1857 (Indian Rebellion of 1857)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English historical novel published in 1894 (London: F. V. White & Co., 1 vol.; first ed. 1893; Hume Nisbet, 1849–1923). Complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (queensdesireroma00nisb: 330 leaves, _jp2.zip present, _scandata.xml shows continuous printed pages 1–315 with zero gaps and zero Delete leaves, ending with 'THE END.' and short closing vignette followed by F. V. White ads). Not in Project Gutenberg (pg_catalog.csv and web search; PG/Faded Page host other Nisbet titles, not this one), Standard Ebooks, English Wikisource, Faded Page, or Google quoted-phrase search; Penn Online Books Page lists only HathiTrust page images. Open Library (OL15262200W) and Google Search show only 1893–1894 F. V. White editions and no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "slug": "spectre-gold-hill",

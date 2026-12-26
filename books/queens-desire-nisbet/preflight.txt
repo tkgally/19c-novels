@@ -1,0 +1,85 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0098: …n any other in-|fringement upon… (hyphen removed; check)
+            - hyphen join at p0154: …r prayers, wor-|shipping the ri… (hyphen removed; check)
+            - hyphen join at p0259: …hey were perpe-|trated, seemed … (hyphen removed; check)
+            - (and 7 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (5)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0005: unclosed “ (next block does not continue quotation): '“The Bushranger’s Sweetheart,” “A Bush Girl’'
+            - p0005: closing ” with no opening “: 'Romance,” Etc., Etc.'
+            - p0123: unclosed “ (next block does not continue quotation): '“There is nothing to be alarmed about, gentlemen. I have see'
+            - p0143: closing ” with no opening “: 'Then, sir, you take matters damnably easy, that’s all I can '
+            - p0249: unclosed “ (next block does not continue quotation): '“Just so, youngster, I think you may be right, but we must b'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0012: 'VI.—The Fall of Bithur 246'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (30)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0005, p0007, p0009, p0010, p0011, p0013…); à (p0018, p0043, p0317)
+            - ain: ain (p0009, p0101, p0122, p0123, p0191, p0193…); áin (p0025, p0029)
+            - allahabad: allahabad (p0012, p0201, p0202, p0240, p0289, p0292…); allahábád (p0183)
+            - behadar: béhádar (p0024); béhâdar (p0024)
+            - behadur: behadur (p0201, p0259); behadúr (p0200, p0285, p0287, p0288, p0293, p0297…)
+            - behadurs: behadúrs (p0286); behadûrs (p0292)
+            - bheta: bheta (p0320, p0321, p0322); bhéta (p0154, p0158, p0159, p0160); bhétá (p0157)
+            - bithur: bithur (p0011, p0012); bithúr (p0027, p0029, p0062, p0087, p0152, p0161…)
+            - chapatis: chapatis (p0297); chapátis (p0016, p0019)
+            - dilkusha: dilkusha (p0283); dilkúsha (p0276, p0277)
+            - diwan: diwan (p0026); diwán (p0025, p0029)
+            - faizabad: faizabad (p0159, p0160); faizábád (p0036, p0060)
+            - gumti: gumti (p0268); gúmtí (p0278)
+            - gwalior: gwalior (p0012, p0284, p0288, p0295, p0296, p0297…); gwálior (p0293)
+            - islam: islam (p0176, p0188, p0291); islám (p0170)
+            - jawala: jawala (p0160, p0200); jawâla (p0199)
+            - khas: khas (p0026, p0115); khás (p0029)
+            - mahal: mahal (p0087); mahál (p0031)
+            - maratha: maratha (p0059, p0175, p0201); maráthá (p0028, p0066, p0155); márathá (p0082)
+            - marathas: marathas (p0200, p0201, p0206, p0208, p0293, p0320); maráthás (p0158, p0161); máráthas (p0062)
+            - nana: nana (p0027, p0029, p0030, p0059, p0060, p0061…); nána (p0028)
+            - pandi: pandi (p0143); pándi (p0140, p0141)
+            - parshad: parshad (p0160); parshâd (p0199)
+            - peshwa: peshwa (p0062, p0066, p0152, p0158, p0161, p0163…); peshwá (p0155)
+            - peshwas: peshwas (p0209); peshwás (p0029)
+            - pieces: pieces (p0084, p0085, p0126, p0144, p0177, p0224…); pièces (p0149)
+            - punjab: punjab (p0016); punjáb (p0276)
+            - rao: rao (p0062, p0160, p0179, p0240, p0260, p0292…); ráo (p0029, p0059)
+            - sahib: sahib (p0023, p0027, p0029, p0036, p0037, p0038…); sáhib (p0028)
+            - topi: topi (p0012, p0068, p0084); topí (p0160, p0161, p0176, p0179, p0180, p0182…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ows British officers, soldiers, and civilians alongside Indian rulers and rebel leaders across…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: queens-desire-nisbet v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 5, contents 1, accents 30, serial-commas 1 — tools@212d6dfa5 2026-12-26
