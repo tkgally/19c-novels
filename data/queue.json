@@ -6425,8 +6425,9 @@
       "images": 1160,
       "setting": "England (country houses and society)",
       "period": "Early 19th century (Regency)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-26: original English novel published in 1823 (London: Henry Colburn, printed by J. Nichols and Son, 3 vols.; cataloged under Clara Moore, also attributed in Google Books metadata to Alethea Brereton Lewis). Complete 400 ppi University of California (CDL) scans on IA (_jp2.zip present for all 3): Vol. I 410 images (pp. 2–392, 'END OF VOL. I.'), Vol. II 366 images (pp. 2–348, 'END OF VOL. II.'), Vol. III 384 images (pp. 2–366, 'THE END.'); zero scandata gaps, zero internal Delete leaves across all 3 volumes. Not in Project Gutenberg (/tmp/novels/pg_catalog.csv), English Wikisource API, Faded Page, or web search. Open Library and web search show only the 1823 edition and POD facsimile reprints (Kessinger), no post-1914 trade/scholarly print edition or free digital reading text. Published 1823 satisfies Rule 5."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-26: original English novel published in 1823 (London: Henry Colburn, printed by J. Nichols and Son, 3 vols.; cataloged under Clara Moore, also attributed in Google Books metadata to Alethea Brereton Lewis). Complete 400 ppi University of California (CDL) scans on IA (_jp2.zip present for all 3): Vol. I 410 images (pp. 2–392, 'END OF VOL. I.'), Vol. II 366 images (pp. 2–348, 'END OF VOL. II.'), Vol. III 384 images (pp. 2–366, 'THE END.'); zero scandata gaps, zero internal Delete leaves across all 3 volumes. Not in Project Gutenberg (/tmp/novels/pg_catalog.csv), English Wikisource API, Faded Page, or web search. Open Library and web search show only the 1823 edition and POD facsimile reprints (Kessinger), no post-1914 trade/scholarly print edition or free digital reading text. Published 1823 satisfies Rule 5.",
+      "started": "2026-12-26"
     },
     {
       "slug": "english-fashionables-abroad-burdett",
@@ -6535,8 +6536,9 @@
       "images": 290,
       "setting": "Elchester (an English cathedral town) and English country houses",
       "period": "Mid-19th century (c. 1850s)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-26: original English novel published in 1853 (New York: D. Appleton & Company, 1 vol.; London ed. by William Pickering, 1853; Anna Harriet Drury, 1824–1912). Complete, crisp 500 ppi scan on Internet Archive from American Printing House for the Blind / M. C. Migel Library (lightshadeoryoun00anna: 290 leaves, _jp2.zip present, _scandata.xml shows continuous printed pages 4–281 with zero gaps and zero Delete leaves, ending with 'THE END.' followed by Appleton ads). Not in Project Gutenberg (pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL43263619W / OL13156215W) and Google Search show only 1853 editions and POD scan replicas (Classic Reprint), no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-26: original English novel published in 1853 (New York: D. Appleton & Company, 1 vol.; London ed. by William Pickering, 1853; Anna Harriet Drury, 1824–1912). Complete, crisp 500 ppi scan on Internet Archive from American Printing House for the Blind / M. C. Migel Library (lightshadeoryoun00anna: 290 leaves, _jp2.zip present, _scandata.xml shows continuous printed pages 4–281 with zero gaps and zero Delete leaves, ending with 'THE END.' followed by Appleton ads). Not in Project Gutenberg (pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL43263619W / OL13156215W) and Google Search show only 1853 editions and POD scan replicas (Classic Reprint), no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+      "started": "2026-12-26"
     },
     {
       "slug": "clement-lorimer-reach",
@@ -6626,8 +6628,9 @@
       "images": 344,
       "setting": "Scotland (coastal estates and Ruthven Towers)",
       "period": "Early 20th century (c. 1910s)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-26: original English novel published in 1913 (Toronto: The Copp Clark Co., 1 vol.; printed in Edinburgh by J. C. Thomson at the Mercat Press). Complete 650 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (linkedlives00royd: 344 leaves, _jp2.zip present, _scandata.xml shows continuous printed pages 8–336 with zero gaps and zero Delete leaves, complete through closing wedding and Mercat Press colophon). Not in Project Gutenberg (pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL12878276W) and Google Search show only the 1913 Copp Clark edition and Creative Media Partners POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+      "status": "in progress",
+      "eligibility": "Checked 2026-12-26: original English novel published in 1913 (Toronto: The Copp Clark Co., 1 vol.; printed in Edinburgh by J. C. Thomson at the Mercat Press). Complete 650 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (linkedlives00royd: 344 leaves, _jp2.zip present, _scandata.xml shows continuous printed pages 8–336 with zero gaps and zero Delete leaves, complete through closing wedding and Mercat Press colophon). Not in Project Gutenberg (pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL12878276W) and Google Search show only the 1913 Copp Clark edition and Creative Media Partners POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+      "started": "2026-12-26"
     }
   ],
   "rejected": [

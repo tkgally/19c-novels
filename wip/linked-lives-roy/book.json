@@ -1,0 +1,71 @@
+{
+  "id": "linked-lives-roy",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "Linked Lives",
+  "short_title": "Linked Lives",
+  "authors": [
+    {
+      "name": "D. Kinmount Roy",
+      "sort": "Roy, D. Kinmount"
+    }
+  ],
+  "place": "Toronto",
+  "publisher": "The Copp Clark Co., Limited",
+  "year": 1913,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Scotland (coastal estates and Ruthven Towers)",
+  "period": "Early 20th century (c. 1910s)",
+  "subjects": [
+    "Scotland",
+    "coastal estates",
+    "family mystery",
+    "romance"
+  ],
+  "summary": "A 1913 novel by D. Kinmount Roy, published in Toronto by The Copp Clark Co. and printed in Edinburgh at the Mercat Press. Set on the Scottish coast around Ruthven Towers, the story follows Oona, the young laird, and their neighbours as a past crime, family secrets, and rivalries at sea and in the works unfold across twenty-one chapters.",
+  "source": {
+    "ia_identifier": "linkedlives00royd",
+    "contributor": "Thomas Fisher Rare Book Library, University of Toronto",
+    "hidden_leaves": [0, 1, 2, 3, 4, 6, 7, 8, 339, 340, 341, 342, 343]
+  },
+  "omitted_from_reading": "The half-title, printer’s imprint verso, and printed table of contents are in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First digital edition."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0003",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0005",
+      "kind": "titlepage",
+      "title": "Title page"
+    },
+    {
+      "at": "p0006",
+      "kind": "front",
+      "reading": false,
+      "title": "Printer’s imprint"
+    },
+    {
+      "at": "p0007",
+      "kind": "contents",
+      "reading": false,
+      "title": "Contents"
+    },
+    {
+      "at": "p0009",
+      "kind": "chapter",
+      "title": "Chapter I"
+    }
+  ]
+}

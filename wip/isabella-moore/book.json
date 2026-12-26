@@ -1,0 +1,118 @@
+{
+  "id": "isabella-moore",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "Isabella",
+  "subtitle": "A Novel",
+  "short_title": "Isabella",
+  "authors": [
+    {
+      "name": "Clara Moore",
+      "sort": "Moore, Clara"
+    }
+  ],
+  "place": "London",
+  "publisher": "Henry Colburn and Co.",
+  "year": 1823,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "England (country houses and society)",
+  "period": "Early 19th century (Regency)",
+  "subjects": [
+    "English society",
+    "country houses",
+    "courtship",
+    "Regency novel"
+  ],
+  "summary": "A three-volume Regency novel published anonymously in 1823 by Henry Colburn and Co. as “By the Author of ‘Rhoda,’ &c.” (attributed to Clara Moore, and in some library catalogues to Alethea Brereton Lewis). Set among English country houses and polite society in the early nineteenth century, the story follows Isabella and her circle through courtship, family obligations, and social rivalries across fifty-seven chapters.",
+  "source": {
+    "ia_identifier": "isabellanovel01moor",
+    "contributor": "University of California Libraries (UCLA)",
+    "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411],
+    "items": [
+      {
+        "ia_identifier": "isabellanovel01moor",
+        "first_leaf": "p0000",
+        "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "isabellanovel02moor",
+        "first_leaf": "p1000",
+        "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "isabellanovel03moor",
+        "first_leaf": "p2000",
+        "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The title pages and printer’s imprints of Volumes II and III are in the JSON only.",
+  "notes_on_text": [
+    "Originally published in three volumes, combined here into a single digital edition with Volumes I–III as Parts."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First digital edition."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage",
+      "title": "Title page"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Printer’s imprint"
+    },
+    {
+      "at": "p0009",
+      "kind": "chapter",
+      "title": "Chapter I"
+    },
+    {
+      "at": "p1007",
+      "kind": "front",
+      "reading": false,
+      "title": "Volume II title page"
+    },
+    {
+      "at": "p1009",
+      "kind": "chapter",
+      "title": "Chapter XXIII"
+    },
+    {
+      "at": "p2007",
+      "kind": "front",
+      "reading": false,
+      "title": "Volume III title page"
+    },
+    {
+      "at": "p2009",
+      "kind": "chapter",
+      "title": "Chapter XXXVIII"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0009",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1009",
+      "title": "Volume II"
+    },
+    {
+      "before": "p2009",
+      "title": "Volume III"
+    }
+  ]
+}
