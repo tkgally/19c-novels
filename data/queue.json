@@ -6525,9 +6525,11 @@
    "images": 420,
    "setting": "London (the Italian Opera) and Fairbourne, an English country village",
    "period": "Early 19th century (c. 1830s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English novel published in 1840 (Philadelphia: Lea & Blanchard, 2 vols. bound in 1, American first ed. of the 1840 London Bentley 3-vol. novel; Mrs. Elizabeth Caroline Grey, 1798–1869). Complete 300 ppi Library of Congress scan on Internet Archive (youngprimadonnar00grey: 420 leaves, _jp2.zip present, _scandata.xml shows zero Delete leaves and continuous printed pages Vol. I pp. 3–204 and Vol. II pp. 3–204 plus final unnumbered p. 205 ending with 'END.'). Not in Project Gutenberg (pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Chawton House, or Google quoted-phrase search; Penn Online Books Page lists only HathiTrust page images. Open Library (OL17670843W / OL15235700W / OL32143540W) and Google Search show only 1840–1846 editions and POD scan replicas (Forgotten Books, Read Books), no post-1914 trade/scholarly print edition or free digital reading text. Elizabeth Caroline Grey (1798–1869) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "slug": "light-and-shade-drury",
