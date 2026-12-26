@@ -1,0 +1,104 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (14)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0181: … <i>Dan-de-</i>|<i>lion</i>. Th… (hyphen removed; check)
+            - hyphen join at p0201: …me of his over-|carefulness to … (hyphen removed; check) — the book hyphenates other “over-” words: keep_hyphens?
+            - hyphen join at p0236: …n the fountain-|place, it is no… (hyphen removed; check)
+            - hyphen join at p0311: … said so forty-|eight hours ago… (hyphen removed; check) — the book prints “forty-eight” elsewhere: keep_hyphens?
+            - hyphen join at p1115: …iginal concili-|ating voice; “I… (hyphen removed; check)
+            - hyphen join at p1157: …on tickets now-|a-days, every C… (hyphen removed; check)
+            - hyphen join at p1178: …avating, uncon-|vincible creatu… (hyphen removed; check)
+            - hyphen join at p1286: …lared to be ex-|orbitant. The p… (hyphen removed; check)
+            - hyphen join at p2028: … rattling side-|kick for this b… (hyphen removed; check) — the book hyphenates other “side-” words: keep_hyphens?
+            - hyphen join at p2035: … his pet under-|twist that he h… (hyphen removed; check) — the book prints “under-twist” elsewhere: keep_hyphens?
+            - hyphen join at p2123: …card, the main-|spring, the mov… (hyphen removed; check) — the book hyphenates other “main-” words: keep_hyphens?
+            - hyphen join at p2154: …e tried to con-|tradict herself… (hyphen removed; check)
+            - hyphen join at p2167: …e another well-|dressed man cam… (hyphen removed; check) — the book prints “well-dressed” elsewhere: keep_hyphens?
+            - (and 54 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1012: page 2 after page 314 (p0326)
+            - p2012: page 2 after page 299 (p1309)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (20)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0048: unclosed “ (next block does not continue quotation): '“Did not his evil eye kill my favourite terrier? or, as I sh'
+            - p0049: unclosed “ (next block does not continue quotation): '“But before he left, there was one special occurrence which,'
+            - p0065: closing ” with no opening “: 'But, see, we have no time for more, for here we are at the K'
+            - p0090: unclosed “ (next block does not continue quotation): '“With the exception of the twice I have mentioned of Gorles,'
+            - p0181: unclosed “ (next block does not continue quotation): '“Both causes were, I remember, at the time alleged.—anyhow h'
+            - p0188: unclosed “ (next block does not continue quotation): '“I do not know, but perhaps if you would like very much to s'
+            - p0220: unclosed “ (next block does not continue quotation): '“My knowledge of German by that time, though still limited, '
+            - p0224: unclosed “ (next block does not continue quotation): '“For heaven’s sake, my dear fellow,” he cried, bursting in i'
+            - p0242: closing ” with no opening “: '“Pray, oh, pray be very gentle with him, dearest George. Com'
+            - p0254: closing ” with no opening “: 'But that she had been so entirely upset and flabbergasted by'
+            - p0321: unclosed “ (next block does not continue quotation): '“I could just stand it no longer, but with a sudden shout wh'
+            - p1017: unclosed “ (next block does not continue quotation): '“My friend the Professor would, if you liked, bring you a la'
+            - p1165: closing ” with no opening “: '“For shame, Frank! for shame!” to dare even to make such an '
+            - p1172: unclosed “ (next block does not continue quotation): '“Though you do not seem anxious to renew our acquaintance, I'
+            - p1233: closing ” with no opening “: 'Taraxacum’s countenance assumed a most serio-comic expressio'
+            - p1266: closing ” with no opening “: 'I informed him that no efforts or pushing forward on my part'
+            - p1307: unclosed “ (next block does not continue quotation): '“Did you hear that little beggar Gorles holloaing?” he inqui'
+            - p2084: closing ” with no opening “: 'In short, it was an unhappy story altogether, and a subject '
+            - p2111: unclosed “ (next block does not continue quotation): 'In short, as Taraxacum remarked, “they had succeeded in disc'
+            - p2171: closing ” with no opening “: '“Well, you give me what I have come for,” I made up my mind '
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (2)] contents: entries of the printed contents with no matching heading
+            - p0009: 'XII. Out of Time Altogether 118'
+            - p0010: 'XXIX. More Things Than Are Dreamt of in Philosophy 297'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (15)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0010, p0011, p0012, p0013, p0015…); à (p0068, p0079, p0315, p1141, p1199, p1281…)
+            - apropos: apropos (p0107); àpropos (p0016, p0185, p2321)
+            - chalons: chalons (p1230, p2029, p2032, p2039); châlons (p1279, p1305)
+            - deshabille: deshabille (p2062, p2130, p2166); déshabille (p1106)
+            - etat: etat (p2129); état (p2009, p2139, p2140, p2151)
+            - european: european (p1149, p2265, p2279, p2312); európĕan (p1136)
+            - fraulein: fraulein (p0253, p0254, p0256); fräulein (p0155, p0278)
+            - hotel: hotel (p0268, p1151, p1167, p1291, p1293, p1297…); hôtel (p1280, p1281, p2060, p2061, p2062, p2063…)
+            - ideal: ideal (p2244); idéal (p1178)
+            - la: la (p1009, p1064, p1153, p1157, p1158, p1163…); là (p1282)
+            - maitre: maitre (p1291, p1293, p1297); maître (p1281, p2035, p2062)
+            - ou: ou (p0109, p0245, p1201); où (p2028, p2119)
+            - persona: persona (p0198); personâ (p1113, p1125, p1232)
+            - president: president (p2126); président (p2161)
+            - slanngartz: slanngartz (p0224); slanngärtz (p0245, p0269, p0273, p0277, p0279, p0283…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0077: “tooled” — “fooled” is common (44)
+            - p0102: “raped” — “draped” is common (81; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ongside the mesmerist De Lyons, uses hypnotic influence over Frank’s young cousin Katie and her brother Ferdy, d…
+            - book.json omitted_from_reading: …The half-titles, Volume II and Volume III title pag…
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p2162: “was He” in …gnised in an instant; it was He himself whom I ha…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (2)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0086→p0087: …must confess that | that is a…
+            - p1266→p1267: …was all alone. | “Alone? yes to…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: melchior-gorles-bankes v1 — 0 to fix, 0 waived; to look at: hyphen-joins 14, folios 2, quote-balance 20, contents 2, accents 15, rare-forms 2, serial-commas 2, missing-stop 1, catchwords 2 — tools@6aeae264a 2026-12-26

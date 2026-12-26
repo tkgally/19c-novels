@@ -1,0 +1,210 @@
+{
+ "id": "melchior-gorles-bankes",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "Melchior Gorles",
+ "subtitle": "A Tale of Modern Mesmerism",
+ "short_title": "Melchior Gorles",
+ "authors": [
+  {
+   "name": "Henry Hyde Nugent Bankes",
+   "sort": "Bankes, Henry Hyde Nugent",
+   "born": 1828,
+   "died": 1883
+  }
+ ],
+ "place": "London",
+ "publisher": "John Camden Hotten, Piccadilly",
+ "year": 1867,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes (published under the pseudonym “Henry Aitchenbie”)",
+ "setting": "England (London and country estates), Dresden (Saxony), Paris, and Italy",
+ "period": "Mid-19th century (c. 1850s–1860s)",
+ "subjects": [
+  "mesmerism",
+  "supernatural fiction",
+  "Dresden",
+  "London",
+  "Paris",
+  "Italy"
+ ],
+ "summary": "Published under the pseudonym “Henry Aitchenbie,” this three-volume novel by Henry Hyde Nugent Bankes is narrated by Frank Lambard, a young Englishman who meets his distant relative Melchior Gorles at the Derby and soon becomes entangled with him in Dresden. Gorles, working alongside the mesmerist De Lyons, uses hypnotic influence over Frank’s young cousin Katie and her brother Ferdy, drawing Frank into legal trouble, family estrangement, and a strange crisis in which Katie appears dead. Moving through Dresden, Paris during the 1851 coup d’état, Florence, and London, Frank struggles against Gorles’s mesmeric hold while investigating his father’s death until the tangled claims of inheritance, loyalty, and obsession are resolved.",
+ "source": {
+  "ia_identifier": "melchiorgorlesta01bank",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   8,
+   274,
+   275,
+   328,
+   329,
+   330,
+   331,
+   332,
+   333,
+   334,
+   335,
+   336,
+   337
+  ],
+  "items": [
+   {
+    "ia_identifier": "melchiorgorlesta01bank",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     274,
+     275,
+     328,
+     329,
+     330,
+     331,
+     332,
+     333,
+     334,
+     335,
+     336,
+     337
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "melchiorgorlesta02bank",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     311,
+     312,
+     313,
+     314,
+     315,
+     316,
+     317,
+     318,
+     319
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "melchiorgorlesta03bank",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     8,
+     337,
+     338,
+     339,
+     340,
+     341,
+     342,
+     343,
+     344,
+     345
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, Volume II and Volume III title pages and printed tables of contents, the printer’s colophons, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Published under the pseudonym “Henry Aitchenbie” (Henry Hyde Nugent Bankes, 1828–1883). The three printed volumes are combined into one digital volume, with each volume’s own chapter numbering preserved under Volume I, Volume II, and Volume III.",
+  "52 pages were drafted directly by Gemini Pro; 901 pages hit an automated recitation block during direct drafting and were drafted with local Tesseract OCR plus Gemini Pro JSONL corrections against the scans, followed by an independent Gemini Flash second pass on all 953 pages and blind Gemini Pro judging of disagreements. 14 unmistakable printed compositor errors are marked and corrected in the text.",
+  "Volume I pp. 230–231 (p0240, p0241) are motion-blurred in the University of Illinois scan, and no alternate scan exists on the Internet Archive; both leaves remain readable and were checked closely during transcription and verification. Volume I p. 124 (p0134) has an ink dropout where “have seen th” is supplied by conjecture. Volume I pp. 262–263 appear twice in the scan (p0272–p0273 and uncropped retakes p0274–p0275); the duplicate retakes are omitted."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0327",
+   "kind": "front",
+   "reading": false,
+   "title": "Colophon (Volume I)"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1310",
+   "kind": "front",
+   "reading": false,
+   "title": "Colophon (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  },
+  {
+   "at": "p2334",
+   "kind": "front",
+   "reading": false,
+   "title": "Colophon (Volume III)"
+  },
+  {
+   "at": "p2335",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s advertisements"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0011",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2011",
+   "title": "Volume III"
+  }
+ ]
+}

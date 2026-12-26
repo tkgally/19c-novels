@@ -6018,9 +6018,11 @@
    "images": 996,
    "setting": "England (London and country estates) and Dresden (Saxony)",
    "period": "Mid-19th century (c. 1860s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-24: original English novel published in 1867 under the pseudonym “Henry Aitchenbie” (London: John Camden Hotten, Piccadilly, 3 vols., first ed.; by Henry Hyde Nugent Bankes, 1828–1883, his sole novel, verified via Victoria Research Web / At the Circulating Library). Complete 300 ppi UIUC scans on Internet Archive with _jp2.zip, _scandata.xml, and _djvu.txt for all three volumes (melchiorgorlesta01bank: 334 images, numbered pp. 2–314 ending “END OF VOL. I.”, zero gaps, internal Delete pair at leaves 274–275 sits between continuous numbered pp. 263 and 264; 02bank: 318 images, numbered pp. 2–299 ending “END OF VOL. II.”, zero gaps, zero internal Delete leaves; 03bank: 344 images, numbered pp. 2–323 ending “THE END.”, zero gaps, zero internal Delete leaves; 996 images total; middle prose sampled from _djvu.txt confirms original English novel). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (API check), Faded Page, A Celebration of Women Writers, or The Online Books Page. Quoted-phrase Google searches (“perceived the deep anxiety and mental distress I was enduring”, “Katie was still reported as unable to leave her room”) return zero hits. Open Library (OL13084369W, OL28555944W) and Google Search (incl. Oxford, Penguin, Broadview, Virago, Valancourt, Garland, Routledge, Cambridge Library Collection, Victorian Secrets, AMS, Arno) show only the 1867 Hotten edition and British Library Historical Print / POD scan replicas, no post-1914 trade or scholarly print edition and no free digital reading text. Henry Hyde Nugent Bankes (1828–1883) died >70 years ago and published before 1914 (Rule 5 met).",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "slug": "last-of-the-cornets-hamilton",
