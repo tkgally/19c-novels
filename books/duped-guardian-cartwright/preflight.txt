@@ -44,23 +44,20 @@
             - malgre: malgre (p0129); malgré (p0227)
             - naivete: naivete (p0101, p0220); naivetè (p1021)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0005: “lowring” — “lowering” is common (84; a letter dropped or transposed?)
-            - p0020: “prepard” — “prepared” is common (904; a letter dropped or transposed?)
-            - p0020: “desierd” — “desired” is common (1044; a letter dropped or transposed?)
-            - p0020: “releve” — “relieve” is common (270; a letter dropped or transposed?)
-            - p0020: “flutterd” — “fluttered” is common (82; a letter dropped or transposed?)
-            - p0021: “tierd” — “tired” is common (828; a letter dropped or transposed?)
-            - p0021: “expoes” — “expose” is common (153; a letter dropped or transposed?)
-            - p0021: “thousan” — “thousand” is common (1783; a letter dropped or transposed?)
-            - p0021: “wether” — “whether” is common (2538; a letter dropped or transposed?)
-            - p0022: “swete” — “sweet” is common (1823; a letter dropped or transposed?)
-            - p0022: “swetely” — “sweetly” is common (171; a letter dropped or transposed?)
-            - p0022: “engrosing” — “engrossing” is common (43; a letter dropped or transposed?)
-            - p0022: “soone” — “sooner” is common (950; a letter dropped or transposed?)
-            - p0022: “triumphe” — “triumphed” is common (55; a letter dropped or transposed?)
-            - p0048: “forboding” — “foreboding” is common (41; a letter dropped or transposed?)
-            - p1070: “knowlege” — “knowledge” is common (1348; a letter dropped or transposed?)
+[look (13)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0005: “lowring” — “lowering” is common (230; a letter dropped or transposed?)
+            - p0020: “prepard” — “prepared” is common (2534; a letter dropped or transposed?)
+            - p0020: “desierd” — “desired” is common (2609; a letter dropped or transposed?)
+            - p0020: “releve” — “relieve” is common (681; a letter dropped or transposed?)
+            - p0020: “flutterd” — “fluttered” is common (213; a letter dropped or transposed?)
+            - p0021: “tierd” — “tired” is common (2164; a letter dropped or transposed?)
+            - p0021: “expoes” — “expose” is common (390; a letter dropped or transposed?)
+            - p0021: “thousan” — “thousand” is common (4613; a letter dropped or transposed?)
+            - p0022: “swetely” — “sweetly” is common (389; a letter dropped or transposed?)
+            - p0022: “engrosing” — “engrossing” is common (91; a letter dropped or transposed?)
+            - p0022: “soone” — “sooner” is common (2218; a letter dropped or transposed?)
+            - p0022: “triumphe” — “triumphed” is common (149; a letter dropped or transposed?)
+            - p0048: “forboding” — “foreboding” is common (107; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -72,4 +69,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: duped-guardian-cartwright v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, folios 3, quote-balance 1, accents 2, rare-forms 16 — tools@a381e30d 2026-12-09
+preflight PASS: duped-guardian-cartwright v2 — 0 to fix, 0 waived; to look at: hyphen-joins 9, folios 3, quote-balance 1, accents 2, rare-forms 13 — tools@501c593d7 2026-12-26

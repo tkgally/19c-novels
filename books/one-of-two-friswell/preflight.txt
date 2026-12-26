@@ -66,13 +66,12 @@
             - pieces: pieces (p0032, p0045, p0096, p0135, p0146, p0329); pièces (p0134)
             - the: the (p0009, p0010, p0011, p0012, p0013, p0014…); thé (p0165)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0088: “supense” — “suspense” is common (502; a letter dropped or transposed?)
-            - p0150: “protraits” — “portraits” is common (194; a letter dropped or transposed?)
-            - p0203: “misfortun” — “misfortune” is common (952; a letter dropped or transposed?)
-            - p0253: “ealth” — “health” is common (2921; a letter dropped or transposed?)
-            - p0287: “ackney” — “hackney” is common (85; a letter dropped or transposed?)
-            - p0368: “staie” — “stale” is common (82)
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0088: “supense” — “suspense” is common (549; a letter dropped or transposed?)
+            - p0150: “protraits” — “portraits” is common (206; a letter dropped or transposed?)
+            - p0203: “misfortun” — “misfortune” is common (1021; a letter dropped or transposed?)
+            - p0287: “ackney” — “hackney” is common (90; a letter dropped or transposed?)
+            - p0368: “staie” — “stale” is common (90)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -99,4 +98,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: one-of-two-friswell v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 21, contents 4, accents 8, rare-forms 6, serial-commas 1, missing-stop 4, lowercase-after-stop 8, catchwords 2 — tools@9b077acc7 2026-12-25
+preflight PASS: one-of-two-friswell v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 21, contents 4, accents 8, rare-forms 5, serial-commas 1, missing-stop 4, lowercase-after-stop 8, catchwords 2 — tools@501c593d7 2026-12-26

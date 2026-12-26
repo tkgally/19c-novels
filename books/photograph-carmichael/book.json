@@ -1,70 +1,75 @@
 {
- "id": "photograph-carmichael",
- "version": 1,
- "date": "2026-12-16",
- "title": "The Photograph",
- "subtitle": "A Novel",
- "short_title": "The Photograph",
- "authors": [
-  {
-   "name": "Winifred Carmichael",
-   "sort": "Carmichael, Winifred"
-  }
- ],
- "place": "Sydney",
- "publisher": "New South Wales Literary Institute",
- "year": 1910,
- "volumes": 1,
- "edition_statement": "First edition",
- "setting": "Great Australian Bight, England, and Sydney, New South Wales",
- "period": "Early 1900s",
- "subjects": [
-  "Sydney",
-  "England",
-  "mistaken identity",
-  "marriage",
-  "family secrets",
-  "photographs"
- ],
- "summary": "Published in Sydney by the New South Wales Literary Institute in 1910, The Photograph is a novel by Winifred Carmichael set aboard an ocean liner in the Great Australian Bight, in England, and in Sydney, New South Wales. It follows Ralph Thornton, whose first marriage ends after a staged drowning at sea, and the twin sisters Una and Enid Ford. After Una’s death leaves an infant daughter in her family’s care, a photograph of the sisters later causes a rift between Enid and her husband, Douglas Willoughby, until the truth about both marriages comes to light.",
- "source": {
-  "ia_identifier": "photographnovel00carm",
-  "contributor": "University of California Libraries",
-  "hidden_leaves": [
-   0,
-   193,
-   194,
-   195,
-   196,
-   197
+  "id": "photograph-carmichael",
+  "version": 2,
+  "date": "2026-12-26",
+  "title": "The Photograph",
+  "subtitle": "A Novel",
+  "short_title": "The Photograph",
+  "authors": [
+    {
+      "name": "Winifred Carmichael",
+      "sort": "Carmichael, Winifred"
+    }
+  ],
+  "place": "Sydney",
+  "publisher": "New South Wales Literary Institute",
+  "year": 1910,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Great Australian Bight, England, and Sydney, New South Wales",
+  "period": "Early 1900s",
+  "subjects": [
+    "Sydney",
+    "England",
+    "mistaken identity",
+    "marriage",
+    "family secrets",
+    "photographs"
+  ],
+  "summary": "Published in Sydney by the New South Wales Literary Institute in 1910, The Photograph is a novel by Winifred Carmichael set aboard an ocean liner in the Great Australian Bight, in England, and in Sydney, New South Wales. It follows Ralph Thornton, whose first marriage ends after a staged drowning at sea, and the twin sisters Una and Enid Ford. After Una’s death leaves an infant daughter in her family’s care, a photograph of the sisters later causes a rift between Enid and her husband, Douglas Willoughby, until the truth about both marriages comes to light.",
+  "source": {
+    "ia_identifier": "photographnovel00carm",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": [
+      0,
+      193,
+      194,
+      195,
+      196,
+      197
+    ]
+  },
+  "omitted_from_reading": "The printer’s imprint leaf and the printed table of contents are in the JSON only.",
+  "notes_on_text": [
+    "Transcribed from the 1910 first edition (Sydney: Published by the N.S.W. L.I. [New South Wales Literary Institute]; printed at the Builder Printing Works, 527 Kent Street, Sydney).",
+    "Thirteen unmistakable printer’s errors (two stray mid-sentence full stops in “regardless. of” and “your. comfort,” seven wrong, dropped, doubled, or transposed letters in “pessimestic,” “vitailty,” “litle,” “1emained,” “desparing,” “fiingers,” and “wakefunless,” and four missing quotation marks on pp. 32, 71, 72, and 133) are corrected and recorded in the JSON. Period Australian and British spellings and abbreviations (such as colour, harbour, ploughing, photo., photos., marquerette, mamon cochet, and to-day) and original punctuation are kept as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-16",
+      "note": "First publication."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-26",
+      "note": "Marked original-print typo tne -> the on p0128 (Quality Audit #23)."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0006",
+      "kind": "front",
+      "reading": false,
+      "title": "Imprint"
+    },
+    {
+      "at": "p0007",
+      "kind": "contents"
+    }
   ]
- },
- "omitted_from_reading": "The printer’s imprint leaf and the printed table of contents are in the JSON only.",
- "notes_on_text": [
-  "Transcribed from the 1910 first edition (Sydney: Published by the N.S.W. L.I. [New South Wales Literary Institute]; printed at the Builder Printing Works, 527 Kent Street, Sydney).",
-  "Thirteen unmistakable printer’s errors (two stray mid-sentence full stops in “regardless. of” and “your. comfort,” seven wrong, dropped, doubled, or transposed letters in “pessimestic,” “vitailty,” “litle,” “1emained,” “desparing,” “fiingers,” and “wakefunless,” and four missing quotation marks on pp. 32, 71, 72, and 133) are corrected and recorded in the JSON. Period Australian and British spellings and abbreviations (such as colour, harbour, ploughing, photo., photos., marquerette, mamon cochet, and to-day) and original punctuation are kept as printed."
- ],
- "history": [
-  {
-   "version": 1,
-   "date": "2026-12-16",
-   "note": "First publication."
-  }
- ],
- "divisions": [
-  {
-   "at": "p0005",
-   "kind": "titlepage"
-  },
-  {
-   "at": "p0006",
-   "kind": "front",
-   "reading": false,
-   "title": "Imprint"
-  },
-  {
-   "at": "p0007",
-   "kind": "contents"
-  }
- ]
 }

@@ -86,11 +86,11 @@
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
 [ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
             - p0028: “crepes” — “creeps” is common (48; a letter dropped or transposed?)
-            - p0028: “headquarter” — “headquarters” is common (148; a letter dropped or transposed?)
-            - p0084: “catted” — “chatted” is common (135; a letter dropped or transposed?)
+            - p0028: “headquarter” — “headquarters” is common (155; a letter dropped or transposed?)
+            - p0084: “catted” — “chatted” is common (138; a letter dropped or transposed?)
             - p0085: “unearthy” — “unearthly” is common (123; a letter dropped or transposed?)
             - p0246: “wilfull” — “wilfully” is common (92; a letter dropped or transposed?)
-            - p0325: “realty” — “reality” is common (1003; a letter dropped or transposed?)
+            - p0325: “realty” — “reality” is common (1021; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -116,4 +116,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: princess-of-alaska-savage v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, quote-balance 53, accents 5, rare-forms 6, serial-commas 3, missing-stop 4, lowercase-after-stop 6, catchwords 1 — tools@f81facd0d 2026-12-26
+preflight PASS: princess-of-alaska-savage v2 — 0 to fix, 0 waived; to look at: hyphen-joins 9, quote-balance 53, accents 5, rare-forms 6, serial-commas 3, missing-stop 4, lowercase-after-stop 6, catchwords 1 — tools@501c593d7 2026-12-26

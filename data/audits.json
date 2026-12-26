@@ -33354,6 +33354,2904 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-023",
+   "date": "2026-12-26",
+   "seed": "audit-023-2026-12-26",
+   "corpus_books": 311,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 11520,
+    "published_errors": 12,
+    "ambiguous": 8,
+    "retrans_errors": 28,
+    "rate_per_1000": 1.042,
+    "ci95_low": 0.178,
+    "ci95_high": 2.124,
+    "poisson_ci95": [
+     0.538,
+     1.82
+    ],
+    "bootstrap_ci95": [
+     0.178,
+     2.124
+    ],
+    "by_category": {
+     "misread-letter": 1,
+     "punctuation": 3,
+     "italics-or-sc": 8
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1375,
+      "errors": 5,
+      "rate_per_1000": 3.636,
+      "ci95": [
+       1.181,
+       8.486
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2323,
+      "errors": 1,
+      "rate_per_1000": 0.43,
+      "ci95": [
+       0.011,
+       2.398
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2340,
+      "errors": 4,
+      "rate_per_1000": 1.709,
+      "ci95": [
+       0.466,
+       4.377
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1395,
+      "errors": 2,
+      "rate_per_1000": 1.434,
+      "ci95": [
+       0.174,
+       5.179
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 2187,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.687
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1900,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.942
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "davenels-anon",
+     "version": 2,
+     "year": 1829,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 806,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.577
+    },
+    {
+     "slug": "duped-guardian-cartwright",
+     "version": 1,
+     "year": 1785,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 589,
+     "published_errors": 2,
+     "ambiguous": 1,
+     "retrans_errors": 2,
+     "rate_per_1000": 3.396,
+     "ci95_low": 0.411,
+     "ci95_high": 12.266
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "year": 1893,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 642,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.746
+    },
+    {
+     "slug": "oer-moor-and-fen-walsingham",
+     "version": 1,
+     "year": 1876,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1545,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.388
+    },
+    {
+     "slug": "middle-aged-lover-fitzgerald",
+     "version": 1,
+     "year": 1873,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 735,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.019
+    },
+    {
+     "slug": "white-passion-teetgen",
+     "version": 1,
+     "year": 1912,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1165,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.166
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "year": 1811,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 910,
+     "published_errors": 5,
+     "ambiguous": 3,
+     "retrans_errors": 3,
+     "rate_per_1000": 5.495,
+     "ci95_low": 1.784,
+     "ci95_high": 12.822
+    },
+    {
+     "slug": "brothers-andrews",
+     "version": 1,
+     "year": 1794,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 465,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 7.933
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "year": 1910,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1103,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.907,
+     "ci95_low": 0.023,
+     "ci95_high": 5.051
+    },
+    {
+     "slug": "isabella-gray-anon",
+     "version": 1,
+     "year": 1858,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1220,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 4,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.024
+    },
+    {
+     "slug": "baffled-conspirators-norris",
+     "version": 1,
+     "year": 1890,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 786,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.693
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "version": 1,
+     "year": 1894,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1554,
+     "published_errors": 4,
+     "ambiguous": 2,
+     "retrans_errors": 12,
+     "rate_per_1000": 2.574,
+     "ci95_low": 0.701,
+     "ci95_high": 6.59
+    }
+   ],
+   "errors": [
+    {
+     "slug": "photograph-carmichael",
+     "page": "p0128",
+     "stratum": "newer:modern_direct",
+     "category": "misread-letter",
+     "published": "the",
+     "print": "tne",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Literally printed 'tne' (compositor's misprint for 'the'): the middle letter has a crisp x-height flat top-left serif and no ascender, matching 'n' in 'senses' and 'benumbs' while adjacent ascenders ('t', 'y', 'B') are fully inked."
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "page": "p0048",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "!",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The first '!' after 'foint' clearly slants right matching italic 't' (contrast upright '!' in 'Oh!' and 'I' beside it), so it belongs inside <i>foint!</i>."
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "page": "p0048",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "!",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Consistent with p0025#3: no roman '!' appears outside </i> after the first 'foint'."
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "page": "p0048",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "!",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The second '!' after 'foint' also clearly slants right matching italic 't' (contrast upright 'I' and 'Oh!'), so it belongs inside <i>foint!</i>."
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "page": "p0048",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "!",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Consistent with p0025#5: only one '!' is printed after the second 'foint', and it is italic inside <i>foint!</i>, so no '!' follows </i>."
+    },
+    {
+     "slug": "duped-guardian-cartwright",
+     "page": "p1115",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": ",",
+     "print": ";",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "Scan shows four inked asterisks (with a slightly wider gap between the 2nd and 3rd, no 5th star inked) followed by a clear semicolon ';', not five asterisks with '<i>' (A) and not a comma (B)."
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "page": "p1153",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": "on't",
+     "print": "on ’t",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed as two tokens with a clear space between 'on' and '’t' (contrast tight 'spurn’d' and 'rush’d' on the same page)."
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "page": "p0299",
+     "stratum": "newer:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "me",
+     "print": "<i>me</i>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Both m and e in me are unmistakably slanted italic, matching you and Stephan's future following."
+    },
+    {
+     "slug": "duped-guardian-cartwright",
+     "page": "p1026",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": "",
+     "print": "fatigue—both",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Dark crisp horizontal dash printed at mid-height between fatigue and both, markedly darker and cleaner than the pale grey show-through, fitting syntax (fatigue—both corporeal and mental)."
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "page": "p0350",
+     "stratum": "newer:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "<i>million dollars</i> in",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "dollars is slanted italic matching million, so it belongs inside <i>; tag-placement split paired with p0057#4."
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "page": "p0350",
+     "stratum": "newer:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "dollars",
+     "print": "<i>million dollars</i> in",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Paired with p0057#3: dollars is italic inside <i>, not roman after </i>."
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "page": "p0350",
+     "stratum": "newer:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "<i>A giant</i>",
+     "print": "A <i>giant</i>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "The second A is upright symmetric roman (matching the first A in A great and contrasting with the slanted italic third A in A colossal), while giant is italic; neither A (all roman) nor B (all italic) matches."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0219",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 97,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "isabella-gray-anon",
+     "version": 1,
+     "page": "p0021",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 256,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "version": 1,
+     "page": "p0302",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 308,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "middle-aged-lover-fitzgerald",
+     "version": 1,
+     "page": "p1191",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 134,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "version": 1,
+     "page": "p0054",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 305,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brothers-andrews",
+     "version": 1,
+     "page": "p0127",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 103,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "oer-moor-and-fen-walsingham",
+     "version": 1,
+     "page": "p0341",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 334,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p0059",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 1
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p0207",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 181,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "oer-moor-and-fen-walsingham",
+     "version": 1,
+     "page": "p0364",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 378,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "middle-aged-lover-fitzgerald",
+     "version": 1,
+     "page": "p0256",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 154,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "baffled-conspirators-norris",
+     "version": 1,
+     "page": "p0231",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 160,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "middle-aged-lover-fitzgerald",
+     "version": 1,
+     "page": "p1332",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 148,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "white-passion-teetgen",
+     "version": 1,
+     "page": "p0051",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 231,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "oer-moor-and-fen-walsingham",
+     "version": 1,
+     "page": "p0030",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 295,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 2,
+     "page": "p1174",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 182,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brothers-andrews",
+     "version": 1,
+     "page": "p0192",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 93,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0177",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 236,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "baffled-conspirators-norris",
+     "version": 1,
+     "page": "p0167",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0128",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 229,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 2,
+     "page": "p0256",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 136,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 3,
+     "ambiguous": 0
+    },
+    {
+     "slug": "isabella-gray-anon",
+     "version": 1,
+     "page": "p0106",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 240,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "version": 1,
+     "page": "p0027",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 293,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0226",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p0048",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 185,
+     "diffs": 7,
+     "published_errors": 4,
+     "retrans_errors": 1,
+     "ambiguous": 2
+    },
+    {
+     "slug": "baffled-conspirators-norris",
+     "version": 1,
+     "page": "p0019",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 156,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "middle-aged-lover-fitzgerald",
+     "version": 1,
+     "page": "p1253",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p1076",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 184,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "duped-guardian-cartwright",
+     "version": 1,
+     "page": "p1119",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 129,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "duped-guardian-cartwright",
+     "version": 1,
+     "page": "p1141",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 130,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "white-passion-teetgen",
+     "version": 1,
+     "page": "p0116",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 248,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 102,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "duped-guardian-cartwright",
+     "version": 1,
+     "page": "p1115",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 76,
+     "diffs": 3,
+     "published_errors": 1,
+     "retrans_errors": 1,
+     "ambiguous": 1
+    },
+    {
+     "slug": "middle-aged-lover-fitzgerald",
+     "version": 1,
+     "page": "p1335",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 136,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0178",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "isabella-gray-anon",
+     "version": 1,
+     "page": "p0253",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 251,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 2,
+     "page": "p1208",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 159,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "isabella-gray-anon",
+     "version": 1,
+     "page": "p0072",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 212,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 3,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 2,
+     "page": "p1153",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 166,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0138",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 259,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brothers-andrews",
+     "version": 1,
+     "page": "p0077",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 103,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "legend-and-romance-le-mottee",
+     "version": 1,
+     "page": "p0022",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 138,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "baffled-conspirators-norris",
+     "version": 1,
+     "page": "p0036",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 152,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "isabella-gray-anon",
+     "version": 1,
+     "page": "p0040",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 261,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "baffled-conspirators-norris",
+     "version": 1,
+     "page": "p0141",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 160,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brothers-andrews",
+     "version": 1,
+     "page": "p0144",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 75,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "duped-guardian-cartwright",
+     "version": 1,
+     "page": "p0188",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 140,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "version": 1,
+     "page": "p0299",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 346,
+     "diffs": 5,
+     "published_errors": 1,
+     "retrans_errors": 2,
+     "ambiguous": 2
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0147",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "brothers-andrews",
+     "version": 1,
+     "page": "p0176",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 91,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "white-passion-teetgen",
+     "version": 1,
+     "page": "p0204",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 252,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "white-passion-teetgen",
+     "version": 1,
+     "page": "p0152",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 219,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "duped-guardian-cartwright",
+     "version": 1,
+     "page": "p1026",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 114,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 2,
+     "page": "p0148",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 165,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "oer-moor-and-fen-walsingham",
+     "version": 1,
+     "page": "p0248",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 301,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "davenels-anon",
+     "version": 2,
+     "page": "p0106",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 164,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "princess-of-alaska-savage",
+     "version": 1,
+     "page": "p0350",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 302,
+     "diffs": 11,
+     "published_errors": 3,
+     "retrans_errors": 8,
+     "ambiguous": 0
+    },
+    {
+     "slug": "white-passion-teetgen",
+     "version": 1,
+     "page": "p0148",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 215,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "photograph-carmichael",
+     "version": 1,
+     "page": "p0049",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 236,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "oer-moor-and-fen-walsingham",
+     "version": 1,
+     "page": "p0034",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 237,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    }
+   ]
+  },
+  {
+   "id": "audit-024",
+   "date": "2026-12-26",
+   "seed": "audit-024-2026-12-26",
+   "corpus_books": 311,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 13072,
+    "published_errors": 2,
+    "ambiguous": 2,
+    "retrans_errors": 4,
+    "rate_per_1000": 0.153,
+    "ci95_low": 0.0,
+    "ci95_high": 0.553,
+    "poisson_ci95": [
+     0.019,
+     0.553
+    ],
+    "bootstrap_ci95": [
+     0.0,
+     0.379
+    ],
+    "by_category": {
+     "punctuation": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1257,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.935
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2500,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.476
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 3797,
+      "errors": 1,
+      "rate_per_1000": 0.263,
+      "ci95": [
+       0.007,
+       1.467
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1270,
+      "errors": 1,
+      "rate_per_1000": 0.787,
+      "ci95": [
+       0.02,
+       4.387
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1574,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.344
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2674,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       1.38
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "year": 1813,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 673,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.481
+    },
+    {
+     "slug": "stage-coach-smythies",
+     "version": 1,
+     "year": 1791,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 597,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.675,
+     "ci95_low": 0.042,
+     "ci95_high": 9.333
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "year": 1862,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 637,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.791
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "year": 1850,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 937,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.937
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 2,
+     "year": 1880,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 765,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.822
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "year": 1886,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1909,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 1.932
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "year": 1808,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 446,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 8.271
+    },
+    {
+     "slug": "ostentation-and-liberality-argus",
+     "version": 1,
+     "year": 1821,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 811,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.549
+    },
+    {
+     "slug": "phoebe-owings",
+     "version": 1,
+     "year": 1912,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1024,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.602
+    },
+    {
+     "slug": "thrice-through-the-furnace-little",
+     "version": 1,
+     "year": 1852,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1476,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.499
+    },
+    {
+     "slug": "one-of-two-friswell",
+     "version": 1,
+     "year": 1884,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1911,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.523,
+     "ci95_low": 0.013,
+     "ci95_high": 2.916
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 2,
+     "year": 1869,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1886,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 1.956
+    }
+   ],
+   "errors": [
+    {
+     "slug": "stage-coach-smythies",
+     "page": "p1215",
+     "stratum": "older:early",
+     "category": "punctuation",
+     "published": "",
+     "print": ".",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clear printed period after 'Miſs' at line end, matching 'Col.' and 'Mrs.' on the same page."
+    },
+    {
+     "slug": "one-of-two-friswell",
+     "page": "p0109",
+     "stratum": "newer:modern_fallback",
+     "category": "punctuation",
+     "published": "cane departed",
+     "print": "cane‘ departed",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "Scan prints a crisp turned-comma / opening single quote glyph '‘' after 'cane' at line end (evidently an inverted/misprinted comma), followed by the separate word 'departed' on the next line. A omits the printed mark; B omits the space between the two words."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "stage-coach-smythies",
+     "version": 1,
+     "page": "p2159",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 39,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p1032",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 136,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p0179",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 179,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thrice-through-the-furnace-little",
+     "version": 1,
+     "page": "p0038",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 286,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thrice-through-the-furnace-little",
+     "version": 1,
+     "page": "p0121",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 326,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p1225",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 125,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0325",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 387,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 2,
+     "page": "p2029",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 150,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p2246",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 141,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p0061",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 148,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p1084",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p1110",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 217,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thrice-through-the-furnace-little",
+     "version": 1,
+     "page": "p0193",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 291,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 2,
+     "page": "p0222",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 365,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "phoebe-owings",
+     "version": 1,
+     "page": "p0241",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 244,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ostentation-and-liberality-argus",
+     "version": 1,
+     "page": "p0026",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 164,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0053",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 77,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 2,
+     "page": "p0215",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 385,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0057",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 403,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p0201",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 213,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p0225",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 121,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 2,
+     "page": "p0199",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 386,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 2,
+     "page": "p0028",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 375,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p2170",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 139,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ostentation-and-liberality-argus",
+     "version": 1,
+     "page": "p0206",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 162,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "phoebe-owings",
+     "version": 1,
+     "page": "p0104",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 124,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0110",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 364,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "one-of-two-friswell",
+     "version": 1,
+     "page": "p0172",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 354,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thrice-through-the-furnace-little",
+     "version": 1,
+     "page": "p0053",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 327,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "phoebe-owings",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "ocr_fallback"
+     },
+     "words": 205,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "one-of-two-friswell",
+     "version": 1,
+     "page": "p0419",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 426,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stage-coach-smythies",
+     "version": 1,
+     "page": "p2032",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 164,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ostentation-and-liberality-argus",
+     "version": 1,
+     "page": "p1138",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 166,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p0081",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 116,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p0071",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 142,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ostentation-and-liberality-argus",
+     "version": 1,
+     "page": "p1024",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 163,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0362",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 379,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stage-coach-smythies",
+     "version": 1,
+     "page": "p1215",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 162,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stage-coach-smythies",
+     "version": 1,
+     "page": "p2179",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 101,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ned-fortescue-forrest",
+     "version": 2,
+     "page": "p0163",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 375,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "one-of-two-friswell",
+     "version": 1,
+     "page": "p0255",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 390,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "phoebe-owings",
+     "version": 1,
+     "page": "p0092",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 187,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p0264",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 187,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "ostentation-and-liberality-argus",
+     "version": 1,
+     "page": "p0062",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 156,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "one-of-two-friswell",
+     "version": 1,
+     "page": "p0109",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 356,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0069",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 99,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0105",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 376,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0092",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 84,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 1
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 2,
+     "page": "p0288",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 164,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 2,
+     "page": "p2239",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 153,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 2,
+     "page": "p2293",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "thrice-through-the-furnace-little",
+     "version": 1,
+     "page": "p0075",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 246,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p0190",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 92,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0102",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 97,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "phoebe-owings",
+     "version": 1,
+     "page": "p0131",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 264,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0047",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 89,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "one-of-two-friswell",
+     "version": 1,
+     "page": "p0140",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 385,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stage-coach-smythies",
+     "version": 1,
+     "page": "p2071",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 131,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "strathmay-scott",
+     "version": 1,
+     "page": "p1064",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "dimplethorpe-tabor",
+     "version": 2,
+     "page": "p1120",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 140,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

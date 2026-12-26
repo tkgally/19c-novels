@@ -12,7 +12,6 @@
 [       ok] nav: contents: at least one reading division; each has a title and text
 [       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
 [       ok] odt: LibreOffice opens the ODT and converts it to PDF
-[       ok] audit: book.json records the sampled audit of this version
 [look (18)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
             - hyphen join at p0072: …her extravagan-|cies, kept race… (hyphen removed; check)
             - hyphen join at p0137: …eavoured to ex-|tirpate, I cont… (hyphen removed; check)
@@ -86,47 +85,44 @@
 [       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
 [       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
 [       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
 [       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
 [       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
 [       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
 [       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f) away from a common word: look at each on the scan
-            - p0014: “materia” — “material” is common (48; a letter dropped or transposed?)
-            - p0053: “percieve” — “perceive” is common (77; a letter dropped or transposed?)
-            - p0061: “larned” — “learned” is common (142; a letter dropped or transposed?)
-            - p0087: “slily” — “silly” is common (71; a letter dropped or transposed?)
-            - p0200: “recieve” — “receive” is common (165; a letter dropped or transposed?)
-            - p1120: “curosity” — “curiosity” is common (115; a letter dropped or transposed?)
-            - p1136: “meerly” — “merely” is common (148; a letter dropped or transposed?)
-            - p1145: “disagreable” — “disagreeable” is common (66; a letter dropped or transposed?)
-            - p1208: “harms” — “charms” is common (72; a letter dropped or transposed?)
-            - p1245: “prefered” — “preferred” is common (61; a letter dropped or transposed?)
-            - p2033: “lifed” — “lifted” is common (68; a letter dropped or transposed?)
-            - p2153: “ofended” — “offended” is common (44; a letter dropped or transposed?)
-            - p2153: “beyon” — “beyond” is common (248; a letter dropped or transposed?)
-            - p2154: “mared” — “marked” is common (83; a letter dropped or transposed?)
-            - p2154: “honourd” — “honoured” is common (50; a letter dropped or transposed?)
-            - p2199: “chare” — “charge” is common (145; a letter dropped or transposed?)
+[look (21)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0025: “decieve” — “deceive” is common (586; a letter dropped or transposed?)
+            - p0079: “echod” — “echoed” is common (736; a letter dropped or transposed?)
+            - p0088: “mazing” — “amazing” is common (177; a letter dropped or transposed?)
+            - p0163: “ingenuosly” — “ingenuously” is common (60; a letter dropped or transposed?)
+            - p1070: “desined” — “defined” is common (171)
+            - p1111: “shifte” — “shifted” is common (116; a letter dropped or transposed?)
+            - p1145: “disagreable” — “disagreeable” is common (1123; a letter dropped or transposed?)
+            - p1179: “uninterupted” — “uninterrupted” is common (152; a letter dropped or transposed?)
+            - p1181: “reconcilation” — “reconciliation” is common (261; a letter dropped or transposed?)
+            - p1231: “insensiblity” — “insensibility” is common (224; a letter dropped or transposed?)
+            - p1245: “prefered” — “preferred” is common (736; a letter dropped or transposed?)
+            - p2024: “railery” — “raillery” is common (121; a letter dropped or transposed?)
+            - p2033: “lifed” — “lifted” is common (1408; a letter dropped or transposed?)
+            - p2114: “beest” — “beset” is common (191; a letter dropped or transposed?)
+            - p2151: “villanious” — “villainous” is common (84; a letter dropped or transposed?)
+            - p2153: “ofended” — “offended” is common (861; a letter dropped or transposed?)
+            - p2153: “beyon” — “beyond” is common (4287; a letter dropped or transposed?)
+            - p2154: “stere” — “steer” is common (83; a letter dropped or transposed?)
+            - p2154: “mared” — “marked” is common (1564; a letter dropped or transposed?)
+            - p2154: “honourd” — “honoured” is common (584; a letter dropped or transposed?)
+            - p2199: “chare” — “charge” is common (2680; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
 [       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
 [       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
-[look (12)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
-            - p0021: “000l. into” in …you herself and 20,000l. into the bargain? p…
-            - p0032: “1500l. left” in …ession; that he had 1500l. left him by a relat…
-            - p0039: “1000l. half” in …of my fortune than 1000l. half of which I gav…
-            - p0041: “3000l. was” in …small fortune; for 3000l. was the most she h…
-            - p0073: “2000l. which” in …demand of the earl 2000l. which he had formerl…
-            - p0144: “300l. in” in …annuity, which was 300l. in all, for me.…
-            - p0198: “3000l. upon” in …o give his daughter 3000l. upon the day of mar…
-            - p0211: “6000l. out” in …ve up to his sister 6000l. out of it, which h…
-            - p1069: “20l. which” in …lose a bank note of 20l. which you must think…
-            - p1071: “000l. whose” in …he possession of 30,000l. whose character was…
-            - p1085: “500l. with” in …ough to transmit me 500l. with a promise if h…
-            - p1085: “100l. yearly” in …ived of allowing me 100l. yearly out of his inc…
-[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: check whether the brackets themselves are roman
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
 [ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
             - p1049→p1050: …has delivered you, | you must persuade…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: stage-coach-smythies v1 — 0 to fix, 0 waived; to look at: hyphen-joins 18, folios 3, quote-balance 66, rare-forms 16, lowercase-after-stop 12, catchwords 1 — tools@eab33ce 2026-11-30
+preflight PASS: stage-coach-smythies v2 — 0 to fix, 0 waived; to look at: hyphen-joins 18, folios 3, quote-balance 66, rare-forms 21, catchwords 1 — tools@501c593d7 2026-12-26

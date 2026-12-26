@@ -50,4 +50,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: photograph-carmichael v1 — 0 to fix, 0 waived; to look at: hyphen-joins 1, serial-commas 2, missing-stop 3, lowercase-after-stop 3 — tools@4243c4078 2026-12-16
+preflight PASS: photograph-carmichael v2 — 0 to fix, 0 waived; to look at: hyphen-joins 1, serial-commas 2, missing-stop 3, lowercase-after-stop 3 — tools@501c593d7 2026-12-26

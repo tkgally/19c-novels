@@ -23,6 +23,8 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-015` | 2026-12-21 | `audit-015-2026-12-21` | 224 | 60 pp. (12 books × 5) | 11,884 | 7 (1 word space `hisown`, 2 colons, 1 italic `?`, 3 break/`[[cont]]`) | 12 | **0.59** (0.10–1.22) | Pro (60 pp.) + Flash paired (60 pp.) |
 | `audit-020` | 2026-12-24 | `audit-020-2026-12-24` | 270 | 60 pp. (12 books × 5) | 11,955 | 3 (0 reader-visible word/letter/punct; 2 italics, 1 para break) | 16 | **0.25** (0.00–0.73) | Pro (60 pp.) + Flash paired (60 pp.) |
 | `audit-022` | 2026-12-25 | `audit-022-2026-12-25` | 290 | 60 pp. (12 books × 5) | 13,143 | 5 (0 word/letter/spelling; 3 2-em dashes, 2 paired italic `;`) | 0 | **0.38** (0.00–1.02) | Pro (60 pp.) |
+| `audit-023` | 2026-12-26 | `audit-023-2026-12-26` | 311 | 60 pp. (12 books × 5) | 11,520 | 12 (0 reader-visible word/spelling; 1 unmarked `[[corr]]`, 3 punct, 8 italic boundaries) | 7 | **1.04** (0.18–2.12) | Pro (60 pp.) |
+| `audit-024` | 2026-12-26 | `audit-024-2026-12-26` | 311 | 60 pp. (12 books × 5) | 13,072 | 2 (0 reader-visible word/spelling; 2 unmarked original-print punct `[[corr]]`) | 2 | **0.15** (0.00–0.55) | Pro (60 pp.) |
 
 ---
 
@@ -826,3 +828,18 @@ Running log of periodic stratified sampled re-transcription audits across publis
 - **Per-book highlights:** **10 of 12 books** had **0** errors of any kind across all 5 sampled pages (`confessions-of-sir-henry-longueville-gillies`, `anne-sherwood-aikin-kortright`, `stoner-family-fulton`, `x-jewel-moncreiff`, `at-daybreak-kimball`, `history-of-miss-biddy-farmer-anon`, `will-and-the-way-belser`, `waldemar-harrison`, `true-to-him-ever-rankin`, `beautiful-rebel-campbell`).
 - **Cumulative (`audit-001`–`audit-022`):** **166 confirmed errors** across 1,356 pages (**271,115 words**) = **0.61 / 1,000 words**; still only **8** reader-visible word/letter/spelling errors (**0.030 / 1,000 words**). Next audit (`audit-023`, 60 pp., Pro-only) due at **300 published novels** (next paired multi-model comparison due at `audit-025`).
 
+
+## Audit #23 — `audit-023` (2026-12-26, Pro-only, 300-novel milestone)
+
+- **Seed:** `audit-023-2026-12-26` · **Corpus at draw:** 311 published novels · **Sample:** 60 pages (12 books × 5 pages; **11,520 words**; 53 Pro direct + 7 `ocr_fallback.py`, `missing=0`).
+- **Result:** **12 confirmed published errors** = **1.04 / 1,000 words** (cluster bootstrap 95% CI `0.18–2.12`), `7` ambiguous, `42/60` exact-match pages. (5 blind single-page blockquote/spacing spots on multi-page embedded letters in `isabella-gray-anon` `p0072` and `baffled-conspirators-norris` `p0141` verified correct against adjacent pages.)
+- **By category:** `italics-or-sc`: **8** (`like-master-like-man-palmer` `p0048` 4 paired halves for two italic `!` in `<i>foint!</i>`; `princess-of-alaska-savage` `p0299` `<i>me</i>`, `p0350` `<i>million dollars</i>` and `“A <i>great</i> statesman! A <i>giant</i> intellect!`), `punctuation`: **3** (`like-master-like-man-palmer` `p1153` `on ’t.`, `duped-guardian-cartwright` `p1115` `;` and `p1026` `fatigue—both`), `misread-letter`: **1** (`photograph-carmichael` `p0128` unmarked original-print typo `[[corr tne|the]]`); **0** reader-visible word/spelling errors across all 11,520 words.
+- **Follow-through:** All 12 confirmed errors fixed and republished across all 4 affected books (`photograph-carmichael` v2, `like-master-like-man-palmer` v3, `duped-guardian-cartwright` v2, `princess-of-alaska-savage` v2), logged in `notes/errata.md`.
+
+## Audit #24 — `audit-024` (2026-12-26, Pro-only, 310-novel milestone)
+
+- **Seed:** `audit-024-2026-12-26` · **Corpus at draw:** 311 published novels · **Sample:** 60 pages (12 books × 5 pages; **13,072 words**; 55 Pro direct + 5 `ocr_fallback.py`, `missing=0`).
+- **Result:** **2 confirmed published errors** = **0.15 / 1,000 words** (cluster bootstrap 95% CI `0.00–0.55`), `2` ambiguous, **`54/60` (90.0%) exact full-markup match pages**. (2 blind single-page blockquote spots on Perdita’s multi-page letter in `royal-legend-anon` `p0092` verified correct against `p0091`–`p0093`.)
+- **By category:** `punctuation`: **2** (both unmarked original-print typos: `stage-coach-smythies` `p1215` `[[corr Miss.|Miss]]` and `one-of-two-friswell` `p0109` `[[corr cane‘|cane,]]`); **0** reader-visible word/letter/spelling/italics/markup errors across all 13,072 words! **10 of 12 books** had **0** errors of any kind.
+- **Follow-through:** Both confirmed errors fixed and republished (`stage-coach-smythies` v2, `one-of-two-friswell` v2), logged in `notes/errata.md`.
+- **Cumulative (`audit-001`–`audit-024`):** **180 confirmed errors** across 1,476 pages (**295,707 words**) = **0.61 / 1,000 words**; still only **8** reader-visible word/letter/spelling errors across 295,707 audited words (**0.027 / 1,000 words**). Next audit (`audit-025`, 60 pp., paired Pro + Flash multi-model comparison) due at **320 published novels**.
