@@ -1,0 +1,127 @@
+{
+  "id": "the-ring-anon",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "The Ring: A Novel, in a Series of Letters",
+  "subtitle": "",
+  "short_title": "The Ring",
+  "authors": [
+    {
+      "name": "Anonymous (“By a Young Lady”)",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "Dublin",
+  "publisher": "S. Price, W. & H. Whitestone, et al.",
+  "year": 1784,
+  "volumes": 3,
+  "edition_statement": "Dublin edition, in three volumes",
+  "setting": "England (London and country estates)",
+  "period": "Late 18th century (c. 1780s)",
+  "subjects": [
+    "epistolary novel",
+    "England",
+    "London",
+    "courtship"
+  ],
+  "summary": "An anonymous eighteenth-century epistolary novel, published in Dublin in 1784 as the work of “a Young Lady.” Comprising 148 continuously numbered letters across three volumes—and carrying the drop-head title “The History of Lady Jemima Guzman”—it follows courtships, family disputes, and embedded personal histories among English gentry in London and country estates.",
+  "source": {
+    "ia_identifier": "bim_eighteenth-century_the-ring-a-novel-in-a-_young-lady_1784_1_0",
+    "contributor": "Bodleian Library (via ECCO / Internet Archive)",
+    "hidden_leaves": [
+      1,
+      3,
+      144
+    ],
+    "items": [
+      {
+        "ia_identifier": "bim_eighteenth-century_the-ring-a-novel-in-a-_young-lady_1784_1_0",
+        "first_leaf": "p0000",
+        "hidden_leaves": [
+          1,
+          3,
+          144
+        ],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "bim_eighteenth-century_the-ring-a-novel-in-a-_young-lady_1784_2_0",
+        "first_leaf": "p1000",
+        "hidden_leaves": [
+          1,
+          128
+        ],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "bim_eighteenth-century_the-ring-a-novel-in-a-_young-lady_1784_3_0",
+        "first_leaf": "p2000",
+        "hidden_leaves": [
+          1,
+          99,
+          100
+        ],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The title pages of Volumes II and III are in the JSON only.",
+  "notes_on_text": [
+    "Originally published in three continuously paginated volumes, combined here into a single digital edition with Volumes I–III as Parts.",
+    "Long s (ſ) is rendered as modern s. Printed catchwords and printer’s signatures at the foot of pages are omitted."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0000",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0002",
+      "kind": "preface",
+      "title": "Advertisement"
+    },
+    {
+      "at": "p0004",
+      "kind": "chapter",
+      "title": "Letter I"
+    },
+    {
+      "at": "p1000",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume II)"
+    },
+    {
+      "at": "p2000",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume III)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0004",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1002",
+      "title": "Volume II"
+    },
+    {
+      "before": "p2002",
+      "title": "Volume III"
+    }
+  ],
+  "ornaments": [
+    "p0004-1",
+    "p1002-1",
+    "p2002-1"
+  ]
+}

@@ -1,0 +1,149 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0082: …d was appropri-|ated to the use… (hyphen removed; check)
+            - hyphen join at p0093: …as well as auk-|wardness of my … (hyphen removed; check)
+            - hyphen join at p1030: … a violent rap-|ping at the hal… (hyphen removed; check)
+            - (and 32 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (9)] folios: printed page numbers that break the sequence
+            - p1024: page 1 after page 168 (p1023)
+            - p1025: page 170 after page 1 (p1024)
+            - p2023: page 295 after page 295 (p2022)
+            - p2037: page 210 after page 309 (p2036)
+            - p2038: page 121 after page 210 (p2037)
+            - p2039: page 312 after page 121 (p2038)
+            - p2073: page 345 after page 345 (p2072)
+            - p2094: page 667 after page 366 (p2093)
+            - p2095: page 368 after page 667 (p2094)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (30)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0026: unclosed “ (next block does not continue quotation): 'In my letter of last night I told you I was going to pay a v'
+            - p0027: unclosed “ (next block does not continue quotation): 'Lady Caroline begged the favour of mine and my brother’s com'
+            - p0085: unclosed “ (next block does not continue quotation): '“That’s very hard! (returned I) Am I to have nothing to amus'
+            - p0085: closing ” with no opening “: 'I don’t know,” was all the answer she vouchsafed to make me.'
+            - p0108: closing ” with no opening “: 'In the course of our conversation, she told me she was going'
+            - p1013: closing ” with no opening “: 'Hillgrove. I have not, Sir Cecil.”'
+            - p1014: closing ” with no opening “: 'Sir Cecil. Pray, proceed, Sir.”'
+            - p1014: 2 quotations left open: '“Sir Cecil. “None in the least, Sir; for I had scarcely ever'
+            - p1026: closing ” with no opening “: 'No, not till the evening: I want to know how Miss Meadows be'
+            - p1028: unclosed “ (next block does not continue quotation): '“It will be an unnecessary trouble, Sir, (replied she, smili'
+            - p1031: unclosed “ (next block does not continue quotation): '“Yes; for when he presented me with this ring I was in Engla'
+            - p1032: unclosed “ (next block does not continue quotation): 'Colonel Belville turning to her, with a look that plainly in'
+            - p1067: closing ” with no opening “: 'At other times, after calling me Miss Meadows, he would sudd'
+            - p1082: closing ” with no opening “: '“I thought there was very little pleasure to be met with her'
+            - p1082: closing ” with no opening “: 'Why, that’s very true, Sir; but the agreeable company of thi'
+            - p1104: unclosed “ (next block does not continue quotation): '“By no means, Sir, to carry her to any public place, lest Br'
+            - p1107: unclosed “ (next block does not continue quotation): '“Your Ladyship’s'
+            - p1107: closing ” with no opening “: 'H. BELVILLE.”'
+            - p2004: unclosed “ (next block does not continue quotation): '“Quite so, Madam; and I now trust, that I shall give no fart'
+            - p2008: closing ” with no opening “: '’Tis even so, my dear Madam,” taking her hand; then lowering'
+            - p2009: closing ” with no opening “: 'Sir Cecil. Indeed, my Lord!—Pray what piece have you chosen?'
+            - p2010: unclosed “ (next block does not continue quotation): 'Colonel Belville. “Well, it is all settled; and, my dear,” ('
+            - p2014: closing ” with no opening “: '“Lord, Lady Jemima, you are very dull of apprehension, methi'
+            - p2023: closing ” with no opening “: '“Sir!” (cried the little Gipsey with affected astonishment) '
+            - p2032: unclosed “ (next block does not continue quotation): '“The poor old woman, my reputed mother, dying a few days aft'
+            - p2035: unclosed “ (next block does not continue quotation): '“’Tis now near three weeks since I left Molton Park and its '
+            - p2055: unclosed “ (next block does not continue quotation): '“Colonel Bromley’s compliments to Captain Hillgrove.—As he c'
+            - p2064: unclosed “ (next block does not continue quotation): '“Please to let me know by the bearer, if you shall bring a s'
+            - p2064: closing ” with no opening “: 'EDWARD HILLGROVE.”'
+            - p2074: closing ” with no opening “: 'On my entering the breakfast-parlour, I found the amiable gi'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[ look (1)] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+            - p1035: after the notes: '# Letter LVIII.'
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (1)] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+            - p2002: centered text 'THE' above '# Letter CIV.'
+[look (15)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0128: opening in full capitals ('AT length, my dear Mary, I entertain the'); most chapters open in small capitals
+            - p1035: opening in full capitals ('JOY, joy to my dear Lady Jemima! How tru'); most chapters open in small capitals
+            - p1037: opening in full capitals ('ABOUT three o’clock Lord Molton and the '); most chapters open in small capitals
+            - p1045: opening in full capitals ('GOOD Heaven! what a surprize, Burton! Mi'); most chapters open in small capitals
+            - p1051: opening in full capitals ('INDEED, my dear Julia, I was very ungrat'); most chapters open in small capitals
+            - p1055: opening in full capitals ('SO, cousin Clara, you are married, and t'); most chapters open in small capitals
+            - p1058: opening in full capitals ('MY brother met me at Salthill, last Mond'); most chapters open in small capitals
+            - p1060: opening in full capitals ('UPON my honour, Ernest, thou art exceedi'); most chapters open in small capitals
+            - p1061: opening in full capitals ('I HOPE by this time my friend is arrived'); most chapters open in small capitals
+            - p1065: opening in full capitals ('GRACIOUS Heaven, my Julia! what will bec'); most chapters open in small capitals
+            - p1067: opening in full capitals ('HOW have I been alarmed, my dear Lucy! M'); most chapters open in small capitals
+            - p1079: opening in full capitals ('MY brother has prevailed on Lady Carolin'); most chapters open in small capitals
+            - p1080: opening in full capitals ('IT is as I feared; I am ordered to set o'); most chapters open in small capitals
+            - p1120: opening in full capitals ('HERE I am, George, at Glendower’s! I hav'); most chapters open in small capitals
+            - p1122: opening in full capitals ('THOUGH my heart, mind, may I add soul, a'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0000, p0002, p0004, p0005, p0006, p0007…); à (p1074, p1124, p2080)
+            - conge: congè (p2051); congé (p1052)
+[ look (2)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p2013: “tbis” in …n to be pre-engaged.
+
+In tbis manner, Maynard, has my…
+            - p2065: “aud” in …dently bespoke her fears aud her guilt.
+
+The injured…
+[look (25)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0080: “iittle” — “little” is common (42723)
+            - p0118: “patern” — “pattern” is common (283; a letter dropped or transposed?)
+            - p0139: “complimens” — “compliments” is common (710; a letter dropped or transposed?)
+            - p0143: “acconnt” — “account” is common (4978)
+            - p1009: “npon” — “upon” is common (44528)
+            - p1015: “atogether” — “altogether” is common (2086; a letter dropped or transposed?)
+            - p1015: “recived” — “received” is common (7425; a letter dropped or transposed?)
+            - p1020: “littie” — “little” is common (42723)
+            - p1044: “hrother” — “brother” is common (8189)
+            - p1054: “prohihited” — “prohibited” is common (52)
+            - p1081: “yourseif” — “yourself” is common (6753)
+            - p1085: “herseif” — “herself” is common (16695)
+            - p1109: “guily” — “gully” is common (64)
+            - p1118: “forittude” — “fortitude” is common (399; a letter dropped or transposed?)
+            - p1121: “oecasions” — “occasions” is common (1122)
+            - p1125: “stuation” — “situation” is common (3832; a letter dropped or transposed?)
+            - p2013: “tbis” — “this” is common (95026)
+            - p2053: “acepting” — “accepting” is common (365; a letter dropped or transposed?)
+            - p2060: “witing” — “waiting” is common (3328; a letter dropped or transposed?)
+            - p2066: “coffe” — “coffee” is common (912; a letter dropped or transposed?)
+            - p2066: “varition” — “variation” is common (57; a letter dropped or transposed?)
+            - p2069: “tor” — “for” is common (207944)
+            - p2081: “elergyman” — “clergyman” is common (684)
+            - p2081: “deeease” — “decease” is common (127)
+            - p2097: “seming” — “seeming” is common (735; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (3)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0011: “alone After” in …great joy, I found quite alone After the usual com…
+            - p0071: “manners But” in …of my person, dress, or manners But my vanity ha…
+            - p1068: “yesterday He” in …other, and aunt, arrived yesterday He was surprised…
+[ look (7)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0014: “hartshorn. hartshorn” in …ing my temples with hartshorn. hartshorn. I trembled at…
+            - p1017: “Morton. and” in …ra danced with Lord Morton. and was tolerably…
+            - p1111: “Edward. but” in …er the title of Sir Edward. but who has been l…
+            - p1120: “female. perfection” in …h something towards female. perfection, or she could…
+            - p2009: “Entertainment. to” in …, pray, what’s your Entertainment. to be?”…
+            - p2015: “condemning. that” in …y, I am so far from condemning. that I commend it,…
+            - p2077: “Julia. of” in …Think, Julia. of the difficulty…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (2)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0014→p0015: …temples with hartshorn. | hartshorn. I trembled…
+            - p1126→p1127: …can reach you. | You will probably…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: the-ring-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 9, quote-balance 30, note-tail 1, drop-head-title 1, openings 15, accents 2, misprints 2, rare-forms 25, missing-stop 3, lowercase-after-stop 7, catchwords 2 — tools@df3ee84b9 2026-12-26
