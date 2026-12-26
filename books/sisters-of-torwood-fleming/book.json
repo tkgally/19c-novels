@@ -1,0 +1,83 @@
+{
+  "id": "sisters-of-torwood-fleming",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "The Sisters of Torwood",
+  "subtitle": "A Novel",
+  "short_title": "The Sisters of Torwood",
+  "authors": [
+    {
+      "name": "May Agnes Fleming",
+      "sort": "Fleming, May Agnes",
+      "born": 1840,
+      "died": 1880
+    }
+  ],
+  "place": "New York",
+  "publisher": "G. W. Dillingham Co., Publishers",
+  "year": 1900,
+  "volumes": 1,
+  "edition_statement": "",
+  "setting": "Torwood Towers and Torwoodtown, Maryland; Washington, D.C.",
+  "period": "1860s",
+  "subjects": [
+    "Maryland",
+    "sisters",
+    "family secrets",
+    "courtship",
+    "American Civil War"
+  ],
+  "summary": "At Torwood Towers, a coastal brick house in Maryland near the village of Torwoodtown, Judge Torwood’s widow lives with her three young stepdaughters, Lucy, Madge, and Florence, and her son, Dr. Paul Stuart. The late judge’s will leaves his estate to be divided among his daughters and the eldest daughter from his second marriage, Edith, who arrives from Cuba with her cousin Angus Torwood. Family rivalries, a contested inheritance, secret marriages, and an apparent death draw the sisters from Torwoodtown to New York and Washington during the Civil War.",
+  "source": {
+    "ia_identifier": "sistersoftorwood00flem_1",
+    "contributor": "Thomas Fisher Rare Book Library, University of Toronto",
+    "hidden_leaves": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331
+    ]
+  },
+  "omitted_from_reading": "The front and rear publisher advertisements, library bookplate, digitization notice, blank leaves, and covers are omitted from the reading editions.",
+  "notes_on_text": [
+    "This edition follows the undated G. W. Dillingham Co. printing held by the Thomas Fisher Rare Book Library, University of Toronto (copyright 1890 by Street and Smith and 1898 by G. W. Dillingham Co.; catalogued as 1900 at the Internet Archive).",
+    "Seventy-two pages blocked by an automated recitation filter during direct drafting were transcribed via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan, then independently verified by Gemini Flash.",
+    "Unmistakable printer’s errors confirmed on the page images (such as “plains-poken,” “witn,” “wonld,” “aud,” “Bnt,” and “trobbing”) are corrected in the reading editions and marked [[corr printed|corrected]] in the page files and JSON."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0010",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0011",
+      "kind": "contents"
+    }
+  ]
+}
