@@ -6629,9 +6629,11 @@
    "images": 332,
    "setting": "England (Ruddiford, Swanlea) and France",
    "period": "15th century (Wars of the Roses)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English historical novel published in 1905 (London: Archibald Constable & Co., 1 vol.; Eleanor Catherine Price, 1844–1932). Complete 400 ppi Boston Public Library scan on Internet Archive (queensmanromance00pric: 332 images / 334 leaves, _jp2.zip present, _scandata.xml shows continuous printed pages 8–319 with zero gaps and zero internal Delete leaves, ending with 'The End' on p. 319 and Butler & Tanner colophon). Not in Project Gutenberg (pg_catalog.csv and web search; PG hosts other Price titles), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library and Google Search show only the 1905 Archibald Constable edition and POD scan replicas (Classic Reprint), no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "slug": "linked-lives-roy",

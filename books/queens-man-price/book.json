@@ -1,0 +1,68 @@
+{
+  "id": "queens-man-price",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "The Queen’s Man",
+  "subtitle": "A Romance of the Wars of the Roses",
+  "short_title": "The Queen’s Man",
+  "authors": [
+    {
+      "name": "Eleanor C. Price",
+      "sort": "Price, Eleanor C."
+    }
+  ],
+  "place": "London",
+  "publisher": "Archibald Constable & Co Ltd",
+  "year": 1905,
+  "edition_statement": "First edition",
+  "setting": "England (Ruddiford, Swanlea) and France",
+  "period": "15th century (Wars of the Roses)",
+  "subjects": [
+    "historical romance",
+    "Wars of the Roses",
+    "England"
+  ],
+  "summary": "Set in England during the Wars of the Roses, this 1905 historical romance by Eleanor C. Price follows Margaret Roden, the young heiress of Ruddiford Castle, after her grandfather Sir William Roden places her and her estates in the guardianship of the Lancastrian Baroness Marlowe. Caught between rival Yorkist and Lancastrian factions, Margaret contends with the ambitions of her guardian’s sons—Henry Lord Marlowe, known as the Queen’s Man, and his younger brother Richard—as well as the scheming Italian secretary Antonio and the outlaw captain Jasper Tilney.",
+  "source": {
+    "ia_identifier": "queensmanromance00pric",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [0, 2, 3, 4, 6, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333]
+  },
+  "omitted_from_reading": "The half-title, the printer’s imprint verso, and the printed table of contents are in the JSON only.",
+  "keep_hyphens": ["p0043"],
+  "notes_on_text": [
+    "Five front-matter leaves were transcribed directly by Gemini Pro; the remaining 313 body leaves (p0011–p0323), which encountered automated recitation-filter blocks during direct drafting, were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scan images. All 318 leaves were then proofread independently by Gemini Flash, with disagreements adjudicated blindly by Gemini Pro and uncertain spots checked on magnified scan crops.",
+    "Six unmistakable printer’s errors (dropped or transposed letters, mis-spacing, and a missing period) are corrected in the reading editions with the printed reading preserved in the JSON: questio to question (p. 34), life to life. (p. 202), aughed to laughed (p. 208), fai lto to fail to (p. 231), fogether to together (p. 254), and inperceptible to imperceptible (p. 280).",
+    "Printed quotation-mark quirks—such as mismatched single and double quotation marks or a missing opening or closing quotation mark on pages 31, 44, 55, 151, 175, 252, and 255—are kept as printed, as is the archaic form outspoke (p. 107). A perforated Boston Public Library stamp on the title page and its verso is omitted."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Printer’s imprint"
+    },
+    {
+      "at": "p0009",
+      "kind": "contents",
+      "reading": false
+    }
+  ]
+}
