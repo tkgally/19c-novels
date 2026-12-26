@@ -1,0 +1,109 @@
+{
+ "id": "garden-at-monkholme-armitt",
+ "version": 1,
+ "date": "2026-12-26",
+ "title": "The Garden at Monkholme: A Novel",
+ "subtitle": "",
+ "short_title": "The Garden at Monkholme",
+ "authors": [
+  {
+   "name": "Annie Armitt",
+   "sort": "Armitt, Annie",
+   "born": 1850,
+   "died": 1933
+  }
+ ],
+ "place": "London",
+ "publisher": "Samuel Tinsley & Co.",
+ "year": 1878,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Northern England (Monkholme and nearby country estates) and Scotland",
+ "period": "Mid-to-late 19th century",
+ "subjects": [
+  "English provincial life",
+  "family",
+  "inheritance",
+  "marriage",
+  "gardens"
+ ],
+ "summary": "First published in London in three volumes in 1878 by English writer Annie Armitt (1850–1933), The Garden at Monkholme follows Violet (“Letty”) Hilborough from childhood through early womanhood in the north of England. Raised by her grandfather at the old stone house of Monkholme alongside visits from three boy cousins—reserved, harsh-tempered Redfern, amiable Alfred, and spiteful Gerald—Violet grows into a steady young woman attached to her home and garden. As adulthood arrives, the cousins’ rivalries, Violet’s sense of duty, and her grandfather’s will bind her fate to Redfern, separating her from the life she expected, and carrying the story to Scotland, Wales, and back to Monkholme.",
+ "source": {
+  "ia_identifier": "gardenatmonkholm01armi",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 1, 2, 3, 4],
+  "items": [
+   {
+    "label": "Volume I",
+    "ia_identifier": "gardenatmonkholm01armi",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 1, 2, 3, 4]
+   },
+   {
+    "label": "Volume II",
+    "ia_identifier": "gardenatmonkholm02armi",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 1, 2, 3, 4]
+   },
+   {
+    "label": "Volume III",
+    "ia_identifier": "gardenatmonkholm03armi",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 1, 2, 3, 4]
+   }
+  ]
+ },
+ "keep_hyphens": [
+  "p2096"
+ ],
+ "omitted_from_reading": "The 32-page Samuel Tinsley & Co. publisher’s catalogue (October 1878) bound at the end of Volume III, the later tipped-in “Opinions of the Press” review slip bound at the front of Volume I and rear of Volume III, and the Volume II and Volume III title pages and contents leaves are omitted from the reading editions (the Volume I–III contents leaves and Volume II–III title pages remain in the JSON).",
+ "notes_on_text": [
+  "Published originally in three volumes, the novel is internally structured into four continuous Parts (each with an epigraph from Mrs. E. B. Browning): Part II continues from Volume I into Volume II (Chapters VII–XII), and Part III continues from Volume II into Volume III (Chapters VI–XII). This digital edition combines all three volumes into one volume organized by Parts I–IV, keeping the original chapter numbering underneath.",
+  "Because 689 of the 827 pages triggered an automated recitation filter during direct Gemini Pro drafting, those leaves were drafted via local Tesseract OCR followed by Gemini Pro visual JSONL corrections against the scans. All 827 pages were then proofread independently by Gemini Flash, checked by blind Gemini Pro judging on disagreements, and compared against the Internet Archive OCR text for all three volumes.",
+  "Six unmistakable compositor misprints are corrected in the reading editions and recorded with the original printed readings in the JSON: “aud” for “and” (Vol. I, p. 73), wrong-sort closing single quote on p. 99 (Vol. I), wrong-sort opening single quote on p. 11 (Vol. II), “facc” for “face” (Vol. II, p. 127), “Chapter XI.” printed for “Chapter XII.” (Vol. III, p. 107, corrected to match the Contents), and “nswer” for “answer” (Vol. III, p. 230). On Vol. I, p. 148, the printed folio drops the initial digit and reads “48.”",
+  "The Volume I title page (p0005) is used for the cover image because the bound cloth covers show no readable lettering."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-26",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents of Vol. I"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Volume II Title Page"
+  },
+  {
+   "at": "p1007",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents of Vol. II"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Volume III Title Page"
+  },
+  {
+   "at": "p2007",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents of Vol. III"
+  }
+ ]
+}
