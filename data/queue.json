@@ -6573,9 +6573,11 @@
    "images": 394,
    "setting": "Gaunchester-Haugh, northern England / Scottish Borders",
    "period": "Late 19th century (c. 1880s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English novel published in 1888 (London: Spencer Blackett, 1 vol.). Complete 360 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (cradledinstormst00thar: 394 leaves, _jp2.zip present, _scandata.xml shows continuous printed pages 1–379 with zero gaps and zero Delete leaves, ending with 'THE END.' on p. 376 followed by publisher ads). Not in Project Gutenberg (pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL12916620W) and Google Search show only the 1888 Spencer Blackett edition and British Library Historical Print Editions POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "slug": "queens-desire-nisbet",
