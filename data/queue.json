@@ -6479,9 +6479,11 @@
    "images": 1006,
    "setting": "England (country houses and society)",
    "period": "Early 1830s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English novel published in 1834 (London: Saunders and Otley, 3 vols.; edited by her brother Thomas Henry Lister; Harriet Grove Cradock, née Lister, 1809–1884). Complete 400 ppi University of California (CDL) scans on IA (_jp2.zip present for all 3): Vol. I 330 images (pp. 2–306), Vol. II 336 images (pp. 2–320, 34 internal Delete retake leaves with continuous numbering and zero gaps), Vol. III 340 images (pp. 2–322, 'THE END.'); zero scandata gaps across all 3 volumes. Not in Project Gutenberg (/tmp/novels/pg_catalog.csv), English Wikisource API, Faded Page, or web search. Open Library and web search show only 1834–1835 editions and POD scan reprints (Creative Media Partners, HardPress, Forgotten Books, General Books), no post-1914 trade/scholarly print edition or free digital reading text. Author died 1884 (>70 years ago; Rule 5 met).",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   }
  ],
  "rejected": [

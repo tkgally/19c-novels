@@ -1,0 +1,80 @@
+{
+  "id": "anne-grey-cradock",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "Anne Grey",
+  "subtitle": "A Novel",
+  "short_title": "Anne Grey",
+  "authors": [
+    {
+      "name": "Harriet Lister Cradock",
+      "sort": "Cradock, Harriet Lister",
+      "born": 1809,
+      "died": 1884
+    }
+  ],
+  "place": "London",
+  "publisher": "Saunders and Otley",
+  "year": 1834,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "England (country houses and society)",
+  "period": "Early 1830s",
+  "subjects": [
+    "English society",
+    "country houses",
+    "courtship",
+    "silver-fork novel"
+  ],
+  "summary": "A three-volume novel by Harriet Lister Cradock (1809–1884), published anonymously in 1834 by Saunders and Otley and edited by her brother, Thomas Henry Lister. Set among English country houses and fashionable society in the early 1830s, the story follows Anne Grey’s relationships and social choices across three volumes.",
+  "source": {
+    "ia_identifier": "annegreynovel01crad",
+    "contributor": "University of California Libraries (UCLA)",
+    "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331],
+    "items": [
+      {
+        "ia_identifier": "annegreynovel01crad",
+        "first_leaf": "p0000",
+        "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "annegreynovel02crad",
+        "first_leaf": "p1000",
+        "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 8, 14, 15, 28, 29, 40, 41, 68, 69, 128, 129, 136, 137, 150, 151, 172, 173, 178, 179, 182, 183, 206, 207, 244, 245, 278, 279, 280, 281, 298, 299, 314, 315, 318, 319, 363, 364, 365, 366, 367, 368, 369, 370, 371],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "annegreynovel03crad",
+        "first_leaf": "p2000",
+        "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 8, 333, 334, 335, 336, 337, 338, 339, 340, 341],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The title pages of Volumes II and III and the two pages of publisher’s advertisements at the end of Volume III are in the JSON only.",
+  "notes_on_text": [
+    "Originally published in three volumes, combined here into a single digital edition with Volumes I–III as Parts.",
+    "Thirty-four uncropped duplicate/retake exposures in the Volume II scan are omitted from the transcription."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0009", "kind": "titlepage"},
+    {"at": "p0011", "kind": "preface", "title": "Advertisement by the Editor"},
+    {"at": "p0015", "kind": "chapter", "title": "Chapter I"},
+    {"at": "p1007", "kind": "front", "reading": false, "title": "Title page (Volume II)"},
+    {"at": "p2007", "kind": "front", "reading": false, "title": "Title page (Volume III)"},
+    {"at": "p2331", "kind": "advertisements", "reading": false, "title": "New Works Published by Messrs. Saunders and Otley"}
+  ],
+  "parts": [
+    {"before": "p0015", "title": "Volume I"},
+    {"before": "p1009", "title": "Volume II"},
+    {"before": "p2009", "title": "Volume III"}
+  ]
+}

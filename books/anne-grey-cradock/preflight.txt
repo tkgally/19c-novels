@@ -1,0 +1,115 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0058: …; and her good-|heartedness sug… (hyphen removed; check) — the book hyphenates other “good-” words: keep_hyphens?
+            - hyphen join at p0085: …ee of acquaint-|anceship warran… (hyphen removed; check)
+            - hyphen join at p0201: …of serene self-|complacency as … (hyphen removed; check) — the book prints “self-complacency” elsewhere: keep_hyphens?
+            - hyphen join at p0218: …se, the middle-|aged lady court… (hyphen removed; check) — the book prints “middle-aged” elsewhere: keep_hyphens?
+            - hyphen join at p1340: … tie of cousin-|hood, where fro… (hyphen removed; check)
+            - hyphen join at p2109: …o so now. Love-|making after ma… (hyphen removed; check) — the book prints “love-making” elsewhere: keep_hyphens?
+            - (and 59 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p1010: page 2 after page 306 (p0320)
+            - p1359: page 31 after page 316 (p1358)
+            - p1360: page 318 after page 31 (p1359)
+            - p2010: page 2 after page 320 (p1362)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (29)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0092: closing ” with no opening “: '“Oh dear!” I hope there is no harm in it!” said Mrs. Cartwri'
+            - p0123: closing ” with no opening “: 'Mr. Temple did not say, “Yes, so do I;” which perhaps he oug'
+            - p0132: closing ” with no opening “: '‘He must propose,” thought she, as she watched Lord Stoketon'
+            - p0179: closing ” with no opening “: 'But still she had no confidences to make, and she was quite '
+            - p0189: closing ” with no opening “: '“You are very kind,” said Mrs. Grey smiling, and Lady Dowton'
+            - p0228: unclosed “ (next block does not continue quotation): '“As Anne uttered the last word Charlotte half withdrew, with'
+            - p0279: closing ” with no opening “: '‘Why, do not you see, if by a lucky accident there are any, '
+            - p1072: unclosed “ (next block does not continue quotation): '“Oh, yes,” said Lady Hadley, “all girls form a virtuous reso'
+            - p1085: closing ” with no opening “: '“No, no, that is not fair, Sophy:” Charlotte has no idea of '
+            - p1098: closing ” with no opening “: '“Yes, actually,” said Mr. Foley with mock gravity,” there is'
+            - p1123: unclosed “ (next block does not continue quotation): '“Aye, good-night!” said Charlotte Daventry to herself, and s'
+            - p1125: closing ” with no opening “: 'But no, no!” and her eyes flashed again, as she proudly gaze'
+            - p1142: closing ” with no opening “: '“Furies!” said Crawford,” “do you mean to insinuate that she'
+            - p1180: closing ” with no opening “: '“Dear Charlotte,” said Anne, affectionately, how warm-hearte'
+            - p1181: closing ” with no opening “: 'this is the very person I should prefer to all others if he '
+            - p1190: unclosed “ (next block does not continue quotation): '“Oh! some one on business to Papa, I suppose, said Sophy; an'
+            - p1192: unclosed “ (next block does not continue quotation): '“Would to God I had no cause for coming so!” said Lord Stoke'
+            - p1192: closing ” with no opening “: 'Mr. Grey laid hold of a chair. He looked eagerly at Lord Sto'
+            - p1192: closing ” with no opening “: '“No, no,” nothing of that kind! Good God! what a fool I have'
+            - p1361: closing ” with no opening “: '“No! time, perseverance—I will own that I may be won in time'
+            - p2160: closing ” with no opening “: '“Good-looking! did not I?” said Sophy, But I am not sure now'
+            - p2166: closing ” with no opening “: '“Did she?” said Captain Herbert, whilst a smile curled on hi'
+            - p2224: unclosed “ (next block does not continue quotation): 'To believe the object of her attachment unworthy was indeed '
+            - p2225: closing ” with no opening “: 'How much less bitter if I could still respect and esteem him'
+            - p2247: unclosed “ (next block does not continue quotation): '“Oh! let the happy guess what are the rewards of despair! le'
+            - p2290: unclosed “ (next block does not continue quotation): '“I cannot think that there is much pleasure to be gained by '
+            - p2312: unclosed “ (next block does not continue quotation): '“Some years ago, Mr. Grey, you took me home to your family a'
+            - p2314: unclosed “ (next block does not continue quotation): '“I wound myself silently, carefully, into the heart of that '
+            - p2315: unclosed “ (next block does not continue quotation): '“Know that every trouble that has befallen you or your house'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[ look (3)] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+            - p0015: centered text 'ANNE GREY.' above '# Chapter I.'
+            - p1009: centered text 'ANNE GREY.' above '# Chapter I.'
+            - p2009: centered text 'ANNE GREY.' above '# Chapter I.'
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p2041: verse continued from p2040: stanzas before [1, 4, 2] | here [2, 4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0009, p0011, p0012, p0013, p0015, p0016…); à (p0129, p0249, p0272, p0277, p1094, p2240…); â (p1204)
+            - came: came (p0016, p0023, p0026, p0030, p0039, p0045…); camé (p2099)
+            - ecarte: ecarté (p0105); ècarte (p0295)
+            - naive: naive (p2305); naïve (p1054, p1085)
+            - naivete: naiveté (p1034, p1103); naïveté (p1317)
+            - tete: tête (p0129, p1094, p1204, p2116, p2240, p2266…); têtê (p0249)
+            - yes: yes (p0037, p0040, p0041, p0106, p0107, p0123…); yés (p1106)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p1321: “aud” in …range bursts of emotion, aud then almost heartless le…
+[look (14)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0084: “eeling” — “feeling” is common (6788; a letter dropped or transposed?)
+            - p0290: “snn” — “sun” is common (3582)
+            - p1070: “wordly” — “worldly” is common (654; a letter dropped or transposed?)
+            - p1305: “shool” — “school” is common (3286; a letter dropped or transposed?)
+            - p2018: “frienship” — “friendship” is common (3125; a letter dropped or transposed?)
+            - p2036: “postcript” — “postscript” is common (68; a letter dropped or transposed?)
+            - p2054: “tumultously” — “tumultuously” is common (43; a letter dropped or transposed?)
+            - p2122: “cative” — “active” is common (1085; a letter dropped or transposed?)
+            - p2129: “implicity” — “simplicity” is common (735; a letter dropped or transposed?)
+            - p2143: “elsewere” — “elsewhere” is common (473; a letter dropped or transposed?)
+            - p2146: “soe” — “foe” is common (473)
+            - p2153: “delighful” — “delightful” is common (1689; a letter dropped or transposed?)
+            - p2176: “delighfully” — “delightfully” is common (140; a letter dropped or transposed?)
+            - p2219: “recoverd” — “recovered” is common (1730; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …iet Lister Cradock (1809–1884), published anonymously in 1834 by Saunders and Otley and edited by …
+            - book.json summary: …ble society in the early 1830s, the story follows Anne Grey’s relationships and social choices acros…
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p2209: “circumstance She” in …ought, and pleasure, and circumstance She found that it h…
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p1018: “had. prevented” in …occasion, that Anne had. prevented her being aske…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p1099→p1100: …him, Miss Foley!” | Miss Foley and…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: anne-grey-cradock v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, folios 4, quote-balance 29, drop-head-title 3, verse-joins 1, accents 7, misprints 1, rare-forms 14, serial-commas 2, missing-stop 1, lowercase-after-stop 1, catchwords 1 — tools@7995fe35b 2026-12-26
