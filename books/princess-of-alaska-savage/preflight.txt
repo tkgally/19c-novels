@@ -1,0 +1,119 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0011: …estriding, per-|sonating chiefs… (hyphen removed; check)
+            - hyphen join at p0087: …stiny had smit-|ten him,—and co… (hyphen removed; check)
+            - hyphen join at p0121: …ering the dark-|eyed beauty, wh… (hyphen removed; check) — the book prints “dark-eyed” elsewhere: keep_hyphens?
+            - hyphen join at p0219: … McMann summon-|ing his armed b… (hyphen removed; check)
+            - hyphen join at p0236: …moved by small-|pox,—caused an … (hyphen removed; check)
+            - hyphen join at p0312: …i> The Russian-|American Fur Co… (hyphen removed; check) — the book prints “russian-american” elsewhere: keep_hyphens?
+            - hyphen join at p0350: …and his aid-de-|camp will be bo… (hyphen removed; check)
+            - hyphen join at p0379: …on.—A few well-|directed shots … (hyphen removed; check) — the book hyphenates other “well-” words: keep_hyphens?
+            - (and 31 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (53)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0038: unclosed “ (next block does not continue quotation): '“Well, I was at Kodiak, ship-building, when the ‘Seevoutch’ '
+            - p0040: unclosed “ (next block does not continue quotation): 'Orlof sprang up and cried: “Hold! For God’s sake!” His frame'
+            - p0043: unclosed “ (next block does not continue quotation): '“This love soon became a mad fever! I can not bear even now '
+            - p0046: unclosed “ (next block does not continue quotation): 'The young convict drained a glass of vodki, as he hoarsely m'
+            - p0047: closing ” with no opening “: 'I left the old Boyar noble, his white head shaking in rage.—'
+            - p0054: closing ” with no opening “: '“There will be many chances open to us in the changes to com'
+            - p0054: closing ” with no opening “: '“Now, Fedor, as to our secret plan!”—Two years ago, an Ameri'
+            - p0060: closing ” with no opening “: 'Now, on this year’s visit, McMann, who was forced to put to '
+            - p0068: unclosed “ (next block does not continue quotation): '“No. 24190!” he read from a memorandum order, “you are hereb'
+            - p0068: closing ” with no opening “: 'By the order of His Excellency Count Fersen, Imperial Inspec'
+            - p0080: unclosed “ (next block does not continue quotation): '“The meed of glorious deeds,” bitterly mused Orlof,—“A dog’s'
+            - p0080: closing ” with no opening “: 'The rude Alexander of the North had a prophetic brain! Keene'
+            - p0086: unclosed “ (next block does not continue quotation): '“Wonderful man!” mused Orlof, as the steamer’s prow was turn'
+            - p0087: unclosed “ (next block does not continue quotation): '“I am not to be permitted to land, Fedor!” the Gaul faltered'
+            - p0089: closing ” with no opening “: '“Do not fret, Serge,” answered the Fur King.—This Orlof is b'
+            - p0099: closing ” with no opening “: 'Ah! God! To glance but once behind that cedar screen,—to see'
+            - p0107: closing ” with no opening “: '“Sit down, Orlof,” he said kindly, “I have received an order'
+            - p0135: closing ” with no opening “: '“Look at California! Dreamy and idle, it lay two centuries u'
+            - p0142: closing ” with no opening “: '“Olga! My dear one!” cried Princess Beatrice, who was chafin'
+            - p0150: closing ” with no opening “: '“It will be so inscribed, Your Highness!” calmly said Maxuto'
+            - p0150: closing ” with no opening “: '“Certainly!” said Zubow, in a cold, triumphant voice, as I p'
+            - p0159: closing ” with no opening “: '“Is this true? Have they not watched you?” anxiously said Or'
+            - p0161: closing ” with no opening “: '“There is only one case that I want!”—whispered Orlof, I bro'
+            - p0166: unclosed “ (next block does not continue quotation): '“Take this last day for yourselves!” said Maxutoff.—“You are'
+            - p0168: unclosed “ (next block does not continue quotation): 'His brain whirled with fantastic recognitions. He could not '
+            - p0195: unclosed “ (next block does not continue quotation): '“I must paint her!——‘Mary of Scotland meeting Rizzio,’—‘Paol'
+            - p0204: closing ” with no opening “: '“Now what is this fellow nosing around for?” mused McMann. H'
+            - p0204: closing ” with no opening “: 'Serge Zubow welcomed the new acquaintance and offered to the'
+            - p0207: unclosed “ (next block does not continue quotation): '“He is an ex-convict, slowly said Bradford, “his name is ‘Fr'
+            - p0213: unclosed “ (next block does not continue quotation): '“I will make a working man of you! I will enter you on the s'
+            - p0219: unclosed “ (next block does not continue quotation): '“I suppose the mystery will be solved when I get McMann’s le'
+            - p0239: unclosed “ (next block does not continue quotation): '“Bad Luck! I need the ‘Rurik’—at once! And I could have sent'
+            - p0242: unclosed “ (next block does not continue quotation): '“What does not Russia owe to the strange clan of the Cossack'
+            - p0258: closing ” with no opening “: 'Now, Milutin, who is in the ‘White Guards,’—‘the Empress’ ow'
+            - p0259: unclosed “ (next block does not continue quotation): '“I have the Empress’ private promise that Stephan shall be n'
+            - p0260: closing ” with no opening “: 'Their carriage was followed by the admiring glances of the p'
+            - p0263: unclosed “ (next block does not continue quotation): '“I now fear some hidden trouble! Something dreadful!—Prince '
+            - p0275: closing ” with no opening “: 'Duffy laughed softly and dealt the cards!””—'
+            - p0284: unclosed “ (next block does not continue quotation): '“Bother the soldiers!” thought Bradford. “They came here to '
+            - p0288: closing ” with no opening “: 'Bradford’s eye gleamed with pride as he seated himself later'
+            … 13 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (5)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0251, p0319)
+            - cliquot: cliquôt (p0321); clîquot (p0109)
+            - fete: fete (p0060, p0177, p0191); fête (p0016, p0029, p0188, p0200)
+            - pronge: pronge (p0022); prongè (p0237)
+            - regle: règle (p0251); régle (p0309)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (6)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0028: “crepes” — “creeps” is common (48; a letter dropped or transposed?)
+            - p0028: “headquarter” — “headquarters” is common (148; a letter dropped or transposed?)
+            - p0084: “catted” — “chatted” is common (135; a letter dropped or transposed?)
+            - p0085: “unearthy” — “unearthly” is common (123; a letter dropped or transposed?)
+            - p0246: “wilfull” — “wilfully” is common (92; a letter dropped or transposed?)
+            - p0325: “realty” — “reality” is common (1003; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …an Alaska to the United States, Richard Henry Savage’s 1894 novel begins at Sitka and Nikolskoi, where pol…
+            - book.json summary: … begins at Sitka and Nikolskoi, where political exile Fedor Orlof and the disguised singer…
+            - book.json summary: …Maxutoff and his wife Beatrice, Orlof and Olga marry in Sitka …
+[ look (4)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0010: “followed The” in …the uproarious fun that followed The work was first…
+            - p0013: “tired He” in …sk walks when he becomes tired He makes it a rule…
+            - p0127: “breast The” in …, as her head lay on his breast The world’s strange…
+            - p0196: “feature There” in …e of journalism in every feature There was but one r…
+[ look (6)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0025: “Petersburg. all” in …fair aristocrats of Petersburg. all came back once…
+            - p0025: “forgotten. came” in …t of madness, never forgotten. came back and swept…
+            - p0055: “tribes. the” in …he Aleut and Eskimo tribes. the seal and otter…
+            - p0183: “forth. which” in …site singing welled forth. which made even the…
+            - p0210: “posts. leaving” in …ceive the different posts. leaving an officer to…
+            - p0292: “situation. demanded” in …ain this key to the situation. demanded Paul, now secu…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0229→p0230: …“And the other?” | “The other Serge…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: princess-of-alaska-savage v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, quote-balance 53, accents 5, rare-forms 6, serial-commas 3, missing-stop 4, lowercase-after-stop 6, catchwords 1 — tools@f81facd0d 2026-12-26
