@@ -1,0 +1,60 @@
+{
+  "id": "young-prima-donna-grey",
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "The Young Prima Donna",
+  "subtitle": "A Romance of the Opera",
+  "short_title": "The Young Prima Donna",
+  "authors": [
+    {
+      "name": "Elizabeth Caroline Grey",
+      "sort": "Grey, Elizabeth Caroline",
+      "born": 1798,
+      "died": 1869
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "Lea & Blanchard",
+  "year": 1840,
+  "volumes": 2,
+  "edition_statement": "First American edition, in two volumes bound in one",
+  "setting": "Fairbourne and London",
+  "period": "1830s",
+  "subjects": [
+    "women singers",
+    "Italian opera",
+    "English country life",
+    "courtship"
+  ],
+  "summary": "Told by an aging clergyman named Mr. Leslie, this novel follows Rosalie, the daughter of an English widow living in the quiet village of Fairbourne. Possessed of an unusual singing voice, Rosalie draws the notice of a neighboring noble family and of Signor Gabrielli, an Italian opera master who marries her mother and takes the girl away to be trained for the stage in Italy and London. Caught between Gabrielli’s control, the attentions of aristocratic admirers, and her own attachment to the life and friends she left behind, Rosalie makes her debut at the Italian Opera in London. The novel was first published in London in three volumes in 1840; this text follows the two-volume Philadelphia edition of the same year.",
+  "source": {
+    "ia_identifier": "youngprimadonnar00grey",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 419]
+  },
+  "omitted_from_reading": "No Volume II title page is bound in this copy; the blank endpapers and library markings are omitted.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-26",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0009",
+      "title": "Volume I"
+    },
+    {
+      "before": "p0211",
+      "title": "Volume II"
+    }
+  ]
+}
