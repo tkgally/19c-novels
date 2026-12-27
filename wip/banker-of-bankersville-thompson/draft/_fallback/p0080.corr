@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 80]]"}
+{"find": "80 A BANKER OF BANKERSVILLE.\n\n", "replace": ""}
+{"find": "unassuming and yet allassuming man,", "replace": "unassuming and yet all-assuming man,"}
+{"find": "“With an eye serene The very pulse of the machine,”", "replace": "<verse>\n“With an eye serene\nThe very pulse of the machine,”\n</verse>"}
+{"find": "answer it herself, She soon", "replace": "answer it herself. She soon"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 123]]"}
+{"find": "A BANKER OF BANKERSVILLE, 123\n\n", "replace": ""}
+{"find": "Bankersville, whose", "replace": "[[cont]]Bankersville, whose"}
+{"find": "“JT see in", "replace": "“I see in"}
+{"find": "slight advance\n\nfrom medieval", "replace": "slight advance from medieval"}

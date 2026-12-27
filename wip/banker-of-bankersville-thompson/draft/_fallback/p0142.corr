@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n142 A BANKER OF BANKERSVILLE.\n\nnatural", "replace": "[[page 142]]\n\n[[cont]] natural"}
+{"find": "“My DEAR MR. SELBY:” she wrote,", "replace": "“<sc>My Dear Mr. Selby</sc>:” she wrote,"}
+{"find": "“T have just noticed", "replace": "<blockquote>\n“I have just noticed"}
+{"find": "charge of the magazine.", "replace": "charge of the —— magazine."}
+{"find": "here is astory which", "replace": "here is a story which"}
+{"find": "with pleasure.\n\n“Very truly yours etc., SARAH ANNA CRABB.”", "replace": "with pleasure.\n[[right]] “Very truly yours etc., <sc>Sarah Anna Crabb</sc>.”\n</blockquote>"}
+{"find": "for him to doit!", "replace": "for him to do it!"}
+{"find": "charge of a_ powerful", "replace": "charge of a powerful"}
+{"find": "figures and letters.’ This did", "replace": "figures and letters. This did"}

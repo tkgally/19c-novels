@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n14 A BANKER OF BANKERSVILLE,\n\n", "replace": "[[page 14]]\n\n"}
+{"find": "Her voice,a genuinely", "replace": "Her voice, a genuinely"}
+{"find": "good-morning, au revoir, Mrs.", "replace": "good-morning, <i>au revoir</i>, Mrs."}
+{"find": "baked beans you've been givin’", "replace": "baked beans you’ve been givin’"}
+{"find": "the table and_ hastily", "replace": "the table and hastily"}
+{"find": "Mrs« O’Slaughtery", "replace": "Mrs. O’Slaughtery"}
+{"find": "dark and deepset.", "replace": "dark and deep-set."}

@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\n180 A BANKER OF BANKERSVILLE.\n\njurors clean of all", "replace": "[[page 180]]\n\n[[cont]]jurors clean of all"}
+{"find": "He as murdered your neighbor’s son.", "replace": "He <i>has</i> murdered your neighbor’s son."}

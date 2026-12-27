@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n294 A BANKER OF BANKERSVILLE,\n\n", "replace": "[[page 294]]\n\n"}
+{"find": "“T can’t see what she does mean,”", "replace": "“I can’t see what she <i>does</i> mean,”"}
+{"find": "think they’d doso. Idon’t", "replace": "think they’d do so. I don’t"}
+{"find": "residence for acriminal. A", "replace": "residence for a criminal. A"}
+{"find": "crowd in behalf-of law", "replace": "crowd in behalf of law"}

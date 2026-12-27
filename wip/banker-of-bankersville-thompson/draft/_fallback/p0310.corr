@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 310]]"}
+{"find": "310 A BANKER OF BANKERSVILLE.\n\n", "replace": ""}
+{"find": "god, no matter", "replace": "[[cont]] god, no matter"}
+{"find": "pause, ‘and it doesn’t", "replace": "pause, “and it doesn’t"}
+{"find": "“T wish he would", "replace": "“I wish he would"}

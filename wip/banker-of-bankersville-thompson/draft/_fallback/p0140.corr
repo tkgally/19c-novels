@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n140 A BANKER OF BANKERSVILILE.\n\nremark", "replace": "[[page 140]]\n\n[[cont]] remark"}
+{"find": "we havea seven-shooter", "replace": "we have a seven-shooter"}
+{"find": "The ews defies Mr. Lawson.”", "replace": "The <i>News</i> defies Mr. Lawson.”"}
+{"find": "went to the Mews office.", "replace": "went to the <i>News</i> office."}
+{"find": "“Thave kept my word,”", "replace": "“I have kept my word,”"}
+{"find": "proprietors of the Vews discharged", "replace": "proprietors of the <i>News</i> discharged"}

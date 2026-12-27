@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 110]]"}
+{"find": "Ito A BANKER OF BANKERSVILLE.\n\n", "replace": ""}
+{"find": "an’ I'll spend", "replace": "an’ I’ll spend"}
+{"find": "“Tt needn’t", "replace": "“It needn’t"}
+{"find": "J say he's guilty,", "replace": "<i>I say he’s guilty</i>,"}
+{"find": "nothin’ forme.", "replace": "nothin’ for me."}
+{"find": "He’sa republican", "replace": "He’s a republican"}
+{"find": "“T’m the president of the Farmers’ Detective Company,", "replace": "“I’m the president of the <i>Farmers’ Detective Company</i>,"}
+{"find": "’at you're the best", "replace": "’at you’re the best"}

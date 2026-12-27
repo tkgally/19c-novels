@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 270]]"}
+{"find": "270 A BANKER OF BANKERSVILLE.\n\n", "replace": ""}
+{"find": "gone North on", "replace": "[[cont]]gone North on"}
+{"find": "closed as follows: ‘‘How soon", "replace": "closed as follows: “How soon"}
+{"find": "having it by March Ist?", "replace": "having it by March 1st?"}
+{"find": "table in its place. *", "replace": "table in its place."}

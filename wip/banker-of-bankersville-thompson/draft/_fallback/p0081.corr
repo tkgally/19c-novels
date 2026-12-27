@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 81]]"}
+{"find": "A BANKER OF BANKERSVILLE. 81\n\n“JT have", "replace": "“I have"}
+{"find": "critique of it in the ews, I suppose.", "replace": "critique of it in the <i>News</i>, I suppose."}
+{"find": "Of course I couldn't do it", "replace": "Of course I couldn’t do it"}
+{"find": "“You're too frank,", "replace": "“You’re too frank,"}

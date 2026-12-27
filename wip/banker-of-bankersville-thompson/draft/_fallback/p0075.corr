@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 75]]"}
+{"find": "A BANKER OF BANKERSVILLE. 75\n\nmotion. “I'll be on the zuside", "replace": "[[cont]]motion. “I’ll be on the <i>inside</i>"}
+{"find": "what they seemedto imply.", "replace": "what they seemed to imply."}
+{"find": "water-works cau be built", "replace": "water-works <i>can</i> be built"}
+{"find": "they will bein this instance,", "replace": "they will be in this instance,"}
+{"find": "the whole thing,’ responded", "replace": "the whole thing,” responded"}
+{"find": "“T don’t need your advice,", "replace": "“I don’t need your advice,"}
+{"find": "Mr. McGinnis. ‘(Come into", "replace": "Mr. McGinnis. “Come into"}
+{"find": "arm and they\n\nturned toward", "replace": "arm and they turned toward"}

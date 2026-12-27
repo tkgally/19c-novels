@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 205]]"}
+{"find": "A BANKER OF BANKERSVILLE. 205\n\n", "replace": ""}
+{"find": "* “Tt does help", "replace": "“It does help"}
+{"find": "good brandy.”;", "replace": "good brandy.”"}
+{"find": "“Tt’s about", "replace": "“It’s about"}
+{"find": "Nowlisten.", "replace": "Now listen."}
+{"find": "BENUCS 22", "replace": "“Yes.”"}
+{"find": "in a sleepingcar.", "replace": "in a sleeping-car."}

@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 35]]"}
+{"find": "A BANKER OF BANKERSVILLE. 35\n\n", "replace": ""}
+{"find": "he recognized, or thought", "replace": "[[cont]]he recognized, or thought"}
+{"find": "as smoothas a woman’s", "replace": "as smooth as a woman’s"}
+{"find": "“Ts this Mr. Milford?”", "replace": "“Is this Mr. Milford?”"}
+{"find": "hand. ‘“My name", "replace": "hand. “My name"}
+{"find": "look, ‘‘and I should", "replace": "look, “and I should"}
+{"find": "at leisure just now.”;", "replace": "at leisure just now.”"}
+{"find": "I’m on\n\nthe look-out for a partner, I haven't got", "replace": "I’m on the look-out for a partner. I haven’t got"}

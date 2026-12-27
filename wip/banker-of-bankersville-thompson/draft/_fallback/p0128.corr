@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 128]]"}
+{"find": "128 A BANKER OF BANKERSVILLE.\n\n", "replace": ""}
+{"find": "Varium et mutabile semper femina.", "replace": "<verse>\n<i>Varium et mutabile semper femina.</i>\n</verse>"}
+{"find": "“O, for a beaker full of the warm South, Full of the true, the blushful Hippocrene, With beaded bubbles winking at the brim And purple-stainéd mouth,”", "replace": "<verse>\n“O, for a beaker full of the warm South,\nFull of the true, the blushful Hippocrene,\nWith beaded bubbles winking at the brim\nAnd purple-stainèd mouth,”\n</verse>"}
+{"find": "“T would rather", "replace": "“I would rather"}

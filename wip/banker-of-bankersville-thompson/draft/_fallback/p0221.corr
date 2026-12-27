@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 221]]"}
+{"find": "A BANKER OF BANKERSVILLE. 221\n\n", "replace": ""}
+{"find": "Marian; “hush immediately;", "replace": "[[cont]]Marian; “hush immediately;"}
+{"find": "’musin’ when E", "replace": "’musin’ when——”"}
+{"find": "“Amusing, indeed!”’", "replace": "“Amusing, indeed!”"}
+{"find": "down the slope\n\nto the river,", "replace": "down the slope to the river,"}
+{"find": "“Viesim", "replace": "“Yes’m.”"}
+{"find": "“Ve kin see de gallus fiom yer", "replace": "“Ye kin see de gallus f’om yer"}
+{"find": "“Tsrael, hush!”", "replace": "“Israel, hush!”"}
+{"find": "fo eset.)", "replace": "“Yes’m.”"}
+{"find": "“Tf you speak", "replace": "“If you speak"}
+{"find": "cried’ Milford, “I'll break", "replace": "cried Milford, “I’ll break"}
+{"find": "ef——” “Israel 1”", "replace": "ef——”\n\n“Israel!”"}
+{"find": "CONE Sate", "replace": "“Yes’m.”"}

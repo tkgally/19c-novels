@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 212]]"}
+{"find": "2L2 A BANKER OF BANKERSVILLE.\n\n", "replace": ""}
+{"find": "The man who starts", "replace": "[[cont]]The man who starts"}
+{"find": "then itis so seldom ~ that", "replace": "then it is so seldom that"}
+{"find": "child of luck, —a rule", "replace": "child of luck,—a rule"}

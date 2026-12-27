@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 187]]"}
+{"find": "A BANKER OF BANKERSVILLE. 187\n\n", "replace": ""}
+{"find": "aided by the favorable", "replace": "[[cont]] aided by the favorable"}
+{"find": "all at once,” “this here’s the best stuffed chicken I ever tasted; real-\n\nestate is jest a-boomin’; there’s a dance every night;\n\nsaid Downs one day at dinner;\n\nwe're goin’", "replace": "all at once,” said Downs one day at dinner; “this here’s the best stuffed chicken I ever tasted; real-estate is jest a-boomin’; there’s a dance every night; we’re goin’"}
+{"find": "accent—‘“I have", "replace": "accent—“I have"}
+{"find": "so I have.”\n\n”\n\n", "replace": "so I have.”\n\n"}
+{"find": "“T’m impressed", "replace": "“I’m impressed"}
+{"find": "season usually\n\ndevoted by", "replace": "season usually devoted by"}

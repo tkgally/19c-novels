@@ -4,7 +4,7 @@ IA: `thatgirlfromtexa00walw` (The Library of Congress; 274 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-27 (vetted 2026-12-26 in `data/queue.json`): original English novel published in 1888 by Belford, Clarke & Co. (Chicago, New York, and San Francisco; 1 vol., 256 pp.); complete 300 ppi Library of Congress scan with `_jp2.zip` and zero missing/damaged text leaves; no free digital reading edition elsewhere; no post-1914 print edition; pre-1914 publication satisfies Rule 5.
 
 ## Status
-Stage reached: Stage 1 (Fetch, prep, scan inspection, Drive cache, cover crop) | Next step: Stage 2 (Pro draft)
+Stage reached: Stage 2 (Pro draft + ocr_fallback complete, 258/258 normalized) | Next step: Stage 3 (Flash verify + blind Pro judge)
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -33,10 +33,13 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), automated di
 - Outer library cloth cover (`p0001`) has no title and bound-in paper wrapper (`p0007`) is clipped on the left edge, so Volume title page `p0011` is used for `images/cover.jpg` (recommended carousel `--kind title`).
 - Clipped outer front wrapper (`p0007`–`p0008`) omitted from transcription; transcription begins at half-title `p0009` and runs through back advertisements `p0266` (`p0009`–`p0266`, 258 leaves).
 - Author dates: Jeannette Ritchie Hadermann Walworth (1837–1918 per Library of Congress / IA authority; some biographical sources give Feb. 22, 1835).
+- Recitation fallback: `p0264` hit an automated recitation filter on direct Pro drafting (`batch-11` fast-bailed before `p0265`–`p0266`); all 3 pages (`p0264`–`p0266`) were completed cleanly via `tools/ocr_fallback.py` (Tesseract + Gemini Pro JSONL corrections, 0 skipped patches).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 255 (`p0009`–`p0263`) | Direct Pro batches 1–11; 0 blocks on batches 1–10; `p0264` blocked in batch 11 |
+| Draft fallback | 2026-12-27 | Tesseract + Gemini Pro (`gemini-4-neon-high`) | 3 (`p0264`–`p0266`) | `ocr_fallback.py` JSONL corrections, 0 skipped patches; `check-draft` 258/258; `normalize.py` changed 61 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

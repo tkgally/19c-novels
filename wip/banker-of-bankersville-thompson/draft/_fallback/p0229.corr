@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 229]]"}
+{"find": "A BANKER OF BANKERSVILLE. 229\n\n", "replace": ""}
+{"find": "of the most ultra", "replace": "[[cont]]of the most ultra"}
+{"find": "against “exconfederates” bitter", "replace": "against “ex-confederates” bitter"}
+{"find": "Darwin’s Origin of Species,", "replace": "Darwin’s <i>Origin of Species</i>,"}
+{"find": "half-moon spectacles,", "replace": "half-moon spectacles."}
+{"find": "\n\nz ‘\n\nol", "replace": ""}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 45]]"}
+{"find": "A BANKER OF BANKERSVILLE. 45\n\n", "replace": ""}
+{"find": "was of itself very", "replace": "[[cont]]was of itself very"}
+{"find": "counting some-bills, spread", "replace": "counting some bills, spread"}
+{"find": "he said, ‘“‘and it was", "replace": "he said, “and it was"}
+{"find": "pay you fortwo months in advance.’ He", "replace": "pay you for two months in advance.” He"}
+{"find": "mustn’t doit at all", "replace": "mustn’t do it at all"}

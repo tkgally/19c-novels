@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 218]]"}
+{"find": "218 A BANKER OF BANKERSVILLE.,\n\n", "replace": ""}
+{"find": "eYes my é", "replace": "“Yes’m.”"}
+{"find": "exclaimed. ‘I’m so", "replace": "exclaimed. “I’m so"}
+{"find": "“Marian,’ he", "replace": "“Marian,” he"}
+{"find": "“Tsrael, this", "replace": "“Israel, this"}
+{"find": "vies me", "replace": "“Yes’m.”"}

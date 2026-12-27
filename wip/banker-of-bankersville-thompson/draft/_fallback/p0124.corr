@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 124]]"}
+{"find": "124 A BANKER OF BANKERSVILLE.\n\n", "replace": ""}
+{"find": "pretty girl, one", "replace": "[[cont]]pretty girl, one"}
+{"find": "over possession, of her,", "replace": "over possession of her,"}
+{"find": "woman’s account.” Milford, looking", "replace": "woman’s account.”\n\nMilford, looking"}

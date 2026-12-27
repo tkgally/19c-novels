@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 223]]"}
+{"find": "A BANKER OF BANKERSVIILE. 223\n\n", "replace": ""}
+{"find": "blue-birds flitted", "replace": "[[cont]]blue-birds flitted"}
+{"find": "“T should have been", "replace": "“I should have been"}
+{"find": "“T knew you would,”", "replace": "“I knew you would,”"}
+{"find": "What do you mean?”", "replace": "What <i>do</i> you mean?”"}
+{"find": "“T don’t know—this", "replace": "“I don’t know—this"}
+{"find": "that is—”’", "replace": "that is—”"}

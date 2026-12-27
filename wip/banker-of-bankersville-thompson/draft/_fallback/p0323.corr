@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 323]]"}
+{"find": "A BANKER OF BANKERSVILLE, 323\n\n", "replace": ""}
+{"find": "retroactive,” said", "replace": "[[cont]] retroactive,” said"}
+{"find": "morning paper. ‘What do we", "replace": "morning paper. “What do we"}
+{"find": "“Tt is said that the beautiful wife of Louis Milford assists him in writing his novels.”", "replace": "<blockquote>\n“It is said that the beautiful wife of Louis Milford assists him in writing his novels.”\n</blockquote>"}
+{"find": "realizing that illgotten wealth", "replace": "realizing that ill-gotten wealth"}
+{"find": "THE END.", "replace": "[[center]] THE END."}
