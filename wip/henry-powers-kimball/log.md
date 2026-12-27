@@ -4,7 +4,7 @@ IA: `henrypowersbanke00kimbrich` (University of California Libraries / UC Davis 
 Eligibility: re-checked 2026-12-27 (vetted 2026-12-26 in `data/queue.json`): 1868 original English novel by Richard B. Kimball (1816–1892), complete readable IA `_jp2.zip` scan, no free digital reading edition elsewhere, no post-1914 print edition.
 
 ## Status
-Stage reached: Stage 1 complete (scan verified, 6 Drive parts uploaded to subfolder `1Ag5Cz1EIybrxvNpgkWtTL1r4ypqUIsuL`, crops verified) | Next step: Stage 2 Pro draft (`p0008`–`p0341`, 334 leaves, 14 batches).
+Stage reached: Stage 2 complete (334/334 Pro direct draft, 0 recitation blocks, normalized) | Next step: Stage 3 Flash second-pass verify (`gemini-3.8-flash-tiered`, 14 batches) + review + blind Pro judge.
 
 ## Page map
 - `p0001`–`p0007`: front board, front endpaper (UC Davis library stamp on `p0002`), blank front flyleaves (excluded)
@@ -29,6 +29,7 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`), automated Pi
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 334 (`p0008`–`p0341`) | 334/334 direct Pro draft across 14 batches, 0 recitation blocks, `normalize.py` changed 123 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
