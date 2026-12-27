@@ -4,7 +4,7 @@ IA: `cruellondonnovel00hatt` (The Library of Congress; 414 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-27 (vetted 2026-12-26 in `data/queue.json`): original English novel first published in 1878 (London: Chapman & Hall, 3 vols.), here in the 1883 single-volume American edition (New York: John W. Lovell Company, Lovell’s Library Vol. 3, No. 137; Joseph Hatton, 1841–1907). Complete 300 ppi Library of Congress scan with `_jp2.zip` and zero missing/damaged text leaves; no free digital reading edition elsewhere; no post-1914 non-POD print edition; pre-1914 publication satisfies Rule 5.
 
 ## Status
-Stage reached: Stage 2 complete (382/382 drafted & normalized) | Next step: Stage 3 Flash (`gemini-3.8-flash-tiered`) second-pass verification (16 batches)
+Stage reached: Stage 3 complete (`pages/` ready after Flash verify, blind Pro judge, and 3× crop audit) | Next step: Stage 4 structure, `worddiff.py`, observe-list crops, `[[corr]]`/`[[supplied]]`, summary, and `preflight.py`
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -39,12 +39,15 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`), PIL pixel-e
 - Working leaves packed into 15 zip parts and uploaded to per-book Google Drive subfolder `1hHxpTBTzTlYafpj5gp5xqneNQJadM0Up` (`wip/cruel-london-hatton/source.json`).
 - Book typography notes for drafters: omit drop-head `CRUEL LONDON.` above `BOOK I.` on `p0021` and running heads `CRUEL LONDON.` throughout; chapter openings begin with true small capitals (`J<sc>ennie</sc>`, `W<sc>hat</sc>`, `I<sc>t</sc>`, `F<sc>rom</sc>`, `B<sc>low</sc>`, etc.); omit pencil shelfmarks/notes (`PZ 3 / H289 Cr` on `p0020`, `40` / `(1883)` on `p0017`, `A queer Tale` on `p0398`); preserve printed typos verbatim during drafting (`CHAPTER II.` at Book II opening `p0064`, `CHAPER I.` at Book IX opening `p0359`, `oncc` on `p0041`, etc.) for Stage 4 crop-verified `[[corr]]`.
 - Recitation fallback: direct Gemini Pro drafting succeeded on 19 pages (`p0017`–`p0021`, `p0027`, `p0029`, `p0031`, `p0068`, `p0117`–`p0126`) before hitting consecutive automated recitation blocks; the remaining 363 pages (`p0022`–`p0026`, `p0028`, `p0030`, `p0032`–`p0067`, `p0069`–`p0116`, `p0127`–`p0398`) were drafted via `tools/ocr_fallback.py` (parallel `OMP_THREAD_LIMIT=1` Tesseract OCR + 12 Gemini Pro JSONL correction batches, 0 skipped patches).
+- Stage 3 Flash + judge crop audit: all 19 unjudged Flash edits (`p0203` `[[cont]]` removal + 18 inline `<i>` edits on `p0052`, `p0194`, `p0195`, `p0201`, `p0207`, `p0209`, `p0221`, `p0235`, `p0248`, `p0316`, `p0356`, `p0357`×2, `p0369`, `p0378`, `p0382`, `p0388`×2) were inspected on 2.5× crops and all 19 were confirmed false and reverted. All 46 verified-chosen judge spots plus all 9 `medium` draft-chosen spots were inspected on 3× crops: 40 false ink-speck accents / broken-type overrides were reverted to the true printed letters, `p0076` (`pinky. white`, judge "could not undo") was restored by hand, and 5 real verified readings (`p0053` `sou`, `p0168` `au’`, `p0183` `mau`, `p0228` `shc`, `p0368` `canny Scot,`) were confirmed and kept.
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft (direct) | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 19 (`p0017`–`p0021`, `p0027`, `p0029`, `p0031`, `p0068`, `p0117`–`p0126`) | Direct Pro Wave 1 fast-bailed on consecutive recitation blocks |
 | Draft (fallback) | 2026-12-27 | Tesseract + Gemini Pro (`gemini-4-neon-high`) | 363 (`p0022`–`p0026`, `p0028`, `p0030`, `p0032`–`p0067`, `p0069`–`p0116`, `p0127`–`p0398`) | `ocr_fallback.py` JSONL corrections (12 batches), 0 skipped patches; `check-draft` 382/382; `normalize.py` changed 11 files |
+| Second pass | 2026-12-27 | Gemini Flash (`gemini-3.8-flash-tiered`) | 382 (`p0017`–`p0398`) | 113 corrections applied (`63 words / 28 punct / 22 markup`), 0 skipped, 0 length outliers, 0 dash doublings; all 19 unjudged markup/`[[cont]]` edits reverted on 2.5× crops |
+| Blind judge | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 81 (91 spots) | `45 draft / 45 verified / 1 draft manual`; all 46 verified + 9 medium spots audited on 3× crops (40 false specks/chipped-type overrides reverted, `p0076` restored, 5 genuine verified spots kept) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |

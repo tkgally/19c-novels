@@ -1,0 +1,983 @@
+{
+ "p0030": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "before, except on",
+   "replace": "before, cxcept on",
+   "draft": "before, except on",
+   "verified": "before, cxcept on",
+   "context": "ad never heard Jeremiah talk of Squire Martin as his cousin before, except on one occasion when the poet Tennyson was mentioned; he said "
+  }
+ ],
+ "p0037": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "way; and though",
+   "replace": "way; an 1 though",
+   "draft": "way; and though",
+   "verified": "way; an 1 though",
+   "context": "oans, and industrial enterprises in a large and magnificent way; and though they could not sometimes have mustered a sufficient sum of "
+  }
+ ],
+ "p0048": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "and it’s all to be give",
+   "replace": "and it’s ali to be give",
+   "draft": "and it’s all to be give",
+   "verified": "and it’s ali to be give",
+   "context": "n has left his property. It’s all for his niece, Miss Jane, and it’s all to be give to her as soon as folks come from funeral, in about an hour"
+  }
+ ],
+ "p0053": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the only son of Jeremiah",
+   "replace": "the only sou of Jeremiah",
+   "draft": "the only son of Jeremiah",
+   "verified": "the only sou of Jeremiah",
+   "context": "nt]]has left the bulk of his property to you, Tom Sleaford, the only son of Jeremiah Sleaford, on one condition.” ⏎  ⏎ “Yes!” said Mrs. Sleaford and"
+  }
+ ],
+ "p0073": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "time to time.",
+   "replace": "time to tiine.",
+   "draft": "time to time.",
+   "verified": "time to tiine.",
+   "context": "ich telegrams were fixed. Messages continued to arrive from time to time. They were surrounded at once by the occupants of the room. "
+  }
+ ],
+ "p0076": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "pinky. white",
+   "replace": "pinky-white",
+   "draft": "pinky. white",
+   "verified": "pinky-white",
+   "context": "st so.” ⏎  ⏎ Patty, in a pinky-white silk dress, was painting a pinky. white water-color, delineating the glories of a pinky-white sunse"
+  }
+ ],
+ "p0077": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "great laugh if",
+   "replace": "great langh if",
+   "draft": "great laugh if",
+   "verified": "great langh if",
+   "context": "eak fine, as they say in Lincolushire; though they’d have a great laugh if they heard me a-trying it.” ⏎  ⏎ “You did not answer my questio"
+  }
+ ],
+ "p0079": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "the equal of",
+   "replace": "the equa. of",
+   "draft": "the equal of",
+   "verified": "the equa. of",
+   "context": "[[page 59]] ⏎  ⏎ [[cont]]quite the equal of horses that have never had to rough it at all.” ⏎  ⏎ “Thank you"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "tryin’ to find out",
+   "replace": "tryin’ to flnd out",
+   "draft": "tryin’ to find out",
+   "verified": "tryin’ to flnd out",
+   "context": "I know exactly what you mean, and you know what I mean; I’m tryin’ to find out what I were really intended for.” ⏎  ⏎ “For Patty,” Mr. Jeremia"
+  }
+ ],
+ "p0084": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "unfitting him for the",
+   "replace": "unfitting him fer the",
+   "draft": "itting him for the",
+   "verified": "itting him fer the",
+   "context": "d a weakness that men of the world would, regard as utterly unfitting him for the hard business relations of life. He loved Patty Sleaford. H"
+  }
+ ],
+ "p0085": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "though he had a secret",
+   "replace": "though he bad a secret",
+   "draft": "though he had a secret",
+   "verified": "though he bad a secret",
+   "context": "s all. Roper would do nothing wilfully to injure his rival, though he had a secret hope that some day he might make a big <i>coup</i> on his o"
+  }
+ ],
+ "p0090": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "its peculiary carving.",
+   "replace": "its peculiar carving.",
+   "draft": "its peculiary carving.",
+   "verified": "its peculiar carving.",
+   "context": "onal pictures. The furniture had an ecclesiastical style in its peculiary carving. In one corner of the room there was an harmonium, and in an"
+  }
+ ],
+ "p0094": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "any secrets I’ll",
+   "replace": "any sacrets I’ll",
+   "draft": "any secrets I’ll",
+   "verified": "any sacrets I’ll",
+   "context": "“’Pon my soul you seem to be good friends, ye two—if you’ve any secrets I’ll just lave the room,” said Tim, intending to warn his master"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Mr, Kerman picked up",
+   "replace": "Mr. Kerman picked up",
+   "draft": "Mr, Kerman pick",
+   "verified": "Mr. Kerman pick",
+   "context": "ill you just cast your eye over this leetle bit of paper?” ⏎  ⏎ Mr, Kerman picked up a bundle of letters on the table, and, with a brief apology"
+  }
+ ],
+ "p0095": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "heavier by and by.",
+   "replace": "heavier bv and by.",
+   "draft": "heavier by and by.",
+   "verified": "heavier bv and by.",
+   "context": "[page 75]] ⏎  ⏎ [[cont]]only depreciating him to get on all the heavier by and by. If you are short of money this morning, that little matter "
+  }
+ ],
+ "p0098": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“At Simmons’s, Will",
+   "replace": "“At Simmons’s. Will",
+   "draft": "At Simmons’s, Will",
+   "verified": "At Simmons’s. Will",
+   "context": "av,, another turn at the beggar.” ⏎  ⏎ “Where shall you dine?” ⏎  ⏎ “At Simmons’s, Will you come?” ⏎  ⏎ “Yes,” ⏎ "
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "“Yes,”",
+   "replace": "“Yes.”",
+   "draft": "“Yes,”",
+   "verified": "“Yes.”",
+   "context": "” ⏎  ⏎ “Where shall you dine?” ⏎  ⏎ “At Simmons’s. Will you come?” ⏎  ⏎ “Yes,” ⏎ "
+  }
+ ],
+ "p0099": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "in delicate half-mourning,",
+   "replace": "in dclicate half-mourning,",
+   "draft": "in delicate half-",
+   "verified": "in dclicate half-",
+   "context": "he present.” ⏎  ⏎ As Tom Sleaford left the room, Mrs. Sleaford, in delicate half-mourning, entered it. The Sleafords never intended to go quite out of"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "has made happy and",
+   "replace": "has niade happy and",
+   "draft": "has made happy an",
+   "verified": "has niade happy an",
+   "context": ", so uninteresting, so unlike the house which your presence has made happy and genial; always something going on, and something to do.” ⏎  ⏎ “"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "by and by,”",
+   "replace": "by and by.”",
+   "draft": "by and by,”",
+   "verified": "by and by.”",
+   "context": "him if he will make an appointment to meet us at the Corner by and by,” ⏎ "
+  }
+ ],
+ "p0101": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "tradesmanlike attitude.",
+   "replace": "tradesmanlike attitude..",
+   "draft": "ke attitude.",
+   "verified": "ke attitude..",
+   "context": "n I do for you, ladies?” said Kerman, still standing in his tradesmanlike attitude. ⏎  ⏎ “Take us to see the new Picture Gallery,” said Emily, prom"
+  }
+ ],
+ "p0102": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "trying to induce. them",
+   "replace": "trying to induce them",
+   "draft": "ng to induce. them",
+   "verified": "ng to induce them",
+   "context": "r, would not be peremptorily hurried away. While Kerman was trying to induce. them to hasten their departure, the doorway was filled with the "
+  }
+ ],
+ "p0106": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "next week I shall",
+   "replace": "next week l shall",
+   "draft": "next week I shall",
+   "verified": "next week l shall",
+   "context": "s I stand here at this moment, Jane, I am a ruined man; but next week I shall be rich again. Lately everytbing has gone wrong with me. I "
+  }
+ ],
+ "p0108": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "and I can’t trust",
+   "replace": "and I-can’t trust",
+   "draft": "and I can’t trust",
+   "verified": "and I-can’t trust",
+   "context": "er, and touched his forelock to Jane. ⏎  ⏎ “I can.” ⏎  ⏎ “Be jabers and I can’t trust myself, so it’s the koinder of you to say so. More power to"
+  }
+ ],
+ "p0111": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "when the heart",
+   "replace": "when th heart",
+   "draft": "when the heart",
+   "verified": "when th heart",
+   "context": "on I can have none, though shaking of hands counts for nowt when the heart isn’t in it.” ⏎  ⏎ “That is very unkind, Mrs. Kester.” ⏎ "
+  }
+ ],
+ "p0122": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "young woman, Miss Crosby",
+   "replace": "young woinan, Miss Crosby",
+   "draft": "young woman, Miss Cro",
+   "verified": "young woinan, Miss Cro",
+   "context": "normous, and all through that remarkably clever and wealthy young woman, Miss Crosby. Did you see what the <i>Post</i> said about her?” ⏎  ⏎ “No; bu"
+  }
+ ],
+ "p0147": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "going to atternoon service",
+   "replace": "going to afternoon service",
+   "draft": "going to atternoon serv",
+   "verified": "going to afternoon serv",
+   "context": "[[page 127]] ⏎  ⏎ [[cont]]going to atternoon service, painting at an easel fixed up in the meadows. There was so"
+  }
+ ],
+ "p0149": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "do when you look at me",
+   "replace": "do when vou look at me",
+   "draft": "do when you look at m",
+   "verified": "do when vou look at m",
+   "context": " a whip and lashed me, you could not hurt me so much as you do when you look at me as you did just now.” ⏎ "
+  }
+ ],
+ "p0152": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "heart, nnlike in your",
+   "replace": "heart, unlike in your",
+   "draft": "heart, nnlike in you",
+   "verified": "heart, unlike in you",
+   "context": "ke,—not like Philip, not like me. May you be unlike in your heart, nnlike in your fortunes! When you grow to be a man, be kind to the memory "
+  }
+ ],
+ "p0153": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "stopped to look back and saw",
+   "replace": "stopped to look .back and saw",
+   "draft": "ped to look back and saw",
+   "verified": "ped to look .back and saw",
+   "context": "ence of Philip, when I fled with my father at night, and we stopped to look back and saw the house in flames, and heard the cries of the men, who ne"
+  }
+ ],
+ "p0155": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "are you,” said Miss Migswood",
+   "replace": "are yoa,” said Miss Migswood",
+   "draft": "are you,” said Miss",
+   "verified": "are yoa,” said Miss",
+   "context": " and he had a tantalizing squint. ⏎  ⏎ “Oh, you are a Londoner, are you,” said Miss Migswood, “like master? You’re a gay old lot, you folks in London.” ⏎ "
+  }
+ ],
+ "p0168": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "sure an’ I’ll",
+   "replace": "sure au’ I’ll",
+   "draft": "sure an’ I’ll",
+   "verified": "sure au’ I’ll",
+   "context": "own by its owner and disappeared. ⏎  ⏎ “Ah, give the bag to me; sure an’ I’ll carry it for ye. Come away with Molly, and I’ll get you som"
+  }
+ ],
+ "p0170": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "whether Heaven had",
+   "replace": "whether IIeaven had",
+   "draft": "whether Heaven had",
+   "verified": "whether IIeaven had",
+   "context": "thout a name, a homeless wanderer, belonging to nobody; and whether Heaven had given her a child in mockery, or out of love and mercy, she"
+  }
+ ],
+ "p0171": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "made her shudder.",
+   "replace": "made her shuader.",
+   "draft": "made her shudder.",
+   "verified": "made her shuader.",
+   "context": ", however, the woman’s view of the situation intervened and made her shudder. What could she say to Tristram Decker? If he sought her, it"
+  }
+ ],
+ "p0175": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "usual lay figure",
+   "replace": "usual láy figure",
+   "draft": "usual lay figure",
+   "verified": "usual láy figure",
+   "context": "acassar. A Japanese rug covered the centre of the room. The usual lay figure of an artist’s studio stood in a jaunty attitude, like an i"
+  }
+ ],
+ "p0176": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“as good as gold”.—and",
+   "replace": "“as good as gold”—and",
+   "draft": "ood as gold”.—and",
+   "verified": "ood as gold”—and",
+   "context": ", as we have already seen, Miss Emily Sleaford, but she was “as good as gold”.—and her idea of keeping up appearances was not to shape your li"
+  }
+ ],
+ "p0178": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "lively uncertanity of",
+   "replace": "lively uncertainty of",
+   "draft": "vely uncertanity of",
+   "verified": "vely uncertainty of",
+   "context": "een going up and down like a bucket in a well, and with the lively uncertanity of never knowing when it would come up empty or full. I don’t "
+  }
+ ],
+ "p0183": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "young man began",
+   "replace": "young mau began",
+   "draft": "young man began",
+   "verified": "young mau began",
+   "context": "ash himself into a passion. But Tom had goaded him, and the young man began now to wonder that his father had stood his taunts and snee"
+  }
+ ],
+ "p0184": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "say, if I am killed",
+   "replace": "say, if l am killed",
+   "draft": "say, if I am killed",
+   "verified": "say, if l am killed",
+   "context": "te cold. ⏎  ⏎ “Oh, I’ve kept a den of infamy, have I?” ⏎  ⏎ “I will say, if I am killed for it the next minute, that your father was always a faith"
+  }
+ ],
+ "p0186": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "were a Roman Catholic",
+   "replace": "were á Roman Catholic",
+   "draft": "were a Roman Catho",
+   "verified": "were á Roman Catho",
+   "context": "as if he struggled against an exhibition of weakness. “If I were a Roman Catholic—which I am not, thank goodness, and I will never desert the"
+  }
+ ],
+ "p0191": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "she had gone with her",
+   "replace": "she had gōne with her",
+   "draft": "she had gone with her",
+   "verified": "she had gōne with her",
+   "context": "o lodge at her house, and, being a stranger and very tired, she had gone with her; that she gave her her purse, containing the above sum, to "
+  }
+ ],
+ "p0193": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "spoken scornfully",
+   "replace": "spoken scórnfully",
+   "draft": "spoken scornfully",
+   "verified": "spoken scórnfully",
+   "context": "[[page 173]] ⏎  ⏎ [[cont]]she had spoken scornfully of England and of English people. With five hundred pounds "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "have no excuse for",
+   "replace": "have no exouse for",
+   "draft": "have no excuse for",
+   "verified": "have no exouse for",
+   "context": "d and of English people. With five hundred pounds she could have no excuse for bringing him into disgrace. Besides, Migswood had told him "
+  }
+ ],
+ "p0194": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "light heart.”",
+   "replace": "light neart.”",
+   "draft": "light heart.”",
+   "verified": "light neart.”",
+   "context": "nscious of no dishonor, and I begin the world to-day with a light heart.” ⏎  ⏎ Pausing to think what else he should say, he remarked to h"
+  }
+ ],
+ "p0204": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "very agreeable. He",
+   "replace": "very agrecable. He",
+   "draft": "very agreeable. He",
+   "verified": "very agrecable. He",
+   "context": "h us from Liverpool, and my father and myself had found him very agreeable. He had already changed cards with my father, though my father "
+  }
+ ],
+ "p0207": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "delicate-looking, pretty,",
+   "replace": "delicate, looking, pretty,",
+   "draft": "delicate-looking, pre",
+   "verified": "delicate, looking, pre",
+   "context": "n to defy it. ⏎  ⏎ Mis Weaver’s instinct had discovered in this delicate-looking, pretty, slight woman a strength of will which seemed to challenge h"
+  }
+ ],
+ "p0217": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "fretful vision of wakefulness",
+   "replace": "fretful season of wakefulness",
+   "draft": "fretful vision of wakefu",
+   "verified": "fretful season of wakefu",
+   "context": " him now more frequently when he was asleep than during his fretful vision of wakefulness. ⏎  ⏎ “I have thought it out, Willie,” she whispered; “for your"
+  }
+ ],
+ "p0220": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "his hat and cane in his",
+   "replace": "his hat aud cane in his",
+   "draft": "his hat and cane in hi",
+   "verified": "his hat aud cane in hi",
+   "context": "me. I need hardly say how proud I feel,” said Mr. Robinson, his hat and cane in his gloved right hand. “I have only called to pay my respects, "
+  }
+ ],
+ "p0221": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "uncommon woman had excited",
+   "replace": "uncommon woman hád excited",
+   "draft": "mmon woman had excited",
+   "verified": "mmon woman hád excited",
+   "context": "s vanity, to say nothing about the mad passion this pretty, uncommon woman had excited in his selfish nature, made him an easy prey to the woman’s"
+  }
+ ],
+ "p0226": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“He cannot hear me",
+   "replace": "“IIe cannot hear me",
+   "draft": "“He cannot hea",
+   "verified": "“IIe cannot hea",
+   "context": "down by his side, and tried to pray. Presently she got up. ⏎  ⏎ “He cannot hear me in this vile place,” she said; “God has left it. He will no"
+  }
+ ],
+ "p0228": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "fancied she saw",
+   "replace": "fancied shc saw",
+   "draft": "fancied she saw",
+   "verified": "fancied shc saw",
+   "context": "een looking upon the green meadows of Essam, she might have fancied she saw some glimpse of light in the darkness of her fortunes. But "
+  }
+ ],
+ "p0231": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "farce and the sad comic",
+   "replace": "farce ard the sad comic",
+   "draft": "farce and the sad co",
+   "verified": "farce ard the sad co",
+   "context": "d turned from the grave and the comic epitaph to the solemn farce and the sad comic song for the means of a livelihood, he was laughed at by th"
+  }
+ ],
+ "p0233": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "more than he hated Mr. Jeremiah",
+   "replace": "more than he hatec Mr. Jeremiah",
+   "draft": "than he hated Mr. Jeremia",
+   "verified": "than he hatec Mr. Jeremia",
+   "context": "[[page 213]] ⏎  ⏎ [[cont]]moment he hated Mr. Robinson even more than he hated Mr. Jeremiah Sleaford and the entire Sleaford family. ⏎  ⏎ The handle of the"
+  }
+ ],
+ "p0237": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "birth. A man can’t help",
+   "replace": "birth. A mau can’t help",
+   "draft": "birth. A man can’t help",
+   "verified": "birth. A mau can’t help",
+   "context": "my fault that I was a Federal soldier; it was the chance of birth. A man can’t help it if he’s born in the North; everybody can’t be born in Ma"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "look at the pictures in the",
+   "replace": "look at the pistures in the",
+   "draft": "ok at the pictures in the",
+   "verified": "ok at the pistures in the",
+   "context": "’s ever really Christmas. When I was a boy I always used to look at the pictures in the books and papers my father got from England, and read the g"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "beloved South; and when I",
+   "replace": "beloved South; aud when I",
+   "draft": "ved South; and when I",
+   "verified": "ved South; aud when I",
+   "context": "n she should marry a man who had lifted a rifle against his beloved South; and when I said if I had known him and his daughter I would have forsw"
+  }
+ ],
+ "p0238": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "them; and I only came",
+   "replace": "them; and 1 only came",
+   "draft": "them; and I only came",
+   "verified": "them; and 1 only came",
+   "context": "a poor devil then, or I should never have left the track of them; and I only came out to this claim in the hope of getting money enough to fi"
+  }
+ ],
+ "p0239": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "single. That’s got too much",
+   "replace": "single. That’s gut too much",
+   "draft": "le. That’s got too much",
+   "verified": "le. That’s gut too much",
+   "context": ", and Tristram said: ⏎  ⏎ “God bless them!” adding, “married or single. That’s got too much bitters, Jack.” ⏎  ⏎ “You Americans like bitters,” said Kerman,"
+  }
+ ],
+ "p0242": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "fire on the hearth",
+   "replace": "fire ou the hearth",
+   "draft": "fire on the hearth",
+   "verified": "fire ou the hearth",
+   "context": "tell me about the old house where you were reared, with the fire on the hearth, and the dog and that girl, and the old woman.” ⏎  ⏎ The Americ"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "apples floating on the top",
+   "replace": "apples floating ou the top",
+   "draft": "s floating on the top",
+   "verified": "s floating ou the top",
+   "context": "r to make a great spiced bowl, hot and steaming, with dried apples floating on the top; and the farm men would sit round the fire; and then the wa"
+  }
+ ],
+ "p0245": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“It’s an omen.”",
+   "replace": "“It’s an oinen.”",
+   "draft": "“It’s an omen.”",
+   "verified": "“It’s an oinen.”",
+   "context": "n looked anxiously at Decker. ⏎  ⏎ “What’s the meaning of it?” ⏎  ⏎ “It’s an omen.” ⏎  ⏎ “Of what?” ⏎ "
+  }
+ ],
+ "p0248": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "fifty thousand dollars a week",
+   "replace": "fifty thousand dollars. a week",
+   "draft": "sand dollars a week",
+   "verified": "sand dollars. a week",
+   "context": " veins which belong to it for two miles round, may yield us fifty thousand dollars a week? We are the possessors of an El Dorado. Do you know that we"
+  }
+ ],
+ "p0249": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "and I’ll tell you what",
+   "replace": "and I’lI tell you what",
+   "draft": "and I’ll tell you wh",
+   "verified": "and I’lI tell you wh",
+   "context": "e fog bow has unnerved you, Jack.” ⏎  ⏎ “It has,” said Kerman; “and I’ll tell you what it is, dear boy: I can’t sit here any longer and see you fi"
+  }
+ ],
+ "p0252": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "on the top of the hut.”",
+   "replace": "on the top of. the hut.”",
+   "draft": "n the top of the hut.”",
+   "verified": "n the top of. the hut.”",
+   "context": "page 232]] ⏎  ⏎ [[cont]]is the weight of it that’s accumulating on the top of the hut.” ⏎  ⏎ “Oh, that’ll slip away; don’t bother about that. What we’v"
+  }
+ ],
+ "p0253": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[cont]]The wind howled",
+   "replace": "[[cont]].The wind howled",
+   "draft": "[[cont]]The wind how",
+   "verified": "[[cont]].The wind how",
+   "context": "[[page 233]] ⏎  ⏎ [[cont]]The wind howled. Kerman heaped the logs upon the fire. ⏎  ⏎ “Let’s drink old Fa"
+  }
+ ],
+ "p0256": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "The air was raw and dirty",
+   "replace": "The air was ‘raw and dirty",
+   "draft": "The air was raw and dirt",
+   "verified": "The air was ‘raw and dirt",
+   "context": "etween the pauses of the dull but emphatic call to prayers. The air was raw and dirty, for the smoke of the locality was more or less mixed up in"
+  }
+ ],
+ "p0258": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "upon the Christmas pudding",
+   "replace": "upon the Christinas pudding",
+   "draft": "n the Christmas pudding",
+   "verified": "n the Christinas pudding",
+   "context": " chair, and facing the Wonner, whose vacant eyes were fixed upon the Christmas pudding which his honored though eccentric chief was about to carve"
+  }
+ ],
+ "p0259": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“She is very good,” said Mrs. Gardner",
+   "replace": "“She is very good,” said Mrs. Gardner.",
+   "draft": "Mrs. Gardner",
+   "verified": "Mrs. Gardner.",
+   "context": "r less than they were worth, to her husband as warehouses. ⏎  ⏎ “She is very good,” said Mrs. Gardner ⏎  ⏎ “And all because I was kind, she says, to her boy, who is "
+  }
+ ],
+ "p0261": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "many times indebted to Brayford",
+   "replace": "many times indehted to Brayford",
+   "draft": "y times indebted to Brayf",
+   "verified": "y times indehted to Brayf",
+   "context": "fessional dramatists. One of the Footlighters, who had been many times indebted to Brayford for a dinner, identified the address of Brayford & Co. and "
+  }
+ ],
+ "p0264": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "illustrated his views",
+   "replace": "illustrated .his views",
+   "draft": "illustrated his views",
+   "verified": "illustrated .his views",
+   "context": "is official interest in her would soon be at an end, and he illustrated his views by stories of murders which had excited London for a week o"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "said Brayford to himself",
+   "replace": "said Brayford tc himself",
+   "draft": "d Brayford to himself",
+   "verified": "d Brayford tc himself",
+   "context": "ently into the fire. ⏎  ⏎ “She is in one of her dreaming fits,” said Brayford to himself. “I had better go on talking, and not notice it.” ⏎  ⏎ “Do you "
+  }
+ ],
+ "p0271": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "from drawing-room to dinning-room,",
+   "replace": "from drawing room to dinning-room,",
+   "draft": "from drawing-room to dinn",
+   "verified": "from drawing room to dinn",
+   "context": "f her duties as hostess. She walked about among her guests, from drawing-room to dinning-room, card-tables to the dancing, a happy, wholesome picture of E"
+  }
+ ],
+ "p0291": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "she is Mrs Tom Sleaford. Well,",
+   "replace": "she is Mrs. Tom Sleaford? Well,",
+   "draft": "she is Mrs Tom Sleaford. Well,",
+   "verified": "she is Mrs. Tom Sleaford? Well,",
+   "context": "I exposed my heart to her, gripped her true womanly nature, she is Mrs Tom Sleaford. Well, I can’t blame her. I wonder how Mrs. Roper gets along?” ⏎  ⏎ “W"
+  }
+ ],
+ "p0305": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "large blue eyes,",
+   "replace": "large blué eyes,",
+   "draft": "large blue eyes,",
+   "verified": "large blué eyes,",
+   "context": "tle boy who had toddled towards him, looking up at him with large blue eyes, something like his own, and long brown hair. ⏎  ⏎ “How do, litt"
+  }
+ ],
+ "p0307": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to the gallop.",
+   "replace": "to the gallep.",
+   "draft": "to the gallop.",
+   "verified": "to the gallep.",
+   "context": "e, and Decker was making a poetical and vocal accompaniment to the gallop. ⏎  ⏎ “You’ve a rival in my American friend. He’s a poet, too,” "
+  }
+ ],
+ "p0316": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "render him some assistance,——",
+   "replace": "render him some assistance,—",
+   "draft": "assistance,——",
+   "verified": "assistance,—",
+   "context": " loud voice to the servant, who had evidently been moved to render him some assistance,—— ⏎  ⏎ “Don’t touch me! Damme, do you think I can’t walk; get out"
+  }
+ ],
+ "p0319": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "chat and a smoke",
+   "replace": "chat ánd a smoke",
+   "draft": "chat and a smoke",
+   "verified": "chat ánd a smoke",
+   "context": "“Impossible,” replied Decker. ⏎  ⏎ “You men will like to have a chat and a smoke,” said Miss Crosby, rising. “I shall go into the other room"
+  }
+ ],
+ "p0322": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Thank you, that’s good,”",
+   "replace": "“Thank you, that’s good,”",
+   "draft": "Thank you, t",
+   "verified": "“Thank you, t",
+   "context": "Britishers say; you can have Julius Brutus when you like.” ⏎  ⏎ Thank you, that’s good,” said Decker. “Any news from New York?” ⏎  ⏎ “The critter’s on h"
+  }
+ ],
+ "p0324": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "and filled up",
+   "replace": "and fillèd up",
+   "draft": "and filled up",
+   "verified": "and fillèd up",
+   "context": "a way that no other person could touch it. Decker approved, and filled up a telegraphic form to that effect, giving two names as trus"
+  }
+ ],
+ "p0333": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "# Chapter III\n",
+   "replace": "# Chapter III.\n",
+   "draft": " Chapter III\n",
+   "verified": " Chapter III.\n",
+   "context": "you, my friend, and a quiet rest and no more work for me.” ⏎  ⏎ # Chapter III ⏎ [[subtitle]] The Arrogance of Infidelity. ⏎  ⏎ T<sc>he</sc> east"
+  }
+ ],
+ "p0345": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "head cashier as a set",
+   "replace": "head oashier as a set",
+   "draft": "head cashier as a ",
+   "verified": "head oashier as a ",
+   "context": "from the Bank. He had not hesitated to describe them to his head cashier as a set of wretches who were utterly unworthy of his attention. ⏎  ⏎ “F"
+  }
+ ],
+ "p0351": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Caroline.s",
+   "replace": "Caroline’s",
+   "draft": "Caroline.s",
+   "verified": "Caroline’s",
+   "context": "aford would be to invite the whole world to an inquest upon Caroline.s unhappy history. He had resolved to kill him under any circ"
+  }
+ ],
+ "p0352": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "‘Monte Christo.”’",
+   "replace": "‘Monte Christo.’”",
+   "draft": "nte Christo.”’",
+   "verified": "nte Christo.’”",
+   "context": ": “all I know about it I gleaned from the famous chapter in ‘Monte Christo.”’ ⏎  ⏎ “<i>Ma foi</i>, then it is vera leetle,” said the doctor, "
+  }
+ ],
+ "p0355": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "our simple test,",
+   "replace": "our simpler test,",
+   "draft": "our simple test,",
+   "verified": "our simpler test,",
+   "context": "gical, our leetle frog, our Anglish patience, our treatise, our simple test, our complex test—with these we pull the nose of Abbe Adelmo"
+  }
+ ],
+ "p0368": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "canny Scot which",
+   "replace": "canny Scot, which",
+   "draft": "canny Scot which",
+   "verified": "canny Scot, which",
+   "context": " I hope to give them a bit of evidence to-morrow about that canny Scot which may just open the door of Bow Street wide enough for him as"
+  }
+ ],
+ "p0375": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "gave him a hint",
+   "replace": "gave hin a hint",
+   "draft": "gave him a hint",
+   "verified": "gave hin a hint",
+   "context": "d of Roper’s, and knowing that he was about to marry Patty, gave him a hint. Roper, finding from Mrs. Sleaford that the old man had gon"
+  }
+ ],
+ "p0377": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "with you. suppose we could",
+   "replace": "with you. I suppose we could",
+   "draft": "with you. suppose we ",
+   "verified": "with you. I suppose we ",
+   "context": "pounding a felony.” ⏎  ⏎ “f Decker were here, he would disagree with you. suppose we could do something by restitution? I mean by giving back money wr"
+  }
+ ],
+ "p0380": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "apparent contempt, in which",
+   "replace": "apparent contempt in which",
+   "draft": "ent contempt, in which",
+   "verified": "ent contempt in which",
+   "context": "iendly with the captain. Neither the heaviest loss, nor the apparent contempt, in which Captain Gardner held him, ruffled Monsieur Decker, who seem"
+  }
+ ],
+ "p0389": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Just now I love her. Why",
+   "replace": "Just now I love her.. Why",
+   "draft": " I love her. Why",
+   "verified": " I love her.. Why",
+   "context": " believe, is sufficient.” ⏎  ⏎ “Not on any account. I like her. Just now I love her. Why, what are you talking about? Didn’t old Fleury advise me to"
+  }
+ ],
+ "p0390": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "hearts can be broken?",
+   "replace": "hearts can.be broken?",
+   "draft": "hearts can be broken?",
+   "verified": "hearts can.be broken?",
+   "context": "think she has a heart?” ⏎  ⏎ “I know she has.” ⏎  ⏎ “Do you believe hearts can be broken?” ⏎  ⏎ “I know they can,” said Decker, sadly. ⏎  ⏎ “Then, by the God"
+  }
+ ],
+ "p0396": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "settled determination, supposing",
+   "replace": "settled determinination, supposing",
+   "draft": "ttled determination, sup",
+   "verified": "ttled determinination, sup",
+   "context": "d belief in the propriety of her conduct and their full and settled determination, supposing they were a lord mayor, a marquis, or an earl, to marry no "
+  }
+ ]
+}

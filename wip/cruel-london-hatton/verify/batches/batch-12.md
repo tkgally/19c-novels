@@ -1,0 +1,34 @@
+# Second-Pass Verification Batch 12 (25 pages)
+
+1. Read `/home/antigravity/tkgally/19c-novels/prompts/verify.md` carefully.
+2. For each page below, view the scan image (`view_file`) AND view the draft `.txt` file (`view_file`), comparing every word, letter, punctuation mark, italic/small-caps tag, heading, paragraph join (`[[cont]]`), and footnote against the scan.
+3. Write ONLY the corrections output to the `.corr` file: either the single word `NONE` if the draft matches the scan under the rules, or one JSON object per line: `{"find": "exact unique substring from draft", "replace": "corrected text"}`.
+4. Never modernize old spellings (`shew`, `connexion`, `to-day`), and never pull roman brackets/parentheses inside `<i>…</i>`.
+
+## Pages in this batch
+
+- `p0292`: image `/tmp/novels/cruel-london-hatton/pages/p0292.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0292.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0292.corr`
+- `p0293`: image `/tmp/novels/cruel-london-hatton/pages/p0293.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0293.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0293.corr`
+- `p0294`: image `/tmp/novels/cruel-london-hatton/pages/p0294.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0294.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0294.corr`
+- `p0295`: image `/tmp/novels/cruel-london-hatton/pages/p0295.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0295.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0295.corr`
+- `p0296`: image `/tmp/novels/cruel-london-hatton/pages/p0296.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0296.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0296.corr`
+- `p0297`: image `/tmp/novels/cruel-london-hatton/pages/p0297.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0297.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0297.corr`
+- `p0298`: image `/tmp/novels/cruel-london-hatton/pages/p0298.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0298.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0298.corr`
+- `p0299`: image `/tmp/novels/cruel-london-hatton/pages/p0299.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0299.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0299.corr`
+- `p0300`: image `/tmp/novels/cruel-london-hatton/pages/p0300.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0300.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0300.corr`
+- `p0301`: image `/tmp/novels/cruel-london-hatton/pages/p0301.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0301.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0301.corr`
+- `p0302`: image `/tmp/novels/cruel-london-hatton/pages/p0302.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0302.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0302.corr`
+- `p0303`: image `/tmp/novels/cruel-london-hatton/pages/p0303.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0303.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0303.corr`
+- `p0304`: image `/tmp/novels/cruel-london-hatton/pages/p0304.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0304.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0304.corr`
+- `p0305`: image `/tmp/novels/cruel-london-hatton/pages/p0305.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0305.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0305.corr`
+- `p0306`: image `/tmp/novels/cruel-london-hatton/pages/p0306.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0306.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0306.corr`
+- `p0307`: image `/tmp/novels/cruel-london-hatton/pages/p0307.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0307.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0307.corr`
+- `p0308`: image `/tmp/novels/cruel-london-hatton/pages/p0308.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0308.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0308.corr`
+- `p0309`: image `/tmp/novels/cruel-london-hatton/pages/p0309.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0309.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0309.corr`
+- `p0310`: image `/tmp/novels/cruel-london-hatton/pages/p0310.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0310.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0310.corr`
+- `p0311`: image `/tmp/novels/cruel-london-hatton/pages/p0311.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0311.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0311.corr`
+- `p0312`: image `/tmp/novels/cruel-london-hatton/pages/p0312.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0312.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0312.corr`
+- `p0313`: image `/tmp/novels/cruel-london-hatton/pages/p0313.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0313.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0313.corr`
+- `p0314`: image `/tmp/novels/cruel-london-hatton/pages/p0314.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0314.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0314.corr`
+- `p0315`: image `/tmp/novels/cruel-london-hatton/pages/p0315.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0315.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0315.corr`
+- `p0316`: image `/tmp/novels/cruel-london-hatton/pages/p0316.jpg` | draft `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/draft/p0316.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/cruel-london-hatton/verify/p0316.corr`
