@@ -6961,19 +6961,6 @@
       "started": "2026-12-27"
     },
     {
-      "slug": "promoters-smith",
-      "title": "The Promoters: A Novel Without a Woman",
-      "author": "William Hawley Smith",
-      "year": 1904,
-      "volumes": 1,
-      "ia": "cu31924022180487",
-      "images": 390,
-      "setting": "Midwestern United States and New York",
-      "period": "Early 20th century (c. 1900s)",
-      "status": "queued",
-      "eligibility": "Checked 2026-12-27: original English satirical speculative-finance novel published in 1904 (Chicago, New York, London: Rand, McNally & Company, 1 vol., illustrated by John Clitheroe Gilbert; William Hawley Smith, 1845–1922). Complete, crisp 300 ppi Cornell University Library scan on Internet Archive (cu31924022180487: 390 images, _jp2.zip present, zero scandata Delete leaves, frontispiece + Ch. I–XXV pp. [7]–367 ending cleanly “The firm of Ketchum and Markham is still doing business at the old stand.”; sample page visually verified sharp). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Google quoted-phrase searches (“firm of Ketchum and Markham is still doing business”); Penn Online Books Page links only to HathiTrust page images. Web and Open Library searches show only the 1904 Rand McNally edition and Wildside Press facsimile / Kessinger POD scan replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
-    },
-    {
       "slug": "creeping-tides-jordan",
       "title": "The Creeping Tides: A Romance of an Old Neighborhood",
       "author": "Kate Jordan",
@@ -8436,6 +8423,14 @@
       "year": 1816,
       "ia": "displaytale00tayl",
       "why": "Free formatted digital reading edition hosted by Chawton House (DisplayJaneTaylor.pdf)."
+    },
+    {
+      "slug": "promoters-smith",
+      "title": "The Promoters: A Novel Without a Woman",
+      "author": "William Hawley Smith",
+      "year": 1904,
+      "ia": "cu31924022180487",
+      "reason": "Disqualified 2026-12-27 under Rule 1 (incomplete scan): in the sole IA copy cu31924022180487 (Cornell University Library), printed page 208 (leaf p0221) is completely blank; p. 207 (p0220) breaks off mid-sentence (“...details of his plans. How”) and p. 209 (p0222) resumes mid-sentence (“final direction to Starleigh, as he settled back in his chair.”). No alternate IA scan exists. (Note: Drive cache zip parts were uploaded to folder 1bCarDKNUg5xMJ0Ue-9jEpUbSM73cxi0A before the blank leaf was caught.)"
     }
   ]
 }
