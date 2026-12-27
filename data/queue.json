@@ -6607,9 +6607,11 @@
    "images": 356,
    "setting": "England and the Yukon / Klondike Gold Rush (Skagway, Lewis and Pelly rivers)",
    "period": "Late 1890s (Klondike Gold Rush)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English adventure/mystery novel published in 1898 (London: Cassell and Company, 1 vol., with eight illustrations by Fred Pegram; Headon Hill [Francis Edward Grainger], 1857–1927). Complete 500 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (spectregoldroman00hill: 356 leaves, _jp2.zip present, _scandata.xml shows zero Delete leaves and continuous printed text pp. [1]–304 ending with 'THE END.' and Cassell colophon + ads, with 8 unnumbered illustration plates). Not in Project Gutenberg (pg_catalog.csv and web search; PG hosts other Hill titles), Standard Ebooks, English Wikisource, Faded Page, or Google quoted-phrase search; Penn Online Books Page lists only page images. Open Library (OL13167842W) and Google Search show only 1898–1899 editions (Cassell, F. T. Neely), 1981 CIHM microfiche (no. 15032), and British Library Historical Print Editions POD scan replicas, no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-26"
   },
   {
    "slug": "mark-everard-magee",
