@@ -1,0 +1,82 @@
+{
+ "id": "creeping-tides-jordan",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "The Creeping Tides",
+ "subtitle": "A Romance of an Old Neighborhood",
+ "short_title": "The Creeping Tides",
+ "authors": [
+  {
+   "name": "Kate Jordan",
+   "sort": "Jordan, Kate",
+   "born": 1862,
+   "died": 1926
+  }
+ ],
+ "place": "Toronto",
+ "publisher": "McClelland & Goodchild, Limited",
+ "year": 1913,
+ "volumes": 1,
+ "edition_statement": "Canadian issue of the 1913 Little, Brown, and Company edition (printed by The Colonial Press, Boston)",
+ "setting": "New York City (Greenwich Village)",
+ "period": "Early 20th century (c. 1902, with Philippine–American War backstory)",
+ "subjects": [
+  "Greenwich Village (New York, N.Y.)",
+  "British Army",
+  "Boardinghouses",
+  "Secrets"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "creepingtidesrom00verm",
+  "contributor": "Thomas Fisher Rare Book Library, University of Toronto",
+  "hidden_leaves": [0, 1, 2, 3, 4, 7, 9, 10, 14, 16, 371, 372, 373, 374, 375]
+ },
+ "omitted_from_reading": "The covers, tissue guard, library stamps, blank endpapers, blank leaves, and half-title are omitted from the reading editions; the half-title and copyright notice are kept in the JSON only.",
+ "notes_on_text": [
+  "The frontispiece by Lucius Wolcott Hitchcock (p0008) is reproduced from the scan.",
+  "This copy is the Toronto issue (McClelland & Goodchild, Limited) of the 1913 Little, Brown, and Company edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0006",
+   "kind": "epigraph"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0012",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  }
+ ]
+}
