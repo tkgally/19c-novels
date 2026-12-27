@@ -6455,9 +6455,11 @@
    "images": 1066,
    "setting": "England and continental Europe (Italy)",
    "period": "1820s (late Regency)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English silver-fork novel published in 1827 (London: Henry Colburn, printed by A. J. Valpy, 3 vols.). Complete 400 ppi University of California (CDL) scans on IA (_jp2.zip present for all 3): Vol. I 338 images (pp. 2–322), Vol. II 364 images (pp. 2–348), Vol. III 364 images (pp. 2–346, 'THE END.'); zero scandata gaps, zero internal Delete leaves across all 3 volumes. Not in Project Gutenberg (/tmp/novels/pg_catalog.csv), English Wikisource API, Faded Page, or web search. Open Library and web search show only 1827 editions and POD scan reprints (HardPress, Creative Media Partners, Palala Press), no post-1914 trade/scholarly print edition or free digital reading text. Published 1827 satisfies Rule 5.",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "slug": "anne-grey-cradock",

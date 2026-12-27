@@ -1,0 +1,138 @@
+{
+ "id": "english-fashionables-abroad-burdett",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "English Fashionables Abroad",
+ "subtitle": "A Novel",
+ "short_title": "English Fashionables Abroad",
+ "authors": [
+  {
+   "name": "Mrs. C. D. Burdett",
+   "sort": "Burdett, Mrs. C. D."
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry Colburn",
+ "year": 1827,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Rome, Naples, Bologna, Florence, and Leghorn, Italy",
+ "period": "1820s",
+ "subjects": [
+  "English abroad",
+  "Italy",
+  "grand tour",
+  "courtship",
+  "high society"
+ ],
+ "summary": "Published anonymously in three volumes in 1827 and attributed on the title pages of this copy in pencil to Mrs. C. D. Burdett, English Fashionables Abroad follows a group of wealthy British travellers in Italy during the 1820s. Lord Vanderville, a restless nobleman travelling with his friend Charles Myrvin, joins Lady Harman and her young niece Emily Sternheim as they move from Rome to Naples, Capri, Florence, Leghorn, and Bologna. Alongside courtship misunderstandings and rivalries involving Lady Mary Norton, Sir Hugh Phillimore, and Captain Neville, the novel describes Italian cities, salons, opera houses, carnival customs, and antique collections, supplemented by authorial notes at the end of each volume.",
+ "source": {
+  "ia_identifier": "englishfashionab01burd",
+  "contributor": "University of California",
+  "hidden_leaves": [
+   0,
+   335,
+   336,
+   337,
+   338,
+   339
+  ],
+  "items": [
+   {
+    "ia_identifier": "englishfashionab01burd",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     335,
+     336,
+     337,
+     338,
+     339
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "englishfashionab02burd",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     6,
+     361,
+     362,
+     363,
+     364,
+     365
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "englishfashionab03burd",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     6,
+     361,
+     362,
+     363,
+     364,
+     365
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles and title pages of Volumes II and III, the printer’s imprint versos of Volumes II and III, and the publisher’s advertisements at the ends of Volumes I and III are in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously; all three title pages in this University of California copy bear the pencilled attribution “By Mrs. C. D. Burdett” and library call numbers, which are not transcribed.",
+  "A folded top-right corner on Volume I p. 97 (p0103) obscures the ends of the first three lines, marked as gaps. An ink smudge at the bottom of Volume II p. 210 (p1218) obscures the start of the word-pair “in various”, supplied in the JSON.",
+  "Printed page numbers in Volume I are transposed on pp. 37–38 (printed 39 and 36). In Volume III, Note G precedes Note F in the endnotes (pp. 345–346). These are kept as printed.",
+  "The original three volumes are combined here as a single digital edition with Volumes I, II, and III as part divisions."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0329",
+   "kind": "advertisements"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  },
+  {
+   "at": "p2355",
+   "kind": "advertisements"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0007",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}
