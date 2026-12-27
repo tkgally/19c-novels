@@ -6623,9 +6623,11 @@
    "images": 436,
    "setting": "London and the English countryside",
    "period": "17th century (Restoration England)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English historical romance published in 1901 (New York: R. F. Fenno & Company, 1 vol.; Knox Magee, 1877–1926). Complete 300 ppi Library of Congress scan on Internet Archive (markeverardroman00mage: 436 leaves, _jp2.zip present, _scandata.xml shows continuous printed pages 3–427 with zero gaps and zero Delete leaves, novel text pp. 3–421 complete through final scene). Not in Project Gutenberg (pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL15263966W) and Google Search show only the 1901 Fenno edition and POD scan replicas (BiblioBazaar, Gyan Books, HardPress), no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "slug": "queens-man-price",

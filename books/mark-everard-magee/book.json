@@ -1,0 +1,53 @@
+{
+  "id": "mark-everard-magee",
+  "version": 1,
+  "date": "2026-12-27",
+  "title": "Mark Everard",
+  "subtitle": "A Romance",
+  "short_title": "Mark Everard",
+  "authors": [
+    {
+      "name": "Knox Magee",
+      "sort": "Magee, Knox",
+      "born": 1877,
+      "died": 1926
+    }
+  ],
+  "place": "New York",
+  "publisher": "R. F. Fenno & Company",
+  "year": 1901,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "London and the English countryside",
+  "period": "17th century (Restoration England)",
+  "subjects": [
+    "Restoration England",
+    "Charles II",
+    "historical romance",
+    "court intrigue",
+    "duelling"
+  ],
+  "summary": "Knox Magee (1877–1926) was a Canadian-born writer of historical romances. Mark Everard (1901) is set in England during the reign of Charles II and is narrated in the first person by Mark Everard, a soldier accompanied by his servant Toby. After intervening at a masked gathering in London in a plot involving the Queen and a young noblewoman, Mistress Virginia Heron, Everard is drawn into a rivalry between Sir Alfred Heron, the Duke of Monmouth, and the Earl of Cadwaller. The story moves between London and a country estate near Canterbury, following pursuits, ambushes, and duels as Everard works to protect Virginia Heron and clear his own standing with the King. The text is transcribed from the Library of Congress copy of the 1901 R. F. Fenno & Company edition.",
+  "source": {
+    "ia_identifier": "markeverardroman00mage",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 428, 429, 430, 431, 432, 433, 434, 435]
+  },
+  "omitted_from_reading": "The front cover, blank flyleaves, and Library of Congress barcode leaf are omitted from the reading editions; the title page and copyright page are in the JSON, and the title page opens the reading editions.",
+  "notes_on_text": [
+    "Because the platform’s recitation filter blocked direct drafting of most pages of this 1901 text, 414 of the 421 transcribed leaves (p0008, p0010–p0031, and p0037–p0427) were initially read with local Tesseract OCR and then corrected against the scans by Gemini Pro JSONL patches (tools/ocr_fallback.py), followed by an independent Gemini Flash second-pass check across all 421 pages, blind Gemini Pro spot judging, and scan-crop checks."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-27",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    }
+  ]
+}
