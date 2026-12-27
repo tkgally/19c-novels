@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 10]]"}
+{"find": "10 TAKEN BY SIEGE.\n\n", "replace": ""}
+{"find": "rate, I am eager", "replace": "[[cont]] rate, I am eager"}
+{"find": "“T see you are", "replace": "“I see you are"}
+{"find": "heard of. Iam ready", "replace": "heard of. I am ready"}
+{"find": "“T follow,” said Rush. ‘Show me", "replace": "“I follow,” said Rush. “Show me"}
+{"find": "most:polite.", "replace": "most polite."}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nTAKEN BY SIEGE. 173\n\nJohn’s", "replace": "[[page 173]]\n\nJohn’s"}
+{"find": "certificates.” ‘And I", "replace": "certificates.” “And I"}
+{"find": "office-expenses.”” John", "replace": "office-expenses.” John"}
+{"find": "\n\n15*", "replace": ""}

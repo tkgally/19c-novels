@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 63]]"}
+{"find": "TAKEN BY SIEGE. 63\n\n", "replace": ""}
+{"find": "pay-day at The Trumpet office,", "replace": "pay-day at <i>The Trumpet</i> office,"}
+{"find": "“T was astonished", "replace": "“I was astonished"}
+{"find": "““So I was,", "replace": "“So I was,"}
+{"find": "“but Iam so no longer.", "replace": "“but I am so no longer."}
+{"find": "Mouquin’s. We'll have", "replace": "Mouquin’s. We’ll have"}
+{"find": "and Ill tell you", "replace": "and I’ll tell you"}
+{"find": "Then we'll talk", "replace": "Then we’ll talk"}
+{"find": "‘You certainly look as much", "replace": "“You certainly <i>look</i> as much"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nTAKEN BY SIEGE. 169\n\nbut a new", "replace": "[[page 169]]\n\n[[cont]]but a new"}
+{"find": "stage, ‘“‘That is", "replace": "stage, “That is"}
+{"find": "of you. Jam the man", "replace": "of you. <i>I</i> am the man"}
+{"find": "why he\n\nhad not", "replace": "why he had not"}
+{"find": "of that, b 15", "replace": "of that,"}

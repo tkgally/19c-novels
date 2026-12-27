@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 195]]"}
+{"find": "TAKEN BY SIEGE. 195\n\n", "replace": ""}
+{"find": "life out of me", "replace": "[[cont]]life out of me"}
+{"find": "case for The Dawn and", "replace": "case for <i>The Dawn</i> and"}
+{"find": "and get Mrs, Pryor to", "replace": "and get Mrs. Pryor to"}

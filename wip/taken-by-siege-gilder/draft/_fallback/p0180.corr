@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n170 TAKEN BY SIEGE,\n\nhe hurried", "replace": "[[page 170]]\n\n[[cont]]he hurried"}
+{"find": "his vis-a-vis was", "replace": "his <i>vis-à-vis</i> was"}
+{"find": "the balletmaster at", "replace": "the ballet-master at"}
+{"find": "\n\n*", "replace": ""}

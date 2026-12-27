@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 225]]"}
+{"find": "TAKEN BY SIEGE. 225\n\n", "replace": ""}
+{"find": "office of The Dawn, where", "replace": "office of <i>The Dawn</i>, where"}
+{"find": "career\n\ne", "replace": "career"}

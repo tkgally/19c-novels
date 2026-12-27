@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 270]]"}
+{"find": "270 TAKEN BY SIEGE.\n\nthe steamer.", "replace": "[[cont]]the steamer."}
+{"find": "sipping his café au lait in a", "replace": "sipping his <i>café au lait</i> in a"}
+{"find": "“T know you mean", "replace": "“I know you mean"}
+{"find": "talking like aman.", "replace": "talking like a man."}
+{"find": "sadly, “that T am not", "replace": "sadly, “that I am not"}

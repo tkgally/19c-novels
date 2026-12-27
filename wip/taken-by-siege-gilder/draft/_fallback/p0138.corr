@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n128 TAKEN BY SIEGE.\n\nHurlstone.”", "replace": "[[page 128]]\n\n[[cont]]Hurlstone.”"}
+{"find": "“Tve an engagement", "replace": "“I’ve an engagement"}
+{"find": "say goodby;", "replace": "say good-by;"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 234]]"}
+{"find": "234 TAKEN BY SIEGE.\n\n", "replace": ""}
+{"find": "with an emphasis", "replace": "[[cont]]with an emphasis"}
+{"find": "“So now addio,” she", "replace": "“So now <i>addio</i>,” she"}
+{"find": "to his lips.. She thought", "replace": "to his lips. She thought"}

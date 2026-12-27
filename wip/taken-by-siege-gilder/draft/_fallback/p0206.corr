@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 196]]"}
+{"find": "196 TAKEN BY SIEGE.\n\n", "replace": ""}
+{"find": "Archer did not catch", "replace": "[[cont]]Archer did not catch"}
+{"find": "“Oh, tOveher, hear her singing, Scarce I know which is divinest,”", "replace": "<verse>\n“Oh, to see her, hear her singing,\nScarce I know which is divinest,”\n</verse>"}

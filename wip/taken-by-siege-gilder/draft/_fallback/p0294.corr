@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 284]]"}
+{"find": "CHAPTER XXIII.", "replace": "# Chapter XXIII."}
+{"find": "ARRIVED in London,", "replace": "A<sc>rrived</sc> in London,"}
+{"find": "fortune and anewspaper. Asa young", "replace": "fortune and a newspaper. As a young"}
+{"find": "making The Dawn the best-known", "replace": "making <i>The Dawn</i> the best-known"}
+{"find": "\n\n284", "replace": ""}

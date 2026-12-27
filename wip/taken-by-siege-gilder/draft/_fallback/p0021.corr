@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 11]]"}
+{"find": "TAKEN BY SIEGE. W\n\n", "replace": ""}
+{"find": "know his business", "replace": "[[cont]] know his business"}
+{"find": "some- _ body", "replace": "somebody"}
+{"find": "Baby.” ‘Then,", "replace": "Baby.” Then,"}

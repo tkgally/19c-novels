@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 264]]"}
+{"find": "264 TAKEN BY SIEGE.\n\nfor a moment", "replace": "[[cont]] for a moment"}
+{"find": "silence for afew moments;", "replace": "silence for a few moments;"}
+{"find": "“Isee it all now!”", "replace": "“I see it all now!”"}
+{"find": "so well that [would have given", "replace": "so well that I would have given"}

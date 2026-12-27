@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 241]]"}
+{"find": "TAKEN BY SIEGE. 241\n\n", "replace": ""}
+{"find": "speak out in meeting’", "replace": "[[cont]]speak out in meeting’"}
+{"find": "““Why, bless your", "replace": "“Why, bless your"}
+{"find": "“T’ll forgive you,", "replace": "“I’ll forgive you,"}
+{"find": "supposed it\n\nwas becatse there", "replace": "supposed it was because there"}
+{"find": "in the field. L qd 21", "replace": "in the field."}

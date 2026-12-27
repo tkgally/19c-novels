@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 66]]"}
+{"find": "66 TAKEN BY SIEGE.\n\n", "replace": ""}
+{"find": "matter, ‘‘I have had", "replace": "matter, “I have had"}
+{"find": "“T made up my mind to give The Dawn one more", "replace": "“I made up my mind to give <i>The Dawn</i> one more"}
+{"find": "Rush, ‘‘and then,", "replace": "Rush, “and then,"}
+{"find": "Ifa chance", "replace": "If a chance"}
+{"find": "and’m young enough", "replace": "and I’m young enough"}
+{"find": "proud, [ll put you", "replace": "proud, I’ll put you"}

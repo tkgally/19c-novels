@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 92]]"}
+{"find": "92 TAKEN BY SIEGE.\n\n", "replace": ""}
+{"find": "know a number", "replace": "[[cont]] know a number"}
+{"find": "to be off Rush thanked", "replace": "to be off. Rush thanked"}
+{"find": "to The Trumpet office.", "replace": "to <i>The Trumpet</i> office."}
+{"find": "“'There’s nothing", "replace": "“There’s nothing"}
+{"find": "the MecMulligan’s.", "replace": "the McMulligan’s."}
+{"find": "As I tcld ou before,", "replace": "As I told you before,"}
+{"find": "when socicty is most", "replace": "when society is most"}

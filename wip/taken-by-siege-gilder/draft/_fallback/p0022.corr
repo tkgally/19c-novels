@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 12]]"}
+{"find": "12 TAKEN BY SIEGE.\n\n", "replace": ""}
+{"find": "‘I’m afraid", "replace": "“I’m afraid"}
+{"find": "wondered whethe1 journalism", "replace": "wondered whether journalism"}
+{"find": "“T’m pretty tough.", "replace": "“I’m pretty tough."}
+{"find": "“Tm pretty tough myself,", "replace": "“I’m pretty tough myself,"}
+{"find": "‘You may report", "replace": "You may report"}
+{"find": "Hope you'll like", "replace": "Hope you’ll like"}

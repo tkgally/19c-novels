@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nCHAPTER X.\n\nRusu’s first", "replace": "[[page 142]]\n\n# Chapter X.\n\nR<sc>ush’s</sc> first"}
+{"find": "dined at‘The Club;”", "replace": "dined at “The Club;”"}
+{"find": "money, | however.", "replace": "money, however."}
+{"find": "a silent\n\npartner.", "replace": "a silent partner."}
+{"find": "were fur- 142", "replace": "were fur-"}

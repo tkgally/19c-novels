@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 267]]"}
+{"find": "CHAPTER XXI", "replace": "# Chapter XXI."}
+{"find": "Rusu was nearly", "replace": "R<sc>ush</sc> was nearly"}
+{"find": "office of The Dawn showed", "replace": "office of <i>The Dawn</i> showed"}
+{"find": "\n\n267", "replace": ""}

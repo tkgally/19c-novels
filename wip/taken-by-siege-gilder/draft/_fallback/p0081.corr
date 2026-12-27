@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 71]]"}
+{"find": "TAKEN BY SIEGE. val\n\n", "replace": ""}
+{"find": "though his right eye", "replace": "[[cont]] though his right eye"}
+{"find": "“T must have", "replace": "“I must have"}
+{"find": "immense. I'll give", "replace": "immense. I’ll give"}
+{"find": "from The Dawn, Mr.", "replace": "from <i>The Dawn</i>, Mr."}
+{"find": "publication in The Dawn?”", "replace": "publication in <i>The Dawn</i>?”"}
+{"find": "note. ‘“Now see", "replace": "note. “Now see"}
+{"find": "later in the day, Good luck", "replace": "later in the day. Good luck"}
+{"find": "“JT don’t think", "replace": "“I don’t think"}

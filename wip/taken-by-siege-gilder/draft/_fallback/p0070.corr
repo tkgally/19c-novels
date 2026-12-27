@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 60]]"}
+{"find": "60 TAKEN BY SIEGE.\n\n", "replace": ""}
+{"find": "better of his pride,", "replace": "[[cont]] better of his pride,"}
+{"find": "“T’m sorry", "replace": "“I’m sorry"}
+{"find": "Thanking his lost,", "replace": "Thanking his host,"}

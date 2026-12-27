@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 22]]"}
+{"find": "CHAPTER IL", "replace": "# Chapter II."}
+{"find": "PunotTvaLty on the", "replace": "P<sc>unctually</sc> on the"}
+{"find": "office of The Dawn. The", "replace": "office of <i>The Dawn</i>. The"}
+{"find": "Mr. Musgrave says.””", "replace": "Mr. Musgrave says.”"}
+{"find": "ahead of me; my", "replace": "ahead of me: my"}
+{"find": "took a dopy of The Dawn from", "replace": "took a copy of <i>The Dawn</i> from"}
+{"find": "\n\n22", "replace": ""}

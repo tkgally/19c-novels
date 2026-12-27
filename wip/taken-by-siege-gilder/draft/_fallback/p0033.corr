@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "TAKEN BY SIEGE. 93\n\n", "replace": ""}
+{"find": "and to wonder", "replace": "[[cont]] and to wonder"}
+{"find": "Itwashalf-past one.", "replace": "It was half-past one."}
+{"find": "before halfpast two.", "replace": "before half-past two."}

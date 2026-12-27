@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "TAKEN BY SIEGE. 21\n\n", "replace": ""}
+{"find": "Harry’s arm,", "replace": "[[cont]] Harry’s arm,"}
+{"find": "“T’m one of the fools,”", "replace": "“I’m one of the fools,”"}
+{"find": "“Yowre quite right,”", "replace": "“You’re quite right,”"}
+{"find": "policeman: “JT think", "replace": "policeman: “I think"}
+{"find": "himself, “‘Well, I", "replace": "himself, “Well, I"}

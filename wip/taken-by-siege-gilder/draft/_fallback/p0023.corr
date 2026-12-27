@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 13]]"}
+{"find": "ie ca.\n\nTAKEN BY SIEGE. 18\n\n", "replace": ""}
+{"find": "make him talk.", "replace": "[[cont]] make him talk."}
+{"find": "‘“And now for work.", "replace": "“And now for work."}
+{"find": "mean time I'll look", "replace": "mean time I’ll look"}
+{"find": "hope you'll never", "replace": "hope you’ll never"}
+{"find": "never shall,’”’ said", "replace": "never shall,” said"}
+{"find": "hand. ‘Let me know", "replace": "hand. “Let me know"}
+{"find": "Before dinnertime he", "replace": "Before dinner-time he"}
+{"find": "cup of café au lait and", "replace": "cup of <i>café au lait</i> and"}
+{"find": "breakfast,\n\nfor if he does", "replace": "breakfast, for if he does"}
+{"find": "half-past two or 2", "replace": "half-past two or"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 250]]"}
+{"find": "CHAPTER XIx.", "replace": "# Chapter XIX."}
+{"find": "Ir was the day before John Hurlstone’s weddingday;", "replace": "I<sc>t</sc> was the day before John Hurlstone’s wedding-day;"}
+{"find": "did happen\n\n260", "replace": "did happen"}
