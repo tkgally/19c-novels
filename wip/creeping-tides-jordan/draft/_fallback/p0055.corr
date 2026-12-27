@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 39]]"}
-{"find": "NEIGHBORS 39\n\n", "replace": ""}
-{"find": "“TI think you", "replace": "“I think you"}
-{"find": "“Then you talk.”", "replace": "“Then <i>you</i> talk.”"}
-{"find": "hesitated. ‘“I only", "replace": "hesitated. “I only"}
-{"find": "speculative. ‘“How", "replace": "speculative. “How"}
-{"find": "“T’m—alone.”", "replace": "“I’m—alone.”"}

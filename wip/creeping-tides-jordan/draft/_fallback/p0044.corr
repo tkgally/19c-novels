@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 28]]"}
-{"find": "28 THE CREEPING TIDES\n\n", "replace": ""}
-{"find": "timidly: “You live", "replace": "[[cont]]timidly: “You live"}
-{"find": "“TL do, miss:", "replace": "“I do, miss.”"}
-{"find": "“T’ve read", "replace": "“I’ve read"}
-{"find": "“T’m his man.”", "replace": "“I’m his man.”"}
-{"find": "candor, ‘‘was that", "replace": "candor, “was that"}
-{"find": "gossoons! — ‘Boys,’", "replace": "gossoons!—‘Boys,’"}
-{"find": "a few\n\nweeks ago,", "replace": "a few weeks ago,"}

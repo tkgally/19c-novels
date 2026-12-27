@@ -1,4 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 20]]"}
-{"find": "CHAPTER II\n\nTHE START", "replace": "# Chapter II\n\n[[subtitle]] The Start"}
-{"find": "FTER she was left", "replace": "A<sc>fter</sc> she was left"}
-{"find": "readjustment\n\nfor another", "replace": "readjustment for another"}

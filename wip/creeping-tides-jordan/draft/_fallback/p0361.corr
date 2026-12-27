@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 345]]"}
-{"find": "MISS ONDERDONK’S DAY 345\n\nat him.", "replace": "[[cont]] at him."}
-{"find": "Mr. Freitag. ‘More comes yet.", "replace": "Mr. Freitag. “More comes yet."}
-{"find": "I know does not any more", "replace": "I know does <i>not</i> any more"}
-{"find": "surely isk", "replace": "surely is.”"}
-{"find": "to Gus, “is it a princess", "replace": "to Gus, ‘is it a princess"}
-{"find": "step into the\n\nautomobile", "replace": "step into the automobile"}

@@ -1,5 +1,0 @@
-judge gemini-pro: 5 spots on 5 pages: {'neither': 1, 'verified': 3, 'draft': 1}
-p0049 #1 [neither, sure: high] draft '>ergus</sc> M<sc>c</sc>M<sc>anus</sc>' | verified '>ergus</sc> <sc>m</sc>c<sc>manus</sc>' | judge reads '>ergus</sc> McM<sc>anus</sc>'
-p0130 #1 [verified, sure: low] draft 'solent lightheartedness,' | verified 'solent light-heartedness,' | judge reads 'solent light-heartedness,'
-p0191 #1 [verified, sure: low] draft ' at the postbox. She had' | verified ' at the post-box. She had' | judge reads ' at the post-box. She had'
-p0280 #1 [draft, sure: high] draft ' stood there——sat there—i' | verified ' stood there—sat there—i' | judge reads ' stood there——sat there—i'

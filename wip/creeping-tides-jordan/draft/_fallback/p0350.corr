@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 334]]"}
-{"find": "334 THE CREEPING TIDES\n\nominous building.", "replace": "[[cont]] ominous building."}
-{"find": "‘“There’s hope —?”", "replace": "“There’s hope—?”"}
-{"find": "rest against\n\n” The words were\n\nthe railing. “Just—one—chance. difficult,", "replace": "rest against the railing. “Just—one—chance.” The words were difficult,"}
-{"find": "makes for\n\nwisdom.\n\nNo one at the Waldorf", "replace": "makes for wisdom.\n\n[[break]]\n\nNo one at the Waldorf"}
-{"find": "noncommittal", "replace": "non-committal"}
-{"find": "John in-\n\nsisted.", "replace": "John insisted."}

@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 321]]"}
-{"find": "THE OLD SCAR 321\n\n“T wasn’t.”", "replace": "“I wasn’t.”"}
-{"find": "something—anything—rather than let it be\n\n1\n\nassumed that you were afraid", "replace": "something—<i>anything</i>—rather than let it be assumed that you were afraid!”"}
-{"find": "“I was afraid.”", "replace": "“I <i>was</i> afraid.”"}
-{"find": "murmured; “TI can never", "replace": "murmured; “I can never"}
-{"find": "cowards —”", "replace": "cowards—”"}
-{"find": "comrades were\n\nblazing away", "replace": "comrades were blazing away"}
