@@ -1,0 +1,73 @@
+{
+ "id": "that-girl-from-texas-walworth",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "That Girl from Texas",
+ "subtitle": "A Novel",
+ "short_title": "That Girl from Texas",
+ "authors": [
+  {
+   "name": "Jeannette H. Walworth",
+   "sort": "Walworth, Jeannette H.",
+   "born": 1837,
+   "died": 1918
+  }
+ ],
+ "place": "Chicago, New York, and San Francisco",
+ "publisher": "Belford, Clarke & Co.",
+ "year": 1888,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New York City, Newport, and Texas",
+ "period": "1880s",
+ "subjects": [
+  "American society",
+  "family secrets",
+  "forgery",
+  "courtship"
+ ],
+ "summary": "Jeannette H. Walworth (1837–1918), an American novelist and journalist who lived in the South and in New York City, sets this 1888 domestic and mystery novel in New York City, Newport, and Texas. When Flo Dorsey arrives unannounced from Texas at the closed summer home of her school friend Bella Newcome, she is drawn into the troubles of the Newcome family: Bella’s ambitious mother is angling to marry her to an English lord’s son, while Bella’s brother Algernon becomes entangled in forged bonds, a broken engagement to the heiress Rose Neuman, and suspicion following a fatal burglary. Flo’s directness and loyalty help Bella, Mr. Newcome’s business partner Mr. Roberts, and the family weather the scandal.",
+ "source": {
+  "ia_identifier": "thatgirlfromtexa00walw",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   273
+  ]
+ },
+ "omitted_from_reading": "The half-title, the printed table of contents, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1888 Belford, Clarke & Co. Library of Congress scan (p0009–p0266; the library rebinding cloth covers, blank endpapers, and clipped bound-in original front paper wrapper on p0007–p0008 are omitted).",
+  "Because p0264 triggered an automated recitation filter during direct drafting, leaves p0264–p0266 (printed p. 256 and two back advertisement leaves) were drafted via local Tesseract OCR with Gemini Pro JSONL corrections against the scans, followed by full Gemini Flash second-pass verification and blind Pro adjudication."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "keep_hyphens": [
+  "p0094",
+  "p0106",
+  "p0158"
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0013",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0265",
+   "kind": "advertisements"
+  }
+ ]
+}

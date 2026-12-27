@@ -6716,9 +6716,11 @@
    "images": 274,
    "setting": "Texas and Gilded-Age American society",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English novel published in 1888 (Chicago, New York: Belford, Clarke & Co., 1 vol.; Jeannette Ritchie Hadermann Walworth, 1835/1837–1918). Complete 300 ppi Library of Congress scan on Internet Archive (thatgirlfromtexa00walw: 274 leaves, _jp2.zip present, _scandata.xml shows 0 Delete leaves, continuous printed pages 9–263, zero gaps; _djvu.txt sampled mid-book confirms readable English prose). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource (biographical entry only), Faded Page (0 showbook links), A Celebration of Women Writers, or Penn Online Books Page (0 matches). Open Library (OL5671212W) and web search show only the 1888 Belford, Clarke edition and a 1970 microform record, no post-1914 print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-27"
+   "started": "2026-12-27",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "slug": "eastover-court-house-boone",
