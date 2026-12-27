@@ -1,0 +1,82 @@
+{
+ "id": "leaven-of-love-burnham",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "The Leaven of Love",
+ "subtitle": "A Novel",
+ "short_title": "The Leaven of Love",
+ "authors": [
+  {
+   "name": "Clara Louise Burnham",
+   "sort": "Burnham, Clara Louise",
+   "born": 1854,
+   "died": 1927
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton Mifflin Company",
+ "year": 1908,
+ "volumes": 1,
+ "edition_statement": "First edition (published September 1908)",
+ "setting": "Regina Beach, a Southern California coastal resort hotel",
+ "period": "Early 20th century (c. 1900s)",
+ "subjects": [
+  "California, Southern",
+  "Resorts",
+  "Christian Science",
+  "Marriage"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "leavenoflovenove00burn_0",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 18, 349, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361]
+ },
+ "omitted_from_reading": "The covers, library bookplates and barcodes, tissue guard, blank leaves, publisher’s advertisements, and both half-titles are omitted from the reading editions; the half-titles and copyright notice are kept in the JSON only.",
+ "notes_on_text": [
+  "The color frontispiece (“Sibyl”) by Harrison Fisher (p0010) and the Houghton Mifflin title-page device (p0013) are reproduced from the scan."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0014",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  }
+ ],
+ "ornaments": [
+  "p0013-1"
+ ]
+}
