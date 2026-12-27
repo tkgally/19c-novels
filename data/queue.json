@@ -6691,9 +6691,11 @@
    "images": 414,
    "setting": "London",
    "period": "Late 19th century (c. 1870s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English crime novel first published in 1878 (London: Chapman & Hall, 3 vols.), here in the 1883 single-volume American edition (New York: J. W. Lovell Company; Joseph Hatton, 1841–1907). Complete 300 ppi Library of Congress scan on Internet Archive (cruellondonnovel00hatt: 414 leaves, _jp2.zip present, _scandata.xml shows 0 Delete leaves, continuous printed pages 1–391, zero gaps; _djvu.txt sampled mid-book confirms readable English prose). Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page (0 showbook links), or Penn Online Books Page (0 matches). Open Library (OL1114893W / OL45970965W) and web search show only 1878–1883 editions, newspaper serialization (1886), NDLI's IA mirror, and POD scan reprints, no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-27"
+   "started": "2026-12-27",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "slug": "banker-of-bankersville-thompson",

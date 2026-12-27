@@ -1,0 +1,80 @@
+{
+ "id": "cruel-london-hatton",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "Cruel London: A Novel",
+ "subtitle": "",
+ "short_title": "Cruel London",
+ "authors": [
+  {
+   "name": "Joseph Hatton",
+   "sort": "Hatton, Joseph",
+   "born": 1841,
+   "died": 1907
+  }
+ ],
+ "place": "New York",
+ "publisher": "John W. Lovell Company",
+ "year": 1883,
+ "volumes": 1,
+ "edition_statement": "Lovell’s Library edition (Vol. 3, No. 137; first published London, 1878, in three volumes)",
+ "setting": "London, Lincolnshire, Warwickshire, and California",
+ "period": "1870s",
+ "subjects": [
+  "London",
+  "inheritance",
+  "financial fraud",
+  "crime",
+  "California gold mining"
+ ],
+ "summary": "First published in London in 1878 by English journalist and novelist Joseph Hatton (1841–1907) and reprinted in this 1883 New York single-volume edition, Cruel London moves between the Lincolnshire marshes, Warwickshire, the Sacramento Valley in California, and London’s financial and criminal underworld. When wealthy landowner Squire Martin dies, his estate passes unexpectedly to his farm-laborer protégé John Kerman rather than to his niece Jane Crosby or his London cousin Jeremiah Sleaford. Drawn into Sleaford’s speculative companies and his son Tom’s schemes, Kerman loses his fortune and travels to California, where he rescues dying mine-owner Tristram Decker. Meanwhile Tom Sleaford’s abandoned American wife, Caroline Denton, escapes a fraudulent “charity” home with the help of eccentric undertaker Henry Brayford, setting the stage for Kerman and Decker’s return to London.",
+ "source": {
+  "ia_identifier": "cruellondonnovel00hatt",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   413
+  ]
+ },
+ "keep_hyphens": [
+  "p0092",
+  "p0191"
+ ],
+ "omitted_from_reading": "The front press opinions and dramatization notice (p0019) are in the JSON only; the bound-in Lovell’s Library paper wrappers and catalogue advertisements (p0013–p0016, p0399–p0400) are excluded.",
+ "notes_on_text": [
+  "Leaves p0022–p0026, p0028, p0030, p0032–p0067, p0069–p0116, and p0127–p0398 (363 pages) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, then proofread independently by Gemini Flash and verified by blind Pro adjudication and scan-crop checks.",
+  "A small bottom corner tear on leaf p0119–p0120 (pp. 99–100) removes twelve short fragments (about one word each) across the lower lines; all twelve have been supplied in the reading editions (cross-checked against the 1878 London edition) and marked as supplied in the JSON.",
+  "One hundred and forty-nine unmistakable printer’s errors in the 1883 Lovell edition (turned or dropped letters, misnumbered chapters in Book II, “Chaper I.” in Book IX, wrong-sort punctuation, and missing or stray quotation marks) are corrected in the reading editions and recorded with the original printed readings in the JSON.",
+  "The 1883 compositor omitted the “Book VII.” heading above Chapter I on p. 268 (p0288) and dropped a line or clause at the page turn between pp. 6 and 7 (p0026–p0027); Book VII is supplied structurally in the table of contents, while the printed break on p. 7, the unprinted folio on p. 316 (p0336), regional British and French-accented dialogue, and the edition’s mixed American and British spellings are preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0017",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0019",
+   "kind": "front",
+   "reading": false,
+   "title": "Press Opinions"
+  },
+  {
+   "at": "p0020",
+   "kind": "dedication",
+   "title": "Dedication"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0288",
+   "title": "Book VII"
+  }
+ ]
+}

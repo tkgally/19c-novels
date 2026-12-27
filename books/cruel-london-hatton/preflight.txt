@@ -1,0 +1,82 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0269: …tive of all ob-|stacles of time… (hyphen removed; check)
+            - hyphen join at p0358: …alies, the car-|bonates, the ac… (hyphen removed; check)
+            - (and 10 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0042: closing ” with no opening “: 'We are continually learning in this world, and I am really d'
+            - p0260: unclosed “ (next block does not continue quotation): '“Fancy the Wonner for a Company. Doesn’t it amuse you, madam'
+            - p0314: unclosed “ (next block does not continue quotation): '“Sparcoe is my name. Sparcoe, of “Sparcoe & Bland Westminste'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - abbe: abbe (p0355); abbé (p0352)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (11)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0029: “betime” — “betimes” is common (56; a letter dropped or transposed?)
+            - p0036: “andsomely” — “handsomely” is common (219; a letter dropped or transposed?)
+            - p0074: “farmin” — “farming” is common (89; a letter dropped or transposed?)
+            - p0157: “saulting” — “saluting” is common (90; a letter dropped or transposed?)
+            - p0158: “financer” — “financier” is common (72; a letter dropped or transposed?)
+            - p0169: “wheres” — “whereas” is common (330; a letter dropped or transposed?)
+            - p0187: “bulled” — “bullied” is common (43; a letter dropped or transposed?)
+            - p0187: “beared” — “bearded” is common (153; a letter dropped or transposed?)
+            - p0192: “ospitality” — “hospitality” is common (612; a letter dropped or transposed?)
+            - p0354: “terme” — “termed” is common (420; a letter dropped or transposed?)
+            - p0383: “philosophie” — “philosophic” is common (120)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (7)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …acramento Valley in California, and London’s financial and criminal underworld.…
+            - book.json summary: …nies and his son Tom’s schemes, Kerman loses his fortune and travels to Californi…
+            - book.json summary: …tric undertaker Henry Brayford, setting the stage for Kerman and Decker’s return to L…
+            - book.json notes_on_text: … corrections against the scans, then proofread independently by Gemini Flash and verified by blind Pr…
+            - book.json notes_on_text: …ook IX, wrong-sort punctuation, and missing or stray quotation mark…
+            - book.json notes_on_text: …rinted folio on p. 316 (p0336), regional British and French-accented dial…
+            - book.json notes_on_text: …h and French-accented dialogue, and the edition’s mixed American and British spellings ar…
+[ look (9)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0144: “left His” in …all wrong; that God has left His beautiful world to…
+            - p0144: “lifts His” in …its fate, and no longer lifts His hand to protec…
+            - p0246: “want His” in …ther’s hearing. We shall want His aid before lo…
+            - p0247: “show His” in …taxing head or heart to show His contempt for it. W…
+            - p0251: “if He” in …tempest. And it seems as if He was about to…
+            - p0277: “is He” in …trength for our work; it is He who hath  ;…
+            - p0279: “might He” in …and to them that have no might He increaseth strength.…
+            - p0288: “forth His” in …if it please God to put forth His hand to your r…
+            - p0335: “do His” in …m business. I’m going to do His work.”…
+[ look (3)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0026: “cash. it” in …unk name, fame, and cash. it, some friends…
+            - p0157: “fi. fas” in …palaces and bin in fi. fas. and ca. sas.…
+            - p0157: “ca. sas” in …bin in fi. fas. and ca. sas. for thousands…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0053→p0054: …“As the grave.” | “The grave, cousin;…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: cruel-london-hatton v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, quote-balance 3, accents 1, rare-forms 11, serial-commas 7, missing-stop 9, lowercase-after-stop 3, catchwords 1 — tools@7c5a1ae8d 2026-12-27
