@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 225]]"}
-{"find": "A BANKER OF BANKERSVILLE, 225\n\n", "replace": ""}
-{"find": "something? NHasn’t the", "replace": "something? Hasn’t the"}
-{"find": "“Yes, he has, but—”’", "replace": "“Yes, he has, but—”"}
-{"find": "“But he must!”", "replace": "“But he <i>must!</i>”"}
-{"find": "going tosay.", "replace": "going to say."}
-{"find": "neither ‘stirred.", "replace": "neither stirred."}

@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\n250 A BANKER OF BANKERSVILLE.\n\nbe recaptured ?—you", "replace": "[[page 250]]\n\n[[cont]] be recaptured?—you"}
-{"find": "“T hope he will,”", "replace": "“I hope he will,”"}
-{"find": "after alittle pause;", "replace": "after a little pause;"}
-{"find": "“Tt’s short,”", "replace": "“It’s short,”"}
-{"find": "“Can any good song come out of the West? Has the bard of the fields and the prairies been born? Oh, who sings the wheat? and who has expressed The music of grass and the rapture of corn?\n\n“Ts the lyrist of Nature a lad at his plow, With his feet brown and bare and his straw hat all torn? Or is it the bonny girl milking her cow Shall trill us the score of the grass and the corn?", "replace": "<verse>\n“Can any good song come out of the West?\nHas the bard of the fields and the prairies been born?\nOh, who sings the wheat? and who has expressed\nThe music of grass and the rapture of corn?\n\n“Is the lyrist of Nature a lad at his plow,\nWith his feet brown and bare and his straw hat all torn?\nOr is it the bonny girl milking her cow\nShall trill us the score of the grass and the corn?\n</verse>"}

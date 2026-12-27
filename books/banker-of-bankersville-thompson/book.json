@@ -1,0 +1,67 @@
+{
+ "id": "banker-of-bankersville-thompson",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "A Banker of Bankersville",
+ "subtitle": "A Novel",
+ "short_title": "A Banker of Bankersville",
+ "authors": [
+  {
+   "name": "Maurice Thompson",
+   "sort": "Thompson, Maurice",
+   "born": 1844,
+   "died": 1901
+  }
+ ],
+ "place": "New York",
+ "publisher": "Cassell & Company, Limited",
+ "year": 1886,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Indiana (Bankersville)",
+ "period": "1880s",
+ "subjects": [
+  "Indiana",
+  "banking",
+  "lawyers",
+  "speculation",
+  "small-town life"
+ ],
+ "summary": "Maurice Thompson (1844–1901), an Indiana lawyer and writer, sets A Banker of Bankersville in a growing county-seat town on the Wabash River in the 1880s. Louis Milford, a reserved young attorney from Georgia with literary ambitions, forms a law partnership with Chester Lawson, an enterprising newcomer who joins the local banker McGinnis in real-estate, bond, and grain speculation. Both partners court Marian Wilton, the college president’s daughter, while Milford prosecutes a local murder trial and Sarah Anna Crabb runs the town newspaper. When McGinnis’s speculations collapse in Chicago and trigger a bank run in Bankersville, Lawson faces indictment and flight, leaving Milford to reckon with the consequences of their partnership.",
+ "source": {
+  "ia_identifier": "bankerofbankersv00thom",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   329
+  ]
+ },
+ "omitted_from_reading": "None of the printed text pages are omitted; only blank flyleaves, library bookplates, and plain library binding covers are left out.",
+ "notes_on_text": [
+  "Seventeen unmistakable printer’s errors (line-break syllable stutters, turned or wrong letters, a stray hyphen, stray periods, misplaced paragraph-ending commas, and missing or single closing quotation marks) have been corrected and marked in the JSON.",
+  "Because direct drafting hit an automated recitation filter on body text, the 315 body pages (p0009–p0323) were initially drafted using local Tesseract OCR proofread line by line against the scan images with Gemini Pro JSONL corrections, then independently proofread by Gemini Flash and adjudicated by a fresh Gemini Pro pass.",
+  "Original dialect spellings and period forms (including “every body,” “any thing,” “clew,” “pretence,” “ingulfed,” and “stainèd”) are retained as printed."
+ ],
+ "keep_hyphens": [
+  "p0133",
+  "p0149"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication",
+   "title": "Dedication"
+  }
+ ]
+}

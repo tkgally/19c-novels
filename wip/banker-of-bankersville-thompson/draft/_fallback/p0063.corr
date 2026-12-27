@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 63]]"}
-{"find": "A BANKER OF BANKERSVILLE. 63\n\ngoing very", "replace": "[[cont]]going very"}
-{"find": "“Oh, she zs just charming,”", "replace": "“Oh, she <i>is</i> just <i>charming</i>,”"}
-{"find": "“and she is so intellectual,", "replace": "“and she is <i>so</i> intellectual,"}
-{"find": "Boston school and. a tour abroad.", "replace": "Boston school and a tour abroad."}
-{"find": "before to-night,’ Lawson exclaimed;", "replace": "before to-night,” Lawson exclaimed;"}
-{"find": "“Ves, I squandered", "replace": "“Yes, I squandered"}
-{"find": "your short-\n\n”\n\ncomings in Paris, and", "replace": "your shortcomings in Paris, and——”"}
