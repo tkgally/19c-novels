@@ -6748,6 +6748,230 @@
    "period": "Early 20th century (c. 1900s)",
    "status": "queued",
    "eligibility": "Checked 2026-12-26: original English novel published in 1908 (Boston and New York: Houghton, Mifflin Company, 1 vol.; Clara Louise Burnham, 1854–1927; frontispiece by Harrison Fisher, 1875/1877–1934). Complete 500 ppi Boston Public Library scan on Internet Archive (leavenoflovenove00burn_0: 362 leaves, _jp2.zip present, _scandata.xml shows 0 Delete leaves, continuous printed pages 2–341, zero gaps; _djvu.txt sampled mid-book confirms readable English prose). Not in Project Gutenberg (/tmp/pg_catalog.csv; PG #52908 only lists it in an ad), Standard Ebooks, English Wikisource, Faded Page (0 showbook links), A Celebration of Women Writers, or Penn Online Books Page (0 matches). Open Library (OL1794431W) and web search show only the 1908 Houghton Mifflin edition, a 1994 microform record, and Kessinger POD scan reprints, no post-1914 trade/scholarly print edition or free digital reading text. Quoted-phrase search confirms no free online text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "involuntary-inconstant-anon",
+   "title": "The Involuntary Inconstant; or, The History of Miss Francfort: A Novel",
+   "author": "Anonymous [By the Editor of The Fatal Compliance]",
+   "year": 1772,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-involuntary-inconsta_1772_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-involuntary-inconsta_1772_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-involuntary-inconsta_1772_2"
+    }
+   ],
+   "images": 448,
+   "setting": "English country estates and London",
+   "period": "Late 18th century (1770s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English epistolary novel published anonymously (“By the Editor of The Fatal Compliance”) in 1772 (London: Printed for T. Jones and B. Jones, 2 vols., first ed.). Complete, crisp 800 ppi Internet Archive scans of both volumes with _jp2.zip (bim_eighteenth-century_the-involuntary-inconsta_1772_1: 219 images, pp. [1]–205 “END OF THE FIRST VOLUME” plus T. Jones catalogue, single auto-numbered folio slip at p. 171→172 verified continuous by catchword in _djvu.txt; _2: 229 images, pp. [1]–222 ending cleanly before T. Jones catalogue, zero scandata gaps, zero Delete leaves; sample page visually verified sharp). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, Chawton House, or Google quoted-phrase searches (“Sir Gregory Francfort” / “narrow paths of security”). Web and Open Library searches show no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "strangers-norris",
+   "title": "The Strangers: A Novel",
+   "author": "Mrs. Norris",
+   "year": 1806,
+   "volumes": 3,
+   "ia": "strangersnovelin01norr",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "strangersnovelin01norr"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "strangersnovelin02norr"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "strangersnovelin03norr"
+    }
+   ],
+   "images": 1122,
+   "setting": "English provincial estates and London",
+   "period": "Early 19th century (c. 1800s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English novel published in 1806 (London: Printed by W. Glendinning and published for the author by Vernor, Hood, and Sharpe, 3 vols., first ed.; by Mrs. Norris, author of Second Love). Complete UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (strangersnovelin01norr: 346 images at 500 ppi, preface + text pp. [1]–306 “END OF VOL. I.”; 02norr: 394 images at 500 ppi, pp. [1]–376 “END OF VOL. II.”, internal scandata Delete pairs at leaves 82–83 and 370–371 verified between consecutive printed pp. 69→70 and 355→356; 03norr: 382 images at 400 ppi, pp. [1]–364 “THE END.”; zero body pagination gaps). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, VWWP, Chawton House, or Google quoted-phrase searches. Web and Open Library searches show no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "guerrilla-chief-parker",
+   "title": "The Guerrilla Chief: A Novel",
+   "author": "Emma Parker",
+   "year": 1815,
+   "volumes": 3,
+   "ia": "guerrillachiefno01park",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "guerrillachiefno01park"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "guerrillachiefno02park"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "guerrillachiefno03park"
+    }
+   ],
+   "images": 1044,
+   "setting": "England (Weymouth and Edenvale) and Spain",
+   "period": "Early 19th century (Peninsular War, c. 1808–1814)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English novel published in 1815 (London: Printed for William Lindsell by J. F. Dove, 3 vols., first ed.; Emma Parker, fl. 1809–1817). Complete 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (guerrillachiefno01park: 382 images, pp. [1]–366 “END OF VOL. I.”; 02park: 318 images, pp. [1]–302 “END OF VOL. II.”; 03park: 344 images, pp. [1]–328 “THE END.”; zero scandata pagination gaps, all internal Delete pairs verified in _scandata.xml between consecutive printed page numbers). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, VWWP, Chawton House, or Google quoted-phrase searches (“Weymouth sands” / “De L’Arevalo”). Web and Open Library searches show only the 1815 edition and modern POD scan replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "at-home-burdett",
+   "title": "At Home: A Novel",
+   "author": "Mrs. C. D. Burdett",
+   "year": 1828,
+   "volumes": 3,
+   "ia": "athomenovel01burd",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "athomenovel01burd"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "athomenovel02burd"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "athomenovel03burd"
+    }
+   ],
+   "images": 1008,
+   "setting": "West of England (Fairton and Ellesmere Park) and London",
+   "period": "1820s (late Regency)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English silver-fork novel published anonymously (“By the Author of English Fashionables Abroad”) in 1828 (London: Henry Colburn, 3 vols., first ed.; drop-head title “English Fashionables at Home”; by Mrs. C. D. Burdett). Complete 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (athomenovel01burd: 316 images, pp. [1]–300 “END OF VOL. I.”; 02burd: 316 images, pp. [1]–300 “END OF VOL. II.”, internal Delete pair leaves 306–307 verified between pp. 297→298; 03burd: 376 images, pp. [1]–359 “THE END.”; zero pagination gaps in scandata or page_numbers.json). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, VWWP, Chawton House, or Google quoted-phrase searches (“pleasant village of Fairton”). Web and Open Library searches show no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "wynville-madden",
+   "title": "Wynville; or, Clubs and Coteries: A Novel",
+   "author": "Daniel Owen Madden",
+   "year": 1852,
+   "volumes": 3,
+   "ia": "wynvilleorclubsc01madd",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "wynvilleorclubsc01madd"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "wynvilleorclubsc03madd"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "wynvilleorclubsc02madd"
+    }
+   ],
+   "images": 996,
+   "setting": "London (political clubs and the Haymarket) and English country estates (Kingsleigh and Mowbray’s Court)",
+   "period": "Mid-19th century (c. 1840s–1850s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English political and society novel published anonymously (“By the Author of ‘The Age of Pitt and Fox’”) in 1852 (London: Charles J. Skeet, 3 vols., first ed.; by Daniel Owen Madden, 1815–1859). Complete 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (note IA identifier swap verified on title pages and endings: Vol. I = wynvilleorclubsc01madd, 336 images, dedication + preface + text pp. [1]–311 “END OF VOL. I.”; Vol. II = wynvilleorclubsc03madd, 318 images, pp. [1]–300 “END OF VOL. II.”; Vol. III = wynvilleorclubsc02madd, 342 images, pp. [1]–323 “THE END.”; zero pagination gaps in scandata or page_numbers.json). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, VWWP, or Google quoted-phrase searches (“Miss Lucy Dormer” / “Gaspar Cleveland”); Penn Online Books Page links only to HathiTrust page images. Web and Open Library searches show only the 1852 edition and General Books / British Library Microsoft POD replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "birch-dene-westall",
+   "title": "Birch Dene: A Novel",
+   "author": "William Westall",
+   "year": 1889,
+   "volumes": 3,
+   "ia": "birchdenenovel01west",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "birchdenenovel01west"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "birchdenenovel02west"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "birchdenenovel03west"
+    }
+   ],
+   "images": 986,
+   "setting": "London (Newgate and Paternoster Row) and Lancashire (Birch Dene cotton mill and Manchester)",
+   "period": "Early 19th century (early industrial factory era)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English historical/industrial novel published in 1889 (London: Ward and Downey, 3 vols., first ed.; William Westall, 1835–1903). Complete 400 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (birchdenenovel01west: 332 images, Contents + Ch. I–XXII pp. [1]–310 “END OF VOL. I.”; 02west: 324 images, Contents + Ch. I–XVII pp. [1]–302 “END OF VOL. II.”; 03west: 330 images, Contents + Ch. I–XIX pp. [1]–307 “THE END.”; zero pagination gaps in scandata or page_numbers.json, only front/end blank Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks (lists Westall only as a translator of Korolenko), English Wikisource, Faded Page, Penn Online Books Page, VWWP, or Google quoted-phrase searches (“Solomon Slow” / “never forgive my father for being called Slow”). Web and Open Library searches show only the 1889 edition and Hansebooks / British Library Microsoft POD replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "when-leaves-were-green-hodges",
+   "title": "When Leaves Were Green: A Novel",
+   "author": "Sydney Hodges",
+   "year": 1896,
+   "volumes": 3,
+   "ia": "whenleavesweregr01hodg",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "whenleavesweregr01hodg"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "whenleavesweregr02hodg"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "whenleavesweregr03hodg"
+    }
+   ],
+   "images": 792,
+   "setting": "England (Cornwall, Lupton, and London) and Switzerland (Zermatt)",
+   "period": "1890s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English novel published in 1896 (London: Chatto & Windus, 3 vols., first ed.; Sydney Hodges, 1829–1900). Complete 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (whenleavesweregr01hodg: 256 images, Dedication + Contents + text pp. [1]–236 “END OF VOL. I.”; 02hodg: 266 images, Contents + text pp. [1]–247 “END OF VOL. II.”; 03hodg: 270 images, Contents + text pp. [1]–252 “THE END.”, internal Delete pair leaves 58–59 verified between consecutive printed pp. 47→48; zero pagination gaps in scandata or page_numbers.json). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, VWWP, or Google quoted-phrase searches (“D’Eyncourt’s line of life” / “Laura Byng”). Web and Open Library searches show only the 1896 edition and Hansebooks POD replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "taken-by-siege-gilder",
+   "title": "Taken by Siege: A Novel",
+   "author": "Jeannette L. Gilder",
+   "year": 1897,
+   "volumes": 1,
+   "ia": "takenbysiegenove00gild",
+   "images": 312,
+   "setting": "New York City (newspaper offices, West Eleventh Street, and the Academy of Music)",
+   "period": "1880s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English novel first serialized in Lippincott’s Magazine and published anonymously in 1886 (copyright 1886, Lippincott), here in the 1897 signed Charles Scribner’s Sons edition with author’s Prefatory Note dated September 1897 (New York: Charles Scribner’s Sons, 1 vol.; Jeannette Leonard Gilder, 1849–1916). Complete, crisp 650 ppi UIUC scan on Internet Archive (takenbysiegenove00gild: 312 images, _jp2.zip present, Dedication + Prefatory Note pp. iii–iv + text pp. [1]–294 “THE END”, zero scandata or page_numbers.json gaps, zero Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or A Celebration of Women Writers; Google quoted-phrase searches (“Rush Hurlstone”) find only 1886–1889 magazine/newspaper archive scans, no free digital reading edition and no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "promoters-smith",
+   "title": "The Promoters: A Novel Without a Woman",
+   "author": "William Hawley Smith",
+   "year": 1904,
+   "volumes": 1,
+   "ia": "cu31924022180487",
+   "images": 390,
+   "setting": "Midwestern United States and New York",
+   "period": "Early 20th century (c. 1900s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English satirical speculative-finance novel published in 1904 (Chicago, New York, London: Rand, McNally & Company, 1 vol., illustrated by John Clitheroe Gilbert; William Hawley Smith, 1845–1922). Complete, crisp 300 ppi Cornell University Library scan on Internet Archive (cu31924022180487: 390 images, _jp2.zip present, zero scandata Delete leaves, frontispiece + Ch. I–XXV pp. [7]–367 ending cleanly “The firm of Ketchum and Markham is still doing business at the old stand.”; sample page visually verified sharp). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or Google quoted-phrase searches (“firm of Ketchum and Markham is still doing business”); Penn Online Books Page links only to HathiTrust page images. Web and Open Library searches show only the 1904 Rand McNally edition and Wildside Press facsimile / Kessinger POD scan replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "creeping-tides-jordan",
+   "title": "The Creeping Tides: A Romance of an Old Neighborhood",
+   "author": "Kate Jordan",
+   "year": 1913,
+   "volumes": 1,
+   "ia": "creepingtidesrom00verm",
+   "images": 376,
+   "setting": "New York City (Greenwich Village)",
+   "period": "Early 20th century (c. 1910s, with Philippine–American War backstory)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-27: original English novel published in 1913 (Boston: Little, Brown, and Company, 1 vol., with frontispiece by Lucius Wolcott Hitchcock; Kate Jordan [Vermilye], 1862–1926). Complete, crisp 300 ppi Thomas Fisher Rare Book Library (University of Toronto) scan on Internet Archive (creepingtidesrom00verm: 376 images, _jp2.zip present, _page_numbers.json and _scandata.xml show continuous printed pages 2–354 with zero gaps and zero Delete leaves, ending cleanly “THE END.”; sample page visually verified sharp). Not in Project Gutenberg (pg_catalog.csv; PG #79913 hosts only her later 1921 novel The Next Corner), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase searches (“Miss Onderdonk” / “out of my advertisement to rent my rooms”). Web and Open Library searches show no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
   }
  ],
  "rejected": [
