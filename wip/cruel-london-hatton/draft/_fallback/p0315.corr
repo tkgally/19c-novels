@@ -1,0 +1,17 @@
+{"find": "[[page ?]]\n\nCRUEL LONDON. 295\n\n", "replace": "[[page 295]]\n\n"}
+{"find": "Pall Mall East,/in the city", "replace": "Pall Mall East, in the city"}
+{"find": "county of Middlesex.” i", "replace": "county of Middlesex.”"}
+{"find": "Mr. Sparooe. I beg you will not detain, me longer than necessary.”;", "replace": "Mr. Sparcoe. I beg you will not detain me longer than necessary.”"}
+{"find": "said Sparcoe; with a smile", "replace": "said Sparcoe, with a smile"}
+{"find": "expect Baron. Nathan; we've been", "replace": "expect Baron Nathan; we’ve been"}
+{"find": "rebuke. J’ll run this off", "replace": "rebuke. I’ll run this off"}
+{"find": "a gift, donatio mortis causa, as the law calls it... Who is", "replace": "a gift, <i>donatio mortis causa</i>, as the law calls it. Who is"}
+{"find": "or Gardner.”; :", "replace": "or Gardner.”"}
+{"find": "“TJ don’t know at present.”", "replace": "“I don’t know at present.”"}
+{"find": "remarked Sparcoe. ‘Ah, yes, read", "replace": "remarked Sparcoe. “Ah, yes, read"}
+{"find": "yesterday in the Telegraph. What", "replace": "yesterday in the <i>Telegraph</i>. What"}
+{"find": "ce am", "replace": "“I am.”"}
+{"find": "“Jn regard to the gift", "replace": "“In regard to the gift"}
+{"find": "I want the lady: to think", "replace": "I want the lady to think"}
+{"find": "« She is to think this money", "replace": "“She is to think this money"}
+{"find": "SOiVes si", "replace": "“Yes.”"}

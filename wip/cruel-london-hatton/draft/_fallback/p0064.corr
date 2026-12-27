@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n44 CRUEL LONDON.\n\n", "replace": "[[page 44]]\n\n"}
+{"find": "the conversation. ©”", "replace": "the conversation."}
+{"find": "“Tm coming, tell him. “‘Good-by for the present, Jane. Tm going to London", "replace": "“I’m coming, tell him. Good-by for the present, Jane. I’m going to London"}
+{"find": "pressed her hand_ upon her breast as the door closed and left her alone. “It was well for her’ that. tears came to her relief. “While she sat. rocking herself to and fro, and sobbing ‘as if her“heart were breaking,", "replace": "pressed her hand upon her breast as the door closed and left her alone. It was well for her that tears came to her relief. While she sat rocking herself to and fro, and sobbing as if her heart were breaking,"}
+{"find": "“My dearsir,”", "replace": "“My dear sir,”"}
+{"find": "gentleman as. knows", "replace": "gentleman as knows"}
+{"find": "“J would, indeed.", "replace": "“I would, indeed."}
+{"find": "company to'London, and’if I’m rough,", "replace": "company to London, and if I’m rough,"}
+{"find": "BOOK II\n\ni CHAPTER II.\n\nMR. JOHN KERMAN COMMENCES #IS LONDON EDUCATION. ’ Wat a wonderful world it was, this London of which Jack Kerman had heard so much! ‘", "replace": "# Book II\n\n# Chapter II.\n[[subtitle]] Mr. John Kerman Commences His London Education.\n\nW<sc>hat</sc> a wonderful world it was, this London of which Jack Kerman had heard so much!"}
+{"find": "paved with gold. ~ They were ablaze with shops full’of wonders of wealth!/°How splendid it isto be rich! Aladdin did ‘not enjoy his newly-discovered power more than Squire Kerman did. ‘The Sleafords ‘called him Squiresthe Lincolnshire Squire,", "replace": "paved with gold. They were ablaze with shops full of wonders of wealth. How splendid it is to be rich! Aladdin did not enjoy his newly-discovered power more than Squire Kerman did. The Sleafords called him Squire—the Lincolnshire Squire."}

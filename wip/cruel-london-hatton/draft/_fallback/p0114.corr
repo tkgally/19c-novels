@@ -1,0 +1,11 @@
+{"find": "[[page ?]]\n\n94 CRUEL LONDON.\n\n", "replace": "[[page 94]]\n\n"}
+{"find": "“That’s London, suppose,”", "replace": "“That’s London, I suppose,”"}
+{"find": "said, Mr.Sleaford.”", "replace": "said, Mr. Sleaford.”"}
+{"find": "be back by now.” ‘", "replace": "be back by now.”"}
+{"find": "walked to the window. ‘Always to be", "replace": "walked to the window. “Always to be"}
+{"find": "“Ts Kerman in?”", "replace": "“Is Kerman in?”"}
+{"find": "“Ffollo!’ he said,", "replace": "“Hollo!” he said,"}
+{"find": "pinched his son’s arm,\n", "replace": "pinched his son’s arm.\n"}
+{"find": "And Mrs, Kester,", "replace": "And Mrs. Kester,"}
+{"find": "to the réception next", "replace": "to the reception next"}
+{"find": "“Oh, ‘yes; we expect quite a shooting-party on the first,” said Jane. ;", "replace": "“Oh, yes; we expect quite a shooting-party on the first,” said Jane."}

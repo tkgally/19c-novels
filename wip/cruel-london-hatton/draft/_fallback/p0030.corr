@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n10 CRUEL LONDON.\n\nclosed", "replace": "[[page 10]]\n\n[[cont]] closed"}
+{"find": "in city and suburb. :", "replace": "in city and suburb."}
+{"find": "was “at home.” '", "replace": "was “at home.”"}
+{"find": "winter was coming on. :", "replace": "winter was coming on."}
+{"find": "“Oh, the master’s: arranged that,”", "replace": "“Oh, the master’s arranged that,”"}
+{"find": "_ “Has he?” said Mrs, Sleaford,", "replace": "“Has he?” said Mrs. Sleaford,"}
+{"find": "if you'll go there at. once, Pll attend ye, ma’am: and it will be best to have a brougham, and [Pll be sitting", "replace": "if you’ll go there at once, I’ll attend ye, ma’am: and it will be best to have a brougham, and I’ll be sitting"}
+{"find": "fetch the pgoanen in an hour, and Miss Emily and myself will be rea ver", "replace": "fetch the brougham in an hour, and Miss Emily and myself will be ready.”"}
+{"find": "said Mr. Slea- See toasting his", "replace": "said Mr. Sleaford, jun, toasting his"}
+{"find": "“TI wish he were not", "replace": "“I wish he were not"}

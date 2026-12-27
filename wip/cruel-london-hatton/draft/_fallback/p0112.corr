@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n92 CRUEL LONDON.\n\n", "replace": "[[page 92]]\n\n"}
+{"find": "«“Yes, that’s true,”", "replace": "“Yes, that’s true,”"}
+{"find": "“'That’s next week,”", "replace": "“That’s next week,”"}
+{"find": "understand. ‘My dear, this is", "replace": "understand. “My dear, this is"}
+{"find": "reception te celebrate", "replace": "reception to celebrate"}
+{"find": "Miss Crosby has been travelling. So good of her to comehere. Family party. Patty will be pleased, and!", "replace": "“Miss Crosby has been travelling. So good of her to come here. Family party. Patty will be pleased, and——”"}
