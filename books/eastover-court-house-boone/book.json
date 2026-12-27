@@ -1,0 +1,97 @@
+{
+ "id": "eastover-court-house-boone",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "Eastover Court House",
+ "subtitle": "A Novel",
+ "short_title": "Eastover Court House",
+ "authors": [
+  {
+   "name": "Henry Burnham Boone",
+   "sort": "Boone, Henry Burnham"
+  },
+  {
+   "name": "Kenneth Brown",
+   "sort": "Brown, Kenneth",
+   "born": 1868
+  }
+ ],
+ "place": "New York and London",
+ "publisher": "Harper & Brothers",
+ "year": 1901,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Rural Virginia",
+ "period": "c. 1900",
+ "subjects": [
+  "Virginia",
+  "country life",
+  "horse racing",
+  "courtship",
+  "post-Civil War South"
+ ],
+ "summary": "Set in rural Virginia around the turn of the twentieth century, the novel centers on Hugh Carrington, a young tobacco planter struggling with inherited debts, local politics, and horse racing at Eastover Court House. His neighbors include his English tenant Maude, the aging politician General Tazewell, Tazewell’s restless young wife Fairfax, and the general’s niece Nannie. Across twenty-six chapters, Carrington’s entanglement with Fairfax, a confrontation over stolen corn and plantation labor, a county steeplechase, and General Tazewell’s sudden death reshape the households around the courthouse town and force Carrington to reconsider his obligations, his estate, and his future.",
+ "source": {
+  "ia_identifier": "eastovercourthou00boon",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   12,
+   332,
+   333,
+   334,
+   335,
+   336,
+   337,
+   338,
+   339,
+   340,
+   341
+  ]
+ },
+ "omitted_from_reading": "The publisher’s series note and the final advertisement leaf are in the JSON only.",
+ "notes_on_text": [
+  "Because direct drafting triggered automated recitation blocks on body pages (p0013–p0014 and p0034–p0039), all 319 body and advertisement leaves (p0013–p0331) were transcribed via the project’s OCR fallback pipeline: local Tesseract OCR against the 500 ppi Boston Public Library scan, Gemini Pro JSONL corrections against every page image, a full independent Gemini Flash second-pass proofread, blind Gemini Pro judging of disagreements, and magnified scan-crop checks."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Series note"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0011",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0331",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Publisher’s advertisement"
+  }
+ ]
+}
