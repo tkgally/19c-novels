@@ -6675,8 +6675,9 @@
    "images": 352,
    "setting": "New York City",
    "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-26: original English novel published in 1868 (New York: G. W. Carleton & Co., 1 vol.; Richard Burleigh Kimball, 1816–1892). Complete 500 ppi University of California Libraries / CDL scan on Internet Archive (henrypowersbanke00kimbrich: 352 images, _jp2.zip present, _page_numbers.json shows 348 leaves with continuous printed pages 15–335 and zero pagination gaps; _djvu.txt sampled mid-book confirms readable English prose). Not in Project Gutenberg (/tmp/pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page (0 showbook links), or Penn Online Books Page (0 matches). Open Library (OL4871797W) and web search show only 1868 editions (Carleton / Tauchnitz), microforms, Google Play scan, and POD scan replicas (Forgotten Books), no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-26: original English novel published in 1868 (New York: G. W. Carleton & Co., 1 vol.; Richard Burleigh Kimball, 1816–1892). Complete 500 ppi University of California Libraries / CDL scan on Internet Archive (henrypowersbanke00kimbrich: 352 images, _jp2.zip present, _page_numbers.json shows 348 leaves with continuous printed pages 15–335 and zero pagination gaps; _djvu.txt sampled mid-book confirms readable English prose). Not in Project Gutenberg (/tmp/pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page (0 showbook links), or Penn Online Books Page (0 matches). Open Library (OL4871797W) and web search show only 1868 editions (Carleton / Tauchnitz), microforms, Google Play scan, and POD scan replicas (Forgotten Books), no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+   "started": "2026-12-27"
   },
   {
    "slug": "cruel-london-hatton",
