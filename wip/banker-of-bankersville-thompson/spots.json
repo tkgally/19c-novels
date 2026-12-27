@@ -1,0 +1,262 @@
+{
+ "p0005": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "CASSELL & COMPANY, <sc>Limited</sc>",
+   "replace": "CASSELL & COMPANY, LIMITED",
+   "draft": " & COMPANY, <sc>Limited</sc>",
+   "verified": " & COMPANY, LIMITED",
+   "context": "SEE GIRL,” “BY-WAYS AND BIRD-NOTES,” ETC., ETC. ⏎  ⏎ [[center]] CASSELL & COMPANY, <sc>Limited</sc> ⏎  ⏎ [[center]] 739 & 741 <sc>Broadway, New York</sc> ⏎ "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "739 & 741 <sc>Broadway, New York</sc>",
+   "replace": "739 & 741 BROADWAY, NEW YORK",
+   "draft": "739 & 741 <sc>Broadway, New York</sc>",
+   "verified": "739 & 741 BROADWAY, NEW YORK",
+   "context": "C., ETC. ⏎  ⏎ [[center]] CASSELL & COMPANY, LIMITED ⏎  ⏎ [[center]] 739 & 741 <sc>Broadway, New York</sc> ⏎ "
+  }
+ ],
+ "p0009": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "rendered it impospossible for even",
+   "replace": "rendered it impossible for even",
+   "draft": "red it impospossible for ev",
+   "verified": "red it impossible for ev",
+   "context": " flies, when in fact the closely-screened windows and doors rendered it impospossible for even a gnat to trespass on the quiet neatness of her well-spread"
+  }
+ ],
+ "p0027": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "cry sales as well",
+   "replace": "cry-sales as well",
+   "draft": "cry sales as wel",
+   "verified": "cry-sales as wel",
+   "context": "ve a sale I hope you’ll use your influence fer me. I try to cry sales as well and as low as any of ’em.” ⏎  ⏎ Milford shook off the man’s han"
+  }
+ ],
+ "p0032": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "able to get",
+   "replace": "able. to get",
+   "draft": "able to get",
+   "verified": "able. to get",
+   "context": "tor. ⏎  ⏎ “I thought you might know of some way by which I’d be able to get a job, or may be you could lend me twenty-five dollars for "
+  }
+ ],
+ "p0056": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>pince.nez</i>",
+   "replace": "<i>pince-nez</i>",
+   "draft": "<i>pince.nez</i>",
+   "verified": "<i>pince-nez</i>",
+   "context": "editor of the <i>Scar</i> came in, with his shrewd face and <i>pince.nez</i> eye-glasses, to hold the interview, and Lawson boldly asser"
+  }
+ ],
+ "p0059": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "that state of mind",
+   "replace": "that stàte of mind",
+   "draft": "that state of mind",
+   "verified": "that stàte of mind",
+   "context": "of his, Milford’s, destiny. Of course, all this belonged to that state of mind which follows relief from a great strain, and which precede"
+  }
+ ],
+ "p0069": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "opal-eyeglassed",
+   "replace": "opal-eye-glassed",
+   "draft": "opal-eyeglassed",
+   "verified": "opal-eye-glassed",
+   "context": "ters of the country. Nomads of the press, those optimistic, opal-eyeglassed, always welcome correspondents, wrote long letters to the m"
+  }
+ ],
+ "p0079": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "piece. of",
+   "replace": "piece of",
+   "draft": "piece. of",
+   "verified": "piece of",
+   "context": "ing phraseology.” ⏎  ⏎ “Not at all,” said Milford. “It’s an old piece. of stage property. The lawyers are scarcely willing to forego "
+  }
+ ],
+ "p0087": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "matured-into",
+   "replace": "matured into",
+   "draft": "matured-into",
+   "verified": "matured into",
+   "context": "htful, earnest, conscientious youth, this impression, as it matured-into conviction, troubled him greatly. In his heart the feeling "
+  }
+ ],
+ "p0099": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "apologies.”",
+   "replace": "apologies.’”",
+   "draft": "apologies.”",
+   "verified": "apologies.’”",
+   "context": "ne passage by my unopportune appearance? I offer a thousand apologies.” ⏎  ⏎ “I was just going to sing for Mr. Lawson,” she quickly res"
+  }
+ ],
+ "p0122": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "keen sensitiveness to",
+   "replace": "keen sensitiveness. to",
+   "draft": "ensitiveness to",
+   "verified": "ensitiveness. to",
+   "context": " the vulgar and malicious things, he could not get rid of a keen sensitiveness to their poison. ⏎  ⏎ Milford had written within the past year sev"
+  }
+ ],
+ "p0131": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "for, in response",
+   "replace": "for, in. response",
+   "draft": "for, in response",
+   "verified": "for, in. response",
+   "context": "[[page 131]] ⏎  ⏎ [[cont]]desired to say a great deal more, for, in response to a hint of something quite insistent and earnest in her v"
+  }
+ ],
+ "p0149": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>My dear Miss Crabb</sc>:",
+   "replace": "<sc>My Dear Miss Crabb</sc>:",
+   "draft": "<sc>My dear Miss Cra",
+   "verified": "<sc>My Dear Miss Cra",
+   "context": "ad as follows: ⏎  ⏎ <blockquote> ⏎ [[right]] <sc>New York</sc>—— ⏎ “<sc>My dear Miss Crabb</sc>: ⏎ “My thanks are due you for allowing me to see your story, a"
+  }
+ ],
+ "p0168": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "I suppose the",
+   "replace": "I supposc the",
+   "draft": "I suppose the",
+   "verified": "I supposc the",
+   "context": "n Wilton. ⏎  ⏎ “Man! What has a man got to do with it? Oh, yes, I suppose the editor is a man, for that matter.” ⏎  ⏎ “Ah, it is literary ins"
+  }
+ ],
+ "p0171": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "degree, at least?",
+   "replace": "degree, at least?”",
+   "draft": "e, at least?",
+   "verified": "e, at least?”",
+   "context": "n every thing, I believe.” ⏎  ⏎ “Yes, we all do, don’t we, to a degree, at least? ⏎  ⏎ “Do you?” he inquired quickly. Unconsciously, perhaps, the"
+  }
+ ],
+ "p0186": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "known far and",
+   "replace": "known ‘far and",
+   "draft": "known far and",
+   "verified": "known ‘far and",
+   "context": "ich he had been condemned. ⏎  ⏎ About this time, Mrs. Goodword, known far and wide as the Woman Evangelist, came to Bankersville to begin"
+  }
+ ],
+ "p0201": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to go and do right",
+   "replace": "to go .and do right",
+   "draft": "to go and do right",
+   "verified": "to go .and do right",
+   "context": "ink they’ll want to do any thing more with me. They told me to go and do right and I needn’t fear. They said I suffered enough.” ⏎  ⏎ “Who tol"
+  }
+ ],
+ "p0232": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“But what interest",
+   "replace": "“But whåt interest",
+   "draft": "“But what interest",
+   "verified": "“But whåt interest",
+   "context": "said. “It will render my whole life miserable if I don’t.” ⏎  ⏎ “But what interest have you in a murderer, Marian? It was a cold-blooded, prem"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "will be just,”",
+   "replace": "will be just.”",
+   "draft": "will be just,”",
+   "verified": "will be just.”",
+   "context": " assassination. His conviction was legal and his punishment will be just,” ⏎ "
+  }
+ ],
+ "p0256": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "be as precious to him",
+   "replace": "be as. precious to him",
+   "draft": "be as precious to",
+   "verified": "be as. precious to",
+   "context": "ve with Milford the other morning! She wondered if it could be as precious to him as it was to her. ⏎  ⏎ The preacher began to fling out her arms"
+  }
+ ],
+ "p0258": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "I am happy",
+   "replace": "I aim happy",
+   "draft": "I am happy",
+   "verified": "I aim happy",
+   "context": "glory! Oh, I will praise Him, praise Him, all my life-time! I am happy forever and forever! Glory, glory, glory!” she went on. ⏎  ⏎ “L"
+  }
+ ],
+ "p0273": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "is loved is",
+   "replace": "is lovéd is",
+   "draft": "is loved is",
+   "verified": "is lovéd is",
+   "context": "n the tone of one making a sacred oath. “Who that loves and is loved is always young and beautiful, is always grand and strong.” ⏎  ⏎ J"
+  }
+ ],
+ "p0289": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "excitement subsides,",
+   "replace": "excitement subsides.",
+   "draft": "ent subsides,",
+   "verified": "ent subsides.",
+   "context": "ment, a wave of the under swell gets to the surface and the excitement subsides, ⏎ "
+  }
+ ]
+}

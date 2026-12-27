@@ -4,7 +4,7 @@ IA: `bankerofbankersv00thom` (The Library of Congress; 330 leaves, 300 ppi).
 Eligibility: re-checked 2026-12-27 (vetted 2026-12-26 in `data/queue.json`): 1886 original English novel by Maurice Thompson (1844–1901), complete 300 ppi Library of Congress scan with `_jp2.zip`, no free digital reading edition elsewhere (PG, Standard Ebooks, Wikisource, Faded Page, Penn OBP checked), no post-1914 print edition.
 
 ## Status
-Stage reached: Stage 1 (fetch, prep, full contact-sheet & ink-extent inspection, Drive cache, cover crop) | Next step: Stage 2 (Pro draft transcription, p0005–p0323).
+Stage reached: Stage 3 complete (Flash verify, blind Pro judge, scan-crop audit of all unjudged Flash edits & all 22 judge report items) | Next step: Stage 4 (preflight, observe lists, worddiff, metadata, final preflight PASS).
 
 ## Page map
 - `p0000` colour card & plain library front cover (hidden)
@@ -25,10 +25,16 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`), automated Pi
 - Cover image (`images/cover.jpg`): cropped from full-colour title page `p0005` (plain dark LC library binding on `p0000` has no readable title). Recommended carousel `--kind title`.
 - Chapter openings: bare Roman numerals (`I.` through `XXII.`), with drop-cap initial followed by ALL CAPITALS (`MRS. NORA O’SLAUGHTERY,`, `MILFORD`, `IN`, `WHEN`, `THE`, etc.) — transcribed in ALL CAPITALS (not `<sc>`), per `notes/lessons.md`.
 - Transcription range: `p0005-p0323` (319 leaves; `p0008` is blank).
+- Recitation filter fallback: direct Pro drafting passed on front matter `p0005`–`p0008` (4 pages) and fast-bailed on all three tested body batches (`p0009`–`p0010`, `p0030`–`p0035`, `p0055`–`p0056`). All 315 body pages (`p0009`–`p0323`) were routed cleanly through `tools/ocr_fallback.py` (`OMP_THREAD_LIMIT=1` Tesseract + Gemini Pro JSONL corrections against scans), with 0 skipped patches.
+- Stage 3 Flash markup & judge crop audit: inspected ALL unjudged Flash edits (`p0023` `[[cont]]` removal was wrong -> restored; `p0062` `<i>aplomb</i>` and `p0294` `<i>does</i>` italic removals were wrong -> restored; `p0141` `<i>News</i>,` verified right; `p0084` skipped `flat--it` already normalized to `—`). Inspected all 22 `judge/report.txt` items on 2.5× crops: fixed 3 (`p0009` Tesseract stutter `impospossible` -> `impossible`; `p0032` `able. to` -> `able to`; `p0079` `piece. of` -> `piece of`; both ink specks).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft (direct) | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 4 (`p0005`–`p0008`) | Front matter; body fast-bailed on recitation blocks (`p0009`–`p0010`, `p0030`–`p0035`, `p0055`–`p0056`). |
+| Draft (fallback) | 2026-12-27 | Tesseract + Gemini Pro (`gemini-4-neon-high`) | 315 (`p0009`–`p0323`) | `ocr_fallback.py` JSONL corrections across 13 batches; 0 skipped patches, 0 leftover running heads, 22/22 chapters clean. |
+| Second pass | 2026-12-27 | Gemini Flash (`gemini-3.8-flash-tiered`) | 319 (`p0005`–`p0323`) | Strict 5-page groups across 13 batches; 29 edits applied (9 words, 5 markup, 15 punctuation), 1 skipped (`p0084`), 0 length outliers. |
+| Blind judge | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 22 (24 spots) | `draft`: 19, `verified`: 5. All 22 report items + all 4 unjudged Flash edits checked on 2.5× scan crops; 6 fixes applied to `pages/`. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
