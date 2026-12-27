@@ -1,0 +1,645 @@
+{
+ "p0010": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Dear Brother,",
+   "replace": "Dear Brother;",
+   "draft": "Dear Brother,",
+   "verified": "Dear Brother;",
+   "context": "rom Thomas Francfort, Esq. to Sir Gregory Francfort, Bart. ⏎  ⏎ Dear Brother, ⏎  ⏎ HEAVEN grant that the generous warmth of thy benevolent an"
+  }
+ ],
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "opinion I have formed",
+   "replace": "opinion. I have formed",
+   "draft": "opinion I have form",
+   "verified": "opinion. I have form",
+   "context": "z. the felicity of this young couple, who, according to the opinion I have formed of their inclinations and sentiments, will be no less joyfu"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "say in answer",
+   "replace": "say. in answer",
+   "draft": "say in answer",
+   "verified": "say. in answer",
+   "context": "be no less joyful than grateful on this occasion. All I can say in answer to your kindness concerning my son, is, that if he merited "
+  }
+ ],
+ "p0015": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "engaging daughter.",
+   "replace": "engaging: daughter.",
+   "draft": "engaging daughter.",
+   "verified": "engaging: daughter.",
+   "context": "ring the deepest concern for the loss of your beautiful and engaging daughter. I was so fortunate last night as to be able to rescue her f"
+  }
+ ],
+ "p0017": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "honour me with. Miss",
+   "replace": "honour me with.. Miss",
+   "draft": "our me with. Miss",
+   "verified": "our me with.. Miss",
+   "context": "being interrupted in those commands she would be pleased to honour me with. Miss Francfort approving the ⏎ "
+  }
+ ],
+ "p0021": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "as to hurt either",
+   "replace": "as to. hurt either",
+   "draft": "as to hurt either",
+   "verified": "as to. hurt either",
+   "context": "[[page 18]] ⏎  ⏎ <blockquote> ⏎ [[cont]]as to hurt either myself or her, tho’ I shall pretend to be stunn’d by the fa"
+  }
+ ],
+ "p0022": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "post-chaise. At leisure",
+   "replace": "post-chaise.. At leisure",
+   "draft": "post-chaise. At leisure",
+   "verified": "post-chaise.. At leisure",
+   "context": "[[page 19]] ⏎  ⏎ <blockquote> ⏎ [[cont]]post-chaise. At leisure, thus you may proceed on your journey; and, by the time whe"
+  }
+ ],
+ "p0029": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "for the sake of humanity",
+   "replace": "for the fake of humanity",
+   "draft": "for the sake of human",
+   "verified": "for the fake of human",
+   "context": "lla’s account, that she met with so worthy a protector, but for the sake of humanity also. If this action has brought to light the degeneracy of"
+  }
+ ],
+ "p0052": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Bart. to",
+   "replace": "Bart., to",
+   "draft": "Bart. to",
+   "verified": "Bart., to",
+   "context": "49]] ⏎  ⏎ # Letter IX. ⏎ [[subtitle]] From Sir Gregory Francfort, Bart. to Thomas Francfort, Esq. ⏎  ⏎ Dear Brother, ⏎  ⏎ BEFORE I received yo"
+  }
+ ],
+ "p0059": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Esq. to",
+   "replace": "Esq., to",
+   "draft": "Esq. to",
+   "verified": "Esq., to",
+   "context": "page 56]] ⏎  ⏎ # Letter XI. ⏎ [[subtitle]] From Thomas Francfort, Esq. to Sir Gregory Francfort, Bart. ⏎  ⏎ Dear Brother, ⏎  ⏎ I Doubt not bu"
+  }
+ ],
+ "p0065": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Esq. to",
+   "replace": "Esq., to",
+   "draft": "Esq. to",
+   "verified": "Esq., to",
+   "context": "page 62]] ⏎  ⏎ # Letter XII. ⏎ [[subtitle]] From Felix Francfort, Esq. to Henry Otley, Esq. ⏎  ⏎ I Hardly consider the insensible Otley a"
+  }
+ ],
+ "p0074": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "she would be",
+   "replace": "she, would be",
+   "draft": "she would be",
+   "verified": "she, would be",
+   "context": "of high life, are generally prudes, and I make no doubt but she would be <i>la bergere du monde la plus cruelle</i>, without this ex"
+  }
+ ],
+ "p0094": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Esq. to",
+   "replace": "Esq., to",
+   "draft": "Esq. to",
+   "verified": "Esq., to",
+   "context": "[[page 91]] ⏎  ⏎ # Letter XVIII. ⏎ [[subtitle]] From Henry Otley, Esq. to Felix Francfort, Esq. ⏎  ⏎ I Believe, Francfort, that you commu"
+  }
+ ],
+ "p0097": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "were not irremediable",
+   "replace": "were not irremediable.",
+   "draft": "irremediable",
+   "verified": "irremediable.",
+   "context": " surmise of a thing, which, were it real, it is to be hoped were not irremediable ⏎ "
+  }
+ ],
+ "p0105": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "C. <sc>Francfort</sc>,",
+   "replace": "C. <sc>Francfort</sc>.",
+   "draft": "ancfort</sc>,",
+   "verified": "ancfort</sc>.",
+   "context": ", ⏎  ⏎ [[right]] Your’s, ⏎  ⏎ [[right]] Without reserve, ⏎  ⏎ [[right]] C. <sc>Francfort</sc>, ⏎ "
+  }
+ ],
+ "p0112": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Marquis of D***, but when",
+   "replace": "Marquis of D***; but when",
+   "draft": "quis of D***, but when",
+   "verified": "quis of D***; but when",
+   "context": "a might remain at Southern Lodge, and be indifferent to the Marquis of D***, but when she has the option of returning home, can she remain there "
+  }
+ ],
+ "p0121": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Her breath like May-born flower;",
+   "replace": "Her breath like May-born flowers,",
+   "draft": "-born flower;",
+   "verified": "-born flowers,",
+   "context": "Mild as the May morn’s air. ⏎  ⏎ Let us, let us, chuse a Queen, ⏎ Her breath like May-born flower; ⏎ Her brow like May at noon serene, ⏎ Or calmer evening hour. ⏎ <"
+  }
+ ],
+ "p0126": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "is your due",
+   "replace": "is yoûr due",
+   "draft": "is your due",
+   "verified": "is yoûr due",
+   "context": "” The Duke smiled, and taking me by the hand, said, “Homage is your due now, Miss Francfort, do not pretend to have any repugnance,"
+  }
+ ],
+ "p0162": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "weakness, I can",
+   "replace": "weakness; I can",
+   "draft": "weakness, I can",
+   "verified": "weakness; I can",
+   "context": "[[page 159]] ⏎  ⏎ I am guilty of another weakness, I can hardly help thinking but it would be happier for the Marqui"
+  }
+ ],
+ "p0180": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<i>generally at least</i>;",
+   "replace": "<i>generally at least</i>,",
+   "draft": "at least</i>;",
+   "verified": "at least</i>,",
+   "context": "d in ourselves to start at ills which we occasion, secures, <i>generally at least</i>; the lives, the fortunes, ⏎ "
+  }
+ ],
+ "p0186": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "certainly are; but",
+   "replace": "certainly are, but",
+   "draft": "ertainly are; but",
+   "verified": "ertainly are, but",
+   "context": "[[page 181]] ⏎  ⏎ [[cont]]at liberty? Yes, my friend, you certainly are; but not to make yourself and the Marquis both as wretched as yo"
+  }
+ ],
+ "p0196": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "totally ignorant, were",
+   "replace": "totally ighorant, were",
+   "draft": "totally ignorant, were",
+   "verified": "totally ighorant, were",
+   "context": " here, amongst other impertinent topics, of which they were totally ignorant, were speaking of our unhappy family affairs. ⏎ "
+  }
+ ],
+ "p0213": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "END OF THE FIRST VOLUME.",
+   "replace": "END OF THE FIRST VOLUME,",
+   "draft": "FIRST VOLUME.",
+   "verified": "FIRST VOLUME,",
+   "context": "of sorrow, into which I am going to be plunged, ⏎  ⏎ [[center]] END OF THE FIRST VOLUME. ⏎ "
+  }
+ ],
+ "p0216": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "RIVERS,",
+   "replace": "RIVERS.",
+   "draft": "RIVERS,",
+   "verified": "RIVERS.",
+   "context": "er]] LADY OSSERY, ⏎  ⏎ [[center]] AND ⏎  ⏎ [[center]] <sc>Miss</sc> RIVERS, ⏎ "
+  }
+ ],
+ "p1017": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "<sc>Emily Sutton</sc>,",
+   "replace": "<sc>Emily Sutton</sc>.",
+   "draft": " Sutton</sc>,",
+   "verified": " Sutton</sc>.",
+   "context": "uddenly, deny myself. Adieu! ⏎  ⏎ [[center]] Your’s, ⏎  ⏎ [[right]] <sc>Emily Sutton</sc>, ⏎ "
+  }
+ ],
+ "p1034": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to turn quite round.",
+   "replace": "to turn quits round.",
+   "draft": "to turn quite round.",
+   "verified": "to turn quits round.",
+   "context": "elt fixed on the pommel of the saddle, which my weight made to turn quite round. The creature galloped some way, whilst I remained with my h"
+  }
+ ],
+ "p1051": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“For heaven’s sake!”",
+   "replace": "“For heaven’s fake!”",
+   "draft": "or heaven’s sake!”",
+   "verified": "or heaven’s fake!”",
+   "context": "the joy to find it was the servant returned with a surgeon. “For heaven’s sake!” cried I, starting up eagerly, “lose no time, if she is not ⏎ "
+  }
+ ],
+ "p1087": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "G. G<sc>randon.</sc>",
+   "replace": "G. GRANDON.",
+   "draft": "G. G<sc>randon.</sc>",
+   "verified": "G. GRANDON.",
+   "context": "f you fail, be equal to that of ⏎  ⏎ [[center]] Your ⏎  ⏎ [[right]] G. G<sc>randon.</sc> ⏎ "
+  }
+ ],
+ "p1093": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "T. F<sc>rancfort.</sc>",
+   "replace": "T. FRANCFORT.",
+   "draft": "T. F<sc>rancfort.</sc>",
+   "verified": "T. FRANCFORT.",
+   "context": "xpected by ⏎  ⏎ [[center]] Your affectionate Father, ⏎  ⏎ [[right]] T. F<sc>rancfort.</sc> ⏎ "
+  }
+ ],
+ "p1095": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "in a deep decline;",
+   "replace": "in a dsep decline;",
+   "draft": "in a deep decline;",
+   "verified": "in a dsep decline;",
+   "context": "er this ghost, of whom I am speaking, was Mr. Otley, who is in a deep decline; he told me that the physicians chose he should die at Brist"
+  }
+ ],
+ "p1101": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "E<sc>mily</sc> S<sc>utton.</sc>",
+   "replace": "EMILY SUTTON.",
+   "draft": "E<sc>mily</sc> S<sc>utton.</sc>",
+   "verified": "EMILY SUTTON.",
+   "context": "r. Otley and your despairing ⏎  ⏎ [[center]] Friend, ⏎  ⏎ [[right]] E<sc>mily</sc> S<sc>utton.</sc> ⏎ "
+  }
+ ],
+ "p1104": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C<sc>amilla.</sc>",
+   "replace": "CAMILLA.",
+   "draft": "C<sc>amilla.</sc>",
+   "verified": "CAMILLA.",
+   "context": "t has happened, may not Emily be as blest as her ⏎  ⏎ [[right]] C<sc>amilla.</sc> ⏎ "
+  }
+ ],
+ "p1109": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "if I don’t think",
+   "replace": "if 1 don’t think",
+   "draft": "if I don’t think",
+   "verified": "if 1 don’t think",
+   "context": " her, you know, Charles, is not inconsiderable; but rat me, if I don’t think my hatred for the Marquis is still greater. When I was ⏎ "
+  }
+ ],
+ "p1111": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "G. G<sc>randon</sc>.",
+   "replace": "G. GRANDON.",
+   "draft": "G. G<sc>randon</sc>.",
+   "verified": "G. GRANDON.",
+   "context": "ink then what is to be done for ⏎  ⏎ [[center]] Your ⏎  ⏎ [[right]] G. G<sc>randon</sc>. ⏎ "
+  }
+ ],
+ "p1116": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C<sc>ha</sc>. F<sc>rancfort</sc>.",
+   "replace": "CHA. FRANCFORT.",
+   "draft": "C<sc>ha</sc>. F<sc>rancfort</sc>.",
+   "verified": "CHA. FRANCFORT.",
+   "context": "ame success to you, as you wish ⏎  ⏎ [[center]] Your ⏎  ⏎ [[right]] C<sc>ha</sc>. F<sc>rancfort</sc>. ⏎ "
+  }
+ ],
+ "p1118": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "fixiug",
+   "replace": "fixing",
+   "draft": "fixiug",
+   "verified": "fixing",
+   "context": "es, I will own, little as I perceive I have been capable of fixiug the standard for my own happiness, that I cannot forbear no"
+  }
+ ],
+ "p1120": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "E<sc>mily</sc> S<sc>utton</sc>.",
+   "replace": "EMILY SUTTON.",
+   "draft": "E<sc>mily</sc> S<sc>utton</sc>.",
+   "verified": "EMILY SUTTON.",
+   "context": "concern to ⏎  ⏎ [[center]] Your affectionate Friend, ⏎  ⏎ [[right]] E<sc>mily</sc> S<sc>utton</sc>. ⏎ "
+  }
+ ],
+ "p1124": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C, V<sc>ernon</sc>.",
+   "replace": "C. VERNON.",
+   "draft": "C, V<sc>ernon</sc>.",
+   "verified": "C. VERNON.",
+   "context": ", Madam, ⏎  ⏎ [[center]] Your most obedient Servant, ⏎  ⏎ [[right]] C, V<sc>ernon</sc>. ⏎ "
+  }
+ ],
+ "p1129": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "argument",
+   "replace": "argúment",
+   "draft": "argument",
+   "verified": "argúment",
+   "context": "able to relish the sweets. ⏎  ⏎ I feel myself the force of this argument, being, I am convinced, a thousand times more blessed after"
+  }
+ ],
+ "p1130": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C. F<sc>rancfort</sc>.",
+   "replace": "C. FRANCFORT.",
+   "draft": "C. F<sc>rancfort</sc>.",
+   "verified": "C. FRANCFORT.",
+   "context": " whenever you please to command ⏎  ⏎ [[center]] Your ⏎  ⏎ [[right]] C. F<sc>rancfort</sc>. ⏎ "
+  }
+ ],
+ "p1132": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "C<sc>ha</sc>. F<sc>rancfort</sc>,",
+   "replace": "CHA. FRANCFORT,",
+   "draft": "C<sc>ha</sc>. F<sc>rancfort</sc>,",
+   "verified": "CHA. FRANCFORT,",
+   "context": " off so well as ⏎  ⏎ [[center]] Your humble Servant, ⏎  ⏎ [[right]] C<sc>ha</sc>. F<sc>rancfort</sc>, ⏎ "
+  }
+ ],
+ "p1143": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "G<sc>randon</sc>,",
+   "replace": "G<sc>randon</sc>.",
+   "draft": ">randon</sc>,",
+   "verified": ">randon</sc>.",
+   "context": "ny encouragement for ⏎  ⏎ [[center]] Your devoted ⏎  ⏎ [[right]] G. G<sc>randon</sc>, ⏎ "
+  }
+ ],
+ "p1144": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "they tell me",
+   "replace": "they telì me",
+   "draft": "they tell me",
+   "verified": "they telì me",
+   "context": "t her. She is in the house with a gentleman who is ill, and they tell me that Miss Sutton and she are ⏎ "
+  }
+ ],
+ "p1145": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "and Mr, Francfort",
+   "replace": "and Mr. Francfort",
+   "draft": "and Mr, Francfort",
+   "verified": "and Mr. Francfort",
+   "context": "rt; and yet Miss Sutton has just met with a disappointment, and Mr, Francfort assures me, that he has paid his addresses to her since, an"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "suspicion, I am",
+   "replace": "suspicion. I am",
+   "draft": "suspicion, I am",
+   "verified": "suspicion. I am",
+   "context": "But yet, whatever I feel, I cannot discover any jealousy or suspicion, I am pretty clearly of opinion,—nay, I am sure that the young ma"
+  }
+ ],
+ "p1146": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "thanked Mr, Francfort",
+   "replace": "thanked Mr. Francfort",
+   "draft": "thanked Mr, Francfort",
+   "verified": "thanked Mr. Francfort",
+   "context": "at I may be near at hand, without seeming to watch them.) I thanked Mr, Francfort for his kind invitation, but told him, as I had so high an "
+  }
+ ],
+ "p1149": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "the Same,",
+   "replace": "the Same.",
+   "draft": "the Same,",
+   "verified": "the Same.",
+   "context": "[page 146]] ⏎  ⏎ # Letter XXXIII. ⏎ [[subtitle]] From the Same to the Same, ⏎  ⏎ DO not stiffen with amazement, nor let the blood be chille"
+  }
+ ],
+ "p1151": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "misfortunes.” Mr, Francfort seemed astonisaed.",
+   "replace": "misfortunes.” Mr. Francfort seemed astonished.",
+   "draft": "ortunes.” Mr, Francfort seemed astonisaed.",
+   "verified": "ortunes.” Mr. Francfort seemed astonished.",
+   "context": "has befallen me but this, the greatest, the heaviest of all misfortunes.” Mr, Francfort seemed astonisaed. “Did she go alone, Sir? Where is Miss Sutton?” “Miss Sutton"
+  }
+ ],
+ "p1174": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "heaven’s sake",
+   "replace": "heaven’s fake",
+   "draft": "heaven’s sake",
+   "verified": "heaven’s fake",
+   "context": "s, but that you will have some tidings of this Marquis; for heaven’s sake find him out! we shall be a <i>Coterie charmante</i> when w"
+  }
+ ],
+ "p1189": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "not least in love)",
+   "replace": "not least in lòve)",
+   "draft": "t least in love)",
+   "verified": "t least in lòve)",
+   "context": "[[page 186]] ⏎  ⏎ [[cont]]not least in love) Lady Frances Filligard; you know she is not last in my thou"
+  }
+ ],
+ "p1190": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "M<sc>at</sc>,",
+   "replace": "M<sc>at</sc>.",
+   "draft": "M<sc>at</sc>,",
+   "verified": "M<sc>at</sc>.",
+   "context": "nnot expect more from their and ⏎  ⏎ [[center]] Your ⏎  ⏎ [[right]] M<sc>at</sc>, E<sc>aton</sc>. ⏎ "
+  }
+ ],
+ "p1194": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "an infant son.",
+   "replace": "an infânt son.",
+   "draft": "an infant son.",
+   "verified": "an infânt son.",
+   "context": " the Marquis, to be more than an equivalent for the loss of an infant son. ⏎ "
+  }
+ ],
+ "p1211": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "C. <sc>Francfort</sc>.",
+   "replace": "C. F<sc>rancfort</sc>,",
+   "draft": "C. <sc>Francfort</sc>.",
+   "verified": "C. F<sc>rancfort</sc>,",
+   "context": "o, and with the most reason, is ⏎  ⏎ [[center]] Your ⏎  ⏎ [[right]] C. <sc>Francfort</sc>. ⏎ "
+  }
+ ],
+ "p1213": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<i>(quel prevention!)</i>",
+   "replace": "(<i>quel prévention!</i>)",
+   "draft": "<i>(quel prevention!)</i>",
+   "verified": "(<i>quel prévention!</i>)",
+   "context": "may suppose, so happy—one cannot blame her. But the Duchess <i>(quel prevention!)</i> will have it, that she has quite the look and air (<i>c’est"
+  }
+ ],
+ "p1216": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Marchioness of D***,",
+   "replace": "Marchioness of D***.",
+   "draft": "ness of D***,",
+   "verified": "ness of D***.",
+   "context": "213]] ⏎  ⏎ # Letter XLVII. ⏎ [[subtitle]] From Miss Sutton to the Marchioness of D***, ⏎  ⏎ My dear Marchioness, ⏎  ⏎ AS long as you do not disclaim the t"
+  }
+ ],
+ "p1221": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "for mine,",
+   "replace": "for mine.",
+   "draft": "for mine,",
+   "verified": "for mine.",
+   "context": "o, I imagine, will come for your sake, as you will, I hope, for mine, ⏎ "
+  }
+ ],
+ "p1226": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "three vols,",
+   "replace": "three vols.",
+   "draft": "three vols,",
+   "verified": "three vols.",
+   "context": " or, the <sc>Caprices</sc> of <sc>Fortune</sc>. A Novel, in three vols, price 7s. 6d. sewed. ⏎  ⏎ II. The <sc>Fatal Compliance</sc>; or"
+  }
+ ],
+ "p1227": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "<sc>Miss</sc> RIVERS.",
+   "replace": "MISS RIVERS.",
+   "draft": "<sc>Miss</sc> RIVERS.",
+   "verified": "MISS RIVERS.",
+   "context": "ory of ⏎  ⏎ [[center]] LORD OSSERY, ⏎  ⏎ [[center]] AND ⏎  ⏎ [[center]] <sc>Miss</sc> RIVERS. ⏎  ⏎ [[break]] ⏎  ⏎ [[center]] <i>Speedily will be published,</i> ⏎  ⏎ "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "VOYAGES <sc>and</sc> ADVENTURES",
+   "replace": "VOYAGES AND ADVENTURES",
+   "draft": "VOYAGES <sc>and</sc> ADVENTURES",
+   "verified": "VOYAGES AND ADVENTURES",
+   "context": "Volumes 12mo, price 10s. sewed, ⏎  ⏎ [[center]] THE ⏎  ⏎ [[center]] VOYAGES <sc>and</sc> ADVENTURES ⏎  ⏎ [[center]] OF THE ⏎  ⏎ [[center]] CHEVALIER DU PONT. ⏎ "
+  }
+ ]
+}

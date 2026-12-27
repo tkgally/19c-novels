@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_the-involuntary-inconsta_1772_1` (Vol. I, 219 leaves
 Eligibility: re-checked 2026-12-27 (queue entry verified: 1772 English anonymous two-volume epistolary novel, “By the Editor of The Fatal Compliance”, London: Printed for T. Jones and B. Jones; complete crisp scans of both volumes; no free digital reading edition and no post-1914 non-POD print edition).
 
 ## Status
-Stage reached: Stage 2 complete (443/443 direct Pro drafts, 0 recitation blocks, normalized) | Next step: Stage 3 Flash (`gemini-3.8-flash-tiered`) second-pass verification (18 batches, 443 leaves).
+Stage reached: Stage 3 complete (443/443 Flash verify, 59 blind Pro judge spots on 56 pp., all unjudged markup/`[[cont]]` and judge report items crop-checked, `pages/` ready) | Next step: Stage 4 (`preflight.py`, observe-list crop checks, `worddiff.py`, spot-reads, summary & metadata).
 
 ## Page map
 - **Volume I (`p0000`–`p0218`, 219 leaves):**
@@ -38,6 +38,8 @@ Scan check: all 12 contact sheets (`sheet-01.jpg`–`sheet-12.jpg`), pure-PIL pi
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 443 (`p0000`–`p0174`, `p0177`–`p0216`, `p1000`–`p1227`) | 443/443 direct Pro drafts across 18 batches; 0 recitation blocks, 0 `ocr_fallback.py`; `normalize.py` changed 175 files |
+| Verify | 2026-12-27 | Gemini Flash (`gemini-3.8-flash-tiered`) | 443 | 79 edits applied (31 punct / 28 words / 20 markup), 0 skipped, 0 length outliers, 0 dash doublings; 7 false unjudged edits reverted on crops (`p0072` `[[cont]]`, `p0141`, `p1115`, `p1159`, `p1181`, `p1188`, `p1226`), 11 signature `<sc>` cleanups kept |
+| Judge | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 56 (59 spots) | 44 draft / 14 verified / 1 neither; all 24 non-trivial spots inspected on 3× crops (9 false overrides reverted: `p0010`, `p0017`, `p0116`, `p0126`, `p0196`, `p1034`, `p1095`, `p1189`, `p1211`; 2 crop fixes applied: `p1051` printed `fake`, `p1093` `T. F<sc>rancfort</sc>,`); `f↔s` sweep confirmed `p0029`/`p1174` long `ſ` (`sake`) vs `p1051` wrong-sort `f` (`fake`) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
