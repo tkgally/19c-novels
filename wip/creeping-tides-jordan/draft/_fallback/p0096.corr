@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 80]]"}
+{"find": "80 THE CREEPING TIDES\n\n", "replace": ""}
+{"find": "a convicted thief", "replace": "[[cont]]a convicted thief"}
+{"find": "like a death’shead thinking", "replace": "like a death’s-head thinking"}
+{"find": "“My money.", "replace": "“<i>My</i> money."}
+{"find": "snowstorm—dis quite dead.", "replace": "snowstorm—is quite dead."}
+{"find": "I haven’t\n\nbeen your wife", "replace": "I haven’t been your wife"}

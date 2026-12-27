@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 15]]"}
+{"find": "OUT OF NOWHERE 15\n\n", "replace": ""}
+{"find": "packing cases", "replace": "[[cont]]packing cases"}
+{"find": "man, ghastlypale and", "replace": "man, ghastly-pale and"}
+{"find": "<A doctor", "replace": "A doctor"}
+{"find": "<A re porter", "replace": "A reporter"}
+{"find": "“But how —”", "replace": "“But how—”"}
+{"find": "South Sea headhunter instead", "replace": "South Sea head-hunter instead"}

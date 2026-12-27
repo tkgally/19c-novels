@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 343]]"}
+{"find": "MISS ONDERDONK’S DAY 343\n\ntially.", "replace": "[[cont]] tially."}
+{"find": "that he\n\nhad ever seen—a lady\n\nand oh, very nice!", "replace": "that he had ever seen—a lady—and oh, very nice!"}
+{"find": "very rich, “Paris,”", "replace": "very rich. “Paris,”"}
+{"find": "from ‘Chic\n\nParisien’ all rolled into one!”\n\nHe did not know this,", "replace": "from ‘Chic Parisien’ all rolled into one!” He did not know this,"}
+{"find": "Mr. Freitag. ‘It was like", "replace": "Mr. Freitag. “It was like"}
+{"find": "how he had\n\nbeen a swindler", "replace": "how he had been a swindler"}

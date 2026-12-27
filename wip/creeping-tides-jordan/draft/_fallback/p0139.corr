@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nTHE TIDE CREEPS TO JOHN’S DOOR 123\n\n", "replace": "[[page 123]]\n\n"}
+{"find": "must creep", "replace": "[[cont]] must creep"}
+{"find": "willing to dic.", "replace": "willing to die."}
+{"find": "‘“Boys,” he said quietly, “Z am an Englishman. Won’t you come?”", "replace": "“Boys,” he said quietly, “<i>I</i> am an Englishman. Won’t <i>you</i> come?”"}
+{"find": "gave a ery", "replace": "gave a cry"}
+{"find": "been! — life and death", "replace": "been!—life and death"}
+{"find": "players,\n\nthe odds", "replace": "players, the odds"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page ?]]"}
+{"find": "CHAPTER XXV THE PETITIONER", "replace": "# Chapter XXV\n\n[[subtitle]] The Petitioner"}
+{"find": "A DOGGING apprehension hung about Claudia\n\nfrom the moment", "replace": "A <sc>dogging</sc> apprehension hung about Claudia from the moment"}
+{"find": "rest of the\n\nempty, shadowy house.", "replace": "rest of the empty, shadowy house."}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nTHE TIDE CREEPS TO FANNY’S DOOR 231\n\nyet—dearest.", "replace": "[[page 231]]\n\n[[cont]]yet—dearest."}
+{"find": "“T haven’t said", "replace": "“I haven’t said"}
+{"find": "of me.”\n\n”?\n\n“Darling,”", "replace": "of me.”\n\n“Darling,”"}
+{"find": "I wouldn’t be given up.”", "replace": "I wouldn’t <i>be</i> given up.”"}

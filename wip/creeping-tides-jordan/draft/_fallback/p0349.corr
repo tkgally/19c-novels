@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 333]]"}
+{"find": "THE PETITIONER 333\n\nSr Ohy one", "replace": "“Oh, oh!”"}
+{"find": "Where —?”", "replace": "Where—?”"}
+{"find": "Headquarters —”", "replace": "Headquarters—”"}
+{"find": "“There!”", "replace": "“<i>There!</i>”"}
+{"find": "Don’t delay. Ill go back", "replace": "Don’t delay. I’ll go back"}
+{"find": "masklike face,", "replace": "mask-like face,"}
+{"find": "“T cannot come.", "replace": "“I cannot come."}
+{"find": "me afterward, I’ll", "replace": "me afterward. I’ll"}

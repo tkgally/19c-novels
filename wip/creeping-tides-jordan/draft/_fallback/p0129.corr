@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nTHE TIDE CREEPS TO JOHN’S DOOR 113\n\n", "replace": "[[page 113]]\n\n"}
+{"find": "swung\n\nJohn back", "replace": "swung John back"}
+{"find": "farthest. fringe", "replace": "farthest fringe"}
+{"find": "the minutiae of", "replace": "the <i>minutiae</i> of"}
+{"find": "‘There was a rush", "replace": "There was a rush"}

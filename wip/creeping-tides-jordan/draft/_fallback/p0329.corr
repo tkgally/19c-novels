@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 313]]"}
+{"find": "VISITORS 313\n\nused to be.”", "replace": "[[cont]] used to be.”"}
+{"find": "We want you! Hngland wants you!", "replace": "We <i>want</i> you! <i>England</i> wants you!"}
+{"find": "“T mean you’re", "replace": "“I mean you’re"}
+{"find": "sweating and _ sick", "replace": "sweating and sick"}
+{"find": "and hé was to refuse", "replace": "and he was to refuse"}
+{"find": "deter-\n\nmination.", "replace": "determination."}

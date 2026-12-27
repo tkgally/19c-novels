@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n124 THE CREEPING TIDES\n\n", "replace": "[[page 124]]\n\n"}
+{"find": "gle on, though", "replace": "[[cont]] gle on, though"}
+{"find": "in\n\nhis captain’s report", "replace": "in his captain’s report"}
+{"find": "“T earnestly recommend", "replace": "<blockquote>\n“I earnestly recommend"}
+{"find": "meritorious conduct.”", "replace": "meritorious conduct.”\n</blockquote>"}

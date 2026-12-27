@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 317]]"}
+{"find": "VISITORS 317\n\nthe wish", "replace": "[[cont]] the wish"}
+{"find": "; he had been mute.", "replace": "; <i>he</i> had been mute."}

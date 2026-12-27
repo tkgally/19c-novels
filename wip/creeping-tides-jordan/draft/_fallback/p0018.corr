@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 2]]"}
+{"find": "Q THE CREEPING TIDES\n\n", "replace": ""}
+{"find": "put an\n\nadvertisement in a New York paper:", "replace": "put an advertisement in a New York paper:"}
+{"find": "“Professional woman definitely leaving city will sell furniture of two large rooms in quiet, old neighborhood. Also small library of well-selected books. Rooms may be rented by the month if desired. Address for ten days—School Teacher—Box —”’", "replace": "<blockquote>\n“Professional woman definitely leaving city will sell furniture of two large rooms in quiet, old neighborhood. Also small library of well-selected books. Rooms may be rented by the month if desired. Address for ten days—School Teacher—Box—”\n</blockquote>"}
+{"find": "given as\n\nthe address.", "replace": "given as the address."}

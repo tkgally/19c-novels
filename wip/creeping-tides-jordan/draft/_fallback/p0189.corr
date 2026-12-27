@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 173]]"}
+{"find": "THE STONE WALL 173\n\n", "replace": ""}
+{"find": "for wishing to see", "replace": "[[cont]]for wishing to see"}
+{"find": "“Joun.”", "replace": "[[right]] “J<sc>ohn</sc>.”"}
+{"find": "desolate. ‘I’ve been", "replace": "desolate. “I’ve been"}
+{"find": "going to last\n\nforever.”\n\nFanny was dressed", "replace": "going to last forever.”\n\n[[break]]\n\nFanny was dressed"}

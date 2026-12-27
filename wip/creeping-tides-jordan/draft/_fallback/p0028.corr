@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 12]]"}
+{"find": "12 THE CREEPING TIDES\n\n", "replace": ""}
+{"find": "“Well —eat", "replace": "“Well—eat"}
+{"find": "little ansemic", "replace": "little anæmic"}
+{"find": "dinner tonight,", "replace": "dinner to-night,"}
+{"find": "a wild ery would", "replace": "a wild cry would"}
+{"find": "<A ery, a prayer,", "replace": "A cry, a prayer,"}
+{"find": "“Youll want", "replace": "“You’ll want"}
+{"find": "face. ‘‘You mean", "replace": "face. “You mean"}

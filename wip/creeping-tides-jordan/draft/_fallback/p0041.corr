@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 25]]"}
+{"find": "THE START 25\n\n", "replace": ""}
+{"find": "calendar. She had", "replace": "[[cont]]calendar. She had"}
+{"find": "the selfabsorption of", "replace": "the self-absorption of"}
+{"find": "‘Yet when she", "replace": "Yet when she"}

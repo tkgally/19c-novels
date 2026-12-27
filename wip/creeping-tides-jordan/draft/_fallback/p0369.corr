@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 353]]"}
+{"find": "MISS ONDERDONK’S DAY 353,\n\nMiss Onderdonk", "replace": "Miss Onderdonk"}
+{"find": "read it.on the ship.”", "replace": "read it on the ship.”"}
+{"find": "“Yes, I saw him\n\na big, honest-looking fellow.”", "replace": "“Yes, I saw him—a big, honest-looking fellow.”"}
+{"find": "The Sceret of the\n\nBurning Barn.’”\n\nShe gave a patronizing, goodhumored sniff. “TI sort of got a little mashed on him", "replace": "The Secret of the Burning Barn.’” She gave a patronizing, good-humored sniff. “I sort of got a little <i>mashed</i> on him"}
+{"find": "in London. ‘Then maybe", "replace": "in London. “Then maybe"}
+{"find": "Bond Street youll run into", "replace": "Bond Street you’ll run into"}
+{"find": "“Naturally, they “Il often want to see London in the\n\nseason.”", "replace": "“Naturally, they’ll often want to see London in the season.”"}

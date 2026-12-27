@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n272 THE CREEPING TIDES\n\nwrites", "replace": "[[page 272]]\n\n[[cont]]writes"}
+{"find": "Fanny. (‘“This is like", "replace": "Fanny. (“This is like"}
+{"find": "with you!)", "replace": "with you!”)"}
+{"find": "“T daresay", "replace": "“I daresay"}
+{"find": "“T’m sorry", "replace": "“I’m sorry"}
+{"find": "“Tnexcusable!”", "replace": "“Inexcusable!”"}
+{"find": "seem yery young.", "replace": "seem very young."}
+{"find": "“You see, dear,’ John", "replace": "“You see, dear,” John"}

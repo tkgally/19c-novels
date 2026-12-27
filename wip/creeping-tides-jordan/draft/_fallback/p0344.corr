@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page ?]]"}
+{"find": "CHAPTER XXIV “@ooD - BY, MY CAPTAIN”", "replace": "# Chapter XXIV\n\n[[subtitle]] “Good-by, My Captain”"}
+{"find": "HE chaos of one demented showed in John’s face.\n\nWhen the strain broke,", "replace": "T<sc>he</sc> chaos of one demented showed in John’s face. When the strain broke,"}
+{"find": "hide —I’ll be able to explain —!”", "replace": "hide—I’ll be able to explain—!”"}
+{"find": "life, dear,’ she said.", "replace": "life, dear,” she said."}
+{"find": "home—it is your home.”", "replace": "home—it <i>is</i> your home.”"}

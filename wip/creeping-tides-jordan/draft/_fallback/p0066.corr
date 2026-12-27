@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 50]]"}
+{"find": "50 THE CREEPING TIDES\n\n", "replace": ""}
+{"find": "twinkle coming back", "replace": "[[cont]]twinkle coming back"}
+{"find": "long ago —”", "replace": "long ago—”"}
+{"find": "in that case —”", "replace": "in that case—”"}
+{"find": "make any roo you ever", "replace": "make any <i>roo</i> you ever"}
+{"find": "“That’s it!’ THe nodded. ‘Women—God bless them! — are oddities.", "replace": "“That’s it!” He nodded. “Women—God bless them!—are oddities."}
+{"find": "kitchen boiler!”:", "replace": "kitchen boiler!”"}
+{"find": "yelled in a\n\nhoarse, imperative", "replace": "yelled in a hoarse, imperative"}

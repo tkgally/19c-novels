@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 344]]"}
+{"find": "344 THE CREEPING TIDES\n\nthings,", "replace": "[[cont]] things,"}
+{"find": "“She has gone! Where?”", "replace": "“<i>She has gone!</i> Where?”"}
+{"find": "He gave a\n\n“No one knows—not even Mrs.\n\nhuge, helpless shrug. Murray—", "replace": "He gave a huge, helpless shrug. “No one knows—not even Mrs. Murray—"}
+{"find": "SoT hear!", "replace": "So I hear!"}
+{"find": "twelve o'clock", "replace": "twelve o’clock"}
+{"find": "had not seen —I was busy", "replace": "had not seen—I was busy"}
+{"find": "She must aave come back", "replace": "She must have come back"}
+{"find": "Mr. Cross’s —and what", "replace": "Mr. Cross’s—and what"}
+{"find": "means a secret marriage;", "replace": "means a <i>secret marriage</i>;"}

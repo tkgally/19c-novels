@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 1]]"}
+{"find": "THE CREEPING TIDES", "replace": "[[center]] THE CREEPING TIDES"}
+{"find": "CHAPTER I OUT OF NOWHERE", "replace": "# Chapter I\n\n[[subtitle]] Out of Nowhere"}
+{"find": "N a dazzling, penetrating afternoon late in March\n\nin the year nineteen hundred and two, Miss\n\nSelena Onderdonk was ready for travel and waiting for\n\na visitor. The world outside her windows seemed full\n\nof the elves", "replace": "O<sc>n</sc> a dazzling, penetrating afternoon late in March in the year nineteen hundred and two, Miss Selena Onderdonk was ready for travel and waiting for a visitor. The world outside her windows seemed full of the elves"}
+{"find": "spread on her\n\nknees.", "replace": "spread on her knees."}

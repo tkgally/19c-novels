@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 37]]"}
+{"find": "NEIGHBORS 37\n\n", "replace": ""}
+{"find": "“T am,”", "replace": "“I am,”"}
+{"find": "sulky. ‘“Where’s", "replace": "sulky. “Where’s"}
+{"find": "piteous note init.", "replace": "piteous note in it."}
+{"find": "there?— Can’t I", "replace": "there?—Can’t I"}
+{"find": "“T would like a drink—please.”", "replace": "“I <i>would</i> like a drink—please.”"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 30]]"}
+{"find": "30 THE CREEPING TIDES\n\n", "replace": ""}
+{"find": "tled her more", "replace": "[[cont]]tled her more"}
+{"find": "“Te’s back in", "replace": "“He’s back in"}
+{"find": "of course.’", "replace": "of course.”"}
+{"find": "But— would I— do?”", "replace": "But—would I—do?”"}

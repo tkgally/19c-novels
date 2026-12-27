@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 29]]"}
+{"find": "THE START 29\n\n", "replace": ""}
+{"find": "a sort of malaria", "replace": "[[cont]]a sort of malaria"}
+{"find": "send not! — begins", "replace": "send not!—begins"}
+{"find": "emphasis. ‘“He left", "replace": "emphasis. “He left"}
+{"find": "while they couldn't aim any more than a fish could crack a nut, they did damage\n\n!” He stood up and\n\nenough to him—damage enough", "replace": "<i>while they couldn’t aim any more than a fish could crack a nut,</i> they did damage enough to him—damage enough!” He stood up and"}
+{"find": "“T wish to God", "replace": "“I wish to God"}
+{"find": "continued: ‘“‘About", "replace": "continued: “About"}

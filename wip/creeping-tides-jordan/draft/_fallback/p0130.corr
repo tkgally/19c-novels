@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n114 THE CREEPING TIDES\n\n", "replace": "[[page 114]]\n\n"}
+{"find": "stones—and", "replace": "[[cont]] stones—and"}
+{"find": "the i halls 27 “White wings, they never grow weary. They carry me cheerily over the sea;\n\nNight comes, I long for my dearie. I’ll spread out my white wings and sail home to thee.”", "replace": "the “halls:”\n\n<verse>\n“White wings, they never grow weary.\nThey carry me cheerily over the sea;\nNight comes, I long for my dearie.\nI’ll spread out my white wings and sail home to thee.”\n</verse>"}
+{"find": "lost\n\nfaith in women", "replace": "lost faith in women"}

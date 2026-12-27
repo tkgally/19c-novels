@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 56]]"}
+{"find": "56 THE CREEPING TIDES\n\n", "replace": ""}
+{"find": "who had begun to softly", "replace": "[[cont]]who had begun to softly"}
+{"find": "“Ts there anything you would like, sir?”", "replace": "“Is there anything you <i>would</i> like, sir?”"}
+{"find": "“Td like Mrs. Barrett!”", "replace": "“I’d like Mrs. Barrett!”"}
+{"find": "“Well, until she comes —”", "replace": "“Well, until she comes—”"}
+{"find": "“Ts that Mrs. Barrett?’ John", "replace": "“Is that Mrs. Barrett?” John"}
+{"find": "Fanny’s lowpitched voice,", "replace": "Fanny’s low-pitched voice,"}
+{"find": "twinkling window: curtains,", "replace": "twinkling window curtains,"}
+{"find": "releasing it. ‘“Why didn’t", "replace": "releasing it. “Why didn’t"}

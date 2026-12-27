@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page ?]]"}
+{"find": "CHAPTER XXIII THE OLD SCAR", "replace": "# Chapter XXIII\n\n[[subtitle]] The Old Scar"}
+{"find": "i. ij ’S merely this, I think,”", "replace": "“I<sc>t’s</sc> merely this, I think,”"}
+{"find": "voice; “Jack has", "replace": "voice; “Jack has"}
+{"find": "good hater —far too", "replace": "good hater—far too"}
+{"find": "heavy, hard, remembering look", "replace": "heavy, hard, <i>remembering</i> look"}
+{"find": "who have bludgeoned\n\n”» A smile\n\nhim and the place where the hurt was given. that was reckless", "replace": "who have bludgeoned him and the place where the hurt was given.” A smile that was reckless"}
+{"find": "Colonel—is what\n\nyour court-martial did for me.”", "replace": "Colonel—is what your court-martial did for <i>me</i>.”"}

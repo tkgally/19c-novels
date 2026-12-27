@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n250 THE CREEPING TIDES\n\nasked me", "replace": "[[page 250]]\n\n[[cont]]asked me"}
+{"find": "convict me —”", "replace": "convict me—”"}
+{"find": "“If found out,”", "replace": "“<i>If</i> found out,”"}
+{"find": "“T’ve always been", "replace": "“I’ve always been"}
+{"find": "taken chances —”", "replace": "taken chances—”"}
+{"find": "You’ye made other people take", "replace": "You’ve made <i>other people</i> take"}
+{"find": "“T hoped. I’m naturally sanguine —”", "replace": "“I hoped. I’m naturally sanguine—”"}
+{"find": "cheat. ‘‘Without pity!", "replace": "cheat. “Without pity!"}
+{"find": "in his\n\nmake-up had", "replace": "in his make-up had"}

@@ -1,0 +1,9 @@
+{"find": "“The tide!", "replace": "<blockquote>\n<i>“The tide!"}
+{"find": "Lt ave someone", "replace": "It ’ave someone"}
+{"find": "time ... anit come", "replace": "time . . . an’ it come"}
+{"find": "nearer ... and", "replace": "nearer . . . and"}
+{"find": "spreads .. . On", "replace": "spreads . . . On"}
+{"find": "With arush!", "replace": "With a rush!"}
+{"find": "you ... Oh,", "replace": "you . . . Oh,"}
+{"find": "roarin’ rush!”", "replace": "roarin’ rush!”</i>"}
+{"find": "“The Tragedy of Nan.” By JOHN MASEFIELD.", "replace": "[[right]] <i>“The Tragedy of Nan.”</i>\n\n[[right]] B<sc>y</sc> J<sc>ohn</sc> M<sc>asefield</sc>.\n</blockquote>"}

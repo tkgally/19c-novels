@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 354]]"}
+{"find": "354 THE CREEPING TIDES “Not that at all, my dear.", "replace": "“Not that at all, my dear."}
+{"find": "news of them—le dernier mot—as", "replace": "news of them—<i>le dernier mot</i>—as"}
+{"find": "—but he may go back", "replace": "—but he <i>may</i> go back"}
+{"find": "“S$ good of you", "replace": "“S’ good of you"}
+{"find": "“Tf I can,”", "replace": "“If I can,”"}
+{"find": "“Nous verrons,”", "replace": "“<i>Nous verrons</i>,”"}
+{"find": "“Bon voyage, muhda!”", "replace": "“<i>Bon voyage</i>, muhda!”"}
+{"find": "just like a\n\nstory,”", "replace": "just like a story,”"}
+{"find": "THE END.", "replace": "[[center]] THE END."}

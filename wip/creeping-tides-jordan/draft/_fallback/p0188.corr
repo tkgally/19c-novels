@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 172]]"}
+{"find": "172 THE CREEPING TIDES\n\n", "replace": ""}
+{"find": "from Sir Frederic", "replace": "[[cont]]from Sir Frederic"}
+{"find": "here —if Ill have", "replace": "here—if I’ll have"}
+{"find": "But— you stuck!", "replace": "But—you stuck!"}
+{"find": "on earth —”", "replace": "on earth—”"}
+{"find": "written: ‘‘Dear Fanny—Will", "replace": "written: “D<sc>ear</sc> F<sc>anny</sc>—Will"}
+{"find": "see you to-day? I have aspecial", "replace": "see you <i>to-day?</i> I have a special"}

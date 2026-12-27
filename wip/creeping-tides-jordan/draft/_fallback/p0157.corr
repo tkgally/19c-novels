@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nA MEETING 141\n\n", "replace": "[[page 141]]\n\n"}
+{"find": "like a patient", "replace": "[[cont]] like a patient"}
+{"find": "‘He was pursued", "replace": "“He was pursued"}
+{"find": "“TI see it clearly.", "replace": "“I see it clearly."}
+{"find": "“I knew him.", "replace": "“I knew <i>him</i>."}
+{"find": "“T had no allowance", "replace": "“I had no allowance"}
+{"find": "recent years,”\n\nClaudia said,", "replace": "recent years,” Claudia said,"}

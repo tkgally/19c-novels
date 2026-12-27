@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 203]]"}
+{"find": "NOT NEEDED 203\n\n", "replace": ""}
+{"find": "houses remained open.", "replace": "[[cont]]houses remained open."}
+{"find": "She rarely\n\ndid more than", "replace": "She rarely did more than"}

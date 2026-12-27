@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 207]]"}
+{"find": "NOT NEEDED 207\n\n", "replace": ""}
+{"find": "happy. ‘No, indeed.", "replace": "happy. “No, indeed."}
+{"find": "““T’m very much", "replace": "“I’m very much"}
+{"find": "To quote her: ‘on Fifth Avenue?’”", "replace": "To quote her: ‘Can you beat it on Fifth Avenue?’”"}
+{"find": "faint rose shim-\n\nJan you beat it\n\nmering through it,", "replace": "faint rose shimmering through it,"}
+{"find": "But\n\n— it’s not the gown, Fanny.”\n\nShe paused,", "replace": "But—it’s not the gown, Fanny.” She paused,"}
+{"find": "“T am happy.", "replace": "“I am happy."}
+{"find": "Claudia. ‘Have you", "replace": "Claudia. “Have you"}

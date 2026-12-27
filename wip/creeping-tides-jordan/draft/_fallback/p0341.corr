@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 325]]"}
+{"find": "THE OLD SCAR 325\n\nthat were bitter;", "replace": "[[cont]] that were bitter;"}
+{"find": "An Eng-\n\nlishman\n\nand able", "replace": "An Englishman—and able"}
+{"find": "to John, and\n\n“No matter what the\n\nbig tears rolled down his face. rest of the world", "replace": "to John, and big tears rolled down his face. “No matter what the rest of the world"}
+{"find": "never get that —the something", "replace": "never get <i>that</i>—the something"}
+{"find": "“T do, I do,”", "replace": "“I do, I do,”"}
+{"find": "* And London? There’s only one London —!” John’s arm", "replace": "“And London? There’s only one London—!”\n\nJohn’s arm"}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 340]]"}
+{"find": "340 THE CREEPING TIDES\n\nstepped from", "replace": "[[cont]] stepped from"}
+{"find": "door was a tall,\n\nold woman in black, her gray head held high, a quaint\n\nopened unwillingly and she saw a stranger", "replace": "door was opened unwillingly and she saw a stranger—a tall, old woman in black, her gray head held high, a quaint"}

@@ -1,0 +1,13 @@
+{"find": "[[page ?]]", "replace": "[[page 14]]"}
+{"find": "14 THE CREEPING TIDES\n\n", "replace": ""}
+{"find": "you have a neighbor", "replace": "[[cont]]you have a neighbor"}
+{"find": "“oY ent", "replace": "“Yes.”"}
+{"find": "paNo.", "replace": "“No.”"}
+{"find": "“Faven’t you read", "replace": "“Haven’t you read"}
+{"find": "take your, breath away", "replace": "take your breath away"}
+{"find": "But surely —?”", "replace": "But surely—?”"}
+{"find": "shoulder. ‘In there!”", "replace": "shoulder. “In there!”"}
+{"find": "sigh. ‘A house", "replace": "sigh. “A house"}
+{"find": "“T?’ve not seen", "replace": "“I’ve not seen"}
+{"find": "Irishman —a servant,", "replace": "Irishman—a servant,"}
+{"find": "as it has\n\nsince turned out", "replace": "as it has since turned out"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 99]]"}
+{"find": "BLOOD WITHIN THE VEINS OF TIME 99\n\n", "replace": ""}
+{"find": "woman in her lone", "replace": "[[cont]]woman in her lone"}
+{"find": "becomes “a roaring lion seeking whom he may devour, I thought", "replace": "becomes ‘a roaring lion seeking whom he may devour,’ I thought"}
+{"find": "‘Sir, unhand me! >»)", "replace": "‘Sir, unhand me!’”"}
+{"find": "“T must look very silly,", "replace": "“I must look very silly,"}
+{"find": "intelli-\n\n1»\n\ngent self He stood", "replace": "intelligent self!” He stood"}
+{"find": "small glass of brandy.\n\n“Don’t have any doubts about your collapse. It was\n\na wonder!", "replace": "small glass of brandy. “Don’t have any doubts about your collapse. It was a wonder!"}

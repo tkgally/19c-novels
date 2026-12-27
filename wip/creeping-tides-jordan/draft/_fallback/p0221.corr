@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 205]]"}
+{"find": "NOT NEEDED 205\n\n", "replace": ""}
+{"find": "> over every seam.", "replace": "[[cont]]over every seam."}
+{"find": "“T can’t wait,”", "replace": "“I can’t wait,”"}
+{"find": "newspaper. Ill have", "replace": "newspaper. I’ll have"}
+{"find": "nervously. ‘“Who is", "replace": "nervously. “Who is"}
+{"find": "“T had to—", "replace": "“I had to—"}
+{"find": "“Tt was at", "replace": "“It was at"}
+{"find": "laughed. ‘“She’ll", "replace": "laughed. “She’ll"}

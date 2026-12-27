@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nTHE TIDE CREEPS TO JOHN’S DOOR 119\n\n", "replace": "[[page 119]]\n\n"}
+{"find": "a whole night.", "replace": "[[cont]] a whole night."}
+{"find": "to wipe out—there", "replace": "to <i>wipe out</i>—there"}
+{"find": "to be paid.", "replace": "to be <i>paid</i>."}
+{"find": "clean in his own sight!", "replace": "clean <i>in his own sight!</i>"}
+{"find": "looming\n\nbeyond it", "replace": "looming beyond it"}

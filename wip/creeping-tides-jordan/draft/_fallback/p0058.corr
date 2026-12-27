@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "CHART EH RASLVs THE LETTER", "replace": "# Chapter IV\n\n[[subtitle]] The Letter"}
+{"find": "HE back rooms", "replace": "T<sc>he</sc> back rooms"}
+{"find": "the tropies and", "replace": "the tropics and"}
+{"find": "after this\n\ncame her one bit of exercise\n\na rapid, long walk,", "replace": "after this came her one bit of exercise—a rapid, long walk,"}
+{"find": "summer gown\n\nfor her", "replace": "summer gown for her"}

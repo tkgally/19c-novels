@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n118 THE CREEPING TIDES\n\n", "replace": "[[page 118]]\n\n"}
+{"find": "near him, flew", "replace": "[[cont]] near him, flew"}
+{"find": "“For generally gallant", "replace": "<blockquote>\n“For generally gallant"}
+{"find": "our progress.”", "replace": "our progress.”\n</blockquote>"}

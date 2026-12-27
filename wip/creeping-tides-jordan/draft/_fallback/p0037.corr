@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "THE START Qt ", "replace": ""}
+{"find": "fumbled at\n\nthe lock", "replace": "fumbled at the lock"}
+{"find": "eyes halfclosed and", "replace": "eyes half-closed and"}
+{"find": "sadly at\n\nPiff,", "replace": "sadly at Piff,"}
+{"find": "already stifily", "replace": "already stiffly"}

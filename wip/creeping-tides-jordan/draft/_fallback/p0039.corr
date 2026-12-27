@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "THE START 23\n\n", "replace": ""}
+{"find": "and pale hair,", "replace": "[[cont]]and pale hair,"}
+{"find": "Here were\n\nall of Thackeray’s—oh, how could Miss Onderdonk\n\nhave given", "replace": "Here were all of Thackeray’s—oh, how could Miss Onderdonk have given"}
+{"find": "too; _four of Stevenson’s;", "replace": "too; four of Stevenson’s;"}
+{"find": "marvellously. After the shades", "replace": "marvellously.\n\nAfter the shades"}
+{"find": "head of a\n\nsheet of paper:", "replace": "head of a sheet of paper:"}
+{"find": "“Mermo— To Boy:", "replace": "<blockquote>\n[[center]] “M<sc>emo</sc>—T<sc>o</sc> B<sc>uy</sc>:"}
+{"find": "LATER", "replace": "[[center]] L<sc>ater</sc>"}
+{"find": "for the balcony.”", "replace": "for the balcony.”\n</blockquote>"}

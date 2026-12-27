@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 91]]"}
+{"find": "WITHIN FOUR WALLS 91\n\n", "replace": ""}
+{"find": "if she had just", "replace": "[[cont]]if she had just"}
+{"find": "“La Bohéme,”", "replace": "“La Bohême,”"}
+{"find": "in her\n\nbraim like a thin bell:", "replace": "in her brain like a thin bell:"}
+{"find": "“Ah, yet would God this flesh of mine might be Where air might wash and long leaves cover me, Where tides of grass break into foam of flowers, Or where the wind’s feet shine along the sea.”", "replace": "<verse>\n“Ah, yet would God this flesh of mine might be\nWhere air might wash and long leaves cover me,\nWhere tides of grass break into foam of flowers,\nOr where the wind’s feet shine along the sea.”\n</verse>"}

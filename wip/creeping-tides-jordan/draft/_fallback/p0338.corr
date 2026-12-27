@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 322]]"}
+{"find": "322 THE CREEPING TIDES\n\nknow.", "replace": "[[cont]] know."}
+{"find": "know. I'll tell you!”", "replace": "know. I’ll tell you!”"}
+{"find": "I was told ‘No— no—no!”", "replace": "I was told ‘No—no—<i>no!</i>’"}
+{"find": "J am a ease in point.", "replace": "I am a case in point."}
+{"find": "sickness —”", "replace": "sickness—”"}
+{"find": "just that —”", "replace": "just that—”"}
+{"find": "for which I was not responsible", "replace": "for which I was <i>not</i> responsible"}

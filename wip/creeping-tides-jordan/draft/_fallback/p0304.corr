@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n288 THE CREEPING TIDES\n\nin her rooms.", "replace": "[[page 288]]\n\n[[cont]]in her rooms."}
+{"find": "need to see who", "replace": "need to <i>see</i> who"}
+{"find": "dear,’ Claudia said, “it’s for the best.””", "replace": "dear,” Claudia said, “it’s for the best.”"}
+{"find": "shivering. ‘Fate has", "replace": "shivering. “Fate has"}
+{"find": "comfortingly, ‘“things", "replace": "comfortingly, “things"}
+{"find": "You\n\nare free!”", "replace": "You are free!”"}

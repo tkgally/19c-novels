@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 49]]"}
+{"find": "THE LETTER 49\n\n", "replace": ""}
+{"find": "a long, laughing look following. ‘“Fergus,", "replace": "[[cont]]a long, laughing look following. “Fergus,"}
+{"find": "“T’m not, ma’am,", "replace": "“I’m not, ma’am,"}
+{"find": "spoiled for\n\nit now. Besides —”\n\nHe shook", "replace": "spoiled for it now. Besides—” He shook"}
+{"find": "“I’m booked—for life—in", "replace": "“I’m booked—<i>for life</i>—in"}
+{"find": "“You ean’t serve", "replace": "“You can’t serve"}
+{"find": "part now,\n\nafter the long,", "replace": "part now, after the long,"}
