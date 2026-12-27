@@ -4,7 +4,7 @@ IA: `henrypowersbanke00kimbrich` (University of California Libraries / UC Davis 
 Eligibility: re-checked 2026-12-27 (vetted 2026-12-26 in `data/queue.json`): 1868 original English novel by Richard B. Kimball (1816–1892), complete readable IA `_jp2.zip` scan, no free digital reading edition elsewhere, no post-1914 print edition.
 
 ## Status
-Stage reached: Stage 2 complete (334/334 Pro direct draft, 0 recitation blocks, normalized) | Next step: Stage 3 Flash second-pass verify (`gemini-3.8-flash-tiered`, 14 batches) + review + blind Pro judge.
+Stage reached: Stage 3 complete (Flash verify + markup audit + blind Pro judge + crop fixes applied to `pages/`) | Next step: Stage 4 structure, observe-list crop checks, `worddiff.py`, spot-reads, and `preflight.py`.
 
 ## Page map
 - `p0001`–`p0007`: front board, front endpaper (UC Davis library stamp on `p0002`), blank front flyleaves (excluded)
@@ -25,11 +25,15 @@ Scan check: all 9 contact sheets (`sheet-01.jpg`–`sheet-09.jpg`), automated Pi
 - `images/cover.jpg` cropped from color title page `p0009` (plain cloth outer board `p0001` has no readable title); bottom UC Davis library stamp cropped out cleanly. Recommended carousel `--kind title`.
 - Carleton publisher monogram on title page cropped as `images/p0009-1.jpg` (ornament).
 - Chapter openings use full-cap initial + small capitals (`I<sc>n</sc>`, `I <sc>had</sc>`, `T<sc>he</sc>`, `“A <sc>word</sc>`); chapters XXXI (`p0312`) and XXXII (`p0318`) begin mid-page; all other chapters begin on fresh unnumbered pages (`[[page ?]]`). Printer’s signatures (e.g. `10` on `p0223`) and running heads (`HENRY POWERS, BANKER.`) omitted.
+- **Stage 3 Flash markup audit:** All 17 unjudged inline `<i>` edits and 1 `[[cont]]` edit (`p0050`) inspected on magnified scan crops: 16/16 Flash `<i>` removals (`p0016`, `p0093`, `p0096`, `p0099`, `p0139`, `p0148`, `p0154` ×2, `p0238`, `p0242`, `p0248`, `p0251`, `p0256`, `p0272`, `p0273`, `p0291`) and the `p0050` `[[cont]]` removal were false and reverted; only `p0008` `(<i>In press.</i>)` was kept.
+- **Stage 3 Judge crop audit:** All 18 judged spots inspected on crops: 3 false Flash/judge overrides from chipped/ink-filled type (`p0151` `honer`→`honor`, `p0155` `tiil`→`till`, `p0173` `nctice`→`notice`) restored to Pro’s correct reading; 4 confirmed printed typos marked `[[corr]]` (`p0069` `made of[[corr ,|.]]”`, `p0091` `[[corr sèe|see]]`, `p0234` `on the spot[[corr ,|.]]`, `p0341` `associations[[corr ,|.]] He`).
 
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Draft | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 334 (`p0008`–`p0341`) | 334/334 direct Pro draft across 14 batches, 0 recitation blocks, `normalize.py` changed 123 files |
+| Second pass | 2026-12-27 | Gemini Flash (`gemini-3.8-flash-tiered`) | 334 (`p0008`–`p0341`) | 37 corrections applied, 0 skipped (19 markup, 9 words, 9 punctuation); 17/18 unjudged Flash markup/`[[cont]]` edits reverted after crop inspection |
+| Blind judge | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 18 (18 spots) | 14 draft / 4 verified; all 18 spots crop-audited: 3 chipped-type false overrides restored, 4 printed typos marked `[[corr]]` |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
