@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_the-involuntary-inconsta_1772_1` (Vol. I, 219 leaves
 Eligibility: re-checked 2026-12-27 (queue entry verified: 1772 English anonymous two-volume epistolary novel, “By the Editor of The Fatal Compliance”, London: Printed for T. Jones and B. Jones; complete crisp scans of both volumes; no free digital reading edition and no post-1914 non-POD print edition).
 
 ## Status
-Stage reached: Stage 1 complete (fetched, prepped, all 12 contact sheets + 20 full-size leaves inspected, pixel-extent scan clean, Drive cache uploaded, cover cropped & verified) | Next step: Stage 2 Pro drafting (`p0000`–`p0174`, `p0177`–`p0216`, `p1000`–`p1227`; 443 leaves).
+Stage reached: Stage 2 complete (443/443 direct Pro drafts, 0 recitation blocks, normalized) | Next step: Stage 3 Flash (`gemini-3.8-flash-tiered`) second-pass verification (18 batches, 443 leaves).
 
 ## Page map
 - **Volume I (`p0000`–`p0218`, 219 leaves):**
@@ -37,6 +37,7 @@ Scan check: all 12 contact sheets (`sheet-01.jpg`–`sheet-12.jpg`), pure-PIL pi
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2026-12-27 | Gemini Pro (`gemini-4-neon-high`) | 443 (`p0000`–`p0174`, `p0177`–`p0216`, `p1000`–`p1227`) | 443/443 direct Pro drafts across 18 batches; 0 recitation blocks, 0 `ocr_fallback.py`; `normalize.py` changed 175 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
