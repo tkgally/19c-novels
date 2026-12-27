@@ -1,0 +1,57 @@
+{
+ "p0049": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "F<sc>ergus</sc> M<sc>c</sc>M<sc>anus</sc>",
+   "replace": "F<sc>ergus</sc> <sc>m</sc>c<sc>manus</sc>",
+   "draft": ">ergus</sc> M<sc>c</sc>M<sc>anus</sc>",
+   "verified": ">ergus</sc> <sc>m</sc>c<sc>manus</sc>",
+   "context": "[[page 33]] ⏎  ⏎ # Chapter III ⏎  ⏎ [[subtitle]] Neighbors ⏎  ⏎ F<sc>ergus</sc> M<sc>c</sc>M<sc>anus</sc> lost no time. At about three o’clock that afternoon Mrs. Ba"
+  }
+ ],
+ "p0125": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "keeping it back. It’s out, sir,",
+   "replace": "keeping it back. It,’s out, sir,",
+   "draft": " it back. It’s out, sir,",
+   "verified": " it back. It,’s out, sir,",
+   "context": "ring at John. “You’ve got to know it, Mr. Cross! There’s no keeping it back. It’s out, sir,” he said feebly, yet with fierce pain as he flung up his ha"
+  }
+ ],
+ "p0130": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "almost insolent lightheartedness, and with",
+   "replace": "almost insolent light-heartedness, and with",
+   "draft": "solent lightheartedness,",
+   "verified": "solent light-heartedness,",
+   "context": "ant in a cavalry regiment, gay, popular, over-confident, of almost insolent lightheartedness, and with his thirtieth birthday still remote. Golden youth! Golden d"
+  }
+ ],
+ "p0191": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "glanced at the postbox. She had",
+   "replace": "glanced at the post-box. She had",
+   "draft": " at the postbox. She had",
+   "verified": " at the post-box. She had",
+   "context": "triumph of the resigned. ⏎  ⏎ Her breakfast was over before she glanced at the postbox. She had purposely avoided the thought of a letter—it might so easil"
+  }
+ ],
+ "p0280": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“He stood there——sat there—in rags",
+   "replace": "“He stood there—sat there—in rags",
+   "draft": " stood there——sat there—i",
+   "verified": " stood there—sat there—i",
+   "context": "nd pointed to the table, her dark, empty gaze following it. “He stood there——sat there—in rags almost—and sick—very sick. He talked—and ate. He’s coming t"
+  }
+ ]
+}

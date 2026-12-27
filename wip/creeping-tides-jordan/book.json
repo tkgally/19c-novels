@@ -26,16 +26,18 @@
   "Boardinghouses",
   "Secrets"
  ],
- "summary": "",
+ "summary": "Kate Jordan (1862–1926) was an Irish-born American novelist and playwright. Set mostly in Greenwich Village, New York City, in 1902, with a secondary episode in Venice, The Creeping Tides follows two newcomers who take adjoining rooms in Miss Selena Onderdonk’s house: Fanny Barrett, who is hiding from the publicity of a scandal involving her missing husband, Steven King, and John Cross, a former British Army officer haunted by his court-martial in India and subsequent service as a volunteer in the Philippine–American War. As their neighbors and past connections close in, both must confront the consequences of their former lives.",
+ "keep_hyphens": ["p0258"],
  "source": {
   "ia_identifier": "creepingtidesrom00verm",
   "contributor": "Thomas Fisher Rare Book Library, University of Toronto",
   "hidden_leaves": [0, 1, 2, 3, 4, 7, 9, 10, 14, 16, 371, 372, 373, 374, 375]
  },
- "omitted_from_reading": "The covers, tissue guard, library stamps, blank endpapers, blank leaves, and half-title are omitted from the reading editions; the half-title and copyright notice are kept in the JSON only.",
+ "omitted_from_reading": "The covers, tissue guard, library stamps, blank endpapers, blank leaves, half-title (with the John Masefield epigraph on its verso), and copyright notice are omitted from the reading editions; the half-title, epigraph, and copyright notice are kept in the JSON only.",
  "notes_on_text": [
   "The frontispiece by Lucius Wolcott Hitchcock (p0008) is reproduced from the scan.",
-  "This copy is the Toronto issue (McClelland & Goodchild, Limited) of the 1913 Little, Brown, and Company edition."
+  "This copy is the Toronto issue (McClelland & Goodchild, Limited) of the 1913 Little, Brown, and Company edition, printed by The Colonial Press, Boston.",
+  "Because direct Pro drafting was blocked by an automated recitation filter on body pages, 346 pages (p0005–p0059, p0065–p0084, and p0095–p0370) were prepared using local Tesseract OCR corrected against the scan by Gemini Pro via ocr_fallback.py, and 15 pages (p0060–p0064 and p0085–p0094) were drafted directly by Gemini Pro. All 361 pages were then proofread independently by Gemini Flash."
  ],
  "history": [
   {
@@ -50,10 +52,6 @@
    "kind": "front",
    "reading": false,
    "title": "Half-title"
-  },
-  {
-   "at": "p0006",
-   "kind": "epigraph"
   },
   {
    "at": "p0008",
