@@ -1,0 +1,87 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (13)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0016: …immediately re-|curring to his … (hyphen removed; check)
+            - hyphen join at p0040: … either of rus-|ticity on their… (hyphen removed; check)
+            - hyphen join at p0049: … quite unavoid-|able; for,” add… (hyphen removed; check)
+            - hyphen join at p0131: …hopeless exclu-|sion, and had a… (hyphen removed; check)
+            - hyphen join at p0166: …fficulty in as-|signing a cause… (hyphen removed; check)
+            - hyphen join at p1047: … confidence be-|gets confidence… (hyphen removed; check)
+            - hyphen join at p1093: …are seen march-|ing in single f… (hyphen removed; check)
+            - hyphen join at p1132: …—and Dacre for-|gave him half h… (hyphen removed; check)
+            - hyphen join at p1181: …eeds and sacri-|fices by the ha… (hyphen removed; check)
+            - hyphen join at p1233: …iousness of in-|feriority in ac… (hyphen removed; check)
+            - hyphen join at p2046: …ttle insignifi-|cant Mary Bingl… (hyphen removed; check)
+            - hyphen join at p2321: …s of truth, re-|stores at once … (hyphen removed; check)
+            - (and 78 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p1009: page 1 after page 298 (p0306)
+            - p2009: page 1 after page 348 (p1356)
+            - p2297: page 298 after page 288 (p2296)
+            - p2298: page 290 after page 298 (p2297)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (9)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0021: closing ” with no opening “: '“I am quite glad,” continued Mrs. Ashby, that Mr. Dacre is c'
+            - p0205: closing ” with no opening “: '“Barring the cuisine,” observed Mr. Maitland; I must really '
+            - p2062: unclosed “ (next block does not continue quotation): '“I wish you would take all these fellows with you,” said Cro'
+            - p2077: closing ” with no opening “: '“When I was young,” continued he, and could have enjoyed my '
+            - p2104: closing ” with no opening “: '“Perhaps he mistook the direction in which you pointed,” sai'
+            - p2130: closing ” with no opening “: '“Dacre,” said he, I do not ask you what impression your visi'
+            - p2157: unclosed “ (next block does not continue quotation): '“I hope, then, dear Emily, I am mistaken,’ replied the duche'
+            - p2295: unclosed “ (next block does not continue quotation): '“No man can rejoice in this change in your prospects more th'
+            - p2297: closing ” with no opening “: 'P. S. Should you find, among Harper’s papers, any relating t'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0007, p0009, p0010, p0011, p0012, p0013…); à (p0007, p0137, p0184, p0188, p0195, p0201…)
+            - but: but (p0009, p0011, p0014, p0015, p0020, p0022…); bût (p0007, p1007, p2007)
+            - ecarte: ecarté (p0245); écarté (p2062)
+            - gene: gene (p0034); gêne (p0150)
+            - hotel: hotel (p1009, p1045, p1060, p1205, p1216, p2238); hôtel (p2239)
+            - put: put (p0051, p0147, p0148, p0169, p1036, p1116…); pût (p2042)
+            - stael: stael (p2042); staël (p1087)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0183: “attracton” — “attraction” is common (435; a letter dropped or transposed?)
+            - p0247: “naves” — “knaves” is common (63; a letter dropped or transposed?)
+            - p1170: “transforme” — “transformed” is common (198; a letter dropped or transposed?)
+            - p2031: “deifying” — “edifying” is common (63; a letter dropped or transposed?)
+            - p2042: “voilent” — “violent” is common (1608; a letter dropped or transposed?)
+            - p2048: “gallope” — “galloped” is common (174; a letter dropped or transposed?)
+            - p2081: “commun” — “commune” is common (53; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (1)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …gs, Lord Kendal’s sudden death, and the schemes of Crofton and Harper separate them…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (2)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p1056: “well. was” in …to her not looking well. was it possible th…
+            - p1088: “incog. by” in …in London to remain incog. by the mere study…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: dacre-lewis v1 — 0 to fix, 0 waived; to look at: hyphen-joins 13, folios 4, quote-balance 9, accents 7, rare-forms 7, serial-commas 1, lowercase-after-stop 2 — tools@e687a7245 2026-12-27

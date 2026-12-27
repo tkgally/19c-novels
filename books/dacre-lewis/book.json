@@ -1,0 +1,190 @@
+{
+ "id": "dacre-lewis",
+ "version": 1,
+ "date": "2026-12-27",
+ "title": "Dacre",
+ "subtitle": "A Novel",
+ "short_title": "Dacre",
+ "authors": [
+  {
+   "name": "Lady Theresa Lewis",
+   "sort": "Lewis, Lady Theresa",
+   "born": 1803,
+   "died": 1865
+  }
+ ],
+ "place": "London",
+ "publisher": "Longman, Rees, Orme, Brown, Green, & Longman",
+ "year": 1834,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes; title page reads “Edited by the Countess of Morley.”",
+ "setting": "London society, English country estates, and Italy",
+ "period": "Early 1830s",
+ "subjects": [
+  "silver-fork novel",
+  "English society",
+  "courtship",
+  "parentage",
+  "Italy"
+ ],
+ "summary": "Lady Maria Theresa Lewis (1803–1865) wrote Dacre: A Novel (1834), published without her name on the title page as “Edited by the Countess of Morley” (Frances Talbot Parker). Set in early 1830s London society, English country estates, and Italy, it follows Francis Dacre, a young man raised under uncertainty about his parentage after his father’s secret marriage, as he courts Lady Emily Somers, the daughter of Lord Kendal. Rivalry, misunderstandings, Lord Kendal’s sudden death, and the schemes of Crofton and Harper separate them until Dacre travels abroad and recovers the documents that establish his birth. Originally issued in three volumes, it is published here as one digital volume keeping each volume’s chapter numbering.",
+ "source": {
+  "ia_identifier": "dacrenovel01lewi",
+  "contributor": "University of California, Los Angeles",
+  "hidden_leaves": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8,
+   307,
+   308,
+   309,
+   310,
+   311,
+   312,
+   313,
+   314,
+   315,
+   316,
+   317
+  ],
+  "items": [
+   {
+    "ia_identifier": "dacrenovel01lewi",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     307,
+     308,
+     309,
+     310,
+     311,
+     312,
+     313,
+     314,
+     315,
+     316,
+     317
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "dacrenovel02lewi",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     357,
+     358,
+     359,
+     360,
+     361,
+     362,
+     363,
+     364,
+     365,
+     366,
+     367
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "dacrenovel03lewi",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     357,
+     358,
+     359,
+     360,
+     361,
+     362,
+     363,
+     364,
+     365,
+     366,
+     367
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages of Volumes II and III and the final printer’s colophon of Volume III are in the JSON only. Library bookplates, endpapers, slips, and handwritten pencil annotations are omitted.",
+ "notes_on_text": [
+  "Published originally in three volumes; presented here as a single digital volume with Volumes I, II, and III as part divisions, preserving each volume’s own chapter numbering.",
+  "Unusual and period spellings are retained as printed (including inconsistencies such as “Thornbury Park” and “Thornberry Park,” “Mrs. Plummer” and “Mrs. Plumer,” “imbittered” and “embittered,” “visiter,” “burthen,” “headach,” “secresy,” and “reflexion”).",
+  "On p. 289 of Volume III (leaf p2297), the printed page number is misprinted as 298."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-27",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  },
+  {
+   "at": "p2007",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume III)"
+  },
+  {
+   "at": "p2356",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ],
+ "keep_hyphens": [
+  "p1028"
+ ]
+}

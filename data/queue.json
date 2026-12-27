@@ -6515,9 +6515,11 @@
    "images": 1048,
    "setting": "London society and English country estates",
    "period": "Early 1830s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-26: original English silver-fork novel published in 1834 (London: Longman, Rees, Orme, Brown, Green, & Longman, 3 vols., first ed.; title page states 'Edited by the Countess of Morley' [Frances Talbot Parker], authored by Lady Maria Theresa Lewis, 1803–1865). Complete 400 ppi UCLA / California Digital Library scans on Internet Archive (dacrenovel01lewi: 316 images, pp. [1]–298; dacrenovel02lewi: 366 images, pp. [1]–348; dacrenovel03lewi: 366 images, pp. [1]–347 ending with 'THE END.' and Spottiswoode colophon; 1,048 images total; _jp2.zip present for all 3; zero internal Delete leaves and zero body-text pagination gaps in scandata). Not in Project Gutenberg (pg_catalog.csv and web search), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, or Google quoted-phrase search; Penn Online Books Page lists only HathiTrust page images of the 1835 Philadelphia edition. Open Library (OL43792593W / OL19597900W) and Google Search show only 1834–1835 editions and POD scan reprints, no post-1914 trade/scholarly print edition or free digital reading text. Lady Theresa Lewis (1803–1865) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-26"
+   "started": "2026-12-26",
+   "version": 1,
+   "published": "2026-12-27"
   },
   {
    "slug": "young-prima-donna-grey",
