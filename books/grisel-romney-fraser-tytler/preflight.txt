@@ -50,4 +50,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: grisel-romney-fraser-tytler v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, accents 1, serial-commas 2, catchwords 1 — tools@800b7c7d3 2026-12-12
+preflight PASS: grisel-romney-fraser-tytler v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 1, accents 1, serial-commas 2, catchwords 1 — tools@d22a0000c 2026-12-27

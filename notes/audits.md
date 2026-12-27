@@ -25,6 +25,7 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-022` | 2026-12-25 | `audit-022-2026-12-25` | 290 | 60 pp. (12 books × 5) | 13,143 | 5 (0 word/letter/spelling; 3 2-em dashes, 2 paired italic `;`) | 0 | **0.38** (0.00–1.02) | Pro (60 pp.) |
 | `audit-023` | 2026-12-26 | `audit-023-2026-12-26` | 311 | 60 pp. (12 books × 5) | 11,520 | 12 (0 reader-visible word/spelling; 1 unmarked `[[corr]]`, 3 punct, 8 italic boundaries) | 7 | **1.04** (0.18–2.12) | Pro (60 pp.) |
 | `audit-024` | 2026-12-26 | `audit-024-2026-12-26` | 311 | 60 pp. (12 books × 5) | 13,072 | 2 (0 reader-visible word/spelling; 2 unmarked original-print punct `[[corr]]`) | 2 | **0.15** (0.00–0.55) | Pro (60 pp.) |
+| `audit-025` | 2026-12-27 | `audit-025-2026-12-27` | 324 | 60 pp. (12 books × 5) | 12,068 | 10 (0 reader-visible word/letter/spelling; 2 JSON-only `[[corr]]`, 2 punct/hyphen, 4 italics, 2 `[[cont]]`) | 14 | **0.83** (0.25–1.70) | Pro (60 pp.) + Flash paired (60 pp.) |
 
 ---
 
@@ -843,3 +844,51 @@ Running log of periodic stratified sampled re-transcription audits across publis
 - **By category:** `punctuation`: **2** (both unmarked original-print typos: `stage-coach-smythies` `p1215` `[[corr Miss.|Miss]]` and `one-of-two-friswell` `p0109` `[[corr cane‘|cane,]]`); **0** reader-visible word/letter/spelling/italics/markup errors across all 13,072 words! **10 of 12 books** had **0** errors of any kind.
 - **Follow-through:** Both confirmed errors fixed and republished (`stage-coach-smythies` v2, `one-of-two-friswell` v2), logged in `notes/errata.md`.
 - **Cumulative (`audit-001`–`audit-024`):** **180 confirmed errors** across 1,476 pages (**295,707 words**) = **0.61 / 1,000 words**; still only **8** reader-visible word/letter/spelling errors across 295,707 audited words (**0.027 / 1,000 words**). Next audit (`audit-025`, 60 pp., paired Pro + Flash multi-model comparison) due at **320 published novels**.
+
+---
+
+## Audit #25 (`audit-025`, 2026-12-27 — 320-novel milestone, paired Pro + Flash comparison)
+
+- **Seed:** `audit-025-2026-12-27` (reproducible via `tools/quality_audit.py sample --id audit-025 --seed audit-025-2026-12-27 --date 2026-12-27 --books-per-stratum 2 --pages-per-book 5 --flash-pages-per-book 5`)
+- **Sample:** 60 reading pages across 12 of 324 published books (**12,068 words**), 100% paired across **Gemini Pro** (`gemini-4-neon-high`: `59/60` direct + `1/60` = `1.7%` `ocr_fallback.py` on `p0051` with `0` skipped patches; `48/60` = `80.0%` exact full-markup match; `24` raw diff spots) and **Gemini Flash** (`gemini-3.8-flash-tiered`: `41/60` direct + `19/60` = `31.7%` `ocr_fallback.py` + Flash JSONL with `0` skipped patches after fixing a `find` line on `p0048`; `37/60` = `61.7%` exact full-markup match; `43` raw diff spots; `55` merged diff spots adjudicated blind by fresh Pro).
+- **Overall result:** **10 confirmed published errors** in **12,068 audited words = 0.83 / 1,000 words** (95% CI **0.25–1.70**; exact Poisson `0.40–1.52`, book-level cluster bootstrap `0.25–1.70`; `14` ambiguous, `31` re-transcription errors). **0** reader-visible word, letter, spelling, dropped-word, or added-word errors across all 12,068 words; 6 of 12 books (`4,600` words) and the `older:early` stratum (`1,583` words) had **0** errors.
+  - **Italics (`italics-or-sc`):** **4** — `grisel-romney-fraser-tytler` `p0234` (spurious italics on upright roman `grateful`), `james-ramble-kimber` `p0073` (×2, upright roman proper names `Rachel` and `Deborah.` left italicized in Chap. IX subtitle) and `p1081` (slanted italic `!` outside `</i>` in `<i>Ramble!</i>`).
+  - **Structure/markup (`structure-or-markup`):** **2** — missing `[[cont]]` on flush-left page tops verified against full-measure preceding pages (`john-and-i-betham-edwards` `p1109` vs. `p1108.jpg`, `manitoban-bashford` `p0158` vs. `p0157.jpg`).
+  - **Punctuation (`punctuation`):** **2** — `james-ramble-kimber` `p1284` (dropped printed comma `families—you, mourn`, flagged by Pro as `.` and confirmed `,` on 5× crop) and `in-bonds-preston` `p0239` (JSON-only unmarked original-print omitted closing quote `[[corr pleased.|pleased.”]]`).
+  - **Misread letter / unmarked print typo (`misread-letter`, JSON-only):** **1** — `james-ramble-kimber` `p0030` (original 1755 wrong-sort `that be` silently normalized to `he` without `[[corr be|he]]`).
+  - **Hyphenation (`hyphenation`):** **1** — `beauforts-berkley` `p0118` (`true hearted` → `true-hearted`, faint worn hyphen confirmed on crop and matching `p0125`).
+- **Adjudication verification:** All 29 `to_verify.json` items independently verified on magnified crops, full scans, preceding pages, and book logs; 6 overrides applied (`p0014#1` category `wrong-word` → `misread-letter`; `p0025#1`/`#2` 4× crop proved `<i>Tennyson’s “In Memoriam.”</i>` is italic throughout matching all other chapter epigraphs in `in-bonds-preston` → `retrans_error`; `p0039#4`, `p0039#6`, `p0041#4` paired italic-tag diff halves → `ambiguous`).
+
+### Paired model comparison: Gemini Pro vs. Gemini Flash (60 paired pages, 12,068 words)
+
+| Metric | Gemini Pro (`gemini-4-neon-high`) | Gemini Flash (`gemini-3.8-flash-tiered`) |
+|---|---|---|
+| Pages re-transcribed | 60 paired | 60 paired |
+| Recitation-filter blocks (routed to `ocr_fallback.py`) | 1 / 60 (1.7%) | 19 / 60 (31.7%) |
+| Exact full-markup match pages | 48 / 60 (80.0%) | 37 / 60 (61.7%) |
+| Confirmed published errors caught (of 10) | **10 / 10** (4 shared + 6 Pro-only) | **4 / 10** (4 shared + **0** Flash-only) |
+| Re-transcription errors (false alarms) | **4** (0 Pro-only + 4 shared [2 physical italic spots]; 0.33 / 1k words) | **31** (27 Flash-only + 4 shared; 2.57 / 1k words) |
+
+**Decision:** Keep **Gemini Pro** (`gemini-4-neon-high`) as the primary drafter and primary audit re-transcriber (100% recall of all 10 confirmed errors, 0 Pro-only false alarms, and 1.7% recitation rate vs. Flash’s 31.7%), and keep **Gemini Flash** (`gemini-3.8-flash-tiered`) as the independent second-pass verifier in production (with blind Pro judging filtering out Flash’s higher false-alarm rate). Repeat the paired multi-model comparison at `audit-030` (or upon relevant new model releases).
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `like-master-like-man-palmer` (1811, v3) | `older:early` | 5 | 684 | 0 | 0.00 | 0.00–5.39 | — |
+| `cleora-anon` (1752, v2) | `older:early` | 5 | 899 | 0 | 0.00 | 0.00–4.10 | — |
+| `john-and-i-betham-edwards` (1862, v2) | `older:modern_direct` | 5 | 546 | 1 | 1.83 | 0.05–10.20 | v3 |
+| `reginald-hastings-warburton` (1850, v1) | `older:modern_direct` | 5 | 699 | 0 | 0.00 | 0.00–5.28 | — |
+| `grisel-romney-fraser-tytler` (1880, v1) | `older:modern_fallback` | 5 | 985 | 1 | 1.01 | 0.03–5.66 | v2 |
+| `manitoban-bashford` (1904, v1) | `older:modern_fallback` | 5 | 847 | 1 | 1.18 | 0.03–6.58 | v2 |
+| `royal-legend-anon` (1808, v2) | `newer:early` | 5 | 432 | 0 | 0.00 | 0.00–8.54 | — |
+| `james-ramble-kimber` (1755, v1) | `newer:early` | 5 | 1,338 | 5 | 3.74 | 1.21–8.72 | v2 |
+| `fall-of-the-nan-soung-lymburner` (1846, v1) | `newer:modern_direct` | 5 | 740 | 0 | 0.00 | 0.00–4.99 | — |
+| `in-bonds-preston` (1867, v1) | `newer:modern_direct` | 5 | 2,736 | 1 | 0.36 | 0.01–2.04 | v2 |
+| `true-to-him-ever-rankin` (1874, v1) | `newer:modern_fallback` | 5 | 1,216 | 0 | 0.00 | 0.00–3.03 | — |
+| `beauforts-berkley` (1866, v1) | `newer:modern_fallback` | 5 | 946 | 1 | 1.06 | 0.03–5.89 | v2 |
+
+### Follow-through
+- All 10 confirmed errors fixed and republished across all 6 affected books (`john-and-i-betham-edwards` v3, `james-ramble-kimber` v2, `beauforts-berkley` v2, `manitoban-bashford` v2, `in-bonds-preston` v2, `grisel-romney-fraser-tytler` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-025`): **190 confirmed errors** across 1,536 pages (**307,775 words**) = **0.62 / 1,000 words**; still only **8** reader-visible word/letter/spelling errors across 307,775 audited words (**0.026 / 1,000 words**). Next audit (`audit-026`, 60 pp., Pro-only) due at **330 published novels** (next paired multi-model comparison due at `audit-030`).
+

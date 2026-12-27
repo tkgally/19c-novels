@@ -46,9 +46,11 @@
             - piece: piece (p0046, p0098, p0316, p1077, p1258, p2113…); pièce (p0309)
             - prepare: prepare (p0244, p1012, p1298); prépare (p0288)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p1292: “rother” — “brother” is common (4707; a letter dropped or transposed?)
-            - p2101: “mediations” — “meditations” is common (118; a letter dropped or transposed?)
+[ look (4)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0167: “haler” — “halter” is common (56; a letter dropped or transposed?)
+            - p1162: “sallows” — “swallows” is common (53; a letter dropped or transposed?)
+            - p1292: “rother” — “brother” is common (8502; a letter dropped or transposed?)
+            - p2101: “mediations” — “meditations” is common (215; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -69,4 +71,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: john-and-i-betham-edwards v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, accents 3, rare-forms 2, serial-commas 4, missing-stop 1, catchwords 4 — tools@aaf897d0c 2026-12-15
+preflight PASS: john-and-i-betham-edwards v3 — 0 to fix, 0 waived; to look at: hyphen-joins 12, folios 2, accents 3, rare-forms 4, serial-commas 4, missing-stop 1, catchwords 4 — tools@d22a0000c 2026-12-27

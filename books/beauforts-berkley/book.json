@@ -1,7 +1,7 @@
 {
   "id": "beauforts-berkley",
-  "version": 1,
-  "date": "2026-12-22",
+  "version": 2,
+  "date": "2026-12-27",
   "title": "The Beauforts",
   "subtitle": "A Story of the Alleghanies",
   "short_title": "The Beauforts",
@@ -28,7 +28,24 @@
   "source": {
     "ia_identifier": "beaufortsstoryof00berk",
     "contributor": "The Library of Congress",
-    "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 177, 178, 179, 180, 181, 182, 183, 184, 185]
+    "hidden_leaves": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185
+    ]
   },
   "omitted_from_reading": "The blank endpapers and flyleaves are omitted.",
   "notes_on_text": [
@@ -40,6 +57,11 @@
       "version": 1,
       "date": "2026-12-22",
       "note": "First publication."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-27",
+      "note": "Audit #25 fix: restored hyphen in true-hearted on p. 112 (p0118)."
     }
   ],
   "divisions": [

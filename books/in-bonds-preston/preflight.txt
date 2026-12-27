@@ -76,24 +76,23 @@
 [ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
             - adele: adele (p0242); adelé (p0188)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[look (17)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0034: “hurtin” — “hurting” is common (43; a letter dropped or transposed?)
-            - p0091: “eddicated” — “dedicated” is common (76; a letter dropped or transposed?)
-            - p0091: “chattin” — “chatting” is common (118; a letter dropped or transposed?)
-            - p0091: “screamin” — “screaming” is common (83; a letter dropped or transposed?)
-            - p0093: “tinks” — “thinks” is common (899; a letter dropped or transposed?)
-            - p0108: “mazed” — “amazed” is common (266; a letter dropped or transposed?)
-            - p0109: “scratchin” — “scratching” is common (49; a letter dropped or transposed?)
-            - p0109: “persecutin” — “persecution” is common (95; a letter dropped or transposed?)
-            - p0114: “tort” — “fort” is common (351)
-            - p0118: “aggravatin” — “aggravating” is common (43; a letter dropped or transposed?)
-            - p0128: “deadful” — “dreadful” is common (1468; a letter dropped or transposed?)
-            - p0129: “burstin” — “bursting” is common (332; a letter dropped or transposed?)
-            - p0145: “beatin” — “beating” is common (387; a letter dropped or transposed?)
-            - p0148: “vowin” — “vowing” is common (45; a letter dropped or transposed?)
-            - p0186: “vailed” — “availed” is common (129; a letter dropped or transposed?)
-            - p0234: “cleare” — “cleared” is common (387; a letter dropped or transposed?)
-            - p0234: “appeare” — “appeared” is common (3884; a letter dropped or transposed?)
+[look (16)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0091: “eddicated” — “dedicated” is common (152; a letter dropped or transposed?)
+            - p0091: “chattin” — “chatting” is common (185; a letter dropped or transposed?)
+            - p0091: “screamin” — “screaming” is common (174; a letter dropped or transposed?)
+            - p0093: “tinks” — “thinks” is common (1595; a letter dropped or transposed?)
+            - p0109: “scratchin” — “scratching” is common (96; a letter dropped or transposed?)
+            - p0109: “persecutin” — “persecution” is common (168; a letter dropped or transposed?)
+            - p0109: “stingin” — “stinging” is common (62; a letter dropped or transposed?)
+            - p0118: “aggravatin” — “aggravating” is common (78; a letter dropped or transposed?)
+            - p0128: “deadful” — “dreadful” is common (2322; a letter dropped or transposed?)
+            - p0129: “burstin” — “bursting” is common (539; a letter dropped or transposed?)
+            - p0147: “snortin” — “snorting” is common (40; a letter dropped or transposed?)
+            - p0148: “vowin” — “vowing” is common (57; a letter dropped or transposed?)
+            - p0155: “buzzin” — “buzzing” is common (55; a letter dropped or transposed?)
+            - p0234: “cleare” — “cleared” is common (619; a letter dropped or transposed?)
+            - p0234: “appeare” — “appeared” is common (6646; a letter dropped or transposed?)
+            - p0247: “moldy” — “mouldy” is common (56; a letter dropped or transposed?)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -124,4 +123,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: in-bonds-preston v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 41, verse-joins 1, accents 1, rare-forms 17, serial-commas 1, missing-stop 10, lowercase-after-stop 6, catchwords 2 — tools@3bd3284da 2026-12-17
+preflight PASS: in-bonds-preston v2 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 41, verse-joins 1, accents 1, rare-forms 16, serial-commas 1, missing-stop 10, lowercase-after-stop 6, catchwords 2 — tools@d22a0000c 2026-12-27

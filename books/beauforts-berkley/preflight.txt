@@ -59,4 +59,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: beauforts-berkley v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, serial-commas 4, missing-stop 9 — tools@582151c0f 2026-12-22
+preflight PASS: beauforts-berkley v2 — 0 to fix, 0 waived; to look at: hyphen-joins 5, serial-commas 4, missing-stop 9 — tools@d22a0000c 2026-12-27

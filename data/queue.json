@@ -707,8 +707,8 @@
    "status": "published",
    "started": "2026-12-01",
    "eligibility": "Checked 2026-11-30 (re-checked 2026-12-01): original English novel published anonymously in 1862 (London: Hurst and Blackett, 3 vols., first ed.; by Matilda Betham-Edwards, 1836–1919; later Chapman and Hall 1876 1-vol. edition listed on Online Books Page). Complete 500 ppi UIUC scans on Internet Archive (1,024 prepared leaves: johni01beth 328 leaves, half-title + TP + Ch. I–XIV pp. [1]–310 “END OF VOL. I.”; 02beth 340 leaves, TP + Ch. I–XVI pp. [1]–324 “END OF VOL. II.”; 03beth 356 leaves, TP + Ch. I–XX [with duplicate printed Chapter VI] + Conclusion pp. [1]–333 “THE END.” followed by 6-page Hurst and Blackett catalogue; zero scandata gaps in body text, zero internal Delete leaves, _jp2.zip present for all 3; all 26 contact sheets and 40+ full-size leaves visually verified 2026-12-01 with zero missing or damaged leaves). Not in Project Gutenberg (/tmp/pg_catalog_ia.csv and site:gutenberg.org; PG hosts only her French travel works), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers (author bio and later travel/history titles only), VWWP, or Penn Online Books Page (which links only to HathiTrust scans of the 1876 edition). Open Library (OL10468904W / OL8475873W) and Google Search (incl. quoted-phrase and reprint checks) show only the 1862 edition, the 1876 reprint, and Kessinger POD scan replicas, with no post-1914 trade/scholarly print edition or free digital reading text. Matilda Betham-Edwards (1836–1919) died >70 years ago (Rule 5 met; also published before 1914).",
-   "version": 2,
-   "published": "2026-12-15"
+   "version": 3,
+   "published": "2026-12-27"
   },
   {
    "slug": "marquis-and-merchant-collins",
@@ -3179,8 +3179,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-11: original English domestic/society novel published in 1880 (London: Marcus Ward & Co., 2 vols., first ed.; by Mary Elizabeth Fraser-Tytler). Complete, crisp 500 ppi UIUC scans of both volumes on Internet Archive with _jp2.zip (griselromneynove01fras: 244 images, pp. [1]–232; 02fras: 236 images, pp. [1]–223 “CONCLUSION.”; 480 images total; Vol. I has zero pagination gaps and zero Delete leaves in _scandata.xml; Vol. II has one benign 2-leaf camera-retake Delete pair at leaves 200–201 [addToAccessFormats=false] between p. 195 and p. 196, verified word-for-word continuous in _djvu.txt with zero missing text). Prose sampled from middle of Vol. I _djvu.txt confirms polished original English fiction. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, VWWP, or The Online Books Page. Open Library and Google Search (incl. quoted-phrase checks) show only the 1880 Marcus Ward edition and POD scan replicas (Forgotten Books 2016, Hansebooks 2017, Kessinger), with no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
    "started": "2026-12-12",
-   "version": 1,
-   "published": "2026-12-12"
+   "version": 2,
+   "published": "2026-12-27"
   },
   {
    "slug": "haunted-bridal-chamber-augustin",
@@ -3211,8 +3211,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-11: original English prairie romance published in 1904 (New York and London: John Lane, 1 vol., first ed.; by Sir Henry Howarth Bashford, 1880–1961). Complete 300 ppi Library of Congress scan on Internet Archive with _jp2.zip (manitobanromance00bash: 322 images, front matter + text pp. [1]–304 “THE END” followed by trailing John Lane ads through p. 307; zero pagination gaps and zero internal Delete leaves in _scandata.xml; alternate Robarts UofT scan manitobanromance00bashuoft also exists on IA). Prose sampled from middle of _djvu.txt confirms engaging original English novel. Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or The Online Books Page. Open Library (OL7886887W / OL17656203W) and Google Search (incl. quoted-phrase checks) show only the 1904 John Lane edition and POD scan replicas (Kessinger, Forgotten Books), with no post-1914 trade/scholarly print edition or free digital reading text. Published in 1904 (before 1914), satisfying Rule 5.",
    "started": "2026-12-12",
-   "version": 1,
-   "published": "2026-12-12"
+   "version": 2,
+   "published": "2026-12-27"
   },
   {
    "slug": "donnington-hall-odonoghue",
@@ -4415,8 +4415,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 500 ppi University of California Libraries scan on IA with _jp2.zip (inbondsnovel00presrich: 268 images, 0 _scandata.xml Deletes, _page_numbers.json continuous pp. 8–247 with 0 gaps, ending cleanly with Chapter XLIV “Conclusion” on pp. 247–248 before publisher advertisements). Rule 2: original English novel published 1867 (San Francisco: A. Roman & Co., 1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, or Google quoted-phrase search (“staggered blindly into a chair, thinking this must be the worst”: 0 hits). Rule 4: Google Search shows only Kessinger, Hansebooks, Forgotten Books, and Legare Street Press POD scan replicas; no post-1914 trade or scholarly reprint found. Rule 5: published before 1914 (pre-1914 rule met).",
    "started": "2026-12-17",
-   "version": 1,
-   "published": "2026-12-17"
+   "version": 2,
+   "published": "2026-12-27"
   },
   {
    "slug": "behind-the-arras-neville",
@@ -5195,8 +5195,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-22: original English novel published in 1866 (Philadelphia: Peter F. Cunningham, 1866; copyright 1866). Complete 300 ppi Library of Congress scan on Internet Archive (beaufortsstoryof00berk: 186 images, beaufortsstoryof00berk_jp2.zip, pp. [1]–177 ending cleanly 'And thus perished the race of the Beauforts in America — thus the old homestead passed into the hands of strangers.'; _scandata.xml shows zero pagination gaps and zero internal Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, A Celebration of Women Writers, Penn Online Books Page, or Google quoted-phrase search. Open Library (OL238307W / OL13153006W) and Google Search show only the 1866 edition and no post-1914 print edition or free digital reading text. Published before 1914 (Rule 5 met).",
    "started": "2026-12-21",
-   "version": 1,
-   "published": "2026-12-22"
+   "version": 2,
+   "published": "2026-12-27"
   },
   {
    "slug": "miss-archer-archer-burnham",
@@ -5755,8 +5755,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-23: original English novel by Edward Kimber (1719–1769), first published anonymously in 1755 (London: Printed for R. Baldwin, 2 vols., first ed.; full title The Life and Adventures of James Ramble, Esq; Interspersed, with the Various Fortunes of Certain Noble Personages Deeply Concerned in the Northern Commotions in the Year 1715). Complete 800 ppi Internet Archive Eighteenth Century microfilm scans of Harvard College Library copies (_jp2.zip present for both; 307+308 = 615 images): Vol. I pp. [1]–289 ending cleanly with “The END of VOL. I.” (duplicate exposures of pp. 54–55 at leaves 69–70 and pp. 85–86 at leaves 102–103, zero missing pages, zero Delete leaves); Vol. II pp. [1]–300 ending cleanly with “The END.” (zero gaps, zero Delete leaves; 0/18 bad OCR slices in both vols., middle prose sampled and readable). Not in Project Gutenberg (/tmp/novels/vetting/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, Chawton House, or Penn Online Books Page. Open Library (OL2695506W) and Google Search (incl. quoted-phrase and Garland/Broadview/Oxford/Routledge reprint checks) show only 1755 and 1770 London editions, subscription ECCO, and Gale ECCO Print Editions POD scan replicas, with no post-1914 reset print edition or free digital reading text. Edward Kimber (1719–1769) died >70 years ago (Rule 5 met).",
    "started": "2026-12-24",
-   "version": 1,
-   "published": "2026-12-24"
+   "version": 2,
+   "published": "2026-12-27"
   },
   {
    "slug": "rencontre-gwynn",

@@ -36252,6 +36252,1631 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-025",
+   "date": "2026-12-27",
+   "seed": "audit-025-2026-12-27",
+   "corpus_books": 324,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 12068,
+    "published_errors": 10,
+    "ambiguous": 14,
+    "retrans_errors": 31,
+    "rate_per_1000": 0.829,
+    "ci95_low": 0.252,
+    "ci95_high": 1.702,
+    "poisson_ci95": [
+     0.397,
+     1.524
+    ],
+    "bootstrap_ci95": [
+     0.252,
+     1.702
+    ],
+    "by_category": {
+     "misread-letter": 1,
+     "punctuation": 2,
+     "hyphenation": 1,
+     "italics-or-sc": 4,
+     "structure-or-markup": 2
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1770,
+      "errors": 5,
+      "rate_per_1000": 2.825,
+      "ci95": [
+       0.917,
+       6.592
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 3476,
+      "errors": 1,
+      "rate_per_1000": 0.288,
+      "ci95": [
+       0.007,
+       1.603
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 2162,
+      "errors": 1,
+      "rate_per_1000": 0.463,
+      "ci95": [
+       0.012,
+       2.577
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1583,
+      "errors": 0,
+      "rate_per_1000": 0.0,
+      "ci95": [
+       0.0,
+       2.33
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 1245,
+      "errors": 1,
+      "rate_per_1000": 0.803,
+      "ci95": [
+       0.02,
+       4.475
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 1832,
+      "errors": 2,
+      "rate_per_1000": 1.092,
+      "ci95": [
+       0.132,
+       3.944
+      ]
+     }
+    }
+   },
+   "model_comparison": {
+    "paired_pages": 60,
+    "paired_words": 12068,
+    "pub_err_both": 4,
+    "pub_err_pro_only": 6,
+    "pub_err_flash_only": 0,
+    "retrans_err_pro": 0,
+    "retrans_err_flash": 27,
+    "retrans_err_both": 4,
+    "ambiguous_paired": 14
+   },
+   "by_book": [
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 3,
+     "year": 1811,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 684,
+     "published_errors": 0,
+     "ambiguous": 3,
+     "retrans_errors": 4,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.393
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 2,
+     "year": 1752,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 899,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.103
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "year": 1862,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 546,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 1.832,
+     "ci95_low": 0.046,
+     "ci95_high": 10.204
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "year": 1850,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 699,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 5.277
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "year": 1880,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 985,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 1.015,
+     "ci95_low": 0.026,
+     "ci95_high": 5.656
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "year": 1904,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 847,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 1.181,
+     "ci95_low": 0.03,
+     "ci95_high": 6.578
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "year": 1808,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 432,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 8.539
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "version": 1,
+     "year": 1755,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1338,
+     "published_errors": 5,
+     "ambiguous": 8,
+     "retrans_errors": 10,
+     "rate_per_1000": 3.737,
+     "ci95_low": 1.213,
+     "ci95_high": 8.721
+    },
+    {
+     "slug": "fall-of-the-nan-soung-lymburner",
+     "version": 1,
+     "year": 1846,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 740,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 2,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.985
+    },
+    {
+     "slug": "in-bonds-preston",
+     "version": 1,
+     "year": 1867,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 2736,
+     "published_errors": 1,
+     "ambiguous": 1,
+     "retrans_errors": 4,
+     "rate_per_1000": 0.365,
+     "ci95_low": 0.009,
+     "ci95_high": 2.036
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "year": 1874,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1216,
+     "published_errors": 0,
+     "ambiguous": 1,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 3.034
+    },
+    {
+     "slug": "beauforts-berkley",
+     "version": 1,
+     "year": 1866,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 946,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 1.057,
+     "ci95_low": 0.027,
+     "ci95_high": 5.89
+    }
+   ],
+   "errors": [
+    {
+     "slug": "john-and-i-betham-edwards",
+     "page": "p1109",
+     "stratum": "older:modern_direct",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[cont]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "First line 'Carline watches...' is completely flush left with the body margin (compare the clearly indented new paragraph '\"Mr. Brown' below), so it continues a paragraph from the previous page and requires [[cont]]."
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "page": "p0030",
+     "stratum": "newer:early",
+     "category": "misread-letter",
+     "published": "he",
+     "print": "be",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Override (category): 5x crop confirms unmistakable closed-bowl 'b' in 'that be' (original 1755 wrong-sort misprint for 'he'), silently normalized in JSON without [[corr be|he]] -> misread-letter."
+    },
+    {
+     "slug": "beauforts-berkley",
+     "page": "p0118",
+     "stratum": "newer:modern_fallback",
+     "category": "hyphenation",
+     "published": "true hearted",
+     "print": "true-hearted",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Between 'true' and 'hearted' is a narrow hyphen-width gap (much tighter than any inter-word space on the page) containing a faint/worn mid-height hyphen impression."
+    },
+    {
+     "slug": "manitoban-bashford",
+     "page": "p0158",
+     "stratum": "older:modern_fallback",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[cont]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Line 1 opening quote of '\"That's the first time...' is completely flush left with 'in' on line 2, whereas every new paragraph on the page (including dialogue lines) is clearly indented, so it requires [[cont]]."
+    },
+    {
+     "slug": "in-bonds-preston",
+     "page": "p0239",
+     "stratum": "newer:modern_direct",
+     "category": "punctuation",
+     "published": "\"",
+     "print": "",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "No closing quotation mark is printed after 'when he pleased.' on the scan (an original printer's omission)."
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "page": "p1284",
+     "stratum": "newer:early",
+     "category": "punctuation",
+     "published": "",
+     "print": ",",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "both_wrong",
+     "note": "A punctuation mark is clearly printed after 'you' (ruling out A) and descends left below the baseline of 'u' like a comma (compare 'brother,' and the lower stroke of ';' directly below vs. small baseline-only periods like 'us.' on the full page), followed by lowercase 'mourn' — ruling out B ('.')."
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "page": "p0073",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "</i>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'Rachel' is printed in upright roman type, so the italic run closes after 'thereat'."
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "page": "p0073",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "</i>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'De-borah.' is printed in upright roman type, so the italic run closes after 'after'."
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "page": "p1081",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "!",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The exclamation point after 'Ramble' is clearly slanted in italics (matching 'l' in 'Ramble'), so it belongs inside <i>...</i>."
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "page": "p0234",
+     "stratum": "older:modern_fallback",
+     "category": "italics-or-sc",
+     "published": "<i>grateful</i>",
+     "print": "grateful",
+     "caught_by": [
+      "flash",
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'grateful' is printed in upright roman type (compare the unmistakably italic 'can' two lines below on the full page)."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0095",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 70,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 2,
+     "page": "p0200",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 212,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p2043",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 127,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p1024",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 201,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p1109",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 134,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fall-of-the-nan-soung-lymburner",
+     "version": 1,
+     "page": "p2299",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 49,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "beauforts-berkley",
+     "version": 1,
+     "page": "p0111",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 186,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 2,
+     "page": "p0016",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 95,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 1
+    },
+    {
+     "slug": "beauforts-berkley",
+     "version": 1,
+     "page": "p0109",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 183,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fall-of-the-nan-soung-lymburner",
+     "version": 1,
+     "page": "p2198",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 178,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0085",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 238,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p0035",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 220,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0165",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 72,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "version": 1,
+     "page": "p0030",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 281,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-bonds-preston",
+     "version": 1,
+     "page": "p0215",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 552,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 3,
+     "page": "p1080",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 175,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0109",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 242,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fall-of-the-nan-soung-lymburner",
+     "version": 1,
+     "page": "p2236",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 182,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fall-of-the-nan-soung-lymburner",
+     "version": 1,
+     "page": "p0169",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p0121",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 41,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "beauforts-berkley",
+     "version": 1,
+     "page": "p0118",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 186,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fall-of-the-nan-soung-lymburner",
+     "version": 1,
+     "page": "p2213",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 188,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "beauforts-berkley",
+     "version": 1,
+     "page": "p0068",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 192,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0158",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 209,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-bonds-preston",
+     "version": 1,
+     "page": "p0239",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 535,
+     "diffs": 3,
+     "published_errors": 1,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p0112",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 184,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 2,
+     "page": "p0230",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 203,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p1091",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 171,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 3,
+     "page": "p1178",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 185,
+     "diffs": 2,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 2,
+     "page": "p0061",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 188,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "version": 1,
+     "page": "p1284",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 268,
+     "diffs": 5,
+     "published_errors": 1,
+     "retrans_errors": 3,
+     "ambiguous": 1
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0189",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 201,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p1243",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 59,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0251",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 187,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 3,
+     "page": "p1134",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 38,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-bonds-preston",
+     "version": 1,
+     "page": "p0018",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 540,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0166",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 93,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0052",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 98,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "version": 1,
+     "page": "p0073",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 224,
+     "diffs": 7,
+     "published_errors": 2,
+     "retrans_errors": 3,
+     "ambiguous": 2
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p2301",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 145,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "version": 1,
+     "page": "p1081",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 271,
+     "diffs": 5,
+     "published_errors": 1,
+     "retrans_errors": 3,
+     "ambiguous": 1
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0246",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 248,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "in-bonds-preston",
+     "version": 1,
+     "page": "p0115",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 555,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "james-ramble-kimber",
+     "version": 1,
+     "page": "p1121",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 294,
+     "diffs": 5,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 4
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0269",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 234,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "beauforts-berkley",
+     "version": 1,
+     "page": "p0103",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 199,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "cleora-anon",
+     "version": 2,
+     "page": "p0211",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 201,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "in-bonds-preston",
+     "version": 1,
+     "page": "p0129",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 554,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p1137",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 176,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p0234",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 227,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "reginald-hastings-warburton",
+     "version": 1,
+     "page": "p1263",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "ocr_fallback",
+      "flash": "direct"
+     },
+     "words": 158,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "true-to-him-ever-rankin",
+     "version": 1,
+     "page": "p0168",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 254,
+     "diffs": 3,
+     "published_errors": 0,
+     "retrans_errors": 3,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p1159",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 101,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0030",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 83,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "royal-legend-anon",
+     "version": 2,
+     "page": "p0171",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 88,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "john-and-i-betham-edwards",
+     "version": 2,
+     "page": "p1202",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "ocr_fallback"
+     },
+     "words": 125,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 3,
+     "page": "p1201",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 117,
+     "diffs": 4,
+     "published_errors": 0,
+     "retrans_errors": 2,
+     "ambiguous": 2
+    },
+    {
+     "slug": "like-master-like-man-palmer",
+     "version": 3,
+     "page": "p0166",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 169,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "grisel-romney-fraser-tytler",
+     "version": 1,
+     "page": "p1211",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 161,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "manitoban-bashford",
+     "version": 1,
+     "page": "p0296",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro",
+      "flash"
+     ],
+     "methods": {
+      "pro": "direct",
+      "flash": "direct"
+     },
+     "words": 178,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }
