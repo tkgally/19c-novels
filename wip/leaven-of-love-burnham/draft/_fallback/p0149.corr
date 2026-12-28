@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 131]]"}
+{"find": "By the Window\n\n", "replace": ""}
+{"find": "Mrs. Smith’s door.", "replace": "[[cont]] Mrs. Smith’s door."}
+{"find": "* Ah, Nora,”", "replace": "“Ah, Nora,”"}
+{"find": "‘So you’re", "replace": "“So you’re"}
+{"find": "\n\n131", "replace": ""}

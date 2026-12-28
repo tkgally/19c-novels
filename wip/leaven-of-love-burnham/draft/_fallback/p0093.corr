@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nThere’s a Way\n\nwhite room", "replace": "[[page 75]]\n\n[[cont]]white room"}
+{"find": "«“<«The world", "replace": "“‘The world"}
+{"find": "forgot,” she", "replace": "forgot,’” she"}
+{"find": "\n\n75\n", "replace": "\n"}

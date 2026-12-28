@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 22]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "that right from", "replace": "[[cont]]that right from"}
+{"find": "makes a firstrate fire,", "replace": "makes a first-rate fire,"}
+{"find": "yet itll leave", "replace": "yet it’ll leave"}
+{"find": "\n\n22\n", "replace": "\n"}

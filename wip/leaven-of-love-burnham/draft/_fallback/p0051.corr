@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 33]]"}
+{"find": "Nora Creina\n\n", "replace": ""}
+{"find": "rather be alone,", "replace": "[[cont]]rather be alone,"}
+{"find": "“T’m going", "replace": "“I’m going"}
+{"find": "‘Yes, you’d do", "replace": "“Yes, you’d do"}
+{"find": "this mancuvre;", "replace": "this manœuvre;"}
+{"find": "\n\n33\n", "replace": "\n"}

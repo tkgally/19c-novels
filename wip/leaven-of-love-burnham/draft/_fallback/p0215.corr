@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 197]]"}
+{"find": "The Choir-Master\n\n", "replace": ""}
+{"find": "\nof all; the", "replace": "\n[[cont]]of all; the"}
+{"find": "expression; — and the", "replace": "expression;—and the"}
+{"find": "of the modus operandi. To", "replace": "of the <i>modus operandi</i>. To"}
+{"find": "ecstatic crescendo being", "replace": "ecstatic <i>crescendo</i> being"}
+{"find": "“Wine!” returned Sibyl],", "replace": "“Fine!” returned Sibyl,"}
+{"find": "and modus operandi! I", "replace": "and <i>modus operandi</i>! I"}
+{"find": "‘‘W ell—perhaps;", "replace": "“Well—perhaps;"}
+{"find": "\n\n197", "replace": ""}

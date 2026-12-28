@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 150]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "“Tt will save", "replace": "“It will save"}
+{"find": "have, en passant,", "replace": "have, <i>en passant</i>,"}
+{"find": "\n\n150", "replace": ""}

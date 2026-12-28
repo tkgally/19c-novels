@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "A Chance Acquaintance\n\n", "replace": ""}
+{"find": "education, and", "replace": "[[cont]]education, and"}
+{"find": "Ill say one good", "replace": "I’ll say one good"}
+{"find": "was one o these", "replace": "was one o’ these"}
+{"find": "of Claudeanyway.", "replace": "of Claude anyway."}
+{"find": "Sibyl,’ Mrs. Bostwick", "replace": "Sibyl,” Mrs. Bostwick"}
+{"find": "smile — “I ain’t", "replace": "smile—“I ain’t"}
+{"find": "you know, 21\n", "replace": "you know,\n"}

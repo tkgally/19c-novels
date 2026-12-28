@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 1]]"}
+{"find": "THE LEAVEN OF LOVE", "replace": "[[center]] THE LEAVEN OF LOVE"}
+{"find": "CHAPTER I IN THE PATIO", "replace": "# Chapter I\n\n[[subtitle]] In the Patio"}
+{"find": "On the wide sweep", "replace": "O<sc>n</sc> the wide sweep"}
+{"find": "long plazzas.", "replace": "long piazzas."}
+{"find": "the pain —of life’s", "replace": "the pain—of life’s"}
+{"find": "\n\n1\n", "replace": "\n"}

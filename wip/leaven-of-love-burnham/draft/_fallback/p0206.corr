@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 188]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "\nderous guardian", "replace": "\n[[cont]]derous guardian"}
+{"find": "“‘T scarcely know,”", "replace": "“I scarcely know,”"}
+{"find": "I’ll *phone Claude,”", "replace": "I’ll ’phone Claude,”"}
+{"find": "“T might let", "replace": "“I might let"}
+{"find": "“T forget just", "replace": "“I forget just"}
+{"find": "your will.”” Belle", "replace": "your will.” Belle"}
+{"find": "“‘Not out of", "replace": "“Not out of"}
+{"find": "\n\n188", "replace": ""}

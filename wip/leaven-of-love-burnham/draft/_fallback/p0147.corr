@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 129]]"}
+{"find": "CHAPTER XI BY THE WINDOW", "replace": "# Chapter XI\n[[subtitle]] By the Window"}
+{"find": "Wuen Sibyl", "replace": "W<sc>hen</sc> Sibyl"}
+{"find": "Tl tell you,”", "replace": "“I’ll tell you,”"}
+{"find": "between diningroom", "replace": "between dining-room"}
+{"find": "* As I tell you,", "replace": "“As I tell you,"}
+{"find": "Aunt Phoebe won’t,", "replace": "Aunt Phœbe won’t,"}
+{"find": "Ask Mrs. Smith,", "replace": "“Ask Mrs. Smith,"}
+{"find": "“Why, yes—lI think", "replace": "“Why, yes—I think"}
+{"find": "laughing at hisenergy;", "replace": "laughing at his energy;"}
+{"find": "“T dare say", "replace": "“I dare say"}
+{"find": "\n\n129", "replace": ""}

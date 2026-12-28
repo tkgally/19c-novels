@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 36]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "and kept that baby", "replace": "[[cont]]and kept that baby"}
+{"find": "“Tt is,”", "replace": "“It is,”"}
+{"find": "\n\n36\n", "replace": "\n"}

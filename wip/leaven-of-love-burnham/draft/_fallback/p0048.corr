@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 30]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "I’m sure,", "replace": "[[cont]]I’m sure,"}
+{"find": "go Hast as", "replace": "go East as"}
+{"find": "than it smells,’ returned", "replace": "than it smells,” returned"}
+{"find": "talked to,’ she continued", "replace": "talked to,” she continued"}
+{"find": "\n\n30\n", "replace": "\n"}

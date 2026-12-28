@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 145]]"}
+{"find": "Retrospection\n\n", "replace": ""}
+{"find": "had walked the floor", "replace": "[[cont]] had walked the floor"}
+{"find": "\n\n145", "replace": ""}

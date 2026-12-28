@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 185]]"}
+{"find": "The Stenographer\n\n", "replace": ""}
+{"find": "\nmorning came", "replace": "\n[[cont]]morning came"}
+{"find": "“JT do hope", "replace": "“I do hope"}
+{"find": "\n\n185", "replace": ""}

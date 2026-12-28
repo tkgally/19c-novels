@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 192]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "\nexistence, and", "replace": "\n[[cont]]existence, and"}
+{"find": "\n\n192", "replace": ""}

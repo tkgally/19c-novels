@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 143]]"}
+{"find": "CHAPTER XII RETROSPECTION", "replace": "# Chapter XII\n[[subtitle]] Retrospection"}
+{"find": "Wuen the artistic", "replace": "W<sc>hen</sc> the artistic"}
+{"find": "\n\n143", "replace": ""}

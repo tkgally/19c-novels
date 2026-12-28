@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 137]]"}
+{"find": "By the Window\n\n", "replace": ""}
+{"find": "wasted years in", "replace": "[[cont]] wasted years in"}
+{"find": "I will fill it.” You see", "replace": "I will fill it.’ You see"}
+{"find": "something for ws to do.", "replace": "something for <i>us</i> to do."}
+{"find": "\n\n137", "replace": ""}

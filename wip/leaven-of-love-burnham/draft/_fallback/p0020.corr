@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 2]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "surrounded by the four", "replace": "[[cont]]surrounded by the four"}
+{"find": "“‘Almost as high", "replace": "“Almost as high"}
+{"find": "attic,” — she lifted", "replace": "attic,”—she lifted"}
+{"find": "rose-laden air, — “no one", "replace": "rose-laden air,—“no one"}
+{"find": "\n\n9\n\n“a\n", "replace": "\n"}

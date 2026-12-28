@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 14]]"}
+{"find": "CHAPTER II A CHANCE ACQUAINTANCE", "replace": "# Chapter II\n\n[[subtitle]] A Chance Acquaintance"}
+{"find": "On the following day", "replace": "O<sc>n</sc> the following day"}
+{"find": "“‘Wouldn’t that water", "replace": "“Wouldn’t that water"}
+{"find": "\n\n14\n", "replace": "\n"}

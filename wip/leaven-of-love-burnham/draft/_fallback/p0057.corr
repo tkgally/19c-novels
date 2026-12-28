@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 39]]"}
+{"find": "Nora Creina\n\n", "replace": ""}
+{"find": "“There is God,", "replace": "“There <i>is</i> God,"}
+{"find": "\n\n39\n", "replace": "\n"}

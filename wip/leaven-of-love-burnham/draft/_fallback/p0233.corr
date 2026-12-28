@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nSpringtime\n\n", "replace": "[[page 215]]\n\n"}
+{"find": "one isa layman’s", "replace": "one is a layman’s"}
+{"find": "“JT am very", "replace": "“I am very"}
+{"find": "you. Tomorrow at", "replace": "you. To-morrow at"}
+{"find": "“Yes, indeéd,”", "replace": "“Yes, indeed,”"}
+{"find": "“TI hope you", "replace": "“I hope you"}
+{"find": "that is —to tell", "replace": "that is—to tell"}
+{"find": "\n\n215", "replace": ""}

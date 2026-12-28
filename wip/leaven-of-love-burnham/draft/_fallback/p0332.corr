@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 314]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "for Dick’s version,", "replace": "[[cont]] for Dick’s version,"}
+{"find": "Dear Moruer [she read], — The", "replace": "<blockquote>\nD<sc>ear</sc> M<sc>other</sc> [she read],—The"}
+{"find": "Your affectionate Dick.", "replace": "[[right]] Your affectionate D<sc>ick</sc>.\n</blockquote>"}
+{"find": "\n\n314", "replace": ""}

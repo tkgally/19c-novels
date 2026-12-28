@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 155]]"}
+{"find": "The Rencontre\n\n", "replace": ""}
+{"find": "\nQuayle-Smith. Do", "replace": "\n[[cont]]Quayle-Smith. Do"}
+{"find": "\n¥ don’t know", "replace": "\n“I don’t know"}
+{"find": "\n\n155", "replace": ""}

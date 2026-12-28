@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 12]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "I’d be willing", "replace": "[[cont]]I’d be willing"}
+{"find": "as little —”", "replace": "as little—”"}
+{"find": "“Oh, nonsense,”’ returned", "replace": "“Oh, nonsense,” returned"}
+{"find": "that she can,” retorted Aunt Pheebe,", "replace": "that she <i>can</i>,” retorted Aunt Phœbe,"}
+{"find": "“Oh, yes,’ returned Aunt Phebe", "replace": "“Oh, yes,” returned Aunt Phœbe"}
+{"find": "\n\n12\n", "replace": "\n"}

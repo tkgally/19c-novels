@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 166]]"}
+{"find": "CHAPTER XIV AUNT PH@BE CAPITULATES", "replace": "# Chapter XIV\n[[subtitle]] Aunt Phœbe Capitulates"}
+{"find": "Wuen, late", "replace": "W<sc>hen</sc>, late"}
+{"find": "“T don’t know", "replace": "“I don’t know"}
+{"find": "“Wm,” grunted", "replace": "“H’m,” grunted"}
+{"find": "“Tt would be", "replace": "“It would be"}
+{"find": "you ll never", "replace": "you’ll never"}
+{"find": "\n\n166", "replace": ""}

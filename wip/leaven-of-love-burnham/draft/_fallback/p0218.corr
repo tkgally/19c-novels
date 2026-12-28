@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 200]]"}
+{"find": "CHAPTER XVII ON THE GALLERY", "replace": "# Chapter XVII\n[[subtitle]] On the Gallery"}
+{"find": "Tue Armitages’", "replace": "T<sc>he</sc> Armitages’"}
+{"find": "\n\n200", "replace": ""}

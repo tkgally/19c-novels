@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 187]]"}
+{"find": "The Stenographer\n\n", "replace": ""}
+{"find": "aunt, Mrs: Bostwick,”", "replace": "aunt, Mrs. Bostwick,”"}
+{"find": "Aunt Phebe.”", "replace": "Aunt Phœbe.”"}
+{"find": "“1 don’t remember", "replace": "“I don’t remember"}
+{"find": "“T’m quite ready,”", "replace": "“I’m quite ready,”"}
+{"find": "\nSome relatives", "replace": "\n“Some relatives"}
+{"find": "found Dick,’ remarked", "replace": "found Dick,” remarked"}
+{"find": "Armitage. Poor man,", "replace": "Armitage. “Poor man,"}
+{"find": "incog.”’", "replace": "incog.”"}
+{"find": "\n\n187", "replace": ""}

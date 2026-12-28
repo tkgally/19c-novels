@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nWhere there’s a Will\n\n", "replace": "[[page 61]]\n\n"}
+{"find": "“T’ve brought", "replace": "“I’ve brought"}
+{"find": "Aunt Phcebe’s", "replace": "Aunt Phœbe’s"}
+{"find": "the alias above", "replace": "the <i>alias</i> above"}
+{"find": "“T wonder", "replace": "“I wonder"}
+{"find": "“Tt is a", "replace": "“It is a"}
+{"find": "\n\n61\n", "replace": "\n"}

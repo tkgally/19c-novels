@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 102]]"}
+{"find": "CHAPTER IX OLD FRIENDS", "replace": "# Chapter IX\n[[subtitle]] Old Friends"}
+{"find": "One week later", "replace": "O<sc>ne</sc> week later"}
+{"find": "\n\n102", "replace": ""}

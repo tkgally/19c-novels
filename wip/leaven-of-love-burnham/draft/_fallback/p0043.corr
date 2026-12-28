@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 25]]"}
+{"find": "A Chance Acquaintance\n\n", "replace": ""}
+{"find": "was always the same;", "replace": "[[cont]]was always the same;"}
+{"find": "everything, shed finish", "replace": "everything, she’d finish"}
+{"find": "‘Well there is God,", "replace": "‘Well there <i>is</i> God,"}
+{"find": "Aunt Phebe,’", "replace": "Aunt Phœbe,’"}
+{"find": "‘for now I know!’", "replace": "‘for now I <i>know!</i>’"}
+{"find": "one thing J know, too,", "replace": "one thing <i>I</i> know, too,"}
+{"find": "had in a 25\n", "replace": "had in a\n"}

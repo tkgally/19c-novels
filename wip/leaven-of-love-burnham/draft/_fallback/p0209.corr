@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 191]]"}
+{"find": "CHAPTER XVI THE CHOIR-MASTER", "replace": "# Chapter XVI\n[[subtitle]] The Choir-Master"}
+{"find": "“T’m more used", "replace": "“I’m more used"}
+{"find": "\n\n191", "replace": ""}

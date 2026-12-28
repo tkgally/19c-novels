@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nSpringtime\n\n", "replace": "[[page 217]]\n\n"}
+{"find": "“Tt’s not possible", "replace": "“It’s not possible"}
+{"find": "“Tn any case,”", "replace": "“In any case,”"}
+{"find": "else asks me that question", "replace": "else asks <i>me</i> that question"}
+{"find": "\n\n217", "replace": ""}

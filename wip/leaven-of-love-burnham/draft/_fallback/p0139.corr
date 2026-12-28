@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 121]]"}
+{"find": "On the Porch\n\n", "replace": ""}
+{"find": "into the yard,", "replace": "[[cont]] into the yard,"}
+{"find": "baritone: “‘‘Gee whiz,", "replace": "baritone: “‘Gee whiz,"}
+{"find": "“T have a job", "replace": "“I have a job"}
+{"find": "\n\n121", "replace": ""}

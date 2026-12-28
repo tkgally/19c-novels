@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nLester’s Discovery\n\nask you", "replace": "[[page 245]]\n\n[[cont]]ask you"}
+{"find": "Chamberlain and IJ are", "replace": "Chamberlain and I are"}
+{"find": "at onceand say", "replace": "at once and say"}
+{"find": "“Impossible, Miss —”", "replace": "“Impossible, Miss—”"}
+{"find": "*“Raynor,”", "replace": "“Raynor,”"}
+{"find": "“J have read you", "replace": "“I have read you"}
+{"find": "\n\n245", "replace": ""}

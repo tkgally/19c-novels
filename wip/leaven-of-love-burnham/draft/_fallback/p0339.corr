@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 321]]"}
+{"find": "Before the Dawn\n\n", "replace": ""}
+{"find": "stirred, and saw", "replace": "[[cont]] stirred, and saw"}
+{"find": "“Jt proves", "replace": "“It proves"}
+{"find": "“‘My dear Mrs.", "replace": "“My dear Mrs."}
+{"find": "for you—”’", "replace": "for you—”"}
+{"find": "\n\n321", "replace": ""}

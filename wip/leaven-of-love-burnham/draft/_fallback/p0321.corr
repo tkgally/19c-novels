@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 303]]"}
+{"find": "Sibyl’s Note\n\n", "replace": ""}
+{"find": "“¢ Beauty lies in many eyes, But love in yours, my Nora Creina!’” thought Sibyl happily.", "replace": "<verse>\n“‘Beauty lies in many eyes,\nBut love in yours, my Nora Creina!’”\n</verse>\n\nthought Sibyl happily."}
+{"find": "to-day?”’ she", "replace": "to-day?” she"}
+{"find": "expect —— What", "replace": "expect—What"}
+{"find": "“Tm trying", "replace": "“I’m trying"}
+{"find": "Aunt Phoebe says", "replace": "Aunt Phœbe says"}
+{"find": "better —just", "replace": "better—just"}
+{"find": "“JT must send", "replace": "“I must send"}
+{"find": "\n\n303", "replace": ""}

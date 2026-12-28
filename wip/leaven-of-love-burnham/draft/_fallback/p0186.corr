@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 168]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "\nboy. I suppose", "replace": "\n[[cont]]boy. I suppose"}
+{"find": "he read: —", "replace": "he read:—"}
+{"find": "\nDear Dick: —I hope", "replace": "\n<blockquote>\nD<sc>ear</sc> D<sc>ick</sc>:—I hope"}
+{"find": "in spite\n\n168", "replace": "in spite\n</blockquote>"}

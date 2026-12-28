@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 175]]"}
+{"find": "Aunt Phocbe Capitulates\n\n", "replace": ""}
+{"find": "\nshe’s the bone", "replace": "\n[[cont]]<i>she’s</i> the bone"}
+{"find": "he thinks J’m green!”", "replace": "he thinks <i>I’m</i> green!”"}
+{"find": "Aunt Phoebe. I’m", "replace": "Aunt Phœbe. I’m"}
+{"find": "Claude ~he learned", "replace": "Claude he learned"}
+{"find": "\n\n175", "replace": ""}

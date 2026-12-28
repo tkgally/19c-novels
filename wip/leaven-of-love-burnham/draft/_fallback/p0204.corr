@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 186]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "\nMrs. Bostwick. “TI feel", "replace": "\n[[cont]]Mrs. Bostwick. “I feel"}
+{"find": "Aunt Phoebe, speak", "replace": "Aunt Phœbe, speak"}
+{"find": "gleam of ~ strong", "replace": "gleam of strong"}
+{"find": "“T see the", "replace": "“I see the"}
+{"find": "Aunt Pheebe’s nostrils", "replace": "Aunt Phœbe’s nostrils"}
+{"find": "\n\n186", "replace": ""}

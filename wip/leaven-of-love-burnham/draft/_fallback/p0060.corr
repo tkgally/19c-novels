@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "‘Well, I told you", "replace": "“Well, I told you"}
+{"find": "all my life,’ laughed", "replace": "all my life,” laughed"}
+{"find": "was a créche all day,", "replace": "was a crèche all day,"}
+{"find": "not. Ill kill", "replace": "not. I’ll kill"}
+{"find": "\n\n42\n", "replace": "\n"}

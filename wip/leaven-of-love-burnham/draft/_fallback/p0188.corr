@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 170]]"}
+{"find": "The Leaven of Love\n\n", "replace": ""}
+{"find": "\nbut I don’t quite dare,", "replace": "\n<blockquote>\n[[cont]]but I don’t quite dare,"}
+{"find": "and so —", "replace": "and so—\n</blockquote>"}
+{"find": "\n\n170", "replace": ""}

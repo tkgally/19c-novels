@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 311]]"}
+{"find": "CHAPTER XXV BEFORE THE DAWN", "replace": "# Chapter XXV\n[[subtitle]] Before the Dawn"}
+{"find": "One Saturday,", "replace": "O<sc>ne</sc> Saturday,"}
+{"find": "“T suppose", "replace": "“I suppose"}
+{"find": "at home tomorrow.", "replace": "at home to-morrow."}
+{"find": "It won't do", "replace": "It won’t do"}
+{"find": "\n\n311", "replace": ""}

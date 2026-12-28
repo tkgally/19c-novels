@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 301]]"}
+{"find": "Sibyl?s Note\n\n", "replace": ""}
+{"find": "let had gone", "replace": "[[cont]] let had gone"}
+{"find": "“Jt is right,”", "replace": "“It is right,”"}
+{"find": "“TJ tell you,", "replace": "“I tell you,"}
+{"find": "\n\n301", "replace": ""}

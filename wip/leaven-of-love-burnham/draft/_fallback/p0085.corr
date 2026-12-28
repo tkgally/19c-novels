@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nCHAPTER VI ene ’S A WAY", "replace": "[[page 67]]\n\n# Chapter VI\n[[subtitle]] There’s a Way"}
+{"find": "Mrs. Bostwick was", "replace": "M<sc>rs.</sc> B<sc>ostwick</sc> was"}
+{"find": "“‘I was just coming for you, Aunt Phoebe,”", "replace": "“I was just coming for you, Aunt Phœbe,”"}
+{"find": "\n\n67\n", "replace": "\n"}

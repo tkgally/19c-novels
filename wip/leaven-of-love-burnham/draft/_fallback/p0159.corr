@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 141]]"}
+{"find": "By the Window\n\n", "replace": ""}
+{"find": "she quoted slowly.", "replace": "[[cont]] she quoted slowly."}
+{"find": "can be met —if", "replace": "can be met—if"}
+{"find": "““You must yourself", "replace": "“You must yourself"}
+{"find": "“JT don’t know how,”", "replace": "“I don’t know how,”"}
+{"find": "know how— and oh,", "replace": "know how—and oh,"}
+{"find": "Sibyl, I do love Dick.", "replace": "Sibyl, I <i>do</i> love Dick."}
+{"find": "when Claude told —”", "replace": "when Claude told—”"}
+{"find": "\n\n141", "replace": ""}

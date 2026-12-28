@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 123]]"}
+{"find": "On the Porch\n\n", "replace": ""}
+{"find": "of theirs, but he", "replace": "[[cont]] of theirs, but he"}
+{"find": "here instead —he", "replace": "here instead—he"}
+{"find": "“Oh, Boston,’ repeated", "replace": "“Oh, Boston,” repeated"}
+{"find": "Aunt Phoebe has", "replace": "Aunt Phœbe has"}
+{"find": "“‘Well—yes,”", "replace": "“Well—yes,”"}
+{"find": "“He wasn’t in the schools, smiling.", "replace": "“He wasn’t in the schools,” replied Claude, smiling."}
+{"find": "this one —at church,", "replace": "this one—at church,"}
+{"find": "\n\n123\n\n”\n\nreplied Claude,", "replace": ""}

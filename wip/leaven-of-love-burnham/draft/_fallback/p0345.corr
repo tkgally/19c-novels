@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 327]]"}
+{"find": "Joy and Gladness\n\n", "replace": ""}
+{"find": "came over here to Catalina,", "replace": "<blockquote>\n[[cont]] came over here to Catalina,"}
+{"find": "his wrist is well —", "replace": "his wrist is well—\n</blockquote>"}
+{"find": "How could one of my sinews", "replace": "<blockquote>\nHow could one of my sinews"}
+{"find": "you and I always", "replace": "you and I always\n</blockquote>"}
+{"find": "\n\n327", "replace": ""}
