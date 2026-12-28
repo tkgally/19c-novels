@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 4]]"}
+{"find": "4 WYNVILLE; OR,\n\nSheridan and", "replace": "[[cont]] Sheridan and"}
+{"find": "He had a_ beautiful", "replace": "He had a beautiful"}
+{"find": "diffused over—his whole person,", "replace": "diffused over his whole person,"}
+{"find": "the father of the\n\ncharming Mrs. S——", "replace": "the father of the charming Mrs. S——"}
