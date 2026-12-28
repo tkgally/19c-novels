@@ -1,0 +1,145 @@
+{
+ "p0007": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "‘GEOFFREY’S WIFE,’",
+   "replace": "‘GEOFFREY’<sc>s</sc> WIFE,’",
+   "draft": "‘GEOFFREY’S WIFE,’",
+   "verified": "‘GEOFFREY’<sc>s</sc> WIFE,’",
+   "context": " ⏎ [[center]] SYDNEY HODGES ⏎  ⏎ [[center]] AUTHOR OF ⏎  ⏎ [[center]] ‘GEOFFREY’S WIFE,’ ‘A NEW GODIVA,’ ‘AMONG THE GIBJIGS,’ ETC. ⏎  ⏎ [[center]] IN TH"
+  }
+ ],
+ "p0066": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to say. ‘Then, to change",
+   "replace": "to say. Then, to change",
+   "draft": "to say. ‘Then, to cha",
+   "verified": "to say. Then, to cha",
+   "context": "e will be here presently,’ said Glyn, not knowing what else to say. ‘Then, to change ⏎ "
+  }
+ ],
+ "p0153": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "undertone. ‘I had",
+   "replace": "undertone. , I had",
+   "draft": "undertone. ‘I had",
+   "verified": "undertone. , I had",
+   "context": "u how glad I am to see you down again,’ the girl said in an undertone. ‘I had a summons from home, but I could not go until I had seen yo"
+  }
+ ],
+ "p1061": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "[[subtitle]] Glyn’s Wanderings.",
+   "replace": "[[subtitle]] Glyn s Wanderings.",
+   "draft": "title]] Glyn’s Wanderings",
+   "verified": "title]] Glyn s Wanderings",
+   "context": "[[page ?]] ⏎  ⏎ # Chapter XXIV. ⏎  ⏎ [[subtitle]] Glyn’s Wanderings. ⏎  ⏎ W<sc>hen</sc> Glyn left the widow’s house he started off a"
+  }
+ ],
+ "p1192": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "luxuries—were had",
+   "replace": "luxuries——were had",
+   "draft": "luxuries—were had",
+   "verified": "luxuries——were had",
+   "context": "le thought that the necessaries of life—indeed, most of its luxuries—were had at the expense of the tradesmen. In many little things he h"
+  }
+ ],
+ "p2011": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 1]]",
+   "replace": "[[page ?]]",
+   "draft": "[[page 1]]",
+   "verified": "[[page ?]]",
+   "context": "[[page 1]] ⏎  ⏎ [[center]] When Leaves were Green ⏎  ⏎ # Chapter XLI. ⏎ [[subtit"
+  }
+ ],
+ "p2088": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "S<sc>utton-colville</sc>",
+   "replace": "S<sc>utton-Colville</sc>",
+   "draft": "S<sc>utton-colville</sc>",
+   "verified": "S<sc>utton-Colville</sc>",
+   "context": " ⏎  ⏎ # Chapter XLVII. ⏎ [[subtitle]] In Sutton-Colville Church. ⏎  ⏎ S<sc>utton-colville</sc> is a village which is by no means disposed to keep pace wit"
+  }
+ ],
+ "p2094": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "agree to some promise.",
+   "replace": "agree to some compromise.",
+   "draft": "ree to some promise.",
+   "verified": "ree to some compromise.",
+   "context": "nt holder of the estates would fight, no doubt, or possibly agree to some promise. Glyn did not personally care for wealth. If he could get en"
+  }
+ ],
+ "p2148": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "me a week to decide?’",
+   "replace": "me a week to decide?”",
+   "draft": "k to decide?’",
+   "verified": "k to decide?”",
+   "context": "ing. I confess I don’t care for the exposure. Will you give me a week to decide?’ ⏎  ⏎ ‘I will not give you a day. I must have your decision now."
+  }
+ ],
+ "p2151": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "D’<sc>eyncourt</sc>",
+   "replace": "D’E<sc>yncourt</sc>",
+   "draft": "D’<sc>eyncourt</sc>",
+   "verified": "D’E<sc>yncourt</sc>",
+   "context": "]] ⏎  ⏎ # Chapter LI. ⏎  ⏎ [[subtitle]] D’Eyncourt’s Evening Ride. ⏎  ⏎ D’<sc>eyncourt</sc> went direct to his smoking-room. The walls of this room wer"
+  }
+ ],
+ "p2161": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Good God, what a deluge!’",
+   "replace": "Good God, what a deluge!”",
+   "draft": "at a deluge!’",
+   "verified": "at a deluge!”",
+   "context": "it. She will not be anxious to get outside in this weather. Good God, what a deluge!’ ⏎  ⏎ He passed quickly across the open space in which the hut s"
+  }
+ ],
+ "p2195": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "think of that I shall",
+   "replace": "think of that. I shall",
+   "draft": "hink of that I shall",
+   "verified": "hink of that. I shall",
+   "context": "enables? It is giving you a great deal of trouble.’ ⏎  ⏎ ‘Don’t think of that I shall be only too glad to go.’ ⏎  ⏎ ‘It is very good of you. A person"
+  }
+ ],
+ "p2210": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "any inquiries?’ she asked.",
+   "replace": "any inquiries? she asked.",
+   "draft": "y inquiries?’ she asked.",
+   "verified": "y inquiries? she asked.",
+   "context": " length the poor girl spoke again. ⏎  ⏎ ‘Blanche, have you made any inquiries?’ she asked. ⏎  ⏎ ‘No, darling. I did not think there was any necessity yet."
+  }
+ ]
+}

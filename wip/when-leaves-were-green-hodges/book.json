@@ -26,40 +26,37 @@
   "Zermatt (Switzerland)",
   "Bigamy"
  ],
- "summary": "",
+ "summary": "Sydney Hodges (1829–1900) was an English portrait painter and novelist. Published in three volumes in 1896, When Leaves Were Green follows the painter Glyn Beverley and the young women in his circle, including Laura Byng, through English country society in Cornwall and Lupton, London artistic life, and a later episode at Zermatt in Switzerland. Hidden marriages, family secrets, and the question of bigamy complicate their attachments across the three volumes, which are combined here into a single digital edition with Volumes II and III title pages, half-titles, and contents kept in the JSON only.",
  "source": {
   "ia_identifier": "whenleavesweregr01hodg",
   "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 1, 2, 3, 4, 6, 8, 10, 249, 250, 251, 252, 253, 254, 255, 256, 257],
   "items": [
    {
-    "label": "vol. 1",
     "ia_identifier": "whenleavesweregr01hodg",
-    "offset": 0
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 1, 2, 3, 4, 6, 8, 10, 249, 250, 251, 252, 253, 254, 255, 256, 257],
+    "label": "Volume I"
    },
    {
-    "label": "vol. 2",
     "ia_identifier": "whenleavesweregr02hodg",
-    "offset": 1000
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 1, 2, 3, 4, 6, 8, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267],
+    "label": "Volume II"
    },
    {
-    "label": "vol. 3",
     "ia_identifier": "whenleavesweregr03hodg",
-    "offset": 2000
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 1, 2, 3, 4, 6, 8, 58, 59, 265, 266, 267, 268, 269, 270, 271, 272, 273],
+    "label": "Volume III"
    }
-  ],
-  "hidden_leaves": [
-   0, 1, 2, 3, 4, 6, 8, 10,
-   249, 250, 251, 252, 253, 254, 255, 256, 257,
-   1000, 1001, 1002, 1003, 1004, 1006, 1008,
-   1258, 1259, 1260, 1261, 1262, 1263, 1264, 1265, 1266, 1267,
-   2000, 2001, 2002, 2003, 2004, 2006, 2008, 2058, 2059,
-   2265, 2266, 2267, 2268, 2269, 2270, 2271, 2272, 2273
   ]
  },
- "omitted_from_reading": "The covers, library bookplates and barcodes, endpapers, blanks, publisher’s advertisement leaves, duplicate scan leaves in Volume III (p2058–p2059), and the half-titles, title pages, and contents of Volumes II and III are omitted from the reading editions; the half-titles, Volume II–III title pages, and contents are kept in the JSON only.",
+ "omitted_from_reading": "The covers, library bookplates, barcodes, endpapers, blanks, publisher’s advertisement leaves, duplicate scan leaves in Volume III (p2058–p2059), and the half-titles, title pages, and contents of Volumes II and III are omitted from the reading editions; the half-titles, Volume II–III title pages, and contents are kept in the JSON only.",
  "notes_on_text": [
   "Duplicate scan leaves in Volume III (p2058–p2059, duplicating pp. 46–47, marked Delete in IA scandata) are skipped.",
-  "Printed printer’s signatures at the foot of pages (such as VOL. I. 1, 2, etc.) are omitted."
+  "Printed printer’s signatures at the foot of pages (such as VOL. I. 1, 2, etc.) are omitted.",
+  "Because direct Pro drafting was blocked by an automated recitation filter on body pages, 744 pages (p0012–p0248, p1005–p1257, p2005–p2057, and p2060–p2264) were prepared using local Tesseract OCR corrected against the scan by Gemini Pro via ocr_fallback.py, and 4 front-matter pages (p0005, p0007, p0009, p0011) were drafted directly by Gemini Pro. All 748 pages were then proofread independently by Gemini Flash."
  ],
  "history": [
   {
@@ -71,15 +68,15 @@
  "parts": [
   {
    "title": "Volume I",
-   "at": "p0013"
+   "before": "p0013"
   },
   {
    "title": "Volume II",
-   "at": "p1011"
+   "before": "p1011"
   },
   {
    "title": "Volume III",
-   "at": "p2011"
+   "before": "p2011"
   }
  ],
  "divisions": [
