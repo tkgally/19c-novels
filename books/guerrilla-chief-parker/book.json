@@ -1,0 +1,171 @@
+{
+ "id": "guerrilla-chief-parker",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "The Guerrilla Chief",
+ "subtitle": "A Novel",
+ "short_title": "The Guerrilla Chief",
+ "authors": [
+  {
+   "name": "Emma Parker",
+   "sort": "Parker, Emma"
+  }
+ ],
+ "place": "London",
+ "publisher": "William Lindsell",
+ "year": 1815,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "England (Weymouth and Devon) and Spain",
+ "period": "Early 19th century (Peninsular War, c. 1812)",
+ "subjects": [
+  "Peninsular War",
+  "English gentry",
+  "Spain",
+  "courtship",
+  "family misunderstandings"
+ ],
+ "summary": "Emma Parker (fl. 1809–1817), an Anglo-Welsh novelist, published this three-volume novel in 1815. Opening at Weymouth during the Peninsular War, the story follows sisters Ella and Honoria Valency after Ella breaks off her engagement to the baronet Sir Francis Heathcote to marry Major Edgar Burlington, while Honoria forms an unspoken attachment to Edgar’s brother, Spencer. After gossip and a misunderstanding estrange Spencer from his family and send him to Spain, Sir Francis’s machinations drive Edgar back to the army. Ella and Honoria travel to Lisbon and Salamanca to find him, where Honoria is captured by French dragoons and rescued by a Spanish guerrilla commander.",
+ "source": {
+  "ia_identifier": "guerrillachiefno01park",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   22,
+   23,
+   232,
+   233,
+   290,
+   291,
+   385,
+   386,
+   387,
+   388,
+   389
+  ],
+  "items": [
+   {
+    "ia_identifier": "guerrillachiefno01park",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     22,
+     23,
+     232,
+     233,
+     290,
+     291,
+     385,
+     386,
+     387,
+     388,
+     389
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "guerrillachiefno02park",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     90,
+     91,
+     96,
+     97,
+     194,
+     195,
+     321,
+     322,
+     323,
+     324,
+     325
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "guerrillachiefno03park",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     236,
+     237,
+     254,
+     255,
+     294,
+     295,
+     340,
+     341,
+     344,
+     345,
+     346,
+     347,
+     353,
+     354,
+     355,
+     356,
+     357
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "keep_hyphens": [
+  "p0274",
+  "p0365",
+  "p1134",
+  "p2117"
+ ],
+ "omitted_from_reading": "The half-titles of all three volumes and the title pages of Volumes II and III are in the JSON only; covers, library bookplates, blank endpapers, blank versos, and duplicate retake leaves are omitted.",
+ "notes_on_text": [
+  "Published in three volumes in 1815 and combined here into a single digital volume, keeping each volume’s own chapter numbering under Volume I, Volume II, and Volume III.",
+  "Drop-head titles above Chapter I of each volume, printed page numbers, and printer’s signatures at the foot of pages are omitted. Original 1815 spellings and variants (such as “shew”, “connexion”, “irreconcileable”, “controul”, “indispensible”, “marino”, “Arestas” on the title pages, and “Garciás” / “Garcias”) are retained as printed.",
+  "In Volume III, pages 326 and 327 (p2342–p2343) are misnumbered 236 and 237 in the original printing; their printed page numbers are retained in the page files. On Volume I p. 164 (p0174), a missing page-break hyphen in “ac|cused” has been supplied so the word joins across the page turn.",
+  "Unmistakable printer’s errors confirmed on the page images (133 turned, transposed, dropped, or doubled letters, repeated words at line ends, stray or missing stops, and misplaced or missing quotation marks) are corrected and recorded in the JSON.",
+  "All 1,002 text and front-matter leaves (plus 6 blank versos) were drafted directly from the scans by Gemini Pro (with zero recitation blocks) and independently proofread letter by letter by Gemini Flash, with disagreements adjudicated blindly by Gemini Pro and checked on scan crops."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}

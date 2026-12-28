@@ -1,0 +1,91 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (20)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0032: …l your compari-|sons,” said Sir… (hyphen removed; check)
+            - hyphen join at p0046: …ld friend, con-|jured him to wr… (hyphen removed; check)
+            - hyphen join at p0104: …esent, she bri-|dled her tongue… (hyphen removed; check)
+            - hyphen join at p0114: … severe, so un-|qualified, so h… (hyphen removed; check)
+            - hyphen join at p0176: …ence, he plead-|ed his cause wi… (hyphen removed; check)
+            - hyphen join at p0189: …, and the land-|scape, bounded … (hyphen removed; check)
+            - hyphen join at p0331: … chemical appa-|ratus, mathemat… (hyphen removed; check)
+            - hyphen join at p0346: …er than her ho-|nouring Edenval… (hyphen removed; check)
+            - hyphen join at p0357: …ngton so disre-|spectfully. Mrs… (hyphen removed; check)
+            - hyphen join at p0366: …s guard to con-|trol his feelin… (hyphen removed; check)
+            - hyphen join at p1170: …now indispensi-|ble, and she ha… (hyphen removed; check)
+            - hyphen join at p1191: … would not dis-|oblige [[corr S… (hyphen removed; check)
+            - hyphen join at p1214: …he declined ac-|cepting the cha… (hyphen removed; check)
+            - hyphen join at p1305: …ufficiently ra-|diant to render… (hyphen removed; check)
+            - hyphen join at p1314: …, that the art-|ful Frenchman w… (hyphen removed; check)
+            - hyphen join at p2122: …could be no re-|straint on the … (hyphen removed; check)
+            - hyphen join at p2143: …isoners revolt-|ed? why don’t y… (hyphen removed; check)
+            - hyphen join at p2148: …y her own unas-|sisted exertion… (hyphen removed; check)
+            - hyphen join at p2284: …ny of the allu-|sions, and was … (hyphen removed; check)
+            - (and 140 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p1010: page 2 after page 366 (p0380)
+            - p2010: page 2 after page 302 (p1316)
+            - p2342: page 236 after page 325 (p2339)
+            - p2348: page 328 after page 237 (p2343)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (6)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0043: unclosed “ (next block does not continue quotation): '“No,” he returned calmly, “I do not feel myself bound by con'
+            - p0203: unclosed “ (next block does not continue quotation): '“Believe me your unalterable and sincerely attached.'
+            - p0203: unclosed “ (next block does not continue quotation): '“Pray give my love to the amiable group. Mr. Spencer Burling'
+            - p0204: closing ” with no opening “: 'Yours for ever.”'
+            - p1174: unclosed “ (next block does not continue quotation): '“My dearest mother will well conceive with what reluctance I'
+            - p1175: closing ” with no opening “: 'Honoria Valency.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p1207: verse continued from p1206: stanzas before [12] | here [2] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - garcias: garcias (p2145); garciás (p2111, p2112)
+            - tete: tete (p0166); tête (p2146, p2280)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0307: “aiment” — “raiment” is common (94; a letter dropped or transposed?)
+            - p1302: “seene” — “scene” is common (4912)
+            - p2129: “saide” — “aside” is common (2130; a letter dropped or transposed?)
+            - p2129: “ladie” — “ladies” is common (6079; a letter dropped or transposed?)
+            - p2205: “flowre” — “flower” is common (1201; a letter dropped or transposed?)
+            - p2205: “chivalrie” — “chivalric” is common (53)
+            - p2308: “regarde” — “regarded” is common (1810; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (6)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …outh during the Peninsular War, the story follows sisters Ella and Honoria Valency afte…
+            - book.json summary: …sbon and Salamanca to find him, where Honoria is captured by French dragoons and rescued by a Spanish…
+            - book.json notes_on_text: …In Volume III, pages 326 and 327 (p2342–p2343) ar…
+            - book.json notes_on_text: …s, repeated words at line ends, stray or missing stops, and m…
+            - book.json notes_on_text: …e ends, stray or missing stops, and misplaced or missing quotation ma…
+            - book.json notes_on_text: …tter by letter by Gemini Flash, with disagreements adjudicated blindly by Gemini Pro and checked on scan crop…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p2312→p2313: …had been sold? | “Sold, ma’am!” repeated…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: guerrilla-chief-parker v1 — 0 to fix, 0 waived; to look at: hyphen-joins 20, folios 4, quote-balance 6, verse-joins 1, accents 2, rare-forms 7, serial-commas 6, catchwords 1 — tools@2290eb299 2026-12-28
