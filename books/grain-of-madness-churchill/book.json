@@ -1,0 +1,65 @@
+{
+ "id": "grain-of-madness-churchill",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "A Grain of Madness",
+ "subtitle": "A Romance",
+ "short_title": "A Grain of Madness",
+ "authors": [
+  {
+   "name": "Lida A. Churchill",
+   "sort": "Churchill, Lida A."
+  }
+ ],
+ "place": "New York, London, and Montreal",
+ "publisher": "The Abbey Press",
+ "year": 1902,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Coastal Maine, New York, Paris, and Rome",
+ "period": "Turn of the twentieth century",
+ "subjects": [
+  "artists",
+  "musicians",
+  "priesthood",
+  "renunciation",
+  "coastal Maine",
+  "Rome"
+ ],
+ "summary": "Lida A. Churchill’s 1902 novel follows three people linked by a small island off the coast of Maine: Father Alpheus, a solitary Catholic priest; Helen Trescott, an ambitious young painter raised by her uncle’s family; and Victor Devereux, later known as Carloné, a gifted violinist living in exile with his uncle Pierre. After agreeing to wait ten years before judging whether love or devotion to art should govern their lives, Helen goes to Paris and Rome to study painting while Victor pursues music in Europe. The story traces their parallel struggles with ambition, conscience, family obligations, and faith, culminating in Rome during a fever epidemic.",
+ "source": {
+  "ia_identifier": "grainofmadnessro00chur",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The front cover, inside front cover, endpapers, printed table of contents, and blank versos are in the JSON only (except skipped outer covers and endpapers).",
+ "notes_on_text": [
+  "Pages p0012–p0056, p0069, and p0076–p0232 (203 leaves) were blocked by an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by line-by-line Gemini Pro JSONL corrections against the scan, then independently proofread by Gemini Flash and checked against the Internet Archive _djvu.txt word stream.",
+  "Two internal blank versos (p0008 and p0010) are preserved as [[blank]] records.",
+  "The printed tail-piece ornament reading “THE END” on page 228 (p0232) is included as a small graphic."
+ ],
+ "ornaments": [
+  "p0232-1.jpg"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  }
+ ]
+}
