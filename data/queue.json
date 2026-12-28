@@ -7022,9 +7022,11 @@
    "images": 370,
    "setting": "New York City and Sing Sing Prison, New York",
    "period": "Mid-19th century (1850s)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-28: original English novel published in 1855 (New York: T. W. Strong, 1 vol., 335 pp., with 6 illustrations by M’Lenan, by Maria Maxwell). Complete 400 ppi UCLA / California Digital Library scan on Internet Archive (ernestgreyorsins00maxwiala: 370 images, frontispiece + title page + Copyright 1855 + Contents pp. [iii]–iv + Introduction pp. [v]–viii + Ch. I–XXXV pp. [9]–335 ending “THE END.”; _jp2.zip present; zero internal Delete leaves in scandata.xml; 4 unnumbered interior leaf pairs at leaves 85–86, 159–160, 233–234, 307–308 verified in _djvu.txt as inserted wood-engraved plates + blank versos with continuous prose across pp. 72→73, 144→145, 216→217, and 288→289). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, The Online Books Page, or A Celebration of Women Writers. Quoted-phrase Google search (“broken branches of the social tree” / “lopped-off members”) and title/author searches found no free digital reading edition. Open Library (OL7858785W, OL32868153W) and Google Search (incl. Garland, Broadview, Valancourt, Virago, Oxford, Penguin, Cambridge, Routledge, Pickering & Chatto, Chawton, Arno, AMS, Dover) show only the 1855 T. W. Strong edition (Wright II, 1685) and Forgotten Books POD scan replicas, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-28"
+   "started": "2026-12-28",
+   "version": 1,
+   "published": "2026-12-28"
   },
   {
    "slug": "hawkshawes-bird",

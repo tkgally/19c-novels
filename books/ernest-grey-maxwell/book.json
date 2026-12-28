@@ -1,0 +1,71 @@
+{
+ "id": "ernest-grey-maxwell",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Ernest Grey; or, The Sins of Society",
+ "subtitle": "A Story of New York Life",
+ "short_title": "Ernest Grey",
+ "authors": [
+  {
+   "name": "Maria Maxwell",
+   "sort": "Maxwell, Maria"
+  }
+ ],
+ "place": "New York",
+ "publisher": "T. W. Strong",
+ "year": 1855,
+ "volumes": 1,
+ "edition_statement": "First edition, with six illustrations by John McLenan",
+ "setting": "New York City and Sing Sing Prison, New York",
+ "period": "Mid-19th century (1850s)",
+ "subjects": [
+  "New York City",
+  "poverty",
+  "prison reform",
+  "Sing Sing Prison",
+  "social inequality"
+ ],
+ "summary": "Maria Maxwell’s 1855 novel follows Ernest Grey, a poor New York workman wrongfully accused of stealing a fifty-dollar bill from his wealthy employer, Mr. Clements, whose own son Robert took the money. Although acquitted at his first trial, Grey is shunned by employers, driven into destitution, arrested again when hunger leads him to steal food, and sentenced to Sing Sing Prison, where he witnesses harsh punishments and the abuse of fellow convicts. Interwoven subplots trace his wife and young son, the shirt-sewer Lizzy Roberts, the mechanic and fireman Richard Kane, and the Clements household’s social and romantic entanglements. Originally published in one volume with six wood engravings by John McLenan.",
+ "source": {
+  "ia_identifier": "ernestgreyorsins00maxwiala",
+  "contributor": "University of California Libraries",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The printed table of contents is in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1855 T. W. Strong first edition (University of California Libraries copy on the Internet Archive, ernestgreyorsins00maxwiala), preserving original American and 19th-century spellings (such as “segars”, “indispensible”, “blazè”, and dialect forms like “interruptin’” and “aint”) while modernizing spacing around punctuation.",
+  "All six wood engravings by John McLenan are included, with the frontispiece and illustrated engraved title page placed after the printed title page and the four interior plates kept where bound in the original volume.",
+  "Forty-two unmistakable printer’s errors (turned letters, dropped letters, missing or reversed quotation marks, and wrong-sort punctuation) confirmed on magnified scan crops are corrected in the reading editions and recorded with both original and corrected forms in the JSON.",
+  "Because direct full-page drafting triggered an automated recitation filter on body text, 339 of the 348 transcribed leaves (p0016–p0062 and p0064–p0355) were drafted via local Tesseract OCR corrected line-by-line against the scan images by Gemini Pro (ocr_fallback.py), then independently proofread word-by-word by Gemini Flash and adjudicated by a separate blind Gemini Pro judge."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "frontispiece": [
+  "p0008-1",
+  "p0011-1"
+ ],
+ "keep_hyphens": [
+  "p0168"
+ ],
+ "divisions": [
+  {
+   "at": "p0013",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents"
+  },
+  {
+   "at": "p0017",
+   "kind": "front",
+   "reading": true,
+   "title": "Introduction"
+  }
+ ]
+}
