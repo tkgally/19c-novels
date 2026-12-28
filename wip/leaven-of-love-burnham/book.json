@@ -26,15 +26,17 @@
   "Christian Science",
   "Marriage"
  ],
- "summary": "",
+ "summary": "Clara Louise Burnham (1854–1927) was an American novelist whose later fiction frequently drew on Christian Science. Set chiefly at a Southern California resort hotel at Regina Beach, The Leaven of Love centers on Sibyl, a young woman living in a top-floor room who practices Christian Science, and Violet, a wealthy neighbor who has retreated there amid an unhappy marriage to Lester, a prominent church organist. Through Sibyl’s friendships with Violet, Aunt Phœbe, and the hotel’s guests, including Claude and Mrs. Bostwick, the story follows Violet’s struggle over her marriage and its eventual reconciliation back East.",
+ "keep_hyphens": ["p0073"],
  "source": {
   "ia_identifier": "leavenoflovenove00burn_0",
   "contributor": "Boston Public Library",
   "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 18, 349, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361]
  },
- "omitted_from_reading": "The covers, library bookplates and barcodes, tissue guard, blank leaves, publisher’s advertisements, and both half-titles are omitted from the reading editions; the half-titles and copyright notice are kept in the JSON only.",
+ "omitted_from_reading": "The covers, library bookplates, barcodes, tissue guard, blank leaves, publisher’s advertisements, and both half-titles are omitted from the reading editions; the half-titles and copyright notice are kept in the JSON only.",
  "notes_on_text": [
-  "The color frontispiece (“Sibyl”) by Harrison Fisher (p0010) and the Houghton Mifflin title-page device (p0013) are reproduced from the scan."
+  "The color frontispiece (“Sibyl”) by Harrison Fisher (p0010) and the Houghton Mifflin title-page device (p0013) are reproduced from the scan.",
+  "Because direct Pro drafting was blocked by an automated recitation filter on body pages, 331 pages (p0019–p0348 and p0350) were prepared using local Tesseract OCR corrected against the scan by Gemini Pro via ocr_fallback.py, and 7 front-matter pages (p0007, p0010, p0013–p0017) were drafted directly by Gemini Pro. All 338 pages were then proofread independently by Gemini Flash."
  ],
  "history": [
   {
