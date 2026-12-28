@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 5]]"}
-{"find": "In the Patio\n\n", "replace": ""}
-{"find": "curtly. “Are you", "replace": "[[cont]]curtly. “Are you"}
-{"find": "it is locked,”", "replace": "it <i>is</i> locked,”"}
-{"find": "“Wait. I'll try", "replace": "“Wait. I’ll try"}
-{"find": "Aunt Phebe waited", "replace": "Aunt Phœbe waited"}
-{"find": "of all —”", "replace": "of all—”"}
-{"find": "\n\ni)\n", "replace": "\n"}

@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 313]]"}
-{"find": "Before the Dawn\n\n", "replace": ""}
-{"find": "My pear Mrs. Quayte-Smiru [it read], —I", "replace": "<blockquote>\nM<sc>y dear</sc> M<sc>rs</sc>. Q<sc>uayle</sc>-S<sc>mith</sc> [it read],—I"}
-{"find": "Mrs. Quayle- Smith,", "replace": "Mrs. Quayle-Smith,"}
-{"find": "will owt just", "replace": "will <i>out</i> just"}
-{"find": "of the rendezvous.", "replace": "of the rendezvous.\n</blockquote>"}
-{"find": "“Cat! Cat!”", "replace": "“Cat! <i>Cat!</i>”"}
-{"find": "\n\n313", "replace": ""}

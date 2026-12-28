@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 28]]"}
-{"find": "CHAPTER III “NORA CREINA”", "replace": "# Chapter III\n\n[[subtitle]] “Nora Creina”"}
-{"find": "Mrs. Bostwick moved", "replace": "M<sc>rs</sc>. B<sc>ostwick</sc> moved"}
-{"find": "“Pugh!’’ she", "replace": "“Pugh!” she"}
-{"find": "about ?em.”", "replace": "about ’em.”"}
-{"find": "“1 kind of suspect", "replace": "“I kind of suspect"}
-{"find": "“Tf we were", "replace": "“If we were"}
-{"find": "\n\n28\n", "replace": "\n"}

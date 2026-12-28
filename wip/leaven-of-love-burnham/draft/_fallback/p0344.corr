@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 326]]"}
-{"find": "CHAPTER XXVI\n\n“JOY AND GLADNESS”", "replace": "# Chapter XXVI\n[[subtitle]] “Joy and Gladness”"}
-{"find": "Wuen Mrs. Quayle-Smith", "replace": "W<sc>hen</sc> Mrs. Quayle-Smith"}
-{"find": "read as follows: —", "replace": "read as follows:—"}
-{"find": "Dearest Motruer, — We", "replace": "<blockquote>\nD<sc>earest</sc> M<sc>other</sc>,—We"}
-{"find": "each other. We", "replace": "each other. We\n</blockquote>"}
-{"find": "\n\n326", "replace": ""}

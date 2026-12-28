@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 45]]"}
-{"find": "A Flitting\n\n", "replace": ""}
-{"find": "a God!", "replace": "[[cont]]a God!"}
-{"find": "and I cannot stay here.”", "replace": "and I <i>cannot</i> stay here.”"}
-{"find": "\n\n45\n", "replace": "\n"}

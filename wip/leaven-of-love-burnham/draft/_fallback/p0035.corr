@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 17]]"}
-{"find": "A Chance Acquaintance\n\n", "replace": ""}
-{"find": "ask you another.", "replace": "[[cont]]ask you another."}
-{"find": "and that word is Humbug!”", "replace": "and that word is <i>Humbug!</i>”"}
-{"find": "at the theatre,’ she went", "replace": "at the theatre,” she went"}
-{"find": "\n\n17\n", "replace": "\n"}

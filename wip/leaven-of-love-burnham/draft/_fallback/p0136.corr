@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 118]]"}
-{"find": "CHAPTER X ON THE PORCH", "replace": "# Chapter X\n[[subtitle]] On the Porch"}
-{"find": "CuaupE’s times", "replace": "C<sc>laude</sc>’s times"}
-{"find": "Aunt Phebe.", "replace": "Aunt Phœbe."}
-{"find": "and Claude —”", "replace": "and Claude—”"}
-{"find": "what he is hungry for,”", "replace": "what <i>he</i> is hungry for,”"}
-{"find": "\n\n118", "replace": ""}
