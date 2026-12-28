@@ -6838,8 +6838,9 @@
    "images": 1044,
    "setting": "England (Weymouth and Edenvale) and Spain",
    "period": "Early 19th century (Peninsular War, c. 1808–1814)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-27: original English novel published in 1815 (London: Printed for William Lindsell by J. F. Dove, 3 vols., first ed.; Emma Parker, fl. 1809–1817). Complete 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (guerrillachiefno01park: 382 images, pp. [1]–366 “END OF VOL. I.”; 02park: 318 images, pp. [1]–302 “END OF VOL. II.”; 03park: 344 images, pp. [1]–328 “THE END.”; zero scandata pagination gaps, all internal Delete pairs verified in _scandata.xml between consecutive printed page numbers). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, VWWP, Chawton House, or Google quoted-phrase searches (“Weymouth sands” / “De L’Arevalo”). Web and Open Library searches show only the 1815 edition and modern POD scan replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-27: original English novel published in 1815 (London: Printed for William Lindsell by J. F. Dove, 3 vols., first ed.; Emma Parker, fl. 1809–1817). Complete 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (guerrillachiefno01park: 382 images, pp. [1]–366 “END OF VOL. I.”; 02park: 318 images, pp. [1]–302 “END OF VOL. II.”; 03park: 344 images, pp. [1]–328 “THE END.”; zero scandata pagination gaps, all internal Delete pairs verified in _scandata.xml between consecutive printed page numbers). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, VWWP, Chawton House, or Google quoted-phrase searches (“Weymouth sands” / “De L’Arevalo”). Web and Open Library searches show only the 1815 edition and modern POD scan replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+   "started": "2026-12-28"
   },
   {
    "slug": "at-home-burdett",
@@ -6922,8 +6923,9 @@
    "images": 986,
    "setting": "London (Newgate and Paternoster Row) and Lancashire (Birch Dene cotton mill and Manchester)",
    "period": "Early 19th century (early industrial factory era)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-27: original English historical/industrial novel published in 1889 (London: Ward and Downey, 3 vols., first ed.; William Westall, 1835–1903). Complete 400 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (birchdenenovel01west: 332 images, Contents + Ch. I–XXII pp. [1]–310 “END OF VOL. I.”; 02west: 324 images, Contents + Ch. I–XVII pp. [1]–302 “END OF VOL. II.”; 03west: 330 images, Contents + Ch. I–XIX pp. [1]–307 “THE END.”; zero pagination gaps in scandata or page_numbers.json, only front/end blank Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks (lists Westall only as a translator of Korolenko), English Wikisource, Faded Page, Penn Online Books Page, VWWP, or Google quoted-phrase searches (“Solomon Slow” / “never forgive my father for being called Slow”). Web and Open Library searches show only the 1889 edition and Hansebooks / British Library Microsoft POD replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-27: original English historical/industrial novel published in 1889 (London: Ward and Downey, 3 vols., first ed.; William Westall, 1835–1903). Complete 400 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (birchdenenovel01west: 332 images, Contents + Ch. I–XXII pp. [1]–310 “END OF VOL. I.”; 02west: 324 images, Contents + Ch. I–XVII pp. [1]–302 “END OF VOL. II.”; 03west: 330 images, Contents + Ch. I–XIX pp. [1]–307 “THE END.”; zero pagination gaps in scandata or page_numbers.json, only front/end blank Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks (lists Westall only as a translator of Korolenko), English Wikisource, Faded Page, Penn Online Books Page, VWWP, or Google quoted-phrase searches (“Solomon Slow” / “never forgive my father for being called Slow”). Web and Open Library searches show only the 1889 edition and Hansebooks / British Library Microsoft POD replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+   "started": "2026-12-28"
   },
   {
    "slug": "when-leaves-were-green-hodges",
@@ -6986,6 +6988,254 @@
    "started": "2026-12-27",
    "version": 1,
    "published": "2026-12-27"
+  },
+  {
+   "slug": "oath-of-allegiance-rolfe",
+   "title": "The Oath of Allegiance: A Tale of the Times of Philip the Second",
+   "author": "Ann Rolfe",
+   "year": 1847,
+   "volumes": 2,
+   "ia": "oathofallegiance01rolf",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "oathofallegiance01rolf"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "oathofallegiance02rolf"
+    }
+   ],
+   "images": 688,
+   "setting": "Madrid and Spain (with episodes in the Netherlands and Portugal)",
+   "period": "16th century (reign of Philip II, 1556–1598)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English historical novel published in 1847 (London: Saunders and Otley, 2 vols., first ed., by Ann Rolfe [title page: Mrs. Ann Rolfe; c. 1789–1850, confirmed via ATCL]). Complete 500 ppi UIUC scans on Internet Archive (oathofallegiance01rolf: 334 images, Preface pp. [iii]–iv + pp. [1]–316 ending “END OF VOL. I.” + T. C. Savill colophon, single internal Delete pair at leaves 102–103 verified in _djvu.txt between continuous p. 91 “vast pos-” and p. 92 “sessions tilled”; oathofallegiance02rolf: 354 images, pp. [1]–334 ending “THE END.” + colophon, zero pagination gaps and zero internal Delete leaves; _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, The Online Books Page, or A Celebration of Women Writers; English Wikisource Author:Ann Rolfe lists the title unlinked (IA link only, no hosted text). Quoted-phrase Google searches (“I have exchanged the tumult of the world for peace”, “anxious desire to elucidate the mystery of that resemblance”) and title/author searches found no free digital reading edition. Open Library (OL16766156W, OL28535579W) and Google Search (incl. Garland, Broadview, Valancourt, Virago, Oxford, Penguin, Cambridge, Routledge, Pickering & Chatto, Chawton, Arno, AMS, Dover) show only the 1847 Saunders and Otley edition and POD scan replicas (Creative Media Partners 2018, Forgotten Books), no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "ernest-grey-maxwell",
+   "title": "Ernest Grey; or, The Sins of Society: A Story of New York Life",
+   "author": "Maria Maxwell",
+   "year": 1855,
+   "volumes": 1,
+   "ia": "ernestgreyorsins00maxwiala",
+   "images": 370,
+   "setting": "New York City and Sing Sing Prison, New York",
+   "period": "Mid-19th century (1850s)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1855 (New York: T. W. Strong, 1 vol., 335 pp., with 6 illustrations by M’Lenan, by Maria Maxwell). Complete 400 ppi UCLA / California Digital Library scan on Internet Archive (ernestgreyorsins00maxwiala: 370 images, frontispiece + title page + Copyright 1855 + Contents pp. [iii]–iv + Introduction pp. [v]–viii + Ch. I–XXXV pp. [9]–335 ending “THE END.”; _jp2.zip present; zero internal Delete leaves in scandata.xml; 4 unnumbered interior leaf pairs at leaves 85–86, 159–160, 233–234, 307–308 verified in _djvu.txt as inserted wood-engraved plates + blank versos with continuous prose across pp. 72→73, 144→145, 216→217, and 288→289). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, The Online Books Page, or A Celebration of Women Writers. Quoted-phrase Google search (“broken branches of the social tree” / “lopped-off members”) and title/author searches found no free digital reading edition. Open Library (OL7858785W, OL32868153W) and Google Search (incl. Garland, Broadview, Valancourt, Virago, Oxford, Penguin, Cambridge, Routledge, Pickering & Chatto, Chawton, Arno, AMS, Dover) show only the 1855 T. W. Strong edition (Wright II, 1685) and Forgotten Books POD scan replicas, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "hawkshawes-bird",
+   "title": "The Hawkshawes: A Novel",
+   "author": "Mary Ann Bird",
+   "year": 1865,
+   "volumes": 2,
+   "ia": "hawkshawesnovelb01bird",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "hawkshawesnovelb01bird"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "hawkshawesnovelb02bird"
+    }
+   ],
+   "images": 632,
+   "setting": "London and an isolated coastal estate (Hawkshawe) in England",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1865 (London: John Maxwell and Company, 2 vols., first ed., by M. A. Bird [Mary Ann Bird, née Atherstone, 1815–c. 1891–1900, per ATCL]). Complete 500 ppi UIUC scans on Internet Archive (hawkshawesnovelb01bird: 328 images, pp. [5]–315 ending “END OF VOL. I.” + Savill & Edwards colophon; hawkshawesnovelb02bird: 304 images, pp. [5]–291 ending “THE END.” + colophon; zero internal Delete leaves or pagination gaps in _scandata.xml, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page (olbp89386) links only to IA and HathiTrust page scans. Quoted-sentence Google search (“His stature was almost gigantic, and his shoulders were broad”) and title/author searches found no free digital reading edition. Open Library (OL7904555W, OL16752446W, OL25148793W) and Google Search show only the 1865 Maxwell edition and POD scan replicas (Arkose Press 2015, Kessinger 2010, Nabu Press 2010, Hansebooks 2017, Creative Media Partners 2019), no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "miss-russells-hobby-anon",
+   "title": "Miss Russell’s Hobby: A Novel",
+   "author": "Anonymous",
+   "year": 1865,
+   "volumes": 2,
+   "ia": "missrussellshobb01lond",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "missrussellshobb01lond"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "missrussellshobb02lond"
+    }
+   ],
+   "images": 600,
+   "setting": "Wareham, an English coastal seaport and seaside resort",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published anonymously in 1865 (London and Cambridge: Macmillan and Co., 2 vols., first ed.; confirmed unattributed in ATCL). Complete 500 ppi UIUC scans on Internet Archive (missrussellshobb01lond: 280 images, pp. [1]–259 ending “END OF VOL. I.” + R. Clay colophon; missrussellshobb02lond: 320 images, pp. [1]–298 ending “THE END.” + colophon before Macmillan ads; _jp2.zip present for both; zero pagination gaps in _scandata.xml; all internal Delete leaf pairs — Vol. I leaves 114–115, 160–161, 164–165, 194–195, 274–275, 280–281 and Vol. II leaves 18–19, 292–293 — verified addToAccessFormats=false and absent from _djvu.xml with unbroken pagination and sentence continuity across every pair: Vol. I pp. 101→102, 145→146, 147→148, 175→176, 253→254, 257→258 and Vol. II pp. 5→6, 277→278). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page extended shelves (ha008721643) link only to HathiTrust page images. Quoted-sentence Google search (“rather than that Mrs. Mitchell should succeed in her vulgar”) and title searches found no free digital reading edition. Open Library (OL15606400W) and Google Search show only the 1865 Macmillan edition and a 2018 Palala Press / Creative Media Partners POD scan replica, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "how-will-it-end-heywood",
+   "title": "How Will It End? A Romance",
+   "author": "J. C. Heywood",
+   "year": 1872,
+   "volumes": 1,
+   "ia": "howwillitendroma00heyw",
+   "images": 328,
+   "setting": "A thinly veiled United States during the close of the Civil War",
+   "period": "Mid-19th century (c. 1865)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1872 (Philadelphia: J. B. Lippincott & Co., copyright 1871, 1 vol., 301 pp., by Joseph Converse Heywood [J. C. Heywood, 1834–1900]). Complete 300 ppi Library of Congress scan on Internet Archive (howwillitendroma00heyw: 328 images, Contents pp. [v]–vi, Ch. I–XLV pp. [7]–301 ending “HOW WILL IT END?” before 6 pp. Lippincott ads; zero pagination gaps and zero internal Delete leaves in _scandata.xml, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, The Online Books Page, or A Celebration of Women Writers. Quoted-phrase Google searches (“drawing all kinds of Gons, with strange given-names”, “Honorable Pestyfog Clappergong” / “Captain Trangolar”) and title/author searches found no free digital reading edition. Open Library (OL17645301W, OL15284687W, OL39406722W) and Google Search (incl. Garland, Broadview, Valancourt, Virago, Oxford, Penguin, Cambridge, Routledge, Pickering & Chatto, Chawton, Arno, AMS, Dover) show only the 1872 Lippincott edition, Lost Cause Press microfiche (OL15161659M), Research Publications’ 1970 Wright American Fiction microfilm (OL53627861M, v. 2, reel H-20, no. 1184, not print), and POD scan replicas, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "charteris-meline",
+   "title": "Charteris: A Romance",
+   "author": "Mary M. Meline",
+   "year": 1874,
+   "volumes": 1,
+   "ia": "charterisromance00meli",
+   "images": 278,
+   "setting": "Charteris Manor (Devonshire), London, Scotland, Paris, and Rome",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1874 (Philadelphia: J. B. Lippincott & Co., 1 vol., 260 pp., by Mary Miller Meline, d. 1898). Complete 300 ppi Library of Congress scan on Internet Archive (charterisromance00meli: 278 images, pp. [5]–260 ending “THE END.” before Lippincott ads, matching LC collation 260 p.; zero internal Delete leaves or pagination gaps in _scandata.xml, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv holds only an 1874 Catholic World review mention), Standard Ebooks, English Wikisource, Faded Page, The Online Books Page (regular or extended shelves), or A Celebration of Women Writers. Quoted-sentence Google search (“Guy Charteris arranged the cushions into a more convenient prop”) and title/author searches found no free digital reading edition. Open Library (OL7858876W, OL39410783W) and Google Search show only the 1874 Lippincott edition, the 1967 Lost Cause Press microfiche (OL15164941M), and the 1970 Wright American Fiction microfilm (OL53633503M, v. 2, reel M-15, no. 1695, publish_country ctu, not print), no post-1914 print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "society-in-search-of-truth-clark",
+   "title": "The Society in Search of Truth; or, Stock Gambling in San Francisco: A Novel",
+   "author": "J. F. Clark",
+   "year": 1878,
+   "volumes": 1,
+   "ia": "cu31924021994060",
+   "images": 340,
+   "setting": "San Francisco and Yosemite, California, and England (Deerlands)",
+   "period": "1870s (Comstock mining boom)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1878 (Oakland, Cal. / San Francisco: Published by the Author [Pacific Press, printers], 1 vol., viii, [9]–326 pp., by J. F. Clark, formerly of the Pacific Stock Exchange). Complete 300 ppi Cornell University Library scan on Internet Archive (cu31924021994060: 340 images, _jp2.zip present, zero Delete leaves in _scandata.xml; full pagination front matter + Ch. I–XLV pp. [9]–326 incl. p. 193 full-page wood-engraved facsimile of a mining stock certificate verified continuous in _djvu.txt, matching OL collation viii, [9]–326 p. incl. facsim.). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page extended shelves (ha008658178) link only to HathiTrust page images. Quoted-sentence Google search (“you are right, Miss Stanley; nothing is truly Beautiful that is not True”) and title/author searches found no free digital reading edition. Open Library (OL6152793W, OL13179782W) and Google Search show only the 1878 first edition and POD scan replicas (Creative Media Partners 2018, Hansebooks, Forgotten Books, Typer), no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "under-the-bells-kip",
+   "title": "Under the Bells: A Romance",
+   "author": "Leonard Kip",
+   "year": 1879,
+   "volumes": 1,
+   "ia": "underbellsromanc00kipl",
+   "images": 332,
+   "setting": "An ancient cathedral city in Guienne, France",
+   "period": "16th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English historical romance published in 1879 (New York: G. P. Putnam’s Sons, 1 vol., [6], 307 pp., by Leonard Kip, 1826–1906). Complete 300 ppi Library of Congress scan on Internet Archive (underbellsromanc00kipl: 332 images, pp. 1–307 ending “THE END.” before 8 pp. Putnam ads on pp. 308–315, matching LC collation 3 p.l., 307 p.; zero internal Delete leaves or pagination gaps in _scandata.xml, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page extended shelves (ha100490095) link only to HathiTrust page images. Quoted-sentence Google search (“stood in the centre of an ancient city of Guienne”) and title/author searches found no free digital reading edition. Open Library (OL17656784W, OL5298588W) and Google Search show only the 1879 Putnam edition, the Wright American Fiction microfilm (v. 3, reel K-14, no. 3148), and a 2012 Nabu Press POD scan replica, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "house-of-graydon-needham",
+   "title": "The House of Graydon: A Novel",
+   "author": "W. P. Needham",
+   "year": 1888,
+   "volumes": 1,
+   "ia": "houseofgraydonno00need",
+   "images": 288,
+   "setting": "Southern Ohio and northern Kentucky (along the Ohio River)",
+   "period": "Late 19th century (with early-19th-century Kentucky backstory)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1888 (Richmond, Indiana: M. Cullaton & Co., Printers and Binders, 1 vol., 270 pp., by W. P. Needham). Complete 300 ppi Library of Congress scan on Internet Archive (houseofgraydonno00need: 288 images, pp. 5–270 ending “It’s time to quit. The End.”, matching LC collation 270 p.; zero internal Delete leaves or pagination gaps in _scandata.xml, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, The Online Books Page (regular or extended shelves), or A Celebration of Women Writers. Quoted-sentence Google search (“Society is like a bull pup after the small boy”) and title/author searches found no free digital reading edition. Open Library (OL17690601W, OL12207795W) and Google Search show only the 1888 Richmond, Indiana edition and the 1970–1978 Research Publications microfilm (OL17523441M), no post-1914 print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "jean-grant-taylor",
+   "title": "Jean Grant: A Novel",
+   "author": "Archibald McAlpine Taylor",
+   "year": 1890,
+   "volumes": 1,
+   "ia": "jeangrantnovel00tayl",
+   "images": 264,
+   "setting": "Seaton (near New York), London, and the Arctic (Greenland)",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1890 (New York: A. Lovell & Co., 1 vol., first ed., by Archibald McAlpine Taylor [IA/LC catalog: Archibald M’Alpine Taylor]). Complete 300 ppi Library of Congress scan on Internet Archive (jeangrantnovel00tayl: 264 images, 26 chapters pp. [3]–242 ending “THE END.” followed by A. Lovell ads pp. 243–253; _jp2.zip present, zero internal Delete leaves, zero scandata pagination gaps). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, The Online Books Page, English Wikisource API, Faded Page, or A Celebration of Women Writers; Google search on distinctive quoted sentence (“hung it carefully on the nearest acacia bush”) and title/author/ebook queries found no free digital reading edition. Open Library (1983 record OL21827363M verified as CIHM/ICMH microfiche no. 39445, not print) and Google Search show no post-1914 print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "saint-anns-norris",
+   "title": "Saint Ann’s: A Novel",
+   "author": "W. E. Norris",
+   "year": 1894,
+   "volumes": 2,
+   "ia": "saintannsnovel01norr",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "saintannsnovel01norr"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "saintannsnovel02norr"
+    }
+   ],
+   "images": 544,
+   "setting": "Bridstow and St. Ann’s, Devonshire (southwest England), with an episode in Aragon, Spain",
+   "period": "1890s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel first published in 1894 (London: Chatto & Windus, 2 vols., first ed.; William Edward Norris, 1847–1925). Complete 500 ppi UIUC scans on Internet Archive of the 1894 first edition (saintannsnovel01norr: 254 images, pp. [1]–235 ending “END OF VOL. I.”, zero gaps/internal Deletes; saintannsnovel02norr: 290 images, pp. [1]–237 ending “THE END.” plus Chatto catalogue, Delete leaves 20–21 verified as re-shot duplicates with continuous text p. 9→10; _jp2.zip present for both), preferred over the 1897 1-vol. UIUC scan saintannsnovel00norr (whose final novel leaf 316 / p. 304 has a 4-line faded smudge on the right margin). Not in Project Gutenberg (pg_catalog.csv lists only a Norris story and essay), Standard Ebooks, The Online Books Page (checked “Saint Ann’s” and “St. Ann’s”), English Wikisource API, Faded Page, or A Celebration of Women Writers; Google search on distinctive quoted sentence (“tilted his hat over his nose, and walked on” “Lord Braunton”) and title/author queries found only Google Books scan 5CsXAAAAYAAJ and no free digital reading edition. Open Library and Google Search show only 1894–1897 editions plus POD scan replicas (Creative Media Partners 2018, British Library Historical Print Editions, Kessinger), no post-1914 print edition. William Edward Norris (1847–1925) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "katherine-barry-hughes",
+   "title": "Katherine Barry: A Novel",
+   "author": "Harry Hughes",
+   "year": 1900,
+   "volumes": 1,
+   "ia": "katherinebarryno00hugh",
+   "images": 286,
+   "setting": "Plainfield, a northeastern American town",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1900 (New York: G. W. Dillingham Co., 1 vol., first ed.). Complete 300 ppi Library of Congress scan on Internet Archive (katherinebarryno00hugh: 286 images, 31 chapters pp. [7]–270 ending “THE END.” followed by Dillingham ads pp. 271–281; _jp2.zip present, zero internal Delete leaves, zero scandata pagination gaps). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, The Online Books Page, English Wikisource API, Faded Page, or A Celebration of Women Writers; Google search on distinctive quoted sentence (“It was commencement day at Plainfield Seminary”) and title/author/ebook queries found no free digital reading edition. Open Library (1970 record OL17529231M verified as Wright American Fiction microfilm, v. 3, reel H-69, no. 2857, not print) and Google Search show no post-1914 print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "flame-in-the-socket-sergeant",
+   "title": "The Flame in the Socket; or, A Valuable Life: A Novel",
+   "author": "Adeline Sergeant",
+   "year": 1901,
+   "volumes": 1,
+   "ia": "flameinsocketorv00serg",
+   "images": 366,
+   "setting": "England (Warwickshire country house, Sudbury, London) and Monte Carlo",
+   "period": "1890s",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel first published as A Valuable Life (Chicago/NY: Rand, McNally, 1897; London: F. V. White, 1898) and reissued from the same plates in 1901 as The Flame in the Socket; or, A Valuable Life (Chicago/NY: Rand, McNally & Co.; running heads retain “A VALUABLE LIFE.”; Emily Frances Adeline Sergeant, 1851–1904). Complete 300 ppi Library of Congress scan on Internet Archive (flameinsocketorv00serg: 366 images, 41 chapters pp. [5]–349 ending “THE END.” plus Rand, McNally ads; _jp2.zip present, zero internal Delete leaves, zero scandata pagination gaps; preferred over Google scan avaluablelifean00serggoog). Checked under BOTH titles (“The Flame in the Socket” and “A Valuable Life”): not in Project Gutenberg (pg_catalog.csv has 7 other Sergeant titles, neither of these), Standard Ebooks, The Online Books Page, English Wikisource API, Faded Page, or A Celebration of Women Writers (lists only Name and Fame); Google search on distinctive quoted sentence (“sixty-third applicant” “Keturah Kettlewell”) and title/author/ebook queries found no free digital reading edition. Open Library and Google Search show only 1897–1901 editions plus POD scan replicas (Forgotten Books 2018, British Library Historical Print Editions), no post-1914 print edition. Adeline Sergeant (1851–1904) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "grain-of-madness-churchill",
+   "title": "A Grain of Madness: A Romance",
+   "author": "Lida A. Churchill",
+   "year": 1902,
+   "volumes": 1,
+   "ia": "grainofmadnessro00chur",
+   "images": 238,
+   "setting": "Coastal Maine, New York, and Rome",
+   "period": "Turn of the 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1902 (New York, London, and Montreal: The Abbey Press, 1 vol., first ed., by Lida Abbie Churchill). Complete 300 ppi Library of Congress scan on Internet Archive (grainofmadnessro00chur: 238 images, all 28 chapters matching Contents I–XXVIII across pp. [7]–228 ending cleanly on p. 228; _jp2.zip present, zero internal Delete leaves, zero scandata pagination gaps). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, The Online Books Page, English Wikisource API, Faded Page, or A Celebration of Women Writers; Google search on distinctive quoted sentence (“Ten years in which to undream the dream”) and title/author/ebook queries found no free digital reading edition. Open Library and Google Search show only the 1902 Abbey Press edition and no post-1914 print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "recording-angel-brenholtz",
+   "title": "The Recording Angel: A Novel",
+   "author": "Edwin Arnold Brenholtz",
+   "year": 1905,
+   "volumes": 1,
+   "ia": "recordingangelno00bren",
+   "images": 298,
+   "setting": "Steelton and Clyde, American industrial steel and railroad towns",
+   "period": "Early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1905 (Chicago: Charles H. Kerr & Company, 1 vol., first ed., by Edwin Arnold Brenholtz, b. 1859). Complete 400 ppi Duke University Libraries scan on Internet Archive (recordingangelno00bren: 298 images, pp. 9–287 across leaves 11–289 ending “THE END.” on p. 287; _jp2.zip present, zero internal Delete leaves, zero scandata pagination gaps, verified pp. 12–13 present; chosen over Cornell scan cu31924002382814 which is missing pp. 12–13). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource API (lists only Brenholtz’s essay The Economic Foundation of Art), Faded Page, or A Celebration of Women Writers; The Online Books Page extended shelves link only to HathiTrust page images, and NDLI/World eBook Library hosts only a scan PDF. Google search on distinctive quoted sentence (“Chambers was pretty sure of the habits of Mr. Craggie”) and title/author/ebook queries found no free digital reading edition. Open Library and Google Search show only 1905 Kerr editions plus POD scan replicas (Creative Media Partners 2023, Forgotten Books 2019), no post-1914 print edition. Publication before 1914 satisfies Rule 5."
+  },
+  {
+   "slug": "betty-standish-anderson",
+   "title": "Betty Standish: A Romance",
+   "author": "A. J. Anderson",
+   "year": 1913,
+   "volumes": 1,
+   "ia": "bettystandishrom00ande",
+   "images": 358,
+   "setting": "Coombe Ottery and Tracey (near Exeter, Devon), with a Paris episode",
+   "period": "Early 20th century (Edwardian)",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1913 (New York: Dodd, Mead and Company, 1913, LC deposit stamped Mar. 18, 1913; published in Great Britain as The Last of the Traceys; also a 1914 Dodd, Mead printing; Arthur James Anderson, b. 1863). Complete 300 ppi Library of Congress scan on Internet Archive (bettystandishrom00ande: 358 images, 32 chapters matching Contents I–XXXII across pp. [1]–335 on leaves 15–349, leaves 350–355 visually verified as blank endpapers; _jp2.zip present, zero internal Delete leaves, zero scandata pagination gaps). Checked under BOTH titles (“Betty Standish” and “The Last of the Traceys”): not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, The Online Books Page, English Wikisource API, Faded Page, or A Celebration of Women Writers (Wikimedia Commons mirrors only the IA PDF; HathiTrust holds a 1914 NYPL scan only). Google search on distinctive quoted sentence (“game of forfeits with a bishop” “peep-bo”) and title/author/ebook queries found no free digital reading edition. Open Library and Google Search show only 1913–1914 editions and no post-1914 print edition. Publication before 1914 satisfies Rule 5."
   }
  ],
  "rejected": [
@@ -8444,6 +8694,55 @@
    "year": 1904,
    "ia": "cu31924022180487",
    "reason": "Disqualified 2026-12-27 under Rule 1 (incomplete scan): in the sole IA copy cu31924022180487 (Cornell University Library), printed page 208 (leaf p0221) is completely blank; p. 207 (p0220) breaks off mid-sentence (“...details of his plans. How”) and p. 209 (p0222) resumes mid-sentence (“final direction to Starleigh, as he settled back in his chair.”). No alternate IA scan exists. (Note: Drive cache zip parts were uploaded to folder 1bCarDKNUg5xMJ0Ue-9jEpUbSM73cxi0A before the blank leaf was caught.)"
+  },
+  {
+   "title": "Fortune’s Foot-Ball: or, The Adventures of Mercutio",
+   "author": "James Butler",
+   "year": 1797,
+   "ia": "bim_eighteenth-century_fortunes-foot-ball-or-_butler-james_1797_1",
+   "why": "Post-1914 scholarly print reprint by AMS Press (1997, Open Library OL7593136W)."
+  },
+  {
+   "title": "Captain Kyd; or, The Wizard of the Sea: A Romance",
+   "author": "J. H. Ingraham",
+   "year": 1839,
+   "ia": "captainkydorwiza01ingriala",
+   "why": "On Project Gutenberg (eBooks #35810 and #36030)."
+  },
+  {
+   "title": "Greyslaer: A Romance of the Mohawk",
+   "author": "Charles Fenno Hoffman",
+   "year": 1840,
+   "ia": "greyslaerromance01hoffrich",
+   "why": "Post-1914 publisher/scholarly reprints (Scholarly Press 1968, Reprint Services Corp 1985; Open Library OL6922737W)."
+  },
+  {
+   "title": "Shandy M’Guire; or, Tricks upon Travellers: Being a Story of the North of Ireland",
+   "author": "Paul Peppergrass [John Boyce]",
+   "year": 1853,
+   "ia": "shandymguireortr00peppuoft",
+   "why": "Rule 1 (incomplete IA scans): Robarts/UofT scan shandymguireortr00peppuoft is missing 24 consecutive pages (pp. 25–48); alternate UC scan shandymcguire00pepprich has a severely faded, overwritten title page; remaining IA copies are Google Books bilevel scans."
+  },
+  {
+   "title": "The Rangers; or, The Tory’s Daughter",
+   "author": "Daniel P. Thompson",
+   "year": 1856,
+   "ia": "rangersortorysda00thom_0",
+   "why": "On Project Gutenberg (eBook #6947)."
+  },
+  {
+   "title": "The Angel and the Demon: A Tale",
+   "author": "T. S. Arthur",
+   "year": 1859,
+   "ia": "cu31924022009710",
+   "why": "On Project Gutenberg (eBook #67996)."
+  },
+  {
+   "title": "Five Hundred Pounds Reward: A Novel",
+   "author": "W. Knox Wigram",
+   "year": 1867,
+   "ia": "fivehundredpound01wigr",
+   "why": "Rule 1 (incomplete IA scan set): UIUC scanned Volume II twice as both fivehundredpound01wigr and fivehundredpound02wigr (both ending “END OF VOL. II.”), with Volumes I and III missing."
   }
  ]
 }
