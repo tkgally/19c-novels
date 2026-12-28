@@ -1,0 +1,96 @@
+{
+  "id": "under-the-bells-kip",
+  "version": 1,
+  "date": "2026-12-28",
+  "title": "Under the Bells",
+  "subtitle": "A Romance",
+  "short_title": "Under the Bells",
+  "authors": [
+    {
+      "name": "Leonard Kip",
+      "sort": "Kip, Leonard",
+      "born": 1826,
+      "died": 1906
+    }
+  ],
+  "place": "New York",
+  "publisher": "G. P. Putnam’s Sons",
+  "year": 1879,
+  "edition_statement": "First edition",
+  "setting": "An ancient cathedral city in Guienne, France",
+  "period": "16th century",
+  "subjects": [
+    "historical romance",
+    "cathedral life",
+    "family feuds",
+    "France"
+  ],
+  "summary": "A historical romance by Leonard Kip (1826–1906), an Albany lawyer and novelist, set during the sixteenth century in a cathedral city of Guienne, France. Pere Rouflet, a solitary priest and painter at the cathedral of Sainte-Clotilde, has painted an altarpiece of the saint using the face of Manon, a humble woman who once cared for him before withdrawing to a convent. When the young noblewoman Cecile de Courtrai visits his studio to sit for a miniature portrait for her betrothed, Count Loys de Martelle, whose marriage is meant to end an old feud between their houses, the priest discovers that Loys was formerly Manon’s lover. His attempt to alter the painting and protect Cecile’s happiness leads to jealousy, a fatal encounter with Cecile’s brother Arnulf, and Loys’s refuge in sanctuary inside the cathedral.",
+  "source": {
+    "ia_identifier": "underbellsromanc00kipl",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0]
+  },
+  "omitted_from_reading": "The front and back publisher’s advertisements and the printed table of contents are in the JSON only.",
+  "notes_on_text": [
+    "After direct drafting triggered an automated recitation filter on 292 of the 317 transcribed leaves (p0026–p0057, p0064–p0069, and p0071–p0324), those pages were drafted from local Tesseract OCR corrected line by line against the scan images by Gemini Pro, then independently proofread word by word by Gemini Flash and blind-judged by Gemini Pro.",
+    "Twenty-six unmistakable printer’s errors (dropped or wrong-sort letters, repeated words, missing or mismatched quotation marks, and misplaced periods or commas) are corrected in the reading editions and recorded with their printed forms in the JSON; authorial spellings such as “Pere Rouflet”, “Cecile”, “religeuse”, “decyphered”, and “resplendant” are retained as printed.",
+    "The printed Table of Contents lists Chapter XX as beginning on page 299, whereas it begins on page 297 (p0311). Minor right-edge clipping on the final back advertisement leaf (p0324, JSON only) is supplied from context."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-28",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0008", "kind": "advertisements"},
+    {"at": "p0009", "kind": "titlepage"},
+    {"at": "p0011", "kind": "dedication"},
+    {"at": "p0013", "kind": "contents"},
+    {"at": "p0015", "toc_title": "Chapter I. Pere Rouflet"},
+    {"at": "p0025", "toc_title": "Chapter II. The Sainte-Clotilde"},
+    {"at": "p0039", "toc_title": "Chapter III. In the Studio"},
+    {"at": "p0055", "toc_title": "Chapter IV. Among the Bells"},
+    {"at": "p0074", "toc_title": "Chapter V. By the King’s Command"},
+    {"at": "p0091", "toc_title": "Chapter VI. Loys de Martelle"},
+    {"at": "p0104", "toc_title": "Chapter VII. Manon"},
+    {"at": "p0121", "toc_title": "Chapter VIII. A Face Grown False"},
+    {"at": "p0136", "toc_title": "Chapter IX. In Sad Farewell"},
+    {"at": "p0150", "toc_title": "Chapter X. So Foul, Yet Fair a World!"},
+    {"at": "p0167", "toc_title": "Chapter XI. The Face Grown Falser"},
+    {"at": "p0182", "toc_title": "Chapter XII. In Self-condemnation"},
+    {"at": "p0194", "toc_title": "Chapter XIII. The Vellum Miniature"},
+    {"at": "p0218", "toc_title": "Chapter XIV. A Fate Fulfilled"},
+    {"at": "p0237", "toc_title": "Chapter XV. Waiting For Dawn"},
+    {"at": "p0253", "toc_title": "Chapter XVI. Fast Fading Hopes"},
+    {"at": "p0268", "toc_title": "Chapter XVII. Upon the Roof"},
+    {"at": "p0282", "toc_title": "Chapter XVIII. Distempered Fancies"},
+    {"at": "p0294", "toc_title": "Chapter XIX. Peace and Forgiveness"},
+    {"at": "p0311", "toc_title": "Chapter XX. Conrad’s Sword"},
+    {"at": "p0323", "kind": "advertisements"}
+  ],
+  "ornaments": [
+    "p0015-1",
+    "p0025-1",
+    "p0039-1",
+    "p0055-1",
+    "p0074-1",
+    "p0091-1",
+    "p0104-1",
+    "p0121-1",
+    "p0136-1",
+    "p0150-1",
+    "p0167-1",
+    "p0182-1",
+    "p0194-1",
+    "p0218-1",
+    "p0237-1",
+    "p0253-1",
+    "p0268-1",
+    "p0282-1",
+    "p0294-1",
+    "p0311-1"
+  ]
+}

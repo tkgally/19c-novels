@@ -7121,9 +7121,11 @@
    "images": 332,
    "setting": "An ancient cathedral city in Guienne, France",
    "period": "16th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-28: original English historical romance published in 1879 (New York: G. P. Putnam’s Sons, 1 vol., [6], 307 pp., by Leonard Kip, 1826–1906). Complete 300 ppi Library of Congress scan on Internet Archive (underbellsromanc00kipl: 332 images, pp. 1–307 ending “THE END.” before 8 pp. Putnam ads on pp. 308–315, matching LC collation 3 p.l., 307 p.; zero internal Delete leaves or pagination gaps in _scandata.xml, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page extended shelves (ha100490095) link only to HathiTrust page images. Quoted-sentence Google search (“stood in the centre of an ancient city of Guienne”) and title/author searches found no free digital reading edition. Open Library (OL17656784W, OL5298588W) and Google Search show only the 1879 Putnam edition, the Wright American Fiction microfilm (v. 3, reel K-14, no. 3148), and a 2012 Nabu Press POD scan replica, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-28"
+   "started": "2026-12-28",
+   "version": 1,
+   "published": "2026-12-28"
   },
   {
    "slug": "house-of-graydon-needham",
