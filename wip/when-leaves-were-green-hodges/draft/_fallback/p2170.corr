@@ -1,0 +1,14 @@
+{"find": "CHAPTER. LTE", "replace": "[[page ?]]\n\n# Chapter LIII."}
+{"find": "KITTY HAS HER WAY.", "replace": "\n[[subtitle]] Kitty Has Her Way."}
+{"find": "A sounp of", "replace": "A <sc>sound</sc> of"}
+{"find": "He\nhastily", "replace": "He hastily"}
+{"find": "and sought\nthe shelter", "replace": "and sought the shelter"}
+{"find": "hoped to\nhave got", "replace": "hoped to have got"}
+{"find": "is pretty\nwell", "replace": "is pretty well"}
+{"find": "He\nhad passed", "replace": "He had passed"}
+{"find": "him out\nfrom", "replace": "him out from"}
+{"find": "with his\nfellow-men", "replace": "with his fellow-men"}
+{"find": "inter-\nvention", "replace": "intervention"}
+{"find": "now be a\nmurderer !", "replace": "now be a murderer!"}
+{"find": "is this? he muttered.", "replace": "is this?’ he muttered."}
+{"find": "he muttered.\n‘I shall", "replace": "he muttered. ‘I shall"}

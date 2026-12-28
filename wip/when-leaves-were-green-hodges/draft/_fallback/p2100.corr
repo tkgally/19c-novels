@@ -1,0 +1,11 @@
+{"find": "88 When Leaves were Green", "replace": "[[page 88]]"}
+{"find": "‘Lupton, October, 187—.\n‘My pear Sir,\n\n‘IT do not apprehend much difficulty\nin bringing Captain D’Eyncourt to any terms\nwe like to propose. A very painful discovery\nhas been made which gives me complete\npower over him. I will call on you to-\nmorrow without fail.\n\n‘Yours very truly,\n‘Giyn BEVERLEY.\n‘I have the certificate of my mother’s\nmarriage.’", "replace": "<blockquote>\n[[right]] ‘Lupton, October, 187—.\n‘M<sc>y dear</sc> S<sc>ir</sc>,\n‘I do not apprehend much difficulty in bringing Captain D’Eyncourt to any terms we like to propose. A very painful discovery has been made which gives me complete power over him. I will call on you to-morrow without fail.\n[[right]] ‘Yours very truly,\n[[right]] ‘G<sc>lyn</sc> B<sc>everley</sc>.\n‘I have the certificate of my mother’s marriage.’\n</blockquote>"}
+{"find": "Worthing,\nand", "replace": "Worthing, and"}
+{"find": "little,’\nsaid", "replace": "little,’ said"}
+{"find": "what\nhas", "replace": "what has"}
+{"find": "By\nthe way,", "replace": "By the way,"}
+{"find": "again.”", "replace": "again.’"}
+{"find": "keep\nyou", "replace": "keep you"}
+{"find": "this\nmorning ?”", "replace": "this morning?’"}
+{"find": "purposely.\nTake", "replace": "purposely. Take"}
+{"find": "a\nglass of wine ?", "replace": "a glass of wine?’"}

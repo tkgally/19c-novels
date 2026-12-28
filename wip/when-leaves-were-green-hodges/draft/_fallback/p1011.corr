@@ -1,0 +1,13 @@
+{"find": "When Leaves were Green", "replace": "[[page ?]]\n\n[[center]] When Leaves were Green"}
+{"find": "CHAPTER ADS\nMRS. COURTENAY BYNG.", "replace": "# Chapter XIX.\n\n[[subtitle]] Mrs. Courtenay Byng."}
+{"find": "‘Ir is awfully", "replace": "‘I<sc>t</sc> is awfully"}
+{"find": "so soon,\nMr.", "replace": "so soon, Mr."}
+{"find": "not very\nmuch", "replace": "not very much"}
+{"find": "very great\npleasure", "replace": "very great pleasure"}
+{"find": "perfectly\nhideous", "replace": "perfectly hideous"}
+{"find": "canvas ?”", "replace": "canvas?’"}
+{"find": "‘TI think", "replace": "‘I think"}
+{"find": "charming.\nIndeed,", "replace": "charming. Indeed,"}
+{"find": "Take\nthat chair.", "replace": "Take that chair."}
+{"find": "returned\nto the chair", "replace": "returned to the chair"}
+{"find": "\n\nVOL. Il. 16", "replace": ""}

@@ -1,0 +1,14 @@
+{"find": "Cia PD Ek ok VO,", "replace": "[[page ?]]\n\n# Chapter XXVI."}
+{"find": "SIB ASKS A QUESTION.", "replace": "[[subtitle]] Sib asks a Question."}
+{"find": "Kate\nBeverley,", "replace": "Kate Beverley,"}
+{"find": "a\ngood", "replace": "a good"}
+{"find": "must\nhave", "replace": "must have"}
+{"find": "you.\nThose", "replace": "you. Those"}
+{"find": "very\nwell", "replace": "very well"}
+{"find": "put\nthem", "replace": "put them"}
+{"find": "strong\ntideway,", "replace": "strong tideway,"}
+{"find": "matter. |\nthought", "replace": "matter. I thought"}
+{"find": "or\ntwice.’", "replace": "or twice.’"}
+{"find": "dis-\nappointment ?”", "replace": "disappointment?’"}
+{"find": "I\nknow", "replace": "I know"}
+{"find": "# Chapter XXVI.\n\n[[subtitle]]", "replace": "# Chapter XXVI.\n[[subtitle]]"}

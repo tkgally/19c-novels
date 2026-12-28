@@ -1,0 +1,2 @@
+{"find": "vl Contents\n\nCHAPTER PAGE", "replace": "[[page vi]]"}
+{"find": "LVI. SIB HEARS THE NEWS - = I9gt\nLVI. GLYN’S RESOLVE - = = - 206\nLVIIIl. FORBES GROWS ANXIOUS - - 220\nLIX. ON THE TERRACE - = = - 231\n\nLX. RESCUE - - - - - 242", "replace": "LVI. SIB HEARS THE NEWS <pref>191</pref>\n\nLVII. GLYN’S RESOLVE <pref>206</pref>\n\nLVIII. FORBES GROWS ANXIOUS <pref>220</pref>\n\nLIX. ON THE TERRACE <pref>231</pref>\n\nLX. RESCUE <pref>242</pref>"}

@@ -1,0 +1,16 @@
+{"find": "52 When Leaves were Green", "replace": "[[page 52]]"}
+{"find": "\n\nabout fifteen", "replace": "\n\n[[cont]]about fifteen"}
+{"find": "don’t\nyou think her ?", "replace": "don’t you think her?’"}
+{"find": "hope you\nare satisfied", "replace": "hope you are satisfied"}
+{"find": "admit ; but she\n\nwas prettier", "replace": "admit; but she was prettier"}
+{"find": "years ago, before\n", "replace": "years ago, before——’\n"}
+{"find": "‘Before what ?’", "replace": "‘Before what?’"}
+{"find": "she was\nmuch prettier", "replace": "she was much prettier"}
+{"find": "three years\nago.", "replace": "three years ago."}
+{"find": "about her.\nShe is", "replace": "about her. She is"}
+{"find": "sug-\ngested Glyn.", "replace": "suggested Glyn."}
+{"find": "dear girl,\nand I am", "replace": "dear girl, and I am"}
+{"find": "added as if\nto evade", "replace": "added as if to evade"}
+{"find": "on to the\nlower paths", "replace": "on to the lower paths"}
+{"find": "the slopes,\nwhere,", "replace": "the slopes, where,"}
+{"find": "‘The deer half in the glimmer strewed the hollows of\n\nthe park.’", "replace": "<verse>\n‘The deer half in the glimmer strewed the hollows of the park.’\n</verse>"}

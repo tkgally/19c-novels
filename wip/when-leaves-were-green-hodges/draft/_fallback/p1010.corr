@@ -1,0 +1,13 @@
+{"find": "v1 Contents\n\nCHAPTER PAGE", "replace": "[[page vi]]"}
+{"find": "XXXIV. A DEATH-BED INJUNCTION - - 169", "replace": "XXXIV. A DEATH-BED INJUNCTION <pref>169</pref>"}
+{"find": "XXXV. IN BRUTON STREET - - - 177", "replace": "XXXV. IN BRUTON STREET <pref>177</pref>"}
+{"find": "XXXVI. AT LUPTON ONCE MORE - - - 192", "replace": "XXXVI. AT LUPTON ONCE MORE <pref>192</pref>"}
+{"find": "XXXVIL MRS. HURST'S CONFESSION - - 206", "replace": "XXXVII. MRS. HURST’S CONFESSION <pref>206</pref>"}
+{"find": "XXXVIIL MR. NORWOOD - - - - 217", "replace": "XXXVIII. MR. NORWOOD <pref>217</pref>"}
+{"find": "XXXIX. GLIMPSES OF THE PAST - - - 226", "replace": "XXXIX. GLIMPSES OF THE PAST <pref>226</pref>"}
+{"find": "XL. ON BOARD THE FOLKESTONE BOAT = 236", "replace": "XL. ON BOARD THE FOLKESTONE BOAT <pref>236</pref>"}
+{"find": "<pref>169</pref>\nXXXV.", "replace": "<pref>169</pref>\n\nXXXV."}
+{"find": "<pref>177</pref>\nXXXVI.", "replace": "<pref>177</pref>\n\nXXXVI."}
+{"find": "<pref>192</pref>\nXXXVII.", "replace": "<pref>192</pref>\n\nXXXVII."}
+{"find": "<pref>206</pref>\nXXXVIII.", "replace": "<pref>206</pref>\n\nXXXVIII."}
+{"find": "<pref>217</pref>\nXXXIX.", "replace": "<pref>217</pref>\n\nXXXIX."}

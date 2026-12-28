@@ -1,0 +1,19 @@
+{"find": "A Dull Day with a Bright Ending 33", "replace": "[[page 33]]"}
+{"find": "cheerful.", "replace": "[[cont]]cheerful."}
+{"find": "himself to\nhis work,", "replace": "himself to his work,"}
+{"find": "horse’s feet\noutside", "replace": "horse’s feet outside"}
+{"find": "walked list-\nlessly", "replace": "walked listlessly"}
+{"find": "door.\nHe handed", "replace": "door. He handed"}
+{"find": "who was\nstanding", "replace": "who was standing"}
+{"find": "or two\nlater", "replace": "or two later"}
+{"find": "follows :", "replace": "follows:"}
+{"find": "‘Dear Sir,", "replace": "<blockquote>\n‘D<sc>ear</sc> S<sc>ir</sc>,"}
+{"find": "that, as\nhe is sure", "replace": "that, as he is sure"}
+{"find": "this weather,\nand must", "replace": "this weather, and must"}
+{"find": "inn, he\nwill be", "replace": "inn, he will be"}
+{"find": "us at\nonce.", "replace": "us at once."}
+{"find": "to do so,\na carriage", "replace": "to do so, a carriage"}
+{"find": "any hour\nyou like", "replace": "any hour you like"}
+{"find": "‘ Believe me,\n‘Yours truly,\n‘BLANCHE VENABLES.’", "replace": "\n‘Believe me,\n\n[[right]] ‘Yours truly,\n\n[[right]] ‘B<sc>lanche</sc> V<sc>enables</sc>.’"}
+{"find": "‘Lupton Park, Wednesday.’", "replace": "‘Lupton Park, Wednesday.’\n</blockquote>"}
+{"find": "\nVOL: I. 3", "replace": ""}
