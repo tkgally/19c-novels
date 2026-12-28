@@ -1,6 +1,0 @@
-{"find": "WHEN LEAVES WERE GREEN", "replace": "[[page ?]]\n\n[[center]] WHEN LEAVES WERE GREEN"}
-{"find": "A NOVEL", "replace": "[[center]] A NOVEL"}
-{"find": "BY\n\nSYDNEY HODGES", "replace": "[[center]] BY\n\n[[center]] SYDNEY HODGES"}
-{"find": "AUTHOR OF\n‘GEOFFREY'S WIFE,’ ‘A NEW GODIVA, ‘ AMONG THE GIBJIGS,’ ETC.", "replace": "[[center]] AUTHOR OF\n\n[[center]] ‘GEOFFREY’s WIFE,’ ‘A NEW GODIVA,’ ‘AMONG THE GIBJIGS,’ ETC."}
-{"find": "IN THREE VOLUMES\nVOL. II.", "replace": "[[center]] IN THREE VOLUMES\n\n[[center]] VOL. II."}
-{"find": "LONDON\nCHATTO & WINDUS, PICCADILLY\n1896", "replace": "[[center]] LONDON\n\n[[center]] CHATTO & WINDUS, PICCADILLY\n\n[[center]] 1896"}

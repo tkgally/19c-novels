@@ -1,8 +1,0 @@
-{"find": "vlil Contents", "replace": "[[page viii]]"}
-{"find": "CHAPTER ‘\n", "replace": ""}
-{"find": "XIV. THE WIDOW’S FREAK =", "replace": "XIV. THE WIDOW’S FREAK <pref>186</pref>"}
-{"find": "XV. AT ST. MICHAEL’S MOUNT -", "replace": "XV. AT ST. MICHAEL’S MOUNT <pref>197</pref>\n"}
-{"find": "XVI. RUIN : - .", "replace": "XVI. RUIN <pref>210</pref>\n"}
-{"find": "XVII. GLYN PUTS ASIDE HIS PALETTE", "replace": "XVII. GLYN PUTS ASIDE HIS PALETTE <pref>217</pref>"}
-{"find": "XVIII. REJECTION - - =", "replace": "XVIII. REJECTION <pref>228</pref>"}
-{"find": "\nPAGE\n\n186\n197\n210\n217\n\n228", "replace": ""}
