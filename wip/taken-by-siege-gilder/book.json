@@ -26,15 +26,17 @@
   "Opera singers",
   "Newspapers"
  ],
- "summary": "",
+ "summary": "Jeannette L. Gilder (1849–1916) was an American journalist, editor, and critic who co-founded The Critic. First serialized in Lippincott’s Magazine and published anonymously in 1886, Taken by Siege appeared under her name in this 1897 Charles Scribner’s Sons edition with a brief Prefatory Note. Set in New York City in the 1880s, it follows Rush Hurlstone, a young man who leaves college after his father’s death to work on a metropolitan newspaper, and his years-long courtship of Helen Knowlton, a celebrated opera singer five years his senior. The novel depicts New York newspaper offices, boardinghouse life, and the Academy of Music.",
+ "keep_hyphens": ["p0087"],
  "source": {
   "ia_identifier": "takenbysiegenove00gild",
   "contributor": "University of Illinois Urbana-Champaign",
   "hidden_leaves": [0, 1, 2, 3, 4, 5, 6, 8, 12, 305, 306, 307, 308, 309, 310, 311]
  },
- "omitted_from_reading": "The covers, library bookplate, blank endpapers, blank leaves, and half-title are omitted from the reading editions; the half-title is kept in the JSON only.",
+ "omitted_from_reading": "The covers, library bookplate, blank endpapers, blank leaves, half-title, and copyright notice are omitted from the reading editions; the half-title and copyright notice are kept in the JSON only.",
  "notes_on_text": [
-  "Printed printer’s signatures at the foot of pages (such as 1*, 2, 3, etc.) are omitted."
+  "Printed printer’s signatures at the foot of pages (such as 1*, 2, 3, etc.) are omitted.",
+  "Because direct Pro drafting was blocked by an automated recitation filter on part of the book, 183 pages (p0015, p0017–p0033, p0069–p0073, p0076–p0083, p0101–p0108, p0113–p0133, p0137–p0158, p0161–p0162, p0167, p0169–p0183, p0202–p0208, p0219–p0220, p0224, p0231, and p0233–p0304) were prepared using local Tesseract OCR corrected against the scan by Gemini Pro via ocr_fallback.py, and 113 pages were drafted directly by Gemini Pro. All 296 pages were then proofread independently by Gemini Flash."
  ],
  "history": [
   {
