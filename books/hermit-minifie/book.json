@@ -1,7 +1,7 @@
 {
  "id": "hermit-minifie",
- "version": 3,
- "date": "2026-12-09",
+ "version": 4,
+ "date": "2026-12-27",
  "title": "The Hermit: A Novel",
  "subtitle": "",
  "short_title": "The Hermit",
@@ -81,6 +81,11 @@
    "version": 3,
    "date": "2026-12-09",
    "note": "Quality audit #5 fix on Vol. II p. 37 (p1047): restored full-capital “AH” (for “A<sc>h</sc>”) as printed."
+  },
+  {
+   "version": 4,
+   "date": "2026-12-27",
+   "note": "Quality Audit #26 fix: removed false small caps on You (p0159)."
   }
  ],
  "audit": {

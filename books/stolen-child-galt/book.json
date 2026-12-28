@@ -1,7 +1,7 @@
 {
  "id": "stolen-child-galt",
- "version": 1,
- "date": "2026-12-21",
+ "version": 2,
+ "date": "2026-12-27",
  "title": "The Stolen Child",
  "subtitle": "A Tale of the Town, Founded on a Certain Interesting Fact",
  "short_title": "The Stolen Child",
@@ -51,6 +51,11 @@
    "version": 1,
    "date": "2026-12-21",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-27",
+   "note": "Quality Audit #26 fix: added [[cont]] on continued verse passage (p0169)."
   }
  ],
  "divisions": [

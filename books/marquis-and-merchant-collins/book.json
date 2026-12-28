@@ -1,7 +1,7 @@
 {
  "id": "marquis-and-merchant-collins",
- "version": 1,
- "date": "2026-12-02",
+ "version": 2,
+ "date": "2026-12-27",
  "title": "Marquis and Merchant",
  "subtitle": "",
  "short_title": "Marquis and Merchant",
@@ -31,24 +31,52 @@
  "source": {
   "ia_identifier": "marquismerchant01coll",
   "contributor": "University of Illinois Urbana-Champaign",
-  "hidden_leaves": [0, 337, 338, 339, 340, 341],
+  "hidden_leaves": [
+   0,
+   337,
+   338,
+   339,
+   340,
+   341
+  ],
   "items": [
    {
     "ia_identifier": "marquismerchant01coll",
     "first_leaf": "p0000",
-    "hidden_leaves": [0, 337, 338, 339, 340, 341],
+    "hidden_leaves": [
+     0,
+     337,
+     338,
+     339,
+     340,
+     341
+    ],
     "label": "Volume I"
    },
    {
     "ia_identifier": "marquismerchant02coll",
     "first_leaf": "p1000",
-    "hidden_leaves": [0, 325, 326, 327, 328, 329],
+    "hidden_leaves": [
+     0,
+     325,
+     326,
+     327,
+     328,
+     329
+    ],
     "label": "Volume II"
    },
    {
     "ia_identifier": "marquismerchant03coll",
     "first_leaf": "p2000",
-    "hidden_leaves": [0, 343, 344, 345, 346, 347],
+    "hidden_leaves": [
+     0,
+     343,
+     344,
+     345,
+     346,
+     347
+    ],
     "label": "Volume III"
    }
   ]
@@ -66,6 +94,11 @@
    "version": 1,
    "date": "2026-12-02",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-27",
+   "note": "Quality Audit #26 fix: corrected grange: to printed semicolon grange; (p0101)."
   }
  ],
  "audit": {
@@ -77,15 +110,46 @@
   "fixed": 0
  },
  "divisions": [
-  {"at": "p0005", "kind": "front", "reading": false, "title": "Half-Title"},
-  {"at": "p0007", "kind": "titlepage"},
-  {"at": "p0009", "kind": "dedication", "title": "Dedication"},
-  {"at": "p1005", "kind": "front", "reading": false, "title": "Front Matter (Volume II)"},
-  {"at": "p2005", "kind": "front", "reading": false, "title": "Front Matter (Volume III)"}
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-Title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front Matter (Volume III)"
+  }
  ],
  "parts": [
-  {"before": "p0011", "title": "Volume I"},
-  {"before": "p1009", "title": "Volume II"},
-  {"before": "p2007", "title": "Volume III"}
+  {
+   "before": "p0011",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2007",
+   "title": "Volume III"
+  }
  ]
 }

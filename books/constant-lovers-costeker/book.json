@@ -1,7 +1,7 @@
 {
  "id": "constant-lovers-costeker",
- "version": 1,
- "date": "2026-12-05",
+ "version": 2,
+ "date": "2026-12-27",
  "title": "The Constant Lovers: Being an Entertaining History of the Amours and Adventures of Solenus and Perrigonia, Alexis and Sylvia",
  "subtitle": "Containing a Variety of Surprizing Incidents, Diverting Intrigues, and Elegant Conversations on the Tender Passion",
  "short_title": "The Constant Lovers",
@@ -47,6 +47,11 @@
    "version": 1,
    "date": "2026-12-05",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-27",
+   "note": "Quality Audit #26 fixes: removed bogus [[corr]] on condemning (p0078), fixed small caps B<sc>eing</sc> and italic comma after Sylvia (p0105), and fixed Grecian’s and small caps ’T<sc>is</sc> (p0190)."
   }
  ],
  "audit": {

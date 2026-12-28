@@ -892,3 +892,40 @@ Running log of periodic stratified sampled re-transcription audits across publis
 - All 10 confirmed errors fixed and republished across all 6 affected books (`john-and-i-betham-edwards` v3, `james-ramble-kimber` v2, `beauforts-berkley` v2, `manitoban-bashford` v2, `in-bonds-preston` v2, `grisel-romney-fraser-tytler` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-025`): **190 confirmed errors** across 1,536 pages (**307,775 words**) = **0.62 / 1,000 words**; still only **8** reader-visible word/letter/spelling errors across 307,775 audited words (**0.026 / 1,000 words**). Next audit (`audit-026`, 60 pp., Pro-only) due at **330 published novels** (next paired multi-model comparison due at `audit-030`).
 
+
+---
+
+## Audit #26 (`audit-026`, 2026-12-27)
+
+- **Corpus:** 329 published novels | **Seed:** `audit-026-2026-12-27` | **Model:** Gemini Pro (`pro`, single-model run)
+- **Sample:** 60 pages across 12 books (**12,938 words**; 42/60 exact-match pages; 38 merged diffs adjudicated)
+- **Headline rate:** **20 confirmed published errors** / 12,938 words = **1.55 / 1,000 words** (bootstrap 95% CI **0.60–2.86**; Poisson 95% CI 0.94–2.39; 4 ambiguous; 14 `retrans_errors`)
+- **By category:** `italics-or-sc` 10, `punctuation` 4, `structure-or-markup` 3, `misread-letter` 1, `modernized-spelling` 1, `dropped-word` 1 (note: on inspection before fixing, `hermit-minifie` `p1190` `them.` proved to be a printed catchword repeated at the top of `p1191` rather than a dropped word, and `hermit-minifie` `p0021` is a decorative fleuron headpiece left uncropped; 18 of 20 items fixed across 8 books).
+- **By stratum:**
+  - `older:early`: 10 / 1,740 (5.75 / 1k, CI 2.76–10.57)
+  - `older:modern_direct`: 1 / 2,121 (0.47 / 1k, CI 0.01–2.63)
+  - `older:modern_fallback`: 1 / 2,512 (0.40 / 1k, CI 0.01–2.22)
+  - `newer:early`: 3 / 1,039 (2.89 / 1k, CI 0.60–8.44)
+  - `newer:modern_direct`: 4 / 2,279 (1.76 / 1k, CI 0.48–4.49)
+  - `newer:modern_fallback`: 1 / 3,247 (0.31 / 1k, CI 0.01–1.72)
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `hermit-minifie` (1769, v3) | `older:early` | 5 | 571 | 3 | 5.25 | 1.08–15.35 | v4 |
+| `constant-lovers-costeker` (1731, v1) | `older:early` | 5 | 1,169 | 7 | 5.99 | 2.41–12.34 | v2 |
+| `sidney-elliott-nauman` (1869, v1) | `older:modern_direct` | 5 | 1,266 | 1 | 0.79 | 0.02–4.40 | v2 |
+| `antipathy-ainslie` (1836, v1) | `older:modern_direct` | 5 | 855 | 0 | 0.00 | 0.00–4.31 | — |
+| `marquis-and-merchant-collins` (1871, v1) | `older:modern_fallback` | 5 | 698 | 1 | 1.43 | 0.04–7.98 | v2 |
+| `current-repentance-bulman` (1886, v1) | `older:modern_fallback` | 5 | 1,814 | 0 | 0.00 | 0.00–2.03 | — |
+| `libertine-bacon` (1791, v1) | `newer:early` | 5 | 527 | 3 | 5.69 | 1.17–16.64 | v2 |
+| `involuntary-inconstant-anon` (1772, v1) | `newer:early` | 5 | 512 | 0 | 0.00 | 0.00–7.20 | — |
+| `stolen-child-galt` (1833, v1) | `newer:modern_direct` | 5 | 1,079 | 1 | 0.93 | 0.02–5.16 | v2 |
+| `my-early-adventures-bunbury` (1834, v1) | `newer:modern_direct` | 5 | 1,200 | 3 | 2.50 | 0.52–7.31 | v2 |
+| `saint-mammon-freeman` (1908, v1) | `newer:modern_fallback` | 5 | 1,211 | 1 | 0.83 | 0.02–4.60 | v2 |
+| `fair-saxon-mccarthy` (1890, v1) | `newer:modern_fallback` | 5 | 2,036 | 0 | 0.00 | 0.00–1.81 | — |
+
+### Follow-through
+- Fixed and republished across 8 affected books (`constant-lovers-costeker` v2, `libertine-bacon` v2, `hermit-minifie` v4, `my-early-adventures-bunbury` v2, `marquis-and-merchant-collins` v2, `saint-mammon-freeman` v2, `sidney-elliott-nauman` v2, `stolen-child-galt` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- Cumulative corpus audits (`audit-001` through `audit-026`): **210 confirmed errors** across 1,596 pages (**320,713 words**) = **0.65 / 1,000 words**. Next audit (`audit-027`, 60 pp., Pro-only) due at **340 published novels** (next paired multi-model comparison due at `audit-030`).

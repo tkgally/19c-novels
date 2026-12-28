@@ -1,7 +1,7 @@
 {
  "id": "sidney-elliott-nauman",
- "version": 1,
- "date": "2026-12-13",
+ "version": 2,
+ "date": "2026-12-27",
  "title": "Sidney Elliott",
  "subtitle": "A Novel",
  "short_title": "Sidney Elliott",
@@ -30,7 +30,10 @@
  "source": {
   "ia_identifier": "sidneyelliottnov00naum",
   "contributor": "The Library of Congress",
-  "hidden_leaves": [0, 251]
+  "hidden_leaves": [
+   0,
+   251
+  ]
  },
  "ornaments": [
   "p0011-1"
@@ -45,6 +48,11 @@
    "version": 1,
    "date": "2026-12-13",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-27",
+   "note": "Quality Audit #26 fix: set chapter-opening small caps M<sc>eta</sc> (p0061)."
   }
  ],
  "divisions": [

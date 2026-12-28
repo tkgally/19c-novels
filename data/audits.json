@@ -37877,6 +37877,1628 @@
      "ambiguous": 0
     }
    ]
+  },
+  {
+   "id": "audit-026",
+   "date": "2026-12-27",
+   "seed": "audit-026-2026-12-27",
+   "corpus_books": 330,
+   "summary": {
+    "books": 12,
+    "pages": 60,
+    "words": 12938,
+    "published_errors": 20,
+    "ambiguous": 4,
+    "retrans_errors": 14,
+    "rate_per_1000": 1.546,
+    "ci95_low": 0.599,
+    "ci95_high": 2.864,
+    "poisson_ci95": [
+     0.944,
+     2.387
+    ],
+    "bootstrap_ci95": [
+     0.599,
+     2.864
+    ],
+    "by_category": {
+     "misread-letter": 1,
+     "modernized-spelling": 1,
+     "dropped-word": 1,
+     "punctuation": 4,
+     "italics-or-sc": 10,
+     "structure-or-markup": 3
+    },
+    "by_stratum": {
+     "newer:early": {
+      "pages": 10,
+      "words": 1039,
+      "errors": 3,
+      "rate_per_1000": 2.887,
+      "ci95": [
+       0.595,
+       8.438
+      ]
+     },
+     "newer:modern_direct": {
+      "pages": 10,
+      "words": 2279,
+      "errors": 4,
+      "rate_per_1000": 1.755,
+      "ci95": [
+       0.478,
+       4.494
+      ]
+     },
+     "newer:modern_fallback": {
+      "pages": 10,
+      "words": 3247,
+      "errors": 1,
+      "rate_per_1000": 0.308,
+      "ci95": [
+       0.008,
+       1.716
+      ]
+     },
+     "older:early": {
+      "pages": 10,
+      "words": 1740,
+      "errors": 10,
+      "rate_per_1000": 5.747,
+      "ci95": [
+       2.756,
+       10.569
+      ]
+     },
+     "older:modern_direct": {
+      "pages": 10,
+      "words": 2121,
+      "errors": 1,
+      "rate_per_1000": 0.471,
+      "ci95": [
+       0.012,
+       2.627
+      ]
+     },
+     "older:modern_fallback": {
+      "pages": 10,
+      "words": 2512,
+      "errors": 1,
+      "rate_per_1000": 0.398,
+      "ci95": [
+       0.01,
+       2.218
+      ]
+     }
+    }
+   },
+   "model_comparison": null,
+   "by_book": [
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "year": 1769,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 571,
+     "published_errors": 3,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 5.254,
+     "ci95_low": 1.083,
+     "ci95_high": 15.354
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "version": 1,
+     "year": 1731,
+     "stratum": "older:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1169,
+     "published_errors": 7,
+     "ambiguous": 3,
+     "retrans_errors": 6,
+     "rate_per_1000": 5.988,
+     "ci95_low": 2.407,
+     "ci95_high": 12.338
+    },
+    {
+     "slug": "sidney-elliott-nauman",
+     "version": 1,
+     "year": 1869,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1266,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 3,
+     "rate_per_1000": 0.79,
+     "ci95_low": 0.02,
+     "ci95_high": 4.401
+    },
+    {
+     "slug": "antipathy-ainslie",
+     "version": 1,
+     "year": 1836,
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 855,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 4.314
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "year": 1871,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 698,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 1.433,
+     "ci95_low": 0.036,
+     "ci95_high": 7.982
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "year": 1886,
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1814,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 2.034
+    },
+    {
+     "slug": "libertine-bacon",
+     "version": 1,
+     "year": 1791,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 527,
+     "published_errors": 3,
+     "ambiguous": 1,
+     "retrans_errors": 1,
+     "rate_per_1000": 5.693,
+     "ci95_low": 1.174,
+     "ci95_high": 16.636
+    },
+    {
+     "slug": "involuntary-inconstant-anon",
+     "version": 1,
+     "year": 1772,
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 512,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 1,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 7.205
+    },
+    {
+     "slug": "stolen-child-galt",
+     "version": 1,
+     "year": 1833,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1079,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.927,
+     "ci95_low": 0.023,
+     "ci95_high": 5.164
+    },
+    {
+     "slug": "my-early-adventures-bunbury",
+     "version": 1,
+     "year": 1834,
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1200,
+     "published_errors": 3,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 2.5,
+     "ci95_low": 0.516,
+     "ci95_high": 7.306
+    },
+    {
+     "slug": "saint-mammon-freeman",
+     "version": 1,
+     "year": 1908,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 1211,
+     "published_errors": 1,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.826,
+     "ci95_low": 0.021,
+     "ci95_high": 4.601
+    },
+    {
+     "slug": "fair-saxon-mccarthy",
+     "version": 1,
+     "year": 1890,
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "pages": 5,
+     "words": 2036,
+     "published_errors": 0,
+     "ambiguous": 0,
+     "retrans_errors": 0,
+     "rate_per_1000": 0.0,
+     "ci95_low": 0.0,
+     "ci95_high": 1.812
+    }
+   ],
+   "errors": [
+    {
+     "slug": "stolen-child-galt",
+     "page": "p0169",
+     "stratum": "newer:modern_direct",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[cont]]",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Opening verse lines begin flush left with 'But why...' (no opening quote) and end line 8 with closing '”', continuing a quoted verse passage from the previous page; medium confidence without seeing the prior page for stanza break."
+    },
+    {
+     "slug": "hermit-minifie",
+     "page": "p0021",
+     "stratum": "older:early",
+     "category": "structure-or-markup",
+     "published": "",
+     "print": "[[image]] ⏎",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "A full-width row of decorative printer's flowers (fleurons) appears above 'CHAP. III.' as a chapter headpiece."
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "page": "p0105",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "BEING",
+     "print": "<sc>Being</sc>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Initial B is slightly taller than the letter-spaced E, I, N, and G (small capitals); borderline display-type height so medium confidence."
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "page": "p0105",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": ",",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The comma after 'Sylvia' sits tucked under the italic 'a' and leans at an italic angle compared to the roman comma after 'Gentleman,' below; the closing parenthesis is roman outside."
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "page": "p0105",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": ",",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Same comma-slant disagreement as p0013#5: the comma after 'Sylvia' leans slightly with the italic word, placing it inside <i>…</i> before the roman ')'."
+    },
+    {
+     "slug": "libertine-bacon",
+     "page": "p0165",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "Belfield's",
+     "print": "Belfield",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'B' is full cap and 'ELFIELD' are small caps; the possessive '’s' is ordinary lowercase roman and belongs outside <sc>…</sc>."
+    },
+    {
+     "slug": "libertine-bacon",
+     "page": "p0165",
+     "stratum": "newer:early",
+     "category": "italics-or-sc",
+     "published": "",
+     "print": "' s",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The possessive '’s' is clearly printed as lowercase roman after small-caps 'BELFIELD', outside <sc>…</sc>."
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "page": "p0078",
+     "stratum": "older:early",
+     "category": "misread-letter",
+     "published": "condemnning",
+     "print": "condemning",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Printed 'condemning' with a single 'n' before '-ing'; there is only a small ink speck/accent-like mark above the first 'n', not a second 'n'."
+    },
+    {
+     "slug": "libertine-bacon",
+     "page": "p0078",
+     "stratum": "newer:early",
+     "category": "modernized-spelling",
+     "published": "surprised",
+     "print": "surprized",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clearly printed with a 'z' ('ſurprized.')."
+    },
+    {
+     "slug": "my-early-adventures-bunbury",
+     "page": "p0122",
+     "stratum": "newer:modern_direct",
+     "category": "punctuation",
+     "published": "'",
+     "print": "\"",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Unmistakably printed as a double closing quotation mark (”) after 'about ?', despite single opening quotes on the line (consistent with all three '?”' endings on this page)."
+    },
+    {
+     "slug": "my-early-adventures-bunbury",
+     "page": "p0122",
+     "stratum": "newer:modern_direct",
+     "category": "punctuation",
+     "published": "'",
+     "print": "\"",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Unmistakably printed as a double closing quotation mark (”) after 'hope ?', matching the other '?”' endings on the page."
+    },
+    {
+     "slug": "my-early-adventures-bunbury",
+     "page": "p0122",
+     "stratum": "newer:modern_direct",
+     "category": "punctuation",
+     "published": "'",
+     "print": "\"",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Unmistakably printed as a double closing quotation mark (”) after 'countries ?', matching the other '?”' endings on the page."
+    },
+    {
+     "slug": "hermit-minifie",
+     "page": "p1190",
+     "stratum": "older:early",
+     "category": "dropped-word",
+     "published": "",
+     "print": "them.",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'them.' is clearly printed flush right on the last line of the page."
+    },
+    {
+     "slug": "saint-mammon-freeman",
+     "page": "p0109",
+     "stratum": "newer:modern_fallback",
+     "category": "structure-or-markup",
+     "published": "##",
+     "print": "#",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "'CHAPTER VII' is a main chapter heading with no parent section on the page; per markup conventions chapters use '# ' rather than '## '."
+    },
+    {
+     "slug": "sidney-elliott-nauman",
+     "page": "p0061",
+     "stratum": "older:modern_direct",
+     "category": "italics-or-sc",
+     "published": "META",
+     "print": "<sc>Meta</sc>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Two-line drop cap 'M' followed by letter-spaced 'ETA' sitting slightly below full ascender height (d, h, f); standard small-caps chapter opener, borderline height so medium confidence."
+    },
+    {
+     "slug": "hermit-minifie",
+     "page": "p0159",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "<sc>You</sc>",
+     "print": "You",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Unlike 'SPEAK', 'I COULD', and 'SEEING' in earlier paragraphs on the page, 'You' is printed in ordinary title case with lowercase 'o' and 'u' matching 'you' on the next line."
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "page": "p0190",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "Grecian",
+     "print": "Grecian's",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "The possessive 's' in 'Grecian’s' is slanted rightward in italic matching 'Grecian' (contrast with upright roman 's' in 'his' on the same line and the upright roman possessive 's' in 'Alexis’s' lower on this page)."
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "page": "p0190",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "' s",
+     "print": "",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Paired with p0052#1: possessive 's' in 'Grecian’s' is italic (inside <i>...</i>), followed by a roman comma, so nothing appears between </i> and the comma."
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "page": "p0190",
+     "stratum": "older:early",
+     "category": "italics-or-sc",
+     "published": "TIS",
+     "print": "<sc>Tis</sc>",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Borderline display-type height difference: 'I' and 'S' sit slightly lower than the top bar of 'T' (tall small caps, ~85-90% of cap height, matching the 18th-c. paragraph-opening cap + small-caps convention and comparable to the running-head small caps ALEXIS/SYLVIA)."
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "page": "p0101",
+     "stratum": "older:modern_fallback",
+     "category": "punctuation",
+     "published": ":",
+     "print": ";",
+     "caught_by": [
+      "pro"
+     ],
+     "outcome": "published_error",
+     "note": "Clearly printed as a semicolon ';' after 'grange': the lower mark has a curving tail descending below the baseline, matching the comma after 'house,' above."
+    }
+   ],
+   "sample": [
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p2059",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 144,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sidney-elliott-nauman",
+     "version": 1,
+     "page": "p0079",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 278,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stolen-child-galt",
+     "version": 1,
+     "page": "p0169",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 270,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stolen-child-galt",
+     "version": 1,
+     "page": "p0316",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 273,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fair-saxon-mccarthy",
+     "version": 1,
+     "page": "p0364",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 446,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p0021",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 105,
+     "diffs": 3,
+     "published_errors": 1,
+     "retrans_errors": 2,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stolen-child-galt",
+     "version": 1,
+     "page": "p0097",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 182,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "my-early-adventures-bunbury",
+     "version": 1,
+     "page": "p0028",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 254,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0218",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 376,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "involuntary-inconstant-anon",
+     "version": 1,
+     "page": "p1014",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 129,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p2050",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 143,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "involuntary-inconstant-anon",
+     "version": 1,
+     "page": "p1189",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 106,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "version": 1,
+     "page": "p0105",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 203,
+     "diffs": 6,
+     "published_errors": 3,
+     "retrans_errors": 3,
+     "ambiguous": 0
+    },
+    {
+     "slug": "libertine-bacon",
+     "version": 1,
+     "page": "p0165",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 90,
+     "diffs": 4,
+     "published_errors": 2,
+     "retrans_errors": 1,
+     "ambiguous": 1
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 251,
+     "diffs": 2,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 1
+    },
+    {
+     "slug": "fair-saxon-mccarthy",
+     "version": 1,
+     "page": "p0248",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 444,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "involuntary-inconstant-anon",
+     "version": 1,
+     "page": "p1067",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 86,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0260",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 374,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "saint-mammon-freeman",
+     "version": 1,
+     "page": "p0411",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 269,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "involuntary-inconstant-anon",
+     "version": 1,
+     "page": "p0107",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 123,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "libertine-bacon",
+     "version": 1,
+     "page": "p0078",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 108,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "my-early-adventures-bunbury",
+     "version": 1,
+     "page": "p0122",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 218,
+     "diffs": 3,
+     "published_errors": 3,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fair-saxon-mccarthy",
+     "version": 1,
+     "page": "p0246",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 347,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0306",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 355,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "antipathy-ainslie",
+     "version": 1,
+     "page": "p2076",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 189,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0091",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 361,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "antipathy-ainslie",
+     "version": 1,
+     "page": "p0129",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 189,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "saint-mammon-freeman",
+     "version": 1,
+     "page": "p0029",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 237,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "antipathy-ainslie",
+     "version": 1,
+     "page": "p0241",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 194,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "my-early-adventures-bunbury",
+     "version": 1,
+     "page": "p0102",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 240,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "stolen-child-galt",
+     "version": 1,
+     "page": "p0313",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 172,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p1190",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 113,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p1131",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 129,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "my-early-adventures-bunbury",
+     "version": 1,
+     "page": "p0162",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 250,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sidney-elliott-nauman",
+     "version": 1,
+     "page": "p0208",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 156,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "saint-mammon-freeman",
+     "version": 1,
+     "page": "p0109",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 206,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sidney-elliott-nauman",
+     "version": 1,
+     "page": "p0061",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 241,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p0159",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 109,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "my-early-adventures-bunbury",
+     "version": 1,
+     "page": "p0039",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 238,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "hermit-minifie",
+     "version": 3,
+     "page": "p1015",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 115,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sidney-elliott-nauman",
+     "version": 1,
+     "page": "p0050",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 295,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fair-saxon-mccarthy",
+     "version": 1,
+     "page": "p0032",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 375,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p0158",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 147,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "version": 1,
+     "page": "p0065",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 254,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "antipathy-ainslie",
+     "version": 1,
+     "page": "p2047",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 181,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "fair-saxon-mccarthy",
+     "version": 1,
+     "page": "p0020",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 424,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "sidney-elliott-nauman",
+     "version": 1,
+     "page": "p0242",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 296,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    },
+    {
+     "slug": "libertine-bacon",
+     "version": 1,
+     "page": "p0016",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 107,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "libertine-bacon",
+     "version": 1,
+     "page": "p0090",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 119,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "saint-mammon-freeman",
+     "version": 1,
+     "page": "p0234",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 255,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "libertine-bacon",
+     "version": 1,
+     "page": "p0126",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 103,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "version": 1,
+     "page": "p0190",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 223,
+     "diffs": 8,
+     "published_errors": 3,
+     "retrans_errors": 3,
+     "ambiguous": 2
+    },
+    {
+     "slug": "stolen-child-galt",
+     "version": 1,
+     "page": "p0164",
+     "stratum": "newer:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 182,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "constant-lovers-costeker",
+     "version": 1,
+     "page": "p0239",
+     "stratum": "older:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 238,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "saint-mammon-freeman",
+     "version": 1,
+     "page": "p0445",
+     "stratum": "newer:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 244,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p1078",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 122,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "antipathy-ainslie",
+     "version": 1,
+     "page": "p1019",
+     "stratum": "older:modern_direct",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 102,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "marquis-and-merchant-collins",
+     "version": 1,
+     "page": "p0101",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 142,
+     "diffs": 1,
+     "published_errors": 1,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "current-repentance-bulman",
+     "version": 1,
+     "page": "p0083",
+     "stratum": "older:modern_fallback",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 348,
+     "diffs": 0,
+     "published_errors": 0,
+     "retrans_errors": 0,
+     "ambiguous": 0
+    },
+    {
+     "slug": "involuntary-inconstant-anon",
+     "version": 1,
+     "page": "p1124",
+     "stratum": "newer:early",
+     "scan_quality": "",
+     "models": [
+      "pro"
+     ],
+     "methods": {
+      "pro": "direct"
+     },
+     "words": 68,
+     "diffs": 1,
+     "published_errors": 0,
+     "retrans_errors": 1,
+     "ambiguous": 0
+    }
+   ]
   }
  ]
 }

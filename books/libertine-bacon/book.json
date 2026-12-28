@@ -1,7 +1,7 @@
 {
  "id": "libertine-bacon",
- "version": 1,
- "date": "2026-12-23",
+ "version": 2,
+ "date": "2026-12-27",
  "title": "The Libertine",
  "subtitle": "A Novel, in a Series of Letters",
  "short_title": "The Libertine",
@@ -42,6 +42,11 @@
    "version": 1,
    "date": "2026-12-23",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-27",
+   "note": "Quality Audit #26 fixes: restored printed spelling surprized (p0078) and moved roman possessive outside <sc> for Belfield’s (p0165)."
   }
  ],
  "divisions": [
