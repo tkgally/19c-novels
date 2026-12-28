@@ -1,0 +1,136 @@
+{
+ "id": "birch-dene-westall",
+ "version": 1,
+ "date": "2026-12-28",
+ "title": "Birch Dene",
+ "subtitle": "A Novel",
+ "short_title": "Birch Dene",
+ "authors": [
+  {
+   "name": "William Westall",
+   "sort": "Westall, William",
+   "born": 1834,
+   "died": 1903
+  }
+ ],
+ "place": "London",
+ "publisher": "Ward and Downey",
+ "year": 1889,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "London (Holborn, Newgate, and Paternoster Row) and Lancashire (Birch Dene cotton mill and Manchester)",
+ "period": "Early 19th century (c. 1800s–1810s)",
+ "subjects": [
+  "Industrial Revolution",
+  "Cotton mills",
+  "Lancashire (England)",
+  "London (England)",
+  "Apprentices",
+  "Inheritance and succession"
+ ],
+ "summary": "William Westall (1834–1903) was a Lancashire-born journalist and novelist. Published in three volumes in 1889, Birch Dene is a historical novel set in early nineteenth-century London and industrial Lancashire. After a destitute woman is arrested in Holborn for taking a cloak for her young son Robin and dies in the dock at the Old Bailey, the boy is taken in by a Paternoster Row bookseller. Following his benefactor’s death, Robin is bound apprentice by a scheming relative to a Lancashire cotton mill at Birch Dene, where he contends with factory conditions, Luddite-era unrest, and the mystery of his parentage. The three original volumes are combined here into a single digital edition, keeping the front matter of Volumes II and III in the JSON only.",
+ "keep_hyphens": [
+  "p0019",
+  "p0069",
+  "p0165",
+  "p0311",
+  "p1099",
+  "p1113",
+  "p1240",
+  "p2288"
+ ],
+ "source": {
+  "ia_identifier": "birchdenenovel01west",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 12, 13, 331, 332, 333, 334, 335],
+  "items": [
+   {
+    "ia_identifier": "birchdenenovel01west",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 12, 13, 331, 332, 333, 334, 335],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "birchdenenovel02west",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 321, 322, 323, 324, 325],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "birchdenenovel03west",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 327, 328, 329, 330, 331],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The covers, library bookplates, barcodes, endpapers, blanks, half-titles, the publisher’s list of William Westall’s novels, the printed tables of contents, and the title pages of Volumes II and III are omitted from the reading editions; all transcribed front matter is kept in the JSON only.",
+ "notes_on_text": [
+  "Published originally in three volumes; combined here into a single digital edition with Volumes I, II, and III as Parts, keeping each volume’s own chapter numbering underneath.",
+  "In Volume I, Internet Archive scan leaves p0012 and p0013 (marked Delete in scandata, showing the scanner operator’s hand mid-page-turn between Contents pages [vii] and viii) are skipped.",
+  "Twenty-seven leaves (p0005–p0011, p0014, p0032–p0036, p0057–p0068, p0070–p0071) were drafted directly by Gemini Pro; the remaining 912 leaves, which triggered an automated recitation filter during direct drafting, were prepared using local Tesseract OCR corrected against the scans by Gemini Pro via ocr_fallback.py (0 skipped patches). All 939 leaves were then proofread independently by Gemini Flash.",
+  "Thirty-two unmistakable printer’s errors confirmed on magnified scan crops are corrected and marked in the JSON (including wrong-sort letters such as “NIGFL” on Volume I’s title page, “lcoks”, “nim.”, “apprentieed”, “smoe”, “connot”, “wiek”, “cither”, “cau”, “cf.”, “curduroy”, “éver”, “Branscômbe”, “Cn”, “sect”, “inprobable”, and “Mrs. Chubb”, plus dropped or misprinted punctuation and quotation marks).",
+  "Lancashire dialect spellings and dialogue forms (“owd”, “gradely”, “summut”, “th’”, “handkechers”, “thible”, “seet”, “addles”, “wick”, “benefactories”, etc.) and period spellings (“valueing”, “rueing”, “guttured”, “dénouement” / “dénoûement”) are preserved as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-28",
+   "note": "First publication."
+  }
+ ],
+ "parts": [
+  {
+   "title": "Volume I",
+   "before": "p0015"
+  },
+  {
+   "title": "Volume II",
+   "before": "p1013"
+  },
+  {
+   "title": "Volume III",
+   "before": "p2013"
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title and publisher’s list"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1011",
+   "kind": "contents"
+  },
+  {
+   "at": "p2007",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  },
+  {
+   "at": "p2011",
+   "kind": "contents"
+  }
+ ]
+}

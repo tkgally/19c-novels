@@ -6923,9 +6923,11 @@
    "images": 986,
    "setting": "London (Newgate and Paternoster Row) and Lancashire (Birch Dene cotton mill and Manchester)",
    "period": "Early 19th century (early industrial factory era)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-27: original English historical/industrial novel published in 1889 (London: Ward and Downey, 3 vols., first ed.; William Westall, 1835–1903). Complete 400 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (birchdenenovel01west: 332 images, Contents + Ch. I–XXII pp. [1]–310 “END OF VOL. I.”; 02west: 324 images, Contents + Ch. I–XVII pp. [1]–302 “END OF VOL. II.”; 03west: 330 images, Contents + Ch. I–XIX pp. [1]–307 “THE END.”; zero pagination gaps in scandata or page_numbers.json, only front/end blank Delete leaves). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks (lists Westall only as a translator of Korolenko), English Wikisource, Faded Page, Penn Online Books Page, VWWP, or Google quoted-phrase searches (“Solomon Slow” / “never forgive my father for being called Slow”). Web and Open Library searches show only the 1889 edition and Hansebooks / British Library Microsoft POD replicas, no post-1914 reset print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-28"
+   "started": "2026-12-28",
+   "version": 1,
+   "published": "2026-12-28"
   },
   {
    "slug": "when-leaves-were-green-hodges",
