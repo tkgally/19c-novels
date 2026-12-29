@@ -1,0 +1,51 @@
+{
+  "id": "house-of-graydon-needham",
+  "version": 1,
+  "date": "2026-12-28",
+  "title": "The House of Graydon",
+  "subtitle": "A Novel",
+  "short_title": "The House of Graydon",
+  "authors": [
+    {
+      "name": "W. P. Needham",
+      "sort": "Needham, W. P."
+    }
+  ],
+  "place": "Richmond, Indiana",
+  "publisher": "M. Cullaton & Co., Printers and Binders",
+  "year": 1888,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Southern Ohio and northern Kentucky, along the Ohio River",
+  "period": "Late 19th century (with earlier Kentucky backstory)",
+  "subjects": [
+    "family life",
+    "Ohio River",
+    "mystery",
+    "courtship"
+  ],
+  "summary": "Nathaniel Chadsworth Graydon, a well-to-do man living near the Ohio River with his wife Minerva and their four daughters, keeps a large family record book in which he traces his relatives’ eccentricities to ancestral traits. The novel follows the household through the courtship of three sisters, the schemes and lecturing of the fourth, Terpsichore, and an elopement across the river to Kentucky that ends in a false accusation of murder. After an investigation, a confession, and the arrival of a wanderer who rescues a wounded orphan, the book explains long-hidden family ties, and the surviving characters settle their affairs.",
+  "source": {
+    "ia_identifier": "houseofgraydonno00need",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 287]
+  },
+  "omitted_from_reading": "The copyright page, the printed table of contents, and the blank endpapers are in the JSON only (or omitted if blank).",
+  "keep_hyphens": ["p0201", "p0217"],
+  "notes_on_text": [
+    "Ten unmistakable printer’s errors are marked with [[corr]] tags: “outsde” → “outside” (p. 49), “undivded” → “undivided” (p. 54), “familar” → “familiar” (p. 61), “facinating” → “fascinating” (p. 86), “accidentaily” → “accidentally” (p. 106), “heronie” → “heroine” (p. 112), “uot” → “not” (p. 115), missing period after “hand” (p. 248), “saloou” → “saloon” (p. 256), and “aud” → “and” (p. 264). Dialect spellings such as “ubside,” “dinks,” “eef,” “fadder,” “’ternity,” “pervents,” “’alves,” “scriptur’,” and “’dentify,” and the poetic word “posie,” are kept as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-28",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p0008", "kind": "front", "reading": false, "title": "Copyright"},
+    {"at": "p0009", "kind": "dedication"},
+    {"at": "p0010", "kind": "contents"}
+  ]
+}
