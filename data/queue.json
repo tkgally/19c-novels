@@ -6788,33 +6788,6 @@
    "published": "2026-12-27"
   },
   {
-   "slug": "strangers-norris",
-   "title": "The Strangers: A Novel",
-   "author": "Mrs. Norris",
-   "year": 1806,
-   "volumes": 3,
-   "ia": "strangersnovelin01norr",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "strangersnovelin01norr"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "strangersnovelin02norr"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "strangersnovelin03norr"
-    }
-   ],
-   "images": 1122,
-   "setting": "English provincial estates and London",
-   "period": "Early 19th century (c. 1800s)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-27: original English novel published in 1806 (London: Printed by W. Glendinning and published for the author by Vernor, Hood, and Sharpe, 3 vols., first ed.; by Mrs. Norris, author of Second Love). Complete UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (strangersnovelin01norr: 346 images at 500 ppi, preface + text pp. [1]–306 “END OF VOL. I.”; 02norr: 394 images at 500 ppi, pp. [1]–376 “END OF VOL. II.”, internal scandata Delete pairs at leaves 82–83 and 370–371 verified between consecutive printed pp. 69→70 and 355→356; 03norr: 382 images at 400 ppi, pp. [1]–364 “THE END.”; zero body pagination gaps). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, VWWP, Chawton House, or Google quoted-phrase searches. Web and Open Library searches show no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
-  },
-  {
    "slug": "guerrilla-chief-parker",
    "title": "The Guerrilla Chief: A Novel",
    "author": "Emma Parker",
@@ -6868,8 +6841,9 @@
    "images": 1008,
    "setting": "West of England (Fairton and Ellesmere Park) and London",
    "period": "1820s (late Regency)",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-27: original English silver-fork novel published anonymously (“By the Author of English Fashionables Abroad”) in 1828 (London: Henry Colburn, 3 vols., first ed.; drop-head title “English Fashionables at Home”; by Mrs. C. D. Burdett). Complete 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (athomenovel01burd: 316 images, pp. [1]–300 “END OF VOL. I.”; 02burd: 316 images, pp. [1]–300 “END OF VOL. II.”, internal Delete pair leaves 306–307 verified between pp. 297→298; 03burd: 376 images, pp. [1]–359 “THE END.”; zero pagination gaps in scandata or page_numbers.json). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, VWWP, Chawton House, or Google quoted-phrase searches (“pleasant village of Fairton”). Web and Open Library searches show no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-27: original English silver-fork novel published anonymously (“By the Author of English Fashionables Abroad”) in 1828 (London: Henry Colburn, 3 vols., first ed.; drop-head title “English Fashionables at Home”; by Mrs. C. D. Burdett). Complete 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (athomenovel01burd: 316 images, pp. [1]–300 “END OF VOL. I.”; 02burd: 316 images, pp. [1]–300 “END OF VOL. II.”, internal Delete pair leaves 306–307 verified between pp. 297→298; 03burd: 376 images, pp. [1]–359 “THE END.”; zero pagination gaps in scandata or page_numbers.json). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, VWWP, Chawton House, or Google quoted-phrase searches (“pleasant village of Fairton”). Web and Open Library searches show no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
+   "started": "2026-12-29"
   },
   {
    "slug": "wynville-madden",
@@ -7055,8 +7029,9 @@
    "images": 632,
    "setting": "London and an isolated coastal estate (Hawkshawe) in England",
    "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-28: original English novel published in 1865 (London: John Maxwell and Company, 2 vols., first ed., by M. A. Bird [Mary Ann Bird, née Atherstone, 1815–c. 1891–1900, per ATCL]). Complete 500 ppi UIUC scans on Internet Archive (hawkshawesnovelb01bird: 328 images, pp. [5]–315 ending “END OF VOL. I.” + Savill & Edwards colophon; hawkshawesnovelb02bird: 304 images, pp. [5]–291 ending “THE END.” + colophon; zero internal Delete leaves or pagination gaps in _scandata.xml, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page (olbp89386) links only to IA and HathiTrust page scans. Quoted-sentence Google search (“His stature was almost gigantic, and his shoulders were broad”) and title/author searches found no free digital reading edition. Open Library (OL7904555W, OL16752446W, OL25148793W) and Google Search show only the 1865 Maxwell edition and POD scan replicas (Arkose Press 2015, Kessinger 2010, Nabu Press 2010, Hansebooks 2017, Creative Media Partners 2019), no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-28: original English novel published in 1865 (London: John Maxwell and Company, 2 vols., first ed., by M. A. Bird [Mary Ann Bird, née Atherstone, 1815–c. 1891–1900, per ATCL]). Complete 500 ppi UIUC scans on Internet Archive (hawkshawesnovelb01bird: 328 images, pp. [5]–315 ending “END OF VOL. I.” + Savill & Edwards colophon; hawkshawesnovelb02bird: 304 images, pp. [5]–291 ending “THE END.” + colophon; zero internal Delete leaves or pagination gaps in _scandata.xml, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page (olbp89386) links only to IA and HathiTrust page scans. Quoted-sentence Google search (“His stature was almost gigantic, and his shoulders were broad”) and title/author searches found no free digital reading edition. Open Library (OL7904555W, OL16752446W, OL25148793W) and Google Search show only the 1865 Maxwell edition and POD scan replicas (Arkose Press 2015, Kessinger 2010, Nabu Press 2010, Hansebooks 2017, Creative Media Partners 2019), no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5.",
+   "started": "2026-12-29"
   },
   {
    "slug": "miss-russells-hobby-anon",
@@ -7078,8 +7053,9 @@
    "images": 600,
    "setting": "Wareham, an English coastal seaport and seaside resort",
    "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-28: original English novel published anonymously in 1865 (London and Cambridge: Macmillan and Co., 2 vols., first ed.; confirmed unattributed in ATCL). Complete 500 ppi UIUC scans on Internet Archive (missrussellshobb01lond: 280 images, pp. [1]–259 ending “END OF VOL. I.” + R. Clay colophon; missrussellshobb02lond: 320 images, pp. [1]–298 ending “THE END.” + colophon before Macmillan ads; _jp2.zip present for both; zero pagination gaps in _scandata.xml; all internal Delete leaf pairs — Vol. I leaves 114–115, 160–161, 164–165, 194–195, 274–275, 280–281 and Vol. II leaves 18–19, 292–293 — verified addToAccessFormats=false and absent from _djvu.xml with unbroken pagination and sentence continuity across every pair: Vol. I pp. 101→102, 145→146, 147→148, 175→176, 253→254, 257→258 and Vol. II pp. 5→6, 277→278). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page extended shelves (ha008721643) link only to HathiTrust page images. Quoted-sentence Google search (“rather than that Mrs. Mitchell should succeed in her vulgar”) and title searches found no free digital reading edition. Open Library (OL15606400W) and Google Search show only the 1865 Macmillan edition and a 2018 Palala Press / Creative Media Partners POD scan replica, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-28: original English novel published anonymously in 1865 (London and Cambridge: Macmillan and Co., 2 vols., first ed.; confirmed unattributed in ATCL). Complete 500 ppi UIUC scans on Internet Archive (missrussellshobb01lond: 280 images, pp. [1]–259 ending “END OF VOL. I.” + R. Clay colophon; missrussellshobb02lond: 320 images, pp. [1]–298 ending “THE END.” + colophon before Macmillan ads; _jp2.zip present for both; zero pagination gaps in _scandata.xml; all internal Delete leaf pairs — Vol. I leaves 114–115, 160–161, 164–165, 194–195, 274–275, 280–281 and Vol. II leaves 18–19, 292–293 — verified addToAccessFormats=false and absent from _djvu.xml with unbroken pagination and sentence continuity across every pair: Vol. I pp. 101→102, 145→146, 147→148, 175→176, 253→254, 257→258 and Vol. II pp. 5→6, 277→278). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page extended shelves (ha008721643) link only to HathiTrust page images. Quoted-sentence Google search (“rather than that Mrs. Mitchell should succeed in her vulgar”) and title searches found no free digital reading edition. Open Library (OL15606400W) and Google Search show only the 1865 Macmillan edition and a 2018 Palala Press / Creative Media Partners POD scan replica, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5.",
+   "started": "2026-12-29"
   },
   {
    "slug": "how-will-it-end-heywood",
@@ -7196,8 +7172,11 @@
    "images": 544,
    "setting": "Bridstow and St. Ann’s, Devonshire (southwest England), with an episode in Aragon, Spain",
    "period": "1890s",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-28: original English novel first published in 1894 (London: Chatto & Windus, 2 vols., first ed.; William Edward Norris, 1847–1925). Complete 500 ppi UIUC scans on Internet Archive of the 1894 first edition (saintannsnovel01norr: 254 images, pp. [1]–235 ending “END OF VOL. I.”, zero gaps/internal Deletes; saintannsnovel02norr: 290 images, pp. [1]–237 ending “THE END.” plus Chatto catalogue, Delete leaves 20–21 verified as re-shot duplicates with continuous text p. 9→10; _jp2.zip present for both), preferred over the 1897 1-vol. UIUC scan saintannsnovel00norr (whose final novel leaf 316 / p. 304 has a 4-line faded smudge on the right margin). Not in Project Gutenberg (pg_catalog.csv lists only a Norris story and essay), Standard Ebooks, The Online Books Page (checked “Saint Ann’s” and “St. Ann’s”), English Wikisource API, Faded Page, or A Celebration of Women Writers; Google search on distinctive quoted sentence (“tilted his hat over his nose, and walked on” “Lord Braunton”) and title/author queries found only Google Books scan 5CsXAAAAYAAJ and no free digital reading edition. Open Library and Google Search show only 1894–1897 editions plus POD scan replicas (Creative Media Partners 2018, British Library Historical Print Editions, Kessinger), no post-1914 print edition. William Edward Norris (1847–1925) died >70 years ago (Rule 5 met)."
+   "status": "published",
+   "eligibility": "Checked 2026-12-28: original English novel first published in 1894 (London: Chatto & Windus, 2 vols., first ed.; William Edward Norris, 1847–1925). Complete 500 ppi UIUC scans on Internet Archive of the 1894 first edition (saintannsnovel01norr: 254 images, pp. [1]–235 ending “END OF VOL. I.”, zero gaps/internal Deletes; saintannsnovel02norr: 290 images, pp. [1]–237 ending “THE END.” plus Chatto catalogue, Delete leaves 20–21 verified as re-shot duplicates with continuous text p. 9→10; _jp2.zip present for both), preferred over the 1897 1-vol. UIUC scan saintannsnovel00norr (whose final novel leaf 316 / p. 304 has a 4-line faded smudge on the right margin). Not in Project Gutenberg (pg_catalog.csv lists only a Norris story and essay), Standard Ebooks, The Online Books Page (checked “Saint Ann’s” and “St. Ann’s”), English Wikisource API, Faded Page, or A Celebration of Women Writers; Google search on distinctive quoted sentence (“tilted his hat over his nose, and walked on” “Lord Braunton”) and title/author queries found only Google Books scan 5CsXAAAAYAAJ and no free digital reading edition. Open Library and Google Search show only 1894–1897 editions plus POD scan replicas (Creative Media Partners 2018, British Library Historical Print Editions, Kessinger), no post-1914 print edition. William Edward Norris (1847–1925) died >70 years ago (Rule 5 met).",
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "katherine-barry-hughes",
@@ -7278,6 +7257,98 @@
    "started": "2026-12-28",
    "version": 1,
    "published": "2026-12-29"
+  },
+  {
+   "slug": "father-jonathan-mcdermott",
+   "title": "Father Jonathan, or, The Scottish Converts: A Catholic Tale",
+   "author": "John W. McDermott",
+   "year": 1853,
+   "volumes": 1,
+   "ia": "fatherjonathanor00mcde",
+   "images": 302,
+   "setting": "Scotland",
+   "period": "19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-29: original English novel (Philadelphia: H. & C. M’Grath, 1853, 1 vol.). Complete Library of Congress IA scan with _jp2.zip and _orig_jp2.tar (302 leaves, 300 ppi, 2 hidden leaves, numbered pp. 9–293 with 0 scandata gaps, ends cleanly at “FINIS.”; 87,643 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows 0 post-1914 editions. Pre-1914 satisfies Rule 5."
+  },
+  {
+   "slug": "strife-wallace",
+   "title": "Strife: A Romance of Germany and Italy",
+   "author": "Mrs. E. D. Wallace",
+   "year": 1872,
+   "volumes": 1,
+   "ia": "striferomanceofg00wall",
+   "images": 344,
+   "setting": "Germany and Italy",
+   "period": "19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-29: original English novel (Philadelphia: Claxton, Remsen & Haffelfinger, 1872, 1 vol.). Complete Library of Congress IA scan with _jp2.zip and _orig_jp2.tar (344 leaves, 300 ppi, 4 hidden leaves, numbered pp. 9–339 with 0 scandata gaps, ends cleanly at “THE END.”; 81,344 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows only 1970 microform/library records, no trade/scholarly post-1914 edition. Pre-1914 satisfies Rule 5."
+  },
+  {
+   "slug": "his-prison-bars-hopkins",
+   "title": "His Prison Bars, and the Way of Escape",
+   "author": "Alphonso A. Hopkins",
+   "year": 1874,
+   "volumes": 1,
+   "ia": "hisprisonbarsway00hopk",
+   "images": 272,
+   "setting": "New York State",
+   "period": "19th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-29: original English temperance novel (Rochester, N.Y.: Rural Home Publishing Co., 1874, 1 vol.). Complete Library of Congress IA scan with _jp2.zip and _orig_jp2.tar (272 leaves, 300 ppi, 2 hidden leaves, numbered pp. 10–263 with 0 scandata gaps; 74,129 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows only HardPress POD (2020) and 1970 catalog record, no post-1914 trade/scholarly print edition. Pre-1914 satisfies Rule 5."
+  },
+  {
+   "slug": "william-and-mary-hickey",
+   "title": "William and Mary: A Tale of the Siege of Louisburg, 1745",
+   "author": "David Hickey",
+   "year": 1884,
+   "volumes": 1,
+   "ia": "williammarytaleo00hick",
+   "images": 332,
+   "setting": "Louisbourg, Nova Scotia",
+   "period": "1745",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-29: original English historical novel (Toronto: W. Briggs, 1884, 1 vol.). Complete Fisher–University of Toronto IA scan with _jp2.zip and _orig_jp2.tar (332 leaves, 360 ppi, 2 hidden leaves, numbered pp. 4–324 with 0 scandata gaps, ends cleanly at “THE END.” followed by publisher ads; 97,957 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Post-1914 listings are POD scan reprints only. Pre-1914 satisfies Rule 5."
+  },
+  {
+   "slug": "an-indiana-man-armstrong",
+   "title": "An Indiana Man",
+   "author": "Le Roy Armstrong",
+   "year": 1890,
+   "volumes": 1,
+   "ia": "indianaman00arms_1",
+   "images": 236,
+   "setting": "Indiana",
+   "period": "Late 19th century (1880s–1890)",
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-29: original English novel (Chicago: F. J. Schulte & Co., 1890, 1 vol.). Complete Library of Congress IA scan with _jp2.zip and _orig_jp2.tar (236 leaves, 300 ppi, 2 hidden leaves, numbered pp. 7–229 with 0 scandata gaps, ends cleanly at “THE END.”; 45,373 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows only 1970 catalog record, no post-1914 trade/scholarly print edition. Pre-1914 satisfies Rule 5.",
+   "started": "2026-12-29"
+  },
+  {
+   "slug": "the-romance-of-bayard-haggard",
+   "title": "The Romance of Bayard",
+   "author": "Andrew C. P. Haggard",
+   "year": 1908,
+   "volumes": 1,
+   "ia": "romanceofbayard00hagg",
+   "images": 320,
+   "setting": "France and Italy",
+   "period": "Early 16th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-29: original English historical novel (Toronto: McClelland & Goodchild, 1908, 1 vol.). Complete Fisher–University of Toronto IA scan with _jp2.zip and _orig_jp2.tar (320 leaves, 300 ppi, 2 hidden leaves, numbered pp. 9–315 with 0 scandata gaps, ends cleanly at “THE END”; 97,560 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows only 1994 catalog record, no post-1914 trade/scholarly print edition. Pre-1914 satisfies Rule 5."
+  },
+  {
+   "slug": "the-palace-of-logs-barr",
+   "title": "The Palace of Logs",
+   "author": "Robert Barr",
+   "year": 1912,
+   "volumes": 1,
+   "ia": "palaceoflogs00barr",
+   "images": 330,
+   "setting": "Canada and Britain",
+   "period": "Early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2026-12-29: original English novel (London: Mills & Boon, 1912, 1 vol.). Complete Fisher–University of Toronto IA scan with _jp2.zip and _orig_jp2.tar (330 leaves, 360 ppi, 2 hidden leaves, numbered pp. 2–320 with 0 scandata gaps, ends cleanly at printer colophon; 70,607 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, English Wikisource, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows 0 post-1914 editions. Pre-1914 satisfies Rule 5."
   }
  ],
  "rejected": [
@@ -8785,6 +8856,20 @@
    "year": 1867,
    "ia": "fivehundredpound01wigr",
    "why": "Rule 1 (incomplete IA scan set): UIUC scanned Volume II twice as both fivehundredpound01wigr and fivehundredpound02wigr (both ending “END OF VOL. II.”), with Volumes I and III missing."
+  },
+  {
+   "title": "The Strangers: A Novel",
+   "author": "Mrs. Norris",
+   "year": 1806,
+   "ia": "strangersnovelin01norr",
+   "reason": "Rule 1 failed (2026-12-29): Vol. II p. 176 (strangersnovelin02norr leaf 190) has a large torn/missing section removing ~70% of lines 4–18 (~80–100 words), mended with tape; no alternate IA scan exists."
+  },
+  {
+   "title": "The Chequers: Being the Natural History of a Public-House, Set Forth in a Loafer’s Diary",
+   "author": "James Runciman",
+   "year": 1888,
+   "ia": "chequersbeingnat00runc",
+   "why": "Checked 2026-12-29: free digital reading edition exists on Project Gutenberg (#18510)."
   }
  ]
 }
