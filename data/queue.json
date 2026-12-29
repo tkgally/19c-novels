@@ -7409,10 +7409,12 @@
    "volumes": 1,
    "ia": "fallenfortunesno00payn",
    "images": 454,
-   "status": "in progress",
+   "status": "published",
    "setting": "England",
    "period": "1870s",
-   "eligibility": "Checked 2026-12-29: IA scan fallenfortunesno00payn (University of Illinois Urbana-Champaign, 454 leaves, _jp2.zip + _orig_jp2.tar, London: Chatto & Windus, 1878 [colophon Oct. 1877]; first pub. 1876) verified complete through 'THE END.' and printer colophon (J. Ogden and Co., London) before Chatto & Windus ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource (listed on Author page without text), Faded Page, UPenn Online Books Page (not listed), and quoted-phrase search (\"That he should have talked of his fallen fortunes to this hypocritical old woman\"): no free digital reading edition. Open Library and web search: only POD reprints (Hansebooks 2017, Antigonos 2025), no reset post-1914 print edition. Pre-1914 satisfies public domain."
+   "eligibility": "Checked 2026-12-29: IA scan fallenfortunesno00payn (University of Illinois Urbana-Champaign, 454 leaves, _jp2.zip + _orig_jp2.tar, London: Chatto & Windus, 1878 [colophon Oct. 1877]; first pub. 1876) verified complete through 'THE END.' and printer colophon (J. Ogden and Co., London) before Chatto & Windus ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource (listed on Author page without text), Faded Page, UPenn Online Books Page (not listed), and quoted-phrase search (\"That he should have talked of his fallen fortunes to this hypocritical old woman\"): no free digital reading edition. Open Library and web search: only POD reprints (Hansebooks 2017, Antigonos 2025), no reset post-1914 print edition. Pre-1914 satisfies public domain.",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "let-not-man-put-asunder-king",

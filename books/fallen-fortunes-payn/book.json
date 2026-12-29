@@ -1,0 +1,79 @@
+{
+ "id": "fallen-fortunes-payn",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "Fallen Fortunes",
+ "subtitle": "A Novel",
+ "short_title": "Fallen Fortunes",
+ "authors": [
+  {
+   "name": "James Payn",
+   "sort": "Payn, James",
+   "born": 1830,
+   "died": 1898
+  }
+ ],
+ "place": "London",
+ "publisher": "Chatto and Windus",
+ "year": 1878,
+ "volumes": 1,
+ "edition_statement": "A new edition",
+ "setting": "Derbyshire and London",
+ "period": "1870s",
+ "subjects": [
+  "English fiction",
+  "financial ruin",
+  "speculation",
+  "family life"
+ ],
+ "summary": "James Payn (1830–1898) was an English novelist and editor of Chambers’s Journal and the Cornhill Magazine. Set in Derbyshire, London, and Brazil in the 1870s, Fallen Fortunes follows John Dalton, a wealthy London gentleman who is ruined by speculative investments in a Brazilian gold mine managed with his scheming associate, Richard Holt. Displaced from their country visit at Riverside, Dalton’s wife Edith, their daughters Jenny and Kitty, and their young son Tony must move to a modest cottage while Dalton sails for Brazil to investigate the mine himself. The novel traces the family’s altered relations with former friends, Holt’s pursuit of Kitty, and the fortunes of young Geoffrey Derwent, whose attachment to Kitty endures through the family’s reversals. This text follows Chatto and Windus’s 1878 one-volume edition.",
+ "source": {
+  "ia_identifier": "fallenfortunesno00payn",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   453
+  ]
+ },
+ "omitted_from_reading": "The half-title, the printed table of contents, and the publisher’s advertisements are omitted from the reading editions; the half-title and printed table of contents are preserved in the JSON.",
+ "notes_on_text": [
+  "Pages p0012–p0412 (401 leaves) were drafted using local Tesseract OCR with Gemini Pro JSONL corrections against the scan images because direct Gemini Pro drafting triggered an automated recitation filter on those leaves; all 406 transcribed pages then underwent independent Gemini Flash second-pass proofreading, blind Gemini Pro judging on disagreements, and scan-crop checks."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Advertisements"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ],
+ "keep_hyphens": [
+  "p0250",
+  "p0349"
+ ]
+}
