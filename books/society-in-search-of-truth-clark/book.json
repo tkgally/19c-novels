@@ -1,0 +1,82 @@
+{
+ "id": "society-in-search-of-truth-clark",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "The Society in Search of Truth; or, Stock Gambling in San Francisco",
+ "subtitle": "A Novel",
+ "short_title": "The Society in Search of Truth",
+ "authors": [
+  {
+   "name": "J. F. Clark",
+   "sort": "Clark, J. F."
+  }
+ ],
+ "place": "Oakland, Cal.",
+ "publisher": "Published by the Author",
+ "year": 1878,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "San Francisco and Yosemite, California, and England (Deerlands)",
+ "period": "1870s",
+ "subjects": [
+  "stock speculation",
+  "Comstock mining boom",
+  "San Francisco",
+  "California",
+  "Yosemite",
+  "England"
+ ],
+ "summary": "In 1870s San Francisco, Judge Bland, General Sterne, and Commodore Pye form a private “Society in Search of Truth” to investigate the practices of mining-stock brokers, corporate directors, and city life during the Comstock boom. General Sterne goes undercover to test the brokerage firm of Trackem & Cinchem, exposing their manipulation of share prices and recovering property lost by a ruined speculator, Will Wily. Alongside its account of stock speculation, the novel follows the romance of Captain Milton Bland, Geraldine Stanley, and Rose Pye, a visit to San Francisco’s Chinese quarter, an excursion to Yosemite and Oregon, and the characters’ return to the Commodore’s family estate at Deerlands in England.",
+ "source": {
+  "ia_identifier": "cu31924021994060",
+  "contributor": "Cornell University Library",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The copyright notice and the printed table of contents are in the JSON only.",
+ "notes_on_text": [
+  "Pages p0007 and p0016–p0331 (317 leaves) were initially read with local Tesseract OCR (ocr_fallback.py) after direct drafting hit an automated recitation filter, then corrected against the scans by Gemini Pro and independently proofread letter by letter by Gemini Flash.",
+  "The full-page wood-engraved facsimile of a fictional mining stock certificate on p. 193 (leaf p0198) is reproduced as an image rotated upright.",
+  "Twenty-five unmistakable printer’s errors (including transposed, dropped, doubled, or wrong-sort letters and broken quotation or punctuation marks) have been corrected and marked in the JSON source; other unusual or archaic spellings and dialect forms (such as engulphed, by the bye, desertin’, and moile) are retained as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright notice"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": true,
+   "title": "Dedicatory"
+  },
+  {
+   "at": "p0010",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0012",
+   "kind": "contents",
+   "reading": false,
+   "title": "Contents"
+  },
+  {
+   "at": "p0014",
+   "kind": "chapter",
+   "title": "Chapter I."
+  }
+ ]
+}

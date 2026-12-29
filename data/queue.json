@@ -7123,9 +7123,11 @@
    "images": 340,
    "setting": "San Francisco and Yosemite, California, and England (Deerlands)",
    "period": "1870s (Comstock mining boom)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-28: original English novel published in 1878 (Oakland, Cal. / San Francisco: Published by the Author [Pacific Press, printers], 1 vol., viii, [9]–326 pp., by J. F. Clark, formerly of the Pacific Stock Exchange). Complete 300 ppi Cornell University Library scan on Internet Archive (cu31924021994060: 340 images, _jp2.zip present, zero Delete leaves in _scandata.xml; full pagination front matter + Ch. I–XLV pp. [9]–326 incl. p. 193 full-page wood-engraved facsimile of a mining stock certificate verified continuous in _djvu.txt, matching OL collation viii, [9]–326 p. incl. facsim.). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page extended shelves (ha008658178) link only to HathiTrust page images. Quoted-sentence Google search (“you are right, Miss Stanley; nothing is truly Beautiful that is not True”) and title/author searches found no free digital reading edition. Open Library (OL6152793W, OL13179782W) and Google Search show only the 1878 first edition and POD scan replicas (Creative Media Partners 2018, Hansebooks, Forgotten Books, Typer), no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "under-the-bells-kip",
