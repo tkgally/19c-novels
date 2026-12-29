@@ -7318,9 +7318,11 @@
    "images": 332,
    "setting": "Louisbourg, Nova Scotia",
    "period": "1745",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-29: original English historical novel (Toronto: W. Briggs, 1884, 1 vol.). Complete Fisher–University of Toronto IA scan with _jp2.zip and _orig_jp2.tar (332 leaves, 360 ppi, 2 hidden leaves, numbered pp. 4–324 with 0 scandata gaps, ends cleanly at “THE END.” followed by publisher ads; 97,957 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Post-1914 listings are POD scan reprints only. Pre-1914 satisfies Rule 5.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "an-indiana-man-armstrong",

@@ -1,0 +1,95 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (3)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0066: …e strange reti-|cence of the mi… (hyphen removed; check)
+            - hyphen join at p0251: …ons and admoni-|tions rained up… (hyphen removed; check)
+            - (and 16 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p0325: page 2 after page 317 (p0323)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (3)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0071: unclosed “ (next block does not continue quotation): '“It is useless, Mr. Fenwick, useless. Besides my word is ple'
+            - p0198: closing ” with no opening “: 'The next moment the boats grounded almost simultaneously, an'
+            - p0297: closing ” with no opening “: 'But there did not appear to be anything to express. All were'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (1)] contents: entries of the printed contents with no matching heading
+            - p0014: 'Light in Dark Places 288'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[ look (1)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0015: opening in full capitals ('THE day was oppressively hot. Scarcely a'); most chapters open in small capitals
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0250: verse continued from p0249: stanzas before [4] | here [4, 8] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - abbe: abbe (p0193, p0225); abbè (p0285, p0290); abbé (p0223, p0224)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (13)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0035: “fends” — “sends” is common (271)
+            - p0102: “hilled” — “chilled” is common (267; a letter dropped or transposed?)
+            - p0129: “cleer” — “clever” is common (1452; a letter dropped or transposed?)
+            - p0131: “flowin” — “flowing” is common (534; a letter dropped or transposed?)
+            - p0155: “har” — “bar” is common (1013)
+            - p0200: “beerd” — “heerd” is common (57)
+            - p0221: “fack” — “sack” is common (155)
+            - p0253: “consolin” — “consoling” is common (162; a letter dropped or transposed?)
+            - p0259: “skippin” — “skipping” is common (48; a letter dropped or transposed?)
+            - p0259: “dodgin” — “dodging” is common (51; a letter dropped or transposed?)
+            - p0282: “electin” — “election” is common (489; a letter dropped or transposed?)
+            - p0292: “pertends” — “pretends” is common (85; a letter dropped or transposed?)
+            - p0293: “heers” — “cheers” is common (215; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[look (27)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0026: “clouds His” in …he storm, who maketh the clouds His chariot. The pray…
+            - p0049: “how He” in …use, “I don’t understand how He made the world…
+            - p0049: “question His” in …d, “that they would dare question His dealings with man,…
+            - p0058: “hath He” in …use be not with God, yet hath He made with me a…
+            - p0068: “mankind He” in …re, and that the rest of mankind He was pleased t…
+            - p0073: “may He” in …t the thought of it, and may He mercifully forgive m…
+            - p0116: “make His” in …you, my children! May He make His face to shine…
+            - p0117: “is His” in …est—all for the best. It is His doings. I dare n…
+            - p0117: “what He” in …gs. I dare not murmur at what He does. I have m…
+            - p0150: “friend He” in …” that at the grave of a friend He wept. “He groa…
+            - p0150: “how He” in …ion of the ages. “Behold how He loved him!” Thi…
+            - p0153: “loved His” in …d God to be a father who loved His children and wante…
+            - p0153: “would He” in …at He neither loved, nor would He give them the…
+            - p0206: “make His” in …you, my darling one, and make His face to shine…
+            - p0206: “doubt His” in …upon you. Never, never, doubt His love any more…
+            - p0211: “ones He” in …should all the faithful ones He has given us…
+            - p0233: “make His” in …rd bless you, Sarah, and make His face to shine…
+            - p0265: “yet His” in …may foreknow the event, yet His foreknowledge does not…
+            - p0265: “because He” in …sible that He knows them because He sees them—all…
+            - p0265: “because He” in …t that they come to pass because He foreordained them. He…
+            - p0265: “but He” in …deceived; yet who knows but He may see in ma…
+            - p0269: “following His” in …God’s displeasure at not following His leadings. It was s…
+            - p0284: “afflict His” in …ermitted the idolater to afflict His people for their…
+            - p0316: “pitieth His” in …in the heart of One who pitieth His children.…
+            - p0320: “knew He” in …That she had proved. She knew He had heard her…
+            - p0322: “while He” in …mankind to eternal life, while He as capriciou…
+            - p0322: “would He” in …om them in the past, nor would He turn away from…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: william-and-mary-hickey v1 — 0 to fix, 0 waived; to look at: hyphen-joins 3, folios 1, quote-balance 3, contents 1, openings 1, verse-joins 1, accents 1, rare-forms 13, missing-stop 27 — tools@4a3a52833 2026-12-29
