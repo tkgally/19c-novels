@@ -7370,8 +7370,10 @@
    "images": 330,
    "setting": "Canada and Britain",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-29: original English novel (London: Mills & Boon, 1912, 1 vol.). Complete Fisher–University of Toronto IA scan with _jp2.zip and _orig_jp2.tar (330 leaves, 360 ppi, 2 hidden leaves, numbered pp. 2–320 with 0 scandata gaps, ends cleanly at printer colophon; 70,607 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, English Wikisource, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows 0 post-1914 editions. Pre-1914 satisfies Rule 5."
+   "status": "published",
+   "eligibility": "Checked 2026-12-29: original English novel (London: Mills & Boon, 1912, 1 vol.). Complete Fisher–University of Toronto IA scan with _jp2.zip and _orig_jp2.tar (330 leaves, 360 ppi, 2 hidden leaves, numbered pp. 2–320 with 0 scandata gaps, ends cleanly at printer colophon; 70,607 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, English Wikisource, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows 0 post-1914 editions. Pre-1914 satisfies Rule 5.",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "maid-of-orleans-robinson",
@@ -7381,7 +7383,7 @@
    "volumes": 1,
    "ia": "maidoforleansrom00robi",
    "images": 418,
-   "status": "queued",
+   "status": "in progress",
    "setting": "France",
    "period": "15th century",
    "eligibility": "Checked 2026-12-29: IA scan maidoforleansrom00robi (Fisher - University of Toronto, 418 leaves, _jp2.zip + _orig_jp2.tar, London: G. Routledge, 1858; first pub. 1849/1850) verified complete through 'THE END.' and printer colophon (Cox and Wyman, London) before publisher ads; readable English historical novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match; only Schiller play & Henning), Standard Ebooks, English Wikisource (Author page lists title without text), Faded Page, UPenn Online Books Page, and quoted-phrase search (\"It wears the attributes of the warrior-archangel Michael\"): no free digital reading edition. Open Library and web search: only POD facsimile reprints (Kessinger 9781437289756, etc.), no reset post-1914 print edition. Pre-1914 satisfies public domain."
@@ -7394,7 +7396,7 @@
    "volumes": 1,
    "ia": "patriciakemballn00lind",
    "images": 476,
-   "status": "queued",
+   "status": "in progress",
    "setting": "England",
    "period": "1870s",
    "eligibility": "Checked 2026-12-29: IA scan patriciakemballn00lind (University of Illinois Urbana-Champaign, 476 leaves, _jp2.zip + _orig_jp2.tar, London: Chatto & Windus, 1875 [colophon Dec. 1879]; first pub. 1874) verified complete through 'THE END.' and printer colophon (Billing and Sons, Guildford) before Chatto & Windus ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource (external scan link only), Faded Page, UPenn Online Books Page (other titles only), and quoted-phrase search (\"Hamley's insolence\" \"Patricia Kemball\"): no free digital reading edition. Open Library and web search: only POD reprints (Antigonos Verlag, 2016/2022), no reset post-1914 print edition. Pre-1914 satisfies public domain."
@@ -7407,7 +7409,7 @@
    "volumes": 1,
    "ia": "fallenfortunesno00payn",
    "images": 454,
-   "status": "queued",
+   "status": "in progress",
    "setting": "England",
    "period": "1870s",
    "eligibility": "Checked 2026-12-29: IA scan fallenfortunesno00payn (University of Illinois Urbana-Champaign, 454 leaves, _jp2.zip + _orig_jp2.tar, London: Chatto & Windus, 1878 [colophon Oct. 1877]; first pub. 1876) verified complete through 'THE END.' and printer colophon (J. Ogden and Co., London) before Chatto & Windus ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource (listed on Author page without text), Faded Page, UPenn Online Books Page (not listed), and quoted-phrase search (\"That he should have talked of his fallen fortunes to this hypocritical old woman\"): no free digital reading edition. Open Library and web search: only POD reprints (Hansebooks 2017, Antigonos 2025), no reset post-1914 print edition. Pre-1914 satisfies public domain."
@@ -7420,7 +7422,7 @@
    "volumes": 1,
    "ia": "letnotmanputasun00king",
    "images": 442,
-   "status": "queued",
+   "status": "in progress",
    "setting": "United States",
    "period": "1900s",
    "eligibility": "Checked 2026-12-29: IA scan letnotmanputasun00king (Fisher - University of Toronto, 442 leaves, _jp2.zip + _orig_jp2.tar, New York: Grosset & Dunlap, 1910; first pub. 1901) verified complete through 'THE END' before Grosset & Dunlap ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource, Faded Page, and quoted-phrase search (\"Petrina, I demand what I have a right to know\"): no free digital reading edition. Open Library and web search: only POD reprints (Kessinger 9780548457696, microform 2021), no reset post-1914 print edition. Pre-1914 satisfies public domain."
