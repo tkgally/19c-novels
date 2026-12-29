@@ -1,0 +1,93 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0032: …he calm imperi-|ousness of one … (hyphen removed; check)
+            - hyphen join at p0056: …subject was in-|herently so, an… (hyphen removed; check)
+            - hyphen join at p0293: …ther high func-|tionaries, unde… (hyphen removed; check)
+            - (and 21 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (9)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0031: closing ” with no opening “: '“On your life, touch her not!” said Fastolfe, with the calm '
+            - p0155: closing ” with no opening “: '“Woe is me! I shudder in an ague that will destroy me, Engli'
+            - p0252: closing ” with no opening “: '“Madman am I none! But a woefully enthralled and miserable c'
+            - p0260: closing ” with no opening “: '“Be it so; the passing radiance was poured from some angel’s'
+            - p0261: closing ” with no opening “: '“Forbear, Jeanne! Jeanne, forbear!” exclaimed Charles, great'
+            - p0294: unclosed “ (next block does not continue quotation): '“I am not so eager for martyrdom, although I am in the churc'
+            - p0322: closing ” with no opening “: 'Nay, if you lavish praises thus where they are so ill-deserv'
+            - p0322: closing ” with no opening “: '“Speak of something else!” said Jeanne, suddenly relapsing f'
+            - p0330: closing ” with no opening “: '“Who has told thee that these are our charges, Jeanne?” said'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0233: verse continued from p0232: stanzas before [18, 12] | here [6] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (8)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - chateau: chateau (p0263); château (p0302)
+            - compiegne: compiegne (p0011, p0298); compiègne (p0263, p0269, p0302, p0303, p0304, p0305…)
+            - de: de (p0007, p0015, p0016, p0021, p0022, p0023…); dé (p0168)
+            - maitre: maitre (p0017, p0068, p0076, p0088); maître (p0084, p0095, p0122, p0125, p0144, p0145…)
+            - mere: mere (p0101, p0119, p0124, p0128, p0152, p0188…); mère (p0402)
+            - ordained: ordained (p0192); ordainèd (p0098)
+            - orleans: orleans (p0005, p0007, p0010, p0014, p0015, p0016…); orléans (p0007)
+            - severe: severe (p0029, p0034, p0035, p0052, p0061, p0070…); sevère (p0100, p0113, p0132, p0136, p0168)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0020: “piked” — “picked” is common (1022; a letter dropped or transposed?)
+            - p0022: “haught” — “haughty” is common (853; a letter dropped or transposed?)
+            - p0030: “contradictor” — “contradictory” is common (127; a letter dropped or transposed?)
+            - p0063: “pratings” — “partings” is common (42; a letter dropped or transposed?)
+            - p0105: “almight” — “almighty” is common (44; a letter dropped or transposed?)
+            - p0159: “mediated” — “meditated” is common (244; a letter dropped or transposed?)
+            - p0219: “firmset” — “firmest” is common (41; a letter dropped or transposed?)
+            - p0297: “sharest” — “sharpest” is common (56; a letter dropped or transposed?)
+            - p0341: “bloodthirst” — “bloodthirsty” is common (47; a letter dropped or transposed?)
+            - p0352: “muckel” — “muckle” is common (50; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … during the Hundred Years’ War, it follows Jeanne d’Arc from her youth in Vaucouleurs and Domremy through the …
+            - book.json summary: …eims, her capture at Compiègne, and her trial and execution at Rouen, …
+[look (15)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0023: “if He” in …mise thee, Durand?—That, if He who hung yon…
+            - p0105: “put His” in …t—as in the old time God put His almight in the ar…
+            - p0113: “be His” in …f Orleans it seems is to be His work!”…
+            - p0128: “revealed His” in …so decreed, and so hath revealed His will to the Ma…
+            - p0174: “when He” in …ce. “It is Sunday: a day when He who made the…
+            - p0175: “is His” in …hee,” said Jeanne. “This is His war, for He i…
+            - p0175: “inheritance He” in …eople should possess the inheritance He has given it!…
+            - p0199: “those He” in …hose who perish are only those He has summoned…
+            - p0205: “destruction He” in …usied in the work of his destruction He perceived only a mo…
+            - p0273: “unless He” in …is in the hands of God! unless He hath excepted…
+            - p0359: “whether He” in …me kneel and ask of God whether He has made huma…
+            - p0359: “hath He” in …human! If not, wherefore hath He sent me on ear…
+            - p0363: “did He” in …understand mankind!—and did He who made them…
+            - p0385: “is He” in …hould speak, and true it is He sent me! There…
+            - p0392: “but He” in …, with what anguish, who but He that gives to…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: maid-of-orleans-robinson v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 9, verse-joins 1, accents 8, rare-forms 10, serial-commas 2, missing-stop 15 — tools@7add911a0 2026-12-29

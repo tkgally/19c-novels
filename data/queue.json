@@ -7383,10 +7383,12 @@
    "volumes": 1,
    "ia": "maidoforleansrom00robi",
    "images": 418,
-   "status": "in progress",
+   "status": "published",
    "setting": "France",
    "period": "15th century",
-   "eligibility": "Checked 2026-12-29: IA scan maidoforleansrom00robi (Fisher - University of Toronto, 418 leaves, _jp2.zip + _orig_jp2.tar, London: G. Routledge, 1858; first pub. 1849/1850) verified complete through 'THE END.' and printer colophon (Cox and Wyman, London) before publisher ads; readable English historical novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match; only Schiller play & Henning), Standard Ebooks, English Wikisource (Author page lists title without text), Faded Page, UPenn Online Books Page, and quoted-phrase search (\"It wears the attributes of the warrior-archangel Michael\"): no free digital reading edition. Open Library and web search: only POD facsimile reprints (Kessinger 9781437289756, etc.), no reset post-1914 print edition. Pre-1914 satisfies public domain."
+   "eligibility": "Checked 2026-12-29: IA scan maidoforleansrom00robi (Fisher - University of Toronto, 418 leaves, _jp2.zip + _orig_jp2.tar, London: G. Routledge, 1858; first pub. 1849/1850) verified complete through 'THE END.' and printer colophon (Cox and Wyman, London) before publisher ads; readable English historical novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match; only Schiller play & Henning), Standard Ebooks, English Wikisource (Author page lists title without text), Faded Page, UPenn Online Books Page, and quoted-phrase search (\"It wears the attributes of the warrior-archangel Michael\"): no free digital reading edition. Open Library and web search: only POD facsimile reprints (Kessinger 9781437289756, etc.), no reset post-1914 print edition. Pre-1914 satisfies public domain.",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "patricia-kemball-linton",
