@@ -7304,9 +7304,11 @@
    "images": 272,
    "setting": "New York State",
    "period": "19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-29: original English temperance novel (Rochester, N.Y.: Rural Home Publishing Co., 1874, 1 vol.). Complete Library of Congress IA scan with _jp2.zip and _orig_jp2.tar (272 leaves, 300 ppi, 2 hidden leaves, numbered pp. 10–263 with 0 scandata gaps; 74,129 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows only HardPress POD (2020) and 1970 catalog record, no post-1914 trade/scholarly print edition. Pre-1914 satisfies Rule 5.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "william-and-mary-hickey",

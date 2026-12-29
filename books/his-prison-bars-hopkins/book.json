@@ -1,0 +1,57 @@
+{
+  "id": "his-prison-bars-hopkins",
+  "version": 1,
+  "date": "2026-12-29",
+  "title": "His Prison Bars; and The Way of Escape",
+  "subtitle": "",
+  "short_title": "His Prison Bars",
+  "authors": [
+    {
+      "name": "Alphonso A. Hopkins",
+      "sort": "Hopkins, Alphonso A.",
+      "born": 1843,
+      "died": 1918
+    }
+  ],
+  "place": "Rochester, N. Y. and New York",
+  "publisher": "Rural Home Publishing Co.; Hurd and Houghton",
+  "year": 1874,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "New York State",
+  "period": "Mid-19th century (before, during, and after the American Civil War)",
+  "subjects": [
+    "temperance",
+    "American Civil War",
+    "politics",
+    "journalism",
+    "New York State"
+  ],
+  "summary": "Alphonso A. Hopkins (1843–1918), an American journalist and editor of The Rural Home in Rochester, New York, published His Prison Bars in 1874. The novel follows John Bremm from his boyhood on a New York farm through apprenticeship in a country printing office, literary and political ambitions in the state capital, military service in the Civil War, and a term in Congress. Alongside his career and his relationships with two women, Hope Hensell and Geraldine Faythe, the story traces his struggle with alcohol and his eventual resolution to abstain.",
+  "source": {
+    "ia_identifier": "hisprisonbarsway00hopk",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 271]
+  },
+  "keep_hyphens": ["p0108"],
+  "omitted_from_reading": "The front cover, blank endpapers, blank flyleaves, printed table of contents, and two publisher’s advertisement leaves are in the JSON only.",
+  "notes_on_text": [
+    "Original 19th-century American spellings and capitalization (including “He” for God and dialect forms such as “amazin’”) are preserved as printed. The repeated drop-head title above Chapter I on p. [9] is omitted from the reading editions.",
+    "Three unmistakable printer’s errors are corrected in the text and marked [[corr printed|corrected]] in the JSON: a stray closing quotation mark on p. 43 (p0049), a missing opening quotation mark on p. 166 (p0172), and “ooking” for “looking” on p. 173 (p0179).",
+    "Because direct Gemini Pro drafting triggered automated recitation filters on most body leaves, 248 leaves (p0011, p0016, p0018, and p0020–p0264) were drafted using local Tesseract OCR corrected against the scan images by Gemini Pro JSONL patches, while 10 leaves (p0007–p0010, p0012–p0015, p0017, and p0019) were drafted directly by Gemini Pro. All 258 leaves were then independently verified by Gemini Flash and checked against Internet Archive’s _djvu.txt word stream."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-29",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p0009", "kind": "dedication"},
+    {"at": "p0011", "kind": "preface"},
+    {"at": "p0013", "kind": "contents"},
+    {"at": "p0263", "kind": "advertisements"}
+  ]
+}
