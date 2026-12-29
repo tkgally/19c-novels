@@ -7398,10 +7398,12 @@
    "volumes": 1,
    "ia": "patriciakemballn00lind",
    "images": 476,
-   "status": "in progress",
+   "status": "published",
    "setting": "England",
    "period": "1870s",
-   "eligibility": "Checked 2026-12-29: IA scan patriciakemballn00lind (University of Illinois Urbana-Champaign, 476 leaves, _jp2.zip + _orig_jp2.tar, London: Chatto & Windus, 1875 [colophon Dec. 1879]; first pub. 1874) verified complete through 'THE END.' and printer colophon (Billing and Sons, Guildford) before Chatto & Windus ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource (external scan link only), Faded Page, UPenn Online Books Page (other titles only), and quoted-phrase search (\"Hamley's insolence\" \"Patricia Kemball\"): no free digital reading edition. Open Library and web search: only POD reprints (Antigonos Verlag, 2016/2022), no reset post-1914 print edition. Pre-1914 satisfies public domain."
+   "eligibility": "Checked 2026-12-29: IA scan patriciakemballn00lind (University of Illinois Urbana-Champaign, 476 leaves, _jp2.zip + _orig_jp2.tar, London: Chatto & Windus, 1875 [colophon Dec. 1879]; first pub. 1874) verified complete through 'THE END.' and printer colophon (Billing and Sons, Guildford) before Chatto & Windus ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource (external scan link only), Faded Page, UPenn Online Books Page (other titles only), and quoted-phrase search (\"Hamley's insolence\" \"Patricia Kemball\"): no free digital reading edition. Open Library and web search: only POD reprints (Antigonos Verlag, 2016/2022), no reset post-1914 print edition. Pre-1914 satisfies public domain.",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "fallen-fortunes-payn",
