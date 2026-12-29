@@ -7257,9 +7257,11 @@
    "images": 358,
    "setting": "Coombe Ottery and Tracey (near Exeter, Devon), with a Paris episode",
    "period": "Early 20th century (Edwardian)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-28: original English novel published in 1913 (New York: Dodd, Mead and Company, 1913, LC deposit stamped Mar. 18, 1913; published in Great Britain as The Last of the Traceys; also a 1914 Dodd, Mead printing; Arthur James Anderson, b. 1863). Complete 300 ppi Library of Congress scan on Internet Archive (bettystandishrom00ande: 358 images, 32 chapters matching Contents I–XXXII across pp. [1]–335 on leaves 15–349, leaves 350–355 visually verified as blank endpapers; _jp2.zip present, zero internal Delete leaves, zero scandata pagination gaps). Checked under BOTH titles (“Betty Standish” and “The Last of the Traceys”): not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, The Online Books Page, English Wikisource API, Faded Page, or A Celebration of Women Writers (Wikimedia Commons mirrors only the IA PDF; HathiTrust holds a 1914 NYPL scan only). Google search on distinctive quoted sentence (“game of forfeits with a bishop” “peep-bo”) and title/author/ebook queries found no free digital reading edition. Open Library and Google Search show only 1913–1914 editions and no post-1914 print edition. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-28"
+   "started": "2026-12-28",
+   "version": 1,
+   "published": "2026-12-29"
   }
  ],
  "rejected": [
