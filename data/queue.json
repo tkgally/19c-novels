@@ -7290,9 +7290,11 @@
    "images": 344,
    "setting": "Germany and Italy",
    "period": "19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-29: original English novel (Philadelphia: Claxton, Remsen & Haffelfinger, 1872, 1 vol.). Complete Library of Congress IA scan with _jp2.zip and _orig_jp2.tar (344 leaves, 300 ppi, 4 hidden leaves, numbered pp. 9–339 with 0 scandata gaps, ends cleanly at “THE END.”; 81,344 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows only 1970 microform/library records, no trade/scholarly post-1914 edition. Pre-1914 satisfies Rule 5.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "his-prison-bars-hopkins",

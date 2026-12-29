@@ -1,0 +1,76 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0034: …, never social-|ly; and he admi… (hyphen removed; check)
+            - hyphen join at p0086: …ed with the ex-|penses of the e… (hyphen removed; check)
+            - hyphen join at p0122: … of her coffee-|cup more sedulo… (hyphen removed; check)
+            - hyphen join at p0169: …lant, she intu-|itively avoids … (hyphen removed; check)
+            - hyphen join at p0195: …ing at my vexa-|tion. “It was L… (hyphen removed; check)
+            - hyphen join at p0197: …Léon head fore-|most into the n… (hyphen removed; check)
+            - (and 32 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (11)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0028: closing ” with no opening “: 'Have any visitors been here in my absence, or have you been '
+            - p0076: unclosed “ (next block does not continue quotation): '“From my dear brother in Christ, Wm. H—— V—— V——, I received'
+            - p0076: closing ” with no opening “: 'F. C. Beaumont.”'
+            - p0118: unclosed “ (next block does not continue quotation): '“It has been ten years,” my father continued, “since old Lav'
+            - p0127: closing ” with no opening “: '“And how the tyrants failed to bury all remembrance of the b'
+            - p0160: closing ” with no opening “: 'Ah! Monsieur Léon, for your teasing, what a sweet revenge to'
+            - p0171: closing ” with no opening “: 'Minnette!” “Sister!” “Mademoiselle!” “My daughter!”'
+            - p0171: closing ” with no opening “: '“Sister,” I said, in a whisper, you must sleep here in my be'
+            - p0202: closing ” with no opening “: '“You are a poet,” I said, responding to the good will of the'
+            - p0275: closing ” with no opening “: '“Amelia, you have something to tell Minnette,” Dr. Léon quie'
+            - p0313: closing ” with no opening “: 'Minnette!”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (3)] contents: entries of the printed contents with no matching heading
+            - p0014: 'XXII.—Cave of St. Anthony 212'
+            - p0014: 'XXV.—Angel of Death 242'
+            - p0014: 'XXVI.—Dawning Cheerfulness 252'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0077: verse continued from p0076: stanzas before [22] | here [36] (a stanza ending at the page foot needs no [[cont]])
+            - p0208: verse continued from p0207: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - gaeta: gaeta (p0198, p0242, p0243); gäeta (p0203, p0225)
+            - leon: leon (p0046); léon (p0017, p0018, p0019, p0021, p0022, p0023…)
+            - leoni: leoni (p0236); léoni (p0019, p0030, p0031, p0032, p0033, p0034…)
+            - mahren: màhren (p0023); mähren (p0066, p0146, p0191, p0268, p0327, p0328…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …s Lorraine, America, and Italy, Minnette travels with her father and twin brother, Léon, …
+            - book.json summary: …a, the French count De Meffray, and local spies and papal authorities be…
+[ look (3)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0026: “out His” in …ent that so God can blot out His inevitable curse wit…
+            - p0080: “light He” in …ial “Praise God” for the light He had vouchsafe…
+            - p0290: “reveals His” in …ords. I believe that God reveals His will to mankin…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: strife-wallace v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, quote-balance 11, contents 3, verse-joins 2, accents 4, serial-commas 2, missing-stop 3 — tools@1fe9c8e00 2026-12-29

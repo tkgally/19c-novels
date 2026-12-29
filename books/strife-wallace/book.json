@@ -1,0 +1,53 @@
+{
+ "id": "strife-wallace",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "Strife: A Romance of Germany and Italy",
+ "subtitle": "A Romance of Germany and Italy",
+ "short_title": "Strife",
+ "authors": [
+  {
+   "name": "Mrs. E. D. Wallace",
+   "sort": "Wallace, E. D., Mrs."
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "Claxton, Remsen & Haffelfinger",
+ "year": 1872,
+ "edition_statement": "Second Edition",
+ "setting": "Germany and Italy",
+ "period": "19th century (1840s)",
+ "subjects": [
+  "Germany",
+  "Italy",
+  "Dresden",
+  "Rome",
+  "Naples",
+  "Sorrento",
+  "historical romance"
+ ],
+ "summary": "Mrs. E. D. Wallace’s 1872 novel Strife: A Romance of Germany and Italy is narrated by Minnette de Stalberg, whose family lives at Castle Immergrün on the Elbe near Dresden. After the arrival of the Moravian priest Father Beaumont and his daughter, whose family history links Lorraine, America, and Italy, Minnette travels with her father and twin brother, Léon, to Rome, Naples, and Sorrento during the political unrest of 1847–1849. There they become involved with the artist Amelia, the French count De Meffray, and local spies and papal authorities before returning to Germany. The text is transcribed from the 1872 Philadelphia second edition in the Library of Congress scan held at the Internet Archive.",
+ "source": {
+  "ia_identifier": "striferomanceofg00wall",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [0, 9, 10, 343]
+ },
+ "omitted_from_reading": "The front cover, blank endpapers, library stamps, copyright notice, blank verso following the dedication, printed table of contents, and back cover are omitted from the reading editions; the copyright notice, dedication, and printed table of contents are included in the JSON.",
+ "notes_on_text": [
+  "Five unmistakable printer’s errors are corrected in the reading editions and marked in the JSON: “dedided” for “decided” (p. 133), “vigilantly..” for “vigilantly.” (p. 160), “moman’s” for “woman’s” (p. 166), “suposed” for “supposed” (p. 177), and “home.!” for “home!” (p. 326). Occasional unaccented or variant proper-name forms printed in the source (such as “Màhren” on p. 21, “Leon” on p. 44, and “Leoni” on p. 234) and “Gäeta” / “Gaeta” are kept as printed.",
+  "Pages p0019–p0337 (319 pages) were blocked by an automated recitation filter during direct drafting and were transcribed using local Tesseract OCR with Gemini Pro JSONL corrections against the scan, followed by independent Gemini Flash second-pass proofreading and blind Gemini Pro adjudication."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0007", "kind": "titlepage"},
+  {"at": "p0008", "kind": "front", "reading": false},
+  {"at": "p0011", "kind": "dedication"},
+  {"at": "p0013", "kind": "contents"}
+ ]
+}
