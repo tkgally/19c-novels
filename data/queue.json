@@ -7013,9 +7013,11 @@
    "images": 688,
    "setting": "Madrid and Spain (with episodes in the Netherlands and Portugal)",
    "period": "16th century (reign of Philip II, 1556–1598)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-28: original English historical novel published in 1847 (London: Saunders and Otley, 2 vols., first ed., by Ann Rolfe [title page: Mrs. Ann Rolfe; c. 1789–1850, confirmed via ATCL]). Complete 500 ppi UIUC scans on Internet Archive (oathofallegiance01rolf: 334 images, Preface pp. [iii]–iv + pp. [1]–316 ending “END OF VOL. I.” + T. C. Savill colophon, single internal Delete pair at leaves 102–103 verified in _djvu.txt between continuous p. 91 “vast pos-” and p. 92 “sessions tilled”; oathofallegiance02rolf: 354 images, pp. [1]–334 ending “THE END.” + colophon, zero pagination gaps and zero internal Delete leaves; _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, The Online Books Page, or A Celebration of Women Writers; English Wikisource Author:Ann Rolfe lists the title unlinked (IA link only, no hosted text). Quoted-phrase Google searches (“I have exchanged the tumult of the world for peace”, “anxious desire to elucidate the mystery of that resemblance”) and title/author searches found no free digital reading edition. Open Library (OL16766156W, OL28535579W) and Google Search (incl. Garland, Broadview, Valancourt, Virago, Oxford, Penguin, Cambridge, Routledge, Pickering & Chatto, Chawton, Arno, AMS, Dover) show only the 1847 Saunders and Otley edition and POD scan replicas (Creative Media Partners 2018, Forgotten Books), no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-28"
+   "started": "2026-12-28",
+   "version": 1,
+   "published": "2026-12-28"
   },
   {
    "slug": "ernest-grey-maxwell",

@@ -1,0 +1,126 @@
+{
+  "id": "oath-of-allegiance-rolfe",
+  "version": 1,
+  "date": "2026-12-28",
+  "title": "The Oath of Allegiance",
+  "subtitle": "A Tale of the Times of Philip the Second",
+  "short_title": "The Oath of Allegiance",
+  "authors": [
+    {
+      "name": "Ann Rolfe",
+      "sort": "Rolfe, Ann"
+    }
+  ],
+  "place": "London",
+  "publisher": "Saunders and Otley",
+  "year": 1847,
+  "volumes": 2,
+  "edition_statement": "First edition, in two volumes",
+  "setting": "Madrid and Spain, with episodes in the Netherlands, Portugal, and England",
+  "period": "16th century (reign of Philip II, 1556–1598)",
+  "subjects": [
+    "nineteenth-century fiction",
+    "historical novel",
+    "Spain",
+    "Philip II",
+    "Inquisition"
+  ],
+  "summary": "Published in two volumes in London in 1847 by Saunders and Otley, The Oath of Allegiance is an English historical novel by Mrs. Ann Rolfe set during the reign of Philip II of Spain (1556–1598), with episodes in the Netherlands, Portugal, and England. The story follows the Duke of Aranda, his servant Pedro, the young soldier Antonio, and Lucilla through court intrigue, the Dutch wars, the Inquisition, and the rivalries surrounding Philip II; Volume I closes with Charles V’s abdication speech as narrated by Robertson, and Volume II carries the narrative forward to Philip II’s death in 1598. The two original volumes are combined here into a single digital edition.",
+  "source": {
+    "ia_identifier": "oathofallegiance01rolf",
+    "contributor": "University of Illinois Urbana-Champaign",
+    "hidden_leaves": [
+      0,
+      102,
+      103,
+      333,
+      334,
+      335,
+      336,
+      337
+    ],
+    "items": [
+      {
+        "ia_identifier": "oathofallegiance01rolf",
+        "first_leaf": "p0000",
+        "hidden_leaves": [
+          0,
+          102,
+          103,
+          333,
+          334,
+          335,
+          336,
+          337
+        ],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "oathofallegiance02rolf",
+        "first_leaf": "p1000",
+        "hidden_leaves": [
+          0,
+          351,
+          352,
+          353,
+          354,
+          355
+        ],
+        "label": "Volume II"
+      }
+    ]
+  },
+  "omitted_from_reading": "The blank title-page versos and the half-title and title page of Volume II are in the JSON only.",
+  "notes_on_text": [
+    "Published in two volumes in London in 1847 by Saunders and Otley (title page: Mrs. Ann Rolfe); combined here into a single digital volume with Volumes I and II as parts, preserving each volume’s own chapter numbering.",
+    "The Volume I title page is used for the cover image because the blind-stamped cloth cover has no readable title. The engraved frontispiece of Volume II (“Don Antonio presented to Queen Elizabeth by Lord Leicester.”) is cropped from the scan and included at the opening of Volume II.",
+    "Running heads, drop-head titles, printer’s signatures, library bookplates, and library barcodes have been omitted. Internal scan leaves 102–103 of Volume I (marked Delete in the Internet Archive scandata) are a duplicate/re-shoot pair verified continuous between p. 91 (“vast pos-”) and p. 92 (“sessions tilled”). On Volume II p. 217 (p1227), the folio is misprinted as “219”.",
+    "Nineteenth-century spellings, hyphenations, authorial variants (such as shewn, connexion, secresy, despatched, waive, burthensome, and recal), and the mock-Elizabethan spelling of Queen Elizabeth’s letter (Vol. II p. 151 / p1161) are preserved as printed. Five unmistakable printer’s errors (Vol. I p. 128 “distraced” for “distracted”, Vol. I p. 271 “crosing” for “crossing”, Vol. I p. 289 “severai” for “several”, Vol. II p. 275 “daugther” for “daughter”, and Vol. II p. 293 “deelared” for “declared”) are marked in the JSON and corrected in the reading editions."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-28",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "preface",
+      "title": "Preface"
+    },
+    {
+      "at": "p1005",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title (Volume II)"
+    },
+    {
+      "at": "p1008",
+      "kind": "front",
+      "reading": true,
+      "title": "Frontispiece (Volume II)"
+    },
+    {
+      "at": "p1009",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume II)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0011",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1008",
+      "title": "Volume II"
+    }
+  ]
+}
