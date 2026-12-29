@@ -1,0 +1,140 @@
+{
+ "id": "at-home-burdett",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "At Home",
+ "subtitle": "A Novel",
+ "short_title": "At Home",
+ "authors": [
+  {
+   "name": "Mrs. C. D. Burdett",
+   "sort": "Burdett, Mrs. C. D.",
+   "born": 1784,
+   "died": 1861
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry Colburn",
+ "year": 1828,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "West of England (Fairton and Ellesmere Park) and London",
+ "period": "1820s",
+ "subjects": [
+  "high society",
+  "courtship",
+  "country house",
+  "London",
+  "marriage"
+ ],
+ "summary": "Published anonymously in three volumes in 1828 as “By the Author of English Fashionables Abroad” (and attributed to Mrs. C. D. Burdett), At Home: A Novel follows the social and domestic affairs of British gentry and aristocracy in the West of England and London during the 1820s. With the drop-head title “English Fashionables at Home,” the story opens in the village of Fairton near Ellesmere Park and traces the rivalries, courtships, and political ambitions of the Fielding, Ellesmere, Tralee, and Fitzosborne families across country-house visits and the London season.",
+ "source": {
+  "ia_identifier": "athomenovel01burd",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [
+   0,
+   313,
+   314,
+   315,
+   316,
+   317
+  ],
+  "items": [
+   {
+    "ia_identifier": "athomenovel01burd",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     313,
+     314,
+     315,
+     316,
+     317
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "athomenovel02burd",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     306,
+     307,
+     315,
+     316,
+     317,
+     318,
+     319
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "athomenovel03burd",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     373,
+     374,
+     375,
+     376,
+     377
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, their printer’s-imprint versos, and the title pages of Volumes II and III are in the JSON only. The repeated drop-head title (“English Fashionables at Home”) above Chapter I of each volume is omitted.",
+ "notes_on_text": [
+  "Original three-volume edition published anonymously (“By the Author of English Fashionables Abroad”) in 1828, combined here into a single digital volume with each volume’s own chapter numbering preserved.",
+  "Two leaves in Volume II between printed pp. 297 and 298 (IA leaves 306–307) are hidden in IA scandata as hands turning pages; the text runs continuously across them.",
+  "Volume I p. 50 (leaf p0058) is misnumbered “52” in the printed book (followed by “51” and “52”); kept as printed.",
+  "Volume III p. 104 (leaf p2112) prints the footnote on Linen Board wheels without an asterisk reference in the body text; the reference mark has been supplied at “linen board,” so the note links properly.",
+  "Unmistakable printer’s errors corrected in the text and marked in the JSON: Vol. I p. 45 “again.”.” → “again.””; Vol. I p. 74 “is.” → “is”; Vol. I p. 294 “countenace” → “countenance”; Vol. III p. 4 “him.” → “him,”; Vol. III p. 12 “nnbending” → “unbending”; and Vol. III p. 347 “ianding-place” → “landing-place.”",
+  "Unusual or inconsistent spellings and French accents (such as “satèllites,” “champétre”/“champêtre,” and “priviléges”) are retained as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}

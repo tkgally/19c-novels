@@ -6841,9 +6841,11 @@
    "images": 1008,
    "setting": "West of England (Fairton and Ellesmere Park) and London",
    "period": "1820s (late Regency)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-27: original English silver-fork novel published anonymously (“By the Author of English Fashionables Abroad”) in 1828 (London: Henry Colburn, 3 vols., first ed.; drop-head title “English Fashionables at Home”; by Mrs. C. D. Burdett). Complete 500 ppi UIUC scans of all 3 volumes on Internet Archive with _jp2.zip (athomenovel01burd: 316 images, pp. [1]–300 “END OF VOL. I.”; 02burd: 316 images, pp. [1]–300 “END OF VOL. II.”, internal Delete pair leaves 306–307 verified between pp. 297→298; 03burd: 376 images, pp. [1]–359 “THE END.”; zero pagination gaps in scandata or page_numbers.json). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, A Celebration of Women Writers, VWWP, Chawton House, or Google quoted-phrase searches (“pleasant village of Fairton”). Web and Open Library searches show no post-1914 trade/scholarly print edition or free digital reading text. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "wynville-madden",
