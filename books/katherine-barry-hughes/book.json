@@ -1,0 +1,216 @@
+{
+ "id": "katherine-barry-hughes",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "Katherine Barry",
+ "subtitle": "A Novel",
+ "short_title": "Katherine Barry",
+ "authors": [
+  {
+   "name": "Harry Hughes",
+   "sort": "Hughes, Harry"
+  }
+ ],
+ "place": "New York",
+ "publisher": "G. W. Dillingham Co., Publishers",
+ "year": 1900,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Plainfield, a northeastern American town",
+ "period": "Late 19th century",
+ "subjects": [
+  "religious doubt",
+  "convent life",
+  "Spiritualism",
+  "small-town life"
+ ],
+ "summary": "Katherine Barry, the daughter of Irish Catholic farmers outside Plainfield, graduates from Plainfield Seminary and becomes involved in discussions of religion with a freethinking young lawyer, Mr. Harmon, and the local physician, Dr. Agens. After her father dies and a neighbor is accused of murder, she leaves Plainfield to enter the Convent of Our Lady of Hope. There she begins receiving automatic writings purporting to come from her dead father, who urges her to leave the convent and outlines Spiritualist teachings on the afterlife, morality, and religion. Returning to Dr. Agens’s household, she continues the writings before making a final decision about her future.",
+ "source": {
+  "ia_identifier": "katherinebarryno00hugh",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   285
+  ]
+ },
+ "omitted_from_reading": "The copyright page (leaf p0008) is in the JSON only. The publisher’s advertisements at the end of the volume (leaves p0273–p0279) are omitted.",
+ "notes_on_text": [
+  "The printed edition numbers two consecutive chapters “CHAPTER VII.” (pp. [54] and [62]), skipping “VIII.” before continuing with “CHAPTER IX.” Both printed headings are retained as printed.",
+  "Obvious printer’s errors are corrected in place and marked in the JSON source; see the textual corrections list below.",
+  "Leaves p0042–p0056, p0083–p0106, p0112–p0131, p0162–p0166, and p0168–p0256 (153 leaves) were drafted via local Tesseract OCR followed by Gemini Pro corrections against the scan images, then independently proofread by Gemini Flash and preflighted."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0009",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0014",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p0022",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p0026",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p0033",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p0045",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p0056",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p0064",
+   "kind": "chapter",
+   "title": "Chapter VII [VIII]"
+  },
+  {
+   "at": "p0073",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p0079",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p0083",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p0096",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p0106",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p0113",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p0124",
+   "kind": "chapter",
+   "title": "Chapter XV"
+  },
+  {
+   "at": "p0137",
+   "kind": "chapter",
+   "title": "Chapter XVI"
+  },
+  {
+   "at": "p0144",
+   "kind": "chapter",
+   "title": "Chapter XVII"
+  },
+  {
+   "at": "p0152",
+   "kind": "chapter",
+   "title": "Chapter XVIII"
+  },
+  {
+   "at": "p0160",
+   "kind": "chapter",
+   "title": "Chapter XIX"
+  },
+  {
+   "at": "p0167",
+   "kind": "chapter",
+   "title": "Chapter XX"
+  },
+  {
+   "at": "p0177",
+   "kind": "chapter",
+   "title": "Chapter XXI"
+  },
+  {
+   "at": "p0185",
+   "kind": "chapter",
+   "title": "Chapter XXII"
+  },
+  {
+   "at": "p0192",
+   "kind": "chapter",
+   "title": "Chapter XXIII"
+  },
+  {
+   "at": "p0199",
+   "kind": "chapter",
+   "title": "Chapter XXIV"
+  },
+  {
+   "at": "p0205",
+   "kind": "chapter",
+   "title": "Chapter XXV"
+  },
+  {
+   "at": "p0212",
+   "kind": "chapter",
+   "title": "Chapter XXVI"
+  },
+  {
+   "at": "p0223",
+   "kind": "chapter",
+   "title": "Chapter XXVII"
+  },
+  {
+   "at": "p0233",
+   "kind": "chapter",
+   "title": "Chapter XXVIII"
+  },
+  {
+   "at": "p0243",
+   "kind": "chapter",
+   "title": "Chapter XXIX"
+  },
+  {
+   "at": "p0258",
+   "kind": "chapter",
+   "title": "Chapter XXX"
+  },
+  {
+   "at": "p0265",
+   "kind": "chapter",
+   "title": "Chapter XXXI"
+  }
+ ]
+}
