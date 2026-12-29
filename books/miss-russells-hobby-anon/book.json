@@ -1,0 +1,104 @@
+{
+  "id": "miss-russells-hobby-anon",
+  "version": 1,
+  "date": "2026-12-29",
+  "title": "Miss Russell’s Hobby",
+  "subtitle": "A Novel",
+  "short_title": "Miss Russell’s Hobby",
+  "authors": [
+    {
+      "name": "Anonymous",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "London and Cambridge",
+  "publisher": "Macmillan and Co.",
+  "year": 1865,
+  "volumes": 2,
+  "edition_statement": "First edition, in two volumes",
+  "setting": "Wareham, an English coastal seaport and seaside resort",
+  "period": "Mid-19th century",
+  "subjects": [
+    "English coastal towns",
+    "domestic life",
+    "guardianship",
+    "courtship"
+  ],
+  "summary": "An anonymous English novel first published in two volumes by Macmillan in 1865. Set in Wareham, a small English seaport that has grown into a seaside resort, the story follows Miss Russell, her sister Anna, and their brother Jacob after they take in Janet Nairn, a troubled young girl from a difficult family background, as an experiment in education and guardianship. Over the following years, Janet grows up under Miss Russell’s strict household rule and Jacob’s quieter guidance, navigating local society, a governess’s duties, and courtship in Wareham.",
+  "source": {
+    "ia_identifier": "missrussellshobb01lond",
+    "contributor": "University of Illinois Urbana-Champaign",
+    "hidden_leaves": [0, 114, 115, 160, 161, 164, 165, 194, 195, 274, 275, 280, 281, 289, 290, 291, 292, 293],
+    "items": [
+      {
+        "ia_identifier": "missrussellshobb01lond",
+        "first_leaf": "p0000",
+        "hidden_leaves": [0, 114, 115, 160, 161, 164, 165, 194, 195, 274, 275, 280, 281, 289, 290, 291, 292, 293],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "missrussellshobb02lond",
+        "first_leaf": "p1000",
+        "hidden_leaves": [0, 18, 19, 292, 293, 321, 322, 323, 324, 325],
+        "label": "Volume II"
+      }
+    ]
+  },
+  "omitted_from_reading": "The half-titles, the title page of Volume II, the printed tables of contents, and the publisher’s advertisements at the end of Volume II are in the JSON only.",
+  "notes_on_text": [
+    "Seven unmistakable printer’s errors are corrected in the reading editions and preserved with [[corr]] markup in the JSON: “this.” → “this” (Vol. I, p. 14), “horough-bred” → “thorough-bred” (Vol. I, p. 206), “hankerchief” → “handkerchief” (Vol. I, p. 223), “mv” → “my” (Vol. II, p. 54), “fulfiment” → “fulfilment” (Vol. II, p. 91), “thè” → “the” (Vol. II, p. 185), and “carlessly” → “carelessly” (Vol. II, p. 191).",
+    "The book’s own forms are retained as printed, including the dialect word “scat” (Vol. I, p. 146), the grave-accented spelling “Marìa” used in dialogue alongside “Maria” on the locket engraving, and “piano-forte” across a page break in Volume II."
+  ],
+  "keep_hyphens": [
+    "p1203"
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-29",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title (Volume I)"
+    },
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "contents"
+    },
+    {
+      "at": "p1005",
+      "kind": "front",
+      "reading": false,
+      "title": "Front matter (Volume II)"
+    },
+    {
+      "at": "p1009",
+      "kind": "contents",
+      "reading": false,
+      "title": "Contents (Volume II)"
+    },
+    {
+      "at": "p1315",
+      "kind": "advertisements"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0013",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1013",
+      "title": "Volume II"
+    }
+  ]
+}

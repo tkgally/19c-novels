@@ -7055,9 +7055,11 @@
    "images": 600,
    "setting": "Wareham, an English coastal seaport and seaside resort",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-28: original English novel published anonymously in 1865 (London and Cambridge: Macmillan and Co., 2 vols., first ed.; confirmed unattributed in ATCL). Complete 500 ppi UIUC scans on Internet Archive (missrussellshobb01lond: 280 images, pp. [1]–259 ending “END OF VOL. I.” + R. Clay colophon; missrussellshobb02lond: 320 images, pp. [1]–298 ending “THE END.” + colophon before Macmillan ads; _jp2.zip present for both; zero pagination gaps in _scandata.xml; all internal Delete leaf pairs — Vol. I leaves 114–115, 160–161, 164–165, 194–195, 274–275, 280–281 and Vol. II leaves 18–19, 292–293 — verified addToAccessFormats=false and absent from _djvu.xml with unbroken pagination and sentence continuity across every pair: Vol. I pp. 101→102, 145→146, 147→148, 175→176, 253→254, 257→258 and Vol. II pp. 5→6, 277→278). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page extended shelves (ha008721643) link only to HathiTrust page images. Quoted-sentence Google search (“rather than that Mrs. Mitchell should succeed in her vulgar”) and title searches found no free digital reading edition. Open Library (OL15606400W) and Google Search show only the 1865 Macmillan edition and a 2018 Palala Press / Creative Media Partners POD scan replica, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "how-will-it-end-heywood",
