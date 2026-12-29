@@ -7091,9 +7091,11 @@
    "images": 328,
    "setting": "A thinly veiled United States during the close of the Civil War",
    "period": "Mid-19th century (c. 1865)",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-28: original English novel published in 1872 (Philadelphia: J. B. Lippincott & Co., copyright 1871, 1 vol., 301 pp., by Joseph Converse Heywood [J. C. Heywood, 1834–1900]). Complete 300 ppi Library of Congress scan on Internet Archive (howwillitendroma00heyw: 328 images, Contents pp. [v]–vi, Ch. I–XLV pp. [7]–301 ending “HOW WILL IT END?” before 6 pp. Lippincott ads; zero pagination gaps and zero internal Delete leaves in _scandata.xml, _jp2.zip present). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, The Online Books Page, or A Celebration of Women Writers. Quoted-phrase Google searches (“drawing all kinds of Gons, with strange given-names”, “Honorable Pestyfog Clappergong” / “Captain Trangolar”) and title/author searches found no free digital reading edition. Open Library (OL17645301W, OL15284687W, OL39406722W) and Google Search (incl. Garland, Broadview, Valancourt, Virago, Oxford, Penguin, Cambridge, Routledge, Pickering & Chatto, Chawton, Arno, AMS, Dover) show only the 1872 Lippincott edition, Lost Cause Press microfiche (OL15161659M), Research Publications’ 1970 Wright American Fiction microfilm (OL53627861M, v. 2, reel H-20, no. 1184, not print), and POD scan replicas, no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "charteris-meline",
@@ -7221,9 +7223,11 @@
    "images": 366,
    "setting": "England (Warwickshire country house, Sudbury, London) and Monte Carlo",
    "period": "1890s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-28: original English novel first published as A Valuable Life (Chicago/NY: Rand, McNally, 1897; London: F. V. White, 1898) and reissued from the same plates in 1901 as The Flame in the Socket; or, A Valuable Life (Chicago/NY: Rand, McNally & Co.; running heads retain “A VALUABLE LIFE.”; Emily Frances Adeline Sergeant, 1851–1904). Complete 300 ppi Library of Congress scan on Internet Archive (flameinsocketorv00serg: 366 images, 41 chapters pp. [5]–349 ending “THE END.” plus Rand, McNally ads; _jp2.zip present, zero internal Delete leaves, zero scandata pagination gaps; preferred over Google scan avaluablelifean00serggoog). Checked under BOTH titles (“The Flame in the Socket” and “A Valuable Life”): not in Project Gutenberg (pg_catalog.csv has 7 other Sergeant titles, neither of these), Standard Ebooks, The Online Books Page, English Wikisource API, Faded Page, or A Celebration of Women Writers (lists only Name and Fame); Google search on distinctive quoted sentence (“sixty-third applicant” “Keturah Kettlewell”) and title/author/ebook queries found no free digital reading edition. Open Library and Google Search show only 1897–1901 editions plus POD scan replicas (Forgotten Books 2018, British Library Historical Print Editions), no post-1914 print edition. Adeline Sergeant (1851–1904) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "grain-of-madness-churchill",

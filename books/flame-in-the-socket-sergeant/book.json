@@ -1,0 +1,71 @@
+{
+ "id": "flame-in-the-socket-sergeant",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "The Flame in the Socket; or, A Valuable Life: A Novel",
+ "subtitle": "",
+ "short_title": "The Flame in the Socket",
+ "authors": [
+  {
+   "name": "Adeline Sergeant",
+   "sort": "Sergeant, Adeline",
+   "born": 1851,
+   "died": 1904
+  }
+ ],
+ "place": "Chicago and New York",
+ "publisher": "Rand, McNally & Company",
+ "year": 1901,
+ "volumes": 1,
+ "edition_statement": "Oriental Library, Vol. I, No. 39 (May 1901)",
+ "setting": "England (Rushton, King’s Leigh, and London) and the sea voyage from the South Seas",
+ "period": "1890s",
+ "subjects": [
+  "domestic fiction",
+  "inheritance",
+  "nonconformist ministry",
+  "secrecy"
+ ],
+ "summary": "First copyrighted in 1897 as A Valuable Life and reissued in 1901 under the title The Flame in the Socket, Adeline Sergeant’s novel follows Frances Wedderburn, the daughter of a charismatic but morally compromised Nonconformist minister. Shipwrecked as a child and saved by Laurence Corbet, a wealthy landowner who becomes her guardian, Frances grows up in comfort while her father, Silas Wedderburn, and his cousin Lavinia settle into a prosperous congregation at Rushton under the eye of the formidable Miss Keturah Kettlewell. When Miss Kettlewell dies, a disputed will, a stolen document, and competing claims to King’s Leigh expose Silas’s debts and past conduct. Forced to choose between protecting her father’s reputation and securing her own future, Frances confronts both the cost of concealment and the limits of her guardian’s devotion.",
+ "source": {
+  "ia_identifier": "flameinsocketorv00serg",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   365
+  ]
+ },
+ "ornaments": [
+  "p0007-1"
+ ],
+ "keep_hyphens": [
+  "p0184",
+  "p0317",
+  "p0320"
+ ],
+ "omitted_from_reading": "The copyright notice (p0008) is in the JSON only; the four pages of commercial advertisements bound after the original paper wrapper at the end of the volume (p0356–p0359) are not transcribed.",
+ "notes_on_text": [
+  "Originally copyrighted in 1897 by Rand, McNally & Co. and reissued in May 1901 in the Oriental Library (Vol. I, No. 39) from the same plates, keeping the running title “A VALUABLE LIFE.” on even pages and the dropped title line “A NOVEL, / BY ADELINE SERGEANT.” on p. 5 (p0009).",
+  "133 leaves (p0082–p0106, p0117–p0131, p0167–p0181, p0216, p0221–p0256, p0312, and p0314–p0353) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, then proofread independently by Gemini Flash.",
+  "4 unmistakable printer’s errors are corrected in the reading editions and recorded with the original reading in the JSON: “captian” for “captain” (p. 20, p0024), “fogotten” for “forgotten” (p. 105, p0109), a missing period after “tears” (p. 279, p0283), and “perpexed” for “perplexed” (p. 326, p0330)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  }
+ ]
+}

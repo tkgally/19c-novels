@@ -1,0 +1,70 @@
+{
+ "id": "how-will-it-end-heywood",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "How Will It End?",
+ "subtitle": "A Romance",
+ "short_title": "How Will It End?",
+ "authors": [
+  {
+   "name": "J. C. Heywood",
+   "sort": "Heywood, J. C."
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "J. B. Lippincott & Co.",
+ "year": 1872,
+ "edition_statement": "First edition (copyright 1871)",
+ "setting": "A thinly veiled United States during the close of the Civil War",
+ "period": "Mid-19th century (c. 1865)",
+ "subjects": [
+  "Civil War",
+  "espionage",
+  "romance"
+ ],
+ "summary": "Set during the closing days of an unnamed civil war resembling the American Civil War, J. C. Heywood’s romance follows Colonel Allerton and his friend Captain Bulldon, two officers operating behind enemy lines. While Allerton courts Marion, the daughter of opposing commander General Devray, the scheming politician Pestyfog Clappergong works to frame both officers as spies and press Marion into marriage. With help from two Sisters of Charity, Marion’s friend Marguerite, and the enslaved guide Cass and his companions, the officers escape, are recaptured and sentenced to die, and face a last-minute reversal as the war draws to an end. A lengthy inserted letter reveals the secret parentage connecting several of the principal characters.",
+ "source": {
+  "ia_identifier": "howwillitendroma00heyw",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [
+   0,
+   327
+  ]
+ },
+ "omitted_from_reading": "The half-title, the copyright notice, the printed table of contents, and the publisher’s advertisements are in the JSON only.",
+ "notes_on_text": [
+  "257 pages of this edition (p0026–p0035, p0061–p0077, p0079–p0085, and p0089–p0311) were initially read with local Tesseract OCR because direct drafting hit an automated recitation filter, then corrected against the scans by Gemini Pro and proofread independently by Gemini Flash.",
+  "The printed musical score on pp. 67–68 (leaves p0077–p0078) is included as cropped greyscale images (p0077-1.jpg and p0078-1.jpg).",
+  "Two unmistakable printer’s errors are marked with [[corr printed|corrected]]: ‘bèside’ for ‘beside’ (p0089, p. 79) and ‘failing’ for ‘falling’ (p0248, p. 238)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0011",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0013",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0014",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0015",
+   "kind": "contents",
+   "reading": false
+  }
+ ]
+}
