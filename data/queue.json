@@ -7029,9 +7029,11 @@
    "images": 632,
    "setting": "London and an isolated coastal estate (Hawkshawe) in England",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-28: original English novel published in 1865 (London: John Maxwell and Company, 2 vols., first ed., by M. A. Bird [Mary Ann Bird, née Atherstone, 1815–c. 1891–1900, per ATCL]). Complete 500 ppi UIUC scans on Internet Archive (hawkshawesnovelb01bird: 328 images, pp. [5]–315 ending “END OF VOL. I.” + Savill & Edwards colophon; hawkshawesnovelb02bird: 304 images, pp. [5]–291 ending “THE END.” + colophon; zero internal Delete leaves or pagination gaps in _scandata.xml, _jp2.zip present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, or A Celebration of Women Writers; The Online Books Page (olbp89386) links only to IA and HathiTrust page scans. Quoted-sentence Google search (“His stature was almost gigantic, and his shoulders were broad”) and title/author searches found no free digital reading edition. Open Library (OL7904555W, OL16752446W, OL25148793W) and Google Search show only the 1865 Maxwell edition and POD scan replicas (Arkose Press 2015, Kessinger 2010, Nabu Press 2010, Hansebooks 2017, Creative Media Partners 2019), no post-1914 trade/scholarly print edition. Publication before 1914 satisfies Rule 5.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "miss-russells-hobby-anon",

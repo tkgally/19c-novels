@@ -1,0 +1,76 @@
+{
+ "id": "hawkshawes-bird",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "The Hawkshawes",
+ "subtitle": "A Novel",
+ "short_title": "The Hawkshawes",
+ "authors": [
+  {
+   "name": "Mary Ann Bird",
+   "sort": "Bird, Mary Ann",
+   "born": 1815,
+   "died": 1900
+  }
+ ],
+ "place": "London",
+ "publisher": "John Maxwell and Company",
+ "year": 1865,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "London, Cornwall, and Essex, England",
+ "period": "Mid-19th century",
+ "subjects": [
+  "governess",
+  "family secrets",
+  "Cornwall",
+  "Crimean War",
+  "inheritance"
+ ],
+ "summary": "First published in two volumes in 1865 by Mary Ann Bird (1815–c. 1900), daughter of the poet Edwin Atherstone, The Hawkshawes follows Ellen Maynard, a clergyman’s orphaned daughter left nearly penniless after her parents’ deaths. Dismissed by her fiancé’s mother, Lady Willoughby, Ellen travels to London to earn her living and accepts a post as governess to the neglected son of Mr. Hawkshawe at St. Osyth’s Priory, an isolated house on the Cornish coast. There she encounters a reclusive household marked by violence, past crimes, and the legend of the family “Death Wail.” The story moves between Cornwall, London, and Essex against the backdrop of the Crimean War.",
+ "source": {
+  "ia_identifier": "hawkshawesnovelb01bird",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 325, 326, 327, 328, 329],
+  "items": [
+   {
+    "ia_identifier": "hawkshawesnovelb01bird",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 325, 326, 327, 328, 329],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "hawkshawesnovelb02bird",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 301, 302, 303, 304, 305],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title page of Volume II, the printed tables of contents of both volumes, and the printer’s colophons are in the JSON only.",
+ "notes_on_text": [
+  "Originally published in two volumes; combined here into a single digital volume with each volume presented as a part keeping its own chapter numbering.",
+  "Three printer’s errors confirmed on the scans are corrected and marked in the JSON: “mustI” → “must I” (Volume II, p. 33), “fut—visitsure,” → “future—visits,” (Volume II, p. 185), and “iu” → “in” (Volume II, p. 185).",
+  "In Volume II, the printed contents lists Chapter XVI as “The Last Scene,” while the chapter heading itself reads “Last Scene of All.” Both are kept as printed.",
+  "Repeated running titles at the head of each volume’s opening chapter (“THE HAWKSHAWES”) are omitted from the chapter text."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "titlepage"},
+  {"at": "p0007", "kind": "contents"},
+  {"at": "p0320", "kind": "back", "reading": false, "title": "Colophon (Volume I)"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front matter (Volume II)"},
+  {"at": "p1007", "kind": "contents"},
+  {"at": "p1296", "kind": "back", "reading": false, "title": "Colophon (Volume II)"}
+ ],
+ "parts": [
+  {"before": "p0009", "title": "Volume I"},
+  {"before": "p1009", "title": "Volume II"}
+ ]
+}
