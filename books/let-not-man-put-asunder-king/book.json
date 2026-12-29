@@ -1,0 +1,56 @@
+{
+  "id": "let-not-man-put-asunder-king",
+  "version": 1,
+  "date": "2026-12-29",
+  "title": "Let Not Man Put Asunder",
+  "subtitle": "A Novel",
+  "short_title": "Let Not Man Put Asunder",
+  "authors": [
+    {
+      "name": "Basil King",
+      "sort": "King, Basil",
+      "born": 1859,
+      "died": 1928
+    }
+  ],
+  "place": "New York",
+  "publisher": "Grosset & Dunlap",
+  "year": 1910,
+  "volumes": 1,
+  "edition_statement": "Grosset & Dunlap reprint (published by arrangement with Harper & Brothers; first copyrighted 1901)",
+  "setting": "Boston, Massachusetts; England; and continental Europe",
+  "period": "c. 1900",
+  "subjects": [
+    "divorce",
+    "marriage",
+    "Boston",
+    "London"
+  ],
+  "summary": "Petrina Faneuil, a wealthy young Bostonian raised without religious belief, marries Henry Vassall, a conservative Harvard graduate from Cambridge, Massachusetts. Their differing views on marriage, society, and duty lead to a separation and divorce, after which Petrina travels in England and continental Europe. There she encounters Richard Lechmere, an Englishman whose own marriage to the opera singer Felicia ended in divorce, and renews her friendship with the divorced Lady de Bohun. Moving between Boston, New Hampshire, London, Rome, and Vienna, the novel follows Petrina’s shifting attitudes toward divorce, remarriage, and her former husband as both couples confront the consequences of their separations.",
+  "source": {
+    "ia_identifier": "letnotmanputasun00king",
+    "contributor": "Fisher - University of Toronto",
+    "hidden_leaves": [0, 441]
+  },
+  "omitted_from_reading": "The copyright page, the publisher’s advertisements at the end of the volume, the library bookplate, and blank leaves are omitted from the reading editions.",
+  "notes_on_text": [
+    "This edition transcribes the 1910 Grosset & Dunlap reprint of the 1901 Harper & Brothers text.",
+    "Because direct drafting triggered automated recitation filtering on the body text, pages p0009–p0431 (excluding blank versos p0140, p0240, p0284, and p0360) were initially drafted by local Tesseract OCR with Gemini Pro JSONL corrections against the scan images, then independently verified by Gemini Flash and blind-judged by Gemini Pro."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-29",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0005", "kind": "titlepage"},
+    {"at": "p0006", "kind": "front", "reading": false, "title": "Copyright page"},
+    {"at": "p0007", "kind": "part", "title": "Part I"},
+    {"at": "p0139", "kind": "part", "title": "Part II"},
+    {"at": "p0239", "kind": "part", "title": "Part III"},
+    {"at": "p0283", "kind": "part", "title": "Part IV"},
+    {"at": "p0359", "kind": "part", "title": "Part V"}
+  ]
+}

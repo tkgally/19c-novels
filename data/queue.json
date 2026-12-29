@@ -7426,10 +7426,12 @@
    "volumes": 1,
    "ia": "letnotmanputasun00king",
    "images": 442,
-   "status": "in progress",
+   "status": "published",
    "setting": "United States",
    "period": "1900s",
-   "eligibility": "Checked 2026-12-29: IA scan letnotmanputasun00king (Fisher - University of Toronto, 442 leaves, _jp2.zip + _orig_jp2.tar, New York: Grosset & Dunlap, 1910; first pub. 1901) verified complete through 'THE END' before Grosset & Dunlap ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource, Faded Page, and quoted-phrase search (\"Petrina, I demand what I have a right to know\"): no free digital reading edition. Open Library and web search: only POD reprints (Kessinger 9780548457696, microform 2021), no reset post-1914 print edition. Pre-1914 satisfies public domain."
+   "eligibility": "Checked 2026-12-29: IA scan letnotmanputasun00king (Fisher - University of Toronto, 442 leaves, _jp2.zip + _orig_jp2.tar, New York: Grosset & Dunlap, 1910; first pub. 1901) verified complete through 'THE END' before Grosset & Dunlap ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource, Faded Page, and quoted-phrase search (\"Petrina, I demand what I have a right to know\"): no free digital reading edition. Open Library and web search: only POD reprints (Kessinger 9780548457696, microform 2021), no reset post-1914 print edition. Pre-1914 satisfies public domain.",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "george-barnwell-surr",
