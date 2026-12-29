@@ -7348,9 +7348,11 @@
    "images": 320,
    "setting": "France and Italy",
    "period": "Early 16th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-29: original English historical novel (Toronto: McClelland & Goodchild, 1908, 1 vol.). Complete Fisher–University of Toronto IA scan with _jp2.zip and _orig_jp2.tar (320 leaves, 300 ppi, 2 hidden leaves, numbered pp. 9–315 with 0 scandata gaps, ends cleanly at “THE END”; 97,560 OCR words). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, UPenn Online Books Page, or Google quoted-phrase search. Open Library shows only 1994 catalog record, no post-1914 trade/scholarly print edition. Pre-1914 satisfies Rule 5.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "the-palace-of-logs-barr",
