@@ -1,0 +1,77 @@
+{
+ "id": "jean-grant-taylor",
+ "version": 1,
+ "date": "2026-12-29",
+ "title": "Jean Grant",
+ "subtitle": "A Novel",
+ "short_title": "Jean Grant",
+ "authors": [
+  {
+   "name": "Archibald McAlpine Taylor",
+   "sort": "Taylor, Archibald McAlpine"
+  }
+ ],
+ "place": "New York",
+ "publisher": "A. Lovell & Co.",
+ "year": 1890,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Seaton (near New York), London, Borneo, and the Arctic (Greenland)",
+ "period": "Late 19th century",
+ "subjects": [
+  "mystery and intrigue",
+  "New York",
+  "Arctic expedition",
+  "Borneo",
+  "revenge"
+ ],
+ "summary": "Raised on a farm near the village of Seaton, about twenty miles from New York, Arthur Garland becomes engaged to Jean Grant, who lives at Dunmore with Mrs. Sherman and her daughter Leonore. A rival suitor, Colonel Windsor, conspires against Garland, and after Jean disappears on the eve of the wedding and Garland’s friend George Wentworth is murdered, Garland flees and is presumed dead. His search for Windsor and the truth carries him from New York and London to Australia, the interior of Borneo, and an Arctic expedition in Greenland, where he and Dr. Parks uncover clues that lead back to New York and to a conspiracy involving Leonore Sherman.",
+ "source": {
+  "ia_identifier": "jeangrantnovel00tayl",
+  "contributor": "The Library of Congress",
+  "hidden_leaves": [0, 263]
+ },
+ "omitted_from_reading": "The blank library bindings and flyleaves, the copyright page, the front paper wrapper advertisement, and the publisher’s advertisements at the end are omitted from the reading editions. The copyright page is included in the JSON.",
+ "notes_on_text": [
+  "Original 1890 spellings, capitals, and punctuation (including “rôle” alongside “role”, “pemican”, and dialect speech in Chapter XIV) are preserved as printed. Unmistakable compositor’s errors confirmed on scan images are marked with [[corr]]: 9 corrections across p0146 (“awating” → “awaiting”), p0153 (“strongy” → “strongly”), p0182 (“renderd” → “rendered” and “the the” → “the”), p0186 (“of of” → “of”), p0195 (“sufering” → “suffering”), p0201 (“the the” → “the”), p0213 (“to to” → “to”), and p0219 (“woings” → “wings”).",
+  "The repeated drop-head title “JEAN GRANT.” above Chapter I on p0011 is omitted.",
+  "All 242 leaves (p0009–p0250) were drafted directly by Gemini Pro with zero recitation blocks, independently proofread by Gemini Flash, and reviewed on scan images."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-29",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0009", "kind": "titlepage"},
+  {"at": "p0010", "kind": "front", "reading": false, "title": "Copyright"},
+  {"at": "p0011", "kind": "chapter", "title": "Chapter I"},
+  {"at": "p0018", "kind": "chapter", "title": "Chapter II"},
+  {"at": "p0026", "kind": "chapter", "title": "Chapter III"},
+  {"at": "p0034", "kind": "chapter", "title": "Chapter IV"},
+  {"at": "p0041", "kind": "chapter", "title": "Chapter V"},
+  {"at": "p0052", "kind": "chapter", "title": "Chapter VI"},
+  {"at": "p0059", "kind": "chapter", "title": "Chapter VII"},
+  {"at": "p0070", "kind": "chapter", "title": "Chapter VIII"},
+  {"at": "p0081", "kind": "chapter", "title": "Chapter IX"},
+  {"at": "p0093", "kind": "chapter", "title": "Chapter X"},
+  {"at": "p0096", "kind": "chapter", "title": "Chapter XI"},
+  {"at": "p0104", "kind": "chapter", "title": "Chapter XII"},
+  {"at": "p0122", "kind": "chapter", "title": "Chapter XIII"},
+  {"at": "p0135", "kind": "chapter", "title": "Chapter XIV"},
+  {"at": "p0150", "kind": "chapter", "title": "Chapter XV"},
+  {"at": "p0157", "kind": "chapter", "title": "Chapter XVI"},
+  {"at": "p0166", "kind": "chapter", "title": "Chapter XVII"},
+  {"at": "p0172", "kind": "chapter", "title": "Chapter XVIII"},
+  {"at": "p0184", "kind": "chapter", "title": "Chapter XIX"},
+  {"at": "p0194", "kind": "chapter", "title": "Chapter XX"},
+  {"at": "p0203", "kind": "chapter", "title": "Chapter XXI"},
+  {"at": "p0210", "kind": "chapter", "title": "Chapter XXII"},
+  {"at": "p0216", "kind": "chapter", "title": "Chapter XXIII"},
+  {"at": "p0222", "kind": "chapter", "title": "Chapter XXIV"},
+  {"at": "p0234", "kind": "chapter", "title": "Chapter XXV"},
+  {"at": "p0239", "kind": "chapter", "title": "Chapter XXVI"}
+ ]
+}
