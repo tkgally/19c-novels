@@ -1,0 +1,91 @@
+{
+ "id": "val-maria-turnbull",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Val-Maria",
+ "subtitle": "A Romance of the Time of Napoleon I.",
+ "short_title": "Val-Maria",
+ "authors": [
+  {
+   "name": "Frances Hubbard Turnbull",
+   "sort": "Turnbull, Frances Hubbard",
+   "died": 1927
+  }
+ ],
+ "place": "Philadelphia",
+ "publisher": "J. B. Lippincott Company",
+ "year": 1893,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "France",
+ "period": "Napoleonic era (early 19th century)",
+ "subjects": [
+  "Napoleon I",
+  "France",
+  "historical fiction"
+ ],
+ "summary": "Val-Maria is an 1893 historical novel by Frances Hubbard Turnbull (published as Mrs. Lawrence Turnbull). Set in France during the Consulate and First Empire of Napoleon I, the story centers on the Count and Countess de Montal at their estate of Val-Maria, their young son Felix, and the Italian sculptor Alfonte. Felix, who grows up frail and devoted to art, forms an idealized admiration for Napoleon while his family watches the shift from Republic to Empire. The novel follows Felix’s artistic apprenticeship in France and Italy until his final sculpture and meeting with the Emperor. The text is transcribed from the 1893 J. B. Lippincott first edition, including its frontispiece by Kenyon Cox and decorative head-pieces and tail-pieces.",
+ "source": {
+  "ia_identifier": "cu31924022206738",
+  "contributor": "Cornell University Library",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The cover, the frontispiece leaf before the title page (placed after the title page in the reading editions), the blank leaves, and the publisher’s advertisement at the back of the volume are in the JSON only.",
+ "notes_on_text": [
+  "The author’s name appears on the title page as “Mrs. Lawrence Turnbull” and on the copyright page as “Francese L. Turnbull.”",
+  "In this volume, 195 pages that triggered automated output recitation filters during direct drafting (all transcribed leaves except p0012, p0013, and p0063–p0067) were initially drafted using local Tesseract OCR and corrected by Gemini Pro against the scans using JSONL patches, then independently verified letter-by-letter by Gemini Flash, and adjudicated where the two passes disagreed.",
+  "Four unmistakable printer’s errors are marked with [[corr]]: “Louis!’” to “Louis!”” (p. 18, p0031), “feel” to “fell” (p. 130, p0143), “throne..” to “throne.” (p. 159, p0172), and “permanant” to “permanent” (p. 162, p0175)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0012",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0014",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0215",
+   "kind": "advertisements"
+  }
+ ],
+ "frontispiece": "p0009-1",
+ "ornaments": [
+  "p0012-1.jpg",
+  "p0016-1.jpg",
+  "p0023-1.jpg",
+  "p0024-1.jpg",
+  "p0034-1.jpg",
+  "p0035-1.jpg",
+  "p0057-1.jpg",
+  "p0058-1.jpg",
+  "p0068-1.jpg",
+  "p0069-1.jpg",
+  "p0080-1.jpg",
+  "p0081-1.jpg",
+  "p0098-1.jpg",
+  "p0099-1.jpg",
+  "p0117-1.jpg",
+  "p0118-1.jpg",
+  "p0136-1.jpg",
+  "p0137-1.jpg",
+  "p0160-1.jpg",
+  "p0161-1.jpg",
+  "p0180-1.jpg",
+  "p0181-1.jpg",
+  "p0199-1.jpg",
+  "p0200-1.jpg",
+  "p0213-1.jpg"
+ ],
+ "keep_hyphens": [
+  "p0211"
+ ]
+}

@@ -7657,10 +7657,12 @@
    "volumes": 1,
    "ia": "witchofnewenglan1824mcal",
    "images": 234,
-   "status": "in progress",
+   "status": "published",
    "setting": "New England",
    "period": "Colonial (17th century)",
-   "eligibility": "Checked 2026-12-30: Complete Phillips Library / Peabody Essex Museum scan (witchofnewenglan1824mcal, 234 leaves, 300 ppi, _jp2.zip, _scandata.xml, _djvu.txt, Philadelphia: H. C. Carey & I. Lea, 1824), ends cleanly 'FINIS.' Mid-text sample readable English prose novel. PG (pg_catalog.csv): no match. Wikisource/SE/Faded Page/Online Books Page: no reading edition found. Quoted phrase search ('She has thrust the minister from her, and plunged from the scaffold'): 0 hits. OL: no post-1914 print edition. Pre-1914 public domain."
+   "eligibility": "Checked 2026-12-30: Complete Phillips Library / Peabody Essex Museum scan (witchofnewenglan1824mcal, 234 leaves, 300 ppi, _jp2.zip, _scandata.xml, _djvu.txt, Philadelphia: H. C. Carey & I. Lea, 1824), ends cleanly 'FINIS.' Mid-text sample readable English prose novel. PG (pg_catalog.csv): no match. Wikisource/SE/Faded Page/Online Books Page: no reading edition found. Quoted phrase search ('She has thrust the minister from her, and plunged from the scaffold'): 0 hits. OL: no post-1914 print edition. Pre-1914 public domain.",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "scenes-at-washington-anon",
@@ -7711,10 +7713,12 @@
    "volumes": 1,
    "ia": "cu31924022206738",
    "images": 222,
-   "status": "in progress",
+   "status": "published",
    "setting": "France",
    "period": "Napoleonic era (early 19th century)",
-   "eligibility": "Checked 2026-12-30: Complete Cornell University Library scan (cu31924022206738, 222 leaves, 300 ppi, _jp2.zip, _scandata.xml, _djvu.txt, Philadelphia: J. B. Lippincott, 1893). Mid-text sample readable English prose novel. PG (pg_catalog.csv): no match. Wikisource/SE/Faded Page/Online Books Page: no reading edition found. Quoted phrase search ('I am a simple village priest' 'slightly betrayed the peasant accent'): 0 hits. OL: OL7711762W (1893); OL29764091W/OL26149704W are CreateSpace / Independently Published (2015–2018) POD only. Pre-1914 public domain."
+   "eligibility": "Checked 2026-12-30: Complete Cornell University Library scan (cu31924022206738, 222 leaves, 300 ppi, _jp2.zip, _scandata.xml, _djvu.txt, Philadelphia: J. B. Lippincott, 1893). Mid-text sample readable English prose novel. PG (pg_catalog.csv): no match. Wikisource/SE/Faded Page/Online Books Page: no reading edition found. Quoted phrase search ('I am a simple village priest' 'slightly betrayed the peasant accent'): 0 hits. OL: OL7711762W (1893); OL29764091W/OL26149704W are CreateSpace / Independently Published (2015–2018) POD only. Pre-1914 public domain.",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "soldier-of-valley-forge-stephens",

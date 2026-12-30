@@ -1,0 +1,72 @@
+{
+  "id": "witch-of-new-england-mccall",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "The Witch of New England",
+  "subtitle": "A Romance",
+  "short_title": "The Witch of New England",
+  "authors": [
+    {
+      "name": "John C. M’Call",
+      "sort": "M’Call, John C.",
+      "born": 1793,
+      "died": 1846
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "H. C. Carey & I. Lea",
+  "year": 1824,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "New England",
+  "period": "Colonial (17th century)",
+  "subjects": [
+    "New England",
+    "witchcraft",
+    "Puritans",
+    "Indigenous Americans",
+    "historical romance"
+  ],
+  "summary": "A historical romance published anonymously in Philadelphia in 1824 by H. C. Carey and I. Lea, and attributed to John Cadwalader M’Call (1793–1846). After a brief introduction set at the Enchanted Mountain in Tennessee, the story turns to seventeenth-century colonial New England. It follows Edward Bradley, his sister Agnes, their Puritan minister father, and Charles Chesterly alongside the beaver-hunter Mike Shuckwell, the Native American sachems Uncas and Samoset, and Annie Brown, an outcast woman living in the forest who is accused of witchcraft. Chapter VI also incorporates a short blank-verse drama, “The Lover: A Dramatic Fragment.”",
+  "source": {
+    "ia_identifier": "witchofnewenglan1824mcal",
+    "contributor": "Phillips Library at The Peabody Essex Museum",
+    "hidden_leaves": [
+      0,
+      233
+    ]
+  },
+  "omitted_from_reading": "The half-title, the copyright notice, the outer covers, and the blank endpapers are omitted from the reading editions (the half-title and the copyright notice are preserved in the JSON).",
+  "notes_on_text": [
+    "Twenty-eight leaves (p0007–p0024 and p0032–p0041) were drafted directly by Gemini Pro. The remaining 189 leaves (p0025–p0031 and p0042–p0223) triggered the platform recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scans (tools/ocr_fallback.py). All 217 leaves were independently proofread by Gemini Flash, with 32 disagreements on 29 pages settled by a blind Gemini Pro judge and scan checks.",
+    "The epigraph on the title page (p0009) and the copyright notice (p0010) both print “theis” (“Call you theis witches?”), which is kept as printed.",
+    "Twenty-two unmistakable printer’s errors (such as “th” for “the,” “anv” for “any,” “fhe” for “the,” “entertian” for “entertain,” “aneient” for “ancient,” and “couutry” for “country”) are corrected in the reading editions and marked [[corr printed|corrected]] in the JSON. Period spellings (“shew,” “connexion,” “honour,” “parlour,” “visiter,” “desart,” “reflexion,” and “maturnal”) and frontier dialect (“vituals,” “sartain,” “tarnation,” and “summat”) are preserved as printed.",
+    "Printed page 84 (p0090) has a small folded repair covering the top-left page number; all body text is complete and legible."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0011",
+      "kind": "introduction"
+    }
+  ],
+  "keep_hyphens": [
+    "p0129"
+  ]
+}
