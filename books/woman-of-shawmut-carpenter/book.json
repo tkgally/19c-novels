@@ -1,0 +1,66 @@
+{
+  "id": "woman-of-shawmut-carpenter",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "A Woman of Shawmut",
+  "subtitle": "A Romance of Colonial Times",
+  "short_title": "A Woman of Shawmut",
+  "authors": [
+    {
+      "name": "Edmund Janes Carpenter",
+      "sort": "Carpenter, Edmund Janes",
+      "born": 1845,
+      "died": 1924
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Little, Brown, and Company",
+  "year": 1891,
+  "volumes": 1,
+  "setting": "Boston, Massachusetts",
+  "period": "Colonial (17th century)",
+  "subjects": [
+    "Colonial Boston",
+    "Massachusetts Bay Colony",
+    "historical romance",
+    "Richard Bellingham",
+    "Penelope Pelham"
+  ],
+  "summary": "Set in Boston and Cambridge during the 1630s and 1640s, this historical romance follows Penelope Pelham, a young Englishwoman living with her brother, and Ezekiel Bolt, the devoted secretary of Deputy-Governor Richard Bellingham. Ezekiel courts Penelope and wins her promise, but Bellingham resolves to claim her for himself. Using his position and wealth during a fiercely contested election for governor, Bellingham persuades Penelope to break her troth and marry him. The story traces the private and public consequences of that choice, drawing on early Massachusetts Bay records and ending with a historical appendix of thirty-nine notes.",
+  "source": {
+    "ia_identifier": "womanofshawmutro00carpiala",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": [11, 12, 278, 279, 280, 281]
+  },
+  "omitted_from_reading": "The half-title, the frontispiece facing the title page, the printed list of illustrations, and the publisher’s advertisements at the end of the volume are in the JSON only (the frontispiece and the two advertisement leaves are omitted from the page transcriptions).",
+  "notes_on_text": [
+    "Because the automated drafting pass encountered recitation-filter refusals on 226 of the 231 transcribed leaves (p0014 and p0020–p0266, excluding plates and blank versos), those pages were initialized with local Tesseract OCR (tools/ocr_fallback.py) and corrected line by line against the scans using Gemini Pro JSONL patches, followed by an independent Gemini Flash second pass and blind Gemini Pro judging of disagreements.",
+    "One unmistakable printer’s error is corrected and marked in the JSON: at p0223, a period after “said the child.” before a lowercase “a good,” is corrected to a comma.",
+    "Archaic spellings inside quoted seventeenth-century records and Bay Psalm Book verses (such as “grasse,” “onely,” “sunke,” “betwene,” “removèd,” and the printed abbreviation “p. @”) are preserved as printed. Superscript numerals 2–38 in the body refer to the numbered historical notes in the Appendix."
+  ],
+  "keep_hyphens": [
+    "p0082"
+  ],
+  "divisions": [
+    {
+      "at": "p0013",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0017",
+      "kind": "contents"
+    },
+    {
+      "at": "p0253",
+      "kind": "appendix",
+      "title": "Appendix"
+    }
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ]
+}

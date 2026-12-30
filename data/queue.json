@@ -7690,11 +7690,13 @@
    "volumes": 1,
    "ia": "womanofshawmutro00carpiala",
    "images": 280,
-   "status": "in progress",
+   "status": "published",
    "setting": "Boston, Massachusetts",
    "period": "Colonial (17th century)",
    "eligibility": "Checked 2026-12-30: Complete UCal Libraries scan (womanofshawmutro00carpiala, 280 leaves, 400 ppi, _jp2.zip, _djvu.txt, Boston: Little, Brown, 1891). Mid-text sample readable English prose novel. PG (pg_catalog.csv): no match. Wikisource author page links to IA scan only; SE/Faded Page/Online Books Page: no reading edition found. Quoted phrase search ('a kindness rendered not in a spirit of condescension, but betokening'): 0 hits. OL: OL4429633W (1891 only); Hansebooks (2017) POD only. Pre-1914 public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "eight-bells-nisbet",
