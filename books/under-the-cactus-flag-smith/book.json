@@ -1,0 +1,58 @@
+{
+  "id": "under-the-cactus-flag-smith",
+  "version": 1,
+  "date": "2026-12-29",
+  "title": "Under the Cactus Flag",
+  "subtitle": "A Story of Life in Mexico",
+  "short_title": "Under the Cactus Flag",
+  "authors": [
+    {
+      "name": "Nora Archibald Smith",
+      "sort": "Smith, Nora Archibald",
+      "born": 1859,
+      "died": 1934
+    }
+  ],
+  "place": "Boston and New York",
+  "publisher": "Houghton Mifflin Company",
+  "year": 1899,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Mexico and Arizona",
+  "period": "Late nineteenth century",
+  "subjects": [
+    "Mexico",
+    "Arizona",
+    "American teachers",
+    "Sonora",
+    "frontier travel"
+  ],
+  "summary": "Under the Cactus Flag (1899), by the American educator and writer Nora Archibald Smith (1859–1934), follows Mary Annesley, a sixteen-year-old orphan living in Corona, southern California, who travels through Arizona into Sonora, Mexico, to teach in a village school. The novel describes her stagecoach journey, her life with the family of her host, her work as a young teacher, local festivals, political unrest, and her eventual return home.",
+  "source": {
+    "ia_identifier": "undercactusflags00smit",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [0, 9, 10, 319]
+  },
+  "omitted_from_reading": "The front cover, library labels, publisher’s list of books by the author, printed table of contents, list of illustrations, blank leaves, and back cover are preserved in the JSON only.",
+  "keep_hyphens": ["p0040", "p0108", "p0138", "p0229"],
+  "notes_on_text": [
+    "Four unmistakable printer’s errors are corrected in the reading editions and marked [[corr printed|corrected]] in the JSON: “ske” → “she” (p. 30, leaf p0046), “addressd” → “addressed” (p. 65, leaf p0081), “used.” → “used” (p. 98, leaf p0118), and “never.” → “never” (p. 275, leaf p0305).",
+    "Ninety-three leaves (p0017–p0035, p0061–p0088, p0091–p0108, p0111–p0112, p0160, and p0216–p0240) encountered an automated recitation filter during direct Gemini Pro drafting and were drafted via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan (tools/ocr_fallback.py). All 301 non-blank leaves then received an independent Gemini Flash second-pass proofread and blind Gemini Pro adjudication of every disagreement.",
+    "The musical scores on pp. 159–160 (leaves p0185–p0186) and p. 268 (leaf p0298), the Riverside Press device on the title page (p0011), and the two small “round kiss” circles on p. 162 (p0188) are embedded as cropped images alongside the eight full-page photographic plates."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-29",
+      "note": "First publication."
+    }
+  ],
+  "frontispiece": "p0008-1",
+  "divisions": [
+    {"at": "p0006", "kind": "advertisements", "title": "By Miss Nora A. Smith"},
+    {"at": "p0008", "kind": "front", "reading": false, "title": "Frontispiece"},
+    {"at": "p0011", "kind": "titlepage"},
+    {"at": "p0013", "kind": "contents"},
+    {"at": "p0015", "kind": "front", "reading": false, "title": "List of Illustrations"}
+  ]
+}

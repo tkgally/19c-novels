@@ -7502,11 +7502,13 @@
    "volumes": 1,
    "ia": "undercactusflags00smit",
    "images": 320,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-29",
    "setting": "Mexico and Arizona",
    "period": "Late 19th century",
-   "eligibility": "Checked 2026-12-29: IA scan undercactusflags00smit (Boston Public Library, 320 leaves, _jp2.zip + _scandata.xml, Boston: Houghton, Mifflin and Company / Riverside Press, 1899) verified complete through final paragraph and footnote. Project Gutenberg pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, and quoted-phrase search: no free digital reading edition. Open Library OL2343229W (1899)/OL31547786W (2015 Classic Reprint POD); Kessinger 2010 POD and ~1920 Houghton Mifflin reprint from 1899 plates; no reset post-1914 print edition. Pre-1914 satisfies public domain."
+   "eligibility": "Checked 2026-12-29: IA scan undercactusflags00smit (Boston Public Library, 320 leaves, _jp2.zip + _scandata.xml, Boston: Houghton, Mifflin and Company / Riverside Press, 1899) verified complete through final paragraph and footnote. Project Gutenberg pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, and quoted-phrase search: no free digital reading edition. Open Library OL2343229W (1899)/OL31547786W (2015 Classic Reprint POD); Kessinger 2010 POD and ~1920 Houghton Mifflin reprint from 1899 plates; no reset post-1914 print edition. Pre-1914 satisfies public domain.",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "mademoiselle-de-berny-mackie",
