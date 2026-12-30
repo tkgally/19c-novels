@@ -7606,11 +7606,13 @@
    "volumes": 1,
    "ia": "fortunesoffletch00eden",
    "images": 258,
-   "status": "in progress",
+   "status": "published",
    "setting": "Canada and Australia",
    "period": "Mid-19th century",
    "eligibility": "Checked 2026-12-29: Complete UofT Fisher scan (fortunesoffletch00eden, 258 leaves, 350 ppi, _jp2.zip, _orig_jp2.tar, _scandata.xml, London: Society for Promoting Christian Knowledge, 1873), ends cleanly p. 237 'THE END.' + Jas. Truscott & Son imprint + SPCK ads. Original English novel by Charles Henry Eden (1839–1900). PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, quoted-phrase (\"a termination as The Fortunes of the Fletchers\"): 0 hits. OL OL4764055W/OL13788687W (1873). Web: no post-1914 reset edition or free digital reading text. Pre-1914 public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "aenone-kip",
