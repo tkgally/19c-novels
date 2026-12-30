@@ -1,0 +1,130 @@
+{
+ "id": "echo-of-passion-lathrop",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "An Echo of Passion",
+ "subtitle": "",
+ "short_title": "An Echo of Passion",
+ "authors": [
+  {
+   "name": "George Parsons Lathrop",
+   "sort": "Lathrop, George Parsons",
+   "born": 1851,
+   "died": 1898
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1882,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Tanford, New England",
+ "period": "Late 19th century",
+ "subjects": [
+  "New England",
+  "marriage",
+  "temptation",
+  "summer resort"
+ ],
+ "summary": "George Parsons Lathrop’s 1882 novel follows Benjamin Fenn, a young chemist employed by a manufacturing house, and his wife, Ethel, during their first vacation since their marriage five years earlier. Staying at a country boarding-house and hotel in Tanford, New England, Fenn unexpectedly encounters Anice Eulow, a widowed singer whom he had known before his marriage. Over the course of the summer, through walks, drives, a lake excursion, and visits with Anice’s father, Mr. Evans, and other summer guests, Fenn’s revived infatuation tests his loyalty to Ethel and strains both women’s quiet forbearance until a crisis forces him to confront the consequences of his conduct.",
+ "source": {
+  "ia_identifier": "echoofpassion00lath",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   257
+  ]
+ },
+ "ornaments": [
+  "p0007-1"
+ ],
+ "omitted_from_reading": "The title-page verso copyright notice (p0008) is in the JSON only; sixteen pages of publisher’s advertisements following the novel (p0235–p0250) were not transcribed.",
+ "notes_on_text": [
+  "During primary drafting, automated recitation filters blocked direct full-page output on 108 of the 228 leaves (p0034, p0057–p0081, p0097–p0106, p0108–p0131, p0138–p0156, p0158, p0165, p0177, p0186–p0206, p0208, p0212, p0215, p0222, and p0227). Those pages were drafted via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan images (tools/ocr_fallback.py), and all 228 leaves were then independently proofread by Gemini Flash and judged by Gemini Pro.",
+  "Original 1882 American spellings and hyphenations (including “traveling”, “neighboring”, “parlor”, “color”, “Good-by!”, “to-day”, “every-day”, “sea-coast”, and “farm-house”) and period punctuation (including the printed false start “physi— physiological” on p0010 and “tooted” on p0069) are preserved as printed. One omitted period confirmed on the scan is marked with [[corr]] (p0161: “[[corr have|have.]] When”). Printed spacing before punctuation and inside contractions (“has n’t”, “That ’s”) is modernized."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright notice"
+  },
+  {
+   "at": "p0009",
+   "kind": "chapter",
+   "title": "I"
+  },
+  {
+   "at": "p0030",
+   "kind": "chapter",
+   "title": "II"
+  },
+  {
+   "at": "p0048",
+   "kind": "chapter",
+   "title": "III"
+  },
+  {
+   "at": "p0061",
+   "kind": "chapter",
+   "title": "IV"
+  },
+  {
+   "at": "p0084",
+   "kind": "chapter",
+   "title": "V"
+  },
+  {
+   "at": "p0120",
+   "kind": "chapter",
+   "title": "VI"
+  },
+  {
+   "at": "p0136",
+   "kind": "chapter",
+   "title": "VII"
+  },
+  {
+   "at": "p0151",
+   "kind": "chapter",
+   "title": "VIII"
+  },
+  {
+   "at": "p0176",
+   "kind": "chapter",
+   "title": "IX"
+  },
+  {
+   "at": "p0190",
+   "kind": "chapter",
+   "title": "X"
+  },
+  {
+   "at": "p0200",
+   "kind": "chapter",
+   "title": "XI"
+  },
+  {
+   "at": "p0207",
+   "kind": "chapter",
+   "title": "XII"
+  },
+  {
+   "at": "p0220",
+   "kind": "chapter",
+   "title": "XIII"
+  }
+ ]
+}

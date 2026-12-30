@@ -7536,11 +7536,13 @@
    "volumes": 1,
    "ia": "echoofpassion00lath",
    "images": 258,
-   "status": "in progress",
+   "status": "published",
    "setting": "Tanford, New England",
    "period": "Late 19th century",
    "eligibility": "Checked 2026-12-29: Complete BPL scan (echoofpassion00lath, 258 leaves, 360 ppi, _jp2.zip, _scandata.xml, Boston: Houghton Mifflin, 1882), text ends cleanly p. 230 (\"Good-by!\") + publisher ads. Original English novel (first serialized 1882). PG pg_catalog.csv: no match. Standard Ebooks, Faded Page, quoted-phrase (\"conquest over herself\" \"An Echo of Passion\" \"Lathrop\"): 0 hits. Wikisource Author:George_Parsons_Lathrop lists title unlinked. OL OL5298794W/OL13126716W (1882). Web: only 1882/1884 eds and Kessinger (2010)/Classic Reprint POD. Pre-1914 public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "prey-of-the-gods-marryat",
