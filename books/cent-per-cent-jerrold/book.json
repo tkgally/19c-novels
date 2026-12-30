@@ -1,0 +1,90 @@
+{
+  "id": "cent-per-cent-jerrold",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "Cent per Cent: A Story Written upon a Bill Stamp",
+  "subtitle": "A Story Written upon a Bill Stamp",
+  "short_title": "Cent per Cent",
+  "authors": [
+    {
+      "name": "Blanchard Jerrold",
+      "sort": "Jerrold, Blanchard",
+      "born": 1826,
+      "died": 1884
+    }
+  ],
+  "place": "London",
+  "publisher": "John Camden Hotten",
+  "year": 1869,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "London",
+  "period": "Mid-19th century",
+  "subjects": [
+    "Bill discounting",
+    "Debt",
+    "London",
+    "Victorian finance",
+    "Marriage"
+  ],
+  "summary": "A satirical novel by Blanchard Jerrold (1826–1884), published in London in 1869 with five coloured plates, following the financial ruin of Henry Pursey, a young government clerk married to Miss Mary Caddyson. Introduced by a needy acquaintance named Julius Macfum to the bill discounter Zachariah Moss of “The Bit of Paper,” Henry endorses accommodation bills at ruinous interest. His debts mount until a bailiff enters his home, he flees across the Channel to Boulogne, and he is committed to Whitecross Street debtors’ prison before his father-in-law, Mr. Caddyson, helps him make a fresh start.",
+  "source": {
+    "ia_identifier": "cu31924013488840",
+    "contributor": "Cornell University Library",
+    "hidden_leaves": []
+  },
+  "omitted_from_reading": "The front cover, library bookplates and slips, blank endpapers, half-titles, printed table of contents, list of illustrations, and John Camden Hotten’s trailing publisher’s catalogue (leaves 280–307) are omitted from the reading editions. The half-titles, table of contents, and list of illustrations are kept in the JSON only.",
+  "notes_on_text": [
+    "Twenty-one unmistakable printer’s errors (including “Glaa” for “Glad” on the Whitecross Street plate caption and two missing paragraph-ending stops) are corrected in the text with inline correction notes in the JSON.",
+    "Original printed spellings and dialect forms—including “wont” without an apostrophe, “villany,” “slily,” “timeing,” “flinchin’,” and “unfeelin’”—are preserved as printed.",
+    "On the printed table of contents (leaf 15, folio viii), Chapter XIII is printed as page 205 rather than 235.",
+    "Because 249 body pages triggered an automated recitation filter during direct drafting, those leaves (p0020–p0037, p0041, p0044–p0175, p0178–p0229, p0232–p0259, and p0262–p0279) were initially generated with local Tesseract OCR and proofread against the scan images via JSONL patches by Gemini Pro-tier models, followed by an independent Gemini Flash second pass, blind judging of disagreements, and magnified crop checks of flagged words."
+  ],
+  "frontispiece": "p0009-1",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0006",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0009",
+      "kind": "front",
+      "reading": false,
+      "title": "Frontispiece"
+    },
+    {
+      "at": "p0010",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0012",
+      "kind": "preface",
+      "title": "Publisher’s Note"
+    },
+    {
+      "at": "p0014",
+      "kind": "contents"
+    },
+    {
+      "at": "p0016",
+      "kind": "front",
+      "reading": false,
+      "title": "Illustrations"
+    },
+    {
+      "at": "p0018",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    }
+  ]
+}

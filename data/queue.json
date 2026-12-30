@@ -7644,10 +7644,12 @@
    "volumes": 1,
    "ia": "cu31924013488840",
    "images": 312,
-   "status": "in progress",
+   "status": "published",
    "setting": "London",
    "period": "Mid-19th century",
-   "eligibility": "Checked 2026-12-29: Complete Cornell scan (cu31924013488840, 312 leaves, 300 ppi, _jp2.zip, _scandata.xml, London: J. C. Hotten, 1869, with coloured illustrations), ends cleanly through 'THE END.' + Hotten ads. PG: no match. Wikisource external scan link only; Online Books Page HathiTrust page images only; Forgotten Books (2016) POD only; OL OL5839591W (1869)/OL10469586W (1871). Pre-1914 public domain."
+   "eligibility": "Checked 2026-12-29: Complete Cornell scan (cu31924013488840, 312 leaves, 300 ppi, _jp2.zip, _scandata.xml, London: J. C. Hotten, 1869, with coloured illustrations), ends cleanly through 'THE END.' + Hotten ads. PG: no match. Wikisource external scan link only; Online Books Page HathiTrust page images only; Forgotten Books (2016) POD only; OL OL5839591W (1869)/OL10469586W (1871). Pre-1914 public domain.",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "witch-of-new-england-mccall",
