@@ -7459,11 +7459,13 @@
    "volumes": 1,
    "ia": "openquestionnove00demi_1",
    "images": 290,
-   "status": "in progress",
+   "status": "published",
    "setting": "Italy",
    "period": "1870s",
    "eligibility": "Checked 2026-12-29: IA scan openquestionnove00demi_1 (Fisher - University of Toronto, 290 leaves, _jp2.zip + _orig_jp2.tar, New York: D. Appleton and Company, 1893; first pub. 1873) verified complete through CHAPTER LIV CONCLUSION and 'END.' before Appleton ads; readable English novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match; other De Mille titles only), Standard Ebooks (Strange Manuscript only), English Wikisource, Faded Page, and quoted-phrase search (\"Mordaunt sighed. The thought of her loving and tender nature\"): no free digital reading edition. Open Library and web search: only POD reprints (9783743356931, Hansebooks), no reset post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "a-rebellion-reville",

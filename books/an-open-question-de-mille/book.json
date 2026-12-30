@@ -1,0 +1,134 @@
+{
+  "id": "an-open-question-de-mille",
+  "version": 1,
+  "date": "2026-12-29",
+  "title": "An Open Question: A Novel",
+  "subtitle": "",
+  "short_title": "An Open Question",
+  "authors": [
+    {
+      "name": "James De Mille",
+      "sort": "De Mille, James",
+      "born": 1833,
+      "died": 1880
+    }
+  ],
+  "place": "New York",
+  "publisher": "D. Appleton and Company",
+  "year": 1893,
+  "volumes": 1,
+  "edition_statement": "Illustrated by Alfred Fredericks (copyright 1872; first published 1873)",
+  "setting": "Paris, Switzerland, England, and Rome",
+  "period": "1870s",
+  "subjects": [
+    "mystery",
+    "catacombs",
+    "hidden treasure",
+    "inheritance",
+    "mistaken identity",
+    "Rome",
+    "Paris"
+  ],
+  "summary": "James De Mille (1833–1880), a Canadian professor and novelist, first published An Open Question in 1873; this text follows D. Appleton and Company’s 1893 printing, illustrated by Alfred Fredericks. Set in Paris, Villeneuve in Switzerland, England, and Rome in the 1870s, the story begins when Dr. Basil Blake meets an Irish physician, Dr. Phelim O’Rourke, who claims to hold a monk’s manuscript describing treasure hidden in the Roman Catacombs. Alongside that search, Blake becomes entangled in the death of an English invalid, Hennigar Wyverne, a mysterious nun seen in Paris, disputed inheritances, impersonations, and the fate of Wyverne’s daughter and ward. Two leaves missing from the primary 1893 scan (pages 48–49 and 132–133) are supplied from the publisher’s identical-plate 1873 printing.",
+  "source": {
+    "ia_identifier": "openquestionnove00demi_1",
+    "contributor": "Fisher - University of Toronto",
+    "hidden_leaves": [
+      0,
+      289
+    ],
+    "extra_leaves": {
+      "p1048": {
+        "ia_identifier": "openquestionnove00demi",
+        "n": 69
+      },
+      "p1049": {
+        "ia_identifier": "openquestionnove00demi",
+        "n": 70
+      },
+      "p1132": {
+        "ia_identifier": "openquestionnove00demi",
+        "n": 173
+      },
+      "p1133": {
+        "ia_identifier": "openquestionnove00demi",
+        "n": 174
+      }
+    },
+    "items": [
+      {
+        "ia_identifier": "openquestionnove00demi_1",
+        "first_leaf": "p0000",
+        "hidden_leaves": [
+          0,
+          289
+        ],
+        "label": "1893 printing"
+      },
+      {
+        "ia_identifier": "openquestionnove00demi",
+        "first_leaf": "p1048",
+        "hidden_leaves": [],
+        "label": "Pages 48–49 (1873)"
+      },
+      {
+        "ia_identifier": "openquestionnove00demi",
+        "first_leaf": "p1132",
+        "hidden_leaves": [],
+        "label": "Pages 132–133 (1873)"
+      }
+    ]
+  },
+  "frontispiece": "p0008-1",
+  "leaf_order": [
+    [
+      "p0069",
+      "p1048",
+      "p1049",
+      "p0070"
+    ],
+    [
+      "p0171",
+      "p1132",
+      "p1133",
+      "p0172"
+    ]
+  ],
+  "divisions": [
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Frontispiece"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0011",
+      "kind": "contents"
+    },
+    {
+      "at": "p0281",
+      "kind": "advertisements"
+    }
+  ],
+  "omitted_from_reading": "The front cover, the frontispiece leaf before the title page (placed after the title page in the reading editions), the printed table of contents, and the publisher’s advertisements at the end are in the JSON only.",
+  "notes_on_text": [
+    "Two leaves missing from the primary 1893 University of Toronto scan (pages 48–49 and 132–133) were supplied from the publisher’s identical-plate 1873 University of Toronto scan (openquestionnove00demi, leaves 69–70 and 173–174).",
+    "Nine unmistakable printer’s errors are corrected in the reading editions and marked [[corr printed|corrected]] in the JSON: prayimiuintly → prayiminintly (p0023), way → way. (p0031), furious → furious. (p0038), away. → away, (p0211), Gywn → Gwyn (p0217), begininng → beginning (p0246), horrified → horrified. (p0255), this. → this, (p0260), and al. → all (p1133).",
+    "Two hundred thirty-five pages blocked by an automated recitation filter during direct drafting were transcribed via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan images, then independently proofread by Gemini Flash, and blind-judged by Gemini Pro where the two passes differed.",
+    "Non-standard and dialect spellings (such as Dr. O’Rourke’s Irish brogue) are preserved as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-29",
+      "note": "First publication."
+    }
+  ],
+  "keep_hyphens": [
+    "p0197"
+  ]
+}
