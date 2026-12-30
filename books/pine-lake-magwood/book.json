@@ -1,0 +1,51 @@
+{
+ "id": "pine-lake-magwood",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Pine Lake",
+ "subtitle": "A Story of Northern Ontario",
+ "short_title": "Pine Lake",
+ "authors": [
+  {
+   "name": "Millie Magwood",
+   "sort": "Magwood, Millie"
+  }
+ ],
+ "place": "Toronto",
+ "publisher": "William Briggs",
+ "year": 1901,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Northern Ontario, Canada",
+ "period": "Late 19th century",
+ "subjects": [
+  "Northern Ontario",
+  "rural schoolteachers",
+  "temperance",
+  "small-town life",
+  "Canadian fiction"
+ ],
+ "summary": "Set in a small rural community in northern Ontario in the late nineteenth century, Millie Magwood’s 1901 novel follows a seventeen-year-old schoolteacher, Daisy Murphy, as she leaves her parents’ farm to take charge of the school at Pine Lake. Boarding with a Scottish-Canadian farming family, she becomes involved in the village’s daily life, church gatherings, holiday entertainments, and temperance work, while confronting the local liquor trade and navigating her friendship with Angus McIvan. A sequel, The Year That Followed, appeared in 1907.",
+ "source": {
+  "ia_identifier": "pinelakestoryofn00magw",
+  "contributor": "Fisher - University of Toronto",
+  "hidden_leaves": [0, 211]
+ },
+ "omitted_from_reading": "The front cover, the endpapers, the Internet Archive notice, the blank flyleaves, and the back cover are omitted from the reading editions.",
+ "notes_on_text": [
+  "One unmistakable printer’s error is corrected in the text and marked in the JSON: on p. 135, an opening single quotation mark is printed where a double quotation mark belongs (‘There’s → “There’s)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  }
+ ]
+}
