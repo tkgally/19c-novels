@@ -7762,11 +7762,13 @@
    "volumes": 1,
    "ia": "wooingwarringinw00kirkuoft",
    "images": 304,
-   "status": "in progress",
+   "status": "published",
    "setting": "Kentucky frontier",
    "period": "Late 18th century (frontier Kentucky)",
    "eligibility": "Checked 2026-12-30: original English frontier romance published in 1860 (New York: Derby & Jackson / Louisville: F. A. Crump; pseud. “Se De Kay”). Complete, readable 500 ppi Robarts (University of Toronto) scan on IA (wooingwarringinw00kirkuoft_jp2.zip, 304 images; _djvu.txt runs continuously from title page and “To the Reader” through “THE END.”; note _scandata.xml is malformed XML on IA so contact sheets should be checked thoroughly). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or Google quoted-phrase search (“encamps about the house the angelic hosts of Love, Content, and Hope”). Open Library (OL7874333W, OL15697084W, OL13809161W) and web search show only 1860 editions and Creative Media Partners POD scan replicas (2018, 2023); no post-1914 reset print edition or free digital reading text. Published before 1914 (Rule 5 met).",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "saint-leger-kimball",
@@ -7793,6 +7795,71 @@
    "setting": "Southern United States (Mississippi)",
    "period": "Mid-19th century (Civil War era)",
    "eligibility": "Checked 2026-12-30: original English novel published in 1868 (Philadelphia: J. B. Lippincott & Co.). Complete, readable 300 ppi Cornell University Library scan on IA (cu31924022250413_jp2.zip, 368 images; _scandata.xml shows 368 leaves, zero Delete leaves, zero hidden leaves, zero pagination gaps; _djvu.txt runs through p. 354 conclusion). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or Google quoted-phrase search (“Before my body shall be laid by hers my love shall have urged”). Open Library (OL7676226W) shows only the 1868 Lippincott edition and a 1970 Wright American Fiction microform (OL15162389M); web search shows only Kessinger / Forgotten Books / Creative Media Partners POD scan replicas, no post-1914 reset print edition or free digital reading text. John Saunders Holt (1826–1886) died >70 years ago (Rule 5 met)."
+  },
+  {
+   "slug": "his-jewels-anonymous",
+   "title": "His Jewels; or, A Story of New England in War Time",
+   "author": "Anonymous",
+   "year": 1868,
+   "volumes": 1,
+   "ia": "hisjewelsorstory00cong",
+   "images": 302,
+   "status": "queued",
+   "setting": "New England",
+   "period": "American Civil War",
+   "eligibility": "Checked 2026-12-30: IA scan hisjewelsorstory00cong (Library of Congress, 302 leaves, 300 ppi, _jp2.zip 66.3 MB + _scandata.xml, Boston: Cong. Sabbath-school and Publishing Society, 1868) verified complete through final paragraph on p. 281 ('in the day when he maketh up His Jewels, you shall be His!'). Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, and quoted-phrase web search: no free digital reading edition. Open Library OL17697323W / OL32860161W: no post-1914 print edition. English novel, pre-1914 satisfies public domain."
+  },
+  {
+   "slug": "isidra-steell",
+   "title": "Isidra",
+   "author": "Willis Steell",
+   "year": 1883,
+   "volumes": 1,
+   "ia": "isidra00stee",
+   "images": 280,
+   "status": "queued",
+   "setting": "Morelia, Mexico",
+   "period": "1860s",
+   "eligibility": "Checked 2026-12-30: IA scan isidra00stee (Boston Public Library, 280 leaves, 360 ppi, _jp2.zip 104.2 MB + _scandata.xml, Boston: Ticknor and Company, 1883) verified complete through final paragraph on p. 271 ('Isidra fell upon the ground, face downward.') and Rockwell and Churchill presswork line. Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, and quoted-phrase web search ('Prieto turned pale through his yellow skin'): no free digital reading edition. Open Library OL6672017W: 1883 (Ticknor and Company), 1888 (Ticknor), and a 1970 Wright American Fiction microfilm record (OL17519978M, Research Publications, 35mm reel — not a print edition); no reset post-1914 print edition. English novel, pre-1914 satisfies public domain."
+  },
+  {
+   "slug": "petrie-estate-brown",
+   "title": "The Petrie Estate",
+   "author": "Helen Dawes Brown",
+   "year": 1893,
+   "volumes": 1,
+   "ia": "petrieestate00brow",
+   "images": 330,
+   "status": "queued",
+   "setting": "United States",
+   "period": "Late 19th century",
+   "eligibility": "Checked 2026-12-30: IA scan petrieestate00brow (Boston Public Library, 330 leaves, 500 ppi, _jp2.zip 160.4 MB + _scandata.xml, Boston and New York: Houghton, Mifflin, 1893) verified complete through final paragraph on p. 316 ('No, I am selfish. It is my future she faces. Come, love.'). Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, and quoted-phrase web search ('she had supposed that her moral education was complete'): no free digital reading edition. Open Library OL5030260W / OL249184W: no post-1914 reset print edition (only Hansebooks POD scan replica found in web search). English novel, pre-1914 satisfies public domain."
+  },
+  {
+   "slug": "hundred-days-pemberton",
+   "title": "The Hundred Days",
+   "author": "Max Pemberton",
+   "year": 1905,
+   "volumes": 1,
+   "ia": "hundreddays00pemb",
+   "images": 378,
+   "status": "queued",
+   "setting": "France",
+   "period": "1815 (Napoleonic Hundred Days)",
+   "eligibility": "Checked 2026-12-30: IA scan hundreddays00pemb (Fisher - University of Toronto, 378 leaves, 350 ppi, _jp2.zip 175.7 MB + _scandata.xml, Toronto: Copp, Clark / London: Cassell, 1905) verified complete through 'THE END.' on p. 344 and Cassell printer's colophon. Project Gutenberg pg_catalog.csv, Standard Ebooks, Faded Page, and quoted-phrase web search ('ridden to the capital with the Count of Foix'): no free digital reading edition. English Wikisource API hit 'The Hundred Days' is George Robert Russell's 1858 Atlantic Monthly article, not this novel. Open Library OL6922471W / OL37515495W: no post-1914 print edition. English novel, pre-1914 satisfies public domain."
+  },
+  {
+   "slug": "in-the-shadow-of-islam-vaka",
+   "title": "In the Shadow of Islam",
+   "author": "Demetra Vaka",
+   "year": 1911,
+   "volumes": 1,
+   "ia": "inshadowofislam00vaka",
+   "images": 356,
+   "status": "queued",
+   "setting": "Constantinople, Ottoman Empire",
+   "period": "Early 20th century",
+   "eligibility": "Checked 2026-12-30: IA scan inshadowofislam00vaka (Boston Public Library, 356 leaves, 360 ppi, _jp2.zip 169.4 MB + _scandata.xml, Boston and New York: Houghton Mifflin Company, 1911) verified complete through 'THE END' and Riverside Press colophon (followed by publisher advertisements). Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, and quoted-phrase web search ('wished to see some other man encounter her brain'): no free digital reading edition. Open Library OL845665W / OL10616692W / OL37664086W: only POD scan replicas after 1914 (Creative Media Partners 2023, Leopold Classic Library), no reset post-1914 print edition. English novel, pre-1914 satisfies public domain."
   }
  ],
  "rejected": [
@@ -9426,6 +9493,69 @@
    "year": 1861,
    "ia": "trumpsnovel00curt",
    "why": "Free digital reading edition on Project Gutenberg (#15498)."
+  },
+  {
+   "title": "The Crystal Button: or, Adventures of Paul Prognosis in the Forty-Ninth Century",
+   "author": "Chauncey Thomas",
+   "year": 1891,
+   "ia": "crystalbuttonora00thom_0",
+   "why": "Free digital reading edition on Project Gutenberg Australia (ebooks08/0800121h.html); also reset print edition by Gregg Press (1975)."
+  },
+  {
+   "title": "Dr. Nikola's Experiment",
+   "author": "Guy Boothby",
+   "year": 1899,
+   "ia": "drnikolasexperim00boot",
+   "why": "Free digital reading edition on Project Gutenberg Australia (ebooks02/0200611h.html), linked from The Online Books Page."
+  },
+  {
+   "title": "A Soldier of Virginia",
+   "author": "Burton Egbert Stevenson",
+   "year": 1901,
+   "ia": "soldierofvirgini00stev",
+   "why": "Free digital reading edition on Project Gutenberg (#10094)."
+  },
+  {
+   "title": "A Prairie Courtship",
+   "author": "Harold Bindloss",
+   "year": 1910,
+   "ia": "P003374",
+   "why": "Free digital reading edition on Project Gutenberg (#38723)."
+  },
+  {
+   "title": "The Mistress of Bonaventure",
+   "author": "Harold Bindloss",
+   "year": 1903,
+   "ia": "P002663",
+   "why": "Free digital reading edition on Project Gutenberg (#38144)."
+  },
+  {
+   "title": "Law of the North",
+   "author": "Samuel Alexander White",
+   "year": 1913,
+   "ia": "P003961",
+   "why": "Free digital reading edition on Project Gutenberg (#41962)."
+  },
+  {
+   "title": "Tom Grogan",
+   "author": "Francis Hopkinson Smith",
+   "year": 1896,
+   "ia": "tomgrogan00smit_0",
+   "why": "Free digital reading edition on Project Gutenberg (#850)."
+  },
+  {
+   "title": "The Brock Family",
+   "author": "M. J. Frank",
+   "year": 1890,
+   "ia": "P001893",
+   "why": "No _jp2.zip or _jp2.tar on IA (only low-resolution P001893_images.zip, 10.3 MB)."
+  },
+  {
+   "title": "The Blindness of Virtue",
+   "author": "Cosmo Hamilton",
+   "year": 1912,
+   "ia": "blindnessofvirtu00hami_0",
+   "why": "Open Library OL24914127W records a post-1914 print edition (Little, Brown, 1924)."
   }
  ]
 }
