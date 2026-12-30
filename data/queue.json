@@ -7802,11 +7802,13 @@
    "volumes": 1,
    "ia": "cu31924022250413",
    "images": 368,
-   "status": "in progress",
+   "status": "published",
    "setting": "Southern United States (Mississippi)",
    "period": "Mid-19th century (Civil War era)",
    "eligibility": "Checked 2026-12-30: original English novel published in 1868 (Philadelphia: J. B. Lippincott & Co.). Complete, readable 300 ppi Cornell University Library scan on IA (cu31924022250413_jp2.zip, 368 images; _scandata.xml shows 368 leaves, zero Delete leaves, zero hidden leaves, zero pagination gaps; _djvu.txt runs through p. 354 conclusion). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource, Faded Page, Online Books Page, or Google quoted-phrase search (“Before my body shall be laid by hers my love shall have urged”). Open Library (OL7676226W) shows only the 1868 Lippincott edition and a 1970 Wright American Fiction microform (OL15162389M); web search shows only Kessinger / Forgotten Books / Creative Media Partners POD scan replicas, no post-1914 reset print edition or free digital reading text. John Saunders Holt (1826–1886) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "his-jewels-anonymous",

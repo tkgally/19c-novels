@@ -1,0 +1,70 @@
+{
+  "id": "abraham-page-esq-holt",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "Abraham Page, Esq.",
+  "subtitle": "A Novel",
+  "short_title": "Abraham Page, Esq.",
+  "authors": [
+    {
+      "name": "John Saunders Holt",
+      "sort": "Holt, John Saunders",
+      "born": 1826,
+      "died": 1886
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "J. B. Lippincott & Co.",
+  "year": 1868,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Mississippi, United States",
+  "period": "1800s–1860s",
+  "subjects": [
+    "Mississippi",
+    "Southern United States",
+    "lawyers",
+    "American Civil War",
+    "social commentary"
+  ],
+  "summary": "Published in 1868 by the Mississippi writer and lawyer John Saunders Holt (1826–1886), Abraham Page, Esq. is presented as the posthumous manuscript of an elderly Southern lawyer, edited with a preface by his executor, John Capelsay of Natchez. Across thirty-two chapters, Page looks back on his childhood, schooling, legal practice, friends, marriage, and neighbors in nineteenth-century Mississippi, mixing personal recollection with reflections on dueling, religion, education, manners, and politics. The closing chapters turn to the American Civil War and the author’s final days.",
+  "source": {
+    "ia_identifier": "cu31924022250413",
+    "contributor": "Cornell University Library",
+    "hidden_leaves": []
+  },
+  "omitted_from_reading": "The front and back covers, library bookplates, blank endpapers, and the printed table of contents are in the JSON only (the printed contents are replaced by the generated table of contents).",
+  "notes_on_text": [
+    "Eleven unmistakable printer’s errors in the 1868 Lippincott edition are corrected and marked in the JSON (including turned letters such as “congregatiou,” “auy,” and “loug,” a wrong sort “be” for “he” on p. 155, a dropped period on p. 333, and two mis-set or dropped opening quotation marks on pp. 263–264). Dialect renderings in dialogue (such as “mis-tuss,” “pertect,” and “lecturin’”) and period spellings are retained as printed.",
+    "The title page (p. [1]) serves as the cover image because the outer cloth cover carries no readable title. The J. B. Lippincott & Co. publisher’s device on the title page is included as an inline image."
+  ],
+  "keep_hyphens": [
+    "p0221"
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0006",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0008",
+      "kind": "contents"
+    },
+    {
+      "at": "p0010",
+      "kind": "preface",
+      "title": "Preface, by Mr. Page’s Executor"
+    },
+    {
+      "at": "p0020",
+      "kind": "chapter"
+    }
+  ]
+}
