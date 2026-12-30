@@ -1,0 +1,79 @@
+{
+  "id": "soldier-of-valley-forge-stephens",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "A Soldier of Valley Forge",
+  "subtitle": "A Romance of the American Revolution",
+  "short_title": "A Soldier of Valley Forge",
+  "authors": [
+    {
+      "name": "Robert Neilson Stephens",
+      "sort": "Stephens, Robert Neilson",
+      "born": 1867,
+      "died": 1906
+    },
+    {
+      "name": "Theodore Goodridge Roberts",
+      "sort": "Roberts, Theodore Goodridge",
+      "born": 1877,
+      "died": 1953
+    }
+  ],
+  "place": "Boston",
+  "publisher": "L. C. Page & Company",
+  "year": 1911,
+  "volumes": 1,
+  "edition_statement": "First impression, April 1911",
+  "setting": "New England, Philadelphia, Valley Forge, and New York",
+  "period": "American Revolution (1775–1781)",
+  "subjects": [
+    "American Revolution",
+    "Valley Forge",
+    "Battle of Monmouth",
+    "historical fiction"
+  ],
+  "summary": "Published in 1911 by Robert Neilson Stephens (1867–1906) and Theodore Goodridge Roberts (1877–1953), who appears on the title page as “G. E. Theodore Roberts,” this novel follows David Wharton, a young Massachusetts farmer, from the outbreak of the American Revolution in 1775 to the news of Yorktown in 1781. David loves Anne Bradford, the daughter of a wealthy Boston Tory merchant, while navigating the divided loyalties of her brother Barnabas and the courteous rivalry of British Major George Temple. As a Continental officer, David fights in New England, travels under flag of truce into British-occupied Philadelphia, meets General Washington at Valley Forge, and takes part in the campaign leading to the Battle of Monmouth. This digital edition is transcribed from the 1911 L. C. Page & Company first impression.",
+  "source": {
+    "ia_identifier": "soldierofvalleyf00step",
+    "contributor": "Fisher - University of Toronto",
+    "hidden_leaves": [0, 365]
+  },
+  "omitted_from_reading": "The frontispiece plate, copyright page, and printed table of contents are in the JSON only.",
+  "keep_hyphens": [
+    "p0143"
+  ],
+  "notes_on_text": [
+    "The title page prints the second author’s name as “G. E. Theodore Roberts”; library catalogues and this edition’s metadata use “Theodore Goodridge Roberts” (1877–1953).",
+    "The full-colour frontispiece painting by Frank T. Merrill (with the caption printed on the facing tissue guard, “He trembled, but stood motionless” (See page 121)) is preserved in the JSON record.",
+    "Three hundred and six pages (p0037–p0342) were drafted using local Tesseract OCR with Gemini Pro visual corrections against the scan after automated recitation blocks during direct drafting, then independently checked letter by letter in the Gemini Flash second pass.",
+    "American and period spellings printed in the book (such as “gray,” “to-morrow,” “marvelled,” and “prophesying”) are retained as printed. Four unmistakable printer’s errors are corrected and marked: a missing closing quotation mark on p0192 (“exchange.”), “oftened” for “often” on p0231, “Briitsh” for “British” on p0282, and “Barnbaas” for “Barnabas” on p0303."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false
+    },
+    {
+      "at": "p0011",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0012",
+      "kind": "front",
+      "reading": false
+    },
+    {
+      "at": "p0013",
+      "kind": "contents",
+      "reading": false
+    }
+  ]
+}

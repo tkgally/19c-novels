@@ -7736,11 +7736,13 @@
    "volumes": 1,
    "ia": "soldierofvalleyf00step",
    "images": 366,
-   "status": "in progress",
+   "status": "published",
    "setting": "Valley Forge, Pennsylvania",
    "period": "American Revolution (late 18th century)",
    "eligibility": "Checked 2026-12-30: Complete Fisher / University of Toronto scan (soldierofvalleyf00step, 366 leaves, 500 ppi, _jp2.zip, _scandata.xml, _djvu.txt, Boston: L. C. Page, 1911). Mid-text sample readable English prose novel. PG (pg_catalog.csv): no match. Wikisource/SE/Faded Page/Online Books Page: no reading edition found. Quoted phrase search ('he wondered where was the feeling of unlimited strength' 'Valley Forge'): 0 hits. OL: OL1796846W (1911 only); OL27028695W (2021) is microform only. Pre-1914 public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "strive-and-thrive-howitt",
