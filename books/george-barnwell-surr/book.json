@@ -1,0 +1,92 @@
+{
+  "id": "george-barnwell-surr",
+  "version": 1,
+  "date": "2026-12-29",
+  "title": "George Barnwell",
+  "subtitle": "A Novel",
+  "short_title": "George Barnwell",
+  "authors": [
+    {
+      "name": "T. S. Surr",
+      "sort": "Surr, T. S.",
+      "born": 1770,
+      "died": 1847
+    }
+  ],
+  "place": "Boston",
+  "publisher": "N. H. Whitaker",
+  "year": 1828,
+  "volumes": 2,
+  "edition_statement": "Complete in two volumes (bound in one); first published 1798",
+  "setting": "England",
+  "period": "18th century",
+  "subjects": [
+    "London",
+    "mercantile life",
+    "deception",
+    "crime"
+  ],
+  "summary": "Thomas Skinner Surr (1770–1847) was an English novelist who adapted the story of George Lillo’s 1731 tragedy The London Merchant into prose fiction. Set in eighteenth-century England, chiefly in London and at country estates and seaside towns, the novel follows George Barnwell, the orphaned son of a clergyman placed under the care of his uncle and a London merchant, Mr. Emery. Drawn away from his family and his attachment to Maria by the scheming Milwood and the Italian adventurer Zelotti, Barnwell is led into secrecy, forgery, and crime. Originally published in 1798, this edition follows the 1828 Boston printing in two volumes bound as one.",
+  "source": {
+    "ia_identifier": "georgebarnwellno00surr",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [
+      0,
+      197,
+      198,
+      299,
+      300,
+      401
+    ]
+  },
+  "omitted_from_reading": "The title page of Volume II is preserved in the JSON only.",
+  "notes_on_text": [
+    "Thirteen unmistakable printer’s errors are corrected in the text and marked [[corr]] in the JSON (including transposed or wrong-sort letters, missing full stops, and a turned letter).",
+    "On Volume II, p. 146 (leaf p0348), two words partially obscured by show-through and an ink mark are supplied from context as [[supplied present]] and [[supplied as a]] in the JSON and shown plainly in the reading editions.",
+    "The original two volumes are bound in one in the Boston Public Library copy (Boston: N. H. Whitaker, 1828) and are presented here as a single digital volume divided into Volume I and Volume II, keeping each volume’s own chapter numbering.",
+    "Both volumes’ scan files include one pair of zoomed-out camera retakes marked Delete in the Internet Archive scandata (leaves 197–198 and 299–300), which are omitted from the transcription.",
+    "Transcribed from the scan by Gemini Pro and proofread independently by Gemini Flash (zero recitation-filter fallbacks), with disagreements judged blindly by a separate Gemini Pro pass and spot-checked against magnified scan crops."
+  ],
+  "keep_hyphens": [
+    "p0355"
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-29",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "preface",
+      "title": "Advertisement"
+    },
+    {
+      "at": "p0010",
+      "kind": "preface",
+      "title": "Prefatory Dialogue"
+    },
+    {
+      "at": "p0201",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume II)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0013",
+      "title": "Volume I"
+    },
+    {
+      "before": "p0203",
+      "title": "Volume II"
+    }
+  ]
+}
