@@ -1,0 +1,51 @@
+{
+  "id": "tom-pippins-wedding-pullen",
+  "version": 1,
+  "date": "2026-12-29",
+  "title": "Tom Pippin’s Wedding",
+  "subtitle": "A Novel",
+  "short_title": "Tom Pippin’s Wedding",
+  "authors": [
+    {
+      "name": "Henry William Pullen",
+      "sort": "Pullen, Henry William",
+      "born": 1836,
+      "died": 1903
+    }
+  ],
+  "place": "Philadelphia",
+  "publisher": "J. B. Lippincott & Co.",
+  "year": 1871,
+  "volumes": 1,
+  "setting": "England",
+  "period": "Mid-19th century",
+  "subjects": [
+    "English boarding schools",
+    "cathedral towns",
+    "satire",
+    "marriage"
+  ],
+  "summary": "A satirical novel by Henry William Pullen (1836–1903), an English clergyman and schoolmaster best known for his pamphlet The Fight at Dame Europa’s School (1871). Set in mid-nineteenth-century England around the cathedral town of Dumplington, the story alternates between the harsh boarding school run by the Reverend Mr. Goggs and the aristocratic household of the Earl of Appletree, whose nephew Tom Pippin is pressed into an unwilling marriage with a wealthy heiress.",
+  "source": {
+    "ia_identifier": "tompippinsweddin00pull",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": [0, 231, 232, 233, 234, 235]
+  },
+  "omitted_from_reading": "The front and back covers, library markings, blank leaves, and printed table of contents are in the JSON only.",
+  "notes_on_text": [
+    "The title page prints the novel anonymously as “By the Author of ‘The Fight at Dame Europa’s School’”; the author’s name, Henry William Pullen, is added in manuscript on the title page of the scanned copy and supplied here in the edition metadata.",
+    "The scanned volume is the 1871 Philadelphia edition published by J. B. Lippincott & Co., which uses American spellings (such as “honor”, “favor”, and “travelers”) throughout.",
+    "Because 150 pages (p0057–p0131, p0137–p0182, p0193–p0206, and p0211–p0225) triggered an automated recitation filter during initial drafting, their first-pass text was produced with local Tesseract OCR and corrected against the page scans by Gemini Pro via JSONL patches, followed by independent Gemini Flash second-pass proofreading of every page."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-29",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0005", "kind": "titlepage"},
+    {"at": "p0007", "kind": "contents"}
+  ]
+}

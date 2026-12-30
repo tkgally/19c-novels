@@ -7563,11 +7563,13 @@
    "volumes": 1,
    "ia": "tompippinsweddin00pull",
    "images": 234,
-   "status": "in progress",
+   "status": "published",
    "setting": "England",
    "period": "Mid-19th century",
    "eligibility": "Checked 2026-12-29: Complete UC scan (tompippinsweddin00pull, 234 leaves, 400 ppi, _jp2.zip, _scandata.xml, Philadelphia: J. B. Lippincott & Co., 1871), text ends cleanly p. 223 'THE END.'. Original English novel by Henry William Pullen (1836–1903). PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, quoted-phrase (\"ugliness in man or woman shall be no more counted as a crime\" \"Tom Pippin\"): 0 hits. OL OL15254395W (1871). Web: only British Library Historical Print Editions (2011), Classic Reprint (2015), Hansebooks (2017) POD replicas. Pre-1914 public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "pine-lake-magwood",
