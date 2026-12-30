@@ -26,6 +26,9 @@ Running log of periodic stratified sampled re-transcription audits across publis
 | `audit-023` | 2026-12-26 | `audit-023-2026-12-26` | 311 | 60 pp. (12 books × 5) | 11,520 | 12 (0 reader-visible word/spelling; 1 unmarked `[[corr]]`, 3 punct, 8 italic boundaries) | 7 | **1.04** (0.18–2.12) | Pro (60 pp.) |
 | `audit-024` | 2026-12-26 | `audit-024-2026-12-26` | 311 | 60 pp. (12 books × 5) | 13,072 | 2 (0 reader-visible word/spelling; 2 unmarked original-print punct `[[corr]]`) | 2 | **0.15** (0.00–0.55) | Pro (60 pp.) |
 | `audit-025` | 2026-12-27 | `audit-025-2026-12-27` | 324 | 60 pp. (12 books × 5) | 12,068 | 10 (0 reader-visible word/letter/spelling; 2 JSON-only `[[corr]]`, 2 punct/hyphen, 4 italics, 2 `[[cont]]`) | 14 | **0.83** (0.25–1.70) | Pro (60 pp.) + Flash paired (60 pp.) |
+| `audit-027` | 2026-12-30 | `audit-027-2026-12-30` | 369 | 60 pp. (12 books × 5) | 12,023 | 1 (0 reader-visible word/letter/spelling; 1 JSON-only soft hyphen in `[[corr]]`) | 0 | **0.08** (0.00–0.46) | Pro (60 pp.) |
+| `audit-028` | 2026-12-30 | `audit-028-2026-12-30` | 369 | 60 pp. (12 books × 5) | 11,607 | 2 (0 reader-visible word/letter/spelling; 1 hyphenation, 1 italics) | 0 | **0.17** (0.00–0.62) | Pro (60 pp.) |
+| `audit-029` | 2026-12-30 | `audit-029-2026-12-30` | 369 | 60 pp. (12 books × 5) | 12,002 | 4 (3 distinct; 0 word/letter/spelling; 2 punct, 2 paired italic comma) | 10 | **0.33** (0.00–0.85) | Pro (60 pp.) |
 
 ---
 
@@ -929,3 +932,115 @@ Running log of periodic stratified sampled re-transcription audits across publis
 ### Follow-through
 - Fixed and republished across 8 affected books (`constant-lovers-costeker` v2, `libertine-bacon` v2, `hermit-minifie` v4, `my-early-adventures-bunbury` v2, `marquis-and-merchant-collins` v2, `saint-mammon-freeman` v2, `sidney-elliott-nauman` v2, `stolen-child-galt` v2; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
 - Cumulative corpus audits (`audit-001` through `audit-026`): **210 confirmed errors** across 1,596 pages (**320,713 words**) = **0.65 / 1,000 words**. Next audit (`audit-027`, 60 pp., Pro-only) due at **340 published novels** (next paired multi-model comparison due at `audit-030`).
+
+---
+
+## Audit #27 (`audit-027`, 2026-12-30)
+
+- **Corpus:** 369 published novels | **Seed:** `audit-027-2026-12-30` | **Model:** Gemini Pro (`pro`, single-model run; 2 fallback pages via `ocr_fallback.py`: `miss-archer-archer-burnham` `p0282` and `p0133`)
+- **Sample:** 60 pages across 12 books (**12,023 words**; 50/60 exact-match pages)
+- **Headline rate:** **1 confirmed published error** / 12,023 words = **0.08 / 1,000 words** (95% CI **0.00–0.46**; Poisson 95% CI 0.00–0.46; cluster bootstrap 95% CI 0.00–0.26; 0 ambiguous; 13 `retrans_errors`, incl. 4 overridden false positives)
+- **By category:** `hyphenation` 1 (100%: JSON-only soft line-break hyphen in `[[corr re-ef|relief]]` → `[[corr reef|relief]]` on `stanley-thorn-cockton` `p2070`)
+- **By stratum:**
+  - `older:early`: 0 / 1,731 (0.00 / 1k, CI 0.00–2.13)
+  - `older:modern_direct`: 1 / 1,707 (0.59 / 1k, CI 0.01–3.26)
+  - `older:modern_fallback`: 0 / 1,909 (0.00 / 1k, CI 0.00–1.93)
+  - `newer:early`: 0 / 2,340 (0.00 / 1k, CI 0.00–1.58)
+  - `newer:modern_direct`: 0 / 1,849 (0.00 / 1k, CI 0.00–2.00)
+  - `newer:modern_fallback`: 0 / 2,487 (0.00 / 1k, CI 0.00–1.48)
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `freaks-of-fortune-anon` (1790, v1) | `older:early` | 5 | 687 | 0 | 0.00 | 0.00–5.37 | — |
+| `female-politician-anon` (1733, v1) | `older:early` | 5 | 1,044 | 0 | 0.00 | 0.00–3.53 | — |
+| `grace-cassidy-blessington` (1833, v1) | `older:modern_direct` | 5 | 759 | 0 | 0.00 | 0.00–4.86 | — |
+| `stanley-thorn-cockton` (1841, v2) | `older:modern_direct` | 5 | 948 | 1 | 1.05 | 0.03–5.88 | v3 |
+| `grisel-romney-fraser-tytler` (1880, v2) | `older:modern_fallback` | 5 | 962 | 0 | 0.00 | 0.00–3.83 | — |
+| `constance-thomson` (1833, v1) | `older:modern_fallback` | 5 | 947 | 0 | 0.00 | 0.00–3.90 | — |
+| `adventures-of-miss-lucy-watson-anon` (1768, v1) | `newer:early` | 5 | 1,139 | 0 | 0.00 | 0.00–3.24 | — |
+| `george-barnwell-surr` (1828, v1) | `newer:early` | 5 | 1,201 | 0 | 0.00 | 0.00–3.07 | — |
+| `two-friends-blessington` (1835, v1) | `newer:modern_direct` | 5 | 684 | 0 | 0.00 | 0.00–5.39 | — |
+| `jean-grant-taylor` (1890, v1) | `newer:modern_direct` | 5 | 1,165 | 0 | 0.00 | 0.00–3.17 | — |
+| `miss-archer-archer-burnham` (1897, v1) | `newer:modern_fallback` | 5 | 1,102 | 0 | 0.00 | 0.00–3.35 | — |
+| `let-not-man-put-asunder-king` (1910, v1) | `newer:modern_fallback` | 5 | 1,385 | 0 | 0.00 | 0.00–2.66 | — |
+
+### Follow-through
+- Fixed and republished `stanley-thorn-cockton` v3 (`p2070`: `[[corr re-ef|relief]]` → `[[corr reef|relief]]`; `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT), logged in `notes/errata.md`.
+- 4 blind adjudicator flags overridden to published reading (`retrans_error`): `p0024#1`/`#2` (`two-friends-blessington` `p2082` single newlines inside `<blockquote>`), `p0031#1` (`grisel-romney-fraser-tytler` `p0149` documented stock headpiece ornament), `p0031#2` (`grisel-romney-fraser-tytler` `p0149` full-cap `TEN`).
+
+---
+
+## Audit #28 (`audit-028`, 2026-12-30)
+
+- **Corpus:** 369 published novels | **Seed:** `audit-028-2026-12-30` | **Model:** Gemini Pro (`pro`, single-model run; 2 fallback pages via `ocr_fallback.py`: `sophia-shakespear-anon` `p0189` and `stoner-family-fulton` `p0137`)
+- **Sample:** 60 pages across 12 books (**11,607 words**; 54/60 exact-match pages)
+- **Headline rate:** **2 confirmed published errors** / 11,607 words = **0.17 / 1,000 words** (95% CI **0.00–0.62**; Poisson 95% CI 0.02–0.62; cluster bootstrap 95% CI 0.00–0.48; 0 ambiguous; 9 `retrans_errors`, incl. 1 overridden false positive)
+- **By category:** `hyphenation` 1 (50%), `italics-or-sc` 1 (50%)
+- **By stratum:**
+  - `older:early`: 1 / 1,366 (0.73 / 1k, CI 0.02–4.08)
+  - `older:modern_direct`: 0 / 2,259 (0.00 / 1k, CI 0.00–1.63)
+  - `older:modern_fallback`: 0 / 1,911 (0.00 / 1k, CI 0.00–1.93)
+  - `newer:early`: 1 / 1,700 (0.59 / 1k, CI 0.01–3.28)
+  - `newer:modern_direct`: 0 / 2,105 (0.00 / 1k, CI 0.00–1.75)
+  - `newer:modern_fallback`: 0 / 2,266 (0.00 / 1k, CI 0.00–1.63)
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `davenels-anon` (1829, v2) | `older:early` | 5 | 861 | 0 | 0.00 | 0.00–4.28 | — |
+| `charles-and-teresa-white` (1774, v1) | `older:early` | 5 | 505 | 1 | 1.98 | 0.05–11.03 | v2 |
+| `berenice-de-lesdernier` (1856, v1) | `older:modern_direct` | 5 | 890 | 0 | 0.00 | 0.00–4.14 | — |
+| `stoner-family-fulton` (1901, v1) | `older:modern_direct` | 5 | 1,369 | 0 | 0.00 | 0.00–2.70 | — |
+| `henderson-young` (1904, v1) | `older:modern_fallback` | 5 | 830 | 0 | 0.00 | 0.00–4.44 | — |
+| `lescar-the-universalist-grant` (1874, v1) | `older:modern_fallback` | 5 | 1,081 | 0 | 0.00 | 0.00–3.41 | — |
+| `english-fashionables-abroad-burdett` (1827, v1) | `newer:early` | 5 | 897 | 0 | 0.00 | 0.00–4.11 | — |
+| `sophia-shakespear-anon` (1753, v1) | `newer:early` | 5 | 803 | 1 | 1.25 | 0.03–6.94 | v2 |
+| `dalrymple-francis` (1904, v1) | `newer:modern_direct` | 5 | 1,217 | 0 | 0.00 | 0.00–3.03 | — |
+| `wayward-hearts-ryan` (1900, v1) | `newer:modern_direct` | 5 | 888 | 0 | 0.00 | 0.00–4.15 | — |
+| `leaven-of-love-burnham` (1908, v1) | `newer:modern_fallback` | 5 | 1,039 | 0 | 0.00 | 0.00–3.55 | — |
+| `sisters-of-torwood-fleming` (1900, v1) | `newer:modern_fallback` | 5 | 1,227 | 0 | 0.00 | 0.00–3.01 | — |
+
+### Follow-through
+- Fixed and republished `sophia-shakespear-anon` v2 (`p0189`: italicized `Louisa,`) and `charles-and-teresa-white` v2 (`p0044`: restored hyphen `in-spight`); `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT, logged in `notes/errata.md`.
+- 1 blind adjudicator flag overridden to published reading (`retrans_error`): `p0022#1` (`wayward-hearts-ryan` `p0196` `[[cont]]` confirmed by trailing comma on `p0195.jpg`).
+
+---
+
+## Audit #29 (`audit-029`, 2026-12-30)
+
+- **Corpus:** 369 published novels | **Seed:** `audit-029-2026-12-30` | **Model:** Gemini Pro (`pro`, single-model run; 1 fallback page via `ocr_fallback.py`: `coxheath-camp-anonymous` `p1110`)
+- **Sample:** 60 pages across 12 books (**12,002 words**; 44/60 exact-match pages)
+- **Headline rate:** **4 confirmed published errors** (3 distinct; `p0011#1` & `#2` are a paired italic-comma move hunk) / 12,002 words = **0.33 / 1,000 words** (95% CI **0.00–0.85**; Poisson 95% CI 0.09–0.85; cluster bootstrap 95% CI 0.00–0.83; 10 ambiguous trailing periods after italic words; 27 `retrans_errors`, incl. 6 overridden spots)
+- **By category:** `punctuation` 2 (50%), `italics-or-sc` 2 (50%; 1 distinct paired hunk)
+- **By stratum:**
+  - `older:early`: 1 / 1,432 (0.70 / 1k, CI 0.02–3.89)
+  - `older:modern_direct`: 0 / 2,087 (0.00 / 1k, CI 0.00–1.77)
+  - `older:modern_fallback`: 0 / 1,476 (0.00 / 1k, CI 0.00–2.50)
+  - `newer:early`: 1 / 1,176 (0.85 / 1k, CI 0.02–4.74)
+  - `newer:modern_direct`: 2 / 3,467 (0.58 / 1k, CI 0.07–2.08; 1 distinct error)
+  - `newer:modern_fallback`: 0 / 2,364 (0.00 / 1k, CI 0.00–1.56)
+
+### Per-book results
+
+| Book | Stratum | Pages | Words | Errors | Rate / 1k | 95% CI | Fixed in |
+|---|---|---:|---:|---:|---:|---|---|
+| `fine-lady-briscoe` (1772, v1) | `older:early` | 5 | 725 | 0 | 0.00 | 0.00–5.09 | — |
+| `generous-guardian-anon` (1767, v1) | `older:early` | 5 | 707 | 1 | 1.41 | 0.04–7.88 | v2 |
+| `anne-sherwood-aikin-kortright` (1857, v1) | `older:modern_direct` | 5 | 940 | 0 | 0.00 | 0.00–3.92 | — |
+| `loyal-traitors-bridgman` (1903, v3) | `older:modern_direct` | 5 | 1,147 | 0 | 0.00 | 0.00–3.22 | — |
+| `transgression-of-terence-clancy-vallings` (1893, v2) | `older:modern_fallback` | 5 | 622 | 0 | 0.00 | 0.00–5.93 | — |
+| `contessas-sister-teall` (1911, v1) | `older:modern_fallback` | 5 | 854 | 0 | 0.00 | 0.00–4.32 | — |
+| `precipitate-choice-anon` (1772, v1) | `newer:early` | 5 | 559 | 0 | 0.00 | 0.00–6.60 | — |
+| `coxheath-camp-anonymous` (1779, v1) | `newer:early` | 5 | 617 | 1 | 1.62 | 0.04–9.03 | v2 |
+| `maids-of-honour-williams` (1845, v1) | `newer:modern_direct` | 5 | 820 | 2 | 2.44 | 0.30–8.81 | v2 |
+| `in-bonds-preston` (1867, v2) | `newer:modern_direct` | 5 | 2,647 | 0 | 0.00 | 0.00–1.39 | — |
+| `roydenhurst-hope` (1878, v1) | `newer:modern_fallback` | 5 | 800 | 0 | 0.00 | 0.00–4.61 | — |
+| `vestal-gray` (1830, v1) | `newer:modern_fallback` | 5 | 1,564 | 0 | 0.00 | 0.00–2.36 | — |
+
+### Follow-through
+- Fixed and republished `generous-guardian-anon` v2 (`p0256`: `countenance;` semicolon), `maids-of-honour-williams` v2 (`p2079`: `<i>countenance,</i>”`), and `coxheath-camp-anonymous` v2 (`p1167`: single em-dash `brother.—“My`); `preflight.py` PASS incl. `epubcheck` + LibreOffice ODT, logged in `notes/errata.md`.
+- 6 blind adjudicator spots overridden to published reading (`retrans_error`): `p0010#1` (`coxheath-camp-anonymous` `p1035` catchword), `p0019#1` (`transgression-of-terence-clancy-vallings` `p0134` documented tailpiece), `p0032#1`/`#2` (`in-bonds-preston` `p0154` `DeGrey` soft hyphen), `p0048#1` (`fine-lady-briscoe` `p1254` letter-header rule), `p0056#1` (`fine-lady-briscoe` `p0175` new paragraph after full stop).
+- Cumulative corpus audits (`audit-001` through `audit-029`): **217 confirmed errors** across 1,776 pages (**356,345 words**) = **0.61 / 1,000 words**. Next audit (`audit-030`, 60 pp., paired Pro+Flash multi-model comparison) due at **370 published novels**.

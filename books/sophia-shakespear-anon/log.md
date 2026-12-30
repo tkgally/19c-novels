@@ -44,3 +44,4 @@ Scan check: all 6 contact sheets (`sheet-01.jpg`–`sheet-06.jpg`), 16 full-size
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-16 | `preflight PASS: sophia-shakespear-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, quote-balance 3, contents 2, rare-forms 3, serial-commas 1, lowercase-after-stop 1 — tools@13133fab8 2026-12-16` | — | Ready to publish (30,242 words, 28 reading divisions, 9 `[[corr]]`) |
+| 2 | 2026-12-30 | `preflight PASS: sophia-shakespear-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 2, quote-balance 3, contents 2, rare-forms 6, serial-commas 1, lowercase-after-stop 1 — tools@03b611418 2026-12-30` | audit-028 | Italicized ‘Louisa,’ on p. 186 (p0189) to match scan. |

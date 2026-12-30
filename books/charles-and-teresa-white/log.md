@@ -42,3 +42,4 @@ Scan check: all 7 contact sheets (`sheet-01.jpg`–`sheet-07.jpg`), full PIL pap
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-08 | `preflight PASS: charles-and-teresa-white v1 — 0 to fix, 2 waived; to look at: hyphen-joins 9, openings 1, rare-forms 4, serial-commas 4, catchwords 1 — tools@36f7e974 2026-12-08` | Corpus sampled audits (`data/audits.json`) | First publication (98th published novel). |
+| 2 | 2026-12-30 | `preflight PASS: charles-and-teresa-white v2 — 0 to fix, 2 waived; to look at: hyphen-joins 9, openings 1, rare-forms 3, serial-commas 4, catchwords 1 — tools@03b611418 2026-12-30` | audit-028 | Restored printed hyphen in ‘in-spight’ on p. 37 (p0044). |

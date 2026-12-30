@@ -77,4 +77,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: coxheath-camp-anonymous v1 — 0 to fix, 0 waived; to look at: hyphen-joins 16, joins 1, folios 1, quote-balance 3, openings 8, accents 2, serial-commas 2, missing-stop 3 — tools@4daabfba4 2026-12-25
+preflight PASS: coxheath-camp-anonymous v2 — 0 to fix, 0 waived; to look at: hyphen-joins 16, joins 1, folios 1, quote-balance 3, openings 8, accents 2, serial-commas 2, missing-stop 3 — tools@03b611418 2026-12-30

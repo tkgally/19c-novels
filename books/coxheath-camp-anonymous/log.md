@@ -51,3 +51,4 @@ Scan check: all 14 contact sheets (`sheet-01.jpg`–`sheet-14.jpg`), 12 full-siz
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-25 | `preflight PASS: coxheath-camp-anonymous v1 — 0 to fix, 0 waived; to look at: hyphen-joins 16, joins 1, folios 1, quote-balance 3, openings 8, accents 2, serial-commas 2, missing-stop 3 — tools@4daabfba4 2026-12-25` | — | Ready for first publication (56 divisions / 55 reading; 64,789 reading words; 16 `[[corr]]`) |
+| 2 | 2026-12-30 | `preflight PASS: coxheath-camp-anonymous v2 — 0 to fix, 0 waived; to look at: hyphen-joins 16, joins 1, folios 1, quote-balance 3, openings 8, accents 2, serial-commas 2, missing-stop 3 — tools@03b611418 2026-12-30` | audit-029 | Changed 2-em dash to single em-dash in ‘lost my brother.—“My brother’ on Vol. II p. 166 (p1167). |

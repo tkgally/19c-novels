@@ -1,7 +1,7 @@
 {
  "id": "sophia-shakespear-anon",
- "version": 1,
- "date": "2026-12-16",
+ "version": 2,
+ "date": "2026-12-30",
  "title": "The History of Sophia Shakespear",
  "subtitle": "",
  "short_title": "The History of Sophia Shakespear",
@@ -40,6 +40,11 @@
    "version": 1,
    "date": "2026-12-16",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-30",
+   "note": "Italicized ‘Louisa,’ on p. 186 (p0189) to match scan, found in audit-028."
   }
  ],
  "keep_hyphens": [

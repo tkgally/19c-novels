@@ -48,3 +48,4 @@ Scan check: all 12 contact sheets (`sheet-01.jpg`–`sheet-12.jpg`), interior te
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-09 | `preflight PASS: generous-guardian-anon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 17, folios 1, quote-balance 2, contents 10, serial-commas 3 — tools@a4a3d059 2026-12-09` | Corpus sampled audits (`data/audits.json`) | First publication (106th novel); multi-volume HTML preview, Parts I–II nesting, `p0119` `[…]` gap, ornaments `p0012-1`/`p1006-1`, and IA page links for both volumes (`_1` `n0`–`n261`, `_2` `n6`–`n205`) verified; added to home-page cover carousel (`title`). |
+| 2 | 2026-12-30 | `preflight PASS: generous-guardian-anon v2 — 0 to fix, 0 waived; to look at: hyphen-joins 17, folios 1, quote-balance 2, contents 10, rare-forms 1, serial-commas 3 — tools@03b611418 2026-12-30` | audit-029 | Restored printed semicolon after ‘countenance;’ on p. 245 (p0256). |

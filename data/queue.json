@@ -397,8 +397,8 @@
    "status": "published",
    "started": "2026-11-29",
    "eligibility": "Checked 2026-11-27 (re-checked 2026-11-29): Qualifies under all four rules. Complete, readable 500 ppi UIUC scans of all 3 volumes of the 1841 Bentley first edition on IA with _jp2.zip (350+336+344 = 1,030 leaves, all 15 plates by George Cruikshank, John Leech, and Alfred Crowquill present, _scandata.xml shows zero gaps). Binder note: UIUC bound Vol. I and Vol. III bodies swapped after p. 2 — stanleythorn01cock holds Vol. I frontispiece, title page, 15-plate list, and Vol. I pp. 1–2 followed by Vol. III pp. 3–318 (“THE END.”, Ch. I–XVII) with 4 Vol. III plates; stanleythorn02cock is unswapped Vol. II pp. [1]–304 (“END OF VOL. II.”, Ch. I–XVI) with 6 Vol. II plates; stanleythorn03cock holds Vol. III frontispiece, title page, and Vol. III pp. 1–2 followed by Vol. I pp. 3–315 (“END OF VOL. I.”, Ch. I–XVI) with 3 Vol. I plates. Verified all 26 contact sheets and 95+ full-size leaves on 2026-11-29; exact word-for-word continuity across p0014→p2013 and p2012→p0015. English novel published 1841 (London: Richard Bentley; serialized in Bentley’s Miscellany 1840–1841; Henry Cockton, 1807–1853). Not in PG pg_catalog.csv, Standard Ebooks, Wikisource (unlinked on Author:Henry_Cockton), or Faded Page; Online Books Page lists only HathiTrust page images (1841, 1842, 1854, 1860). Open Library (OL7604201W) and web search show only 1840–1860 editions and modern POD scan reprints (Creative Media Partners, Kessinger, Forgotten Books).",
-   "version": 2,
-   "published": "2026-12-08"
+   "version": 3,
+   "published": "2026-12-30"
   },
   {
    "slug": "loves-old-sweet-song-bingham",
@@ -2437,8 +2437,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 1-volume 800 ppi IA BIM scan (255 images; _jp2.zip, _scandata.xml, _djvu.txt; Dublin: Printed by Messrs. J. Williams, J. A. Husband, T. Walker, and C. Jenkin, 1774). Title page, Preface, Dedication signed Joseph White, and epistolary body pp. [1]–244 ending cleanly (“Adieu. Valsain.” and P.S.) verified in _djvu.txt. Zero Delete leaves and zero missing pages; leaves 208–209 are a microfilm duplicate retake of opening pp. 200–201 (which tripped _scandata.xml auto-numbering to “9”, verified continuous pp. 200–201–202–203…244 in _djvu.txt). Rule 2: original English epistolary historical novel (“an original novel. In a series of letters, founded on truth”), 1774. Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google search (“The surviving part of us, mournful inhabitants of this now”: 0 hits). Rule 4: Open Library and Google show only the 1774 edition (no post-1914 non-POD print edition). Rule 5: published before 1914 (1774).",
    "started": "2026-12-08",
-   "version": 1,
-   "published": "2026-12-08"
+   "version": 2,
+   "published": "2026-12-30"
   },
   {
    "slug": "duped-guardian-cartwright",
@@ -2601,8 +2601,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-08: Rule 1: complete 2-volume 800 ppi Internet Archive / Eighteenth Century Collection scans on IA (262 + 206 = 468 images; _jp2.zip, _scandata.xml, _djvu.txt in both volumes; London: Printed for T. Vernor and J. Chater, at their Circulating Library, on Ludgate-Hill, 1767). Zero pagination gaps, zero duplicates, and zero Delete leaves across Vol. I numbered pp. 3–250 (ending “END of the FIRST VOLUME.”) and Vol. II numbered pp. 4–201 plus final p. 202 (ending cleanly “SACRED TO THE MEMORY OF A TENDER FATHER AND GENEROUS GUARDIAN.”). Note: 18th-century long ſ and catchwords present. Rule 2: original English novel, 1767 (middle prose sampled in both volumes). Rule 3: not in local pg_catalog.csv, Standard Ebooks, English Wikisource, Faded Page, Celebration of Women Writers, Online Books Page, or quoted-phrase Google searches (“had received a slight wound in the breast” “Bransley” / “erected for him an elegant monument” “Acasto”: 0 hits). Rule 4: Open Library and Google searches show only the 1767 London edition (no Garland, Broadview, Chawton, or post-1914 non-POD print edition). Rule 5: published before 1914 (1767).",
    "started": "2026-12-08",
-   "version": 1,
-   "published": "2026-12-08"
+   "version": 2,
+   "published": "2026-12-30"
   },
   {
    "slug": "our-first-families-anon",
@@ -4351,8 +4351,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-16: Rule 1: complete 800 ppi BIM microfilm scan on IA with _jp2.zip (bim_eighteenth-century_the-history-of-sophia-sh_1753: 205 images, _scandata.xml 0 Deletes, _page_numbers.json continuous pp. 18–200 with 0 gaps, visually verified crisp title page [London: Printed and sold by W. Reeve, H. Slater, and at the Printing-Office in Hind-Court, Fleet-Street, M.DCC.LIII.] and body pages, ending cleanly on p. 200; uses long s). Rule 2: original English novel published 1753 (1 vol.). Rule 3: not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource, Faded Page, Penn Online Books Page, or Google quoted-phrase search. Rule 4: Open Library (OL18088244W, OL17003253M) and Google Search (incl. Garland, Chawton, Broadview, Routledge, Oxford, Valancourt checks) show only the 1753 edition, no post-1914 trade or scholarly reprint. Rule 5: published before 1914 (pre-1914 rule met).",
    "started": "2026-12-16",
-   "version": 1,
-   "published": "2026-12-16"
+   "version": 2,
+   "published": "2026-12-30"
   },
   {
    "slug": "true-charity-anon",
@@ -5541,8 +5541,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-23: original English historical novel published in 1845 (London: Henry Colburn, printed by Schulze and Co., 3 vols., first ed.; preface signed 'Frank Ranelagh', by Robert Folkestone Williams, c. 1805–1872). Complete 500 ppi UIUC scans on Internet Archive with _jp2.zip for all 3 volumes: Vol. I (maidsofhonourtal01will: 324 images, pp. [1]–301, 'END OF VOL. I.'), Vol. II (maidsofhonourtal02will: 340 images, pp. [1]–322, 'END OF VOL. II.'), Vol. III (maidsofhonourtal03will: 340 images, pp. [1]–324, 'THE END.'); zero scandata gaps and zero internal Delete leaves across all 3 volumes; middle prose sampled and lively. Not in Project Gutenberg (/tmp/pg_catalog.csv), Standard Ebooks, English Wikisource API, Faded Page, or Penn Online Books Page. Open Library (OL16762113W / OL18122046W) and Google Search (incl. quoted-phrase search) show only 1845 editions and POD scan replicas (Palala Press, HardPress), no post-1914 reset print edition or free digital reading text. Robert Folkestone Williams (c. 1805–1872) died >70 years ago (Rule 5 met).",
    "started": "2026-12-24",
-   "version": 1,
-   "published": "2026-12-24"
+   "version": 2,
+   "published": "2026-12-30"
   },
   {
    "slug": "leonie-vermont-murray",
@@ -5991,8 +5991,8 @@
    "status": "published",
    "eligibility": "Checked 2026-12-24: original English epistolary novel published anonymously (“By a Lady”) in 1779 (London: Printed for Fielding and Walker, No. 20, Pater-noster-Row, 2 vols., first ed.). Complete 800 ppi Books in Microform (Eighteenth Century) scans on Internet Archive with _jp2.zip, _scandata.xml, and _djvu.txt for both volumes (bim_eighteenth-century_coxheath-camp-a-novel-_lady_1779_1: 276 images, ending “END OF THE FIRST VOLUME.”; _lady_1779_2: 278 images, complete through Ella Rivers’s closing letter from Mildmay-Hall followed by Fielding & Walker publisher ads; 554 images total; zero scandata Delete leaves; middle prose sampled from _djvu.txt confirms lively original English epistolary fiction). Not in Project Gutenberg (pg_catalog.csv and site:gutenberg.org), Standard Ebooks, English Wikisource (API check), Faded Page, A Celebration of Women Writers, or The Online Books Page. Quoted-phrase Google searches (“want you to transport your son for a Pair of Colours”, “crowd my Mrs. Mildmay’s wedding into the fag-end of a letter”) return zero hits. Open Library (OL10308457W, OL238339W, OL27044951W) and Google Search (incl. Oxford, Penguin, Broadview, Virago, Valancourt, Garland, Routledge, Pickering & Chatto, Chawton, Cambridge) show only 1779 editions and Gale ECCO Print Editions / Creative Media Partners POD scan replicas, no post-1914 trade or scholarly print edition and no free digital reading text. Published before 1914 -> Rule 5 met.",
    "started": "2026-12-25",
-   "version": 1,
-   "published": "2026-12-25"
+   "version": 2,
+   "published": "2026-12-30"
   },
   {
    "slug": "melchior-gorles-bankes",

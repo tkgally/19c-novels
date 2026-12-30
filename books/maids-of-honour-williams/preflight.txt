@@ -55,15 +55,14 @@
             - levees: levees (p1224, p1275); levées (p2225)
             - sevres: sevres (p0176); sèvres (p2051)
 [       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
-[ look (8)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
-            - p0180: “tinking” — “thinking” is common (3642; a letter dropped or transposed?)
-            - p0180: “peside” — “preside” is common (65; a letter dropped or transposed?)
-            - p0180: “bair” — “hair” is common (4142)
-            - p0299: “asily” — “easily” is common (2625; a letter dropped or transposed?)
-            - p1119: “aboud” — “abound” is common (71; a letter dropped or transposed?)
-            - p1121: “pread” — “spread” is common (1244; a letter dropped or transposed?)
-            - p2034: “companie” — “companies” is common (141; a letter dropped or transposed?)
-            - p2159: “bost” — “host” is common (1081)
+[ look (7)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0180: “tinking” — “thinking” is common (5048; a letter dropped or transposed?)
+            - p0180: “peside” — “preside” is common (77; a letter dropped or transposed?)
+            - p0180: “bair” — “hair” is common (5715)
+            - p0299: “asily” — “easily” is common (3573; a letter dropped or transposed?)
+            - p1121: “pread” — “spread” is common (1656; a letter dropped or transposed?)
+            - p2034: “companie” — “companies” is common (186; a letter dropped or transposed?)
+            - p2159: “bost” — “host” is common (1480)
 [       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
 [       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
 [       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
@@ -77,4 +76,4 @@
 [       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
 [       ok] images: image files not used by any page
 [       ok] source: source.json: the Drive cache of the page images is recorded
-preflight PASS: maids-of-honour-williams v1 — 0 to fix, 0 waived; to look at: hyphen-joins 15, folios 2, verse-joins 4, accents 5, rare-forms 8, serial-commas 2 — tools@93f950965 2026-12-24
+preflight PASS: maids-of-honour-williams v2 — 0 to fix, 0 waived; to look at: hyphen-joins 15, folios 2, verse-joins 4, accents 5, rare-forms 7, serial-commas 2 — tools@03b611418 2026-12-30

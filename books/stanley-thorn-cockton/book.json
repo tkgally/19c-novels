@@ -1,7 +1,7 @@
 {
  "id": "stanley-thorn-cockton",
- "version": 2,
- "date": "2026-12-08",
+ "version": 3,
+ "date": "2026-12-30",
  "title": "Stanley Thorn",
  "subtitle": "",
  "short_title": "Stanley Thorn",
@@ -96,6 +96,11 @@
    "version": 2,
    "date": "2026-12-08",
    "note": "Restored printed Cockney dialect ‘vithout’ on Vol. II p. 13 (p1023), found in Quality Audit #3."
+  },
+  {
+   "version": 3,
+   "date": "2026-12-30",
+   "note": "Removed soft line-break hyphen from printed field of [[corr reef|relief]] on Vol. III p. 58 (p2070), found in audit-027."
   }
  ],
  "divisions": [

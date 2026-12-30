@@ -1,7 +1,7 @@
 {
  "id": "generous-guardian-anon",
- "version": 1,
- "date": "2026-12-08",
+ "version": 2,
+ "date": "2026-12-30",
  "title": "The Generous Guardian: Or, The History of Horatio Saville, Esq., and Miss Louisa C****",
  "subtitle": "",
  "short_title": "The Generous Guardian",
@@ -66,6 +66,11 @@
    "version": 1,
    "date": "2026-12-08",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-30",
+   "note": "Restored printed semicolon after ‘countenance;’ on p. 245 (p0256), found in audit-029."
   }
  ],
  "divisions": [

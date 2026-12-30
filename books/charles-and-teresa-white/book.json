@@ -1,7 +1,7 @@
 {
  "id": "charles-and-teresa-white",
- "version": 1,
- "date": "2026-12-08",
+ "version": 2,
+ "date": "2026-12-30",
  "title": "Charles and Teresa: An Original Novel",
  "subtitle": "In a Series of Letters, Founded on Truth",
  "short_title": "Charles and Teresa",
@@ -48,6 +48,11 @@
    "version": 1,
    "date": "2026-12-08",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-30",
+   "note": "Restored printed hyphen in ‘in-spight’ on p. 37 (p0044), found in audit-028."
   }
  ],
  "divisions": [

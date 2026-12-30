@@ -49,3 +49,4 @@ Scan check: all contact sheets (17 for Vols. I–II + 9 for replacement Vol. III
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-24 | `preflight PASS: maids-of-honour-williams v1 — 0 to fix, 0 waived; to look at: hyphen-joins 15, folios 2, verse-joins 4, accents 5, rare-forms 8, serial-commas 2 — tools@93f950965 2026-12-24` | — | Ready for first publication (3 volumes combined, 186,469 words) |
+| 2 | 2026-12-30 | `preflight PASS: maids-of-honour-williams v2 — 0 to fix, 0 waived; to look at: hyphen-joins 15, folios 2, verse-joins 4, accents 5, rare-forms 7, serial-commas 2 — tools@03b611418 2026-12-30` | audit-029 | Moved italic comma inside <i> tag in ‘<i>countenance,</i>”’ on Vol. III p. 73 (p2079). |

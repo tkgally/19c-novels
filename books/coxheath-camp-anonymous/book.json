@@ -1,7 +1,7 @@
 {
   "id": "coxheath-camp-anonymous",
-  "version": 1,
-  "date": "2026-12-25",
+  "version": 2,
+  "date": "2026-12-30",
   "title": "Coxheath-Camp: A Novel, in a Series of Letters",
   "subtitle": "",
   "short_title": "Coxheath-Camp",
@@ -60,6 +60,11 @@
       "version": 1,
       "date": "2026-12-25",
       "note": "First publication."
+    },
+    {
+      "version": 2,
+      "date": "2026-12-30",
+      "note": "Changed 2-em dash to single em-dash in ‘lost my brother.—“My brother’ on Vol. II p. 166 (p1167), found in audit-029."
     }
   ],
   "divisions": [
