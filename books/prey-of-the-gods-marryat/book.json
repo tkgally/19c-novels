@@ -1,0 +1,65 @@
+{
+ "id": "prey-of-the-gods-marryat",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "The Prey of the Gods",
+ "subtitle": "A Novel",
+ "short_title": "The Prey of the Gods",
+ "authors": [
+  {
+   "name": "Florence Marryat",
+   "sort": "Marryat, Florence",
+   "born": 1837,
+   "died": 1899
+  }
+ ],
+ "place": "London",
+ "publisher": "Frederick Warne and Co.",
+ "year": 1872,
+ "volumes": 1,
+ "edition_statement": "1872 single-volume edition (first published in three volumes by Richard Bentley, 1871)",
+ "setting": "England",
+ "period": "Mid-19th century",
+ "subjects": [
+  "Domestic fiction",
+  "Marriage",
+  "English country life",
+  "Victorian society"
+ ],
+ "summary": "Lady Gwendoline Gwynne lives at Felton Hall with her much older husband, Sir Lyster, and her young daughter, Daisy. When the poet Auberon Slade comes to visit as Sir Lyster’s guest, he and Gwendoline fall in love, creating a conflict between her devotion to him and her duty to her husband and child. After Sir Lyster learns of their attachment, Gwendoline gives up Auberon and eventually withdraws with Daisy to a house at Warmouth. Over the following decade, Auberon enters an unhappy marriage of his own, and the two encounter one another again across years of loss, widowhood, and Daisy’s coming of age.",
+ "source": {
+  "ia_identifier": "preyofgodsnovel00marr",
+  "contributor": "Fisher - University of Toronto",
+  "hidden_leaves": [
+   0,
+   329
+  ]
+ },
+ "omitted_from_reading": "The front and back covers, the endpapers, the blank verso of the title page, the printed table of contents, and the publisher’s advertisements are omitted from the reading editions; the title page, table of contents, and novel text are preserved in the JSON.",
+ "notes_on_text": [
+  "Transcribed from the 1872 single-volume Frederick Warne and Co. edition (first published in three volumes by Richard Bentley in 1871). The printed house style omits periods after “Mr” and “Mrs”; these forms are preserved as printed.",
+  "Because automated recitation filters refused 284 of the 316 drafted leaves during initial drafting, those 284 pages were seeded with local Tesseract OCR and then proofread and corrected against the scan images using JSONL patches (tools/ocr_fallback.py), followed by the standard independent Flash second pass, Pro blind judging, and scan-crop checks.",
+  "Nineteen unmistakable printer’s errors verified on magnified scan crops are corrected in the reading text with [[corr printed|corrected]] markers recorded in the JSON (pages 7, 20, 122, 125, 134, 149, 191, 197, 203, 223, 235, 237, 246, 248, 251, 271, 277, 297, and 302 of the printed text). The publisher’s monogram shield on the title page is omitted."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents",
+   "reading": false
+  }
+ ],
+ "keep_hyphens": [
+  "p0164"
+ ]
+}
