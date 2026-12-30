@@ -7597,10 +7597,12 @@
    "volumes": 1,
    "ia": "fortbirkettstory00townrich",
    "images": 302,
-   "status": "in progress",
+   "status": "published",
    "setting": "American mountains (West)",
    "period": "Late 19th / early 20th century",
-   "eligibility": "Checked 2026-12-29: Complete UC scan (fortbirkettstory00townrich, 302 leaves, 500 ppi, _jp2.zip, _orig_jp2.tar, _scandata.xml, New York: W. J. Ritchie, 1903; ill. Albert Levering), 23 chapters ending p. 277 'THE END.'. Original English novel by Edward Waterman Townsend (1855–1942). PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, quoted-phrase (\"revealed only to those who know and love the mountains\" \"Fort Birkett\"): 0 hits. OL OL10343072W (1903). Web: Kessinger POD replica only. Pre-1914 public domain."
+   "eligibility": "Checked 2026-12-29: Complete UC scan (fortbirkettstory00townrich, 302 leaves, 500 ppi, _jp2.zip, _orig_jp2.tar, _scandata.xml, New York: W. J. Ritchie, 1903; ill. Albert Levering), 23 chapters ending p. 277 'THE END.'. Original English novel by Edward Waterman Townsend (1855–1942). PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, quoted-phrase (\"revealed only to those who know and love the mountains\" \"Fort Birkett\"): 0 hits. OL OL10343072W (1903). Web: Kessinger POD replica only. Pre-1914 public domain.",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "fortunes-of-the-fletchers-eden",

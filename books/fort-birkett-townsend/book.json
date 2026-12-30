@@ -1,0 +1,53 @@
+{
+  "id": "fort-birkett-townsend",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "Fort Birkett",
+  "subtitle": "A Story of Mountain Adventure",
+  "short_title": "Fort Birkett",
+  "authors": [
+    {
+      "name": "Edward W. Townsend",
+      "sort": "Townsend, Edward W.",
+      "born": 1855,
+      "died": 1942
+    }
+  ],
+  "place": "New York",
+  "publisher": "W. J. Ritchie",
+  "year": 1903,
+  "volumes": 1,
+  "setting": "Sierra Nevada mountains, California and Nevada",
+  "period": "Late 19th or early 20th century",
+  "subjects": [
+    "Sierra Nevada",
+    "mining",
+    "bandits",
+    "mountain adventure"
+  ],
+  "summary": "Edward W. Townsend (1855–1942), an American journalist and novelist best known for his Chimmie Fadden stories, set this 1903 adventure novel in the Sierra Nevada mountains along the California–Nevada border. Two Eastern travelers—a lawyer, De Witt Pelham, and a young mining engineer, Vanderlyn Lennox—hire the veteran miner and guide John Birkett to lead them into the high country. Their journey entangles them with Dr. Hammatt’s isolated mountain colony, a Piute ally named Indian Sam, and Dick Rawlins’s gang of train robbers. After discovering gold in a steep-walled basin, the travelers fortify the gorge (“Fort Birkett”) against the bandits.",
+  "source": {
+    "ia_identifier": "fortbirkettstory00townrich",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": [0, 299, 300, 301, 302, 303]
+  },
+  "frontispiece": "p0008-1",
+  "omitted_from_reading": "The front cover, half-title, frontispiece leaf before the title page (placed after the title page in the reading editions), and printed table of contents are preserved in the JSON only.",
+  "notes_on_text": [
+    "Two unmistakable printer’s errors confirmed on the scan are corrected in the reading editions and marked [[corr printed|corrected]] in the JSON: praticed → practiced (p0134) and affirightedly → affrightedly (p0277).",
+    "Because some pages triggered an automated recitation filter during direct drafting, 193 of the 283 transcribed pages (p0037, p0065–p0083, p0105, p0118–p0120, and p0123–p0291) were drafted with local Tesseract OCR and Gemini Pro JSONL corrections against the scan, then checked through the full independent Gemini Flash second pass, blind Gemini Pro judging, and word-stream comparison against Internet Archive’s _djvu.txt."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0005", "kind": "front", "reading": false, "title": "Half-title"},
+    {"at": "p0009", "kind": "titlepage"},
+    {"at": "p0011", "kind": "dedication", "title": "Dedication"},
+    {"at": "p0013", "kind": "contents"}
+  ]
+}
