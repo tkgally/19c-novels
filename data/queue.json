@@ -7514,11 +7514,13 @@
    "volumes": 1,
    "ia": "mademoiselledebe00hopk",
    "images": 320,
-   "status": "in progress",
+   "status": "published",
    "started": "2026-12-29",
    "setting": "Valley Forge, Pennsylvania",
    "period": "1777–1778",
-   "eligibility": "Checked 2026-12-29: IA scan mademoiselledebe00hopk (Boston Public Library, 320 leaves, _jp2.zip + _scandata.xml, Boston: Lamson, Wolffe and Company, 1897; illustrated by Frank T. Merrill) verified complete through THE END and publisher ads. Project Gutenberg pg_catalog.csv, Standard Ebooks, Wikisource (author page lists title unlinked with IA link only), Faded Page, and quoted-phrase search: no free digital reading edition. Open Library OL1527982W (1897)/OL43454854W (1901); Hansebooks 2017 POD; no reset post-1914 print edition. Pre-1914 satisfies public domain."
+   "eligibility": "Checked 2026-12-29: IA scan mademoiselledebe00hopk (Boston Public Library, 320 leaves, _jp2.zip + _scandata.xml, Boston: Lamson, Wolffe and Company, 1897; illustrated by Frank T. Merrill) verified complete through THE END and publisher ads. Project Gutenberg pg_catalog.csv, Standard Ebooks, Wikisource (author page lists title unlinked with IA link only), Faded Page, and quoted-phrase search: no free digital reading edition. Open Library OL1527982W (1897)/OL43454854W (1901); Hansebooks 2017 POD; no reset post-1914 print edition. Pre-1914 satisfies public domain.",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "echo-of-passion-lathrop",

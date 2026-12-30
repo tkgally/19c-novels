@@ -1,0 +1,58 @@
+{
+  "id": "mademoiselle-de-berny-mackie",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "Mademoiselle de Berny",
+  "subtitle": "A Story of Valley Forge",
+  "short_title": "Mademoiselle de Berny",
+  "authors": [
+    {
+      "name": "Pauline Bradford Mackie",
+      "sort": "Mackie, Pauline Bradford",
+      "born": 1873
+    }
+  ],
+  "place": "Boston, New York and London",
+  "publisher": "Lamson, Wolffe and Company",
+  "year": 1897,
+  "setting": "Valley Forge and Philadelphia, Pennsylvania",
+  "period": "1778",
+  "subjects": [
+    "Valley Forge",
+    "American Revolution",
+    "Pennsylvania",
+    "Quakers",
+    "historical fiction"
+  ],
+  "summary": "A historical novel by the American writer Pauline Bradford Mackie (1873–1961), first published in 1897 with five photogravure plates by Frank T. Merrill. Set in British-occupied Philadelphia, at Valley Forge, and in New York during the spring and autumn of 1778, the story follows Diane de Berny, a young Frenchwoman searching for her blind younger brother, Armand Stirling, who has been drawn into intrigue between the British and Continental armies. In the course of her search she encounters the Marquis de La Fayette, Baron von Steuben, General Washington, and Major Richard Heyward of the Continental Army, whose divided loyalties and suspicions complicate her efforts to protect Armand. As noted in the front matter, Dr. B. F. Trueblood edited the Quaker dialect used in the dialogue.",
+  "source": {
+    "ia_identifier": "mademoiselledebe00hopk",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [0, 9, 10, 79, 80, 119, 120, 185, 186, 235, 236, 317, 318, 319, 320, 321]
+  },
+  "frontispiece": "p0008-1",
+  "keep_hyphens": ["p0101", "p0171"],
+  "omitted_from_reading": "The half-title, the list of illustrations, and the publisher’s advertisements are in the JSON only.",
+  "notes_on_text": [
+    "Illustrated with five photogravure plates by Frank T. Merrill (frontispiece and four plates) and the publisher’s title-page device.",
+    "Four printer’s errors are marked and corrected in the text: “pius” → “puis” (p. 83), “countenence” → “countenance” (p. 153), “reccived” → “received” (p. 254), and “droping” → “dropping” (p. 269).",
+    "Printed as a single volume; the acknowledgements note that Dr. B. F. Trueblood, Secretary of the American Peace Society, edited the Quaker dialect."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0005", "kind": "front", "reading": false, "title": "Half-title"},
+    {"at": "p0011", "kind": "titlepage"},
+    {"at": "p0013", "kind": "dedication", "title": "Dedication"},
+    {"at": "p0014", "kind": "preface", "title": "Epigraph"},
+    {"at": "p0015", "kind": "illustrations", "reading": false, "title": "List of Illustrations"},
+    {"at": "p0016", "kind": "preface", "title": "Note"},
+    {"at": "p0017", "kind": "chapter"},
+    {"at": "p0305", "kind": "advertisements", "reading": false, "title": "Advertisements"}
+  ]
+}
