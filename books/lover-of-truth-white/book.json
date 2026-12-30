@@ -1,0 +1,55 @@
+{
+  "id": "lover-of-truth-white",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "A Lover of Truth",
+  "subtitle": "",
+  "short_title": "A Lover of Truth",
+  "authors": [
+    {
+      "name": "Eliza Orne White",
+      "sort": "White, Eliza Orne",
+      "born": 1856,
+      "died": 1947
+    }
+  ],
+  "place": "Boston and New York",
+  "publisher": "Houghton, Mifflin and Company",
+  "year": 1900,
+  "volumes": 1,
+  "edition_statement": "Copyright 1898; 1900 printing (The Riverside Press, Cambridge)",
+  "setting": "Edgecomb, New England",
+  "period": "Late nineteenth century",
+  "subjects": [
+    "New England",
+    "courtship",
+    "family life",
+    "women artists"
+  ],
+  "summary": "Eliza Orne White (1856–1947), an American novelist and writer of children’s books from New England, published A Lover of Truth in 1898; this edition follows the 1900 Riverside Press printing. Set chiefly in the fictional New England town of Edgecomb, with interludes in Boston and on the coast, the novel follows Jean Reycroft from childhood into adulthood alongside her older sister Helen, her lively cousin Elsie, her doctor uncle James, and two contrasting suitors: the scrupulous, candid Alan Nichols and the easygoing George Morley. Jean works as an artist and values literal sincerity, a trait tested as Alan marries Elsie, Helen finds happiness with James, and Jean struggles to understand her own feelings and friendships.",
+  "source": {
+    "ia_identifier": "loveroftruth00whit",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [0, 339]
+  },
+  "omitted_from_reading": "The front advertisement leaf (“Books by Eliza Orne White.”) and the final printer’s colophon are preserved in the JSON only.",
+  "notes_on_text": [
+    "Due to automated recitation-filter blocks during initial direct drafting, 305 of the 325 transcribed leaves (p0018–p0082 and p0093–p0332) were drafted using local Tesseract OCR corrected against the scan images with JSONL patches by Gemini Pro (tools/ocr_fallback.py), then proofread independently letter by letter by Gemini Flash with disagreements settled by a blind Gemini Pro judge and scan-crop checks.",
+    "Printed spaces inside contractions (such as “did n’t” and “I ’m”) are closed up according to the project’s modern spacing policy."
+  ],
+  "ornaments": ["p0009-1.jpg"],
+  "keep_hyphens": ["p0086", "p0127"],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0008", "kind": "advertisements", "reading": false, "title": "Books by Eliza Orne White"},
+    {"at": "p0009", "kind": "titlepage"},
+    {"at": "p0011", "kind": "dedication"},
+    {"at": "p0332", "kind": "back", "reading": false, "title": "Colophon"}
+  ]
+}
