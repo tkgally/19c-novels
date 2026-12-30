@@ -1,0 +1,63 @@
+{
+ "id": "aenone-kip",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Ænone: A Tale of Slave Life in Rome",
+ "subtitle": "",
+ "short_title": "Ænone",
+ "authors": [
+  {
+   "name": "Leonard Kip",
+   "sort": "Kip, Leonard",
+   "born": 1826,
+   "died": 1906
+  }
+ ],
+ "place": "New York",
+ "publisher": "John Bradburn",
+ "year": 1867,
+ "volumes": 1,
+ "edition_statement": "Second edition",
+ "setting": "Ancient Rome",
+ "period": "AD 80",
+ "subjects": [
+  "Ancient Rome",
+  "slavery",
+  "historical fiction"
+ ],
+ "summary": "Leonard Kip (1826–1906) was an American lawyer and writer. Set in Rome in AD 80 during the reign of the Emperor Titus, Ænone: A Tale of Slave Life in Rome follows the Roman general Sergius Vanno after his return from an eastern campaign. Caught between his patrician marriage to Ænone, the daughter of a centurion, and the ambitions of a Greek slave named Leta, the household is drawn into jealousy, gambling, and intrigue. Meanwhile Cleotos, a fellow slave who secretly follows Christian teachings, remains loyal to Ænone and defends her through the city’s public games and a final confrontation on a temple roof. This digital edition is transcribed from the 1867 second edition (copyright 1866).",
+ "source": {
+  "ia_identifier": "cu31924022162170",
+  "contributor": "Cornell University Library",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The half-title is in the JSON only.",
+ "notes_on_text": [
+  "The printed title page reads ‘SECOND EDITION.’ and ‘1867.’; the copyright verso and the Internet Archive catalogue record list 1866.",
+  "Spaces printed before semicolons, exclamation marks, and question marks have been closed up to modern spacing.",
+  "Three pages (p0230–p0232) were drafted using local Tesseract OCR with Gemini Pro visual corrections against the scan after automated recitation blocks during direct drafting, then independently checked in the Flash second pass.",
+  "American spellings printed in the book (such as ‘armor-bearer’, ‘honors’, ‘vigor’, and ‘moulding’) and forms such as ‘every thing’, ‘any thing’, and ‘none the less’ are retained as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p0008",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "dedication"
+  }
+ ]
+}

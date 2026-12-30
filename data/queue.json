@@ -7620,11 +7620,13 @@
    "volumes": 1,
    "ia": "cu31924022162170",
    "images": 320,
-   "status": "in progress",
+   "status": "published",
    "setting": "Ancient Rome",
    "period": "Classical Rome",
    "eligibility": "Checked 2026-12-29: Complete Cornell scan (cu31924022162170, 320 leaves, 300 ppi, _jp2.zip, _scandata.xml, New York: J. Bradburn, 1866), ends cleanly p. 308 (Ch. XXII final paragraph \"called upon her to look up and forgive him!\"). Original English novel by Leonard Kip (1826–1906). PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, quoted-phrase (\"I have sworn to protect her, and I will do so to the end\" \"Aenone\" OR \"Kip\"): 0 hits. OL OL5298589W/OL5298586W (1866–1867). Web: Hansebooks (2017) POD replica only. Pre-1914 public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "cent-per-cent-jerrold",
