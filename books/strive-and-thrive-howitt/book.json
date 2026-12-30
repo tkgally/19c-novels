@@ -1,0 +1,59 @@
+{
+ "id": "strive-and-thrive-howitt",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Strive and Thrive: A Tale",
+ "subtitle": "",
+ "short_title": "Strive and Thrive",
+ "authors": [
+  {
+   "name": "Mary Howitt",
+   "sort": "Howitt, Mary",
+   "born": 1799,
+   "died": 1888
+  }
+ ],
+ "place": "New York and Philadelphia",
+ "publisher": "D. Appleton & Co.; George S. Appleton",
+ "year": 1849,
+ "volumes": 1,
+ "edition_statement": "First published in 1840; transcribed from the 1849 Appleton edition",
+ "setting": "England",
+ "period": "Mid-19th century",
+ "subjects": [
+  "family",
+  "trade",
+  "London",
+  "design",
+  "domestic fiction"
+ ],
+ "summary": "First published in 1840, Mary Howitt’s tale follows the Walsingham family after Edward Walsingham, a gentleman of taste who quarrelled with his tradesman uncle, Mr. Thompson, dies in debt and leaves his widow and children nearly penniless. Mrs. Walsingham sells their possessions, moves from Highgate to modest rooms in London, and opens a small haberdashery shop with the help of her elder children, William, Mary, and Grace. As the younger brother Jack attends the Blue-coat School, Grace designs embroidery and muslin patterns; when one of her designs, an acanthus pattern inspired by a carving in the British Museum, is copied and claimed by a manufacturer’s designer, a Quaker merchant, Samuel Wells, helps prove her authorship and establish her career.",
+ "source": {
+  "ia_identifier": "strivethrivetal00howi",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [0, 170, 171, 197, 198, 199, 200, 201]
+ },
+ "frontispiece": "p0008-1",
+ "keep_hyphens": [
+  "p0046"
+ ],
+ "divisions": [
+  {"at": "p0008", "kind": "front", "title": "Frontispiece"},
+  {"at": "p0009", "kind": "front", "title": "Engraved Title Page"},
+  {"at": "p0011", "kind": "titlepage"},
+  {"at": "p0013", "kind": "contents"}
+ ],
+ "omitted_from_reading": "The printed table of contents (p0013) is in the JSON only; the engraved frontispiece (p0008) and vignette title page (p0009) are included as front matter.",
+ "notes_on_text": [
+  "First published in 1840; transcribed here from the 1849 New York and Philadelphia edition published by D. Appleton & Co. and George S. Appleton.",
+  "Zoomed-out duplicate scans p0170 and p0171 (copies of printed pp. 156–157, flagged hidden in the Internet Archive scandata) are omitted; the clean full-frame scans p0172 and p0173 are transcribed.",
+  "Original spellings (including “sate,” “our’s,” “visiter,” “hinderance,” and “connexions”) and punctuation are kept as printed. Twelve unmistakable compositor’s errors confirmed on the scans are corrected and marked with [[corr]]: a doubled period on the title page (p0011), a wrong-sort accented letter “béauty” (p0027), seven quotation-mark errors (p0042, p0045, p0076, p0100, p0115, p0130, and p0178), two periods before lowercase “and” (p0089 and p0139), and “rrght” for “right” (p0191)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ]
+}
