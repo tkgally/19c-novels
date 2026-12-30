@@ -1,5 +1,11 @@
 {
  "books": {
+  "a-rebellion-reville": {
+   "image": "cover",
+   "width": 295,
+   "height": 450,
+   "sha256": "8e4f139492320554fc5f16ef9be7a12bc7daefd287876d5ae3e37c0829d4c757"
+  },
   "academician-erroll": {
    "image": "title page",
    "width": 258,

@@ -7473,11 +7473,13 @@
    "volumes": 1,
    "ia": "P001531",
    "images": 233,
-   "status": "in progress",
+   "status": "published",
    "setting": "Canada",
    "period": "1869–1870",
    "eligibility": "Checked 2026-12-29: IA scan P001531 (Peel / University of Alberta Libraries, 233 leaves, _jp2.zip, Brantford, Ont.: Hurley Printing Co., 1912) verified complete through 'THE END.' (OCR: 'THEEND.') and publisher imprint; readable English historical novel (sampled mid-text). Project Gutenberg pg_catalog.csv (no match), Standard Ebooks, English Wikisource, Faded Page, and quoted-phrase search (\"parents of a frolicsome brood\" \"Reville\"): no free digital reading edition. Open Library and web search: only POD facsimile reprint (9781166458416), no reset post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-29"
+   "started": "2026-12-29",
+   "version": 1,
+   "published": "2026-12-29"
   },
   {
    "slug": "lover-of-truth-white",
