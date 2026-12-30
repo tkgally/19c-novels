@@ -1,0 +1,57 @@
+{
+  "id": "his-jewels-anonymous",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "His Jewels; or, A Story of New England in War Time",
+  "subtitle": "Founded on Facts",
+  "short_title": "His Jewels",
+  "authors": [
+    {
+      "name": "Anonymous",
+      "sort": "Anonymous"
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Cong. Sabbath-School and Publishing Society",
+  "year": 1868,
+  "volumes": 1,
+  "setting": "New England (and Newport, Rhode Island)",
+  "period": "American Civil War (1861–1865)",
+  "subjects": [
+    "American Civil War",
+    "New England",
+    "religious fiction",
+    "home front"
+  ],
+  "summary": "Published anonymously in 1868 by the Congregational Sabbath-School and Publishing Society of Boston, this novel follows Ruth Campbell, her friend Jenny Mortimer, and her brother William in a New England town during the American Civil War. Opening at an evening prayer-meeting, the story traces Ruth’s religious commitment alongside the outbreak of war, William’s enlistment, the work of a local Soldiers’ Aid Society, a summer stay in Newport, and the effect of wartime loss and return on the household.",
+  "source": {
+    "ia_identifier": "hisjewelsorstory00cong",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [
+      0,
+      301
+    ]
+  },
+  "omitted_from_reading": "The front and back covers, blank endpapers, the printed table of contents, and the blank verso before the second plate are in the JSON only.",
+  "notes_on_text": [
+    "The caption to the plate facing page 241 misprints the page reference as ‘p. 342’ for page 242; this is kept as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "frontispiece": "p0008-1",
+  "divisions": [
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0011",
+      "kind": "contents"
+    }
+  ]
+}
