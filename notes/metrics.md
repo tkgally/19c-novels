@@ -453,3 +453,4 @@
 | `dot-zimmerman` | 1 | 2026-12-31 | 268 (Pro 20, fallback 195, plates 14, half-titles 12, blanks 27) | 215 | 2 | 2 | 2 | 0 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (`djvu=36503 ours=35357 flagged=10`), cover carousel |
 | `white-magic-bodkin` | 1 | 2026-12-31 | 404 (Pro 381, fallback 22, frontispiece 1) | 404 | 9 | 2 | 2 | 2 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (`djvu=98089 ours=96357 flagged=30`), cover carousel |
 | `henrietta-countess-osenvor-vergy` | 1 | 2026-12-31 | 500 (Pro 492, fallback 0, blanks 8) | 500 | 45 | 38 | 38 | 10 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (v1 24606/21514, v2 25154/21890), title carousel |
+| `frederic-and-caroline-foster` | 1 | 2026-12-31 | 564 (Pro 557, fallback 0, blanks 7) | 564 | 34 | 30 | 30 | 8 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (`p1`: 47024/41156), title carousel |

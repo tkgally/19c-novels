@@ -1,0 +1,97 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (2)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p1120: …tes of the bag-|pipe: deserted … (hyphen removed; check)
+            - (and 8 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p1005: page 2 after page 256 (p0261)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (81)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0063: unclosed “ (next block does not continue quotation): '“Who can describe the rage which now took possession of Mrs.'
+            - p0065: unclosed “ (next block does not continue quotation): '“So saying, she approached the harpsichord, and sung and pla'
+            - p0066: unclosed “ (next block does not continue quotation): '“My Emma made no reply, and the evening passed off on the wh'
+            - p0070: unclosed “ (next block does not continue quotation): '“On our arrival at your father’s, Emma led me to his apartme'
+            - p0076: unclosed “ (next block does not continue quotation): '“I embarked for Ireland the following spring, to visit the f'
+            - p0076: unclosed “ (next block does not continue quotation): '“This sudden shock, added to fatigue, and my own recent loss'
+            - p0079: unclosed “ (next block does not continue quotation): '“My father possessed an estate of five thousand a year in th'
+            - p0082: unclosed “ (next block does not continue quotation): '“My father was deaf to her remonstrances, and I was doomed t'
+            - p0085: unclosed “ (next block does not continue quotation): '‘Why not, my child?’ replied he; “the profession is not disg'
+            - p0089: unclosed “ (next block does not continue quotation): '“About this time Mrs. Egerton, the sister of my Caroline, di'
+            - p0093: unclosed “ (next block does not continue quotation): '“On the whole day before her departure, she was more than us'
+            - p0093: unclosed “ (next block does not continue quotation): '“Tears streamed down her cheeks in torrents as I pressed her'
+            - p0094: unclosed “ (next block does not continue quotation): '“I replied, ‘I depend on Egerton to keep up your spirits.’'
+            - p0095: unclosed “ (next block does not continue quotation): '“I settled my concerns as soon as possible, and embarked wit'
+            - p0097: unclosed “ (next block does not continue quotation): '“The blood, which had before mounted impetuously to my burni'
+            - p0098: unclosed “ (next block does not continue quotation): '“I blush even at this distant period, my friends, to recolle'
+            - p0105: unclosed “ (next block does not continue quotation): '“I waited on my father’s widow, and of her made enquiry resp'
+            - p0123: unclosed “ (next block does not continue quotation): '“Arrived at the place of my destination, Mr. Egerton left me'
+            - p0125: unclosed “ (next block does not continue quotation): '“My habitation was situated in a small village, a few miles '
+            - p0132: unclosed “ (next block does not continue quotation): '“The sensations of my mind,” continued Mr. Fitzmorris, “afte'
+            - p0135: unclosed “ (next block does not continue quotation): '“I caught the lovely girl to my bosom, exclaiming—'
+            - p0138: unclosed “ (next block does not continue quotation): '“At length I determined to quit Ireland, and a letter I rece'
+            - p0140: unclosed “ (next block does not continue quotation): '“I sent Wilson to the house of Mr. Masters, to make enquirie'
+            - p0175: unclosed “ (next block does not continue quotation): '“His person,” thought she, “is certainly handsome, his count'
+            - p0237: closing ” with no opening “: 'Caroline thanked her, and assured her that there never would'
+            - p1013: closing ” with no opening “: 'Tears streamed down her cheeks, which she was unable to rest'
+            - p1024: closing ” with no opening “: 'The conversation now ended, and John retired to meditate on '
+            - p1042: unclosed “ (next block does not continue quotation): '“Oh Lord, I verily thought I should have died in the place.'
+            - p1042: closing ” with no opening “: '‘Jenny,’ says Miss Vincent again, ‘is a neat, pretty, tidy g'
+            - p1094: closing ” with no opening “: 'He then beckoned to a woman outside the door; and these two '
+            - p1108: unclosed “ (next block does not continue quotation): '“I remain, with the utmost respect,'
+            - p1108: closing ” with no opening “: 'Harriet O’Sullivan.”'
+            - p1133: closing ” with no opening “: '“She is dead, destroyed, lost, burnt!” and he sunk senseless'
+            - p1135: unclosed “ (next block does not continue quotation): '“It is too much,” cried Fitzmorris, tears streaming down his'
+            - p1139: unclosed “ (next block does not continue quotation): '“My dear uncle was amazed, and perhaps angry with his fugiti'
+            - p1143: unclosed “ (next block does not continue quotation): '“I was obliged to conduct myself with tenfold caution, to pr'
+            - p1145: unclosed “ (next block does not continue quotation): '“You may imagine, for I cannot describe, my dear uncle, my f'
+            - p1148: unclosed “ (next block does not continue quotation): '“Landed on the quay, I proceeded, by the recommendation of t'
+            - p1151: unclosed “ (next block does not continue quotation): '“I sighed almost involuntarily; it was the most melodious vo'
+            - p1151: unclosed “ (next block does not continue quotation): '“She pulled off her glove, and displayed (except Miss Vincen'
+            … 41 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p1192: verse continued from p1191: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (2)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0000, p0002, p0006, p0007, p0008, p0009…); à (p1070)
+            - wonted: wonted (p0259); wontèd (p0123)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0054: “farewels” — “farewells” is common (49; a letter dropped or transposed?)
+            - p0148: “privileg” — “privilege” is common (833; a letter dropped or transposed?)
+            - p1148: “weil” — “well” is common (38746)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (3)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0153→p0154: …for Dr. Prado. | Dr. Prado was…
+            - p1101→p1102: …open the door!” | The door of…
+            - p1254→p1255: …my approach? Come, | come, all will…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: frederic-and-caroline-foster v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, folios 1, quote-balance 81, verse-joins 1, accents 2, rare-forms 3, catchwords 3 — tools@0fbf42478 2026-12-31

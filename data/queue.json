@@ -8142,9 +8142,11 @@
    "images": 564,
    "setting": "England and Wales",
    "period": "Late 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English novel in two volumes by Mrs. E. M. Foster (London: Minerva-Press, for William Lane, 1800). Complete IA scans for both volumes (bim_eighteenth-century_frederic-caroline-or-_foster-e-m_1800_1: 263 leaves, _jp2.zip 891.3 MB, ends 'END OF VOL. I.'; _2: 301 leaves, _jp2.zip 872.6 MB, ends 'FINIS.'; _scandata.xml and _djvu.txt present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL32888304W / OL8684991W record 1800 editions; OL27045872W is a 2018 Gale ECCO Print Editions POD facsimile. Web search shows no free digital reading edition and no real post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "rhoda-lewis",

@@ -1,0 +1,93 @@
+{
+ "id": "frederic-and-caroline-foster",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Frederic & Caroline, or the Fitzmorris Family",
+ "subtitle": "A Novel",
+ "short_title": "Frederic & Caroline",
+ "authors": [
+  {
+   "name": "Mrs. E. M. Foster",
+   "sort": "Foster, Mrs. E. M."
+  }
+ ],
+ "place": "London",
+ "publisher": "Printed at the Minerva-Press, for William Lane",
+ "year": 1800,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "England, Wales, and Ireland",
+ "period": "Late 18th century",
+ "subjects": [
+  "family secrets",
+  "courtship",
+  "British fiction"
+ ],
+ "summary": "Frederic & Caroline, or the Fitzmorris Family (1800) is a two-volume Minerva-Press novel by Mrs. E. M. Foster, published anonymously as by the author of Rebecca, Judith, Miriam, &c. and dedicated to the Princess of Wales. It follows Caroline and Frederic Godfrey through family estrangements, mistaken identities, and romantic obstacles across Cornwall, London, Wales, and Ireland.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_frederic-caroline-or-_foster-e-m_1800_1",
+  "contributor": "Internet Archive (British Library copy)",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_frederic-caroline-or-_foster-e-m_1800_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_frederic-caroline-or-_foster-e-m_1800_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles, the title page of Volume II, and the trailing blank frames are in the JSON only.",
+ "notes_on_text": [
+  "Eighteenth-century long s (ſ) is rendered as s.",
+  "Printed catchwords, running titles, and printer’s signatures are omitted.",
+  "On Volume II, p. 99 (leaf p1102), faint/dropped type leaves “confused” reading “c n u ed”; on Volume II, p. 174 (leaf p1177), an ink blot obscures the letters after “f” in “fit”. Both readings are supplied from context.",
+  "Volume I, p. 143 (leaf p0148) prints “apartmeſt” (corrected to “apartment”); Volume II, p. 107–108 (leaves p1110–p1111) prints catchword “depravity” at the foot of p. 107 but drops “de” at the head of p. 108 (corrected to “depravity”).",
+  "Unmistakable printer’s errors corrected in the reading editions are recorded with [[corr]] markup in the JSON edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0002",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0004",
+   "kind": "dedication"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0006",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1004",
+   "title": "Volume II"
+  }
+ ]
+}
