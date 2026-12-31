@@ -8452,9 +8452,11 @@
    "images": 276,
    "setting": "United States",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: American novel in one volume (Baltimore: Press of Meyer & Thalheimer, 1909). Complete Christ Lutheran Church IA scan (276 leaves, 360 ppi, _jp2.zip 80.9 MB, ends 'our noble Dot.' before advance comments; _scandata.xml and _djvu.txt present). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: elizabeth-crane-curtis: 0.02% (6/36247 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('slipped into a kimono, and sitting down in the rocker, began to think of his proposal') found no free digital reading edition. Open Library OL7589005W lists only 1909 Press of Meyer & Thalheimer editions; no post-1914 print edition found. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   }
  ],
  "rejected": [

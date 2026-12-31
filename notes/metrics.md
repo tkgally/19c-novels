@@ -450,3 +450,4 @@
 | `woodland-cottage-1796` | 1 | 2026-12-31 | 473 (Pro 470, fallback 0, blanks 3) | 470 | 15 | 10 | 10 | 7 | 4 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, title carousel |
 | `an-immortal-soul-mallock` | 1 | 2026-12-31 | 478 (Pro 35, fallback 438, blanks 5) | 478 | 60 | 28 | 28 | 13 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, cover carousel |
 | `mary-elwood-barker` | 1 | 2026-12-31 | 552 (Pro 50, fallback 500, blanks 2) | 550 | 20 | 10 | 10 | 3 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, title carousel |
+| `dot-zimmerman` | 1 | 2026-12-31 | 268 (Pro 20, fallback 195, plates 14, half-titles 12, blanks 27) | 215 | 2 | 2 | 2 | 0 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (`djvu=36503 ours=35357 flagged=10`), cover carousel |

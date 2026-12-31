@@ -1,0 +1,163 @@
+{
+  "id": "dot-zimmerman",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Dot",
+  "subtitle": "A Novel of To-Day",
+  "short_title": "Dot",
+  "authors": [
+    {
+      "name": "Leander M. Zimmerman",
+      "sort": "Zimmerman, Leander M."
+    }
+  ],
+  "place": "Baltimore",
+  "publisher": "Press of Meyer & Thalheimer",
+  "year": 1909,
+  "volumes": 1,
+  "edition_statement": "Fourth edition",
+  "setting": "United States",
+  "period": "Early 20th century",
+  "subjects": [
+    "domestic fiction",
+    "working women",
+    "Christian fiction",
+    "American fiction"
+  ],
+  "summary": "Eighteen-year-old Dorothea “Dot” Warren lives with her aunt, Mrs. Clason, in an American city. While supporting herself and working in a city mission and Sunday school, Dot navigates the attentions of wealthy men, the suffering of her friend Maud Potten, the renewed friendship of her childhood acquaintance Harold St. Clair, and an unexpected inheritance left to her in France. Meanwhile, Harold travels to Mexico to inspect mining properties, encounters a long-separated husband, and helps bring about a family reconciliation before returning to Dot.",
+  "source": {
+    "ia_identifier": "dot-novel-of-today",
+    "contributor": "Christ Lutheran Church",
+    "hidden_leaves": [
+      0,
+      7,
+      8,
+      279
+    ]
+  },
+  "omitted_from_reading": "The copyright notice (p0010), book half-title (p0015), and twelve chapter half-title leaves are kept in the JSON only; outer covers (p0001, p0278), blank endpapers (p0002–p0004, p0276–p0277), the Internet Archive digitization notice (p0005), tissue guards (p0007–p0008), and color cards (p0000, p0279) are omitted.",
+  "notes_on_text": [
+    "Transcribed from the fourth edition (Baltimore: Press of Meyer & Thalheimer, 1909). All twelve full-page story illustrations, the frontispiece portrait of Dot, and the author portrait are included. The five unnumbered pages of advance comments at the end (p0271–p0275) are included as back matter.",
+    "Because 195 of the 215 text pages triggered an automated recitation filter during direct drafting, those pages were drafted with local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan images (tools/ocr_fallback.py). All 215 text pages were then independently proofread by Gemini Flash (fallback pages: p0010–p0011, p0015, p0021–p0034, p0037–p0040, p0043–p0045, p0051–p0053, p0057–p0064, p0067–p0072, p0075–p0076, p0092, p0095–p0102, p0105–p0112, p0117–p0136, p0139–p0146, p0149–p0154, p0157–p0166, p0169–p0176, p0179–p0198, p0201–p0202, p0205–p0210, p0213–p0220, p0223–p0226, p0229–p0246, p0249–p0256, p0259–p0275)."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0006",
+      "kind": "front",
+      "title": "Portrait of the Author"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0010",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0011",
+      "kind": "preface",
+      "title": "Preface"
+    },
+    {
+      "at": "p0013",
+      "kind": "front",
+      "title": "Frontispiece"
+    },
+    {
+      "at": "p0015",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0017",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter I half-title"
+    },
+    {
+      "at": "p0035",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter II half-title"
+    },
+    {
+      "at": "p0055",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter III half-title"
+    },
+    {
+      "at": "p0073",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter IV half-title"
+    },
+    {
+      "at": "p0093",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter V half-title"
+    },
+    {
+      "at": "p0113",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter VI half-title"
+    },
+    {
+      "at": "p0137",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter VII half-title"
+    },
+    {
+      "at": "p0155",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter VIII half-title"
+    },
+    {
+      "at": "p0177",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter IX half-title"
+    },
+    {
+      "at": "p0203",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter X half-title"
+    },
+    {
+      "at": "p0221",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter XI half-title"
+    },
+    {
+      "at": "p0247",
+      "kind": "front",
+      "reading": false,
+      "title": "Chapter XII half-title"
+    },
+    {
+      "at": "p0271",
+      "kind": "back",
+      "title": "A Few Advance Comments"
+    }
+  ],
+  "keep_hyphens": [
+    "p0032"
+  ]
+}
