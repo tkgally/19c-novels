@@ -1,0 +1,58 @@
+{
+  "id": "mothers-and-daughters-gore",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Mothers and Daughters",
+  "subtitle": "A Novel",
+  "short_title": "Mothers and Daughters",
+  "authors": [
+    {
+      "name": "Mrs. Gore",
+      "sort": "Gore, Catherine Grace Frances",
+      "born": 1799,
+      "died": 1861
+    }
+  ],
+  "place": "London",
+  "publisher": "Richard Bentley",
+  "year": 1834,
+  "volumes": 1,
+  "edition_statement": "Bentley’s Standard Novels, No. XXXVII (complete in one volume; first published in three volumes in 1831)",
+  "setting": "London and English country houses",
+  "period": "c. 1830",
+  "subjects": [
+    "fashionable society",
+    "marriage market",
+    "London",
+    "silver-fork novel"
+  ],
+  "summary": "A novel of fashionable London society during the late 1820s, tracing the matrimonial ambitions of Lady Maria Willingham for her daughters Claudia and Eleanor alongside their quieter cousin Mary and younger sister Minnie. First published anonymously in three volumes in 1831, this single-volume 1834 edition in Bentley’s Standard Novels series preserves the original three-volume internal divisions with continuous pagination.",
+  "source": {
+    "ia_identifier": "mothersanddaught00goreuoft",
+    "contributor": "Robarts - University of Toronto",
+    "hidden_leaves": [490, 491, 492, 493]
+  },
+  "omitted_from_reading": "The series title page, printer’s imprint, engraved frontispiece, and engraved title page are omitted from the main reading flow or shown as illustrations; the text follows the printed title page and pages 1–463.",
+  "notes_on_text": [
+    "Transcribed from the 1834 single-volume Bentley’s Standard Novels edition (No. XXXVII), which retains the original three-volume divisions (Volume I, pp. 1–153; Volume II, pp. 154–300; Volume III, pp. 301–463) under continuous pagination."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "note": "First publication (in progress)."
+    }
+  ],
+  "divisions": [
+    {"at": "p0009", "kind": "front", "reading": false, "title": "Series title page"},
+    {"at": "p0010", "kind": "front", "reading": false, "title": "Printer’s imprint"},
+    {"at": "p0012", "kind": "front", "reading": false, "title": "Frontispiece"},
+    {"at": "p0013", "kind": "front", "reading": false, "title": "Engraved title page"},
+    {"at": "p0015", "kind": "titlepage"}
+  ],
+  "parts": [
+    {"before": "p0017", "title": "Volume I"},
+    {"before": "p0170", "title": "Volume II"},
+    {"before": "p0317", "title": "Volume III"}
+  ]
+}

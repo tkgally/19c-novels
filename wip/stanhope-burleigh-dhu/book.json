@@ -1,0 +1,73 @@
+{
+  "id": "stanhope-burleigh-dhu",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Stanhope Burleigh",
+  "subtitle": "The Jesuits in Our Homes: A Novel",
+  "short_title": "Stanhope Burleigh",
+  "authors": [
+    {
+      "name": "Helen Dhu",
+      "sort": "Dhu, Helen"
+    }
+  ],
+  "place": "New York",
+  "publisher": "Stringer & Townsend",
+  "year": 1855,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Genoa, Italy; New York, United States",
+  "period": "1848–1850s",
+  "subjects": [
+    "anti-Catholicism",
+    "Jesuits",
+    "Genoa",
+    "New York",
+    "political conspiracy"
+  ],
+  "summary": "Published in 1855 under the pseudonym Helen Dhu (attributed to Charles Edwards Lester), Stanhope Burleigh: The Jesuits in Our Homes is an anti-Jesuit political novel opening in Genoa during the revolutions of 1848 and moving to New York. The American hero Stanhope Burleigh rescues Genevra, daughter of the Piedmontese exile Vincenti, from a Genoese convent and brings her to the United States. The story follows Burleigh and Genevra as Jesuit agents scheme to secure her inheritance, influence American politics, and place her back in a convent, concluding in a confrontation over her forced taking of the veil.",
+  "source": {
+    "ia_identifier": "stanhopeburleigh00dhuhiala",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": []
+  },
+  "omitted_from_reading": "The blind-stamped cloth covers, library bookplate and barcode, blank flyleaves, calibration cards, the faint offset impression facing the engraved title page, the printed table of contents (replaced by the generated table of contents), and the two publisher’s advertisements at the end are omitted from the reading editions.",
+  "notes_on_text": [],
+  "keep_hyphens": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0011",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0013",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p0015",
+      "kind": "preface",
+      "title": "To the Reader"
+    },
+    {
+      "at": "p0025",
+      "kind": "contents"
+    },
+    {
+      "at": "p0027",
+      "kind": "chapter"
+    },
+    {
+      "at": "p0417",
+      "kind": "advertisements",
+      "reading": false
+    }
+  ]
+}
