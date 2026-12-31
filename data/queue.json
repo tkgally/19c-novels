@@ -8133,9 +8133,11 @@
    "images": 418,
    "setting": "England",
    "period": "Late 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English novel in two volumes by Catharine Selden (1800; Reading: Snare and Co. printer). Complete IA scans for both volumes (bim_eighteenth-century_the-sailors-a-novel-in_selden-catharine_1800_1: 237 leaves, _jp2.zip 554.4 MB, ends 'END OF THE FIRST VOLUME.'; _2: 181 leaves, _jp2.zip 419.8 MB, ends 'FINIS.'; _scandata.xml and _djvu.txt present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL10311299W records 1800 edition only. Web search shows no free digital reading edition and no post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "frederic-and-caroline-foster",

@@ -1,0 +1,74 @@
+{
+ "id": "the-sailors-selden",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "The Sailors",
+ "subtitle": "A Novel",
+ "short_title": "The Sailors",
+ "authors": [
+  {
+   "name": "Catharine Selden",
+   "sort": "Selden, Catharine"
+  }
+ ],
+ "place": "Reading",
+ "publisher": "R. Snare and Co.",
+ "year": 1800,
+ "volumes": 2,
+ "edition_statement": "In two volumes",
+ "setting": "England and France",
+ "period": "Late 18th century",
+ "subjects": [
+  "navy",
+  "sailors",
+  "friendship",
+  "exile",
+  "France",
+  "domestic fiction"
+ ],
+ "summary": "First published in two volumes in 1800 by Catharine Selden, The Sailors is set in late eighteenth-century England and France. It follows Hortensia Sydney, an orphan living with her friend Maria Davenant, the wife of naval officer Captain Henry Davenant, at Russelstown near Beachy Head. Caught between the unwanted advances of their landlord, Lord Russel, and her attachment to the absent naval lieutenant Lionel St. Aubin, Hortensia accompanies Mrs. Davenant and her child to France to escape Russel’s persecution. Near La Rochelle they are received by Monsieur de Celandelle and uncover a mystery surrounding his imprisoned, mentally broken wife, Cecilia, and her past with Du Pont. After the return of Captain Davenant and disclosures from the naval officer Sir William Marlow, the affairs of the English exiles and the French household are resolved.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_the-sailors-a-novel-in_selden-catharine_1800_1",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_the-sailors-a-novel-in_selden-catharine_1800_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_the-sailors-a-novel-in_selden-catharine_1800_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-title and title page of Volume II are in the JSON only.",
+ "notes_on_text": [
+  "Originally published in two volumes from Bodleian Library copies (digitized by the Internet Archive from microfilm); combined here into a single digital volume with each volume presented as a part keeping its own chapter numbering.",
+  "All 411 transcribed pages were drafted directly by Gemini Pro and proofread by Gemini Flash with zero OCR fallback pages.",
+  "The long s (ſ) used throughout the 1800 printing is transcribed as modern s. Printed catchwords at the foot of pages, drop-head running titles, and printer’s signatures are omitted.",
+  "Twenty-one scan-verified printer’s errors are corrected in the reading text and marked in the JSON with [[corr]]: Volume I pp. 6 (“accomodations”), 13 (“homwards”), 56 (“interruping”), 96 (“bé”), 110 (repeated “had” across page break to p. 111), 114 (“contined”), 125 (“geneous”), 128 (“Ld,”), 139 (“repled”), 154 (“Mrs Davenant.”), 163 (“the.”), 188 (“interrnpted”), and 230 (“retùrn”); Volume II pp. 9 (“dipleasure”), 18 (“mounful”), 39 (“enegy”), 57 (“conclnded”), 114 (“perceptibie”), 122 (“heautiful”), and 179 (“aud”).",
+  "Period spellings (such as “shew,” “surprize,” “encrease,” “connexion,” “falshood,” “cloaths,” “chuse,” “dependant,” “expence,” “suspence,” “intirely,” and “lanthorn”) and the irregular 1800 French spellings and accents in the song on Volume II, p. 27 are kept as printed.",
+  "Volume I, p. 216 (leaf p0215) has a faded microfilm patch in the middle lines; the text was read and verified directly from the scan."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0002", "kind": "titlepage"},
+  {"at": "p1000", "kind": "front", "reading": false, "title": "Half-title (Volume II)"},
+  {"at": "p1002", "kind": "titlepage", "reading": false, "title": "Title page (Volume II)"}
+ ],
+ "parts": [
+  {"before": "p0004", "title": "Volume I"},
+  {"before": "p1004", "title": "Volume II"}
+ ]
+}
