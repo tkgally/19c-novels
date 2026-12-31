@@ -8090,9 +8090,11 @@
    "images": 486,
    "setting": "English countryside",
    "period": "Late 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: anonymous English novel in two volumes (London: Hookham and Carpenter, 1796; Garside, Raven, and Schöwerling 1796:19). Complete IA scans for both volumes (bim_eighteenth-century_woodland-cottage-a-nove_1796_1: 247 leaves, _jp2.zip 753.6 MB, ends 'END OF VOLUME FIRST'; bim_eighteenth-century_woodland-cottage-a-nove_1796_2: 239 leaves, _jp2.zip 685.0 MB, ends 'FINIS.'; _scandata.xml and _djvu.txt present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL38499563W / OL32892348W record 1796 edition; OL24490322W is a 2017 Gale NCCO Print Editions POD facsimile. Web search shows no free digital reading edition and no real post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "the-sailors-selden",

@@ -1,0 +1,120 @@
+{
+ "id": "woodland-cottage-1796",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Woodland Cottage",
+ "subtitle": "A Novel",
+ "short_title": "Woodland Cottage",
+ "authors": [
+  {
+   "name": "Anonymous",
+   "sort": "Anonymous"
+  }
+ ],
+ "place": "London",
+ "publisher": "Hookham and Carpenter",
+ "year": 1796,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "England",
+ "period": "Late eighteenth century",
+ "subjects": [
+  "courtship",
+  "family",
+  "English country life"
+ ],
+ "summary": "After her father, the London merchant Mr. Leeson, loses his fortune through his partner’s speculation and narrowly avoids pushing her into a marriage with the dissipated Lord Richley, Matilda Leeson settles with him in a small rural house called Woodland Cottage. There she becomes attached to Edmund Beaufort, the son of a wealthy baronet, while a series of interlocking stories, including a visit to Plymouth, a storm-bound shelter at a ruined castle, and an inset manuscript narrative read aloud by Mrs. Mansel, reveals long-hidden identities and family ties. Across two volumes, secrets of parentage, lost estates, and separated lovers are gradually resolved, returning Edmund, Matilda, and their friends to their rightful positions.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_woodland-cottage-a-nove_1796_1",
+  "contributor": "Internet Archive",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_woodland-cottage-a-nove_1796_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_woodland-cottage-a-nove_1796_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title page of Volume II and the list of subscribers are in the JSON only.",
+ "notes_on_text": [
+  "Long ſ, printed catchwords, printer’s signatures, and the drop-head running title “WOODLAND COTTAGE.” are omitted in transcription.",
+  "In Volume I, the printer misnumbered the verso of page 1 (p0023) as “6”, continuing 6–229; no text is missing.",
+  "The Internet Archive microfilm of Volume II contains two duplicate openings: leaves p1049–p1050 repeat pp. 42–43 (p1047–p1048), and leaves p1149–p1150 repeat pp. 140–141 (p1147–p1148). These four duplicate leaves are omitted from transcription.",
+  "In Volume II, printed accents such as “yóu” (p1162) are retained as printed.",
+  "Unmistakable printer’s errors corrected in the text are marked with [[corr]] tags in the JSON."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0004",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0006",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Names of the Subscribers"
+  },
+  {
+   "at": "p1004",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0022",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1006",
+   "title": "Volume II"
+  }
+ ],
+ "keep_hyphens": [
+  "p1031",
+  "p1182"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p1049",
+   "why": "Duplicate microfilm scan of Volume II p. 42 (already transcribed at p1047); not hidden in IA _scandata.xml."
+  },
+  {
+   "check": "leaves",
+   "match": "p1050",
+   "why": "Duplicate microfilm scan of Volume II p. 43 (already transcribed at p1048); not hidden in IA _scandata.xml."
+  },
+  {
+   "check": "leaves",
+   "match": "p1149",
+   "why": "Duplicate microfilm scan of Volume II p. 140 (already transcribed at p1147); not hidden in IA _scandata.xml."
+  },
+  {
+   "check": "leaves",
+   "match": "p1150",
+   "why": "Duplicate microfilm scan of Volume II p. 141 (already transcribed at p1148); not hidden in IA _scandata.xml."
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (14)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0054: …mstances allud-|ed to in Mr. Le… (hyphen removed; check)
+            - hyphen join at p0077: …d trees, bound-|ed on one side … (hyphen removed; check)
+            - hyphen join at p0079: … Matilda, kiss-|ing his hand. “… (hyphen removed; check)
+            - hyphen join at p0096: …ulgingly accom-|modates his num… (hyphen removed; check)
+            - hyphen join at p0112: …ng out a smell-|ing bottle, sca… (hyphen removed; check)
+            - hyphen join at p0179: …egged my gover-|ness to allow m… (hyphen removed; check)
+            - hyphen join at p1035: … wrongfully de-|frauded of. I t… (hyphen removed; check)
+            - hyphen join at p1047: …r having preci-|pitated each ot… (hyphen removed; check)
+            - hyphen join at p1077: …rtimer, and ex-|tolling his mot… (hyphen removed; check)
+            - hyphen join at p1180: …e, and was uni-|versally believ… (hyphen removed; check)
+            - hyphen join at p1183: …tic, and he im-|precated the mo… (hyphen removed; check)
+            - hyphen join at p1219: …he had been ac-|cessary to, was… (hyphen removed; check)
+            - hyphen join at p1226: …wait on his va-|lued and respec… (hyphen removed; check)
+            - (and 62 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (1)] folios: printed page numbers that break the sequence
+            - p1007: page 2 after page 229 (p0246)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (49)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0026: closing ” with no opening “: '“I wish, however, that you had been there,” replied her lady'
+            - p0045: unclosed “ (next block does not continue quotation): '“Surely, this is not treating me like a rational being,” sai'
+            - p0084: closing ” with no opening “: 'The compliment was not lost on her visitor, who, taking her '
+            - p0085: unclosed “ (next block does not continue quotation): '“Oh! how charming!——it is a most sweet name, and sounds in u'
+            - p0115: unclosed “ (next block does not continue quotation): '“I sat half an hour in the old tower, after my Edmund had le'
+            - p0127: closing ” with no opening “: '“It would give me great pleasure,” replied Mrs. Mansel; for,'
+            - p0129: unclosed “ (next block does not continue quotation): '“Mr. Leeson’s consent was as easily obtained as his daughter'
+            - p0138: unclosed “ (next block does not continue quotation): '“And is all your pity for my aunt!’ exclaimed Sir Charles; “'
+            - p0138: closing ” with no opening “: 'Surprise, at this unexpected speech, kept Matilda for some m'
+            - p0142: unclosed “ (next block does not continue quotation): '“When a man makes honourable addresses to a woman, he pays h'
+            - p0142: closing ” with no opening “: 'I will not say my esteem is raised by your candour; for had '
+            - p0152: unclosed “ (next block does not continue quotation): '“It is many years since I was here,” said she, “but I well r'
+            - p0157: closing ” with no opening “: '“Be not alarmed, my dear,” said Mrs. Mansel—” she would have'
+            - p0166: closing ” with no opening “: '“Heavens!” exclaimed Mrs. Mansel, how unnecessarily have we '
+            - p0179: unclosed “ (next block does not continue quotation): '“This night improved my stage ideas in a wonderful manner: t'
+            - p0202: closing ” with no opening “: 'She gave her an account of his visit at Woodland Cottage; of'
+            - p0205: unclosed “ (next block does not continue quotation): 'She then, as well as the agitation of her spirits would perm'
+            - p0207: closing ” with no opening “: '“Well, I am very glad he is to come so soon,” said Mrs. Mans'
+            - p0208: closing ” with no opening “: '“He is a charming young man, indeed,” exclaimed Mrs. Mansel,'
+            - p0212: closing ” with no opening “: '“She wants nothing,” my dear Sir,” interrupted Beaufort; “le'
+            - p0229: unclosed “ (next block does not continue quotation): '“Eleanor was at first somewhat mortified to learn she had mi'
+            - p0230: closing ” with no opening “: 'Mr. Beaufort has already written to a friend he has in Norfo'
+            - p1007: closing ” with no opening “: '“For Heaven’s sake, Sir,” said Edmund (exceedingly alarmed, '
+            - p1026: unclosed “ (next block does not continue quotation): '“And why should you think this discovery will make a change '
+            - p1035: unclosed “ (next block does not continue quotation): '“Your master,'
+            - p1035: closing ” with no opening “: 'Anthony Carleton.”'
+            - p1036: closing ” with no opening “: '“Certainly,” replied Mr. Leeson, our stay here is impossible'
+            - p1038: closing ” with no opening “: '“Besides,” said he, in a faultering voice I must not forget '
+            - p1059: unclosed “ (next block does not continue quotation): '“Mr. Mortimer, delighted with the goodness of his wife’s sen'
+            - p1069: unclosed “ (next block does not continue quotation): '“Mortimer, who had his whole heart and soul engrossed with t'
+            - p1072: unclosed “ (next block does not continue quotation): '“Pray, my pretty maid, tell me how you spend your time in th'
+            - p1077: unclosed “ (next block does not continue quotation): '“He was going to speak, but she requested he would attend to'
+            - p1084: unclosed “ (next block does not continue quotation): '“At length recollecting the necessity there was for him to p'
+            - p1124: closing ” with no opening “: '“Is that young woman I saw just now your daughter,” said Edm'
+            - p1129: unclosed “ (next block does not continue quotation): '“This,” said he, “I will take, it may be a means, perhaps, o'
+            - p1137: closing ” with no opening “: '“God bless your honour,” said the poor man, I am well known '
+            - p1163: closing ” with no opening “: '“She lives,” said Mrs. Mansel, and, faithful to the memory o'
+            - p1164: closing ” with no opening “: 'Whilst Mrs. Mansel, all astonishment at this new discovery, '
+            - p1164: closing ” with no opening “: '“Nothing more true,” replied Theodore; Mrs. Leeson was my ha'
+            - p1188: closing ” with no opening “: '“It was upon finding Mrs. Groves, not his mother,” replied M'
+            … 9 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0004, p0007, p0010, p0015, p0016, p0023…); à (p1096)
+            - apropos: apropos (p1048); àpropos (p0031)
+            - you: you (p0006, p0007, p0026, p0027, p0028, p0029…); yóu (p1162)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …the London merchant Mr. Leeson, loses his fortune through his partner’s speculation and narrowly avoids push…
+            - book.json summary: …tive read aloud by Mrs. Mansel, reveals long-hidden identities and family ties. Across …
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p1210→p1211: …is John Brown.’ | “John Brown! exclaimed…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: woodland-cottage-1796 v1 — 0 to fix, 4 waived; to look at: hyphen-joins 14, folios 1, quote-balance 49, accents 3, serial-commas 2, catchwords 1 — tools@c181729b5 2026-12-31

@@ -1,8 +1,0 @@
-judge gemini-pro: 10 spots on 10 pages: {'draft': 3, 'verified': 7}
-p0089 #1 [draft, sure: high] draft 'avourite art,—Indeed' | verified 'avourite art.—Indeed' | judge reads 'avourite art,—Indeed'
-p0109 #1 [verified, sure: medium] draft ' her story:——' | verified ' her story:—' | judge reads ' her story:—'
-p0153 #1 [draft, sure: low] draft ' towards the castle.' | verified ' towards the' | judge reads ' towards the castle.'
-p1011 #1 [draft, sure: medium] draft 'l confession;' | verified 'l confession,' | judge reads 'l confession;'
-p1029 #1 [verified, sure: low] draft 'how can I presume' | verified 'how can 1 presume' | judge reads 'how can 1 presume'
-p1142 #1 [verified, sure: medium] draft 's the sketch of my' | verified 's the sketch, of my' | judge reads 's the sketch, of my'
-p1176 #1 [verified, sure: low] draft 'o his memory.' | verified 'o his memory,' | judge reads 'o his memory,'
