@@ -1,0 +1,55 @@
+{
+ "p0014": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "TYPE AND STEREOTYPE FOUNDRY,",
+   "replace": "TYPE AND STEREOTYPE FOUNDERY,",
+   "draft": "EOTYPE FOUNDRY,",
+   "verified": "EOTYPE FOUNDERY,",
+   "context": "ed by ⏎  ⏎ [[center]] HOBART & ROBBINS, ⏎  ⏎ [[center]] NEW ENGLAND TYPE AND STEREOTYPE FOUNDRY, ⏎  ⏎ [[center]] BOSTON. ⏎ "
+  }
+ ],
+ "p0283": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "took his leave soon",
+   "replace": "took his leaye soon",
+   "draft": "took his leave soon",
+   "verified": "took his leaye soon",
+   "context": "last words, more to himself than to his auditors; and Percy took his leave soon after, almost satisfied to be denied, since the denial was "
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "its locality to enable",
+   "replace": "its locality tc enable",
+   "draft": "s locality to enable",
+   "verified": "s locality tc enable",
+   "context": " village. They obtained from Sanoso sufficient knowledge of its locality to enable them to find it, and Lawson, the hunter, who had been in th"
+  }
+ ],
+ "p0293": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Lawson had learned this trick",
+   "replace": "Lawson had earned this trick",
+   "draft": "Lawson had learned this ",
+   "verified": "Lawson had earned this ",
+   "context": " would have said only one of the tribe had passed that way. Lawson had learned this trick in his past sojournings among the Indians. ⏎  ⏎ They reached th"
+  }
+ ],
+ "p0490": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "your own way. I know’d",
+   "replace": "your own way I know’d",
+   "draft": "your own way. I know’d",
+   "verified": "your own way I know’d",
+   "context": "can’t have no peace in the house if they don’t let you have your own way. I know’d a woman that always had fits—jest the most nateral kind o’ "
+  }
+ ]
+}
