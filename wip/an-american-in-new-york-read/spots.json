@@ -1,0 +1,88 @@
+{
+ "p0008": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“The Jucklins,” &amp;c., &amp;c.</i>",
+   "replace": "“The Jucklins,” &c., &c.</i>",
+   "draft": "Jucklins,” &amp;c., &amp;c.</i>",
+   "verified": "Jucklins,” &c., &c.</i>",
+   "context": "enter]] <i>Author of “A Kentucky Colonel,” “The Starbucks,” “The Jucklins,” &amp;c., &amp;c.</i> ⏎  ⏎ [[center]] ILLUSTRATED BY ⏎  ⏎ [[center]] EMLEN McCONNELL <sc>"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "T<sc>hompson</sc> &amp; T<sc>homas</sc>",
+   "replace": "T<sc>hompson</sc> & T<sc>homas</sc>",
+   "draft": "mpson</sc> &amp; T<sc>homas<",
+   "verified": "mpson</sc> & T<sc>homas<",
+   "context": "NELL <sc>and</sc> HOWARD HEATH ⏎  ⏎ [[center]] 1905 ⏎  ⏎ [[center]] T<sc>hompson</sc> &amp; T<sc>homas</sc> ⏎  ⏎ [[center]] C<sc>hicago</sc> ⏎ "
+  }
+ ],
+ "p0061": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "got to the showhouse, and it was",
+   "replace": "got to the show-house, and it was",
+   "draft": " to the showhouse, and i",
+   "verified": " to the show-house, and i",
+   "context": "go back and light the other half. ⏎  ⏎ “‘Well, after a while we got to the showhouse, and it was all lit up outside, but I didn’t bat an eye. Son-in-law tol"
+  }
+ ],
+ "p0094": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“Yes, and what",
+   "replace": "‘Yes, and what",
+   "draft": "“Yes, and wha",
+   "verified": "‘Yes, and wha",
+   "context": " ⏎ “And a mere suggestion of America,” the Colonel broke in. ⏎  ⏎ “Yes, and what does one wish more of ⏎ "
+  }
+ ],
+ "p0100": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "a li-li-li-hoho-er-liar?",
+   "replace": "a li-li-li-ho-ho-er-liar?",
+   "draft": " li-li-li-hoho-er-liar?",
+   "verified": " li-li-li-ho-ho-er-liar?",
+   "context": "[[page 89]] ⏎  ⏎ [[cont]]with a short stick, call his enemy a li-li-li-hoho-er-liar? That’s absurd, and I may say that there’s no music in it.” ⏎ "
+  }
+ ],
+ "p0171": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "his step-father.",
+   "replace": "his stepfather.",
+   "draft": "his step-father.",
+   "verified": "his stepfather.",
+   "context": "n to be murdered by microbes.” ⏎  ⏎ Sammy looked in surprise at his step-father. The American was exhibiting a new phase of character, and h"
+  }
+ ],
+ "p0188": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "fellows ‘put gems",
+   "replace": "fellows put gems",
+   "draft": "fellows ‘put gems",
+   "verified": "fellows put gems",
+   "context": "7]] ⏎  ⏎ [[cont]]They invent things for him. Some obscure young fellows ‘put gems in the clod’s mouth. For a day he rides a giant horse, high"
+  }
+ ],
+ "p0373": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[center]] [THE END.]",
+   "replace": "[[center]] [T<sc>he</sc> E<sc>nd</sc>.]",
+   "draft": "[center]] [THE END.]",
+   "verified": "[center]] [T<sc>he</sc> E<sc>nd</sc>.]",
+   "context": " <i>man</i> shall sit as a judge! Sam—Imogene, come here.” ⏎  ⏎ [[center]] [THE END.] ⏎ "
+  }
+ ]
+}
