@@ -1,0 +1,398 @@
+{
+ "p0030": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "New York—Presents his Letter",
+   "replace": "New York—Prevents his Letter",
+   "draft": "New York—Presents his Let",
+   "verified": "New York—Prevents his Let",
+   "context": "he went to bed. ⏎  ⏎ # Chapter VI. ⏎ [[subtitle]] Marion Monck in New York—Presents his Letter of Introduction—Procures a situation with Granville and Nor"
+  }
+ ],
+ "p0097": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "any young woman",
+   "replace": "any voung woman",
+   "draft": "any young woman",
+   "verified": "any voung woman",
+   "context": "r Granville. He had a horror of Walter falling in love with any young woman that he, the father, did not deem a suitable connection. He"
+  }
+ ],
+ "p0106": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "bargain of Mr. Granville with Mr.",
+   "replace": "bargain of Mr Granville with Mr.",
+   "draft": "argain of Mr. Granville w",
+   "verified": "argain of Mr Granville w",
+   "context": "Count Falsechinski speculates and makes money in Stocks—The bargain of Mr. Granville with Mr. Nordheim—Marion is nineteen years old—Mrs. Nordheim propose"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "Mrs. Nordheim proposes a party",
+   "replace": "Mrs. Nordheim propo es a party",
+   "draft": "rdheim proposes a party",
+   "verified": "rdheim propo es a party",
+   "context": "Mr Granville with Mr. Nordheim—Marion is nineteen years old—Mrs. Nordheim proposes a party—The Irish Adventurer, John O’Doemall—Anecdote of his Arriva"
+  },
+  {
+   "n": 3,
+   "kind": "words",
+   "find": "Anecdote of his Arrival in",
+   "replace": "Anecdote of h s Arrival in",
+   "draft": "necdote of his Arrival in",
+   "verified": "necdote of h s Arrival in",
+   "context": "dheim propo es a party—The Irish Adventurer, John O’Doemall—Anecdote of his Arrival in New York.</i> ⏎  ⏎ A <sc>year</sc> passed away from the time wh"
+  }
+ ],
+ "p0117": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "Mr. and Mrs. Parker",
+   "replace": "Mr. and Mrs Parker",
+   "draft": "Mr. and Mrs. Parker",
+   "verified": "Mr. and Mrs Parker",
+   "context": "ff at Mrs. Nordheim’s—The guests—Mr. Bennett’s Conversation—Mr. and Mrs. Parker and niece Julia—Old John Grasper, the millionaire—Col. Mac "
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "Col. Mac Neil offers",
+   "replace": "Col Mac Neil offers",
+   "draft": "Col. Mac Neil of",
+   "verified": "Col Mac Neil of",
+   "context": "ne Grasper—Mr. Bennett’s family and birth-place in Scotland—Col. Mac Neil offers his hand to Miss Grasper, is accepted by her, and rejected "
+  }
+ ],
+ "p0139": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "““Gazette,",
+   "replace": "“Gazette,",
+   "draft": "““Gazette,",
+   "verified": "“Gazette,",
+   "context": "ollowing daily papers:— ⏎  ⏎ “The Daily Mercantile Advertiser, ⏎  ⏎ ““Gazette, ⏎  ⏎ ““Courier and Enquirer, ⏎  ⏎ ““Journal of Commerce, ⏎  ⏎ ““Standar"
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "““Courier and Enquirer,",
+   "replace": "“Courier and Enquirer,",
+   "draft": "““Courier and",
+   "verified": "“Courier and",
+   "context": "ily papers:— ⏎  ⏎ “The Daily Mercantile Advertiser, ⏎  ⏎ “Gazette, ⏎  ⏎ ““Courier and Enquirer, ⏎  ⏎ ““Journal of Commerce, ⏎  ⏎ ““Standard, ⏎  ⏎ ““Post, ⏎  ⏎ ““Commercial"
+  },
+  {
+   "n": 3,
+   "kind": "punctuation",
+   "find": "““Journal of Commerce,",
+   "replace": "“Journal of Commerce,",
+   "draft": "““Journal of ",
+   "verified": "“Journal of ",
+   "context": " Mercantile Advertiser, ⏎  ⏎ “Gazette, ⏎  ⏎ “Courier and Enquirer, ⏎  ⏎ ““Journal of Commerce, ⏎  ⏎ ““Standard, ⏎  ⏎ ““Post, ⏎  ⏎ ““Commercial, ⏎  ⏎ ““N. Y. American.” ⏎  ⏎ M"
+  },
+  {
+   "n": 4,
+   "kind": "punctuation",
+   "find": "““Standard,",
+   "replace": "“Standard,",
+   "draft": "““Standard,",
+   "verified": "“Standard,",
+   "context": " ⏎  ⏎ “Gazette, ⏎  ⏎ “Courier and Enquirer, ⏎  ⏎ “Journal of Commerce, ⏎  ⏎ ““Standard, ⏎  ⏎ ““Post, ⏎  ⏎ ““Commercial, ⏎  ⏎ ““N. Y. American.” ⏎  ⏎ Marion complie"
+  },
+  {
+   "n": 5,
+   "kind": "punctuation",
+   "find": "““Post,",
+   "replace": "“Post,",
+   "draft": "““Post,",
+   "verified": "“Post,",
+   "context": " ⏎ “Courier and Enquirer, ⏎  ⏎ “Journal of Commerce, ⏎  ⏎ “Standard, ⏎  ⏎ ““Post, ⏎  ⏎ ““Commercial, ⏎  ⏎ ““N. Y. American.” ⏎  ⏎ Marion complied. The ne"
+  },
+  {
+   "n": 6,
+   "kind": "punctuation",
+   "find": "““Commercial,",
+   "replace": "“Commercial,",
+   "draft": "““Commercial,",
+   "verified": "“Commercial,",
+   "context": "r and Enquirer, ⏎  ⏎ “Journal of Commerce, ⏎  ⏎ “Standard, ⏎  ⏎ “Post, ⏎  ⏎ ““Commercial, ⏎  ⏎ ““N. Y. American.” ⏎  ⏎ Marion complied. The next morning the "
+  },
+  {
+   "n": 7,
+   "kind": "punctuation",
+   "find": "““N. Y. American.”",
+   "replace": "“N. Y. American.”",
+   "draft": "““N. Y. Ameri",
+   "verified": "“N. Y. Ameri",
+   "context": ", ⏎  ⏎ “Journal of Commerce, ⏎  ⏎ “Standard, ⏎  ⏎ “Post, ⏎  ⏎ “Commercial, ⏎  ⏎ ““N. Y. American.” ⏎  ⏎ Marion complied. The next morning the following could have"
+  }
+ ],
+ "p0142": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "promise that in case",
+   "replace": "promise that, in case",
+   "draft": "promise that in case",
+   "verified": "promise that, in case",
+   "context": "est suited herself, and he made Mr. Granville give a solemn promise that in case his half interest in the concern should not leave a respect"
+  }
+ ],
+ "p0143": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "—and—d— it, man,",
+   "replace": "—and—-d— it, man,",
+   "draft": "—and—d— it, man,",
+   "verified": "—and—-d— it, man,",
+   "context": "lorence’s, two hundred and ten dollars one night in Broadway—and—d— it, man, I could not think of paying it at present. ⏎ "
+  }
+ ],
+ "p0147": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "poor woman relieved herself",
+   "replace": "poor woman relieyed herself",
+   "draft": " woman relieved herself",
+   "verified": " woman relieyed herself",
+   "context": "at to do. I am afraid we will never get paid;” and here the poor woman relieved herself by a flood of tears. ⏎  ⏎ “What a rascal he must be, to be sure"
+  }
+ ],
+ "p0153": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Ideas of children—A",
+   "replace": "Ideas of childr n—A",
+   "draft": "as of children—A",
+   "verified": "as of childr n—A",
+   "context": ". Granville—Colonel Benson, the British Merchant—Merchants’ Ideas of children—A plan concocted to marry Isabella Granville to Middleton Ben"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "Dorothea from Batavia—A",
+   "replace": "Dorothea from Ba avia—A",
+   "draft": "thea from Batavia—A",
+   "verified": "thea from Ba avia—A",
+   "context": " by their parents—Isabella at the piano—Arrival of the ship Dorothea from Batavia—A profitable voyage—Marion Monck informs Mr. Granville that h"
+  }
+ ],
+ "p0161": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "would not be here.”",
+   "replace": "would not bè here.”",
+   "draft": "would not be here.”",
+   "verified": "would not bè here.”",
+   "context": "received your note, and I presume you received mine, or you would not be here.” ⏎  ⏎ The Count bowed politely, and said he had received the not"
+  }
+ ],
+ "p0167": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "will not stand it. She”—",
+   "replace": "will not stand it. She”——",
+   "draft": "nd it. She”—",
+   "verified": "nd it. She”——",
+   "context": "ou, half for me,” said the Count. ⏎  ⏎ “But, my dear Count, she will not stand it. She”— ⏎  ⏎ “Don’t say any more. She will pay <i>me</i>. Write her a n"
+  }
+ ],
+ "p0177": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "serve you, let me know,” was",
+   "replace": "serve you, let me know how,” was",
+   "draft": " let me know,” was",
+   "verified": " let me know how,” was",
+   "context": "ou! Keep a stout heart and a stiff upper lip. If I can ever serve you, let me know,” was the sincere parting words of Mr. Aspinwall. ⏎  ⏎ The Colonel wa"
+  }
+ ],
+ "p0189": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to meet you, sir. You have been",
+   "replace": "to meet you, sir You have been",
+   "draft": "eet you, sir. You have be",
+   "verified": "eet you, sir You have be",
+   "context": "me Mr. Nordheim was injured at the Opera House. ⏎  ⏎ “I am glad to meet you, sir. You have been absent from town since,—since”— ⏎  ⏎ “I know what you would say"
+  }
+ ],
+ "p0217": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "peace of mind? and all such",
+   "replace": "peace of mind? ruining her domestic happiness, and all such",
+   "draft": "ce of mind? and all such",
+   "verified": "ce of mind? ruining her domestic happiness, and all such",
+   "context": "educing your affections from a beloved wife? destroying her peace of mind? and all such sort of stuff, which you, Tom Granville, know is as false a"
+  }
+ ],
+ "p0246": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Mr. Granville gives them",
+   "replace": "Mr. Granvil e gives them",
+   "draft": "Mr. Granville gives them",
+   "verified": "Mr. Granvil e gives them",
+   "context": "e, his Partner, in respect to the discharge of Marion Monck—Mr. Granville gives them—Wilson invites Marion to his house to dine—Cordial receptio"
+  }
+ ],
+ "p0264": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Miss Josephine Clifton",
+   "replace": "Miss Josephkine Clifton",
+   "draft": "Miss Josephine Clifton",
+   "verified": "Miss Josephkine Clifton",
+   "context": ", leaving Sixty Thousand Dollars—Mrs. Miller, the Mother of Miss Josephine Clifton—The study of Character and Life, by Miss Norris.</i> ⏎  ⏎ M<sc>"
+  }
+ ],
+ "p0288": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "“<i>Tuesday Evening.</i>",
+   "replace": "“<i>Tuesday Even ng.</i>",
+   "draft": "Tuesday Evening.</i>",
+   "verified": "Tuesday Even ng.</i>",
+   "context": "handed me this note. Just read it.” ⏎  ⏎ <blockquote> ⏎ [[right]] “<i>Tuesday Evening.</i> ⏎ “S<sc>ir</sc>—I have to beg that you will no longer conside"
+  }
+ ],
+ "p0289": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "old love before I get on",
+   "replace": "old love before. I get on",
+   "draft": " love before I get on",
+   "verified": " love before. I get on",
+   "context": " am coming at. But it will be necessary to get off with the old love before I get on with the new. Things are prosperous now. The house of Granv"
+  }
+ ],
+ "p0295": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "to Clara, who, laughing, said, “Oh,",
+   "replace": "to Clara, who, aughing, said, “Oh,",
+   "draft": "Clara, who, laughing, sai",
+   "verified": "Clara, who, aughing, sai",
+   "context": "r her little figure as a black cloud. Walter went and spoke to Clara, who, laughing, said, “Oh, that is my sweet rose. I am very glad ⏎ "
+  }
+ ],
+ "p0298": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "and Rose Barker followed, and",
+   "replace": "and Rose Banker followed, and",
+   "draft": "and Rose Barker followed",
+   "verified": "and Rose Banker followed",
+   "context": " the door, and quietly undid the fastenings. Henry Robinson and Rose Barker followed, and in a moment were outside—free in the street. Clara carefull"
+  },
+  {
+   "n": 2,
+   "kind": "words",
+   "find": "made up your mind, after the most",
+   "replace": "made up your mind, sfter the most",
+   "draft": " your mind, after the mos",
+   "verified": " your mind, sfter the mos",
+   "context": "r, have you thought over what I have proposed? And have you made up your mind, after the most mature deliberation, to accept my proposition?” exclaimed C"
+  }
+ ],
+ "p0308": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "how it works—you can’t tell",
+   "replace": "how it works.—you can’t tell",
+   "draft": "how it works—you can’t t",
+   "verified": "how it works.—you can’t t",
+   "context": "ay, until the Colonel has the delirium tremens. I know just how it works—you can’t tell me anything about that matter. Colonel Mac Neil don’t eat a"
+  }
+ ],
+ "p0323": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "soothingly——and yet",
+   "replace": "soothingly—and yet",
+   "draft": "soothingly——and yet",
+   "verified": "soothingly—and yet",
+   "context": " I hope I am not in that category, Marion?” ⏎  ⏎ Marion replied soothingly——and yet he felt embarrassed. He did not know that he was doing righ"
+  }
+ ],
+ "p0336": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "gentleman he is, too!”",
+   "replace": "gentleman he is, too!’”",
+   "draft": " he is, too!”",
+   "verified": " he is, too!’”",
+   "context": "one to be treated so—chained down all night. What a perfect gentleman he is, too!” ⏎  ⏎ The other patient added, “He don’t make no noise now. Is h"
+  }
+ ],
+ "p0341": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[page 335]]",
+   "replace": "[[page 325]]",
+   "draft": "[[page 335]]",
+   "verified": "[[page 325]]",
+   "context": "[[page 335]] ⏎  ⏎ [[cont]]started me anew, and you, Mr. Wilson, how kind you"
+  }
+ ],
+ "p0353": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "Let bygones be bygones.",
+   "replace": "Let byegones be byegones.",
+   "draft": "Let bygones be bygones.",
+   "verified": "Let byegones be byegones.",
+   "context": "ou have done?” ⏎  ⏎ “Oh Clara, don’t let us bring up old sores. Let bygones be bygones. You have married Smith. Nice man, I dare say. Respectable m"
+  }
+ ],
+ "p0384": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "cast of features, and her smile",
+   "replace": "cast of features. and her smile",
+   "draft": " of features, and her smi",
+   "verified": " of features. and her smi",
+   "context": "he clear white and red were only visible. She had a Grecian cast of features, and her smile exhibiting a pair of delicate red lips and snow white teeth"
+  }
+ ],
+ "p0438": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "laughable picture of Sparrowgrass’s",
+   "replace": "laughable picture cf Sparrowgrass’s",
+   "draft": "ble picture of Sparrowgra",
+   "verified": "ble picture cf Sparrowgra",
+   "context": "] ⏎  ⏎ [[center]] Fred. S. Cozzens. ⏎  ⏎ THE SPARROWGRASS PAPERS.—A laughable picture of Sparrowgrass’s trials in living in the country; with humorous illustration"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"find": "““Gazette,", "replace": "“Gazette,"}
+{"find": "““Courier and Enquirer,", "replace": "“Courier and Enquirer,"}
+{"find": "““Journal of Commerce,", "replace": "“Journal of Commerce,"}
+{"find": "““Standard,", "replace": "“Standard,"}
+{"find": "““Post,", "replace": "“Post,"}
+{"find": "““Commercial,", "replace": "“Commercial,"}
+{"find": "““N. Y. American.”", "replace": "“N. Y. American.”"}
