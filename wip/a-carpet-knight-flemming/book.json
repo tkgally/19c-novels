@@ -1,0 +1,82 @@
+{
+ "id": "a-carpet-knight-flemming",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "A Carpet Knight",
+ "subtitle": "A Novel",
+ "short_title": "A Carpet Knight",
+ "authors": [
+  {
+   "name": "Harford Flemming",
+   "sort": "Flemming, Harford"
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1885,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "United States (eastern seaboard; Philadelphia and New York)",
+ "period": "Late 19th century",
+ "subjects": [
+  "society life",
+  "courtship",
+  "family",
+  "American fiction"
+ ],
+ "summary": "",
+ "source": {
+  "ia_identifier": "cu31924022498806",
+  "contributor": "Cornell University Library",
+  "hidden_leaves": []
+ },
+ "omitted_from_reading": "The title-page verso copyright notice and printer’s imprint (p0005) are kept in the JSON only; the twelve-page publisher’s catalogue (p0442–p0453), library bookplates/inscriptions (p0001–p0003), blank endpapers (p0454–p0456), and outer covers (p0000, p0457) are omitted.",
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  { "at": "p0004", "kind": "titlepage" },
+  { "at": "p0005", "kind": "front", "reading": false, "title": "Copyright and printer’s imprint" },
+  { "at": "p0006", "kind": "chapter", "title": "Chapter I" },
+  { "at": "p0017", "kind": "chapter", "title": "Chapter II" },
+  { "at": "p0029", "kind": "chapter", "title": "Chapter III" },
+  { "at": "p0038", "kind": "chapter", "title": "Chapter IV" },
+  { "at": "p0047", "kind": "chapter", "title": "Chapter V" },
+  { "at": "p0058", "kind": "chapter", "title": "Chapter VI" },
+  { "at": "p0070", "kind": "chapter", "title": "Chapter VII" },
+  { "at": "p0079", "kind": "chapter", "title": "Chapter VIII" },
+  { "at": "p0094", "kind": "chapter", "title": "Chapter IX" },
+  { "at": "p0103", "kind": "chapter", "title": "Chapter X" },
+  { "at": "p0116", "kind": "chapter", "title": "Chapter XI" },
+  { "at": "p0135", "kind": "chapter", "title": "Chapter XII" },
+  { "at": "p0150", "kind": "chapter", "title": "Chapter XIII" },
+  { "at": "p0165", "kind": "chapter", "title": "Chapter XIV" },
+  { "at": "p0181", "kind": "chapter", "title": "Chapter XV" },
+  { "at": "p0197", "kind": "chapter", "title": "Chapter XVI" },
+  { "at": "p0208", "kind": "chapter", "title": "Chapter XVII" },
+  { "at": "p0223", "kind": "chapter", "title": "Chapter XVIII" },
+  { "at": "p0234", "kind": "chapter", "title": "Chapter XIX" },
+  { "at": "p0248", "kind": "chapter", "title": "Chapter XX" },
+  { "at": "p0264", "kind": "chapter", "title": "Chapter XXI" },
+  { "at": "p0274", "kind": "chapter", "title": "Chapter XXII" },
+  { "at": "p0285", "kind": "chapter", "title": "Chapter XXIII" },
+  { "at": "p0301", "kind": "chapter", "title": "Chapter XXIV" },
+  { "at": "p0314", "kind": "chapter", "title": "Chapter XXV" },
+  { "at": "p0322", "kind": "chapter", "title": "Chapter XXVI" },
+  { "at": "p0333", "kind": "chapter", "title": "Chapter XXVII" },
+  { "at": "p0344", "kind": "chapter", "title": "Chapter XXVIII" },
+  { "at": "p0353", "kind": "chapter", "title": "Chapter XXIX" },
+  { "at": "p0367", "kind": "chapter", "title": "Chapter XXX" },
+  { "at": "p0375", "kind": "chapter", "title": "Chapter XXXI" },
+  { "at": "p0386", "kind": "chapter", "title": "Chapter XXXII" },
+  { "at": "p0404", "kind": "chapter", "title": "Chapter XXXIII" },
+  { "at": "p0410", "kind": "chapter", "title": "Chapter XXXIV" },
+  { "at": "p0418", "kind": "chapter", "title": "Chapter XXXV" },
+  { "at": "p0429", "kind": "chapter", "title": "Chapter XXXVI" }
+ ]
+}
