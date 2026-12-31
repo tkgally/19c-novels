@@ -538,6 +538,9 @@ def main():
     os.makedirs(os.path.join(out, "assets"), exist_ok=True)
     for f in sorted(os.listdir(os.path.join(REPO, "site", "assets"))):
         shutil.copyfile(os.path.join(REPO, "site", "assets", f), os.path.join(out, "assets", f))
+    redirects = os.path.join(REPO, "site", "_redirects")
+    if os.path.exists(redirects):
+        shutil.copyfile(redirects, os.path.join(out, "_redirects"))
     open(os.path.join(out, ".nojekyll"), "w").close()
     dirs = [os.path.join(REPO, "books", d) for d in sorted(os.listdir(os.path.join(REPO, "books")))
             if os.path.exists(os.path.join(REPO, "books", d, "book.json"))] if os.path.isdir(os.path.join(REPO, "books")) else []

@@ -24,7 +24,7 @@ $R/tools/run_tests.sh        # must say OK
 
 ## 1. Start a novel
 
-1. Pick from `data/queue.json` (`python3 $R/tools/ledger.py`) and re-check eligibility (`notes/selection.md` §“Before starting”). Set the row to `"in progress"` with `"started": "YYYY-MM-DD"`.
+1. Pick from `data/queue.json` (`python3 $R/tools/ledger.py`) and re-check eligibility (`notes/selection.md`), including the **one edition per novel** rule: check `books` and `rejected` in `data/queue.json` for the same author and for reissues under other titles, and run `python3 $R/tools/check_duplicate.py --ia <id> [...]` (or on the fetched `*_djvu.txt` before any transcription) to confirm < 10% shared 8-word sequences against every published novel. Set the row to `"in progress"` with `"started": "YYYY-MM-DD"`.
 2. Create `$W`, write initial `$W/book.json` (`version`: 1), `$W/log.md`, and `$W/source.json`.
 3. Fetch from IA once into `$B/src` (or `$B/src-v1`, `$B/src-v2`, `$B/src-v3` for multi-volume novels) and prepare working greyscale page images:
    ```bash
@@ -84,7 +84,7 @@ Inspect every unapplied correction, length outlier, `[[cont]]` change, and `judg
 
 ## 5. Preflight and publication
 
-Run `python3 $R/tools/preflight.py $W` (must end `PASS`), inspect the built HTML pages (title page, book page, chapter openings, display controls), then publish:
+Run `python3 $R/tools/preflight.py $W` (must end `PASS`), inspect the built HTML pages (title page, book page, chapter openings, display controls), then publish (`tools/publish.py` also runs `tools/check_duplicate.py` and refuses to publish any novel matching an already-published novel at ≥ 10% shared 8-word sequences, enforcing one edition per novel):
 ```bash
 python3 $R/tools/publish.py <slug>
 python3 $R/tools/carousel.py add <slug> --kind cover|title|page

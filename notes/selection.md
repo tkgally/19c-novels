@@ -10,13 +10,17 @@
    - texts in online scholarly databases not formatted for immersive reading, such as EEBO-TCP and ECCO-TCP, even where free (record in `eligibility` if found).
 4. **Not republished in print since 1914.** No real reset, publisher’s, or scholarly print edition after 1914 (such as Oxford World’s Classics, Penguin, Virago, Broadview, Valancourt, Garland’s Victorian Fiction / Novels of Faith and Doubt series, Routledge, AMS, Arno, Cambridge Library Collection, Victorian Secrets, Dover, etc.). Print-on-demand replicas of library scans (Kessinger, Forgotten Books, Palala, Nabu, Wentworth, HardPress, Franklin Classics, BiblioLife, Creative Media Partners, Legare Street, Hansebooks, Sagwan, CreateSpace replicas) do **not** count.
 5. **Public domain** (Tom, 2026-11-26): every author, artist, and illustrator of a book published before 1914 is assumed to have died more than 70 years ago.
+6. **One edition per novel** (Tom, 2026-12-31): publish only one edition of any novel. Do not queue or transcribe a second edition, reissue, or retitled printing of a novel already published on Forgotten Novels.
 
 ## Role of the 2021 blog list (`data/blog_2021.json`)
 
-Tom’s July 14, 2021 Internet Archive blog post, [“Forgotten Novels of the 19th Century”](https://blog.archive.org/2021/07/14/forgotten-novels-of-the-19th-century/), lists fifty 19th-century novels that had zero ratings and zero reviews on Goodreads in May 2021. Those fifty titles are stored in `data/blog_2021.json` as our initial starting pool, **provided they still meet all four conditions above**. Always vet each candidate fresh before queuing (`blog_2021` is recorded on the queue row as provenance, not an exemption).
+Tom’s July 14, 2021 Internet Archive blog post, [“Forgotten Novels of the 19th Century”](https://blog.archive.org/2021/07/14/forgotten-novels-of-the-19th-century/), lists fifty 19th-century novels that had zero ratings and zero reviews on Goodreads in May 2021. Those fifty titles are stored in `data/blog_2021.json` as our initial starting pool, **provided they still meet all conditions above**. Always vet each candidate fresh before queuing (`blog_2021` is recorded on the queue row as provenance, not an exemption).
 
 ## How to check (record every check in the queue row’s `eligibility`)
 
+- **One edition per novel (`data/queue.json` and `tools/check_duplicate.py`)**:
+  - Check both `books` and `rejected` in `data/queue.json` for the same author and for reissues or alternate titles (for example, a later edition or retitled reissue of an earlier novel).
+  - Run `python3 tools/check_duplicate.py --ia <id> [<id2> ...]` (or pass downloaded `*_djvu.txt` files) on the candidate’s Internet Archive OCR text **before any transcription** to compare its 8-word sequences against every published novel in `books/`. Any match at ≥ 10% of the shorter text’s sequences disqualifies the candidate; record it in `data/queue.json` `rejected` naming the published slug.
 - **Project Gutenberg**: search `pg_catalog.csv` locally by author surname and distinctive title words.
 - **Standard Ebooks**: search `standardebooks.org/ebooks` or web search `site:standardebooks.org`.
 - **The Online Books Page** (`onlinebooks.library.upenn.edu/webbin/book/search?...`): links only to page scans (HathiTrust/IA) do not disqualify; links to HTML/EPUB reading editions do.

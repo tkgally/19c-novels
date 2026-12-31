@@ -4,16 +4,19 @@
   publish.py SLUG [--epubcheck JAR]
 
 Runs tools/preflight.py on wip/<slug> (or on books/<slug> for a new version of a published book) and stops
-unless it ends PASS. Then, for a first publication, moves book.json, source.json, log.md, pages/ and images/
-to books/<slug>/ (model runs and everything else in wip/<slug>/ stay in git history only), writes the
-preflight report to books/<slug>/preflight.txt, and sets the book's row in data/queue.json to "published".
-The site is rebuilt and deployed by GitHub Actions when the change reaches main.
+unless it ends PASS. Also checks tools/check_duplicate.py and refuses to publish a match against any
+already-published novel (>= 10% shared 8-word sequences). Then, for a first publication, moves book.json,
+source.json, log.md, pages/ and images/ to books/<slug>/ (model runs and everything else in wip/<slug>/
+stay in git history only), writes the preflight report to books/<slug>/preflight.txt, and sets the book's
+row in data/queue.json to "published". The site is rebuilt and deployed by GitHub Actions when the change
+reaches main.
 """
 import argparse, datetime, json, os, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+import check_duplicate  # noqa: E402
 import preflight  # noqa: E402
 import compile_book  # noqa: E402
 
@@ -24,6 +27,16 @@ def deploy_blockers(bookdir):
     (*Brown Men and Women* v1, 2026-11-22). Settle the cause in the page files."""
     _, w = compile_book.compile_book(bookdir)
     return [x for x in w if not x.startswith("hyphen join")]
+
+
+def duplicate_blockers(bookdir, books_dir=None, threshold=check_duplicate.THRESHOLD):
+    """Refuse to publish a novel whose text matches an already-published novel (>= 10% shared 8-word sequences)."""
+    matches, _, _ = check_duplicate.check_book(
+        bookdir,
+        books_dir=books_dir or os.path.join(REPO, "books"),
+        threshold=threshold,
+    )
+    return [check_duplicate.format_match(*m) for m in matches]
 
 
 def record_first_publication(path, slug, version, when):
@@ -46,6 +59,9 @@ def main():
         sys.exit(f"no wip/{a.slug} or books/{a.slug}")
     if src == wip and os.path.isdir(pub):
         sys.exit(f"books/{a.slug} already exists: new versions are made by editing books/{a.slug} directly")
+    dups = duplicate_blockers(src)
+    if dups:
+        sys.exit("not published: matches an already-published novel (one edition per novel):\n  " + "\n  ".join(dups))
     verdict, report, _ = preflight.run(src, a.epubcheck)
     print(report)
     if verdict != "PASS":

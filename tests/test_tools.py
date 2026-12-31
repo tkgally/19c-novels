@@ -9,7 +9,7 @@ from PIL import Image
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO, "tools"))
-import build_site, carousel, compile_book, corrections, crop_image, drive_cache, inline, judge, ledger, normalize, ocr_batch, ocr_fallback, preflight, prep_pages, publish, quality_audit, refusal, releases, render_epub, render_html as rh, render_odt, review, running_quotes, session_meter  # noqa: E402
+import build_site, carousel, check_duplicate, compile_book, corrections, crop_image, drive_cache, inline, judge, ledger, normalize, ocr_batch, ocr_fallback, preflight, prep_pages, publish, quality_audit, refusal, releases, render_epub, render_html as rh, render_odt, review, running_quotes, session_meter  # noqa: E402
 
 SAMPLE = os.path.join(REPO, "tests", "sample")
 CFG = {
@@ -787,6 +787,166 @@ class RepoLedgerAndPublishedBooks(unittest.TestCase):
         pub = "[[page 1]]\n\n# Chapter I.\n\n[[subtitle]] An Opening.\n\nFirst line.\n"
         ret = "[[page 1]]\n\n# Chapter I.\n[[subtitle]] An Opening.\n\nFirst line.\n"
         self.assertEqual(quality_audit.diff_page(pub, ret), [])
+
+
+class DuplicateCheckAndRedirects(unittest.TestCase):
+    def _write_book(self, root, slug, pages):
+        bdir = os.path.join(root, slug)
+        pdir = os.path.join(bdir, "pages")
+        os.makedirs(pdir, exist_ok=True)
+        json.dump({"id": slug, "version": 1, "title": slug}, open(os.path.join(bdir, "book.json"), "w", encoding="utf-8"))
+        for i, txt in enumerate(pages, 1):
+            open(os.path.join(pdir, f"p{i:04d}.txt"), "w", encoding="utf-8").write(txt)
+        return bdir
+
+    def test_normalization_ignores_case_punctuation_and_markup(self):
+        markup = (
+            "[[page 1]]\n# Chapter I.\n\n"
+            "D<sc>ouglas</sc> walked over one [[corr mouniain|mountain]] and down "
+            "<i>another</i>, crying: “Alas! what [[supplied a]] fan-\n"
+            "[[page 2]]\n[[cont]]ciful journey!”\n"
+        )
+        plain = "Chapter I. douglas walked over one mountain and down another crying alas what a fan-\nciful journey"
+        self.assertEqual(check_duplicate.words(markup), check_duplicate.words(plain))
+        sh_a = check_duplicate.shingles(check_duplicate.words(markup))
+        sh_b = check_duplicate.shingles(check_duplicate.words(plain))
+        score, shared, denom = check_duplicate.overlap_score(sh_a, sh_b)
+        self.assertEqual(score, 1.0)
+        self.assertGreater(denom, 0)
+        self.assertEqual(shared, denom)
+
+    def test_shorter_text_denominator_and_threshold(self):
+        base = [f"alpha{i}" for i in range(40)]
+        extra = [f"beta{i}" for i in range(120)]
+        # Shorter text (40 words -> 33 shingles) is fully embedded inside longer text (160 words -> 153 shingles)
+        sh_short = check_duplicate.shingles(base)
+        sh_long = check_duplicate.shingles(base + extra)
+        score, shared, denom = check_duplicate.overlap_score(sh_short, sh_long)
+        self.assertEqual(denom, len(sh_short))
+        self.assertEqual(shared, len(sh_short))
+        self.assertEqual(score, 1.0)
+
+        # Distinct texts share 0%
+        sh_other = check_duplicate.shingles(extra)
+        score0, shared0, _ = check_duplicate.overlap_score(sh_short, sh_other)
+        self.assertEqual(score0, 0.0)
+        self.assertEqual(shared0, 0)
+
+        # Below 10% passes; >= 10% triggers match
+        with tempfile.TemporaryDirectory() as tmp:
+            books = os.path.join(tmp, "books")
+            os.makedirs(books)
+            # 107 words -> 100 unique 8-word shingles
+            ref_words = [f"refw{i}" for i in range(107)]
+            self._write_book(books, "ref-book", [" ".join(ref_words)])
+            # Share 9 shingles (16 shared words -> 9 8-word shingles) out of 100 = 9% (< 10%)
+            cand_low = ref_words[:16] + [f"loww{i}" for i in range(91)]
+            m_low, best_low, _ = check_duplicate.check_text(" ".join(cand_low), books_dir=books)
+            self.assertEqual(m_low, [])
+            self.assertAlmostEqual(best_low[0], 0.09, places=4)
+            # Share 10 shingles (17 shared words -> 10 8-word shingles) out of 100 = 10% (>= 10%)
+            cand_hit = ref_words[:17] + [f"hitw{i}" for i in range(90)]
+            m_hit, _, _ = check_duplicate.check_text(" ".join(cand_hit), books_dir=books)
+            self.assertEqual(len(m_hit), 1)
+            self.assertAlmostEqual(m_hit[0][0], 0.10, places=4)
+
+    def test_check_book_text_all_and_publish_guard(self):
+        prose_a = (
+            "Shipwrecked upon the rocky northern coast of Caithness, the young orphan "
+            "Alfred Douglas found unexpected shelter inside the stone walls of Strathmay "
+            "Castle, where the solitary Laird Macleod dwelled beside the restless sea."
+        )
+        prose_b = (
+            "Far southward in the crowded counting houses of Bristol, a cautious merchant "
+            "examined ledgers of colonial sugar shipments while autumn rain drummed "
+            "steadily against the narrow leaded panes of his upper parlour window."
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            books = os.path.join(tmp, "books")
+            wip = os.path.join(tmp, "wip")
+            os.makedirs(books)
+            os.makedirs(wip)
+            pub_a = self._write_book(books, "novel-a", [f"[[page 1]]\n\n{prose_a}\n"])
+            self._write_book(books, "novel-b", [f"[[page 1]]\n\n{prose_b}\n"])
+
+            # Republishing novel-a itself excludes its own slug -> 0 blockers
+            self.assertEqual(publish.duplicate_blockers(pub_a, books_dir=books), [])
+
+            # Reissue under a different slug with slightly varied punctuation/markup -> blocked
+            reissue = self._write_book(wip, "novel-a-reissue", [
+                "[[page 1]]\n\n" + prose_a.replace("Caithness,", "<i>Caithness</i>;") + "\n"
+            ])
+            blockers = publish.duplicate_blockers(reissue, books_dir=books)
+            self.assertEqual(len(blockers), 1)
+            self.assertIn("novel-a:", blockers[0])
+
+            # publish.main() refuses to publish a duplicate in wip/
+            old_repo, old_argv = publish.REPO, sys.argv
+            try:
+                publish.REPO = tmp
+                sys.argv = ["publish.py", "novel-a-reissue"]
+                with self.assertRaises(SystemExit) as cm:
+                    publish.main()
+                self.assertIn("matches an already-published novel", str(cm.exception))
+                self.assertIn("novel-a", str(cm.exception))
+            finally:
+                publish.REPO, sys.argv = old_repo, old_argv
+
+            # OCR text file check (CLI) catches duplicate with exit 1 and passes distinct text with exit 0
+            ocr_dup = os.path.join(tmp, "dup_djvu.txt")
+            with open(ocr_dup, "w", encoding="utf-8") as fh:
+                fh.write(prose_a.upper())
+            self.assertEqual(check_duplicate.main([ocr_dup, "--books-dir", books]), 1)
+
+            ocr_new = os.path.join(tmp, "new_djvu.txt")
+            with open(ocr_new, "w", encoding="utf-8") as fh:
+                fh.write(
+                    "Across the sunlit meadows of Devonshire, three cousins planned an ambitious "
+                    "botanical excursion along the winding riverbanks before the harvest moon rose."
+                )
+            self.assertEqual(check_duplicate.main([ocr_new, "--books-dir", books]), 0)
+
+            # --all passes on distinct books, fails once duplicate is added to books/
+            self.assertEqual(check_duplicate.main(["--all", "--books-dir", books]), 0)
+            self._write_book(books, "novel-a-copy", [f"[[page 1]]\n\n{prose_a}\n"])
+            matches, _, n_books = check_duplicate.check_all_books(books_dir=books)
+            self.assertEqual(n_books, 3)
+            self.assertEqual(len(matches), 1)
+            self.assertEqual({matches[0][1], matches[0][2]}, {"novel-a", "novel-a-copy"})
+            self.assertEqual(check_duplicate.main(["--all", "--books-dir", books]), 1)
+
+    def test_check_all_books_large_corpus_branch(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            books = os.path.join(tmp, "books")
+            os.makedirs(books)
+            # 27 distinct books of 600 unique words each (>500 shingles, >25 books)
+            for i in range(27):
+                txt = " ".join(f"book{i}word{j}" for j in range(600))
+                self._write_book(books, f"book-{i:02d}", [txt])
+            matches, _, n_books = check_duplicate.check_all_books(books_dir=books)
+            self.assertEqual(n_books, 27)
+            self.assertEqual(matches, [])
+            # Add a duplicate of book-05 under a different slug
+            dup_txt = " ".join(f"book5word{j}" for j in range(600))
+            self._write_book(books, "book-reissue", [dup_txt])
+            matches, _, n_books = check_duplicate.check_all_books(books_dir=books)
+            self.assertEqual(n_books, 28)
+            self.assertEqual(len(matches), 1)
+            self.assertEqual({matches[0][1], matches[0][2]}, {"book-05", "book-reissue"})
+            self.assertAlmostEqual(matches[0][0], 1.0, places=4)
+
+    def test_build_site_copies_redirects(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = os.path.join(tmp, "site")
+            r = subprocess.run(
+                [sys.executable, os.path.join(REPO, "tools", "build_site.py"),
+                 "--out", out, "--bookdir", SAMPLE, "--only", "sample-novel-author"],
+                capture_output=True, text=True, check=True,
+            )
+            self.assertEqual(r.returncode, 0)
+            dst = os.path.join(out, "_redirects")
+            self.assertTrue(os.path.exists(dst))
+            self.assertIn("/books/strathmay-scott", open(dst, encoding="utf-8").read())
 
 
 if __name__ == "__main__":
