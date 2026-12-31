@@ -1,0 +1,88 @@
+{
+ "id": "a-carpet-knight-flemming",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "A Carpet Knight",
+ "subtitle": "A Novel",
+ "short_title": "A Carpet Knight",
+ "authors": [
+  {
+   "name": "Harford Flemming",
+   "sort": "Flemming, Harford"
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1885,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Philadelphia",
+ "period": "Late 19th century",
+ "subjects": [
+  "society life",
+  "courtship",
+  "family",
+  "American fiction"
+ ],
+ "summary": "Set chiefly in late nineteenth-century Philadelphia, Harford Flemming’s 1885 novel follows Edith Arnold, a young woman visiting her school friend Julia Prescott and Julia’s guardian, Algernon Drayton. Introduced into the social circle of the ambitious Mrs. Davering, Edith draws attention from several suitors, including Drayton’s stepson Philip, an architect, and the polished young society man Cecil Wilmott. Misunderstandings, gossip, a theatrical production, and a false report of Algernon Drayton’s death at sea in the sinking of the Bohemia test the loyalties of the group and bring hidden affections into the open before the principal characters resolve their attachments.",
+ "source": {
+  "ia_identifier": "cu31924022498806",
+  "contributor": "Cornell University Library",
+  "hidden_leaves": []
+ },
+ "keep_hyphens": [
+  "p0064"
+ ],
+ "omitted_from_reading": "The title-page verso copyright notice and printer’s imprint (p0005) are kept in the JSON only; the twelve-page publisher’s catalogue (p0442–p0453), library bookplates and inscriptions (p0001–p0003), blank endpapers (p0454–p0456), and outer covers (p0000, p0457) are omitted.",
+ "notes_on_text": [
+  "During primary drafting, automated recitation filters blocked direct full-page output on 162 of the 438 leaves (p0039–p0053, p0104–p0128, p0134, p0163–p0178, p0205, p0209–p0228, p0284, p0287, p0290, p0292, p0297, p0300, p0302, p0326, p0329–p0378, p0392–p0403, and p0415–p0428). Those pages were drafted via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan images (tools/ocr_fallback.py), and all 438 leaves were then independently proofread by Gemini Flash and verified.",
+  "Original 1885 spellings and punctuation are preserved as printed. Unmistakable compositor’s errors confirmed on magnified scan crops are marked inline with [[corr]] (4 corrections: “dões” → “does” on p0094, stray closing quotation mark on p0167, “foud” → “fond” on p0199, and “share. nor” → “share, nor” on p0285)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  { "at": "p0004", "kind": "titlepage" },
+  { "at": "p0005", "kind": "front", "reading": false, "title": "Copyright and printer’s imprint" },
+  { "at": "p0006", "kind": "chapter", "title": "Chapter I" },
+  { "at": "p0017", "kind": "chapter", "title": "Chapter II" },
+  { "at": "p0030", "kind": "chapter", "title": "Chapter III" },
+  { "at": "p0037", "kind": "chapter", "title": "Chapter IV" },
+  { "at": "p0047", "kind": "chapter", "title": "Chapter V" },
+  { "at": "p0058", "kind": "chapter", "title": "Chapter VI" },
+  { "at": "p0070", "kind": "chapter", "title": "Chapter VII" },
+  { "at": "p0079", "kind": "chapter", "title": "Chapter VIII" },
+  { "at": "p0095", "kind": "chapter", "title": "Chapter IX" },
+  { "at": "p0103", "kind": "chapter", "title": "Chapter X" },
+  { "at": "p0116", "kind": "chapter", "title": "Chapter XI" },
+  { "at": "p0135", "kind": "chapter", "title": "Chapter XII" },
+  { "at": "p0151", "kind": "chapter", "title": "Chapter XIII" },
+  { "at": "p0170", "kind": "chapter", "title": "Chapter XIV" },
+  { "at": "p0184", "kind": "chapter", "title": "Chapter XV" },
+  { "at": "p0197", "kind": "chapter", "title": "Chapter XVI" },
+  { "at": "p0210", "kind": "chapter", "title": "Chapter XVII" },
+  { "at": "p0223", "kind": "chapter", "title": "Chapter XVIII" },
+  { "at": "p0228", "kind": "chapter", "title": "Chapter XIX" },
+  { "at": "p0248", "kind": "chapter", "title": "Chapter XX" },
+  { "at": "p0264", "kind": "chapter", "title": "Chapter XXI" },
+  { "at": "p0273", "kind": "chapter", "title": "Chapter XXII" },
+  { "at": "p0285", "kind": "chapter", "title": "Chapter XXIII" },
+  { "at": "p0300", "kind": "chapter", "title": "Chapter XXIV" },
+  { "at": "p0313", "kind": "chapter", "title": "Chapter XXV" },
+  { "at": "p0322", "kind": "chapter", "title": "Chapter XXVI" },
+  { "at": "p0336", "kind": "chapter", "title": "Chapter XXVII" },
+  { "at": "p0347", "kind": "chapter", "title": "Chapter XXVIII" },
+  { "at": "p0356", "kind": "chapter", "title": "Chapter XXIX" },
+  { "at": "p0366", "kind": "chapter", "title": "Chapter XXX" },
+  { "at": "p0374", "kind": "chapter", "title": "Chapter XXXI" },
+  { "at": "p0386", "kind": "chapter", "title": "Chapter XXXII" },
+  { "at": "p0403", "kind": "chapter", "title": "Chapter XXXIII" },
+  { "at": "p0409", "kind": "chapter", "title": "Chapter XXXIV" },
+  { "at": "p0418", "kind": "chapter", "title": "Chapter XXXV" },
+  { "at": "p0429", "kind": "chapter", "title": "Chapter XXXVI" }
+ ]
+}

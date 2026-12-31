@@ -8197,9 +8197,11 @@
    "images": 458,
    "setting": "United States (eastern seaboard)",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English novel by Harford Flemming (pseud. of Harriet Hare McClellan; Boston and New York: Houghton, Mifflin and Company, 1885). Complete Cornell University Library scan on IA (cu31924022498806: 458 leaves, _jp2.zip 153.3 MB, _scandata.xml and _djvu.txt present; ends with publisher's catalogue). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL16736281W / OL18048868W record 1885 editions only. Web search shows only a 2017 Hansebooks POD scan facsimile; no free digital reading edition and no real post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "transplanted-manners-evans",
