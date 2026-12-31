@@ -8093,30 +8093,6 @@
       "started": "2026-12-31"
     },
     {
-      "slug": "ianthe-clark",
-      "title": "Ianthé, or the Flower of Caernarvon: A Novel",
-      "author": "Emily Clark",
-      "year": 1798,
-      "volumes": 2,
-      "ia": "bim_eighteenth-century_ianth-or-the-flower-of_clark-emily-novelist_1798_1",
-      "ia_items": [
-        {
-          "label": "vol. 1",
-          "ia_identifier": "bim_eighteenth-century_ianth-or-the-flower-of_clark-emily-novelist_1798_1"
-        },
-        {
-          "label": "vol. 2",
-          "ia_identifier": "bim_eighteenth-century_ianth-or-the-flower-of_clark-emily-novelist_1798_2"
-        }
-      ],
-      "images": 546,
-      "setting": "Wales (Caernarvon) and England",
-      "period": "Late 18th century",
-      "status": "in progress",
-      "eligibility": "Checked 2026-12-31: English Gothic novel in two volumes by Emily Clark (London: Printed for the Author; sold by Hookham and Carpenter, 1798). Complete IA scans for both volumes (bim_eighteenth-century_ianth-or-the-flower-of_clark-emily-novelist_1798_1: 259 leaves, _jp2.zip 687.7 MB; _2: 287 leaves, _jp2.zip 649.5 MB, ends 'FINIS.'; _scandata.xml and _djvu.txt present for both; note vol. 1 end marker should be verified visually during prep). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL32890213W / OL44665243W / OL12001380W record 1798 editions only. Web search shows only 2018 Gale ECCO Print Editions / Creative Media Partners POD scan replicas, no free digital reading edition and no real post-1914 print edition. Pre-1914 satisfies public domain.",
-      "started": "2026-12-31"
-    },
-    {
       "slug": "the-sailors-selden",
       "title": "The Sailors: A Novel",
       "author": "Catharine Selden",
@@ -10250,6 +10226,13 @@
       "year": 1876,
       "ia": "twixthammeranvil00bene",
       "why": "Incomplete on IA: three-volume novel with only Vols. I (twixthammeranvil00bene) and II (twixthammeranvil00bene_0) on IA; Vol. III missing."
+    },
+    {
+      "title": "Ianthé, or the Flower of Caernarvon: A Novel",
+      "author": "Emily Clark",
+      "year": 1798,
+      "ia": "bim_eighteenth-century_ianth-or-the-flower-of_clark-emily-novelist_1798_1",
+      "why": "Incomplete IA scans (bim_eighteenth-century_ianth-or-the-flower-of_clark-emily-novelist_1798_1/_2): Vol. I missing leaf F12 (pp. 119-120); Vol. II missing leaves F5-F8 (pp. 105-112) and duplicates pp. 212-213. Checked 2026-12-31; no alternate scans on IA."
     }
   ]
 }
