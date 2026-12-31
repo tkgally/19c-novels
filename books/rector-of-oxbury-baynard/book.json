@@ -1,0 +1,127 @@
+{
+ "id": "rector-of-oxbury-baynard",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "The Rector of Oxbury",
+ "subtitle": "A Novel",
+ "short_title": "The Rector of Oxbury",
+ "authors": [
+  {
+   "name": "James B. Baynard",
+   "sort": "Baynard, James B."
+  }
+ ],
+ "place": "London",
+ "publisher": "Samuel Tinsley",
+ "year": 1877,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Oxbury, England",
+ "period": "19th century",
+ "subjects": [
+  "English country towns",
+  "clergy",
+  "dissenting chapels",
+  "marriage",
+  "parish politics"
+ ],
+ "summary": "Set in the quiet English market town of Oxbury, this three-volume novel follows Clement Maxforth, the rector of the parish church, and Philip Holland, the young newly appointed minister of the dissenting chapel in Grange Street. When Holland marries Kate Vaveley, a Churchwoman from the nearby town of Davenstone, several chapel deacons and members—led by Mr. Staggers, Mr. Flint, and Mr. Copperfox—turn against him and try to force his resignation through church meetings, petitions, and personal accusations. Meanwhile, the rector deals with his own attachment to Kate’s sister Violet, the affairs of the parish, and a sequence of family and financial troubles that culminate in a fatal accident off the Yorkshire coast and Holland’s eventual decision to leave the Grange Street chapel and enter the Church of England.",
+ "source": {
+  "ia_identifier": "rectorofoxburyno00bayn",
+  "contributor": "Harry Ransom Center, University of Texas at Austin",
+  "hidden_leaves": [
+   0,
+   269
+  ],
+  "items": [
+   {
+    "ia_identifier": "rectorofoxburyno00bayn",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     269
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "rectorofoxburyno00bayn_0",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     275
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "rectorofoxburyno00bayn_1",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     273
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages and printed tables of contents of Volumes II and III, and the publisher’s catalogue at the end of Volume II, are not included in the reading editions.",
+ "notes_on_text": [
+  "Published in three volumes in 1877; presented here as a single volume with each volume’s own chapter numbering preserved underneath.",
+  "Because direct drafting of 131 leaves in Volume I (`p0016`–`p0080`, `p0106`–`p0110`, `p0112`, `p0116`, `p0118`, `p0123`–`p0130`, `p0181`–`p0230`) was blocked by an automated recitation filter, those pages were initially read with local Tesseract OCR and then corrected against the scan images by Gemini Pro before undergoing the standard independent Gemini Flash second pass and blind Pro judging."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "contents"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0009",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ],
+ "keep_hyphens": [
+  "p0063",
+  "p0239",
+  "p1173",
+  "p2219"
+ ],
+ "waivers": [
+  {
+   "check": "spacing",
+   "match": "p1213",
+   "why": "Printed table ditto marks (“Over ” £100”, “£150 ” £200”, “£200 ” £300”) have spaces on both sides."
+  }
+ ]
+}
