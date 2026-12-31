@@ -8428,9 +8428,11 @@
    "images": 870,
    "setting": "Lancashire, England",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English moorland mystery novel in three volumes (London: R. Bentley & Son, 1895). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scans for all three volumes (vol. 1: 276 leaves, 360 ppi, ends 'END OF VOL. I.'; vol. 2: 296 leaves, 360 ppi, ends 'END OF VOL. II.'; vol. 3: 298 leaves, 360 ppi, ends 'THE END.' before publisher ads; _jp2.zip, _scandata.xml, and _djvu.txt present for all). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: brandon-tiffany: 0.01% (8/84286 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('She will give a rival every possible chance, from sheer pride' 'Wildersmoor') found no free digital reading edition (NDLI only mirrors a scan PDF of the 1901 Putnam ed.). Open Library OL31285835W lists 1895 Bentley and Chatto & Windus editions; web search shows only Hansebooks/POD reprints, no real post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "white-magic-bodkin",

@@ -454,3 +454,4 @@
 | `white-magic-bodkin` | 1 | 2026-12-31 | 404 (Pro 381, fallback 22, frontispiece 1) | 404 | 9 | 2 | 2 | 2 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (`djvu=98089 ours=96357 flagged=30`), cover carousel |
 | `henrietta-countess-osenvor-vergy` | 1 | 2026-12-31 | 500 (Pro 492, fallback 0, blanks 8) | 500 | 45 | 38 | 38 | 10 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (v1 24606/21514, v2 25154/21890), title carousel |
 | `frederic-and-caroline-foster` | 1 | 2026-12-31 | 564 (Pro 557, fallback 0, blanks 7) | 564 | 34 | 30 | 30 | 8 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (`p1`: 47024/41156), title carousel |
+| `wildersmoor-antrobus` | 1 | 2026-12-31 | 835 (Pro 25, fallback 803, blanks 7) | 828 | 33 | 12 | 12 | 3 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (v1 38983/38616, v2 41447/40943, v3 42269/40676), cover carousel |

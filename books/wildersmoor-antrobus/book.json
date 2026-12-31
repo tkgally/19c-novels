@@ -1,0 +1,124 @@
+{
+ "id": "wildersmoor-antrobus",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Wildersmoor",
+ "subtitle": "A Novel",
+ "short_title": "Wildersmoor",
+ "authors": [
+  {
+   "name": "C. L. Antrobus",
+   "sort": "Antrobus, C. L."
+  }
+ ],
+ "place": "London",
+ "publisher": "Richard Bentley and Son",
+ "year": 1895,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Lancashire, England",
+ "period": "Late 19th century",
+ "subjects": [
+  "Lancashire",
+  "moorland",
+  "mystery",
+  "murder"
+ ],
+ "summary": "Set on a coastal Lancashire moor near the manufacturing town of Woffendale, this three-volume novel begins on a foggy December evening when Blind John guides a stranger across Wildersmoor to North Rode station and soon afterward discovers the body of Ralph Fleming, the ne’er-do-well son of a local manufacturer. Ralph’s cousin Quentin Fleming, who lives at Wildersmoor Hall, handles the aftermath alongside the Scottish physician Dr. McKie and the neighboring Aveland family. As suspicion, reward posters, and Lancashire gossip circulate around the parish, the story follows the relationships among Quentin, Frances Aveland, Ralph’s former circle, and Jack Ulyett, while the truth about the night on the moor remains hidden.",
+ "source": {
+  "ia_identifier": "wildersmoornovel00antr",
+  "contributor": "Harry Ransom Center, University of Texas at Austin",
+  "hidden_leaves": [
+   0,
+   275
+  ],
+  "items": [
+   {
+    "ia_identifier": "wildersmoornovel00antr",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     275
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "wildersmoornovel00antr_0",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     295
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "wildersmoornovel00antr_1",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     297
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles and the title pages of Volumes II and III are in the JSON only; the trailing publisher’s advertisements at the end of Volume III are omitted.",
+ "notes_on_text": [
+  "Due to automated recitation-filter blocks during initial direct Gemini Pro drafting, 803 pages (p0011–p0233, p0239, p0245, p0258–p0270, p1005–p1290, and p2005–p2287) were drafted using local Tesseract OCR with Gemini Pro JSONL corrections against the scans (tools/ocr_fallback.py), and all 828 text pages were then independently proofread letter-by-letter by Gemini Flash.",
+  "Decorative floral headpieces and tailpieces at chapter openings and endings are omitted; the Bentley monogram device on Volume I’s title page is retained.",
+  "Printed typos corrected and marked inline: ‘youself.’ → ‘yourself.’ (p0066), ‘“Oh, yes,” I have,”’ → ‘“Oh, yes, I have,”’ (p1069), and ‘servítude’ → ‘servitude’ (p2133). Lancashire and Scots dialect spellings (such as ‘waeful’, ‘cloas’, ‘elsewheer’, and ‘sool’) are preserved as printed."
+ ],
+ "keep_hyphens": [
+  "p0056",
+  "p1226"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0011",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}
