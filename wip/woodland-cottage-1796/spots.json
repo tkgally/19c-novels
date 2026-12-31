@@ -1,0 +1,112 @@
+{
+ "p0089": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "favourite art,—Indeed",
+   "replace": "favourite art.—Indeed",
+   "draft": "avourite art,—Indeed",
+   "verified": "avourite art.—Indeed",
+   "context": "[[page 72]] ⏎  ⏎ [[cont]]her a perfect mistress of his favourite art,—Indeed, he had reason every day to observe how little, till the re"
+  }
+ ],
+ "p0109": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "of her story:——",
+   "replace": "of her story:—",
+   "draft": " her story:——",
+   "verified": " her story:—",
+   "context": "ed; and thus, at the request of Matilda, pursued the thread of her story:—— ⏎  ⏎ “I think I left off at that period, when I was doomed to s"
+  }
+ ],
+ "p0153": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "hurried towards the castle.",
+   "replace": "hurried towards the",
+   "draft": " towards the castle.",
+   "verified": " towards the",
+   "context": "ilions, and each of the ladies taking an arm of Mr. Leeson, hurried towards the castle. ⏎ "
+  }
+ ],
+ "p1011": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "full confession;",
+   "replace": "full confession,",
+   "draft": "l confession;",
+   "verified": "l confession,",
+   "context": "h! my offended God! spare me, I beseech thee, till, by this full confession; ⏎ "
+  }
+ ],
+ "p1029": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "how can I presume",
+   "replace": "how can 1 presume",
+   "draft": "how can I presume",
+   "verified": "how can 1 presume",
+   "context": "was possessed of family and fortune; now, destitute of all; how can I presume to think of calling you mine? how, can I bear to involve yo"
+  }
+ ],
+ "p1041": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "settled so much to his satisfaction.",
+   "replace": "settled so much to his satifaction.",
+   "draft": " to his satisfaction.",
+   "verified": " to his satifaction.",
+   "context": "ad so reasonably indulged in the near prospect of her being settled so much to his satisfaction. ⏎  ⏎ The being banished from a place he had considered as his h"
+  }
+ ],
+ "p1142": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "is the sketch of my",
+   "replace": "is the sketch, of my",
+   "draft": "s the sketch of my",
+   "verified": "s the sketch, of my",
+   "context": "ver, determined on going to the East Indies. ⏎  ⏎ “Such, Madam, is the sketch of my life, which the kind condescension you have treated me with"
+  }
+ ],
+ "p1162": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "indeed behold you? Oh!",
+   "replace": "indeed behold yóu? Oh!",
+   "draft": "eed behold you? Oh!",
+   "verified": "eed behold yóu? Oh!",
+   "context": "cried she, as soon as she could speak; “do I dream? or do I indeed behold you? Oh! Theodore! tell me, is it indeed yourself! you, whose death "
+  }
+ ],
+ "p1176": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "erected to his memory.",
+   "replace": "erected to his memory,",
+   "draft": "o his memory.",
+   "verified": "o his memory,",
+   "context": "larville Castle with great pomp, and a magnificent monument erected to his memory. ⏎  ⏎ “After having been fully persuaded of all these particular"
+  }
+ ],
+ "p1226": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "events of yesterday evening had thrown",
+   "replace": "events of yesterday evenning had thrown",
+   "draft": "sterday evening had thro",
+   "verified": "sterday evenning had thro",
+   "context": " morning, and recover her spirits from the flurry the happy events of yesterday evening had thrown them into.” ⏎  ⏎ “I thank you,” said Matilda, giving him her ha"
+  }
+ ]
+}
