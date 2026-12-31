@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 52]]"}
+{"find": "52 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "“‘T stayed", "replace": "“I stayed"}
+{"find": "‘““That’s it!”’", "replace": "“That’s it!”"}
+{"find": "satisfaction. ‘Do you know,", "replace": "satisfaction. “Do you know,"}
+{"find": "explained, ‘He does", "replace": "explained, “He does"}
+{"find": "‘“‘T am sure he wouldn't.”", "replace": "“I am sure he wouldn’t.”"}
+{"find": "‘“‘Have you a special", "replace": "“Have you a special"}

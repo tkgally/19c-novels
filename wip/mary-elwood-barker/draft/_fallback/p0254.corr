@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 246]]"}
+{"find": "246 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "““T was only", "replace": "“I was only"}
+{"find": "her sister's rebukes", "replace": "her sister’s rebukes"}
+{"find": "Effie’s penchant for", "replace": "Effie’s <i>penchant</i> for"}
+{"find": "said, ‘We are", "replace": "said, “We are"}

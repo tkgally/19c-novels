@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 139]]"}
+{"find": "MARY ELWOOD. 139\n\n", "replace": ""}
+{"find": "herself, and substituted", "replace": "[[cont]] herself, and substituted"}
+{"find": "“Tt was some time", "replace": "“It was some time"}
+{"find": "*“*T was here", "replace": "“I was here"}
+{"find": "‘Do you know", "replace": "“Do you know"}
+{"find": "principles 2?”", "replace": "principles?”"}
+{"find": "“Tt wasn’t,’ she said; ‘but itis very", "replace": "“It wasn’t,” she said; “but it <i>is</i> very"}
+{"find": "“What then 2?”", "replace": "“What then?”"}
+{"find": "laughingly,,\n\nfor she did not mind", "replace": "laughingly, for she did not mind"}

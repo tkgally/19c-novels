@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 251]]"}
+{"find": "MARY ELWOOD. 5!\n\nincluding", "replace": "[[cont]] including"}
+{"find": "some fifty\n\nyards further", "replace": "some fifty yards further"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 109]]"}
+{"find": "MARY ELWOOD. 109\n\n", "replace": ""}
+{"find": "‘Happier without", "replace": "“Happier without"}
+{"find": "been something\n\nspecial, wasn’t", "replace": "been something special, wasn’t"}

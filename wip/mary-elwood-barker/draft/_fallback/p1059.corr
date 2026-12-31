@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 51]]"}
+{"find": "MARY ELWOOD. 51\n\n", "replace": ""}
+{"find": "“T suppose you", "replace": "“I suppose you"}
+{"find": "‘““We don’t like", "replace": "“We don’t like"}
+{"find": "with remarking —\n\n", "replace": "with remarking—\n\n"}
+{"find": "‘I am very fond", "replace": "“I am very fond"}
+{"find": "“T forget whether", "replace": "“I forget whether"}
+{"find": "Not as a rule, | think.", "replace": "“Not as a rule, I think."}
+{"find": "‘Oh, do you know", "replace": "“Oh, do you know"}

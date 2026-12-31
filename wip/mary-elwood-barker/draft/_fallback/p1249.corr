@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 241]]"}
+{"find": "MARY ELWOOD. 241\n\n", "replace": ""}
+{"find": "the shoots put", "replace": "[[cont]] the shoots put"}
+{"find": "\n\nVOL. II. R", "replace": ""}

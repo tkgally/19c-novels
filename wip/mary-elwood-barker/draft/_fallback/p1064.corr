@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 56]]"}
+{"find": "56 MARY ELWOOD.\n\nthe leaves", "replace": "[[cont]] the leaves"}
+{"find": "“T can’t say that 1 do", "replace": "“I can’t say that I do"}
+{"find": "“T fancy I go", "replace": "“I fancy I go"}
+{"find": "as Mary\n\niss\n\nlooked up", "replace": "as Mary looked up"}
+{"find": "you know —\n\nThere lives more faith in honest doubt, Believe me, than in half the creeds.”", "replace": "you know—\n\n<verse>\nThere lives more faith in honest doubt,\nBelieve me, than in half the creeds.”\n</verse>"}
+{"find": "‘Believe me, that is not a fair quotation.” Se lsintaitecoruect mis", "replace": "“Believe me, that is not a fair quotation.”\n\n“Isn’t it correct?”"}

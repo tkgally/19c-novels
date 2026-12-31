@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\n172 MARY ELWOOD.\n\n", "replace": "[[page 172]]\n\n"}
+{"find": "““Not if you could prevent it, | suppose.”", "replace": "“Not if you could prevent it, I suppose.”"}
+{"find": "vigorously. ‘“‘It isn’t", "replace": "vigorously. “It isn’t"}
+{"find": "“Tt is as well", "replace": "“It is as well"}
+{"find": "everything now-adays,", "replace": "everything now-a-days,"}
+{"find": "Polly, ve a bone", "replace": "Polly, I’ve a bone"}
+{"find": "believe you're going", "replace": "believe you’re going"}
+{"find": "“T don't care.", "replace": "“I don’t care."}
+{"find": "‘Who says that?”", "replace": "“Who says that?”"}
+{"find": "‘)ettrey,) lethimks.", "replace": "“Jeffrey, I think.”"}

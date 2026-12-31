@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 220]]"}
+{"find": "220 MARY ELWOOD.\n\nthan we are?", "replace": "[[cont]] than we are?"}
+{"find": "‘““T daresay you", "replace": "“I daresay you"}
+{"find": "Maurice’s “‘lecture,’ as", "replace": "Maurice’s “lecture,” as"}
+{"find": "were those. that had", "replace": "were those that had"}
+{"find": "thinking over\n\ndifferent things", "replace": "thinking over different things"}

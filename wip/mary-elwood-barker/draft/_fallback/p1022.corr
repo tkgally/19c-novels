@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n14 MARY ELWOOD.\n\n", "replace": "[[page 14]]\n\n"}
+{"find": "“Now, Alf,’ she", "replace": "“Now, Alf,” she"}
+{"find": "tone, “JT want", "replace": "tone, “I want"}
+{"find": "a chick, | used", "replace": "a chick, I used"}
+{"find": "position,\n\nyou don’t believe", "replace": "position, you don’t believe"}

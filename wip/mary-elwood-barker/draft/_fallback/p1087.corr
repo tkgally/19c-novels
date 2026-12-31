@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 79\n\ntightly clasped", "replace": "[[page 79]]\n\n[[cont]] tightly clasped"}
+{"find": "““You—you, engaged to my friend !—you", "replace": "“You—you, engaged to my friend!—you"}
+{"find": "breathless,\n\nwith her flashing", "replace": "breathless, with her flashing"}

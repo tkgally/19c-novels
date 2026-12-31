@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 252]]"}
+{"find": "252 MARY ELWOOD.\n\nthe others,", "replace": "[[cont]] the others,"}
+{"find": "‘You unsociable", "replace": "“You unsociable"}
+{"find": "‘“Why do you run on by yourself?”.", "replace": "“Why do you run on by yourself?”"}
+{"find": "“T quite forgot", "replace": "“I quite forgot"}
+{"find": "Mary. ‘Let us wait.", "replace": "Mary. “Let us wait."}

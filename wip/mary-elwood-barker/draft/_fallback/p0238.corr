@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 230]]"}
+{"find": "230 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "‘““Tom, Miss Hughes", "replace": "“Tom, Miss Hughes"}
+{"find": "“What's that for?”", "replace": "“What’s that for?”"}
+{"find": "‘Alf’s curtains aren’t", "replace": "“Alf’s curtains aren’t"}
+{"find": "“T’]l move your things for you,” she pro-\n\n(a3\n\nmised, ‘and you shall have your beloved\n\nstuffed animals and your skins and bones.\n\n”)\n\nI suppose silence gives consent;’’ and she was taking herself off in high feather, when Tom called after her.", "replace": "“I’ll move your things for you,” she promised, “and you shall have your beloved stuffed animals and your skins and bones. I suppose silence gives consent;” and she was taking herself off in high feather, when Tom called after her."}
+{"find": "I'll be bound he’s", "replace": "I’ll be bound he’s"}
+{"find": "What else\n\nshould bring", "replace": "What else should bring"}

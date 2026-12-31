@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 255]]"}
+{"find": "MARY ELWOOD. 255\n\ndare say", "replace": "[[cont]] dare say"}
+{"find": "about Nature—So careful of the type, so careless of the single life.”", "replace": "about Nature—\n\n<verse>\nSo careful of the type, so careless of the single life.”\n</verse>"}
+{"find": "d\n\n“That was a pity,’ said Mr. Spencer, “It shouldn't", "replace": "“That was a pity,” said Mr. Spencer. “It shouldn’t"}
+{"find": "““That reminds me that I was discussing\n\nthat subject", "replace": "“That reminds me that I was discussing that subject"}

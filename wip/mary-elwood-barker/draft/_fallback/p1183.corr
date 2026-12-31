@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 175]]"}
+{"find": "MARY ELWOOD. 175\n\n", "replace": ""}
+{"find": "the way. Pride", "replace": "[[cont]] the way. Pride"}
+{"find": "both Effe and Tom", "replace": "both Effie and Tom"}
+{"find": "since Effe left.", "replace": "since Effie left."}
+{"find": "at\n\nit before she left", "replace": "at it before she left"}

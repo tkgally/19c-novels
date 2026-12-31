@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n124 MARY ELWOOD.\n\n", "replace": "[[page 124]]\n\n"}
+{"find": "expect he'll be", "replace": "expect he’ll be"}
+{"find": "“J don’t think", "replace": "“I don’t think"}
+{"find": "“T don’t know.", "replace": "“I don’t know."}
+{"find": "carelessly —", "replace": "carelessly—"}

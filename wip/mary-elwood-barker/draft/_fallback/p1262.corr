@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 254]]"}
+{"find": "254 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "till Miss Elwood", "replace": "[[cont]] till Miss Elwood"}
+{"find": "She'll be wellnigh", "replace": "She’ll be well-nigh"}
+{"find": "If he'd been", "replace": "If he’d been"}
+{"find": "“She'll likely", "replace": "“She’ll likely"}
+{"find": "Ye'll mind", "replace": "Ye’ll mind"}
+{"find": "tiv\n\n”\n\none when we were away with the trip,” replied\n\nthe old woman,", "replace": "tiv one when we were away with the trip,” replied the old woman,"}

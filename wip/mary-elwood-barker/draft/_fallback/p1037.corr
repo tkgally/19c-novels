@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 29]]"}
+{"find": "MARY ELLWOOD. 29\n\n", "replace": ""}
+{"find": "sure / mustn’t", "replace": "sure <i>I</i> mustn’t"}
+{"find": "“Tl tell you when | am", "replace": "“I’ll tell you when I am"}
+{"find": "cheek. ‘Now take off", "replace": "cheek. “Now take off"}
+{"find": "I'll send you a maid.”", "replace": "I’ll send you a maid.”"}
+{"find": "“T believe in self-help,”", "replace": "“I believe in self-help,”"}
+{"find": "replied Mary\n\nevasively,", "replace": "replied Mary evasively,"}

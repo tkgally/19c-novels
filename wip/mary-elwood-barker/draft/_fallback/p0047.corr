@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 39]]"}
+{"find": "MARY ELWOOD. 39\n\n", "replace": ""}
+{"find": "box, and the", "replace": "[[cont]] box, and the"}
+{"find": "exclaimed —", "replace": "exclaimed—"}
+{"find": "Thisis public", "replace": "This is public"}
+{"find": "““What is the", "replace": "“What is the"}
+{"find": "““T didn’t want to be before you,", "replace": "“I didn’t want to be before <i>you</i>,"}
+{"find": "don’t-value myself", "replace": "don’t value myself"}
+{"find": "‘T didn’t know.", "replace": "“I didn’t know."}
+{"find": "speak tome.”", "replace": "speak to me.”"}

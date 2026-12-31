@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 37]]"}
+{"find": "MARY ELWOOD. 37\n\nless disposed", "replace": "[[cont]] less disposed"}
+{"find": "next day —\n\n", "replace": "next day—\n\n"}
+{"find": "1 fancy he thinks you a little’ —and Tom", "replace": "I fancy he thinks you a little”—and Tom"}
+{"find": "was determined\n\nto overcome", "replace": "was determined to overcome"}

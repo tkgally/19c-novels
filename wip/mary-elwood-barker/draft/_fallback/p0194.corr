@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 186]]"}
+{"find": "186 MARY ELWOOD.\n\nsaid Effie,", "replace": "[[cont]] said Effie,"}
+{"find": "‘‘I don’t flirt;", "replace": "“I don’t flirt;"}
+{"find": "“Tm glad you", "replace": "“I’m glad you"}
+{"find": "I dont know how", "replace": "I don’t know how"}
+{"find": "my sisters. Not that", "replace": "my sister’s. Not that"}
+{"find": "“T beg your pardon,", "replace": "“I beg your pardon,"}

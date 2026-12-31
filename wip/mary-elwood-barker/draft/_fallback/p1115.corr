@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 107]]"}
+{"find": "MARY ELWOOD. 107\n\n", "replace": ""}
+{"find": "“T hope so,”", "replace": "“I hope so,”"}
+{"find": "give up yet,’ she", "replace": "give up <i>yet</i>,” she"}
+{"find": "why dzd you come?”", "replace": "why <i>did</i> you come?”"}
+{"find": "“T know we shall", "replace": "“I know we shall"}
+{"find": "“T can’t. It would", "replace": "“I can’t. It would"}
+{"find": "take my Ghance.", "replace": "take my chance.”"}
+{"find": "petitions —", "replace": "petitions—"}

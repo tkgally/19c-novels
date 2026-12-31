@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 232]]"}
+{"find": "232 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "was shy and", "replace": "[[cont]] was shy and"}
+{"find": "sure, Alf,’ he said", "replace": "sure, Alf,” he said"}
+{"find": "He'll be dished", "replace": "He’ll be dished"}

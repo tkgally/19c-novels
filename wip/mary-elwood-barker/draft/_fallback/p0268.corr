@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n260 MARY ELWOOD.\n\nup a beetle", "replace": "[[page 260]]\n\n[[cont]] up a beetle"}
+{"find": "it?”’ said Tom", "replace": "it?” said Tom"}
+{"find": "shoulder. ‘‘You", "replace": "shoulder. “You"}
+{"find": "“T know you would", "replace": "“I know <i>you</i> would"}
+{"find": "Efhe and Mrs.", "replace": "Effie and Mrs."}
+{"find": "“T know you have", "replace": "“I know you have"}
+{"find": "Tom. ‘But", "replace": "Tom. “But"}
+{"find": "‘“We'll give", "replace": "“We’ll give"}
+{"find": "reforming, at\n\nd\n\nany rate", "replace": "reforming, at any rate"}

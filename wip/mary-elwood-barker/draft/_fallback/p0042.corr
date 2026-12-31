@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 34]]"}
+{"find": "34 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "preserved quite an", "replace": "[[cont]] preserved quite an"}
+{"find": "and | would much", "replace": "and I would much"}
+{"find": "muttering, ““She’s got", "replace": "muttering, “She’s got"}
+{"find": "Mary won't like", "replace": "Mary won’t like"}
+{"find": "‘No, she can’t bear to be second in any-\n\n” said another; ‘‘but Ada deserves to\n\nthing, be first. She has been grinding all the term, and Mary only began the last few\n\nweeks.”", "replace": "“No, she can’t bear to be second in anything,” said another; “but Ada deserves to be first. She has been grinding all the term, and Mary only began the last few weeks.”"}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 217]]"}
+{"find": "MARY ELWOOD. 217\n\nthe foundation", "replace": "[[cont]] the foundation"}
+{"find": "and lovable\n\nstill.", "replace": "and lovable still."}

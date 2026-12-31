@@ -1,0 +1,5 @@
+{"find": "COA TERI", "replace": "# Chapter II."}
+{"find": "It is ten o’clock; Thus may we see how the world wags, *Tis but an hour ago since it was nine.", "replace": "<verse>\nIt is ten o’clock;\nThus may we see how the world wags,\n’Tis but an hour ago since it was nine.\n</verse>"}
+{"find": "ONE often hears", "replace": "O<sc>ne</sc> often hears"}
+{"find": "true as a tule,", "replace": "true as a rule,"}
+{"find": "veritable “old\n\nman of the sea”", "replace": "veritable “old man of the sea”"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 257]]"}
+{"find": "MARY ELWOOD. 257\n\n", "replace": ""}
+{"find": "“[ll see", "replace": "“I’ll see"}
+{"find": "“JT think", "replace": "“I think"}
+{"find": "\n\nVOU: S", "replace": ""}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 85", "replace": "[[page 85]]"}
+{"find": "\n\nanother, ‘How", "replace": "\n\n[[cont]] another, ‘How"}
+{"find": "“How unseasonable,’", "replace": "‘How unseasonable,’"}
+{"find": "the Spencer's,", "replace": "the Spencer’s,"}
+{"find": "me to\n\ntry ‘Butler’s", "replace": "me to try ‘Butler’s"}

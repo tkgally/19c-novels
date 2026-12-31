@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 215]]"}
+{"find": "MARY ELWOOD. 215\n\nshe’s such", "replace": "[[cont]] she’s such"}
+{"find": "‘He won't be", "replace": "‘He won’t be"}
+{"find": "‘We'll see, says she,", "replace": "‘We’ll see,’ says she,"}
+{"find": "time she'd nurse", "replace": "time she’d nurse"}
+{"find": "“He's kind of", "replace": "“He’s kind of"}
+{"find": "‘T's warrand", "replace": "“I’s warrand"}
+{"find": "And ye'll not go\n\naway", "replace": "And ye’ll not go away"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 102]]"}
+{"find": "102 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "I'll stay", "replace": "I’ll stay"}
+{"find": "“J forgot", "replace": "“I forgot"}
+{"find": "I couldn't see", "replace": "I couldn’t see"}
+{"find": "you hadn't.”", "replace": "you hadn’t.”"}
+{"find": "make ‘eye-\n\nwater in the sea’ before the time 2”", "replace": "make ‘eye-water in the sea’ before the time?”"}

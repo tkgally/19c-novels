@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 105]]"}
+{"find": "MARY ELWOOD. 105\n\n", "replace": ""}
+{"find": "“Tt’s an ill", "replace": "“‘It’s an ill"}
+{"find": "she said. ‘‘Put them", "replace": "she said. “Put them"}
+{"find": "“They'll be better", "replace": "“They’ll be better"}
+{"find": "some stories;”” and Mary", "replace": "some stories;” and Mary"}
+{"find": "as would\n\nhave roused the Irish", "replace": "as would have roused the Irish"}

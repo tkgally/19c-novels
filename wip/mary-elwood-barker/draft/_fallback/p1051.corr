@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 43]]"}
+{"find": "MARY ELWOOD. 43\n\ngreat deal", "replace": "[[cont]] great deal"}
+{"find": "being de trop.", "replace": "being <i>de trop</i>."}
+{"find": "the drawingroom and", "replace": "the drawing-room and"}
+{"find": "skirmish.\n\nIn these encounters", "replace": "skirmish. In these encounters"}

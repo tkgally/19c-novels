@@ -1,0 +1,12 @@
+# OCR Fallback Corrections Task (13/13)
+
+Read `/home/antigravity/tkgally/19c-novels/prompts/verify.md`. Each page below was first read by local Tesseract OCR (`*.raw.txt`), so running heads, page numbers, italics, small capitals, `[[cont]]`, headings, and misread letters need to be corrected against the scan image (`view_file`) using ONLY JSONL `{"find": ..., "replace": ...}` lines written to `*.corr`.
+
+- `p1265`: image `/tmp/novels/mary-elwood-barker/pages/p1265.jpg` | raw `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1265.raw.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1265.corr`
+- `p1266`: image `/tmp/novels/mary-elwood-barker/pages/p1266.jpg` | raw `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1266.raw.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1266.corr`
+- `p1267`: image `/tmp/novels/mary-elwood-barker/pages/p1267.jpg` | raw `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1267.raw.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1267.corr`
+- `p1268`: image `/tmp/novels/mary-elwood-barker/pages/p1268.jpg` | raw `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1268.raw.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1268.corr`
+- `p1269`: image `/tmp/novels/mary-elwood-barker/pages/p1269.jpg` | raw `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1269.raw.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1269.corr`
+- `p1270`: image `/tmp/novels/mary-elwood-barker/pages/p1270.jpg` | raw `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1270.raw.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1270.corr`
+- `p1271`: image `/tmp/novels/mary-elwood-barker/pages/p1271.jpg` | raw `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1271.raw.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1271.corr`
+- `p1272`: image `/tmp/novels/mary-elwood-barker/pages/p1272.jpg` | raw `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1272.raw.txt` -> write `/home/antigravity/tkgally/19c-novels/wip/mary-elwood-barker/draft/_fallback/p1272.corr`

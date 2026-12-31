@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. FESS", "replace": "[[page 75]]"}
+{"find": "\n\ngreat leaps", "replace": "\n\n[[cont]] great leaps"}
+{"find": "‘What a shame", "replace": "“What a shame"}
+{"find": "excitedly. ‘It wasn’t", "replace": "excitedly. “It wasn’t"}
+{"find": "“Tt was too bad.”", "replace": "“It was too bad.”"}
+{"find": "“Tt was horrid!", "replace": "“It was horrid!"}
+{"find": "have been?”’", "replace": "have been?”"}
+{"find": "“T don’t know,", "replace": "“I don’t know,"}
+{"find": "“T didn’t mind", "replace": "“I didn’t mind"}
+{"find": "Mr. Tom;\n\n|”\n\nmaking me feel so silly “What did he do it for? He didn’t expect us to walk home.” “No; don’t you see? It was meant for\n\nhis friend,", "replace": "Mr. Tom; making me feel so silly!”\n\n“What did he do it for? He didn’t expect us to walk home.”\n\n“No; don’t you see? It was meant for his friend,"}

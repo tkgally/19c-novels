@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n80 MARY ELWOOD.", "replace": "[[page 80]]"}
+{"find": "““T see,”", "replace": "“I see,”"}
+{"find": "Mrs.\n\n“\n\nElwood", "replace": "Mrs. Elwood"}
+{"find": "in the\n\nschoolroom.", "replace": "in the schoolroom."}

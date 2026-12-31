@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 58]]"}
+{"find": "58 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "‘“No really,", "replace": "“No really,"}
+{"find": "“T don’t understand,”", "replace": "“I don’t understand,”"}
+{"find": "‘‘I was more", "replace": "“I was more"}
+{"find": "is Maude!”’", "replace": "is Maude!”"}
+{"find": "““My dear Maude,", "replace": "“My dear Maude,"}
+{"find": "“You little cat!’", "replace": "“You little cat!”"}
+{"find": "You know where\n\nthey are.", "replace": "You know where they are."}

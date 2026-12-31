@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 32]]"}
+{"find": "32 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "“T hardly ever", "replace": "“I hardly ever"}
+{"find": "as. Mary and Alice", "replace": "as Mary and Alice"}
+{"find": "each other; ‘wasn’t I", "replace": "each other; “wasn’t I"}
+{"find": "mother mine?”’", "replace": "mother mine?”"}
+{"find": "‘She seems a very", "replace": "“She seems a very"}
+{"find": "‘‘We have yet to see", "replace": "“We have yet to see"}
+{"find": "She certainly\n\nappears to be", "replace": "She certainly appears to be"}

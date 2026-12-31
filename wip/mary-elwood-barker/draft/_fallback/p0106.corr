@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n98 MARY ELWOOD.\n\none thought", "replace": "[[page 98]]\n\n[[cont]] one thought"}
+{"find": "Mrs. Elwood began —", "replace": "Mrs. Elwood began—"}
+{"find": "“T want you,", "replace": "“I want you,"}
+{"find": "with dignity. ‘But that", "replace": "with dignity. “But that"}
+{"find": "pause, asked —", "replace": "pause, asked—"}
+{"find": "“Ts that all,", "replace": "“Is that all,"}

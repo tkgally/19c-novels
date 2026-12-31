@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 243]]"}
+{"find": "MARY ELWOOD. 243\n\nNelly Hughes,", "replace": "[[cont]] Nelly Hughes,"}
+{"find": "the face:", "replace": "the face."}
+{"find": "the corner\n\nand was lost", "replace": "the corner and was lost"}

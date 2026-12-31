@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 42]]"}
+{"find": "42 MARY ELWOOD.\n\nhoping that", "replace": "[[cont]] hoping that"}
+{"find": "as not to: give", "replace": "as not to give"}
+{"find": "I am sure you are\n\n’ and\n\nthe last person to be in anybody’s way;’", "replace": "I am sure you are the last person to be in anybody’s way;” and"}
+{"find": "reassuring smile —\n\n“T will do", "replace": "reassuring smile—\n\n“I will do"}
+{"find": "“That’s a good girl;’”", "replace": "“That’s a good girl;”"}
+{"find": "or how\n\nlong they might", "replace": "or how long they might"}

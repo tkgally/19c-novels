@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 140]]"}
+{"find": "140 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "‘“T am not satirical.", "replace": "“I am not satirical."}
+{"find": "Iam going to ask", "replace": "I am going to ask"}
+{"find": "““Because I was", "replace": "“Because I was"}
+{"find": "“T think you deserve", "replace": "“I think you deserve"}
+{"find": "you won't do it again 2?”", "replace": "you won’t do it again?”"}
+{"find": "“Oh, no,”’ said Mary,", "replace": "“Oh, no,” said Mary,"}
+{"find": "carrying. ‘‘Isn’t that", "replace": "carrying. “Isn’t that"}
+{"find": "“T think not,", "replace": "“I think not,"}
+{"find": "“T advise you", "replace": "“I advise you"}

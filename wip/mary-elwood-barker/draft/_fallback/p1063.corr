@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 55]]"}
+{"find": "MARY ELWOOD. 55\n\ning-room", "replace": "[[cont]] ing-room"}
+{"find": "she said —\n\n“| wonder", "replace": "she said—\n\n“I wonder"}
+{"find": "‘‘Who is reading", "replace": "“Who is reading"}
+{"find": "“Tt is mine,”", "replace": "“It is mine,”"}
+{"find": "‘“‘T began by", "replace": "“I began by"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 239]]"}
+{"find": "MARY ELWOOD. 239\n\n", "replace": ""}
+{"find": "“Ts your other", "replace": "“Is your other"}
+{"find": "‘Oh, no, none", "replace": "“Oh, no, none"}
+{"find": "own room\n\nto-night.”", "replace": "own room to-night.”"}

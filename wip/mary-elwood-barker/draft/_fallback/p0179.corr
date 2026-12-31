@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 17\n\nbelieve,”", "replace": "[[page 171]]\n\n[[cont]] believe,”"}
+{"find": "no doubt.” “T don’t think", "replace": "no doubt.”\n\n“I don’t think"}
+{"find": "Conservative.” “Why shouldn’t", "replace": "Conservative.”\n\n“Why shouldn’t"}
+{"find": "of man?” “T think", "replace": "of man?”\n\n“I think"}
+{"find": "with votes.” !* said Tom. “But\n\nwe leave all that to Sir Humphrey. We mean\n\n‘Guineas and beer\n\nto win the day", "replace": "with votes.”\n\n“Guineas and beer!” said Tom. “But we leave all that to Sir Humphrey. We mean to win the day"}
+{"find": "“Tt will be a tough", "replace": "“It will be a tough"}
+{"find": "“T don’t know enough", "replace": "“I don’t know enough"}
+{"find": "let you\n\ngo out in any others.”", "replace": "let you go out in any others.”"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 20]]"}
+{"find": "20 MARY. ELWOOD.\n\ntype of stout", "replace": "[[cont]] type of stout"}
+{"find": "wellshaped hands", "replace": "well-shaped hands"}
+{"find": "correspondents. To return", "replace": "correspondents.\n\nTo return"}
+{"find": "My lady\n\nfair was", "replace": "My lady fair was"}

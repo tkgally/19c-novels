@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 38]]"}
+{"find": "38 MARY ELWOOD.\n\nthings, and tried", "replace": "[[cont]] things, and tried"}
+{"find": "‘Don’t say anything", "replace": "“Don’t say anything"}
+{"find": "be off. tomorrow.", "replace": "be off to-morrow."}
+{"find": "“T don’t want", "replace": "“I don’t want"}
+{"find": "will excuse\n\nthe conceit,", "replace": "will excuse the conceit,"}

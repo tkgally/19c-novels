@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 147]]"}
+{"find": "MARY ELWOOD. 147\n\n", "replace": ""}
+{"find": "at the election?", "replace": "[[cont]] at the election?"}
+{"find": "‘“Why, my dear", "replace": "“Why, my dear"}
+{"find": "“T can’t quite", "replace": "“I can’t quite"}

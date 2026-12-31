@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 164]]"}
+{"find": "164 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "‘““No, a piece of perfection wouldn’t suit me, or rather vzce-versd.”’", "replace": "“No, a piece of perfection wouldn’t suit me, or rather <i>vice-versâ</i>.”"}
+{"find": "“Well, [ll say", "replace": "“Well, I’ll say"}
+{"find": "You know I| have", "replace": "You know I have"}
+{"find": "“Am 1?” said Mary. ‘Then,” she added after a pause, ‘if a man", "replace": "“Am I?” said Mary. “Then,” she added after a pause, “if a man"}
+{"find": "‘Of course I should", "replace": "“Of course I should"}
+{"find": "my\n\nduty to your", "replace": "my duty to your"}

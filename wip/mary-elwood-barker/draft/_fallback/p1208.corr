@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n200 MARY ELWOOD.\n\nabout,’ he began", "replace": "[[page 200]]\n\n[[cont]] about,” he began"}
+{"find": "Alf was waiting, ‘but I am", "replace": "Alf was waiting, “but I am"}
+{"find": "“Tl am sure it is.", "replace": "“I am sure it is."}
+{"find": "aware of,’ replied Alf,", "replace": "aware of,” replied Alf,"}
+{"find": "““There are grounds for thinking so?”\n\nsupplied Sir Humphrey,", "replace": "“There are grounds for thinking so?” supplied Sir Humphrey,"}

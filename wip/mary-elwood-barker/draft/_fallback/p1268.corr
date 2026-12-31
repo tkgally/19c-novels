@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 260]]"}
+{"find": "260 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "him a sacred trust,", "replace": "[[cont]] him a sacred trust,"}
+{"find": "is couleur de rose in", "replace": "is <i>couleur de rose</i> in"}
+{"find": "even\n\nincluding Mrs.", "replace": "even including Mrs."}

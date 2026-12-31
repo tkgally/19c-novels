@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "MARY ELWOOD. 21\n\n", "replace": ""}
+{"find": "doesn’t want to\n\nplay, “Oh! nonsense; why not?”\n\n)\n\nexplained Effie, complacently.", "replace": "doesn’t want to play,” explained Effie, complacently.\n\n“Oh! nonsense; why not?”"}
+{"find": "‘Where is she?”", "replace": "“Where is she?”"}
+{"find": "calling Mary's name", "replace": "calling Mary’s name"}
+{"find": "calling ““Mary, Mary,”", "replace": "calling “Mary, Mary,”"}
+{"find": "faint ‘What is it?”", "replace": "faint “What is it?”"}
+{"find": "live inivy. Come along\n\ndown.”", "replace": "live in ivy. Come along down.”"}

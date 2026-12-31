@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 83", "replace": "[[page 83]]"}
+{"find": "selfimposed", "replace": "self-imposed"}
+{"find": "Wedld-schmerz", "replace": "<i>Weld-schmerz</i>"}
+{"find": "follows :—", "replace": "follows:—"}
+{"find": "“My DEAREST ALF, “What", "replace": "“M<sc>y</sc> D<sc>earest</sc> A<sc>lf</sc>,\n\n“What"}
+{"find": "asked\n\nhow | was", "replace": "asked how I was"}

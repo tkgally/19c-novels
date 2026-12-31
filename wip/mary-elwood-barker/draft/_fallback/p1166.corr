@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 158]]"}
+{"find": "158 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "such an awful coward,", "replace": "[[cont]] such an awful coward,"}
+{"find": "‘“‘T couldn’t give", "replace": "“I couldn’t give"}
+{"find": "“T don’t like him", "replace": "“I don’t like him"}
+{"find": "that\n\nlove might come", "replace": "that love might come"}

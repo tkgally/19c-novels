@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 152]]"}
+{"find": "152 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "door, “but I always", "replace": "[[cont]] door, “but I always"}
+{"find": "what anidea!”’", "replace": "what an idea!”"}
+{"find": "‘‘Alice in Wonderland,’", "replace": "“Alice in Wonderland,”"}
+{"find": "followed\n\nby the squeaking", "replace": "followed by the squeaking"}

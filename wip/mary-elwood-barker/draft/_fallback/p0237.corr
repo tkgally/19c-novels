@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 229]]"}
+{"find": "MARY ELWOOD. 229\n\nand thither,", "replace": "[[cont]] and thither,"}
+{"find": "washing of | china.", "replace": "washing of china."}
+{"find": "haven't come back,", "replace": "haven’t come back,"}
+{"find": "d\n\n“Tom can go there,’ suggested Mary. “‘T don’t like to turn him out.” “He won't mind. Shall I ask him?” “You may if you like. If he doesn’t fall in with it, she must do without curtains.” Mary took the first opportunity of asking\n\nher brother —", "replace": "“Tom can go there,” suggested Mary.\n\n“I don’t like to turn him out.”\n\n“He won’t mind. Shall I ask him?”\n\n“You may if you like. If he doesn’t fall in with it, she must do without curtains.”\n\nMary took the first opportunity of asking her brother—"}

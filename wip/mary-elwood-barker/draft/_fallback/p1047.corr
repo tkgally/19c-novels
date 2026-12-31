@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 39]]"}
+{"find": "MARY ELWOOD. 39\n\nthan Mary’s.", "replace": "[[cont]] than Mary’s."}
+{"find": "touchstone— Maude", "replace": "touchstone—Maude"}
+{"find": "with tiny\n\ncrystal spikes.", "replace": "with tiny crystal spikes."}

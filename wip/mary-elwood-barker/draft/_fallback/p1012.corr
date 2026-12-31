@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n4 MARY ELWOOD.\n\nfind more", "replace": "[[page 4]]\n\n[[cont]] find more"}
+{"find": "‘“‘T shall", "replace": "“I shall"}
+{"find": "“JT must go,”", "replace": "“I must go,”"}
+{"find": "‘What is your", "replace": "“What is your"}
+{"find": "“J can’t give", "replace": "“I can’t give"}
+{"find": "again to-\n\nmorrow.”", "replace": "again to-morrow.”"}

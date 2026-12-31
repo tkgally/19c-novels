@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\n82 MARY ELWOOD.\n\nknow what", "replace": "[[page 82]]\n\n[[cont]] know what"}
+{"find": "said quietly —", "replace": "said quietly—"}
+{"find": "“T must go home,", "replace": "“I must go home,"}
+{"find": "“IT am very sorry,”", "replace": "“I am very sorry,”"}
+{"find": "and you knew I can’t", "replace": "and you know I can’t"}
+{"find": "‘“‘it is quite\n\nimpossible.", "replace": "“it is quite impossible."}

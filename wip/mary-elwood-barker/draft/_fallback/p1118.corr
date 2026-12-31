@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 110]]"}
+{"find": "TO) MARY ELWOOD.\n\n", "replace": ""}
+{"find": "She paused. ‘I was too", "replace": "She paused. “I was too"}
+{"find": "Iwish we had", "replace": "I wish we had"}
+{"find": "““T deserved", "replace": "“I deserved"}
+{"find": "round each\n\nother.", "replace": "round each other."}

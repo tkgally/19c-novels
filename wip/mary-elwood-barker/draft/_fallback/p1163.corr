@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 155]]"}
+{"find": "MARY ELWOOD. 155\n\n", "replace": ""}
+{"find": "I must be patient", "replace": "[[cont]] I must be patient"}
+{"find": "mustn't I?”", "replace": "mustn’t I?”"}
+{"find": "“The friendship would", "replace": "“The <i>friendship</i> would"}
+{"find": "“T have not had", "replace": "“I have not had"}
+{"find": "You won't run", "replace": "You won’t run"}
+{"find": "“‘T think it", "replace": "“I think it"}
+{"find": "“JT can’t do", "replace": "“I can’t do"}
+{"find": "any-\n\none but you", "replace": "anyone but you"}

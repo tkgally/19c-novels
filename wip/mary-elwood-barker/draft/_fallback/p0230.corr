@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 222]]"}
+{"find": "222 MARY ELWOOD.\n\nuntil Alf", "replace": "[[cont]] until Alf"}
+{"find": "exclaiming — “What", "replace": "exclaiming—“What"}
+{"find": "seem to rejoel”", "replace": "seem to rejoice!”"}
+{"find": "“TY think you", "replace": "“I think you"}
+{"find": "“T know I am not.", "replace": "“I know I am not."}
+{"find": "have been\n\nhorrid to you", "replace": "have been horrid to you"}

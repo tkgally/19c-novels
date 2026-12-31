@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n268 MARY ELWOOD.\n\na full stop", "replace": "[[page 268]]\n\n[[cont]] a full stop"}
+{"find": "abruptly —", "replace": "abruptly—"}
+{"find": "fiercely —", "replace": "fiercely—"}
+{"find": "know what you mean,”", "replace": "know what <i>you</i> mean,”"}
+{"find": "‘TJ am sure | don’t", "replace": "“I—I am sure I don’t"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 181]]"}
+{"find": "MARY ELWOOD. 181\n\n", "replace": ""}
+{"find": "‘to inquire", "replace": "[[cont]] to inquire"}
+{"find": "“Don’t,’ said", "replace": "“Don’t,” said"}
+{"find": "asking —", "replace": "asking—"}
+{"find": "“T know I am", "replace": "“I know I am"}
+{"find": "from you.”’", "replace": "from you.”"}
+{"find": "Of course 1 do.", "replace": "Of course I do."}

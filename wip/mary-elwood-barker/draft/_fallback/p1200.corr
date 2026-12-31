@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n192 MARY ELWOOD.\n\nwith anything", "replace": "[[page 192]]\n\n[[cont]] with anything"}
+{"find": "will lie still.” “T think I will write to Maurice,” said Alf,.\n\n“or should I wait a little longer?”\n\ndeliberating,", "replace": "will lie still.”\n\n“I think I will write to Maurice,” said Alf, deliberating, “or should I wait a little longer?”"}
+{"find": "‘Oh, you are thinking", "replace": "“Oh, you are thinking"}
+{"find": "““Would you like him", "replace": "“Would you like him"}
+{"find": "small ex-\n\npectation that she", "replace": "small expectation that she"}

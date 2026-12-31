@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 165\n\n", "replace": "[[page 165]]\n\n"}
+{"find": "““T have not quite", "replace": "“I have not quite"}
+{"find": "‘““Tf you have a", "replace": "“If you have a"}
+{"find": "‘“‘Ttis ‘nothing venture,", "replace": "“It is ‘nothing venture,"}
+{"find": "for them; we should like", "replace": "for them; <i>we</i> should like"}
+{"find": "“T was reading some time ago about\n\n‘poetic", "replace": "“I was reading some time ago about ‘poetic"}

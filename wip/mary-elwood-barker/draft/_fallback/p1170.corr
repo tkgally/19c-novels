@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 162]]"}
+{"find": "162 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "but still I feel", "replace": "[[cont]] but still I feel"}
+{"find": "‘““What must I do?", "replace": "“What must I do?"}
+{"find": "about it.”’", "replace": "about it.”"}
+{"find": "‘“No, I can’t.", "replace": "“No, I can’t."}
+{"find": "“She'll say a lot", "replace": "“She’ll say a lot"}
+{"find": "it. [Pve stood", "replace": "it. I’ve stood"}
+{"find": "tell her?”’ suggested", "replace": "tell her?” suggested"}
+{"find": "‘“Here she comes,”", "replace": "“Here she comes,”"}

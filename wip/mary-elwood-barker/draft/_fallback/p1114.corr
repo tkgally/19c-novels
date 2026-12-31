@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 106]]"}
+{"find": "106 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "the cruel hermit crab.", "replace": "[[cont]] the cruel hermit crab."}
+{"find": "“The Waterbabies,”", "replace": "“The Water-babies,”"}
+{"find": "our clothes\n\nOnes", "replace": "our clothes on.”"}

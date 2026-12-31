@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 205\n\nand then", "replace": "[[page 205]]\n\n[[cont]] and then"}
+{"find": "the puppy, the villa!", "replace": "the puppy, the villain!"}
+{"find": "he resumed, ‘that I knew", "replace": "he resumed, “that I knew"}
+{"find": "“Tt is very strange", "replace": "“It is very strange"}
+{"find": "She might fall in love", "replace": "She <i>might</i> fall in love"}
+{"find": "that she\n\nmust see him", "replace": "that she must see him"}

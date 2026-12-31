@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 144]]"}
+{"find": "144 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "and wondered whether", "replace": "[[cont]] and wondered whether"}
+{"find": "with a indeed, she looked as if she\n\ncould not help beaming to save her life—\n\nbeaming smile; was ‘“‘beamish,” in short. But she bethought herself of Mary’s necessities. ‘Aren't you tired, dear? No? Nor cold? You must be hungry, at any rate. Have something to eat.” Mary took a glass", "replace": "with a beaming smile; indeed, she looked as if she could not help beaming to save her life—was “beamish,” in short. But she bethought herself of Mary’s necessities.\n\n“Aren’t you tired, dear? No? Nor cold? You must be hungry, at any rate. Have something to eat.”\n\nMary took a glass"}
+{"find": "biscuit,\n\nand sat down", "replace": "biscuit, and sat down"}

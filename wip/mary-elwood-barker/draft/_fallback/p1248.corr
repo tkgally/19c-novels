@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 240]]"}
+{"find": "240 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "the windows, and", "replace": "[[cont]] the windows, and"}
+{"find": "there?”” asked", "replace": "there?” asked"}
+{"find": "‘Are you not", "replace": "“Are you not"}
+{"find": "‘Not in the", "replace": "“Not in the"}
+{"find": "‘Oh, that is", "replace": "“Oh, that is"}
+{"find": "“Tt is, and", "replace": "“It is, and"}

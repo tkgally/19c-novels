@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 17]]"}
+{"find": "MARY ELWOOD. Tay\n\nIf this useful", "replace": "[[cont]] If this useful"}
+{"find": "other people.’ Then", "replace": "other people.” Then"}
+{"find": "wearily, ‘‘Now let", "replace": "wearily, “Now let"}
+{"find": "because | am so", "replace": "because I am so"}
+{"find": "and I won't say", "replace": "and I won’t say"}
+{"find": "\n\nVOL. Il. €", "replace": ""}

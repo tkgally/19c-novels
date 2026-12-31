@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 234]]"}
+{"find": "234 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "“Please, kind bear”? —", "replace": "“Please, kind bear”—"}
+{"find": "pardonnez-mot.", "replace": "<i>pardonnez-moi</i>."}
+{"find": "kind Tom” —", "replace": "kind Tom”—"}
+{"find": "bars” —", "replace": "bars”—"}
+{"find": "paws”’ —", "replace": "paws”—"}
+{"find": "arrow—“What a bear!”", "replace": "arrow—“<i>What</i> a bear!”"}

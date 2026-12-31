@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 33]]"}
+{"find": "MARY ELWOOD. 33\n\n", "replace": ""}
+{"find": "the altered conditions.", "replace": "[[cont]] the altered conditions."}
+{"find": "enjoying téte-a-tétes;", "replace": "enjoying <i>tête-à-têtes</i>;"}
+{"find": "be first 2?”", "replace": "be first?”"}
+{"find": "“T haven’t a notion.", "replace": "“I haven’t a notion."}
+{"find": "sometimes though” —", "replace": "sometimes though”—"}
+{"find": "\n\nVolt D", "replace": ""}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 146]]"}
+{"find": "146 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "“T really can’t", "replace": "“I really can’t"}
+{"find": "astonishment, ‘‘what do you mean?”", "replace": "astonishment, “what <i>do</i> you mean?”"}
+{"find": "‘Sir Humphrey wants", "replace": "“Sir Humphrey wants"}

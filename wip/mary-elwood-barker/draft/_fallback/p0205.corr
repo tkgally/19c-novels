@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 197]]"}
+{"find": "MARY ELWOOD. 197\n\nsaid Mary,", "replace": "[[cont]] said Mary,"}
+{"find": "“T didn’t say", "replace": "“I didn’t say"}
+{"find": "affronted. ‘I wish", "replace": "affronted. “I wish"}
+{"find": "“T hope you", "replace": "“I hope you"}
+{"find": "“Why 2?”", "replace": "“Why?”"}
+{"find": "“T think you", "replace": "“I think you"}
+{"find": "“JT dare say", "replace": "“I dare say"}
+{"find": "“Tam not at all", "replace": "“I am not at all"}
+{"find": "‘Ah, then,", "replace": "“Ah, then,"}
+{"find": "“Ts Maurice", "replace": "“Is Maurice"}

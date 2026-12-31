@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 213]]"}
+{"find": "MARY ELWOOD. 213\n\nthis man", "replace": "[[cont]] this man"}
+{"find": "‘““Ay, he’s", "replace": "“Ay, he’s"}
+{"find": "doobt he'll never", "replace": "doobt he’ll never"}
+{"find": "talk amongst\n\nthe poor. ‘I am", "replace": "talk amongst the poor. “I am"}

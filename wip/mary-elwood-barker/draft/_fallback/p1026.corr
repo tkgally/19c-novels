@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 18]]"}
+{"find": "18 MARY ELWOOD.\n\ngathering twilight", "replace": "[[cont]] gathering twilight"}
+{"find": "harvestmoon rose", "replace": "harvest-moon rose"}
+{"find": "and said —\n\n“T think", "replace": "and said—\n\n“I think"}
+{"find": "obliged to be\n\ncontent.", "replace": "obliged to be content."}

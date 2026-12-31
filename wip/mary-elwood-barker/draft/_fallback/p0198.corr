@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 190]]"}
+{"find": "190 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "“JT hate", "replace": "“I hate"}
+{"find": "nice girl !?”", "replace": "nice girl!’”"}
+{"find": "everybody\n\n‘\n\nthat calls", "replace": "everybody that calls"}
+{"find": "but | have", "replace": "but I have"}
+{"find": "and lam sure", "replace": "and I am sure"}
+{"find": "“T.am afraid", "replace": "“I am afraid"}
+{"find": "“JT don’t pretend", "replace": "“I don’t pretend"}
+{"find": "answered\n\nMary; ‘‘and I’m", "replace": "answered Mary; “and I’m"}

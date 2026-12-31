@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nMARY EIWOOD. 99\n\nShe was startled", "replace": "[[page 99]]\n\nShe was startled"}
+{"find": "“T have found", "replace": "“I have found"}
+{"find": "“T didn’t know", "replace": "“I didn’t know"}
+{"find": "Rabshakeh dogcart.”", "replace": "Rabshakeh dog-cart.”"}
+{"find": "““Ramshackle,", "replace": "“Ramshackle,"}
+{"find": "““T heard what he said,” returned Effe, who disliked to be corrected. ‘We are", "replace": "“I heard what he said,” returned Effie, who disliked to be corrected. “We are"}
+{"find": "“T haven’t seen her. Did she come this way 2”", "replace": "“I haven’t seen her. Did she come this way?”"}
+{"find": "in!” ex-\n\nclaimed Effie,", "replace": "in!” exclaimed Effie,"}

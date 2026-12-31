@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 231]]"}
+{"find": "MARY ELWOOD. 231\n\n", "replace": ""}
+{"find": "“T shall have", "replace": "“I shall have"}
+{"find": "“T should not", "replace": "“I should not"}
+{"find": "brotherin-law.", "replace": "brother-in-law."}
+{"find": "post announced\n\nthe train", "replace": "post announced the train"}

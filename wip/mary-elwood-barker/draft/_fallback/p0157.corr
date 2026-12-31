@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 149\n\nShe thought", "replace": "[[page 149]]\n\n[[cont]] She thought"}
+{"find": "somebody elses", "replace": "somebody else.”"}
+{"find": "“There zs somebody", "replace": "“There <i>is</i> somebody"}
+{"find": "“Tt is Mr. Barritt, the painter,’ vouchsafed", "replace": "“It is Mr. Barritt, the painter,” vouchsafed"}
+{"find": "‘“We shall be", "replace": "“We shall be"}
+{"find": "to receive\n\nhim, and the good", "replace": "to receive him, and the good"}

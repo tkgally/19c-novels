@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 49]]"}
+{"find": "MARY ELWOOD. 49\n\nwere walking", "replace": "[[cont]] were walking"}
+{"find": "might call\n\n”\n\nher “Mary,”", "replace": "might call her “Mary,”"}
+{"find": "\n\nVOL LT: E", "replace": ""}

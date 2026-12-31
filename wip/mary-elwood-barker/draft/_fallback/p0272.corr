@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n264 MARY ELWOOD.\n\nmuttered Sydney;", "replace": "[[page 264]]\n\n[[cont]] muttered Sydney;"}
+{"find": "sulkily. ‘“What’s the matter with Sydney? How\n\n”)\n\ncross he looks,”", "replace": "sulkily.\n\n“What’s the matter with Sydney? How cross he looks,”"}
+{"find": "“T think he", "replace": "“I think he"}
+{"find": "said so,’ added", "replace": "said so,” added"}
+{"find": "it is,’ she", "replace": "it is,” she"}
+{"find": "Sydney ’—and", "replace": "Sydney”—and"}
+{"find": "he had\n\nmarched off", "replace": "he had marched off"}

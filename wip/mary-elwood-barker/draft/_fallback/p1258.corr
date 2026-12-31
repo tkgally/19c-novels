@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 250]]"}
+{"find": "250 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "impertinent disposition", "replace": "[[cont]] impertinent disposition"}
+{"find": "‘Hooray! weaed ilomeme. lhatismaseit", "replace": "“Hooray!” cried Tom. “That’s as it"}
+{"find": "we'll be married", "replace": "we’ll be married"}
+{"find": "day,’ announced", "replace": "day,” announced"}
+{"find": "‘“You haven’t", "replace": "“You haven’t"}
+{"find": "and_ bridesmaid", "replace": "and bridesmaid"}
+{"find": "‘Shut up, Polly. I didn’t ask you. You sit on him,’’", "replace": "“Shut up, Polly. I didn’t ask <i>you.</i> You sit on <i>him,</i>”"}
+{"find": "‘‘Now, Nell,", "replace": "“Now, Nell,"}

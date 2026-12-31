@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 59\n\nround.", "replace": "[[page 59]]\n\n[[cont]] round."}
+{"find": "‘“‘T prefer to go", "replace": "“I prefer to go"}
+{"find": "“T don’t want you,", "replace": "“I don’t want you,"}
+{"find": "go home.”\n\n1»\n\n“Go home,", "replace": "go home.”\n\n“Go home,"}
+{"find": "I am not\n\nlaughing.”", "replace": "I am not laughing.”"}

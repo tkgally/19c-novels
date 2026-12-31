@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n62 MARY ELWOOD.\n\nMaude put up", "replace": "[[page 62]]\n\nMaude put up"}
+{"find": "“T always find", "replace": "“I always find"}
+{"find": "‘What were you reading", "replace": "“What were you reading"}
+{"find": "““T was looking over ‘In Memoriam.’”’", "replace": "“I was looking over ‘In Memoriam.’”"}
+{"find": "‘“Humph, for recreation,”", "replace": "“Humph, for recreation,”"}
+{"find": "‘For pleasure, then,", "replace": "“For pleasure, then,"}
+{"find": "“‘T know you study", "replace": "“I know you study"}
+{"find": "“Not quite,’ said", "replace": "“Not quite,” said"}
+{"find": "chafhng;\n\nthing brought with it pleasant home-associa-\n\nand any approach to the same\n\ntions.", "replace": "chaffing; and any approach to the same thing brought with it pleasant home-associations."}

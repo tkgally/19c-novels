@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 125]]"}
+{"find": "MARY ELWOOD. 125.\n\n", "replace": ""}
+{"find": "the train, and looked", "replace": "[[cont]] the train, and looked"}
+{"find": "“T can tell", "replace": "“I can tell"}
+{"find": "We'll keep", "replace": "We’ll keep"}
+{"find": "he said —", "replace": "he said—"}
+{"find": "“T shall be away", "replace": "“I shall be away"}
+{"find": "“What ashame!", "replace": "“What a shame!"}
+{"find": "“| have a little", "replace": "“I have a little"}
+{"find": "“T suppose you", "replace": "“I suppose you"}
+{"find": "with Effe on", "replace": "with Effie on"}
+{"find": "“Tt is a shame", "replace": "“It is a shame"}

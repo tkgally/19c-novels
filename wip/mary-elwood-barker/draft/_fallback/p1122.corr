@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 114]]"}
+{"find": "114 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "not much longer", "replace": "[[cont]] not much longer"}
+{"find": "call, ‘Hold tight.”", "replace": "call, “Hold tight.”"}
+{"find": "shout —", "replace": "shout—"}
+{"find": "you ave a brick", "replace": "you <i>are</i> a brick"}

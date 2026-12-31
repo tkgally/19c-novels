@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 127]]"}
+{"find": "MARY ELWOOD. 127\n\n", "replace": ""}
+{"find": "laws of chiaroscuro;", "replace": "[[cont]] laws of chiaroscuro;"}
+{"find": "“So itis.", "replace": "“So it is."}
+{"find": "went up\n\nand laid a hand", "replace": "went up and laid a hand"}

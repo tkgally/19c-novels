@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 31]]"}
+{"find": "MARY ELWOOD. 31\n\n", "replace": ""}
+{"find": "efforts to reassert", "replace": "[[cont]] efforts to reassert"}
+{"find": "which repelled advances,", "replace": "which <i>repelled</i> advances,"}
+{"find": "those who\n\nknew her well\n\nd\n\nshe was not", "replace": "those who knew her well, she was not"}
+{"find": "reproof, the\n\nhasty temper,", "replace": "reproof, the hasty temper,"}

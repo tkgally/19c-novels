@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 176]]"}
+{"find": "176 MARY ELWOOD.\n\nto eat.", "replace": "[[cont]] to eat."}
+{"find": "at once,’ announced", "replace": "at once,” announced"}
+{"find": "Elwood; ‘‘you might", "replace": "Elwood; “you might"}
+{"find": "‘“Tom is a host", "replace": "“Tom is a host"}

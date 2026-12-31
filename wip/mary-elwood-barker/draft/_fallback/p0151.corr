@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 143\n\n", "replace": "[[page 143]]\n\n"}
+{"find": "directed her.to the right door.", "replace": "directed her to the right door."}
+{"find": "Mary had\n\na horror of intruding, and felt more inclined\n\ng) to run away", "replace": "Mary had a horror of intruding, and felt more inclined to run away"}
+{"find": "“IT beg your pardon,", "replace": "“I beg your pardon,"}
+{"find": "“IT called to ask if it was your little boy\n\nthat sold me a puppy?”’", "replace": "“I called to ask if it was your little boy that sold me a puppy?”"}

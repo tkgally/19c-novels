@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 104]]"}
+{"find": "104 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "‘““How bright", "replace": "“How bright"}
+{"find": "“T shall think", "replace": "“I shall think"}
+{"find": "hastily. ‘And look,", "replace": "hastily. “And look,"}
+{"find": "saw that\n\nthe water had risen", "replace": "saw that the water had risen"}

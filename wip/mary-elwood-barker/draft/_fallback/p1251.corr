@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 243]]"}
+{"find": "MARY ELWOOD. 243\n\n", "replace": ""}
+{"find": "‘It was when", "replace": "“It was when"}
+{"find": "J\n\n“Not you,", "replace": "“Not you,"}
+{"find": "jWmust make a clean breast ot i, “[thought you liked somebody else.”", "replace": "“I must make a clean breast of it. I thought you liked somebody else.”"}
+{"find": "of?”’ she", "replace": "of?” she"}
+{"find": "‘You don’t mean", "replace": "“You don’t mean"}

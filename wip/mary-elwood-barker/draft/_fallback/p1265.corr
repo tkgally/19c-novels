@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 257]]"}
+{"find": "MARY ELWOOD. 257\n\n", "replace": ""}
+{"find": "they was all", "replace": "[[cont]] they was all"}
+{"find": "at her?", "replace": "at her.”"}
+{"find": "“Tt’s gettin’", "replace": "“It’s gettin’"}
+{"find": "““She’s coomin’", "replace": "“She’s coomin’"}
+{"find": "| can tell ye she'd go", "replace": "I can tell ye she’d go"}
+{"find": "do akindness", "replace": "do a kindness"}
+{"find": "and_ slackened", "replace": "and slackened"}
+{"find": "\n\nViole LI. S)", "replace": ""}

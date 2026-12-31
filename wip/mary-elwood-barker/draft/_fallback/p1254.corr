@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 246]]"}
+{"find": "246 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "you, my darling.", "replace": "[[cont]] you, my darling."}
+{"find": "sweet voice —", "replace": "sweet voice—"}
+{"find": "‘Can you spare me, dear mamma?”’", "replace": "“Can you spare me, dear mamma?”"}
+{"find": "‘““T suppose", "replace": "“I suppose"}
+{"find": "‘No, that isn’t", "replace": "“No, that isn’t"}
+{"find": "made up\n\nyour mind", "replace": "made up your mind"}

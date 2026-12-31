@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n64 MARY ELWOOD.", "replace": "[[page 64]]"}
+{"find": "‘‘T’ve never", "replace": "“I’ve never"}
+{"find": "for many. years.", "replace": "for many years."}
+{"find": "“Peedr thing!”", "replace": "“Peeär thing!”"}
+{"find": "endearment. :", "replace": "endearment."}
+{"find": "“She’s a canny", "replace": "“<i>She’s</i> a canny"}
+{"find": "suspecting the ruse to detain", "replace": "suspecting the <i>ruse</i> to detain"}
+{"find": "then [’ll not", "replace": "then I’ll not"}

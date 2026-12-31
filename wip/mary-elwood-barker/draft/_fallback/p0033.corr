@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 25]]"}
+{"find": "MARY ELWOOD. 25\n\n", "replace": ""}
+{"find": "“T really don’t", "replace": "“I really don’t"}
+{"find": "“Tt was my own,", "replace": "“It was my own,"}
+{"find": "Mary proudly roused", "replace": "Mary proudly, roused"}
+{"find": "you hadn't,”", "replace": "you hadn’t,”"}
+{"find": "angrily, ‘and I mean", "replace": "angrily, “and I mean"}
+{"find": "slapped it ‘most", "replace": "slapped it “most"}
+{"find": "turned and\n\nwalked up", "replace": "turned and walked up"}

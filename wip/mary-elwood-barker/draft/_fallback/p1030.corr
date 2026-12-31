@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 22]]"}
+{"find": "22 MARY ELWOOD.\n\nwits about", "replace": "[[cont]] wits about"}
+{"find": "“T can’t help it.", "replace": "“I can’t help it."}
+{"find": "over the Zzmes, but", "replace": "over the <i>Times</i>, but"}
+{"find": "and said —\n\n", "replace": "and said—\n\n"}

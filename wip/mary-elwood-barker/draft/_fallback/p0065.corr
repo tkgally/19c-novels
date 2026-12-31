@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 57\n\n", "replace": "[[page 57]]\n\n"}
+{"find": "Only Effe and Tom were in the diningroom,", "replace": "Only Effie and Tom were in the dining-room,"}
+{"find": "““Tom, can you", "replace": "“Tom, can you"}
+{"find": "‘Tm sorry for you;", "replace": "“I’m sorry for you;"}
+{"find": "“T am too comfortable", "replace": "“I am too comfortable"}
+{"find": "said impatiently —", "replace": "said impatiently—"}
+{"find": "not, Tom?”\n\nasked Mary,", "replace": "not, Tom?” asked Mary,"}

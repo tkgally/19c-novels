@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 133]]"}
+{"find": "MARY ELWOOD. 133\n\n", "replace": ""}
+{"find": "“‘T wish", "replace": "“I wish"}
+{"find": "Gertie. ‘I want", "replace": "Gertie. “I want"}
+{"find": "‘At your service,", "replace": "“At your service,"}
+{"find": "neck. ‘What is it?”", "replace": "neck. “What is it?”"}
+{"find": "“Ttis about", "replace": "“It is about"}
+{"find": "cheek. ‘‘I’m sorry.”", "replace": "cheek. “I’m sorry.”"}
+{"find": "as if I must say\n\nsomething sharp,”", "replace": "as if I <i>must</i> say something sharp,”"}

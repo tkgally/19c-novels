@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 237]]"}
+{"find": "MARY ELWOOD. 237\n\n", "replace": ""}
+{"find": "were embarrassed,", "replace": "[[cont]] were embarrassed,"}
+{"find": "“T was taking", "replace": "“I was taking"}
+{"find": "“Tt is a charming", "replace": "“It is a charming"}
+{"find": "evening,’ remarked", "replace": "evening,” remarked"}
+{"find": "‘‘These winter", "replace": "“These winter"}
+{"find": "and said —", "replace": "and said—"}
+{"find": "“IT can hardly", "replace": "“I can hardly"}
+{"find": "haven't thought", "replace": "haven’t thought"}
+{"find": "I am as\n\nstrong as", "replace": "I am as strong as"}

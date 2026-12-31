@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 214]]"}
+{"find": "214 MARY ELWOOD.\n\nnursing hard", "replace": "[[cont]] nursing hard"}
+{"find": "“Tse nowt", "replace": "“I’se nowt"}
+{"find": "bad, anda sick", "replace": "bad, and a sick"}
+{"find": "that I'll say", "replace": "that I’ll say"}
+{"find": "‘““Maybe two", "replace": "“Maybe two"}
+{"find": "Mrs. Dodd, and sits", "replace": "Mrs. Dodd,’ and sits"}
+{"find": "beside me.\n\nI thought shame", "replace": "beside me. I thought shame"}

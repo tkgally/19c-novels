@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n274 MARY ELWOOD.\n\nthe house,", "replace": "[[page 274]]\n\n[[cont]] the house,"}
+{"find": "‘“‘Mary’s arbour.’ Here", "replace": "“Mary’s arbour.” Here"}
+{"find": "his inter-\n\ncourse with", "replace": "his intercourse with"}

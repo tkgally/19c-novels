@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 145]]"}
+{"find": "MARY ELWOOD. 145\n\n", "replace": ""}
+{"find": "chair. Mrs. Elwood", "replace": "[[cont]] chair. Mrs. Elwood"}
+{"find": "she _ had finished her refreshment, said —", "replace": "she had finished her refreshment, said—"}
+{"find": "has_ been heres", "replace": "has been here.”"}
+{"find": "cheek. ‘I don’t", "replace": "cheek. “I don’t"}
+{"find": "\n\nVOESIT L", "replace": ""}

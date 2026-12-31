@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 163]]"}
+{"find": "MARY ELWOOD. 163\n\n", "replace": ""}
+{"find": "made her escape", "replace": "[[cont]] made her escape"}
+{"find": "“T couldn’t decide", "replace": "“I couldn’t decide"}
+{"find": "“T made a resolution", "replace": "“I made a resolution"}
+{"find": "matters,’ she said", "replace": "matters,” she said"}
+{"find": "‘“Certainly not.”", "replace": "“Certainly not.”"}
+{"find": "“T have no doubt", "replace": "“I have no doubt"}
+{"find": "that\n\ndoesn’t come", "replace": "that doesn’t come"}

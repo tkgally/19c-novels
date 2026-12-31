@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\n224 MARY ELWOOD.\n\n“Do speak,", "replace": "[[page 224]]\n\n“Do speak,"}
+{"find": "implored Mary. ‘‘Have you been—”", "replace": "implored Mary. “Have you been—”"}
+{"find": "‘“And gone and done it?", "replace": "“And gone and done it?"}
+{"find": "‘“Tom, dear,", "replace": "“Tom, dear,"}
+{"find": "“T didn’t think", "replace": "“I didn’t think"}
+{"find": "“T do think", "replace": "“I do think"}
+{"find": "‘“She’ll come to tea, Polly. I am going to fetch her, and | shall", "replace": "“She’ll come to tea, Polly. I am going to fetch her, and I shall"}
+{"find": "‘“] was on my way", "replace": "“I was on my way"}

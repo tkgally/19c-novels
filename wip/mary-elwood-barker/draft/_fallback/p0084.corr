@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\n76 MARY ELWOOD.", "replace": "[[page 76]]"}
+{"find": "good-night —", "replace": "good-night—"}
+{"find": "“IT shall have", "replace": "“I shall have"}
+{"find": "morning with —", "replace": "morning with—"}
+{"find": "““What did you", "replace": "“What did you"}
+{"find": "silly of mee", "replace": "silly of me?”"}
+{"find": "get away; and Tom", "replace": "get away;” and Tom"}
+{"find": "was it 2?”", "replace": "was it?”"}
+{"find": "asked Tom\n\nwith an", "replace": "asked Tom with an"}

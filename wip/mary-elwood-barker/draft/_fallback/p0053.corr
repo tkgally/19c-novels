@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 45]]"}
+{"find": "MARY ELWOOD. 45\n\n", "replace": ""}
+{"find": "see you safe", "replace": "[[cont]] see you safe"}
+{"find": "kiss;\n\n‘how could we", "replace": "kiss; “how could we"}

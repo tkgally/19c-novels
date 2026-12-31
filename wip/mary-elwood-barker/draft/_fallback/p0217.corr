@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 209]]"}
+{"find": "MARY ELWOOD. 209\n\nto his friend,", "replace": "[[cont]] to his friend,"}
+{"find": "put it —of Maurice’s", "replace": "put it—of Maurice’s"}
+{"find": "genius—‘‘the gods", "replace": "genius—“the gods"}
+{"find": "\n\nVOL. I- P", "replace": ""}

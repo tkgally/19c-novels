@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 142]]"}
+{"find": "142 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "you, and I am due", "replace": "[[cont]] you, and I am due"}
+{"find": "saying, ‘I will try toremember,”", "replace": "saying, “I will try to remember,”"}
+{"find": "and chaf-\n\nfinches chirped", "replace": "and chaffinches chirped"}

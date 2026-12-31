@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 43]]"}
+{"find": "MARY ELWOOD. 43\n\n", "replace": ""}
+{"find": "Johnny, eliciting", "replace": "[[cont]] Johnny, eliciting"}
+{"find": "patronizingly\n\non the prominent", "replace": "patronizingly on the prominent"}

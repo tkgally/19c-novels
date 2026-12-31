@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\n170 MARY ELWOOD.\n\n", "replace": "[[page 170]]\n\n"}
+{"find": "‘Very much indeed,", "replace": "“Very much indeed,"}
+{"find": "‘Sir Humphrey knew", "replace": "“Sir Humphrey knew"}
+{"find": "““So he told me. He means to call, |", "replace": "“So he told me. He means to call, I"}

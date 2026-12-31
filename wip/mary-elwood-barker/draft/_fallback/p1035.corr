@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 27]]"}
+{"find": "MARY ELWOOD. 277\n\n", "replace": ""}
+{"find": "“T never dreamt", "replace": "“I never dreamt"}
+{"find": "“Didn't you fancy", "replace": "“Didn’t you fancy"}
+{"find": "““T suppose I did,”", "replace": "“I suppose I did,”"}
+{"find": "until | remembered", "replace": "until I remembered"}
+{"find": "“TI think I will", "replace": "“I think I will"}
+{"find": "formidable?”’", "replace": "formidable?”"}

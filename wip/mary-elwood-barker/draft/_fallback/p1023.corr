@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. 15\n\ndid go", "replace": "[[page 15]]\n\n[[cont]] did go"}
+{"find": "““So now", "replace": "“So now"}
+{"find": "rattled on. ‘“‘It is time", "replace": "rattled on. “It is time"}
+{"find": "hospital work,”", "replace": "hospital work.”"}
+{"find": "brother's eye.", "replace": "brother’s eye."}
+{"find": "sorrowful voice —", "replace": "sorrowful voice—"}
+{"find": "soothe her. ‘‘Don’t", "replace": "soothe her. “Don’t"}
+{"find": "Mary. ‘No, I can’t", "replace": "Mary. “No, I can’t"}
+{"find": "But Iam so", "replace": "But I am so"}

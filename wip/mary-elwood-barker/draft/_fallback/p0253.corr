@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 245]]"}
+{"find": "MARY ELWOOD. 245\n\n", "replace": ""}
+{"find": "‘““We shall see,”", "replace": "“We shall see,”"}
+{"find": "and Effe, after", "replace": "and Effie, after"}
+{"find": "‘“Mamma, has Tom", "replace": "“Mamma, has Tom"}
+{"find": "said Effe, taking", "replace": "said Effie, taking"}
+{"find": "have them\n\nagain.”", "replace": "have them again.”"}

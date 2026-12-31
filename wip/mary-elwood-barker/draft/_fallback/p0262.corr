@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 254]]"}
+{"find": "254 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "before him\n\nsome theory or some one of her “\n\nprobable opinions,”", "replace": "before him some theory or some one of her “probable opinions,”"}
+{"find": "brother was —", "replace": "brother was—"}
+{"find": "‘“T finished it a long time ago,” she re-\n\nplied. ‘I was very much interested. But at the same time | didn’t", "replace": "“I finished it a long time ago,” she replied. “I was very much interested. But at the same time I didn’t"}
+{"find": "“Tt left a horrid impression on my mind,\n\nas if I were", "replace": "“It left a horrid impression on my mind, as if I were"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 47]]"}
+{"find": "MARY ELWOOD. 47\n\n", "replace": ""}
+{"find": "book and come out. It will do youa lot more good.” ““Can’t you get one of the others?” ‘““Effie’s no good, and Gertie’s too fat.\n\nCome along; we want a field.”\n\n;", "replace": "[[cont]] book and come out. It will do you a lot more good.”\n\n“Can’t you get one of the others?”\n\n“Effie’s no good, and Gertie’s too fat. Come along; we want a field.”"}
+{"find": "essentially goodnatured and", "replace": "essentially good-natured and"}
+{"find": "“T thought there", "replace": "“I thought there"}
+{"find": "““There’s been", "replace": "“There’s been"}
+{"find": "Here, any-\n\n”)\n\nthing will do;” and Tom took off his straw\n\nhat and patted it down on her head, sup-", "replace": "Here, anything will do;” and Tom took off his straw hat and patted it down on her head, sup-"}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 263]]"}
+{"find": "MARY ELWOOD. 263\n\n", "replace": ""}
+{"find": "cousin Julia.", "replace": "[[cont]] cousin Julia."}
+{"find": "‘‘Mrs. Sydney’s latest’", "replace": "“Mrs. Sydney’s latest”"}
+{"find": "in his 7é/e of Sultan,", "replace": "in his <i>rôle</i> of Sultan,"}

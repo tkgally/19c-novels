@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 112]]"}
+{"find": "112 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "word or gesture.", "replace": "[[cont]] word or gesture."}
+{"find": "bitter selfreproach", "replace": "bitter self-reproach"}
+{"find": "scarf. ‘The boat", "replace": "scarf. “The boat"}
+{"find": "‘No, Mary, you mustn’t sit.", "replace": "“No, Mary, <i>you</i> mustn’t sit."}
+{"find": "one more\n\nkisse:", "replace": "one more kiss.”"}

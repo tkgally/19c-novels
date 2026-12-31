@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 231]]"}
+{"find": "MARY ELWOOD. 231\n\n", "replace": ""}
+{"find": "brother of yours", "replace": "[[cont]] brother of yours"}
+{"find": "“] wish he", "replace": "“I wish he"}
+{"find": "‘‘Maurice will", "replace": "“Maurice will"}
+{"find": "at last,\n\nbringing back", "replace": "at last, bringing back"}

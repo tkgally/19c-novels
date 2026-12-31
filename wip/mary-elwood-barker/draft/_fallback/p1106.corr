@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\n98 MARY ELWOOD.\n\nher family", "replace": "[[page 98]]\n\n[[cont]] her family"}
+{"find": "was in her position.", "replace": "was in <i>her</i> position."}
+{"find": "a terrible\n\nreaction.", "replace": "a terrible reaction."}

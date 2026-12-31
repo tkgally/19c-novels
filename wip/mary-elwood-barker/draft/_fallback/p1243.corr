@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 235]]"}
+{"find": "MARY ELWOOD. 235\n\n", "replace": ""}
+{"find": "had flashed upon", "replace": "[[cont]] had flashed upon"}
+{"find": "‘Oh, Alf!”", "replace": "“Oh, Alf!”"}
+{"find": "not your view", "replace": "not <i>your</i> view"}
+{"find": "soothe\n\nher, it was", "replace": "soothe her, it was"}

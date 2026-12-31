@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\n56 MARY ELWOOD.\n\n", "replace": "[[page 56]]\n\n"}
+{"find": "ONES.”", "replace": "“Yes.”"}
+{"find": "‘Sure? Because", "replace": "“Sure? Because"}
+{"find": "“Quite sure,’ said", "replace": "“Quite sure,” said"}
+{"find": "pages of ‘‘Westward", "replace": "pages of “Westward"}
+{"find": "Mr. Spencer’s— Mr. Spencer", "replace": "Mr. Spencer’s—Mr. Spencer"}
+{"find": "of a dis-\n\ntrict church", "replace": "of a district church"}

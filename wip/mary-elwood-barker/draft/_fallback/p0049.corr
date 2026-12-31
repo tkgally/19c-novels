@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 41]]"}
+{"find": "MARY ELWOOD. 41\n\n", "replace": ""}
+{"find": "her manner, she", "replace": "[[cont]] her manner, she"}
+{"find": "with rewriting in", "replace": "with re-writing in"}
+{"find": "kindness had\n\nmore than once", "replace": "kindness had more than once"}

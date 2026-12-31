@@ -1,0 +1,10 @@
+{"find": "[[page ?]]\n\nMARY ELWOOD. a\n\nfor her", "replace": "[[page 3]]\n\n[[cont]] for her"}
+{"find": "‘Are you at", "replace": "“Are you at"}
+{"find": "CanI speak", "replace": "Can I speak"}
+{"find": "““T want", "replace": "“I want"}
+{"find": "you won't object.”", "replace": "you won’t object.”"}
+{"find": "‘““What do you", "replace": "“What do you"}
+{"find": "senses?”’ exclaimed", "replace": "senses?” exclaimed"}
+{"find": "you won't do it.”", "replace": "you won’t do it.”"}
+{"find": "“T don’t think", "replace": "“I don’t think"}
+{"find": "satisfied\n\nat home,", "replace": "satisfied at home,"}

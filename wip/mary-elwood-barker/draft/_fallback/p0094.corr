@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\n86 MARY ELWOOD.\n\nto him,", "replace": "[[page 86]]\n\n[[cont]] to him,"}
+{"find": "‘“‘T hear the girls", "replace": "“I hear the girls"}
+{"find": "“Your very loving sister, “MARY.", "replace": "[[center]] “Your very loving sister,\n\n[[right]] “M<sc>ary</sc>."}
+{"find": "choose in turn.\n\nIt is a capital", "replace": "choose in turn. It is a capital"}
+{"find": "in a tone of\n\nannoyance —", "replace": "in a tone of annoyance—"}

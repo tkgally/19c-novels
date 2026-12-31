@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 248]]"}
+{"find": "248 MARY ELWOOD.\n\n", "replace": ""}
+{"find": "have been married", "replace": "[[cont]] have been married"}
+{"find": "and now —”’", "replace": "and now—”"}
+{"find": "‘‘Well, well,", "replace": "“Well, well,"}
+{"find": "‘And are you", "replace": "“And are you"}
+{"find": "‘Tt has been", "replace": "“It has been"}
+{"find": "‘and it is such\n\na long way", "replace": "“and it is such a long way"}
