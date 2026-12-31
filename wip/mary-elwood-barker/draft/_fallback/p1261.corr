@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 253]]"}
-{"find": "MARY ELWOOD. 253\n\n", "replace": ""}
-{"find": "her throat.", "replace": "[[cont]] her throat."}
-{"find": "“neighboured.”’", "replace": "“neighboured.”"}
-{"find": "‘““Hoo are", "replace": "“Hoo are"}
-{"find": "Pll be oop", "replace": "I’ll be oop"}
-{"find": "“Tt was sae,’", "replace": "“It was sae,”"}
-{"find": "“Ye'll not", "replace": "“Ye’ll not"}
-{"find": "we'll miss", "replace": "we’ll miss"}

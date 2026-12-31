@@ -1,4 +1,0 @@
-{"find": "[[page ?]]\n\nMARY ELWOOD. 123\n\nstream,", "replace": "[[page 123]]\n\n[[cont]] stream,"}
-{"find": "% % * % %*", "replace": "[[break]]"}
-{"find": "“Yes—lI’m not", "replace": "“Yes—I’m not"}
-{"find": "\n\n‘The son may", "replace": "\n\n“The son may"}

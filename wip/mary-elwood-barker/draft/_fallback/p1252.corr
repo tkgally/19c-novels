@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 244]]"}
-{"find": "244 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "“You must tell me,”", "replace": "“You <i>must</i> tell me,”"}
-{"find": "‘““Oh, Alf!”", "replace": "“Oh, Alf!”"}
-{"find": "‘Oh, Alf!” she", "replace": "“Oh, Alf!” she"}
-{"find": "impetuously —", "replace": "impetuously—"}
-{"find": "‘““T knew", "replace": "“I knew"}
-{"find": "here\n\nto persecute", "replace": "here to persecute"}

@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 143]]"}
-{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
-{"find": "‘“‘T shall be", "replace": "<blockquote>\n“I shall be"}
-{"find": "“RawLin STANTOR.”", "replace": "[[right]] “R<sc>awlin</sc> S<sc>tantor</sc>.”\n</blockquote>"}
-{"find": "“Dear Mr. Barton,—You", "replace": "<blockquote>\n“D<sc>ear</sc> M<sc>r.</sc> B<sc>arton</sc>,—You"}
-{"find": "come today?", "replace": "come to-day?"}
-{"find": "“NN. Ve\"", "replace": "[[right]] “N. V.”\n</blockquote>"}
-{"find": "\n\n143", "replace": ""}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 230]]"}
-{"find": "230 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "“He shall come,", "replace": "“He <i>shall</i> come,"}
-{"find": "we'll all spend", "replace": "we’ll all spend"}
-{"find": "“T must go home", "replace": "“I must go home"}
-{"find": "‘“Who gave", "replace": "“Who gave"}
-{"find": "““T can’t remember", "replace": "“I can’t remember"}
-{"find": "for\n\n)\n\nChristmas,” she protested. ‘It will", "replace": "for Christmas,” she protested. “It will"}
-{"find": "I must\n\nsee something", "replace": "I must see something"}

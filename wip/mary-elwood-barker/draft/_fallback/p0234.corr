@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 226]]"}
-{"find": "226 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "‘““T hope we shall", "replace": "“I hope we shall"}
-{"find": "Mrs. Elwood, ‘‘this is", "replace": "Mrs. Elwood, “this is"}
-{"find": "“Ts that you, Alf?”", "replace": "“Is that you, Alf?”"}
-{"find": "“T am afraid you", "replace": "“I am afraid you"}
-{"find": "‘Not unless yow turn", "replace": "“Not unless <i>you</i> turn"}
-{"find": "“T never do that.", "replace": "“I never do that."}

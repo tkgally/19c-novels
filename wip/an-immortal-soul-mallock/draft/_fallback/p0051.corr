@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 42]]"}
-{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
-{"find": "dent by the", "replace": "[[cont]]dent by the"}
-{"find": "trimmed ‘and curling", "replace": "trimmed and curling"}
-{"find": "Heavens!’ exclaimed", "replace": "Heavens!” exclaimed"}
-{"find": "‘What talisman", "replace": "“What talisman"}
-{"find": "burden,”’ said", "replace": "burden,” said"}
-{"find": "‘‘No, my dear", "replace": "“No, my dear"}
-{"find": "\n\n42\n\n’", "replace": ""}

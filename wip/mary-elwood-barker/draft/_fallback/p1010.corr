@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\n2 MARY ELWOOD.\n\nmissed Lady", "replace": "[[page 2]]\n\n[[cont]] missed Lady"}
-{"find": "‘““T was sorry", "replace": "“I was sorry"}
-{"find": "Elwood. ‘Lady Stephens", "replace": "Elwood. “Lady Stephens"}
-{"find": "“Faztes la latson.”", "replace": "“<i>Faites la liaison.</i>”"}
-{"find": "badly?”’ asked", "replace": "badly?” asked"}
-{"find": "last. ‘‘You look", "replace": "last. “You look"}
-{"find": "‘“‘T believe", "replace": "“I believe"}
-{"find": "promptly\n\nas soon as", "replace": "promptly as soon as"}

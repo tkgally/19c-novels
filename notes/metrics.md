@@ -448,3 +448,5 @@
 | `a-pair-of-knaves-flattery` | 1 | 2026-12-31 | 321 (Pro 321, fallback 0, blanks 15) | 321 | 5 | 4 | 4 | 15 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, cover carousel |
 | `agnes-langdon` | 1 | 2026-12-31 | 508 (Pro 508, fallback 0, blanks 0) | 508 | 12 | 5 | 5 | 15 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, title carousel |
 | `woodland-cottage-1796` | 1 | 2026-12-31 | 473 (Pro 470, fallback 0, blanks 3) | 470 | 15 | 10 | 10 | 7 | 4 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, title carousel |
+| `an-immortal-soul-mallock` | 1 | 2026-12-31 | 478 (Pro 35, fallback 438, blanks 5) | 478 | 60 | 28 | 28 | 13 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, cover carousel |
+| `mary-elwood-barker` | 1 | 2026-12-31 | 552 (Pro 50, fallback 500, blanks 2) | 550 | 20 | 10 | 10 | 3 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, title carousel |

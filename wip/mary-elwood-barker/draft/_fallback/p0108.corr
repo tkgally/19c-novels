@@ -1,7 +1,0 @@
-{"find": "[[page ?]]\n\n100 MARY ELWOOD.\n\n", "replace": "[[page 100]]\n\n"}
-{"find": "Mary at lunch —", "replace": "Mary at lunch—"}
-{"find": "“You won't forget", "replace": "“You won’t forget"}
-{"find": "“T daresay,", "replace": "“I daresay,"}
-{"find": "“T don’t see why we shouldn't go", "replace": "“I don’t see why we shouldn’t go"}
-{"find": "said Efe to Gertie,", "replace": "said Effie to Gertie,"}
-{"find": "we shouldn't be treated", "replace": "we shouldn’t be treated"}

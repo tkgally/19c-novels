@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 242]]"}
-{"find": "242 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "befallen himself,", "replace": "[[cont]] befallen himself,"}
-{"find": "But I must go with", "replace": "But I <i>must go</i> with"}
-{"find": "”\n\n“7 knew,”", "replace": "“I knew,”"}

@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 160]]"}
-{"find": "160 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "a glimpse of Mary’s", "replace": "[[cont]] a glimpse of Mary’s"}
-{"find": "“T thought I would", "replace": "“I thought I would"}
-{"find": "‘“Oh, did he come to see you? I knew he had been here, (Do tell) me.’", "replace": "“Oh, did he come to see you? I knew he had been here. Do tell me.”"}
-{"find": "‘“‘T shan’t marry", "replace": "“I shan’t marry"}
-{"find": "went on—‘‘Then", "replace": "went on—“Then"}
-{"find": "bear\n\nit any longer", "replace": "bear it any longer"}

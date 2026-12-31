@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 250]]"}
-{"find": "250 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "“Twas going", "replace": "“I was going"}
-{"find": "some time today.", "replace": "some time to-day."}
-{"find": "““Ye had better", "replace": "“Ye had better"}
-{"find": "Six precious souls, and all agog, To dash through thick and thin.", "replace": "<verse>\nSix precious souls, and all agog,\nTo dash through thick and thin.\n</verse>"}
-{"find": "along the coach\n\nroad, looking over an open reach of country,,", "replace": "along the coach road, looking over an open reach of country,"}

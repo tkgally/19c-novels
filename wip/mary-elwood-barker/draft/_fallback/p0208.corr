@@ -1,4 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 200]]"}
-{"find": "200 MARY ELWOOD.\n\nthe morning’s", "replace": "[[cont]] the morning’s"}
-{"find": "Maurice had come and would come", "replace": "Maurice <i>had</i> come and <i>would</i> come"}
-{"find": "as if\n\nthey had been", "replace": "as if they had been"}

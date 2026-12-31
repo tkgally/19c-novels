@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\n66 MARY ELWOOD.\n\n” and Maude went out of\n\nI have said, Mary; the room.", "replace": "[[page 66]]\n\n[[cont]] I have said, Mary;” and Maude went out of the room."}
-{"find": "”\n\n“T know what you mean,”", "replace": "“I know what you mean,”"}
-{"find": "‘“‘and I am", "replace": "“and I am"}
-{"find": "make me very unhappy.", "replace": "make <i>me</i> very unhappy."}
-{"find": "“T mean—well,", "replace": "“I mean—well,"}
-{"find": "‘‘but now —’", "replace": "“but now—”"}
-{"find": "““T don’t mean that.", "replace": "“I don’t mean that."}
-{"find": "‘‘Confound that", "replace": "“Confound that"}

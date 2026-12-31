@@ -1,5 +1,0 @@
-{"find": "[[page ?]]\n\n6 MARY ELWOOD.\n\ndent position", "replace": "[[page 6]]\n\n[[cont]] dent position"}
-{"find": "““T don’t care", "replace": "“I don’t care"}
-{"find": "and J am going", "replace": "and I am going"}
-{"find": "““Then you", "replace": "“Then you"}
-{"find": "“I shall speak about it,”", "replace": "“I <i>shall</i> speak about it,”"}

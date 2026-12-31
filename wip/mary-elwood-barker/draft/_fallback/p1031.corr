@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 23]]"}
-{"find": "MARY ELWOOD. 23\n\ngo. I was", "replace": "[[cont]] go. I was"}
-{"find": "“T don't believe they are ‘¢hat sort of people. Itis", "replace": "“I don’t believe they are ‘<i>that</i> sort of people.’ It is"}
-{"find": "‘““Ts she able to teach at all?”’", "replace": "“Is she able to teach at all?”"}
-{"find": "than I am,’ added", "replace": "than I am,” added"}
-{"find": "try;”’ and went on, ‘I wonder\n\nif it would be nice to have Mary 2?”", "replace": "try;” and went on, “I wonder if it would be nice to have Mary?”"}

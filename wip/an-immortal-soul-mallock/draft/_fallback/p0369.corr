@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 360]]"}
-{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
-{"find": "saying, “‘since", "replace": "[[cont]] saying, “since"}
-{"find": "low, tich tone:", "replace": "low, rich tone:"}
-{"find": "“Lord, when place and space Are not, and the skies Hold no worlds, and eyes\n\nCease to obscure Thy face—’", "replace": "<verse>\n“‘Lord, when place and space\nAre not, and the skies\nHold no worlds, and eyes\nCease to obscure Thy face—’\n</verse>"}
-{"find": "I remember it all,’’ he", "replace": "[[cont]] I remember it all,” he"}
-{"find": "\n\n360", "replace": ""}

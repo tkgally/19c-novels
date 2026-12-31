@@ -8262,9 +8262,11 @@
    "images": 488,
    "setting": "England",
    "period": "Edwardian era",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English novel by W. H. Mallock (New York and London: Harper & Brothers, 1908). Complete Cornell University Library scan on IA (cu31924013433614: 488 leaves, _jp2.zip 220.7 MB, _scandata.xml and _djvu.txt present; ends 'THE END'). Not in Project Gutenberg (pg_catalog.csv; only mentioned inside #30823 Memoirs of Life and Literature), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL2340826W / OL11110081W record 1908/1911 editions; OL8515679W is Kessinger Publishing (2006/2007) and OL41568766W is CreateSpace (2017). Web search shows only Kessinger, CreateSpace, and Leopold Classic Library POD scan facsimiles; no free digital reading edition and no real post-1914 print edition. Pre-1914 satisfies public domain (William Hurrell Mallock, 1849–1923).",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "henrietta-countess-osenvor-vergy",
@@ -8390,9 +8392,11 @@
    "images": 576,
    "setting": "England",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English novel in two volumes (London: Remington & Co., 1884). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scans for both volumes (vol. 1: 298 leaves, 360 ppi; vol. 2: 278 leaves, 360 ppi, ends 'THE END.'; _jp2.zip, _scandata.xml, and _djvu.txt present for both). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: larger-faith-coulter: 0.02% (10/64500 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('He never said nowt about sellin' 'Mary Elwood') found no free digital reading edition. Open Library OL43673057W / OL12231484W list only 1884 Remington editions; web search shows only facsimile POD reprints, no real post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "wildersmoor-antrobus",

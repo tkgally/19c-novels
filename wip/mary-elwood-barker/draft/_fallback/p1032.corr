@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 24]]"}
-{"find": "24 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "‘She might", "replace": "“She might"}
-{"find": "7’ est ce pas, Maman /”’", "replace": "<i>n’est ce pas, Maman?</i>”"}
-{"find": "“Tt is something,’ admitted", "replace": "“It is something,” admitted"}
-{"find": "‘‘She would make", "replace": "“She would make"}
-{"find": "Don't have her", "replace": "Don’t have her"}

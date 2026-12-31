@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 142]]"}
-{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
-{"find": "they should go", "replace": "[[cont]] they should go"}
-{"find": "Mr. Barton’s Secret Way,", "replace": "Mr. Barton’s <i>Secret Way</i>,"}
-{"find": "“Even the material", "replace": "<blockquote>\n“Even the material"}
-{"find": "science studies has —for", "replace": "science studies has—for"}
-{"find": "is satisfied.”", "replace": "is satisfied.”\n</blockquote>"}
-{"find": "\n\n142", "replace": ""}

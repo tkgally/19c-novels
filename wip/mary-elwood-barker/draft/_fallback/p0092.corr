@@ -1,9 +1,0 @@
-{"find": "[[page ?]]\n\n84 MARY ELWOOD.", "replace": "[[page 84]]"}
-{"find": "\n\na father-confessor", "replace": "\n\n[[cont]] a father-confessor"}
-{"find": "égozste", "replace": "<i>égoïste</i>"}
-{"find": "nothing I must do.", "replace": "nothing I <i>must</i> do."}
-{"find": "Thad a fit", "replace": "I had a fit"}
-{"find": "I havn't a fit", "replace": "I havn’t a fit"}
-{"find": "‘Yesterday", "replace": "“Yesterday"}
-{"find": "waterhens—nod", "replace": "water-hens—nod"}
-{"find": "and\n\none says,", "replace": "and one says,"}

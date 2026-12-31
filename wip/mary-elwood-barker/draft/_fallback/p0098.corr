@@ -1,8 +1,0 @@
-{"find": "[[page ?]]\n\ngo MARY ELWOOD.\n\n", "replace": "[[page 90]]\n\n"}
-{"find": "You are going to be at home, aren't you?”", "replace": "You <i>are</i> going to be at home, aren’t you?”"}
-{"find": "“Tam not going", "replace": "“I am not going"}
-{"find": "Forrest at lasts?", "replace": "Forrest at last?”"}
-{"find": "““Mamma has been", "replace": "“Mamma has been"}
-{"find": "““Where was there", "replace": "“Where was there"}
-{"find": "upon him, ‘I do trust", "replace": "upon him, “I do trust"}
-{"find": "“Tt would be a very natural mistake, when\n\nI find", "replace": "“It would be a very natural mistake, when I find"}

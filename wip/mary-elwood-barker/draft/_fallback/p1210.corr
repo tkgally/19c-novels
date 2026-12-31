@@ -1,4 +1,0 @@
-{"find": "[[page ?]]\n\n202 MARY ELWOOD.\n\nMy sister", "replace": "[[page 202]]\n\n[[cont]] My sister"}
-{"find": "‘““T will,” replied", "replace": "“I will,” replied"}
-{"find": "““Orres? Yes. Isn't he", "replace": "“Orres? Yes. Isn’t he"}
-{"find": "He turned very\n\nred, and,", "replace": "He turned very red, and,"}

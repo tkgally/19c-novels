@@ -1,0 +1,88 @@
+{
+  "id": "an-immortal-soul-mallock",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "An Immortal Soul",
+  "subtitle": "A Novel",
+  "short_title": "An Immortal Soul",
+  "authors": [
+    {
+      "name": "W. H. Mallock",
+      "sort": "Mallock, W. H.",
+      "born": 1849,
+      "died": 1923
+    }
+  ],
+  "place": "New York and London",
+  "publisher": "Harper & Brothers",
+  "year": 1908,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "England",
+  "period": "Edwardian era",
+  "subjects": [
+    "double personality",
+    "religion and science",
+    "English seaside society"
+  ],
+  "summary": "At the English seaside resort of Southquay, the devout young Miss Nest Vivian prepares for confirmation under the earnest Anglo-Catholic clergyman Mr. Theophilus Barton, while the parliamentary candidate Sir Rawlin Stantor takes an interest in her. After a thunderstorm, Nest collapses and is placed under the care of the skeptical physician Dr. Gustav Thistlewood, who has lectured on the new psychology. Her aunt, Lady Susannah Lipscombe, later welcomes a rough-mannered cousin, Enid Wynn, to Cliff’s End. Through letters, photographs, and a bioscope demonstration, Dr. Thistlewood shows Mr. Barton that Nest Vivian and Enid Wynn are alternating personalities of one woman, forcing the clergyman to confront modern scientific theories of the soul.",
+  "source": {
+    "ia_identifier": "cu31924013433614",
+    "contributor": "Cornell University Library",
+    "hidden_leaves": []
+  },
+  "omitted_from_reading": "The half-title, the copyright page, and the blank versos are in the JSON only.",
+  "keep_hyphens": [
+    "p0108"
+  ],
+  "notes_on_text": [
+    "Because 438 of the 478 transcribed leaves (p0031–p0483, excluding a few pages) triggered an automated recitation filter during direct drafting, their primary drafts were produced by local Tesseract OCR with Gemini Pro JSONL corrections against the page scans (tools/ocr_fallback.py), then proofread independently by Gemini Flash with blind Gemini Pro adjudication of disagreements.",
+    "On printed p. 442 (leaf p0451), the right edge of the scan clips the final one to three characters of most lines; the missing letters and punctuation are restored as [[supplied …]] notes in the JSON and rendered in square brackets in the reading editions.",
+    "The printed reading “ag-ging” on p. 278 (leaf p0287) and the trailing quote marks “here?”’” on p. 389 (leaf p0398) are retained as printed; 13 unmistakable compositor errors (e.g., “opthalmia” → “ophthalmia”, “Calton” → “Carlton”, “Dr. Barton” → “Mr. Barton”, “non-comformists” → “non-conformists”, and stray punctuation) are marked with [[corr]] tags."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0006",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0007",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0010",
+      "kind": "part",
+      "title": "Book I"
+    },
+    {
+      "at": "p0096",
+      "kind": "part",
+      "title": "Book II"
+    },
+    {
+      "at": "p0246",
+      "kind": "part",
+      "title": "Book III"
+    },
+    {
+      "at": "p0356",
+      "kind": "part",
+      "title": "Book IV"
+    }
+  ]
+}

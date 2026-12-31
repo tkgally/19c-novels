@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 207]]"}
-{"find": "MARY ELWOOD. 207\n\nand set to", "replace": "[[cont]] and set to"}
-{"find": "twaddle.\n\nIt began —\n\nWe are born; we laugh; we weep; We love; we droop; we die!\n\nAh! wherefore do we laugh or weep? Why do we live or die?\n\nand ended —\n\nOh! Life, is all thy song, Endure, and—die?", "replace": "twaddle. It began—\n\n<verse>\nWe are born; we laugh; we weep;\nWe love; we droop; we die!\nAh! wherefore do we laugh or weep?\nWhy do we live or die?\n</verse>\n\nand ended—\n\n<verse>\nOh! Life, is all thy song,\nEndure, and—die?\n</verse>"}
-{"find": "‘You should follow it with —\n\nTell me not in mournful numbers, Life is but an empty dream,\n\nLife is real, life is earnest,\n\nAnd the grave is not its goal.”", "replace": "“You should follow it with—\n\n<verse>\nTell me not in mournful numbers,\nLife is but an empty dream,\nLife is real, life is earnest,\nAnd the grave is not its goal.”\n</verse>"}
-{"find": "answered irresponsively —", "replace": "answered irresponsively—"}

@@ -1,9 +1,0 @@
-{"find": "[[page ?]]\n\n70 MARY ELWOOD.\n\nMary kissed", "replace": "[[page 70]]\n\nMary kissed"}
-{"find": "““Now can we", "replace": "“Now can we"}
-{"find": "“Tsn’t it German", "replace": "“Isn’t it German"}
-{"find": "We've got to", "replace": "We’ve got to"}
-{"find": "‘‘Another day, darling. Bring the ‘Fungfrau, please. Do you remember we got to the ‘Zebe Wohl,’", "replace": "“Another day, darling. Bring the ‘<i>Jungfrau</i>,’ please. Do you remember we got to the ‘<i>Lebe Wohl</i>,’"}
-{"find": "“T wonder if", "replace": "“I wonder if"}
-{"find": "‘Nobody likes", "replace": "“Nobody likes"}
-{"find": "“T don’t; and oh!", "replace": "“I don’t; and oh!"}
-{"find": "asked Alice,\n\nwith a twinge", "replace": "asked Alice, with a twinge"}

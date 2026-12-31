@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 40]]"}
-{"find": "40 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "‘““T didn’t care", "replace": "“I didn’t care"}
-{"find": "‘Pray don’t,”", "replace": "“Pray don’t,”"}
-{"find": "‘If you are pleased, it, is", "replace": "“If you are pleased, it is"}
-{"find": "““T have come", "replace": "“I have come"}
-{"find": "atmosphere\n\nof freedom,", "replace": "atmosphere of freedom,"}

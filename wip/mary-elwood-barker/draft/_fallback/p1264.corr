@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 256]]"}
-{"find": "256 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "she ought to know.", "replace": "[[cont]] she ought to know."}
-{"find": "manlooked.", "replace": "man looked."}
-{"find": "‘Ah, he’s", "replace": "“Ah, he’s"}
-{"find": "goodlivin’", "replace": "good-livin’"}
-{"find": "sae _ beeutiful!\n\nangels,’ and ye’d have said from her face that\n\nand, ‘Oh!’ says she, ‘I see the", "replace": "sae beeutiful!—and, ‘Oh!’ says she, ‘I see the angels,’ and ye’d have said from her face that"}

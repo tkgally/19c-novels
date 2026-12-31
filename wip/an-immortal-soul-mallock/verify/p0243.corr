@@ -1,6 +1,0 @@
-{"find": "[[page 234]]\n\n“There are,", "replace": "[[page 234]]\n\n<blockquote>\n“There are,"}
-{"find": "alter these.”\n\nThe first effect", "replace": "alter these.”\n</blockquote>\n\nThe first effect"}
-{"find": "He wrote:\n\n“If I have to wait", "replace": "He wrote:\n\n<blockquote>\n“If I have to wait"}
-{"find": "my hopes.”\n\nThe letter did not", "replace": "my hopes.”\n</blockquote>\n\nThe letter did not"}
-{"find": "It ran:\n\n“D<sc>ear</sc>", "replace": "It ran:\n\n<blockquote>\n“D<sc>ear</sc>"}
-{"find": "no question of\n", "replace": "no question of\n</blockquote>\n"}

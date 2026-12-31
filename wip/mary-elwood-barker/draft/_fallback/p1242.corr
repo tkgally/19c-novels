@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 234]]"}
-{"find": "234 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "he said, jerking", "replace": "[[cont]] he said, jerking"}
-{"find": "tone: of strong", "replace": "tone of strong"}
-{"find": "‘‘You know until", "replace": "“You know until"}
-{"find": "but it’s 70 good,", "replace": "but it’s <i>no</i> good,"}
-{"find": "be inthe house", "replace": "be in the house"}
-{"find": "ican understand sit, esaldirnliwinea tremulous voice. ‘“‘It is very hard.”", "replace": "“I can understand it,” said Alf, in a tremulous voice. “It is very hard.”"}
-{"find": "his\n\nown trouble", "replace": "his own trouble"}

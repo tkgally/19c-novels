@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 41]]"}
-{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
-{"find": "man, thought Sir", "replace": "[[cont]]man, thought Sir"}
-{"find": "the Landed Gentry,", "replace": "the <i>Landed Gentry</i>,"}
-{"find": "the Biographical Annual proceeded", "replace": "the <i>Biographical Annual</i> proceeded"}
-{"find": "“Barton, Theophilus,", "replace": "<blockquote>\n“Barton, Theophilus,"}
-{"find": "Author of Our Lady in Byzantine Art, The Liturgy of the Church of Edessa, The Farce of. Scientific Scepticism, A History of the Pointed Arch, The Redeemer in Ancient Prophecy, The Immanence of Catholic Unity, The ice an Pilgrimage; or, Notes on Christian Mysticism.”", "replace": "Author of <i>Our Lady in Byzantine Art</i>, <i>The Liturgy of the Church of Edessa</i>, <i>The Farce of Scientific Scepticism</i>, <i>A History of the Pointed Arch</i>, <i>The Redeemer in Ancient Prophecy</i>, <i>The Immanence of Catholic Unity</i>, <i>The Uncompanioned Pilgrimage</i>; or, <i>Notes on Christian Mysticism</i>.”\n</blockquote>"}
-{"find": "\n\n4I", "replace": ""}

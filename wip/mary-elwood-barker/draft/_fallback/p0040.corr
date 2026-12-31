@@ -1,4 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 32]]"}
-{"find": "32 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "home the name of ‘“Miss", "replace": "[[cont]] home the name of “Miss"}
-{"find": "House, and\n\nthe long schoolroom", "replace": "House, and the long schoolroom"}

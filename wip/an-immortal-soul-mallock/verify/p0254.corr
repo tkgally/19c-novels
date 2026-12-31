@@ -1,2 +1,0 @@
-{"find": "He wrote:\n\n“All our", "replace": "He wrote:\n\n<blockquote>\n“All our"}
-{"find": "not authorized\n", "replace": "not authorized\n</blockquote>\n"}

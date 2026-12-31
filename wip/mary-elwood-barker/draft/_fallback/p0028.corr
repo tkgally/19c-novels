@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 20]]"}
-{"find": "20 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "Maurice is here;", "replace": "[[cont]] Maurice is here;"}
-{"find": "my side,’ said", "replace": "my side,” said"}
-{"find": "She'll explode", "replace": "She’ll explode"}
-{"find": "nothith” —lisped", "replace": "nothith”—lisped"}
-{"find": "calls you dynamite,", "replace": "calls <i>you</i> dynamite,"}
-{"find": "‘“Where’s Mary?”", "replace": "“Where’s Mary?”"}
-{"find": "turning\n\nround.", "replace": "turning round."}

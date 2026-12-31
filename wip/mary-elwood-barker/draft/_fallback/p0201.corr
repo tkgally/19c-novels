@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 193]]"}
-{"find": "MARY ELWOOD. 193\n\n", "replace": ""}
-{"find": "“But suppose she said —‘No, I won’t be\n\n)\n\nyours?’”’ suggested Mary. “Then I say\n\nworth having,’\n\n““We shall see when the time comes.”\n\n‘I don’t suppose you’d be\n\nand cut my sticks.”", "replace": "“But suppose she said—‘No, I won’t be yours?’” suggested Mary.\n\n“Then I say—‘I don’t suppose you’d be worth having,’ and cut my sticks.”\n\n“We shall see when the time comes.”"}
-{"find": "well, she. “supposed", "replace": "well, she “supposed"}
-{"find": "and Tom: saw nothing", "replace": "and Tom saw nothing"}
-{"find": "But when the:\n\nROE O;", "replace": "But when the"}

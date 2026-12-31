@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 247]]"}
-{"find": "MARY ELWOOD. 247\n\n", "replace": ""}
-{"find": "my consent. I", "replace": "[[cont]] my consent. I"}
-{"find": "‘“T think it", "replace": "“I think it"}
-{"find": "‘No; you are", "replace": "“No; you are"}
-{"find": "But,’ continued", "replace": "But,” continued"}
-{"find": "‘‘I am free", "replace": "“I am free"}
-{"find": "Humphrey\n\nwas just", "replace": "Humphrey was just"}

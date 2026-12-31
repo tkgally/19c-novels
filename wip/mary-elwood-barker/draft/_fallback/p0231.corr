@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 223]]"}
-{"find": "MARY ELWOOD. 223\n\nI wonder", "replace": "[[cont]] I wonder"}
-{"find": "her arms— “the moon", "replace": "her arms—“the moon"}
-{"find": "‘You seem to live", "replace": "“You seem to live"}
-{"find": "the present— well,", "replace": "the present—well,"}
-{"find": "‘Ah, but to-morrow", "replace": "“Ah, but to-morrow"}
-{"find": "present zs unsatisfactory", "replace": "present <i>is</i> unsatisfactory"}
-{"find": "Let me\n\ncheat myself", "replace": "Let me cheat myself"}

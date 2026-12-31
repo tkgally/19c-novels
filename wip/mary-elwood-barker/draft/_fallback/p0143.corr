@@ -1,7 +1,0 @@
-{"find": "[[page ?]]\n\nMARY ELWOOD. 15\n\n", "replace": "[[page 135]]\n\n"}
-{"find": "““T must take", "replace": "“I must take"}
-{"find": "“Tt wouldn’t be", "replace": "“It wouldn’t be"}
-{"find": "ear; “‘it’s a", "replace": "ear; “it’s a"}
-{"find": "“T don’t mind", "replace": "“I don’t mind"}
-{"find": "But ‘the brute”", "replace": "But “the brute”"}
-{"find": "Mary ‘“Waif,”", "replace": "Mary “Waif,”"}

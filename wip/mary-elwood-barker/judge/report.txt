@@ -1,6 +1,0 @@
-judge gemini-pro: 10 spots on 9 pages: {'draft': 4, 'verified': 6}
-p0038 #1 [draft, sure: high] draft 'can fall upon a home' | verified 'can fall on a home' | judge reads 'can fall upon a home'
-p0092 #2 [draft, sure: high] draft 'now I havn’t a fit' | verified 'now I haven’t a fit' | judge reads 'now I havn’t a fit'
-p0110 #1 [draft, sure: low] draft 'stayed in-doors, and' | verified 'stayed indoors, and' | judge reads 'stayed in-doors, and'
-p0204 #1 [verified, sure: medium] draft 'with him!” cried Alf' | verified 'with him!’ cried Alf' | judge reads 'with him!’ cried Alf'
-p1107 #1 [draft, sure: medium] draft ' a few yards,' | verified ' a few yards.' | judge reads ' a few yards,'

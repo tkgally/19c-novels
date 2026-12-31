@@ -1,6 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 42]]"}
-{"find": "42 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "‘What are you", "replace": "“What are you"}
-{"find": "“Then we'll all", "replace": "“Then we’ll all"}
-{"find": "“Tt zs jolly", "replace": "“It <i>is</i> jolly"}
-{"find": "Squcezen | Lets be on”", "replace": "squeeze. “Let’s be off.”"}

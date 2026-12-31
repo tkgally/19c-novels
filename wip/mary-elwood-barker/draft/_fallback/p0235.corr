@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 227]]"}
-{"find": "MARY ELWOOD. 227\n\n", "replace": ""}
-{"find": "“‘T am sorry you", "replace": "“I am sorry you"}
-{"find": "to satisfy you, I dare", "replace": "to satisfy <i>you</i>, I dare"}
-{"find": "‘No, it is not,”", "replace": "“No, it is not,”"}
-{"find": "though | allow I was", "replace": "though I allow I was"}
-{"find": "dislike me” —", "replace": "dislike me”—"}
-{"find": "‘He doesn’t |!”", "replace": "“He doesn’t!”"}
-{"find": "think mea horror,", "replace": "think me a horror,"}

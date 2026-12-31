@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 118]]"}
-{"find": "118 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "ventured to return", "replace": "[[cont]] ventured to return"}
-{"find": "“Have | been ill?”", "replace": "“Have I been ill?”"}
-{"find": "now, | hope.”", "replace": "now, I hope.”"}
-{"find": "‘““T want to get well,” replied Mary, slowly,\n\n‘because I have been such a trouble to you\n\nall. Now I want to be thing—” She could not think of the word. ‘“A comfort,” supplied Alf.\n\nyou know—the other", "replace": "“I want to get well,” replied Mary, slowly, “because I have been such a trouble to you all. Now I want to be—you know—the other thing—” She could not think of the word.\n\n“A comfort,” supplied Alf."}
-{"find": "‘“‘T want to tell you about it—all of you— no, not Effie, because—because—”’", "replace": "“I want to tell you about it—all of you—no, not Effie, because—because—”"}
-{"find": "‘To-morrow then?”", "replace": "“To-morrow then?”"}

@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 154]]"}
-{"find": "154 MARY ELWOOD.\n\n", "replace": ""}
-{"find": "wish I wasn’t sucha goose,”\n\nsaid poor Mary,", "replace": "[[cont]] wish I wasn’t such a goose,” said poor Mary,"}
-{"find": "tones —", "replace": "tones—"}
-{"find": "I do like you;", "replace": "I <i>do</i> like you;"}
-{"find": "“T see.", "replace": "“I see."}
-{"find": "Mrs.\n\nElwood", "replace": "Mrs. Elwood"}

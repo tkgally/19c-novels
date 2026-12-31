@@ -1,5 +1,0 @@
-{"find": "(Clebe INI INU,", "replace": "# Chapter III."}
-{"find": "In all thy humours, whether grave or mellow, Thou’rt such a touchy, testy, pleasant fellow,\n\nHast so much wit, and mirth, and spleen about thee, That there’s no living with thee, or without thee.", "replace": "<verse>\nIn all thy humours, whether grave or mellow,\nThou’rt such a touchy, testy, pleasant fellow,\nHast so much wit, and mirth, and spleen about thee,\nThat there’s no living with thee, or without thee.\n</verse>"}
-{"find": "“HERE you are,", "replace": "“H<sc>ere</sc> you are,"}
-{"find": "arm-chair, half-\n\n1”? “Come and\n\nway through ‘Westward Ho play cricket.”", "replace": "arm-chair, half-way through “Westward Ho!” “Come and play cricket.”"}
-{"find": "‘Don’t begin", "replace": "“Don’t begin"}

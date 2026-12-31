@@ -1,9 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 123]]"}
-{"find": "MARY ELWOOD. 123\n\n", "replace": ""}
-{"find": "fingers in his curls,", "replace": "[[cont]] fingers in his curls,"}
-{"find": "curls, ‘‘you know", "replace": "curls, “you know"}
-{"find": "you'll miss", "replace": "you’ll miss"}
-{"find": "“Allright. I can’t afford to dothat. Goodbye,", "replace": "“All right. I can’t afford to do that. Good-bye,"}
-{"find": "““How good", "replace": "“How good"}
-{"find": "simile. ‘‘How could", "replace": "simile. “How could"}
-{"find": "and looked\n\nstraight before her,", "replace": "and looked straight before her,"}
