@@ -7886,11 +7886,13 @@
    "volumes": 1,
    "ia": "inshadowofislam00vaka",
    "images": 356,
-   "status": "in progress",
+   "status": "published",
    "setting": "Constantinople, Ottoman Empire",
    "period": "Early 20th century",
    "eligibility": "Checked 2026-12-30: IA scan inshadowofislam00vaka (Boston Public Library, 356 leaves, 360 ppi, _jp2.zip 169.4 MB + _scandata.xml, Boston and New York: Houghton Mifflin Company, 1911) verified complete through 'THE END' and Riverside Press colophon (followed by publisher advertisements). Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, and quoted-phrase web search ('wished to see some other man encounter her brain'): no free digital reading edition. Open Library OL845665W / OL10616692W / OL37664086W: only POD scan replicas after 1914 (Creative Media Partners 2023, Leopold Classic Library), no reset post-1914 print edition. English novel, pre-1914 satisfies public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "king-of-the-peak-bennet",

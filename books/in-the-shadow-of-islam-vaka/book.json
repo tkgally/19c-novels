@@ -1,0 +1,98 @@
+{
+  "id": "in-the-shadow-of-islam-vaka",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "In the Shadow of Islam",
+  "subtitle": "",
+  "short_title": "In the Shadow of Islam",
+  "authors": [
+    {
+      "name": "Demetra Vaka",
+      "sort": "Vaka, Demetra",
+      "born": 1877,
+      "died": 1946
+    }
+  ],
+  "place": "Boston and New York",
+  "publisher": "Houghton Mifflin Company",
+  "year": 1911,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Constantinople, Ottoman Empire",
+  "period": "Early 20th century",
+  "subjects": [
+    "Constantinople",
+    "Ottoman Empire",
+    "Young Turks",
+    "Greeks",
+    "Albanians"
+  ],
+  "summary": "A young American woman, Millicent Grey, arrives in Constantinople shortly before the Young Turk revolution of 1908. Drawn into the household of her Greek friend Elpis Paparigopoulos, she becomes entangled in the political and personal ambitions of Orkhan Effendi, a Turkish revolutionary leader, and witnesses the rivalries among Greeks, Armenians, Albanians, and Turks under the declining rule of Sultan Abdul Hamid. Published in 1911 by Demetra Vaka (Mrs. Kenneth-Brown), with four illustrations by E. Pollak-Ottendorff.",
+  "source": {
+    "ia_identifier": "inshadowofislam00vaka",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [
+      0,
+      11,
+      12,
+      355
+    ]
+  },
+  "omitted_from_reading": "The half-title, the copyright page, the printed table of contents, the list of illustrations, the Riverside Press colophon, and the publisher’s advertisements are in the JSON only (advertisements omitted from transcription).",
+  "notes_on_text": [
+    "Transcribed from the Boston Public Library copy at the Internet Archive (inshadowofislam00vaka), with four plates by E. Pollak-Ottendorff.",
+    "Because direct drafting hit automated recitation filters after the opening pages, 303 leaves (p0029–p0342, excluding direct-drafted p0039–p0043 and the plates and blanks) used local Tesseract OCR with Gemini Pro JSONL corrections against the scan, followed by independent Gemini Flash proofreading on every page, blind Gemini Pro judging of disagreements, and scan-crop checks."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "frontispiece": "p0010-1",
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title"
+    },
+    {
+      "at": "p0010",
+      "kind": "front",
+      "reading": false,
+      "title": "Frontispiece"
+    },
+    {
+      "at": "p0013",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0014",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0015",
+      "kind": "dedication"
+    },
+    {
+      "at": "p0017",
+      "kind": "contents"
+    },
+    {
+      "at": "p0019",
+      "kind": "front",
+      "reading": false,
+      "title": "Illustrations"
+    },
+    {
+      "at": "p0342",
+      "kind": "back",
+      "reading": false,
+      "title": "Colophon"
+    }
+  ]
+}
