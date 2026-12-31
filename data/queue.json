@@ -8142,8 +8142,9 @@
    "images": 564,
    "setting": "England and Wales",
    "period": "Late 18th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-31: English novel in two volumes by Mrs. E. M. Foster (London: Minerva-Press, for William Lane, 1800). Complete IA scans for both volumes (bim_eighteenth-century_frederic-caroline-or-_foster-e-m_1800_1: 263 leaves, _jp2.zip 891.3 MB, ends 'END OF VOL. I.'; _2: 301 leaves, _jp2.zip 872.6 MB, ends 'FINIS.'; _scandata.xml and _djvu.txt present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL32888304W / OL8684991W record 1800 editions; OL27045872W is a 2018 Gale ECCO Print Editions POD facsimile. Web search shows no free digital reading edition and no real post-1914 print edition. Pre-1914 satisfies public domain."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-31: English novel in two volumes by Mrs. E. M. Foster (London: Minerva-Press, for William Lane, 1800). Complete IA scans for both volumes (bim_eighteenth-century_frederic-caroline-or-_foster-e-m_1800_1: 263 leaves, _jp2.zip 891.3 MB, ends 'END OF VOL. I.'; _2: 301 leaves, _jp2.zip 872.6 MB, ends 'FINIS.'; _scandata.xml and _djvu.txt present for both). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL32888304W / OL8684991W record 1800 editions; OL27045872W is a 2018 Gale ECCO Print Editions POD facsimile. Web search shows no free digital reading edition and no real post-1914 print edition. Pre-1914 satisfies public domain.",
+   "started": "2026-12-31"
   },
   {
    "slug": "rhoda-lewis",
@@ -8288,8 +8289,9 @@
    "images": 500,
    "setting": "England",
    "period": "18th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-31: English epistolary sentimental novel in two volumes (London: J. Roson, 1770). Complete IA scans for both volumes (vol. 1: 239 leaves, 800 ppi, _jp2.zip 992.2 MB; vol. 2: 261 leaves, 800 ppi, _jp2.zip 1109.3 MB, ends with closing letter 'I am, Madam, You...'; _scandata.xml and _djvu.txt present for both). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: betty-standish-anderson: 0.00% (1/46256 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('indifference is an injury to virtue' 'Henrietta') found no free digital reading edition. Open Library OL10311738W lists 1770/Harrison editions; OL24832708W is a 2018 Gale ECCO Print Editions POD facsimile; web search shows only HardPress/Gale POD reprints, no real post-1914 print edition. Pre-1914 satisfies public domain."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-31: English epistolary sentimental novel in two volumes (London: J. Roson, 1770). Complete IA scans for both volumes (vol. 1: 239 leaves, 800 ppi, _jp2.zip 992.2 MB; vol. 2: 261 leaves, 800 ppi, _jp2.zip 1109.3 MB, ends with closing letter 'I am, Madam, You...'; _scandata.xml and _djvu.txt present for both). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: betty-standish-anderson: 0.00% (1/46256 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('indifference is an injury to virtue' 'Henrietta') found no free digital reading edition. Open Library OL10311738W lists 1770/Harrison editions; OL24832708W is a 2018 Gale ECCO Print Editions POD facsimile; web search shows only HardPress/Gale POD reprints, no real post-1914 print edition. Pre-1914 satisfies public domain.",
+   "started": "2026-12-31"
   },
   {
    "slug": "brambletye-house-smith",
@@ -8422,8 +8424,9 @@
    "images": 870,
    "setting": "Lancashire, England",
    "period": "Late 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-31: English moorland mystery novel in three volumes (London: R. Bentley & Son, 1895). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scans for all three volumes (vol. 1: 276 leaves, 360 ppi, ends 'END OF VOL. I.'; vol. 2: 296 leaves, 360 ppi, ends 'END OF VOL. II.'; vol. 3: 298 leaves, 360 ppi, ends 'THE END.' before publisher ads; _jp2.zip, _scandata.xml, and _djvu.txt present for all). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: brandon-tiffany: 0.01% (8/84286 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('She will give a rival every possible chance, from sheer pride' 'Wildersmoor') found no free digital reading edition (NDLI only mirrors a scan PDF of the 1901 Putnam ed.). Open Library OL31285835W lists 1895 Bentley and Chatto & Windus editions; web search shows only Hansebooks/POD reprints, no real post-1914 print edition. Pre-1914 satisfies public domain."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-31: English moorland mystery novel in three volumes (London: R. Bentley & Son, 1895). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scans for all three volumes (vol. 1: 276 leaves, 360 ppi, ends 'END OF VOL. I.'; vol. 2: 296 leaves, 360 ppi, ends 'END OF VOL. II.'; vol. 3: 298 leaves, 360 ppi, ends 'THE END.' before publisher ads; _jp2.zip, _scandata.xml, and _djvu.txt present for all). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: brandon-tiffany: 0.01% (8/84286 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('She will give a rival every possible chance, from sheer pride' 'Wildersmoor') found no free digital reading edition (NDLI only mirrors a scan PDF of the 1901 Putnam ed.). Open Library OL31285835W lists 1895 Bentley and Chatto & Windus editions; web search shows only Hansebooks/POD reprints, no real post-1914 print edition. Pre-1914 satisfies public domain.",
+   "started": "2026-12-31"
   },
   {
    "slug": "white-magic-bodkin",
@@ -8435,8 +8438,9 @@
    "images": 418,
    "setting": "Ireland",
    "period": "Late 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-31: Irish/English novel in one volume (London: Chapman and Hall, 1897). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scan (418 leaves, 360 ppi, _jp2.zip 124.7 MB, ends 'THE END'; _scandata.xml and _djvu.txt present). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: grain-of-madness-churchill: 0.04% (23/55687 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource (listed on Author:Matthias_McDonnell_Bodkin as plain unlinked text, not transcribed); quoted-phrase web search ('Who knows what ructions may be ruz in Knockmachree') found no free digital reading edition. No post-1914 print edition found on Open Library or web search. Pre-1914 satisfies public domain."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-31: Irish/English novel in one volume (London: Chapman and Hall, 1897). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scan (418 leaves, 360 ppi, _jp2.zip 124.7 MB, ends 'THE END'; _scandata.xml and _djvu.txt present). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: grain-of-madness-churchill: 0.04% (23/55687 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource (listed on Author:Matthias_McDonnell_Bodkin as plain unlinked text, not transcribed); quoted-phrase web search ('Who knows what ructions may be ruz in Knockmachree') found no free digital reading edition. No post-1914 print edition found on Open Library or web search. Pre-1914 satisfies public domain.",
+   "started": "2026-12-31"
   },
   {
    "slug": "dot-zimmerman",
@@ -8448,8 +8452,9 @@
    "images": 276,
    "setting": "United States",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-31: American novel in one volume (Baltimore: Press of Meyer & Thalheimer, 1909). Complete Christ Lutheran Church IA scan (276 leaves, 360 ppi, _jp2.zip 80.9 MB, ends 'our noble Dot.' before advance comments; _scandata.xml and _djvu.txt present). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: elizabeth-crane-curtis: 0.02% (6/36247 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('slipped into a kimono, and sitting down in the rocker, began to think of his proposal') found no free digital reading edition. Open Library OL7589005W lists only 1909 Press of Meyer & Thalheimer editions; no post-1914 print edition found. Pre-1914 satisfies public domain."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-31: American novel in one volume (Baltimore: Press of Meyer & Thalheimer, 1909). Complete Christ Lutheran Church IA scan (276 leaves, 360 ppi, _jp2.zip 80.9 MB, ends 'our noble Dot.' before advance comments; _scandata.xml and _djvu.txt present). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: elizabeth-crane-curtis: 0.02% (6/36247 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('slipped into a kimono, and sitting down in the rocker, began to think of his proposal') found no free digital reading edition. Open Library OL7589005W lists only 1909 Press of Meyer & Thalheimer editions; no post-1914 print edition found. Pre-1914 satisfies public domain.",
+   "started": "2026-12-31"
   }
  ],
  "rejected": [
