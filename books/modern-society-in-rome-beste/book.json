@@ -1,0 +1,355 @@
+{
+ "id": "modern-society-in-rome-beste",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Modern Society in Rome",
+ "subtitle": "A Novel",
+ "short_title": "Modern Society in Rome",
+ "authors": [
+  {
+   "name": "J. Richard Beste",
+   "sort": "Beste, J. Richard",
+   "born": 1806,
+   "died": 1885
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett, Publishers, Successors to Henry Colburn",
+ "year": 1856,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Rome and northern Italy",
+ "period": "1848–1849",
+ "subjects": [
+  "Rome",
+  "Italian unification",
+  "Roman Republic of 1849",
+  "British travelers",
+  "society"
+ ],
+ "summary": "Set in Rome and northern Italy between January 1848 and August 1849, this three-volume novel follows Mr. and Mrs. Middleton Agelthorpe, their daughter Mary, and their niece Caroline during a winter season shaped by political upheaval. As the couple introduces the two young women to Roman salons, religious ceremonies, and foreign visitors, they become acquainted with Roman nobles, diplomats, English travelers, and Italian nationalists, including Garibaldi. The narrative intertwines courtships and family decisions with the reforms and flight of Pius IX, the proclamation of the Roman Republic, the French siege of Rome, and the defeat of Piedmont. A short concluding essay, “The Future of Italy,” dated 15 April 1856, outlines the author’s views on Italian governance.",
+ "source": {
+  "ia_identifier": "modernsocietyinr00best",
+  "contributor": "Harry Ransom Center, University of Texas at Austin",
+  "hidden_leaves": [
+   0,
+   377
+  ],
+  "items": [
+   {
+    "ia_identifier": "modernsocietyinr00best",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     377
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "modernsocietyinr00best_0",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     349
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "modernsocietyinr00best_1",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     317
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-titles and title pages of Volumes II and III, the final printer’s colophon leaf of Volume III, and the four-page publisher’s advertisement for The Wabash at the end of Volume III are in the JSON only.",
+ "notes_on_text": [
+  "The Preface postscript (Volume I, p. vi) explains that while the book was in press, the author learned that Miss Porter had already published a novel titled Coming Out; he changed the title page to Modern Society in Rome, while leaving the drop-head titles and the running heads as “Coming Out: or The Siege of Rome.”",
+  "The title-page epigraph reads “one was liable to be killed in it” in Volume I and “one was likely to be killed in it” in Volumes II and III.",
+  "In Volume III, Chapter VIII (p. 185) is misprinted “CHAPTER VII.” in the original; it is corrected in this edition with an inline note.",
+  "In Volume III, p. 288, the footnote concerning the Lord Chancellor prints no inline asterisk marker in the body text; the reference is attached to “Lord ——,” in this edition."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p0013",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0038",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p0079",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p0110",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p0116",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p0152",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p0179",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p0203",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p0229",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p0259",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p0273",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p0290",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p0298",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p0327",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume II)"
+  },
+  {
+   "at": "p1009",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p1044",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p1054",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p1073",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p1105",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p1115",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p1123",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p1142",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p1167",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p1193",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p1229",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p1241",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p1255",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p1277",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p1294",
+   "kind": "chapter",
+   "title": "Chapter XV"
+  },
+  {
+   "at": "p1313",
+   "kind": "chapter",
+   "title": "Chapter XVI"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Front matter (Volume III)"
+  },
+  {
+   "at": "p2009",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p2033",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p2063",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p2090",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p2110",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p2141",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p2166",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p2193",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p2219",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p2236",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p2260",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p2273",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p2294",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p2297",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p2299",
+   "kind": "appendix",
+   "title": "The Future of Italy"
+  },
+  {
+   "at": "p2308",
+   "kind": "advertisements",
+   "reading": false,
+   "title": "Colophon and advertisements"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0013",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ],
+ "keep_hyphens": [
+  "p1159",
+  "p2068",
+  "p2137"
+ ]
+}

@@ -7962,9 +7962,11 @@
    "images": 1046,
    "setting": "Rome, Italy",
    "period": "1840s–1850s",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-30: original English novel published in 1856 (London: Hurst and Blackett, 3 vols., by John Richard Digby Beste, 1806–1885). Complete 360 ppi Harry Ransom Center / Wolff Collection scans on Internet Archive (WOLFF 473 v.1 modernsocietyinr00best: 378 leaves, _jp2.zip 104.1 MB; v.2 modernsocietyinr00best_0: 350 leaves, _jp2.zip 97.4 MB, ends 'END OF VOL. II.' + T. Richards colophon; v.3 modernsocietyinr00best_1: 318 leaves, _jp2.zip 90.4 MB, ends '15th April 1856. THE END.' + T. Richards colophon and publisher ad; _scandata.xml and _djvu.txt present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, English Wikisource (0 hits), or Penn Online Books Page (only unrelated Rome in the Nineteenth Century). Quoted-phrase web searches ('I wish all the people would die' 'Don Pasquino', 'The author of this Work reserves the right of Translation' 'Modern Society in Rome'): no free digital reading edition. Open Library OL1618780W / OL13131742W record only 1856 (Hurst and Blackett); web search shows only a Forgotten Books POD replica, no real post-1914 print edition. Pre-1914 satisfies public domain (J. Richard Beste, 1806–1885).",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "rector-of-oxbury-baynard",
