@@ -1,0 +1,135 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0146: …universal medi-|cine chest, the… (hyphen removed; check)
+            - hyphen join at p0183: …low as was com-|patible with ju… (hyphen removed; check)
+            - hyphen join at p0184: …lected the pro-|fligacy and cow… (hyphen removed; check)
+            - hyphen join at p0218: …exclaimed Dean-|house, impatien… (hyphen removed; check) — the book prints “dean-house” elsewhere: keep_hyphens?
+            - hyphen join at p0327: …of that letter-|carrier, and wi… (hyphen removed; check) — the book prints “letter-carrier” elsewhere: keep_hyphens?
+            - (and 29 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (47)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0028: unclosed “ (next block does not continue quotation): '“Ay,” said Sprot, “and so does the poor folk in the village.'
+            - p0030: unclosed “ (next block does not continue quotation): '“That I cannot, then,” said the poet, now full of his own im'
+            - p0078: unclosed “ (next block does not continue quotation): '“My dear Miss,” replied the gentleman, “songs cannot be couc'
+            - p0103: closing ” with no opening “: '“Oh, surely, my dear, surely,” replied Master Cauldwell, I s'
+            - p0106: closing ” with no opening “: 'Alas, alas!” exclaimed the widow, “from what quarter can goo'
+            - p0108: closing ” with no opening “: '“I’ll be sworn you are, Jack,” replied his friend; no more s'
+            - p0116: unclosed “ (next block does not continue quotation): '“’Od, I wish ye wad help me then, Mr Cauldwell,” said Jock; '
+            - p0120: closing ” with no opening “: '“Who? What, father?” shouted both young ladies at once. Who '
+            - p0137: closing ” with no opening “: 'Fudge, Jack! fudge, lad!” exclaimed his uncle with a knowing'
+            - p0155: 2 quotations left open: '“God bless ye baith, my bonny dawties, “said Mrs Muckle, for'
+            - p0156: unclosed “ (next block does not continue quotation): 'Mrs Forrester, presenting chairs to the young ladies, whom s'
+            - p0163: unclosed “ (next block does not continue quotation): '“Alas! no,” exclaimed the widow; “I have not got the letter.'
+            - p0164: closing ” with no opening “: 'Martha saw it in the window, but happened to have no money w'
+            - p0167: closing ” with no opening “: '“Indeed! Ah! that was cutting before the point,” said the mi'
+            - p0167: closing ” with no opening “: '“I daresay the rent is moderate on the whole,” replied Laude'
+            - p0167: closing ” with no opening “: '“Be done wi’ your croakin’ and evil bodin’ Waldie,” said the'
+            - p0170: closing ” with no opening “: 'Miss Maria was obliged to confess that the young man had tal'
+            - p0172: closing ” with no opening “: '“You could call occasionally and see Martha,” interrupted ol'
+            - p0181: closing ” with no opening “: '“I shan’t, I assure you, miller, unless uncle comes,” said D'
+            - p0192: unclosed “ (next block does not continue quotation): '“No,” replied the latter, whom these few words at once recal'
+            - p0198: closing ” with no opening “: '“No, he is no relation,” replied the miller; but he is an in'
+            - p0199: 2 quotations left open: '“Rank an’ station! bran an’ sheelings!“exclaimed the miller '
+            - p0200: closing ” with no opening “: '“Yes,” interrupted Forrester,” and at low rates, too, I’ll w'
+            - p0200: closing ” with no opening “: '“Mr Cauldwell of Deanhouse,” said Flemyng; “but you will kno'
+            - p0202: closing ” with no opening “: '“We have no private business, Sir,” said Philip, starting to'
+            - p0216: closing ” with no opening “: '“Good, kind, generous Snacks!” exclaimed Jack, you shall be '
+            - p0227: closing ” with no opening “: '“Blind!” exclaimed Twopenny, “whe-w! I wish whiles I were bl'
+            - p0239: closing ” with no opening “: 'Accordingly the mother and daughter were soon on their way t'
+            - p0254: unclosed “ (next block does not continue quotation): '“Ah! well do I recollect the day of her death: it was a beau'
+            - p0256: unclosed “ (next block does not continue quotation): '“Shortly after this I received another letter from Oliver, a'
+            - p0267: closing ” with no opening “: '“Come, come old boy, fork out?” said one of the thief-catche'
+            - p0272: closing ” with no opening “: '“Said to be!” exclaimed little Sprott. Did ye no ken whether'
+            - p0284: closing ” with no opening “: '“Keep your knave’s cap for your own fool’s pate,” said Jack.'
+            - p0289: closing ” with no opening “: '“Heard something o’t,” replied Jock bluntly.”'
+            - p0289: closing ” with no opening “: '“Ah, ha! it’s no easy kennin’ that,” replied Jock. He tald m'
+            - p0297: closing ” with no opening “: '“What, eh? Insult me, carpenter!” exclaimed Deanhouse. “Here'
+            - p0298: unclosed “ (next block does not continue quotation): '“No, my Lord,” replied Philip, with great firmness and energ'
+            - p0303: closing ” with no opening “: '“Not guilty, my Lord!” exclaimed Twopenny, raising his head,'
+            - p0303: closing ” with no opening “: 'No, my Lord,” said Twopenny, apparently gathering confidence'
+            - p0304: closing ” with no opening “: '“What say you to this, Thomas?” inquired the Sheriff. Do you'
+            … 7 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[look (19)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0030: verse continued from p0029: stanzas before [8, 8] | here [8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0044: verse continued from p0043: stanzas before [8, 8, 8] | here [8, 8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0048: verse continued from p0047: stanzas before [6, 6] | here [6, 6, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0049: verse continued from p0048: stanzas before [6, 6, 6] | here [6, 6, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0050: verse continued from p0049: stanzas before [6, 6, 6] | here [6, 6, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0078: verse continued from p0077: stanzas before [7] | here [7, 7] (a stanza ending at the page foot needs no [[cont]])
+            - p0079: verse continued from p0078: stanzas before [4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0080: verse continued from p0079: stanzas before [8] | here [8] (a stanza ending at the page foot needs no [[cont]])
+            - p0129: verse continued from p0128: stanzas before [4, 4, 4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0152: verse continued from p0151: stanzas before [9, 9] | here [9, 9, 9] (a stanza ending at the page foot needs no [[cont]])
+            - p0153: verse continued from p0152: stanzas before [9, 9, 9] | here [9, 9, 9] (a stanza ending at the page foot needs no [[cont]])
+            - p0194: verse continued from p0193: stanzas before [8, 8, 8] | here [8, 8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0242: verse continued from p0241: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0257: verse continued from p0256: stanzas before [4, 4, 4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0264: verse continued from p0263: stanzas before [8] | here [8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0291: verse continued from p0290: stanzas before [6] | here [6, 6, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0292: verse continued from p0291: stanzas before [6, 6] | here [6, 6] (a stanza ending at the page foot needs no [[cont]])
+            - p0312: verse continued from p0311: stanzas before [4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0346: verse continued from p0345: stanzas before [6, 6] | here [6, 6, 6] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (21)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0009: “wooin” — “wooing” is common (139; a letter dropped or transposed?)
+            - p0016: “lades” — “ladies” is common (6923; a letter dropped or transposed?)
+            - p0027: “ening” — “ending” is common (368; a letter dropped or transposed?)
+            - p0029: “strang” — “strange” is common (7138; a letter dropped or transposed?)
+            - p0030: “blaud” — “bland” is common (144)
+            - p0048: “stounding” — “astounding” is common (121; a letter dropped or transposed?)
+            - p0049: “troke” — “stroke” is common (805; a letter dropped or transposed?)
+            - p0056: “eebrows” — “eyebrows” is common (439; a letter dropped or transposed?)
+            - p0058: “selt” — “self” is common (6539)
+            - p0080: “bashfu” — “bashful” is common (133; a letter dropped or transposed?)
+            - p0088: “liftin” — “lifting” is common (644; a letter dropped or transposed?)
+            - p0093: “cloured” — “coloured” is common (919; a letter dropped or transposed?)
+            - p0128: “feastin” — “feasting” is common (107; a letter dropped or transposed?)
+            - p0145: “rimming” — “brimming” is common (94; a letter dropped or transposed?)
+            - p0223: “hauds” — “hands” is common (14812)
+            - p0229: “houts” — “shouts” is common (482; a letter dropped or transposed?)
+            - p0313: “mouly” — “mouldy” is common (64; a letter dropped or transposed?)
+            - p0322: “hald” — “bald” is common (227)
+            - p0330: “dooed” — “doomed” is common (562; a letter dropped or transposed?)
+            - p0341: “hunders” — “thunders” is common (75; a letter dropped or transposed?)
+            - p0342: “usefu” — “useful” is common (1356; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …illage with her widowed mother, she faces poverty and the hostility of wea…
+            - book.json summary: …isunderstandings, debt, arrest, and a sheriff-court trial before ending in reconciliation and marriage.…
+            - book.json omitted_from_reading: …The marbled boards, front and rear flyleaves, blan…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0133→p0134: …know, Mathew, never, | never,” replied Cauldwell,…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: miller-of-deanhaugh-ballantine v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, quote-balance 47, verse-joins 19, rare-forms 21, serial-commas 3, catchwords 1 — tools@b273d77cd 2026-12-31

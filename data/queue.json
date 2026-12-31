@@ -7925,9 +7925,11 @@
    "images": 354,
    "setting": "Deanhaugh, Edinburgh, Scotland",
    "period": "Early 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-30: original English/Scots novel published in 1844 (Edinburgh: John Menzies; London: D. Bogue, 1 vol., illustrated by Alexander A. Ritchie; originally issued in parts with gloss footnotes explaining Scots terms). Complete 360 ppi Harry Ransom Center / Wolff Collection scan on Internet Archive (WOLFF 221 millerofdeanhaug00ball: 354 leaves, _jp2.zip 163.5 MB, _scandata.xml, _djvu.txt; verified complete through p. 312 closing epithalamium and Macpherson & Syme colophon). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource (DNB entry mentions title only). Quoted-phrase web searches ('Notwithstanding the eager importunities of my kind friend', 'sworn brithers, in love an\\' freendship'): no free digital reading edition. Open Library OL5204966W records only 1844 (J. Menzies); web search notes an 1869 Seton and Mackenzie edition and a 2010 Kessinger POD reprint, no real post-1914 print edition. Pre-1914 satisfies public domain (James Ballantine, 1806–1877).",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "modern-society-in-rome-beste",

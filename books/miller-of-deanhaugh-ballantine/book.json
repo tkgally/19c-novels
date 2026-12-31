@@ -1,0 +1,59 @@
+{
+  "id": "miller-of-deanhaugh-ballantine",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "The Miller of Deanhaugh",
+  "subtitle": "",
+  "short_title": "The Miller of Deanhaugh",
+  "authors": [
+    {
+      "name": "James Ballantine",
+      "sort": "Ballantine, James",
+      "born": 1806,
+      "died": 1877
+    }
+  ],
+  "place": "Edinburgh",
+  "publisher": "John Menzies, 61 Prince’s Street; D. Bogue, Fleet Street, London",
+  "year": 1844,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Deanhaugh, Colinton, and Edinburgh, Scotland",
+  "period": "Early nineteenth century",
+  "subjects": [
+    "Scottish fiction",
+    "Edinburgh",
+    "millers",
+    "Scots dialect",
+    "courtship"
+  ],
+  "summary": "Narrated by the wandering Gaberlunzie, this Scottish novel centers on the Miller of Deanhaugh, a generous Edinburgh-area miller who takes an active interest in his neighbors’ fortunes. When young Martha Forrester returns to the village with her widowed mother, she faces poverty and the hostility of wealthier relations, while the carpenter Philip Lauder offers steady support. Across twenty chapters interspersed with songs, ballads, and explanatory footnotes for Scots phrases, the story follows misunderstandings, debt, arrest, and a sheriff-court trial before ending in reconciliation and marriage.",
+  "source": {
+    "ia_identifier": "millerofdeanhaug00ball",
+    "contributor": "Harry Ransom Center / University of Texas at Austin (Wolff Collection)",
+    "hidden_leaves": [0, 353]
+  },
+  "omitted_from_reading": "The marbled boards, front and rear flyleaves, blank plate versos, handwritten presentation inscription on the title page, Internet Archive digitization notice, and printer’s colophon verso are omitted from the reading editions.",
+  "notes_on_text": [
+    "Originally issued in parts as a continuation of The Gaberlunzie’s Wallet (signature VOL. II.—NO. I. at the foot of the Introductory Address); printer’s signatures and part numbers are omitted.",
+    "Scots dialect terms and spellings are preserved as printed, together with the author’s gloss footnotes explaining Scottish phrases."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0009",
+      "kind": "front",
+      "title": "Introductory Address"
+    }
+  ]
+}
