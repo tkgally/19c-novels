@@ -1,4 +1,0 @@
-judge gemini-pro: 4 spots on 4 pages: {'verified': 1, 'draft': 3}
-p0119 #1 [draft, sure: high] draft 'hing. . . . It' | verified 'hing. . . . . It' | judge reads 'hing. . . . It'
-p0152 #1 [draft, sure: high] draft 'IT WAS broad' | verified 'I<sc>t was</sc> broad' | judge reads 'IT WAS broad'
-p0259 #1 [draft, sure: high] draft ' rather die——”' | verified ' rather die—”' | judge reads ' rather die——”'
