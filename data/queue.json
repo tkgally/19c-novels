@@ -8438,9 +8438,11 @@
    "images": 418,
    "setting": "Ireland",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: Irish/English novel in one volume (London: Chapman and Hall, 1897). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scan (418 leaves, 360 ppi, _jp2.zip 124.7 MB, ends 'THE END'; _scandata.xml and _djvu.txt present). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: grain-of-madness-churchill: 0.04% (23/55687 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource (listed on Author:Matthias_McDonnell_Bodkin as plain unlinked text, not transcribed); quoted-phrase web search ('Who knows what ructions may be ruz in Knockmachree') found no free digital reading edition. No post-1914 print edition found on Open Library or web search. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "dot-zimmerman",

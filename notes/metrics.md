@@ -451,3 +451,4 @@
 | `an-immortal-soul-mallock` | 1 | 2026-12-31 | 478 (Pro 35, fallback 438, blanks 5) | 478 | 60 | 28 | 28 | 13 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, cover carousel |
 | `mary-elwood-barker` | 1 | 2026-12-31 | 552 (Pro 50, fallback 500, blanks 2) | 550 | 20 | 10 | 10 | 3 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped, title carousel |
 | `dot-zimmerman` | 1 | 2026-12-31 | 268 (Pro 20, fallback 195, plates 14, half-titles 12, blanks 27) | 215 | 2 | 2 | 2 | 0 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (`djvu=36503 ours=35357 flagged=10`), cover carousel |
+| `white-magic-bodkin` | 1 | 2026-12-31 | 404 (Pro 381, fallback 22, frontispiece 1) | 404 | 9 | 2 | 2 | 2 | 0 | `PASS`, `epubcheck` 0/0/0, ODT OK, `worddiff` 0 dropped (`djvu=98089 ours=96357 flagged=30`), cover carousel |
