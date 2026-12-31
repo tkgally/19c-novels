@@ -1,0 +1,5 @@
+{"find": "TRANSPLANTED MANNERS", "replace": "[[page ?]]\n\n[[center]] TRANSPLANTED MANNERS"}
+{"find": "A NOVEL", "replace": "[[center]] <i>A NOVEL</i>"}
+{"find": "BY\nELIZABETH E. EVANS", "replace": "[[center]] BY\n\n[[center]] ELIZABETH E. EVANS"}
+{"find": "Author of ‘‘ The Story of Louis XVII,” ‘' Kaspar\nHauser,” etc. ete,", "replace": "[[center]] <i>Author of “The Story of Louis XVII.,” “Kaspar Hauser,” etc. etc.</i>\n\n[[image: publisher’s monogram device]]"}
+{"find": "LONDON\nSWAN SONNENSCHEIN & CO.\nPATERNOSTER SQUARE\n1895", "replace": "[[center]] LONDON\n\n[[center]] SWAN SONNENSCHEIN & CO.\n\n[[center]] PATERNOSTER SQUARE\n\n[[center]] 1895"}
