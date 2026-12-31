@@ -7854,11 +7854,13 @@
    "volumes": 1,
    "ia": "petrieestate00brow",
    "images": 330,
-   "status": "in progress",
+   "status": "published",
    "setting": "United States",
    "period": "Late 19th century",
    "eligibility": "Checked 2026-12-30: IA scan petrieestate00brow (Boston Public Library, 330 leaves, 500 ppi, _jp2.zip 160.4 MB + _scandata.xml, Boston and New York: Houghton, Mifflin, 1893) verified complete through final paragraph on p. 316 ('No, I am selfish. It is my future she faces. Come, love.'). Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, and quoted-phrase web search ('she had supposed that her moral education was complete'): no free digital reading edition. Open Library OL5030260W / OL249184W: no post-1914 reset print edition (only Hansebooks POD scan replica found in web search). English novel, pre-1914 satisfies public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "hundred-days-pemberton",
