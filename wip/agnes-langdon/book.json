@@ -1,0 +1,57 @@
+{
+  "id": "agnes-langdon",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Agnes",
+  "subtitle": "A Novel",
+  "short_title": "Agnes",
+  "authors": [
+    {
+      "name": "Mary Langdon",
+      "sort": "Langdon, Mary",
+      "born": 1824,
+      "died": 1908
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Phillips, Sampson & Company",
+  "year": 1858,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Colonial America",
+  "period": "18th century",
+  "subjects": [
+    "American Revolutionary War",
+    "Delaware Indians",
+    "New Jersey",
+    "historical fiction",
+    "courtship"
+  ],
+  "summary": "Placeholder summary to be written from the transcribed text of Agnes (Mary Langdon, 1858), covering the novel’s characters, plot, setting during the American Revolutionary War, and closing author’s note.",
+  "source": {
+    "ia_identifier": "agnesnovel00langiala",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": []
+  },
+  "omitted_from_reading": "The front and back covers, library endpapers, bookplate, blank flyleaves, and publisher’s advertisements are omitted from the reading editions.",
+  "notes_on_text": [
+    "The title page (p0013) serves as the cover image because the rebound cloth cover bears no title. Library pencil annotations on the title page and Chapter I opening are omitted."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0013",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0014",
+      "kind": "copyright"
+    }
+  ]
+}
