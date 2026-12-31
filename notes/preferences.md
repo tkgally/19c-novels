@@ -40,6 +40,15 @@
 - **No end dates:** do not mention or calculate an end date anywhere in the repository or on the site; Tom will adjust the rate at which novels are added from time to time based on his token budget.
 - **Flexible hosting limit:** treat Cloudflare’s current 100,000-file limit as flexible. Tom expects to be able to raise it by changing his hosting plan, so it is not a reason to stop adding novels or to choose novels with fewer volumes, chapters, or pictures.
 
+## 2026-12-31 (one edition per novel and duplicate blocking)
+
+- **One edition per novel:** publish only one edition of any given novel; do not publish reissues, revised editions, or retitled printings of a novel already on the site.
+- **Strathmay duplicate (`strathmay-scott` / `castle-of-strathmay-scott`):** Honoria Scott’s *Strathmay; or, Scenes in the North* (1813, `strathmay-scott`) and *The Castle of Strathmay* (1814, `castle-of-strathmay-scott`) are the same novel reissued under a new title. Keep the 1814 edition (`castle-of-strathmay-scott`) after checking the 1813 corrections against the 1814 scan, noting its 1813 first appearance in `notes_on_text`, and republishing it. Remove the 1813 edition (`books/strathmay-scott/`, its carousel image, its entries in `data/published.json` and `data/carousel.json`, and its GitHub Release), move its `data/queue.json` row from `books` to `rejected` naming `castle-of-strathmay-scott`, and redirect its old web address to the 1814 edition if supported by the site setup. Leave past audit, metrics, and session records untouched, and do not touch its Google Drive folder.
+- **Blocking repeats going forward:**
+  - Add a tested tool comparing a novel’s text against every published novel by shared 8-word sequences (ignoring case, punctuation, and markup), measuring the share of the shorter text’s sequences found in the other and flagging matches at 10% or more.
+  - Run the repeat check at two points: on the Internet Archive OCR text when vetting a candidate (before any transcription) and inside `tools/publish.py`, which must refuse to publish a match.
+  - When vetting candidates, also check `books` and `rejected` in `data/queue.json` for the same author and for reissues under other titles.
+
 ## Questions for Tom
 
 *(None at present.)*
