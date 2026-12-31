@@ -1,0 +1,346 @@
+{
+ "id": "king-of-the-peak-bennet",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "The King of the Peak",
+ "subtitle": "A Romance",
+ "short_title": "The King of the Peak",
+ "authors": [
+  {
+   "name": "William Bennet",
+   "sort": "Bennet, William"
+  }
+ ],
+ "place": "London",
+ "publisher": "Longman, Hurst, Rees, Orme, and Brown",
+ "year": 1823,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Lancashire and the Derbyshire Peak District",
+ "period": "16th century (reign of Elizabeth I)",
+ "subjects": [
+  "historical romance",
+  "Derbyshire",
+  "Haddon Hall",
+  "Lancashire",
+  "Elizabethan England"
+ ],
+ "summary": "Set in the early reign of Queen Elizabeth I, the novel follows Edward Stanley, younger son of the Earl of Derby, as he joins Catholic conspirators in Lancashire and Derbyshire and crosses paths with Sir George Vernon of Haddon Hall, the wealthy landowner known as the King of the Peak. Shipwreck, disguise, and rivalry over Vernon’s daughters, Margaret and Dorothy, draw Stanley into conflict with his brother Thomas, a German soldier, a Jesuit priest, and a local outlaw named Ollerenshaw.",
+ "source": {
+  "ia_identifier": "kingofpeakromanc00benn",
+  "contributor": "Harry Ransom Center, University of Texas at Austin",
+  "hidden_leaves": [
+   0,
+   365
+  ],
+  "items": [
+   {
+    "ia_identifier": "kingofpeakromanc00benn",
+    "first_leaf": "p0000",
+    "hidden_leaves": [
+     0,
+     365
+    ],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "kingofpeakromanc00benn_0",
+    "first_leaf": "p1000",
+    "hidden_leaves": [
+     0,
+     427
+    ],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "kingofpeakromanc00benn_1",
+    "first_leaf": "p2000",
+    "hidden_leaves": [
+     0,
+     391
+    ],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages of Volumes II and III, the printer’s colophon at the end of Volume I, and the publisher’s advertisements at the end of Volume I are omitted from the reading editions.",
+ "notes_on_text": [
+  "Published anonymously “By the Author of ‘The Cavalier,’ &c.” with the Dedication signed pseudonymously “LEE GIBBONS.”; the author is William Bennet.",
+  "Unmistakable printer’s errors corrected in the text are marked in the JSON source; period spellings such as “surprize,” “enquiries,” “scite,” “fœtus,” “cloke,” and “familiarised” are retained as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p0023",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p0037",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p0058",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p0079",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p0099",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p0121",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p0144",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p0165",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p0187",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p0211",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p0234",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p0258",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p0281",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p0305",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p0330",
+   "kind": "chapter",
+   "title": "Chapter XV"
+  },
+  {
+   "at": "p0356",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon (Volume I)"
+  },
+  {
+   "at": "p1007",
+   "kind": "titlepage",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  },
+  {
+   "at": "p1009",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p1034",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p1061",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p1089",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p1121",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p1149",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p1176",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p1204",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p1236",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p1263",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p1290",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p1316",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p1341",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p1367",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p1393",
+   "kind": "chapter",
+   "title": "Chapter XV"
+  },
+  {
+   "at": "p2007",
+   "kind": "titlepage",
+   "reading": false,
+   "title": "Title page (Volume III)"
+  },
+  {
+   "at": "p2009",
+   "kind": "chapter",
+   "title": "Chapter I"
+  },
+  {
+   "at": "p2036",
+   "kind": "chapter",
+   "title": "Chapter II"
+  },
+  {
+   "at": "p2062",
+   "kind": "chapter",
+   "title": "Chapter III"
+  },
+  {
+   "at": "p2088",
+   "kind": "chapter",
+   "title": "Chapter IV"
+  },
+  {
+   "at": "p2114",
+   "kind": "chapter",
+   "title": "Chapter V"
+  },
+  {
+   "at": "p2139",
+   "kind": "chapter",
+   "title": "Chapter VI"
+  },
+  {
+   "at": "p2163",
+   "kind": "chapter",
+   "title": "Chapter VII"
+  },
+  {
+   "at": "p2187",
+   "kind": "chapter",
+   "title": "Chapter VIII"
+  },
+  {
+   "at": "p2212",
+   "kind": "chapter",
+   "title": "Chapter IX"
+  },
+  {
+   "at": "p2236",
+   "kind": "chapter",
+   "title": "Chapter X"
+  },
+  {
+   "at": "p2261",
+   "kind": "chapter",
+   "title": "Chapter XI"
+  },
+  {
+   "at": "p2286",
+   "kind": "chapter",
+   "title": "Chapter XII"
+  },
+  {
+   "at": "p2312",
+   "kind": "chapter",
+   "title": "Chapter XIII"
+  },
+  {
+   "at": "p2337",
+   "kind": "chapter",
+   "title": "Chapter XIV"
+  },
+  {
+   "at": "p2362",
+   "kind": "chapter",
+   "title": "Chapter XV"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0023",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1009",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}
