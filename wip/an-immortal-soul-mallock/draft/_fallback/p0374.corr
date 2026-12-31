@@ -1,0 +1,18 @@
+{"find": "[[page ?]]", "replace": "[[page 365]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "you want two words?", "replace": "[[cont]] you want two words?"}
+{"find": "“Yes,’”’ said", "replace": "“Yes,” said"}
+{"find": "then—square.", "replace": "then—<i>square</i>."}
+{"find": "then—angles.”", "replace": "then—<i>angles</i>.”"}
+{"find": "“That's difficult,”", "replace": "“That’s difficult,”"}
+{"find": "‘‘What can", "replace": "“What can"}
+{"find": "we'll do", "replace": "we’ll do"}
+{"find": "up,’’ said", "replace": "up,” said"}
+{"find": "“We've nearly", "replace": "“We’ve nearly"}
+{"find": "‘You read", "replace": "“You read"}
+{"find": "‘‘Mine has the merit of brevity ’’—", "replace": "“Mine has the merit of brevity”—"}
+{"find": "“Tf a poet would square His loves with his morals, Let the poet beware, Or good-bye to his laurels.”", "replace": "<verse>\n“If a poet would <i>square</i>\nHis loves with his morals,\nLet the poet beware,\nOr good-bye to his laurels.”\n</verse>"}
+{"find": "fellow,’’ exclaimed Mr. Calton, ‘“‘you’ve not rhymed to angles at all! Now, listen,’’ he", "replace": "fellow,” exclaimed Mr. Calton, “you’ve not rhymed to <i>angles</i> at all! Now, listen,” he"}
+{"find": "‘‘Nest and I", "replace": "“Nest and I"}
+{"find": "“A young lady whose dress was cut square, Wore a lovely assortment of bangles; She’d a little aigrette in her hair, And her bodice and sleeves were all spangles.", "replace": "<verse>\n“A young lady whose dress was cut <i>square</i>,\nWore a lovely assortment of bangles;\nShe’d a little aigrette in her hair,\nAnd her bodice and sleeves were all spangles.\n</verse>"}
+{"find": "\n\n365", "replace": ""}

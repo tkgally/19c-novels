@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 24]]"}
+{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
+{"find": "‘Oswald,’ she", "replace": "“Oswald,” she"}
+{"find": "miss,’’ he", "replace": "miss,” he"}
+{"find": "‘“‘there’s no", "replace": "“there’s no"}
+{"find": "“Tl avail", "replace": "“I’ll avail"}
+{"find": "‘‘it’s Peter!", "replace": "“it’s Peter!"}
+{"find": "‘“‘the chromosomes", "replace": "“the chromosomes"}
+{"find": "\n\n24\n\n”", "replace": ""}

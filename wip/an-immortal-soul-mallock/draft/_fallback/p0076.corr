@@ -1,0 +1,14 @@
+{"find": "[[page ?]]", "replace": "[[page 67]]"}
+{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
+{"find": "tell you is this:", "replace": "[[cont]]tell you is this:"}
+{"find": "“T should doubt.’’", "replace": "“I should doubt.”"}
+{"find": "‘whether doctors", "replace": "“whether doctors"}
+{"find": "healthy ‘general interests—", "replace": "healthy general interests—"}
+{"find": "“Certainly,’’", "replace": "“Certainly,”"}
+{"find": "‘‘that’s one", "replace": "“that’s one"}
+{"find": "we'd a few", "replace": "we’d a few"}
+{"find": "“Hear! hear!’", "replace": "“Hear! hear!”"}
+{"find": "‘Sir Rawlin", "replace": "“Sir Rawlin"}
+{"find": "you'll leave", "replace": "you’ll leave"}
+{"find": "her—”’", "replace": "her—”"}
+{"find": "\n\n67", "replace": ""}

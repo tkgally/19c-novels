@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nAN IMMORTAL SOUL\n\nlight, or mere", "replace": "[[page 85]]\n\n<blockquote>\n[[cont]] light, or mere"}
+{"find": "were made.’”", "replace": "were made.’”\n</blockquote>"}
+{"find": "““My heart spoke", "replace": "<blockquote>\n“My heart spoke"}
+{"find": "no more.’”’", "replace": "no more.’”\n</blockquote>"}
+{"find": "smoke shot, up from", "replace": "smoke shot up from"}
+{"find": "her prie-dieu. The", "replace": "her <i>prie-dieu</i>. The"}
+{"find": "emerging\n\n85", "replace": "emerging"}

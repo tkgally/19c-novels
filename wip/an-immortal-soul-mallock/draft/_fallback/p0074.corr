@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 65]]"}
+{"find": "CHAPTER VI", "replace": "# Chapter VI"}
+{"find": "S for Sir", "replace": "A<sc>s</sc> for Sir"}
+{"find": "of his selfreproaches—a", "replace": "of his self-reproaches—a"}
+{"find": "\n\n65", "replace": ""}

@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 231]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "conversation with her", "replace": "[[cont]] conversation with her"}
+{"find": "of course,’ said Dr. Thistlewood. ‘I have,", "replace": "of course,” said Dr. Thistlewood. “I have,"}
+{"find": "\n\n231", "replace": ""}

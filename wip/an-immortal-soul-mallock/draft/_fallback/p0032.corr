@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 23]]"}
+{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
+{"find": "fore it, was", "replace": "[[cont]]fore it, was"}
+{"find": "‘Here is Nina,”", "replace": "“Here is Nina,”"}
+{"find": "“He is a deity,”", "replace": "“He <i>is</i> a deity,”"}
+{"find": "We've been", "replace": "We’ve been"}
+{"find": "Solomon.”’", "replace": "Solomon.”"}
+{"find": "‘‘He must,”", "replace": "“He must,”"}
+{"find": "‘have been sacrificing", "replace": "“have been sacrificing"}
+{"find": "\n\n23", "replace": ""}

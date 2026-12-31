@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 70]]"}
+{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
+{"find": "that rarely came.", "replace": "[[cont]]that rarely came."}
+{"find": "wig anda feminine", "replace": "wig and a feminine"}
+{"find": "“Dear thing,’’", "replace": "“Dear thing,”"}
+{"find": "Campbell,’”’", "replace": "Campbell,”"}
+{"find": "father.’", "replace": "father.”"}
+{"find": "said, ‘‘can’t", "replace": "said, “can’t"}
+{"find": "\n\n70", "replace": ""}

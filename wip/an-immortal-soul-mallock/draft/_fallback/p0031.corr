@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 22]]"}
+{"find": "CHAPTER III", "replace": "# Chapter III"}
+{"find": "HE two, on", "replace": "T<sc>he</sc> two, on"}
+{"find": "small,\n\ndim lobby", "replace": "small, dim lobby"}
+{"find": "voice—‘‘oh,", "replace": "voice—“oh,"}
+{"find": "sacrifice.”’", "replace": "sacrifice.”"}
+{"find": "“James,”’ said", "replace": "“James,” said"}
+{"find": "voice —‘‘darling", "replace": "voice—“darling"}
+{"find": "“Wait!’”’ Miss", "replace": "“Wait!” Miss"}
+{"find": "“I'll go in", "replace": "“I’ll go in"}
+{"find": "“Come!’’", "replace": "“Come!”"}
+{"find": "\n\n22", "replace": ""}

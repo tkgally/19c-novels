@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 53]]"}
+{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
+{"find": "works of St.", "replace": "[[cont]]works of St."}
+{"find": "The Collapse of Darwinism.", "replace": "<i>The Collapse of Darwinism</i>."}
+{"find": "“Brother, thou art gone before me, And thy saintly soul is flown.”", "replace": "<verse>\n“Brother, thou art gone before me,\nAnd thy saintly soul is flown.”\n</verse>"}
+{"find": "“Dilectissima.”’", "replace": "“Dilectissima.”"}
+{"find": "Rawlin; sit down,", "replace": "Rawlin, sit down,"}
+{"find": "business.’’ Mr.", "replace": "business.” Mr."}
+{"find": "\n\n53", "replace": ""}

@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nCHAPTER VIII\n\nR. THISTLEWOOD,", "replace": "[[page 425]]\n\n# Chapter VIII\n\nD<sc>r. thistlewood</sc>,"}
+{"find": "\n\n“This man interests me", "replace": "\n\n<blockquote>\n“This man interests me"}
+{"find": "exalted kind, adding\n\n425\n", "replace": "exalted kind, adding\n</blockquote>\n"}

@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 344]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "“Doctors, like priests,", "replace": "<blockquote>\n“Doctors, like priests,"}
+{"find": "“T have seen her to-day.", "replace": "“I have seen her to-day."}
+{"find": "the inter -iew to which", "replace": "the interview to which"}
+{"find": "absolutely— corresponds to it.", "replace": "absolutely—corresponds to it."}
+{"find": "Yours, THEOPHILUS BaRTON.”", "replace": "Yours, T<sc>heophilus</sc> B<sc>arton</sc>.”\n</blockquote>"}
+{"find": "messenger: 344", "replace": "messenger:"}

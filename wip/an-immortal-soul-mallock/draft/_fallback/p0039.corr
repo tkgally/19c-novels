@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 30]]"}
+{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
+{"find": "might call on", "replace": "[[cont]]might call on"}
+{"find": "lies.””", "replace": "lies.”"}
+{"find": "other leavetakings.", "replace": "other leave-takings."}
+{"find": "‘‘sit down", "replace": "“sit down"}
+{"find": "‘‘There was", "replace": "“There was"}
+{"find": "\n\n30", "replace": ""}

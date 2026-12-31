@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 146]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "“Instead of to-morrow,", "replace": "<blockquote>\n“Instead of to-morrow,"}
+{"find": "lecture.””", "replace": "lecture.”\n</blockquote>"}
+{"find": "dry and. for most", "replace": "dry and, for most"}
+{"find": "\n\n146", "replace": ""}

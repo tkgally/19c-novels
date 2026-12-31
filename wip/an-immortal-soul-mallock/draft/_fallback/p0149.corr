@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 140]]"}
+{"find": "CHAPTER VI", "replace": "# Chapter VI"}
+{"find": "HE fevered apprehension into which, on his return\n\nlast night,", "replace": "T<sc>he</sc> fevered apprehension into which, on his return last night,"}
+{"find": "lettering— an", "replace": "lettering—an"}
+{"find": "‘The New Psychology,”", "replace": "“The New Psychology,”"}
+{"find": "\n\n140", "replace": ""}

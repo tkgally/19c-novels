@@ -1,0 +1,12 @@
+{"find": "[[page ?]]\n\nAN IMMORTAL SOUL\n\nthen.", "replace": "[[page 204]]\n\n[[cont]]then."}
+{"find": "get myself, ready", "replace": "get myself ready"}
+{"find": "doesn’t he?’’", "replace": "doesn’t he?”"}
+{"find": "“He is,’ said", "replace": "“He is,” said"}
+{"find": "“Yes,’”’ she", "replace": "“Yes,” she"}
+{"find": "simile is.” '", "replace": "simile is.”"}
+{"find": "“Tn conjunction", "replace": "“In conjunction"}
+{"find": "continued —‘“T mean", "replace": "continued—“I mean"}
+{"find": "must,’’ said", "replace": "must,” said"}
+{"find": "then,’ said Sir", "replace": "then,” said Sir"}
+{"find": "replied. ‘‘My question", "replace": "replied. “My question"}
+{"find": "\n\n204", "replace": ""}

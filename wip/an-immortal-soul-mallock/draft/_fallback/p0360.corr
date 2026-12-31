@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 351]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "ian’s demeanor", "replace": "[[cont]] ian’s demeanor"}
+{"find": "it be¢ame just", "replace": "it became just"}
+{"find": "tells us.’”’", "replace": "tells us.’”"}
+{"find": "sarcasm, ‘‘shows", "replace": "sarcasm, “shows"}
+{"find": "“You admit,’’", "replace": "“You admit,”"}
+{"find": "continued, ‘‘that", "replace": "continued, “that"}
+{"find": "Hong- Kong.", "replace": "Hong-Kong."}
+{"find": "‘‘I am listening.", "replace": "“I am listening."}
+{"find": "“T should like,’”’ said Dr. Thistlewood, “‘to give", "replace": "“I should like,” said Dr. Thistlewood, “to give"}
+{"find": "\n\n351", "replace": ""}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 58]]"}
+{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
+{"find": "Susannah’s nephews.", "replace": "[[cont]]Susannah’s nephews."}
+{"find": "blame them as", "replace": "blame <i>them</i> as"}
+{"find": "“T should think,”’", "replace": "“I should think,”"}
+{"find": "‘‘that the red", "replace": "“that the red"}
+{"find": "\n\n58", "replace": ""}

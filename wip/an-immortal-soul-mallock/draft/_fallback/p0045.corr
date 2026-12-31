@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 36]]"}
+{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
+{"find": "he was beginning", "replace": "[[cont]]he was beginning"}
+{"find": "boyish attaché,", "replace": "boyish <i>attaché</i>,"}
+{"find": "and sortows.", "replace": "and sorrows."}
+{"find": "a brandyflask,", "replace": "a brandy-flask,"}
+{"find": "‘“‘When the", "replace": "“When the"}
+{"find": "to me.’’", "replace": "to me.”"}
+{"find": "‘‘I despise a", "replace": "“I despise a"}
+{"find": "more.’’", "replace": "more.”"}
+{"find": "‘Good-looking,", "replace": "Good-looking,"}
+{"find": " 36 5", "replace": ""}

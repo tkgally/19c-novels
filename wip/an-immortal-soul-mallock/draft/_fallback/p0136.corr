@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 127]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "along a curve", "replace": "[[cont]] along a curve"}
+{"find": "not aman whom", "replace": "not a man whom"}
+{"find": "as a prie-dieu,", "replace": "as a <i>prie-dieu</i>,"}
+{"find": "\n\n127", "replace": ""}

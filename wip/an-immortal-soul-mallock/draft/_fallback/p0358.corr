@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 349]]"}
+{"find": "CHAPTER I", "replace": "# Chapter I"}
+{"find": "R. BARTON", "replace": "M<sc>r. barton</sc>"}
+{"find": "half.”’", "replace": "half.”"}
+{"find": "iepailae", "replace": "impulse"}
+{"find": "‘with some", "replace": "with some"}
+{"find": "‘‘as you’ve", "replace": "“as you’ve"}
+{"find": "\n\n349", "replace": ""}

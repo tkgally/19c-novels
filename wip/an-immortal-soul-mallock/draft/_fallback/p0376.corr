@@ -1,0 +1,12 @@
+{"find": "[[page ?]]", "replace": "[[page 367]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "Rawlin!’’ said Lord Cotswold, ‘“‘are", "replace": "Rawlin!” said Lord Cotswold, “are"}
+{"find": "written.”’", "replace": "written.”"}
+{"find": "“If a person should take the square Of the hypothenuse, or a triangle’s third side—”", "replace": "<verse>\n“If a person should take the <i>square</i>\nOf the hypothenuse, or a triangle’s third <i>side</i>—”\n</verse>"}
+{"find": "“Well, then,’”’ said Mr. Carlton, ‘you'll", "replace": "“Well, then,” said Mr. Carlton, “you’ll"}
+{"find": "“When I ride from Belgrave Square In my lady’s coach and pair, With the butler at my side, Don’t my sunshade blush with pride!”", "replace": "<verse>\n“When I ride from Belgrave <i>Square</i>\nIn my lady’s coach and pair,\nWith the butler at my <i>side</i>,\nDon’t my sunshade blush with pride!”\n</verse>"}
+{"find": "‘‘Get Dr. Thistlewood,’’", "replace": "“Get Dr. Thistlewood,”"}
+{"find": "Sir Rawlin’s.”’", "replace": "Sir Rawlin’s.”"}
+{"find": "‘‘Here’s something,” he said, ‘‘in another style.’’", "replace": "“Here’s something,” he said, “in another style.”"}
+{"find": "““Where the city lies foursquare, Where the Spirit and the Bride Call us to the taintless tide— Oh, my fairest of the fair, We have drunk our cups beside Other streams than these, and we shall not be there.”", "replace": "<verse>\n“Where the city lies four<i>square</i>,\nWhere the Spirit and the Bride\nCall us to the taintless tide—\nOh, my fairest of the fair,\nWe have drunk our cups be<i>side</i>\nOther streams than these, and we shall not be there.”\n</verse>"}
+{"find": "man’s in- 367", "replace": "man’s in-"}

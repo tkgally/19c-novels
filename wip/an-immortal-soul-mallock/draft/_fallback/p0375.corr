@@ -1,0 +1,19 @@
+{"find": "[[page ?]]", "replace": "[[page 366]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "But the sleeves of the gown Got detached and fell down, And showed that her elbows were angles. Whereupon she exclaimed, ‘Let the laundress be blamed, All the buttons are broke by the mangles.", "replace": "<verse>\n[[cont]] But the sleeves of the gown\nGot detached and fell down,\nAnd showed that her elbows were <i>angles</i>.\nWhereupon she exclaimed,\n‘Let the laundress be blamed,\nAll the buttons are broke by the mangles.’”\n</verse>"}
+{"find": "“T ought to tell you,”’", "replace": "“I ought to tell you,”"}
+{"find": "‘‘that the bit", "replace": "“that the bit"}
+{"find": "we've exhausted", "replace": "we’ve exhausted"}
+{"find": "to angles.”", "replace": "to <i>angles</i>.”"}
+{"find": "‘‘My poem", "replace": "“My poem"}
+{"find": "“Let nobody with my conclusion wrangle. Suppose a figure has four equal sides And one rectangle. Every angle, if tried,\n\nWill be found equal to every other angle.”", "replace": "<verse>\n“Let nobody with my conclusion wrangle.\nSuppose a figure has four equal sides\nAnd one rectangle. Every <i>angle</i>, if tried,\nWill be found equal to every other <i>angle</i>.”\n</verse>"}
+{"find": "left out angle,", "replace": "left out <i>angle</i>,"}
+{"find": "left out square.", "replace": "left out <i>square</i>."}
+{"find": "‘“‘Come,’”’ said Mr. Carlton, ‘‘think", "replace": "“Come,” said Mr. Carlton, “think"}
+{"find": "to square, but", "replace": "to <i>square</i>, but"}
+{"find": "more angles.”’", "replace": "more <i>angles</i>.”"}
+{"find": "monosyllable side.", "replace": "monosyllable <i>side</i>."}
+{"find": "then, side,” said Mr. Carlton. ‘‘Now— side, square.", "replace": "then, <i>side</i>,” said Mr. Carlton. “Now—<i>side</i>, <i>square</i>."}
+{"find": "‘This,’ she said, ‘‘must", "replace": "“This,” she said, “must"}
+{"find": "child,’’ she whispered to Mr. Barton, “‘for", "replace": "child,” she whispered to Mr. Barton, “for"}
+{"find": "\n\n366", "replace": ""}

@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 133]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "is this? Is there", "replace": "[[cont]] is this? Is there"}
+{"find": "men— succeeded", "replace": "men—succeeded"}
+{"find": "think,’ said", "replace": "think,” said"}
+{"find": "right,’’ said", "replace": "right,” said"}
+{"find": "him— the solitary", "replace": "him—the solitary"}
+{"find": "won't", "replace": "won’t"}
+{"find": "My: distinguished. friend", "replace": "My distinguished friend"}
+{"find": "hear you’?", "replace": "hear you.”"}
+{"find": "\n\n133", "replace": ""}

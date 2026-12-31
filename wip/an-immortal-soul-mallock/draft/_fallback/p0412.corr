@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nAN IMMORTAL SOUL\n\nHe emerged", "replace": "[[page 403]]\n\nHe emerged"}
+{"find": "“The author argues", "replace": "<blockquote>\n“The author argues"}
+{"find": "divided in reality.”", "replace": "divided in reality.”\n</blockquote>"}
+{"find": "“Here is an account,", "replace": "<blockquote>\n“Here is an account,"}
+{"find": "some of the incidents\n\n403", "replace": "some of the incidents\n</blockquote>"}

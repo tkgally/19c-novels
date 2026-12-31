@@ -1,0 +1,15 @@
+{"find": "[[page ?]]", "replace": "[[page 55]]"}
+{"find": "\n\nAN IMMORTAL SOUL", "replace": ""}
+{"find": "most excellent", "replace": "[[cont]]most excellent"}
+{"find": "“‘if freedom", "replace": "“if freedom"}
+{"find": "you'll find", "replace": "you’ll find"}
+{"find": "confessionals.”’", "replace": "confessionals.”"}
+{"find": "“Sir Rawlin,”’", "replace": "“Sir Rawlin,”"}
+{"find": "‘it’s my", "replace": "“it’s my"}
+{"find": "“‘my own", "replace": "“my own"}
+{"find": "“T am not,”", "replace": "“I am not,”"}
+{"find": "‘giving utterance", "replace": "“giving utterance"}
+{"find": "Christians.”’", "replace": "Christians.”"}
+{"find": "‘‘so you read", "replace": "“so you read"}
+{"find": "Hownice,now!", "replace": "How nice, now!"}
+{"find": "\n\n55", "replace": ""}

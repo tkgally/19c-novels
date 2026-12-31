@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 244]]"}
+{"find": "AN IMMORTAL SOUL\n\n", "replace": ""}
+{"find": "was so carefully", "replace": "[[cont]] was so carefully"}
+{"find": "under whose care will", "replace": "under <i>whose</i> care will"}
+{"find": "So far asIcansee, none.", "replace": "So far as I can see, none."}
+{"find": "matter personally —her present", "replace": "matter personally—her present"}
+{"find": "things have been— any darker", "replace": "things have been—any darker"}
+{"find": "help youcan.", "replace": "help you can."}
+{"find": "Yours, “THEOPHILUS BARTON.”", "replace": "Yours,\n\n[[right]] “T<sc>heophilus</sc> B<sc>arton</sc>.”"}
+{"find": "\n\n244", "replace": ""}

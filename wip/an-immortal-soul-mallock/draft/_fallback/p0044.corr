@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 35]]"}
+{"find": "CHAPTER IV", "replace": "# Chapter IV"}
+{"find": "HOUGH Sir Rawlin", "replace": "T<sc>hough</sc> Sir Rawlin"}
+{"find": "most\n\nof the soil", "replace": "most of the soil"}
+{"find": "\n\n35", "replace": ""}
