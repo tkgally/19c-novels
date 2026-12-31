@@ -5,7 +5,7 @@ Drive cache: folder `122wt1Y9U3v9rmTixnyqKioE5E92V0GIy` (9 parts, 65.5 MB).
 Eligibility: checked 2026-12-18 in `data/queue.json`; title pages verified on scan 2026-12-18 (Vol. I `p0007` and Vol. II `p1007`: *The Castle of Strathmay; or, Scenes in the North: Illustrative of Scottish Manners and Society, A Tale, In Two Volumes. By the Author of “A Winter in Edinburgh,” &c.* The Second Edition, London: Printed for Thomas Tegg, No. 111, Cheapside; W. Allason, No. 31, Bond Street; and J. Dick, No. 142, High Street, Edinburgh, 1814).
 
 ## Status
-Stage reached: Stage 4 complete (`preflight.py` PASS, `worddiff.py` verified, HTML inspected) | Next step: Stage 5 publication (`tools/publish.py castle-of-strathmay-scott`).
+Published v2 (2026-12-31): marked 16 additional scan-verified printer’s errors and noted 1813 first appearance; `preflight.py` PASS (`0` to fix, `0` waived).
 
 ## Page map
 - **Volume I (`castleofstrathm01scot`, `p0000`–`p0215`, 216 leaves):**
@@ -42,13 +42,17 @@ Scan check: all 11 contact sheets (`sheet-01.jpg`–`sheet-11.jpg`), PIL pixel-e
 - Added `[[blank]]` page files for title-page versos `p0008` and `p1008`.
 - Verified all Stage 3 judge spots, unjudged `[[cont]]` / markup edits, and preflight observe items on magnified crops / full scans: fixed `p0146` `town;`→`town,` (paper speck above comma), removed `[[cont]]` after `</verse>`/`</blockquote>` on `p1113` and `p1164`, removed stanza-boundary `[[cont]]` on `p0197`, `p1014`, `p1016`, `p1018`, `p1020`, `p1159`, `p1160` (restoring opening `“` on `p1160`), added `<i>…</i>` to 3 italic chapter subtitles (`p1144`, `p1152`, `p1161`), and marked 20 unmistakable printer’s errors with `[[corr printed|corrected]]` (`p0049` `eough`, `p0080` `childood`, `p0081` `wnose`, `p0087` `delghted`, `p0094` `mistresess`, `p0145` `herfelf`, `p0153` `béing`, `p0184` `barcelet`, `p0196` `Alred`, `p1007` `iov’d`, `p1026` `resen ment`, `p1030` `Douglás`, `p1032` `impracticble`, `p1033` `the the`, `p1034` `approaehing`, `p1095` `city.`, `p1154` `the the`, `p1160` `fouud`, `p1165` `part.`, `p1168` `extrémely`). Preserved Scots `scart` (`p1014`) and original 1814 spellings/punctuation unmarked.
 
+- 2026-12-31 (v2): Checked 16 additional words flagged from the removed 1813 edition (`strathmay-scott`) on 2.5×–6× crops of the 1814 scan (`p0041` `mouniain`, `p0069` `alalready`, `p0092` `æstonishment`, `p0125` `actresess`, `p0137` `Euprasia’s`, `p0190` `lanquid`, `p0198` `aappearance`, `p0202` `valutedinarian`, `p1013` `vlllage`, `p1027` `D chess`, `p1042` `Duches’s`, `p1150` `vuce`, `p1166` `Jrvin`, `p1174` `Prècisely`, `p1179` `employoyer` and `instrucors`); all 16 confirmed as printer’s errors in the 1814 printing and marked `[[corr printed|corrected]]` (36 total). Updated `notes_on_text` to state that the novel first appeared in 1813 as “Strathmay; or, Scenes in the North.”
+
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
 | Stage 1 (acquire, inspect, cache, scaffold) | 2026-12-18 | — | 368 | 11 contact sheets + 14 full-size leaves + pixel-extent check: PASS; Drive `122wt1Y9U3v9rmTixnyqKioE5E92V0GIy`; 15 draft batches ready |
 | Stage 4 (structure, spot-checks, worddiff, preflight, HTML) | 2026-12-19 | — | 370 | `worddiff.py`: 0 dropped lines/words across both vols; 20 `[[corr]]` verified on crops; HTML (`index.html`, `01.html`–`28.html`) inspected; `preflight.py` PASS (0 to fix, 0 waived; epubcheck 0/0/0; ODT OK) |
+| v2 revision (16 additional printer’s errors, notes, preflight, publish) | 2026-12-31 | — | 15 | All 16 spots crop-verified on 1814 scan as printer’s errors and marked `[[corr]]` (36 total); HTML inspected; `preflight.py` PASS (0 to fix, 0 waived; epubcheck 0/0/0; ODT OK) |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
 | 1 | 2026-12-18 | `preflight PASS: castle-of-strathmay-scott v1 — 0 to fix, 0 waived; to look at: hyphen-joins 12, joins 1, folios 1, quote-balance 3, verse-joins 4, rare-forms 1, serial-commas 3 — tools@8f3c27a1c 2026-12-19` | — | Ready to publish (48,692 reading words, 20 `[[corr]]`) |
+| 2 | 2026-12-31 | `preflight PASS: castle-of-strathmay-scott v2 — 0 to fix, 0 waived; to look at: hyphen-joins 12, joins 1, folios 1, quote-balance 3, verse-joins 4, serial-commas 3 — tools@81bb51c8e 2026-12-31` | — | Republished v2 with 16 additional scan-verified `[[corr]]` (36 total) and 1813 title note |

@@ -1,7 +1,7 @@
 {
  "id": "castle-of-strathmay-scott",
- "version": 1,
- "date": "2026-12-18",
+ "version": 2,
+ "date": "2026-12-31",
  "title": "The Castle of Strathmay",
  "subtitle": "or, Scenes in the North: Illustrative of Scottish Manners and Society",
  "short_title": "The Castle of Strathmay",
@@ -47,15 +47,20 @@
  },
  "omitted_from_reading": "The title page of Volume II is in the JSON only; the seven-page publisher’s catalogue at the end of Volume II is omitted.",
  "notes_on_text": [
-  "Transcribed from the 1814 second edition (London: Thomas Tegg, W. Allason, and J. Dick, Edinburgh; originally published in Edinburgh in 1813 as Strathmay: or, Scenes in the North).",
+  "Transcribed from the 1814 second edition (London: Thomas Tegg, W. Allason, and J. Dick, Edinburgh). The novel first appeared in 1813 as “Strathmay; or, Scenes in the North.”",
   "Original spellings, Scots dialect, punctuation (including occasional parenthetical dialogue attributions and unclosed quotation marks), and Volume II’s printed chapter numbering—which prints Chapters XV, XVI, XVII, then repeats XV and XVII before continuing XVIII through XXIII—are kept as printed.",
-  "Twenty unmistakable printer’s errors (dropped or transposed letters, wrong sorts, stray accented sorts, and two periods printed for commas) are corrected in the reading editions and recorded with their printed forms in the JSON."
+  "Thirty-six unmistakable printer’s errors (dropped, doubled, or transposed letters, wrong sorts, stray accented sorts, and two periods printed for commas) are corrected in the reading editions and recorded with their printed forms in the JSON."
  ],
  "history": [
   {
    "version": 1,
    "date": "2026-12-18",
    "note": "First publication."
+  },
+  {
+   "version": 2,
+   "date": "2026-12-31",
+   "note": "Marked sixteen additional printer’s errors verified against the 1814 scan and updated the note on the 1813 first edition."
   }
  ],
  "divisions": [
