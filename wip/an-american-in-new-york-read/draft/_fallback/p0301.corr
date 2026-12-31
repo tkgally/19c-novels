@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 288]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "sketch may be", "replace": "[[cont]] sketch may be"}
+{"find": "“T am the waiter", "replace": "“I am the waiter"}
+{"find": "little fellow, I hope\n", "replace": "little fellow, I hope——”\n"}
+{"find": "“He's all right,", "replace": "“He’s all right,"}
+{"find": "\n\n288\n", "replace": "\n"}

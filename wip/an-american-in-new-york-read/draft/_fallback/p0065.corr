@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 56]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "grabs his sword", "replace": "[[cont]] grabs his sword"}
+{"find": "to fight Richard.’ “The old man", "replace": "to fight Richard.’\n\n“The old man"}
+{"find": "\n\n56\n", "replace": "\n"}

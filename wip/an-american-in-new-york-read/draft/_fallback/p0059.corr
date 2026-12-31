@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 50]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "Richard Thirds, I jest", "replace": "[[cont]] Richard Thirds, I jest"}
+{"find": "“** Shakespeare,’", "replace": "“‘Shakespeare,’"}
+{"find": "“All right. You see,", "replace": "“‘All right. You see,"}
+{"find": "—s-s-s-shee— and you’re", "replace": "—s-s-s-shee—and you’re"}
+{"find": "“Well, first night", "replace": "“‘Well, first night"}
+{"find": "\n\n50\n", "replace": "\n"}

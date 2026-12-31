@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 309]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "would have liked", "replace": "[[cont]] would have liked"}
+{"find": "“TI will,” he mused. “‘T’ll make", "replace": "“I will,” he mused. “I’ll make"}
+{"find": "\n\n309\n", "replace": "\n"}

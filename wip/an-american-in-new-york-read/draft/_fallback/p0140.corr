@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\n", "replace": "[[page 129]]\n\n"}
+{"find": "the young: fellow", "replace": "the young fellow"}
+{"find": "“Your own children.”", "replace": "“Your own children——”"}
+{"find": "“T have no children", "replace": "“I have no children"}
+{"find": "\n\n129\n", "replace": "\n"}

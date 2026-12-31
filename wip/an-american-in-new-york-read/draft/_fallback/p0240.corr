@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 227]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "“T shall not", "replace": "“I shall not"}
+{"find": "man and— do let", "replace": "man and—do let"}
+{"find": "“TI wish he", "replace": "“I wish he"}
+{"find": "\n\n227\n", "replace": "\n"}

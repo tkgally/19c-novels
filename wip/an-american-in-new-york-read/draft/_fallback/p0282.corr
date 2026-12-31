@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 269]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "steep, but that makes", "replace": "[[cont]] steep, but that makes"}
+{"find": "it won't be long", "replace": "it won’t be long"}
+{"find": "thought. ‘“‘Now why", "replace": "thought. “Now why"}
+{"find": "\n\n269\n", "replace": "\n"}

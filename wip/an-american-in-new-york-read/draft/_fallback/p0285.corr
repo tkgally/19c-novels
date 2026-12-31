@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 272]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "City before him", "replace": "[[cont]] City before him"}
+{"find": "see here?’", "replace": "see here?”"}
+{"find": "out. ‘Short,", "replace": "out. “Short,"}
+{"find": "you'll go, and of course you'll come", "replace": "you’ll go, and of course you’ll come"}
+{"find": "\n\n272\n", "replace": "\n"}

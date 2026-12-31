@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 75]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "twentyfive cents", "replace": "twenty-five cents"}
+{"find": "\n\n75", "replace": ""}

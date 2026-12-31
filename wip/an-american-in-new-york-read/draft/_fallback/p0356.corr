@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nthat there", "replace": "[[page 341]]\n\n[[cont]] that there"}
+{"find": "He studied. ‘I don’t", "replace": "He studied. “I don’t"}
+{"find": "more throw. I'll leave", "replace": "more throw. I’ll leave"}
+{"find": "threw— three fours,", "replace": "threw—three fours,"}
+{"find": "a tray. ‘Pretty fair", "replace": "a tray. “Pretty fair"}
+{"find": "\n\n341\n", "replace": "\n"}

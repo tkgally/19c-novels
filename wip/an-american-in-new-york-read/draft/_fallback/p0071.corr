@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 62]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "his words, but", "replace": "[[cont]] his words, but"}
+{"find": "what this-is for?”", "replace": "what this is for?”"}
+{"find": "worked for her*in Denver.”", "replace": "worked for her in Denver.”"}
+{"find": "to be his wife.’ The", "replace": "to be his wife.” The"}
+{"find": "remarked: ‘Madam, if", "replace": "remarked: “Madam, if"}
+{"find": "some other. near relative.”", "replace": "some other near relative.”"}
+{"find": "\n\n62\n", "replace": "\n"}

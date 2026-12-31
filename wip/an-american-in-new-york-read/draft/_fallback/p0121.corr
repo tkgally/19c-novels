@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 110]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "and he seemed to", "replace": "[[cont]] and he seemed to"}
+{"find": "at the. door", "replace": "at the door"}
+{"find": "‘Crazy,’ mused", "replace": "“Crazy,” mused"}
+{"find": "“T thought the", "replace": "“I thought the"}
+{"find": "to that riame,", "replace": "to that name,"}
+{"find": "all,” said the 110", "replace": "all,” said the"}

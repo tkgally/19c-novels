@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nwould be", "replace": "[[page 122]]\n\n[[cont]] would be"}
+{"find": "She’s rich: -", "replace": "She’s rich——”"}
+{"find": "him. ‘“Colonel,", "replace": "him. “Colonel,"}
+{"find": "love —over", "replace": "love—over"}
+{"find": "\n\n122\n", "replace": "\n"}

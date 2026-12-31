@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nIt was beautiful", "replace": "[[page 355]]\n\n[[cont]] It was beautiful"}
+{"find": "“I can prove it,", "replace": "“I <i>can</i> prove it,"}
+{"find": "\n\n355\n", "replace": "\n"}

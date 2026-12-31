@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 24]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "mit Broadway to", "replace": "[[cont]] mit Broadway to"}
+{"find": "park—‘‘find fault", "replace": "park—“find fault"}
+{"find": "sort of flipflap he", "replace": "sort of flip-flap he"}
+{"find": "\n\n24.\n", "replace": "\n"}

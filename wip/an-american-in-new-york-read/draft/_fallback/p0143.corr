@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nsubject when", "replace": "[[page 132]]\n\n[[cont]] subject when"}
+{"find": "“T ought to", "replace": "“I ought to"}
+{"find": "he said; ‘‘and I", "replace": "he said; “and I"}
+{"find": "in society here e", "replace": "in society here——”"}
+{"find": "\n\n132\n", "replace": "\n"}

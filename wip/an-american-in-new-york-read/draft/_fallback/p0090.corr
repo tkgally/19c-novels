@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 79]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "to all Americanism.", "replace": "[[cont]] to all Americanism."}
+{"find": "he won't stay", "replace": "he won’t stay"}
+{"find": "doesn’t seem so long", "replace": "doesn’t <i>seem</i> so long"}
+{"find": "fairly well.’’", "replace": "fairly well.”"}
+{"find": "\n\n79", "replace": ""}

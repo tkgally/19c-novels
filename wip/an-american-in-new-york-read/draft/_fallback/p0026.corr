@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 21]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "wasn’t hard to", "replace": "[[cont]] wasn’t hard to"}
+{"find": "American consul?” said he.", "replace": "American consul?’ said he."}
+{"find": "“Then i’gad,", "replace": "‘Then i’gad,"}
+{"find": "the wome.: smiled.", "replace": "the women smiled."}
+{"find": "‘‘Ma- _dam,”’", "replace": "“Madam,”"}
+{"find": "\n\n21\n", "replace": "\n"}

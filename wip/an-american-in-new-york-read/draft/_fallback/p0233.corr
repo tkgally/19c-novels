@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 222]]"}
+{"find": "An American in New York\n\nWhen a woman", "replace": "[[cont]] When a woman"}
+{"find": "\n\n‘When a man", "replace": "\n\n“When a man"}
+{"find": "“Tf we can", "replace": "“If we can"}
+{"find": "who believed. He", "replace": "who believed——”"}
+{"find": "eating ‘bread.”", "replace": "eating bread.”"}
+{"find": "\n\n222\n", "replace": "\n"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 47]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "zen. His hair", "replace": "[[cont]] zen. His hair"}
+{"find": "customer. ‘The old man", "replace": "customer. The old man"}
+{"find": "much forhim. Heturned about,", "replace": "much for him. He turned about,"}
+{"find": "\n\n47\n", "replace": "\n"}

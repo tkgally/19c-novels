@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nhis reports", "replace": "[[page 130]]\n\n[[cont]] his reports"}
+{"find": "do for you?” ‘Well,", "replace": "do for you?’ ‘Well,"}
+{"find": "\n\n130\n", "replace": "\n"}

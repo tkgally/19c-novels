@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 20]]"}
+{"find": "An American. in New York\n\n", "replace": ""}
+{"find": "a sort of favorite", "replace": "[[cont]] a sort of favorite"}
+{"find": "mountain .range where", "replace": "mountain range where"}
+{"find": "\n\n20\n", "replace": "\n"}

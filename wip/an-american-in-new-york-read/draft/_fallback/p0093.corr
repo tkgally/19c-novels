@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 82]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "matter how prosperous", "replace": "[[cont]] matter how prosperous"}
+{"find": "‘Colonel, I am_inclined", "replace": "“Colonel, I am inclined"}
+{"find": "said. ‘My life,", "replace": "said. “My life,"}
+{"find": "\n\n82", "replace": ""}

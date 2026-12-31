@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 57]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "the train like", "replace": "[[cont]] the train like"}
+{"find": "said: ‘‘Oh, poor", "replace": "said: “Oh, poor"}
+{"find": "every time.’ Son-in-law", "replace": "every time.” Son-in-law"}
+{"find": "another parrot.”’’”", "replace": "another parrot.”’”"}
+{"find": "‘““Hfe was an old", "replace": "“He was an old"}
+{"find": "finished. ‘Ah, that", "replace": "finished. “Ah, that"}
+{"find": "\n\n57\n", "replace": "\n"}

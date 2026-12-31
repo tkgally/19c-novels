@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 314]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "when Sammy came.", "replace": "[[cont]] when Sammy came."}
+{"find": "came. ‘Hand me", "replace": "came. “Hand me"}
+{"find": "American. ‘Match, too,", "replace": "American. “Match, too,"}
+{"find": "fellow “‘stood about”", "replace": "fellow “stood about”"}
+{"find": "\n\n314\n", "replace": "\n"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 305]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "CHAPTER XXIV. DIDN’T WANT TO BE CONGRATULATED.", "replace": "# Chapter XXIV.\n\n[[subtitle]] Didn’t Want to Be Congratulated."}
+{"find": "\n\n305\n", "replace": "\n"}

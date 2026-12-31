@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 102]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "ing myself for a", "replace": "[[cont]] ing myself for a"}
+{"find": "We'll give Chesterfield", "replace": "We’ll give Chesterfield"}
+{"find": "what selfcongratulation may", "replace": "what self-congratulation may"}
+{"find": "\n\n102", "replace": ""}

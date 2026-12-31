@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 242]]"}
+{"find": "An American in New York\n\nhe had seen", "replace": "[[cont]] he had seen"}
+{"find": "“Tt is hardly", "replace": "“It is hardly"}
+{"find": "pocket-books, eh?”’", "replace": "pocket-books, eh?”"}
+{"find": "\n\n242\n", "replace": "\n"}

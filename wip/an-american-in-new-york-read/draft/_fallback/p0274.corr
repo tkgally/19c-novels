@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 261]]"}
+{"find": "An American in New York\n\nhe had done", "replace": "[[cont]] he had done"}
+{"find": "“I will-sleep,”", "replace": "“I will sleep,”"}
+{"find": "At ten o'clock", "replace": "At ten o’clock"}
+{"find": "\n\n261\n", "replace": "\n"}

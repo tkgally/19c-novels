@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 280]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "CHAPTER XXII. NOT A WORD ABOUT HER.", "replace": "# Chapter XXII.\n\n[[subtitle]] Not a Word About Her."}
+{"find": "advance. ‘‘Yes,”", "replace": "advance. “Yes,”"}
+{"find": "some money —small sum", "replace": "some money—small sum"}
+{"find": "“What's the limit?”", "replace": "“What’s the limit?”"}
+{"find": "I didn’t”", "replace": "I didn’t——”"}
+{"find": "\n\n280\n", "replace": "\n"}

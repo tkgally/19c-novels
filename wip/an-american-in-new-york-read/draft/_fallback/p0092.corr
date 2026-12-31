@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 81]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "It’s no light", "replace": "[[cont]] It’s no light"}
+{"find": "you've got", "replace": "you’ve got"}
+{"find": "shrewdest of -politicians?", "replace": "shrewdest of politicians?"}
+{"find": "\n\n81", "replace": ""}

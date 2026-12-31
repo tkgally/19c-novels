@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nwhen was", "replace": "[[page 144]]\n\n[[cont]] when was"}
+{"find": "“I'll swear", "replace": "“I’ll swear"}
+{"find": "I'd marry", "replace": "I’d marry"}
+{"find": "“T never told", "replace": "“I never told"}
+{"find": "from’ killing", "replace": "from killing"}
+{"find": "\n\n144\n", "replace": "\n"}

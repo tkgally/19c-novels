@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\n“Yes, dad.”", "replace": "[[page 193]]\n\n“Yes, dad.”"}
+{"find": "“Dad——”’_ He", "replace": "“Dad——” He"}
+{"find": "the Colonel's hands", "replace": "the Colonel’s hands"}
+{"find": "“Tf you find", "replace": "“If you find"}
+{"find": "“T don’t know.”", "replace": "“I don’t know.”"}
+{"find": "“T haven’t decided", "replace": "“I haven’t decided"}
+{"find": "Now you\n\n193", "replace": "Now you"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\n", "replace": "[[page 352]]\n\n"}
+{"find": "Colonel and ‘Margaret", "replace": "Colonel and Margaret"}
+{"find": "to the hotel: On", "replace": "to the hotel. On"}
+{"find": "Blandin—the man who a", "replace": "Blandin—the man who——”"}
+{"find": "broke in. ‘We shall", "replace": "broke in. “We shall"}
+{"find": "* * * * * * *", "replace": "[[break]]"}
+{"find": "\n\n352\n", "replace": "\n"}

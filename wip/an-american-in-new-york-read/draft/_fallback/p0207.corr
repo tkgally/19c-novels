@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nshe liked", "replace": "[[page 196]]\n\n[[cont]] she liked"}
+{"find": "said that-she was", "replace": "said that she was"}
+{"find": "“T wonder", "replace": "“I wonder"}
+{"find": "trees, more\n\n196", "replace": "trees, more"}

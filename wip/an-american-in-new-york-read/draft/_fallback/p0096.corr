@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 85]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "stimulating him,", "replace": "[[cont]] stimulating him,"}
+{"find": "“TI suppose that", "replace": "“I suppose that"}
+{"find": "worth living?’”’", "replace": "worth living?’”"}
+{"find": "“TI tried to play wise with her, but I'll bet", "replace": "“I tried to play wise with her, but I’ll bet"}
+{"find": "\n\n85", "replace": ""}

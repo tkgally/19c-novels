@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 80]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "that the freedom", "replace": "[[cont]] that the freedom"}
+{"find": "part of \\ oman requires", "replace": "part of woman requires"}
+{"find": "“T thought it took", "replace": "“I thought it took"}
+{"find": "\n\n80", "replace": ""}

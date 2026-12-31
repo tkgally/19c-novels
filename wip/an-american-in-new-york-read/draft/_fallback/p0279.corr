@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 266]]"}
+{"find": "An American in New York\n\ndramatists spoke", "replace": "[[cont]] dramatists spoke"}
+{"find": "remarked: ‘The reason", "replace": "remarked: “The reason"}
+{"find": "\n\n266\n", "replace": "\n"}

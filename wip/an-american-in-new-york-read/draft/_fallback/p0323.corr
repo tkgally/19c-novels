@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 310]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "it went all", "replace": "[[cont]] it went all"}
+{"find": "for weeks —so long", "replace": "for weeks—so long"}
+{"find": "Sit here,’ and", "replace": "Sit here,” and"}
+{"find": "for him. ‘There are", "replace": "for him. “There are"}
+{"find": "\n\n310\n", "replace": "\n"}

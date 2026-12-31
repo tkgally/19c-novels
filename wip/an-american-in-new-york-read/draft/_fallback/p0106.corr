@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 95]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "darky made a break", "replace": "[[cont]] darky made a break"}
+{"find": "\n\n95", "replace": ""}

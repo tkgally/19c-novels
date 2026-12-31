@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 71]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "he said; ‘I’ve lost", "replace": "[[cont]] he said; ‘I’ve lost"}
+{"find": "YVish I hadn’t", "replace": "Wish I hadn’t"}
+{"find": "stop‘to get", "replace": "stop to get"}
+{"find": "“Got it with you", "replace": "“‘Got it with you"}
+{"find": "Brad; i:quired,", "replace": "Brady inquired,"}
+{"find": "‘I'll tell you what I'll do; I'll let", "replace": "‘I’ll tell you what I’ll do; I’ll let"}
+{"find": "“‘T love the girl,’", "replace": "“‘I love the girl,’"}
+{"find": "license,\n\ndid I?” 71", "replace": "license, did I?’"}

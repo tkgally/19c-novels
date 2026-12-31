@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nF An American in New York\n\n", "replace": "[[page 148]]\n\n"}
+{"find": "guess there is a sort", "replace": "guess there <i>is</i> a sort"}
+{"find": "is so cheap?”,", "replace": "is so cheap?”"}
+{"find": "at this time.” x 4\n", "replace": "at this time.”\n"}
+{"find": "\n\n148\n", "replace": "\n"}

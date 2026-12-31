@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 37]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "and freedom granted", "replace": "[[cont]] and freedom granted"}
+{"find": "for us to go,”’ said", "replace": "for us to go,” said"}
+{"find": "with a bow. ‘Madam,", "replace": "with a bow. “Madam,"}
+{"find": "“Tt was in a rural", "replace": "“It was in a rural"}
+{"find": "\n\n37\n", "replace": "\n"}

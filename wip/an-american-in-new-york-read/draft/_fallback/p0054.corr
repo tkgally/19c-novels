@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 45]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "chariots will move", "replace": "[[cont]] chariots will move"}
+{"find": "not seem so. ‘Trace back", "replace": "not seem so. Trace back"}
+{"find": "precepts of hisown?", "replace": "precepts of his own?"}
+{"find": "found in the potatofield and", "replace": "found in the potato-field and"}
+{"find": "an evening\n\ncustom to watch", "replace": "an evening custom to watch"}
+{"find": "acquaintance. “Well, not wholly,’ said", "replace": "acquaintance.\n\n“Well, not wholly,” said"}
+{"find": "\n\n45\n", "replace": "\n"}

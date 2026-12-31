@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 64]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "that she was not", "replace": "[[cont]] that she was not"}
+{"find": "the Colonel well —that is,", "replace": "the Colonel well—that is,"}
+{"find": "\n\n64\n", "replace": "\n"}

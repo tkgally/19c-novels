@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 90]]"}
+{"find": "An American in N ew York\n\n", "replace": ""}
+{"find": "supposed understanding", "replace": "[[cont]] supposed understanding"}
+{"find": "“T well:recall", "replace": "“I well recall"}
+{"find": "\n\ngo", "replace": ""}

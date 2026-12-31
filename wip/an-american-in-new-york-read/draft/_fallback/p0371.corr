@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nsay?’ he repeated when they had gone out upon the sidewalk. “Cried, dad; broke down and cried.” “Huh. Where is she now?” “In her apartments.” “Lead me there.”", "replace": "[[page 354]]\n\n[[cont]] say?” he repeated when they had gone out upon the sidewalk.\n\n“Cried, dad; broke down and cried.”\n\n“Huh. Where is she now?”\n\n“In her apartments.”\n\n“Lead me there.”"}
+{"find": "* * * * * * *", "replace": "[[break]]"}
+{"find": "on a sofa. ‘Go out,", "replace": "on a sofa. “Go out,"}
+{"find": "“T—I started in", "replace": "“I—I started in"}
+{"find": "\n\n354\n", "replace": "\n"}

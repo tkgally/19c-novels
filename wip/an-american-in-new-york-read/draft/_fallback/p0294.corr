@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 281]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "a party of us\n", "replace": "a party of us——”\n"}
+{"find": "“T am going", "replace": "“I am going"}
+{"find": "if you've ever", "replace": "if you’ve ever"}
+{"find": "\n\n281\n\n”\n", "replace": "\n"}

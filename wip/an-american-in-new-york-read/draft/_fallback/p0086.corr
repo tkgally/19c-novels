@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 77]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "with the clawless", "replace": "[[cont]] with the clawless"}
+{"find": "commonsense.", "replace": "common-sense."}
+{"find": "vo taries.", "replace": "votaries."}
+{"find": "\n\n77", "replace": ""}

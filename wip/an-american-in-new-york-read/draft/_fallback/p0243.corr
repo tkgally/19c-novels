@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 230]]"}
+{"find": "An American in New York\n\ntwinkling of an eye", "replace": "[[cont]] twinkling of an eye"}
+{"find": "agreement. ‘Ah, hope", "replace": "agreement. “Ah, hope"}
+{"find": "\n\n230\n", "replace": "\n"}

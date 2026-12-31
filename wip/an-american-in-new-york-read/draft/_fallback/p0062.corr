@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 53]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "and some half-naked", "replace": "[[cont]] and some half-naked"}
+{"find": "Ant’ny, and I lowed she", "replace": "Ant’ny, and I ’lowed she"}
+{"find": "\n\n“Well, then the", "replace": "\n\n“‘Well, then the"}
+{"find": "king’s daughterin-law, the", "replace": "king’s daughter-in-law, the"}
+{"find": "\n\n53\n", "replace": "\n"}

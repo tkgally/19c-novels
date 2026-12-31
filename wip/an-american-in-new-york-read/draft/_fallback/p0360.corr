@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\ngold brick", "replace": "[[page 345]]\n\n[[cont]] gold brick"}
+{"find": "“Won't you please let", "replace": "“Won’t you please let"}
+{"find": "part of it? Won't you if", "replace": "part of it? Won’t you if"}
+{"find": "thousand. Won't you please", "replace": "thousand. Won’t you please"}
+{"find": "“You know,”’ she said, “‘I threatened", "replace": "“You know,” she said, “I threatened"}
+{"find": "\n\n345\n", "replace": "\n"}

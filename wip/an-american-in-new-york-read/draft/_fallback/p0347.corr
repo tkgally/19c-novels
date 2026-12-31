@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\ning never", "replace": "[[page 334]]\n\n[[cont]] ing never"}
+{"find": "“T couldn’t be placed", "replace": "“I couldn’t be placed"}
+{"find": "talk that way, Remember you are v", "replace": "talk that way. Remember you are——”"}
+{"find": "something that:””", "replace": "something that——”"}
+{"find": "\n\n334\n", "replace": "\n"}

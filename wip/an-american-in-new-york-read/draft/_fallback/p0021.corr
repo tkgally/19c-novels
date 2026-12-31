@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 18]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "reminiscence of the", "replace": "[[cont]] reminiscence of the"}
+{"find": "him a latterday Sir Roger", "replace": "him a latter-day Sir Roger"}
+{"find": "\n\n18\n", "replace": "\n"}

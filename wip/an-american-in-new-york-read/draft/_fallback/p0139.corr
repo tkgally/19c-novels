@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\na sudden", "replace": "[[page 128]]\n\n[[cont]] a sudden"}
+{"find": "continued: ‘Yes,", "replace": "continued: “Yes,"}
+{"find": "you weren't secretly", "replace": "you weren’t secretly"}
+{"find": "\n\n128\n", "replace": "\n"}

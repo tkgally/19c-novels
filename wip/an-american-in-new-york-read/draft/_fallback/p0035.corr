@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 28]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "and I shall not", "replace": "[[cont]] and I shall not"}
+{"find": "she gotin. ‘Oh, Iam so", "replace": "she got in. ‘Oh, I am so"}
+{"find": "I haven't it.’", "replace": "I haven’t it.’"}
+{"find": "\n\n‘Oh, yes, I gave", "replace": "\n\n“‘Oh, yes, I gave"}
+{"find": "““*T beg your pardon, but", "replace": "“‘I beg your pardon, but"}
+{"find": "or I'll call the cop.’", "replace": "or I’ll call the cop.’"}
+{"find": "“‘T beg your pardon, here", "replace": "“‘I beg your pardon, here"}
+{"find": "\n\n28\n", "replace": "\n"}

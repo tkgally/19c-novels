@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 297]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "play would be", "replace": "[[cont]] play would be"}
+{"find": "congratulation. ‘Everything", "replace": "congratulation. “Everything"}
+{"find": "wrote. ‘“The weather", "replace": "wrote. “The weather"}
+{"find": "as lam able", "replace": "as I am able"}
+{"find": "\n\n297\n", "replace": "\n"}

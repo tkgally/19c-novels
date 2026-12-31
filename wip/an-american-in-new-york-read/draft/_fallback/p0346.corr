@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nthey walked", "replace": "[[page 333]]\n\n[[cont]] they walked"}
+{"find": "to the country?”’", "replace": "to the country?”"}
+{"find": "“T don’t remember.", "replace": "“I don’t remember."}
+{"find": "upon a scene. ‘The house", "replace": "upon a scene. “The house"}
+{"find": "that we are, we find", "replace": "that we <i>are</i>, we find"}
+{"find": "\n\n333\n", "replace": "\n"}

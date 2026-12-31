@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 247]]"}
+{"find": "An American in New York\n\nthem for me.", "replace": "[[cont]] them for me."}
+{"find": "Good night.”\n\nCarefully", "replace": "Good night.”\n\n[[break]]\n\nCarefully"}
+{"find": "Sammy _ inquired.", "replace": "Sammy inquired."}
+{"find": "“Ves,”", "replace": "“Yes.”"}
+{"find": "\n\n247\n", "replace": "\n"}

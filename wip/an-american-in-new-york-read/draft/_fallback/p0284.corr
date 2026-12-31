@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 271]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "own amusement,” replied", "replace": "[[cont]] own amusement,” replied"}
+{"find": "Sammy. ‘He can", "replace": "Sammy. “He can"}
+{"find": "that he is rich.", "replace": "that he <i>is</i> rich."}
+{"find": "\n\n271\n", "replace": "\n"}

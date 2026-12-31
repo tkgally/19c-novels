@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 286]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "like a memorial", "replace": "[[cont]] like a memorial"}
+{"find": "of a longhidden vengeance.", "replace": "of a long-hidden vengeance."}
+{"find": "\n\n286\n", "replace": "\n"}

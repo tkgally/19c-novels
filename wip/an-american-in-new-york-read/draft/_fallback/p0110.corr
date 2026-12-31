@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 99]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "age it. “But", "replace": "[[cont]] age it. “But"}
+{"find": "deuce ‘you are", "replace": "deuce you are"}
+{"find": "moments I a", "replace": "moments I——”"}
+{"find": "any— any damned", "replace": "any—any damned"}
+{"find": "\n\n99", "replace": ""}

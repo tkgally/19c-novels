@@ -1,0 +1,3 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nthis hotel.", "replace": "[[page 133]]\n\n[[cont]] this hotel."}
+{"find": "as much _ here,", "replace": "as much here,"}
+{"find": "\n\n133\n", "replace": "\n"}

@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nto know", "replace": "[[page 138]]\n\n[[cont]] to know"}
+{"find": "In you J fancy", "replace": "In you I fancy"}
+{"find": "“T am waiting", "replace": "“I am waiting"}
+{"find": "You married for a\n", "replace": "You married for——”\n"}
+{"find": "“Weren't you", "replace": "“Weren’t you"}
+{"find": "\n\n138\n", "replace": "\n"}

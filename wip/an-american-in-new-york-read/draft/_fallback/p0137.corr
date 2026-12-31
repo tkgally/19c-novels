@@ -1,0 +1,4 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\ntruth, as", "replace": "[[page 126]]\n\n[[cont]] truth, as"}
+{"find": "for owllike he", "replace": "for owl-like he"}
+{"find": "American, ‘“‘he thought", "replace": "American, “he thought"}
+{"find": "\n\n126\n", "replace": "\n"}

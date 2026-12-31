@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 311]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "onel, ‘‘but you", "replace": "[[cont]] onel, “but you"}
+{"find": "yourself; you a\n", "replace": "yourself; you——”\n"}
+{"find": "““Madam—Margaret,", "replace": "“Madam—Margaret,"}
+{"find": "it is,so far", "replace": "it is, so far"}
+{"find": "\n\n311\n", "replace": "\n"}

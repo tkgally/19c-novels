@@ -1,0 +1,8 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nfront of them. “Gentlemen,” said he, ‘‘won’t\n\nyou please help me along a little? I’m hun-\n\ngry and if you'll please give me a few cents”", "replace": "[[page 160]]\n\n[[cont]] front of them. “Gentlemen,” said he, “won’t you please help me along a little? I’m hungry and if you’ll please give me a few cents——”"}
+{"find": "“TI was reading", "replace": "“I was reading"}
+{"find": "sandwich contains 2\n", "replace": "sandwich contains——”\n"}
+{"find": "Colonel, “‘but it’s", "replace": "Colonel, “but it’s"}
+{"find": "his stepfather.", "replace": "his step-father."}
+{"find": "appeal? ‘‘Now,”", "replace": "appeal? “Now,”"}
+{"find": "man, you——”’", "replace": "man, you——”"}
+{"find": "\n\n160\n", "replace": "\n"}

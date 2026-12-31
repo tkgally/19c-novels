@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 236]]"}
+{"find": "An American in New York\n\ndrayman she would", "replace": "[[cont]] drayman she would"}
+{"find": "in a wormeaten mansion", "replace": "in a worm-eaten mansion"}
+{"find": "said. ‘No. I can’t", "replace": "said. “No. I can’t"}
+{"find": "only as ——”", "replace": "only as——”"}
+{"find": "hesitated. ‘And then— then", "replace": "hesitated. “And then—then"}
+{"find": "\n\n236\n", "replace": "\n"}

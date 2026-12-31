@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 66]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "columns there is", "replace": "[[cont]] columns there is"}
+{"find": "smiled. ‘Newspapers print", "replace": "smiled. “Newspapers print"}
+{"find": "their readers,”’ said he.", "replace": "their readers,” said he."}
+{"find": "Colonel, ‘‘and they have", "replace": "Colonel, “and they have"}
+{"find": "shoulders. ‘Oh, patriotism,”", "replace": "shoulders. “Oh, patriotism,”"}
+{"find": "\n\n66\n", "replace": "\n"}

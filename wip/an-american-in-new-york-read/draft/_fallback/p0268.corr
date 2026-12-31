@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 255]]"}
+{"find": "An American in New York\n\nflagging a train", "replace": "[[cont]] flagging a train"}
+{"find": "“TI think I", "replace": "“I think I"}
+{"find": "said. ‘Call it", "replace": "said. “Call it"}
+{"find": "a risk to —I might", "replace": "a risk to—I might"}
+{"find": "at the.top. ‘“‘Perhaps", "replace": "at the top. “Perhaps"}
+{"find": "is to be\n\n”", "replace": "is to be——”"}
+{"find": "mention of ‘“‘advance.”", "replace": "mention of “advance.”"}
+{"find": "New York.’”’", "replace": "New York.’”"}
+{"find": "\n\n255\n", "replace": "\n"}

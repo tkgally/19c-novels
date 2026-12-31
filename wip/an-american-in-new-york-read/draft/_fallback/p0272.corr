@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 259]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "CHAPTER XX. THE PRESS AGENT.", "replace": "# Chapter XX.\n\n[[subtitle]] The Press Agent."}
+{"find": "out: ‘‘Why, bless", "replace": "out: “Why, bless"}
+{"find": "muttered, “‘won’t do,”", "replace": "muttered, “won’t do,”"}
+{"find": "pieces. ‘“‘Now, just", "replace": "pieces. “Now, just"}
+{"find": "\n\n259\n", "replace": "\n"}

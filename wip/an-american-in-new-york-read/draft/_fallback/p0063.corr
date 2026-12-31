@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 54]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "mournin’ like,", "replace": "[[cont]] mournin’ like,"}
+{"find": "“‘T know that", "replace": "“‘I know that"}
+{"find": "killin’ him— wanted to", "replace": "killin’ him—wanted to"}
+{"find": "yelled out, ‘Dodge, you fool!”", "replace": "yelled out, “Dodge, you fool!”"}
+{"find": "sword drap and *lowed she", "replace": "sword drap and ’lowed she"}
+{"find": "\n\n54\n", "replace": "\n"}

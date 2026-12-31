@@ -1,0 +1,6 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nsummon strength", "replace": "[[page 356]]\n\n[[cont]] summon strength"}
+{"find": "In your éye is", "replace": "In your eye is"}
+{"find": "And what man shall", "replace": "And what <i>man</i> shall"}
+{"find": "Sam—lImogene,", "replace": "Sam—Imogene,"}
+{"find": "[THE END.]", "replace": "[[center]] [THE END.]"}
+{"find": "\n\n356\n", "replace": "\n"}

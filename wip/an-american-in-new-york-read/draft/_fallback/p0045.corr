@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 36]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "similate some of", "replace": "[[cont]] similate some of"}
+{"find": "\n\n36\n", "replace": "\n"}

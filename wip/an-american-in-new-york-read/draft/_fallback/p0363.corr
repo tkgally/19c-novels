@@ -1,0 +1,9 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\nword—going", "replace": "[[page 348]]\n\n[[cont]] word—going"}
+{"find": "\n\nVas,”\n\n", "replace": "\n\n“Yes.”\n\n"}
+{"find": "“T had no idea", "replace": "“I had no idea"}
+{"find": "The end has come, and.”", "replace": "The end has come, and——”"}
+{"find": "to Margaret. ‘I must", "replace": "to Margaret. “I must"}
+{"find": "“I must go at once a", "replace": "“I must go at once——”"}
+{"find": "shouted. ‘Come with", "replace": "shouted. “Come with"}
+{"find": "for wraps— with me.”", "replace": "for wraps—with me.”"}
+{"find": "\n\n348\n", "replace": "\n"}

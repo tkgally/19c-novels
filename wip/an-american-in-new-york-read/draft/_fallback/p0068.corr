@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 59]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "room. She was taken", "replace": "[[cont]] room. She was taken"}
+{"find": "see that bill,’ and", "replace": "see that bill,” and"}
+{"find": "cried out: ‘Why, this", "replace": "cried out: “Why, this"}
+{"find": "\n\n59\n", "replace": "\n"}

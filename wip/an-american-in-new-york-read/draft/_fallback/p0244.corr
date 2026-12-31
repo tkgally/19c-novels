@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 231]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "Wasn't Jefferson", "replace": "Wasn’t Jefferson"}
+{"find": "spoke. ‘His greatness", "replace": "spoke. “His greatness"}
+{"find": "\n\n231\n", "replace": "\n"}

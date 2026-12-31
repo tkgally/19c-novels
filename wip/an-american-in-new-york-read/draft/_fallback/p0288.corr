@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 275]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "than congratulated.", "replace": "[[cont]] than congratulated."}
+{"find": "hour. I'll write", "replace": "hour. I’ll write"}
+{"find": "looking gloweyed at", "replace": "looking glow-eyed at"}
+{"find": "twilight. he", "replace": "twilight, he"}
+{"find": "\n\n275\n", "replace": "\n"}

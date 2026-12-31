@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 243]]"}
+{"find": "An American in New York\n\nworth something", "replace": "[[cont]] worth something"}
+{"find": "in him— when", "replace": "in him—when"}
+{"find": "of OM So-and-so", "replace": "of Old So-and-so"}
+{"find": "“Fladn’t noticed", "replace": "“Hadn’t noticed"}
+{"find": "if you've retained", "replace": "if you’ve retained"}
+{"find": "They'll call you", "replace": "They’ll call you"}
+{"find": "\n\n243\n", "replace": "\n"}

@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 315]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "same, standing near", "replace": "[[cont]] same, standing near"}
+{"find": "with a’start.and saw me.", "replace": "with a start and saw me."}
+{"find": "“T do feel", "replace": "“I do feel"}
+{"find": "“T wouldn’t,", "replace": "“I wouldn’t,"}
+{"find": "\n\n315\n", "replace": "\n"}

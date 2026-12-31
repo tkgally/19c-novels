@@ -1,0 +1,10 @@
+{"find": "[[page ?]]", "replace": "[[page 268]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "I could have written", "replace": "[[cont]] I could have written"}
+{"find": "letter with a", "replace": "letter with——”"}
+{"find": "the old lady\n\n”", "replace": "the old lady——”"}
+{"find": "fumed. ‘Old lady", "replace": "fumed. “Old lady"}
+{"find": "And I'm willing", "replace": "And I’m willing"}
+{"find": "“T don’t know", "replace": "“I don’t know"}
+{"find": "night. ‘Did I tell", "replace": "night. Did I tell"}
+{"find": "\n\n268\n", "replace": "\n"}

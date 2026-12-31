@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 298]]"}
+{"find": "An American in New York\n\n", "replace": ""}
+{"find": "say was once", "replace": "[[cont]] say was once"}
+{"find": "We'll be down", "replace": "We’ll be down"}
+{"find": "that we'll go", "replace": "that we’ll go"}
+{"find": "Hle’s a fine", "replace": "He’s a fine"}
+{"find": "\n\n298\n", "replace": "\n"}

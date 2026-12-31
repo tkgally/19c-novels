@@ -1,0 +1,5 @@
+{"find": "[[page ?]]\n\nAn American in New York\n\n", "replace": "[[page 322]]\n\n"}
+{"find": "blue as a ‘“‘huckleberry.”", "replace": "blue as a “huckleberry.”"}
+{"find": "on his ‘‘make-up” shelf. ‘All for nothing.”", "replace": "on his “make-up” shelf. “All for nothing.”"}
+{"find": "crowded and you'll get", "replace": "crowded and you’ll get"}
+{"find": "\n\n322\n", "replace": "\n"}
