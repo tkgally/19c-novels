@@ -1,0 +1,2 @@
+{"find": "He wrote:\n\n“Your news", "replace": "He wrote:\n\n<blockquote>\n“Your news"}
+{"find": "for which she\n", "replace": "for which she\n</blockquote>\n"}

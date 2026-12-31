@@ -1,0 +1,3 @@
+{"find": "M<sc>r.</sc> B<sc>arton</sc> was long", "replace": "M<sc>r. barton</sc> was long"}
+{"find": "letter ended:\n\n“Dear Father", "replace": "letter ended:\n\n<blockquote>\n“Dear Father"}
+{"find": "to both of us.”\n\nThis duty", "replace": "to both of us.”\n</blockquote>\n\nThis duty"}

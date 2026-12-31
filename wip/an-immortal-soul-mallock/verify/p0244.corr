@@ -1,0 +1,2 @@
+{"find": "[[page ?]]\n\n[[cont]]danger,", "replace": "[[page ?]]\n\n<blockquote>\n[[cont]]danger,"}
+{"find": "L<sc>ipscombe</sc>.”\n", "replace": "L<sc>ipscombe</sc>.”\n</blockquote>\n"}
