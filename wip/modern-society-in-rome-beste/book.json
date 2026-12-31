@@ -1,0 +1,75 @@
+{
+ "id": "modern-society-in-rome-beste",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Modern Society in Rome",
+ "subtitle": "A Novel",
+ "short_title": "Modern Society in Rome",
+ "authors": [
+  {
+   "name": "J. Richard Beste",
+   "sort": "Beste, J. Richard",
+   "born": 1806,
+   "died": 1885
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett, Publishers, Successors to Henry Colburn",
+ "year": 1856,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "Rome and northern Italy",
+ "period": "1848–1849",
+ "subjects": [
+  "Rome",
+  "Italian unification",
+  "Roman Republic of 1849",
+  "British travelers",
+  "society"
+ ],
+ "summary": "Draft placeholder — to be written after transcription and review.",
+ "source": {
+  "ia_identifier": "modernsocietyinr00best",
+  "contributor": "Harry Ransom Center, University of Texas at Austin",
+  "hidden_leaves": [0, 377],
+  "items": [
+   {
+    "ia_identifier": "modernsocietyinr00best",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 377],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "modernsocietyinr00best_0",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 349],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "modernsocietyinr00best_1",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 317],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {"at": "p0005", "kind": "titlepage"},
+  {"at": "p0007", "kind": "preface", "title": "Preface"},
+  {"at": "p1005", "kind": "front", "reading": false, "title": "Front matter (Volume II)"},
+  {"at": "p2005", "kind": "front", "reading": false, "title": "Front matter (Volume III)"}
+ ],
+ "parts": [
+  {"before": "p0013", "title": "Volume I"},
+  {"before": "p1009", "title": "Volume II"},
+  {"before": "p2009", "title": "Volume III"}
+ ]
+}
