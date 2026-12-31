@@ -1,0 +1,79 @@
+{
+ "p0015": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "to Colma!”—OSSIAN.",
+   "replace": "to Colma!’”—OSSIAN.",
+   "draft": "to Colma!”—OSSIAN.",
+   "verified": "to Colma!’”—OSSIAN.",
+   "context": "shall my voice be for my friends: pleasant were her friends to Colma!”—OSSIAN. ⏎ </blockquote> ⏎  ⏎ O<sc>n</sc> a fine autumnal evening in the y"
+  }
+ ],
+ "p0155": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "BURN’S ADDRESS TO THE UNCO’ GUDE.",
+   "replace": "B<sc>urn’s</sc> A<sc>ddress to the</sc> U<sc>nco’</sc> G<sc>ude</sc>.",
+   "draft": "BURN’S ADDRESS TO THE UNCO’ GUDE.",
+   "verified": "B<sc>urn’s</sc> A<sc>ddress to the</sc> U<sc>nco’</sc> G<sc>ude</sc>.",
+   "context": "a’ the lave, ⏎ Your better art o’ hiding.” ⏎ </verse> ⏎ [[right]] BURN’S ADDRESS TO THE UNCO’ GUDE. ⏎  ⏎ T<sc>he</sc> sinking sun had just gilded with a ⏎ "
+  }
+ ],
+ "p0241": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[right]] MIDSUMMER NIGHT’S DREAM.",
+   "replace": "[[right]] <sc>Midsummer Night’s Dream</sc>.",
+   "draft": "[[right]] MIDSUMMER NIGHT’S DREAM.",
+   "verified": "[[right]] <sc>Midsummer Night’s Dream</sc>.",
+   "context": "what art ⏎ You sway the motion of Demetrius’ heart. ⏎ </verse> ⏎  ⏎ [[right]] MIDSUMMER NIGHT’S DREAM. ⏎  ⏎ M<sc>y</sc> father returned the day after the fire, unacco"
+  }
+ ],
+ "p0294": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "[[right]] S<sc>helley.</sc>",
+   "replace": "[[right]] SHELLEY.",
+   "draft": "[[right]] S<sc>helley.</sc>",
+   "verified": "[[right]] SHELLEY.",
+   "context": "heavenly strains ⏎ That filled the lonely dwelling.” ⏎ </verse> ⏎ [[right]] S<sc>helley.</sc> ⏎  ⏎ A<sc>t</sc> last the birthday, for which there had been su"
+  }
+ ],
+ "p0481": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "order to improve the",
+   "replace": "order to improye the",
+   "draft": "der to improve the",
+   "verified": "der to improye the",
+   "context": "ed to turn my taste to the graver style of church music, in order to improve the service of your church, and I willingly lent my aid towards"
+  }
+ ],
+ "p0520": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "we are descended. “Therefore,”",
+   "replace": "we are descended: “Therefore,”",
+   "draft": "re descended. “Therefore,",
+   "verified": "re descended: “Therefore,",
+   "context": " whom, said he, smiling like a portrait of Titian, you know we are descended. “Therefore,” he added, “let not any strange sights or wild witchery surp"
+  }
+ ],
+ "p0572": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "“<i>Margaret . . . . . . is saved!</i>”",
+   "replace": "“Margaret . . . . . <i>is saved!</i>”",
+   "draft": "“<i>Margaret . . . . . . is saved!</i",
+   "verified": "“Margaret . . . . . <i>is saved!</i",
+   "context": "us, the conclusion (and finest thing) in Faust: ⏎  ⏎ [[center]] “<i>Margaret . . . . . . is saved!</i>” ⏎  ⏎ [[center]] THE END. ⏎  ⏎ [[center]] LONDON: ⏎  ⏎ [[center]] Printe"
+  }
+ ]
+}
