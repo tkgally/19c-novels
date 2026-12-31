@@ -1,0 +1,127 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (11)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0018: …n a lonely cot-|tage, far from … (hyphen removed; check)
+            - hyphen join at p0067: …t be justly ap-|plied the follo… (hyphen removed; check)
+            - hyphen join at p0119: …uraged by flat-|terers, and the… (hyphen removed; check)
+            - hyphen join at p0124: …sentence we de-|cree! At those … (hyphen removed; check)
+            - hyphen join at p0155: …ls our imagina-|tions can dream… (hyphen removed; check)
+            - hyphen join at p0221: … not yet despe-|rate—yes, Henri… (hyphen removed; check)
+            - hyphen join at p1132: …sistance—uncon-|trouled in his … (hyphen removed; check)
+            - hyphen join at p1205: …rn for my safe-|ty obliterates … (hyphen removed; check)
+            - hyphen join at p1215: …his passion do-|mineer—and talk… (hyphen removed; check)
+            - hyphen join at p1224: … you let me pe-|rish by the han… (hyphen removed; check)
+            - (and 38 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (3)] folios: printed page numbers that break the sequence
+            - p0122: page 11 after page 110 (p0121)
+            - p0123: page 112 after page 11 (p0122)
+            - p1005: page 2 after page 227 (p0238)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (209)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0032: unclosed “ (next block does not continue quotation): '“Indifferent! I was wrong—Mr. Lewis is the man.——'
+            - p0033: unclosed “ (next block does not continue quotation): '“How do you like Lady Bennet’s nephew, Henrietta? asked Mrs.'
+            - p0034: unclosed “ (next block does not continue quotation): '“I own, said she, with a sneer, that he may, at a first sigh'
+            - p0035: unclosed “ (next block does not continue quotation): '“As Mr. Romney is but an acquaintance, your good opinion of '
+            - p0047: unclosed “ (next block does not continue quotation): '“Folly, Henrietta, is not peculiar to love; it belongs to ev'
+            - p0056: unclosed “ (next block does not continue quotation): '“A distemper though never so bad, is easily removed, when at'
+            - p0064: unclosed “ (next block does not continue quotation): '“No man, no woman, premeditates a crime in cool blood; so lo'
+            - p0077: unclosed “ (next block does not continue quotation): '“Talk no more, talk no more.—'
+            - p0078: unclosed “ (next block does not continue quotation): '“Listen to me——'
+            - p0079: unclosed “ (next block does not continue quotation): '“To you only will he be indebted for it—your mother’s consen'
+            - p0081: unclosed “ (next block does not continue quotation): '“The more I know you, the more I wish you for my niece. My p'
+            - p0083: closing ” with no opening “: '“True, woman!” exclaimed she, in tapping her fan upon my sho'
+            - p0088: unclosed “ (next block does not continue quotation): '“Blush not when you enter the apartments, but present yourse'
+            - p0097: unclosed “ (next block does not continue quotation): '“What men! what women!—this the chosen set of mankind recomm'
+            - p0101: unclosed “ (next block does not continue quotation): 'The men were too politely bred-up not to offend my modesty w'
+            - p0102: unclosed “ (next block does not continue quotation): '“You never play!—amazing!——'
+            - p0103: unclosed “ (next block does not continue quotation): '“You think—ah—ah—ah! that’s odd enough—fine diversion indeed'
+            - p0113: unclosed “ (next block does not continue quotation): '“I was a fool—forgive.—Upon the stage my rank has placed me,'
+            - p0115: unclosed “ (next block does not continue quotation): '“If you despise me not, Miss, come to see me; I’ll be proud '
+            - p0116: unclosed “ (next block does not continue quotation): '“What! said I to myself, as I was going to Mrs. Verman, for '
+            - p0118: unclosed “ (next block does not continue quotation): 'Far from healing the wound which my heart had received, the '
+            - p0121: unclosed “ (next block does not continue quotation): '“Few women, Henrietta, would mistake compliments for offence'
+            - p0129: unclosed “ (next block does not continue quotation): '“I am quite a stranger to the language of a heart: I beg you'
+            - p0136: unclosed “ (next block does not continue quotation): '“I pronounce in your favour.—'
+            - p0140: unclosed “ (next block does not continue quotation): '“The doubt is torment—I love, sincerely love you.——'
+            - p0140: unclosed “ (next block does not continue quotation): '“That your suspicions may entirely vanish, here is my hand—d'
+            - p0141: unclosed “ (next block does not continue quotation): '“But——'
+            - p0141: unclosed “ (next block does not continue quotation): '“Change!—no, never, never—I am happy——'
+            - p0143: unclosed “ (next block does not continue quotation): '“I own, Sir, that I was suprized at the novelty—I did not—in'
+            - p0144: unclosed “ (next block does not continue quotation): '“There, is my excuse, Madam.—'
+            - p0144: unclosed “ (next block does not continue quotation): '“He, your excuse!——'
+            - p0150: unclosed “ (next block does not continue quotation): '“Weak girl!—weak girl!——'
+            - p0153: unclosed “ (next block does not continue quotation): '“Expect neither of them—What obstinacy!—I have no patience—'
+            - p0153: unclosed “ (next block does not continue quotation): '“To your room—no more will I hear—to your room this moment—'
+            - p0165: unclosed “ (next block does not continue quotation): '“When I condemned you to a few days retreat, Henrietta, I de'
+            - p0168: unclosed “ (next block does not continue quotation): '“Innumerable are our wants, Henrietta: their chain is linked'
+            - p0171: unclosed “ (next block does not continue quotation): '“Madam! Madam!'
+            - p0173: unclosed “ (next block does not continue quotation): '“Did you live in a community of nuns, your eloquence would m'
+            - p0184: unclosed “ (next block does not continue quotation): '“My love, my love—no longer am I in suspence—no longer will '
+            - p0188: unclosed “ (next block does not continue quotation): '“Lord! Lord!—I was so struck—how happy Mr. Romney! What news'
+            … 169 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[look (23)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0006: opening in full capitals ('OF my former works <i>love</i> and <i>na'); most chapters open in small capitals
+            - p0012: opening in full capitals ('TOO cruel Susannah!—did you know the ful'); most chapters open in small capitals
+            - p0015: opening in full capitals ('NO longer will I deny your intreaties: y'); most chapters open in small capitals
+            - p0016: opening in full capitals ('HAPPILY blest with a sensible mother, th'); most chapters open in small capitals
+            - p0019: opening in full capitals ('WHEN from the involuntary pantings of my'); most chapters open in small capitals
+            - p0023: opening in full capitals ('MRS. Verman and I were on a visit at an '); most chapters open in small capitals
+            - p0040: opening in full capitals ('MY first thought when I awoke was about '); most chapters open in small capitals
+            - p0057: opening in full capitals ('MY inclination for Mr. Romney, Susannah,'); most chapters open in small capitals
+            - p0065: opening in full capitals ('THE maxims of Mrs. Verman, though most o'); most chapters open in small capitals
+            - p0069: opening in full capitals ('MY confidence in Mrs. Verman indeared me'); most chapters open in small capitals
+            - p0074: opening in full capitals ('MRS. Verman and I were walking in Richmo'); most chapters open in small capitals
+            - p0078: opening in full capitals ('SO easy a conquest, my Lady, no longer f'); most chapters open in small capitals
+            - p0235: opening in full capitals ('THE sensibility my mother could not diss'); most chapters open in small capitals
+            - p1004: opening in full capitals ('WHETHER Mrs. Verman thought that solitud'); most chapters open in small capitals
+            - p1016: opening in full capitals ('THAT anecdote of the squirrel, Susannah,'); most chapters open in small capitals
+            - p1138: opening in full capitals ('“HERE is a safe retreat against the stor'); most chapters open in small capitals
+            - p1145: opening in full capitals ('FROM their going out together what could'); most chapters open in small capitals
+            - p1148: opening in full capitals ('IT was hardly five o’clock in the mornin'); most chapters open in small capitals
+            - p1187: opening in full capitals ('TOO pleasing was the order not to be ins'); most chapters open in small capitals
+            - p1228: opening in full capitals ('AS we were going to the house we met Mrs'); most chapters open in small capitals
+            - p1233: opening in full capitals ('SOON my lover was the man of my aunt’s f'); most chapters open in small capitals
+            - p1235: opening in full capitals ('TOWARDS the evening we received from Mrs'); most chapters open in small capitals
+            - p1250: opening in full capitals ('AFTER three days past in a continual del'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0000, p0002, p0006, p0007, p0008, p0009…); à (p1123)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0122: “suprise” — “surprise” is common (5016; a letter dropped or transposed?)
+            - p0143: “suprized” — “surprized” is common (255; a letter dropped or transposed?)
+            - p1027: “amased” — “amassed” is common (57; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0139: “incog. whilst” in …himself, as to keep incog. whilst he is pleased…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: henrietta-countess-osenvor-vergy v1 — 0 to fix, 0 waived; to look at: hyphen-joins 11, folios 3, quote-balance 209, openings 23, accents 1, rare-forms 3, lowercase-after-stop 1 — tools@b92edcafd 2026-12-31

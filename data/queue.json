@@ -8289,9 +8289,11 @@
    "images": 500,
    "setting": "England",
    "period": "18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English epistolary sentimental novel in two volumes (London: J. Roson, 1770). Complete IA scans for both volumes (vol. 1: 239 leaves, 800 ppi, _jp2.zip 992.2 MB; vol. 2: 261 leaves, 800 ppi, _jp2.zip 1109.3 MB, ends with closing letter 'I am, Madam, You...'; _scandata.xml and _djvu.txt present for both). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: betty-standish-anderson: 0.00% (1/46256 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('indifference is an injury to virtue' 'Henrietta') found no free digital reading edition. Open Library OL10311738W lists 1770/Harrison editions; OL24832708W is a 2018 Gale ECCO Print Editions POD facsimile; web search shows only HardPress/Gale POD reprints, no real post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "brambletye-house-smith",

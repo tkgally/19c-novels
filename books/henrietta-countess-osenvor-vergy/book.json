@@ -1,0 +1,105 @@
+{
+  "id": "henrietta-countess-osenvor-vergy",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Henrietta, Countess Osenvor: A Sentimental Novel",
+  "subtitle": "In a Series of Letters to Lady Susannah Fitzroy",
+  "short_title": "Henrietta, Countess Osenvor",
+  "authors": [
+    {
+      "name": "Pierre Henri Treyssac de Vergy",
+      "sort": "Treyssac de Vergy, Pierre Henri"
+    }
+  ],
+  "place": "London",
+  "publisher": "J. Roson",
+  "year": 1770,
+  "volumes": 2,
+  "edition_statement": "In two volumes",
+  "setting": "England",
+  "period": "18th century",
+  "subjects": [
+    "epistolary fiction",
+    "sentimental novel",
+    "courtship",
+    "aristocracy"
+  ],
+  "summary": "An epistolary sentimental novel published in London in two volumes in 1770 by Pierre Henri Treyssac de Vergy. Told primarily in letters from Henrietta, Countess Osenvor, to Lady Susannah Fitzroy, with closing letters from Mrs. Spencer, the story follows Henrietta’s resistance to her mother Mrs. Verman’s push for an ambitious marriage to Lord Osenvor while she remains attached to Mr. Romney. Through London social gatherings, country retirements, duels, and family conflicts, the novel traces the competing claims of filial obedience, honour, and affection.",
+  "source": {
+    "ia_identifier": "bim_eighteenth-century_henrietta-countess-osen_treyssac-de-vergy-pierr_1770_1",
+    "contributor": "Internet Archive (Eighteenth Century Collections microfilm)",
+    "hidden_leaves": [],
+    "items": [
+      {
+        "ia_identifier": "bim_eighteenth-century_henrietta-countess-osen_treyssac-de-vergy-pierr_1770_1",
+        "first_leaf": "p0000",
+        "hidden_leaves": [],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "bim_eighteenth-century_henrietta-countess-osen_treyssac-de-vergy-pierr_1770_2",
+        "first_leaf": "p1000",
+        "hidden_leaves": [],
+        "label": "Volume II"
+      }
+    ]
+  },
+  "omitted_from_reading": "The half-titles, the Volume I publisher’s advertisements, and the Volume II front matter (half-title and title page) are in the JSON only.",
+  "notes_on_text": [
+    "Published in two volumes in 1770 and combined here into a single digital edition with each volume retaining its own numbering of letters.",
+    "Long s (ſ) is rendered as s. Printed catchwords, drop-head running titles, and printer’s signatures are omitted.",
+    "Running opening quotation marks repeated down the left margin of multi-line quotations are removed in favour of modern paragraph quotation marks.",
+    "In Volume I, printed page 111 is misnumbered 11; the printed folio is retained in the JSON. Dialogue in the 1770 edition frequently opens each spoken paragraph with a quotation mark without closing it at the end of the speech; this punctuation is retained as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0000",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title (Volume I)"
+    },
+    {
+      "at": "p0002",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0004",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p0006",
+      "kind": "preface",
+      "title": "Preface"
+    },
+    {
+      "at": "p0009",
+      "kind": "advertisements",
+      "reading": false,
+      "title": "Advertisements (Volume I)"
+    },
+    {
+      "at": "p1000",
+      "kind": "front",
+      "reading": false,
+      "title": "Front matter (Volume II)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0012",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1004",
+      "title": "Volume II"
+    }
+  ]
+}
