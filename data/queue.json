@@ -8013,11 +8013,13 @@
    "volumes": 1,
    "ia": "widowedbrideorla00cartrich",
    "images": 582,
-   "status": "in progress",
+   "status": "published",
    "setting": "England and continental Europe",
    "period": "19th century",
    "eligibility": "Checked 2026-12-30: IA scan widowedbrideorla00cartrich (University of California Libraries, Berkeley, 582 leaves, 500 ppi, _jp2.zip 152.2 MB, London: Henry Colburn, 1851; contains both volumes bound together, with 'END OF VOL. I.' mid-book and final text complete through p. 280 of Vol. II: 'Thus, the conclusion (and finest thing) in Faust: \"Margaret is saved.\" THE END.' and Schulze and Co. presswork line). Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, Penn Online Books Page, and quoted-phrase web search ('I could not take my eyes off his countenance' 'Lord Helvellyn'): no free digital reading edition. Open Library OL10330513W: 1851 Henry Colburn edition only; no post-1914 print edition. English novel, pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "stanhope-burleigh-dhu",
