@@ -1,0 +1,78 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (8)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0088: …. “We will dis-|mount here, and… (hyphen removed; check)
+            - hyphen join at p0128: …, and pleasant-|spoken too, if … (hyphen removed; check)
+            - hyphen join at p0131: …once in twenty-|four hours. The… (hyphen removed; check) — the book prints “twenty-four” elsewhere: keep_hyphens?
+            - hyphen join at p0224: …ng that vivify-|ing air, who co… (hyphen removed; check)
+            - hyphen join at p0353: …at the unprece-|dented situatio… (hyphen removed; check)
+            - hyphen join at p0421: …ry which envel-|ops you that I … (hyphen removed; check)
+            - hyphen join at p0492: …in the chimney-|corner, while t… (hyphen removed; check) — the book prints “chimney-corner” elsewhere: keep_hyphens?
+            - (and 21 joins giving a word the book prints whole elsewhere: not listed)
+[ look (1)] joins: page joins: missing [[cont]]
+            - p0342: no [[cont]] but the page before ends …'owded up the smoke-flue,”' and this one starts 'she approached the bed an'
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (7)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0037: closing ” with no opening “: 'I declare, if I hadn’t been born a Quaker, I should have bee'
+            - p0205: closing ” with no opening “: '‘Hallo, there, you young rascals!—stop that!” shouted Frank,'
+            - p0218: closing ” with no opening “: '‘It’ll show you how to swallow your teeth when they’re knock'
+            - p0249: closing ” with no opening “: '‘Do you suppose she will come to-morrow?”'
+            - p0379: closing ” with no opening “: '‘No,” she answered, firmly, “she no come. You no see her til'
+            - p0517: unclosed “ (next block does not continue quotation): '“You said you would meet me where we could use other weapons'
+            - p0517: closing ” with no opening “: 'Frank Grey.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (4)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0013, p0015, p0016, p0017, p0018, p0019…); à (p0028, p0414)
+            - expose: expose (p0017, p0324, p0433); exposé (p0500)
+            - sanoso: sanoso (p0018, p0019, p0041, p0042, p0043, p0044…); sánoso (p0335)
+            - sewan: sewan (p0041); sèwan (p0315, p0316, p0317)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (9)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0090: “bakin” — “baking” is common (49; a letter dropped or transposed?)
+            - p0125: “frettin” — “fretting” is common (104; a letter dropped or transposed?)
+            - p0139: “quotin” — “quoting” is common (84; a letter dropped or transposed?)
+            - p0270: “solly” — “folly” is common (1807)
+            - p0389: “cally” — “calmly” is common (1480; a letter dropped or transposed?)
+            - p0469: “fficient” — “efficient” is common (160; a letter dropped or transposed?)
+            - p0478: “managin” — “managing” is common (179; a letter dropped or transposed?)
+            - p0501: “trank” — “frank” is common (880)
+            - p0512: “pretendin” — “pretending” is common (322; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ry Langdon (author of Ida May), Agnes is set in New Jersey and New York during the …
+            - book.json summary: …Army, his lively brother Frank, and his father and mother at the Valley…
+            - book.json notes_on_text: …’s errors in the 1858 Phillips, Sampson & Company edition are corrected and marked in the JSON (…
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0484: “like His” in …I may dare say so, most like His who died for…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0413→p0414: …thought me wrong—” | “Wrong! noblest, dearest,…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: agnes-langdon v1 — 0 to fix, 0 waived; to look at: hyphen-joins 8, joins 1, quote-balance 7, accents 4, rare-forms 9, serial-commas 3, missing-stop 1, catchwords 1 — tools@2279ba8aa 2026-12-31

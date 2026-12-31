@@ -8030,11 +8030,13 @@
    "volumes": 1,
    "ia": "agnesnovel00langiala",
    "images": 536,
-   "status": "in progress",
+   "status": "published",
    "setting": "Colonial America",
    "period": "18th century",
    "eligibility": "Checked 2026-12-30: IA scan agnesnovel00langiala (University of California Libraries, UCLA, 536 leaves, 400 ppi, _jp2.zip 833.5 MB, Boston: Phillips, Sampson & Company, 1858) verified complete through final dialogue ('\"I did, and he was dead!\"') and author's closing 'NOTE.' signed 'M. L.' before publisher advertisements. Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, Penn Online Books Page, and quoted-phrase web search ('we must not delay here longer, except to find out which way Lawontica'): no free digital reading edition. Open Library OL243497W: 1858 Phillips, Sampson, 1970 Wright American Fiction microfilm record (OL15165629M, Microform, not a print edition), and 2007 Kessinger Publishing POD scan replicas; no reset post-1914 print edition. English novel, pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "vigor-scoville",

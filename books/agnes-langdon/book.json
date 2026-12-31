@@ -1,0 +1,65 @@
+{
+  "id": "agnes-langdon",
+  "version": 1,
+  "date": "2026-12-31",
+  "title": "Agnes",
+  "subtitle": "A Novel",
+  "short_title": "Agnes",
+  "authors": [
+    {
+      "name": "Mary Langdon",
+      "sort": "Langdon, Mary",
+      "born": 1824,
+      "died": 1908
+    }
+  ],
+  "place": "Boston",
+  "publisher": "Phillips, Sampson & Company",
+  "year": 1858,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Colonial America",
+  "period": "18th century",
+  "subjects": [
+    "American Revolutionary War",
+    "Delaware Indians",
+    "New Jersey",
+    "historical fiction",
+    "courtship"
+  ],
+  "summary": "Published in 1858 by Mary Langdon (author of Ida May), Agnes is set in New Jersey and New York during the American Revolutionary War. Opening on a summer afternoon after a storm, the novel follows Percy Grey, a young farmer who joins the Continental Army, his lively brother Frank, and his father and mother at the Valley Farm. Their lives intersect with Evelyn Chester, her Loyalist father, the British officer Colonel Stanley, and Agnes, a young woman of mysterious background linked to the Delaware Indians and a captive named Lawontica. Across thirty chapters, the story moves between military camps, British-held New York, forest hideouts, and family reconciliation, closing with a brief author’s note on her sources for Delaware customs and language.",
+  "source": {
+    "ia_identifier": "agnesnovel00langiala",
+    "contributor": "University of California Libraries",
+    "hidden_leaves": []
+  },
+  "omitted_from_reading": "The front and back covers, library endpapers, bookplate, blank flyleaves, copyright page, and publisher’s advertisements are omitted from the reading editions.",
+  "notes_on_text": [
+    "Fifteen unmistakable printer’s errors in the 1858 Phillips, Sampson & Company edition are corrected and marked in the JSON (including “become” for “became” on p. 24, “bag-out” for “bag out” on p. 25, a single opening quote for a double quote on p. 26, missing periods on pp. 28, 65, 69, and 480, “hav” for “have” on p. 65, “snrprise” for “surprise” on p. 201, “beat.” for “beat,” on p. 230, “gréat” for “great” on p. 266, “leaye” for “leave” and “tc” for “to” on p. 273, “halycon” for “halcyon” on p. 358, and “perhaps.” for “perhaps,” on p. 391). Period spellings (such as “FOUNDERY” on the copyright page, “gayety,” and “to-morrow”), dialect forms, and Delaware words are retained as printed.",
+    "The title page (p0013) serves as the cover image because the rebound cloth cover bears no title. Library pencil annotations on the title page and Chapter I opening, as well as printer’s signatures, are omitted."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0013",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0014",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0520",
+      "kind": "notes",
+      "title": "Note"
+    }
+  ]
+}
