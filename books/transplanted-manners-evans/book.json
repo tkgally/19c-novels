@@ -1,0 +1,82 @@
+{
+ "id": "transplanted-manners-evans",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Transplanted Manners: A Novel",
+ "subtitle": "",
+ "short_title": "Transplanted Manners",
+ "authors": [
+  {
+   "name": "Elizabeth Edson Gibson Evans",
+   "sort": "Evans, Elizabeth Edson Gibson",
+   "born": 1832,
+   "died": 1911
+  }
+ ],
+ "place": "London",
+ "publisher": "Swan Sonnenschein & Co.",
+ "year": 1895,
+ "volumes": 1,
+ "edition_statement": "",
+ "setting": "Continental Europe (Pension Irgendwo, Seedorf, near Schneckenberg)",
+ "period": "Late 19th century",
+ "subjects": [
+  "social novel",
+  "Americans in Europe",
+  "boarding-house",
+  "nineteenth century"
+ ],
+ "summary": "Published in 1895 by Elizabeth Edson Gibson Evans (1832–1911), Transplanted Manners is narrated in the form of diary-like entries from Pension Irgendwo, a boarding-house in the village of Seedorf near the town of Schneckenberg in Continental Europe. An American observer records the manners, rivalries, and courtships of the pension’s international guests—French, Polish, Danish, Russian, German, English, and American—focusing on Mrs. Baxter and her daughter Jessie, a young opera singer named Hattie Dillard, the American agent Carter Montague, and the reserved Louisa Burton. A brief concluding section, “Five Years Later,” returns to Seedorf after the pension has become a convent.",
+ "source": {
+  "ia_identifier": "cu31924021982859",
+  "contributor": "Cornell University Library",
+  "hidden_leaves": []
+ },
+ "ornaments": [
+  "p0010-1"
+ ],
+ "omitted_from_reading": "The front advertisement leaf (“By the Same Author.”), the half-title leaf, and the Cicero epigraph leaf precede the title page in the JSON only; the library bookplate, barcode, Internet Archive notice, and handwritten presentation inscription (“Andrew D. White. from the Author.”) are omitted.",
+ "notes_on_text": [
+  "Leaves p0010, p0038–p0057, p0083–p0107, p0145, p0147, and p0149–p0157 (57 pages) triggered an automated recitation filter during direct drafting and were drafted via local Tesseract OCR followed by Gemini Pro visual corrections against the scans, then proofread independently by Gemini Flash and verified by blind Gemini Pro judging.",
+  "Three unmistakable printer’s errors are corrected in the reading editions and recorded with the original printed readings in the JSON: “facination” → “fascination” (p. 71, p0082), a single closing quotation mark after an opening double quotation mark in “behave yourself!’” (p. 96, p0107), and a comma before a capitalized new sentence in “poor boy, Yes,” (p. 147, p0158).",
+  "Period spellings, unaccented and accented foreign borrowings as printed (such as “debutante” on p. 76 beside “débutante” elsewhere, “roles” on p. 117 beside “rôles” elsewhere, and Italian “é” on p. 27), and forms such as “connexion,” “dulness,” “slily,” “fulfil,” “manœuvres,” and “sha’n’t” are kept as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "By the Same Author"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "front",
+   "reading": false,
+   "title": "Epigraph"
+  },
+  {
+   "at": "p0010",
+   "kind": "titlepage"
+  }
+ ],
+ "waivers": [
+  {
+   "check": "hidden-front-reading",
+   "match": "d003 (p0009): kind='front' hides 'Epigraph'",
+   "why": "Printed on the verso facing the title page (p0010); compile_book.py leaves divisions before the title page out of reading editions, so it is kept in the JSON and noted in omitted_from_reading."
+  }
+ ]
+}

@@ -8211,9 +8211,11 @@
    "images": 184,
    "setting": "Continental Europe (a pension)",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English novel by Elizabeth Edson Gibson Evans (London: S. Sonnenschein & Co., 1895). Complete Cornell University Library scan on IA (cu31924021982859: 184 leaves, _jp2.zip 80.5 MB, _scandata.xml and _djvu.txt present; ends 'THE END. Printed by Cowan & Co., Ltd., Perth.'). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL7114830W records 1895 editions only. Web search returns no free digital reading edition and no post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "deacon-bradbury-dix",
