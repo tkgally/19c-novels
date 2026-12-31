@@ -8058,11 +8058,13 @@
    "volumes": 1,
    "ia": "vigornovel00scoviala",
    "images": 448,
-   "status": "in progress",
+   "status": "published",
    "setting": "New York and eastern United States",
    "period": "mid-19th century",
    "eligibility": "Checked 2026-12-30: IA scan vigornovel00scoviala (University of California Libraries, UCLA, 448 leaves, 400 ppi, _jp2.zip 219.6 MB, New York: Carleton, 1864) verified complete through final sentence ('Their subsequent career must be the subject of a future volume, should it ever be written. THE END') before publisher advertisements. Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, Penn Online Books Page, and quoted-phrase web search ('Who dare talk about me, Mr. Wilson' 'honest Wilson'): no free digital reading edition (NDLI lists only a gated World eBook Library PDF). Open Library OL162123W: 1864 Carleton plus 1970 Wright American Fiction microfilm record (OL15162894M, Microform, not a print edition); no reset post-1914 print edition. Note: published under pseudonym Walter Barrett. English novel, pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "an-american-in-new-york-read",

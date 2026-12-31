@@ -1,0 +1,67 @@
+{
+  "id": "vigor-scoville",
+  "version": 1,
+  "title": "Vigor",
+  "subtitle": "A Novel",
+  "short_title": "Vigor",
+  "authors": [
+    {
+      "name": "Joseph Alfred Scoville",
+      "sort": "Scoville, Joseph Alfred",
+      "born": 1815,
+      "died": 1864
+    }
+  ],
+  "place": "New York",
+  "publisher": "Carleton",
+  "year": 1864,
+  "edition_statement": "First edition (published under the pseudonym Walter Barrett, Clerk)",
+  "volumes": 1,
+  "setting": "New York and eastern United States",
+  "period": "mid-19th century",
+  "subjects": [
+    "New York City",
+    "South Carolina",
+    "merchants",
+    "American fiction"
+  ],
+  "summary": "Published in New York in 1864 under the pseudonym Walter Barrett, Vigor is a novel by Joseph Alfred Scoville tracing the fortunes of New York merchants, clerks, and society figures across the mid-nineteenth century. The narrative follows Thomas Granville, Marion Monck, Colonel Mac Neil, and their circle through commercial houses, boarding houses, courtships, and financial reversals in New York and the South, closing with their varied fates and the promise of a sequel.",
+  "source": {
+    "ia_identifier": "vigornovel00scoviala",
+    "contributor": "University of California Libraries"
+  },
+  "omitted_from_reading": "The back publisher’s advertisements are in the JSON only.",
+  "notes_on_text": [
+    "Transcribed from the University of California Libraries scan (vigornovel00scoviala) by Gemini Pro with an independent second-pass letter-by-letter proofreading by Gemini Flash, blind A/B spot judging by Gemini Pro, and full-volume word-stream comparison against Internet Archive’s OCR.",
+    "The author’s words, spelling (including inconsistent period forms such as connexion/connection, enquire/inquire, and bookkeeper/book-keeper), capitalization, and punctuation are preserved as printed, with spacing around punctuation modernized.",
+    "The Carleton publisher’s advertisements at the end of the scan (leaves p0435–p0440) are preserved in the JSON edition and omitted from the reading editions."
+  ],
+  "divisions": [
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0011",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p0013",
+      "kind": "chapter"
+    },
+    {
+      "at": "p0435",
+      "kind": "advertisements",
+      "reading": false
+    }
+  ],
+  "date": "2026-12-31",
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "note": "First publication."
+    }
+  ]
+}

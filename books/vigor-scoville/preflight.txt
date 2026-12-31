@@ -1,0 +1,82 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0178: …eral accommoda-|tions from me a… (hyphen removed; check)
+            - hyphen join at p0207: …I am not justi-|fied in saying … (hyphen removed; check)
+            - hyphen join at p0355: …thing else van-|ishes into thin… (hyphen removed; check)
+            - (and 37 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (3)] folios: printed page numbers that break the sequence
+            - p0341: page 325 after page 334 (p0340)
+            - p0342: page 336 after page 325 (p0341)
+            - p0436: page 4 after page 428 (p0434)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (13)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0018: closing ” with no opening “: 'The dwelling-house was large and commodious, with a wide hal'
+            - p0036: closing ” with no opening “: 'Very good. I will call at your boarding-house, and some time'
+            - p0050: unclosed “ (next block does not continue quotation): '“There, she exclaimed, pointing to a pile of rags in a corne'
+            - p0073: unclosed “ (next block does not continue quotation): '“After the return of Mr. Granville from the wedding at Balti'
+            - p0240: closing ” with no opening “: '“Oh,” exclaimed the Count, I like that. That is caging the p'
+            - p0268: closing ” with no opening “: 'as Shakespeare says, and mine is fixed, Mrs. Woodruff. I mus'
+            - p0301: closing ” with no opening “: 'The same. That is his father is Chancellor of the State,” re'
+            - p0327: closing ” with no opening “: '“You just put that piece of mince pie back on the plate, or '
+            - p0335: closing ” with no opening “: 'Mac heard all this dreadful conspiracy. He sat up in the bed'
+            - p0336: unclosed “ (next block does not continue quotation): '“Day broke, and soon after the light came through the large '
+            - p0351: unclosed “ (next block does not continue quotation): '“Old friend, have you forgotten one known to you many years '
+            - p0355: closing ” with no opening “: 'Whatever else I lose, I will never be again without gold.”'
+            - p0383: unclosed “ (next block does not continue quotation): '“Pooh, pooh, no. It is nasty, but not catching, replied Tom.'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0350: verse continued from p0349: stanzas before [9, 9, 6] | here [3, 9] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0018: “maine” — “marine” is common (77; a letter dropped or transposed?)
+            - p0295: “aughing” — “laughing” is common (3170; a letter dropped or transposed?)
+            - p0407: “brads” — “braids” is common (76; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …s, boarding houses, courtships, and financial reversals in New York and the South, closing w…
+            - book.json summary: …sals in New York and the South, closing with their varied fates and the promise of a seq…
+[ look (3)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0095: “him He” in …ison Pinckney to go with him He knew that Walt…
+            - p0181: “afloat He” in …as he said, to keep him afloat He played coolly an…
+            - p0272: “previous The” in …or Charleston three days previous The description answered…
+[ look (8)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0043: “Nordheim. and” in …,” was the reply of Nordheim. and he continued t…
+            - p0077: “angry. and” in …arion became really angry. and the Count saw…
+            - p0100: “her. and” in …My word is given to her. and my affections…
+            - p0173: “home. or” in …o say that I am not home. or any thing else…
+            - p0383: “features. and” in …d a Grecian cast of features. and her smile exhi…
+            - p0397: “after. for” in …heard of some years after. for he committed s…
+            - p0422: “Clara. how” in …“Dear, darling Clara. how beautiful you…
+            - p0427: “partnership. for” in …g to go into such a partnership. for the purpose of…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0021→p0022: …of six-foot Jack. | Jack had trained…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: vigor-scoville v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, folios 3, quote-balance 13, verse-joins 1, rare-forms 3, serial-commas 2, missing-stop 3, lowercase-after-stop 8, catchwords 1 — tools@c9a3ed7df 2026-12-31
