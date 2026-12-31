@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 60]]"}
+{"find": "60 The Rector of Oxbury.\n\nof which", "replace": "[[cont]] of which"}
+{"find": "Oxbury 2”", "replace": "Oxbury?”"}
+{"find": "the r4th", "replace": "the 14th"}
+{"find": "“The tath", "replace": "“The 14th"}
+{"find": "him, ‘and", "replace": "him, and"}
+{"find": "then °”", "replace": "then?”"}

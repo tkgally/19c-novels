@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 12]]"}
+{"find": "12 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "to give in, even", "replace": "[[cont]] to give in, even"}
+{"find": "a meeting tonight, then?”", "replace": "a meeting to-night, then?”"}

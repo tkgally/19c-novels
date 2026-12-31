@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 189]]"}
+{"find": "A Manzfesto. 189\n\nwas a very", "replace": "[[cont]]was a very"}
+{"find": "who was. possessed of", "replace": "who was possessed of"}
+{"find": "“He is zz extremis, without", "replace": "“He is <i>in extremis</i>, without"}
+{"find": "to say, 2f he does leave", "replace": "to say, <i>if</i> he does leave"}
+{"find": "‘« As certain as", "replace": "“As certain as"}

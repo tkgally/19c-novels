@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 19]]"}
+{"find": "SF ohannas Letter. 19\n\n", "replace": ""}
+{"find": "Holland is,”", "replace": "[[cont]] Holland is,”"}
+{"find": "stick. ‘“You should", "replace": "stick. “You should"}
+{"find": "\n\n22", "replace": ""}

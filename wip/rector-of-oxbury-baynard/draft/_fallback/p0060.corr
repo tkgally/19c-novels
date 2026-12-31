@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 52]]"}
+{"find": "52 The Rector of Oxbury.\n\nare you?", "replace": "[[cont]] are you?"}
+{"find": "“T have got", "replace": "“I have got"}
+{"find": "Oxbury, and\n\nthey had", "replace": "Oxbury, and they had"}
+{"find": "semidetached villas", "replace": "semi-detached villas"}

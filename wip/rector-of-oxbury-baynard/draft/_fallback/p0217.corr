@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 209]]"}
+{"find": "A Hard Gallop. 209\n\nbest thing", "replace": "[[cont]]best thing"}
+{"find": "at least thought he had discovered —those", "replace": "at least <i>thought</i> he had discovered—those"}
+{"find": "offer. Ashe encountered", "replace": "offer. As he encountered"}
+{"find": "\n\nVOU 14.", "replace": ""}

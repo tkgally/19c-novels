@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 204]]"}
+{"find": "204 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "“T believe he is", "replace": "“I believe he is"}
+{"find": "“Tt would appear so;", "replace": "“It would appear so;"}
+{"find": "is a gentleman, too,”", "replace": "is a <i>gentleman</i>, too,”"}
+{"find": "“Jtis absurd,”", "replace": "“It is absurd,”"}

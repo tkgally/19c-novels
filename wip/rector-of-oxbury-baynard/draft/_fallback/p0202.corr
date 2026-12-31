@@ -1,0 +1,11 @@
+{"find": "[[page ?]]", "replace": "[[page 194]]"}
+{"find": "194, The Rector of Oxbury.\n\nround by", "replace": "[[cont]]round by"}
+{"find": "“Ves, that will", "replace": "“Yes, that will"}
+{"find": "‘“Who will sign", "replace": "“Who will sign"}
+{"find": "I suppose °”", "replace": "I suppose?”"}
+{"find": "functionary; “TI would", "replace": "functionary; “I would"}
+{"find": "“T must beg to", "replace": "“I must beg to"}
+{"find": "said Mr, Flint.", "replace": "said Mr. Flint."}
+{"find": "Mr. Staggers... “Winstock,", "replace": "Mr. Staggers. “Winstock,"}
+{"find": "lead us 2”", "replace": "lead us?”"}
+{"find": "a churchmember.”", "replace": "a church-member.”"}

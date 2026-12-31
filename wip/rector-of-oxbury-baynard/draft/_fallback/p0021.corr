@@ -1,0 +1,9 @@
+{"find": "[[page ?]]", "replace": "[[page 13]]"}
+{"find": "Reuben Crock. 18\n\n", "replace": ""}
+{"find": "Reuben 2”", "replace": "Reuben?”"}
+{"find": "PANOwsinewnotatyall: :", "replace": "“No, sir; not at all.”"}
+{"find": "“Tt appears,", "replace": "“It appears,"}
+{"find": "together —a few", "replace": "together—a few"}
+{"find": "“T know you", "replace": "“I know you"}
+{"find": "“J will try,", "replace": "“I will try,"}
+{"find": "“| be, sir;", "replace": "“I be, sir;"}

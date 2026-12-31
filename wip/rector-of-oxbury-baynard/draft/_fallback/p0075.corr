@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 67]]"}
+{"find": "A Concession. 67\n\ntaking off", "replace": "[[cont]] taking off"}
+{"find": "his ‘“wide-awake,’", "replace": "his “wide-awake,”"}
+{"find": "“Fle wouldn’t", "replace": "“He wouldn’t"}
+{"find": "beard. ‘Well,", "replace": "beard. “Well,"}
+{"find": "Buthe isn’t", "replace": "But he isn’t"}
+{"find": "\n\nco", "replace": ""}

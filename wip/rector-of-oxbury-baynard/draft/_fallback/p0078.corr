@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 70]]"}
+{"find": "70 The Rector of Oxbury.\n\nwould burst", "replace": "[[cont]] would burst"}
+{"find": "“T don’t know;", "replace": "“I don’t know;"}
+{"find": "“JT remember it,’ was", "replace": "“I remember it,” was"}
+{"find": "minister's garden,", "replace": "minister’s garden,"}
+{"find": "that 2”", "replace": "that?”"}

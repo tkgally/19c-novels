@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 185]]"}
+{"find": "A Manifesto. 185\n\nwere it not", "replace": "[[cont]]were it not"}
+{"find": "for a coup d'état wherewith", "replace": "for a <i>coup d’état</i> wherewith"}
+{"find": "in the nighttime that", "replace": "in the night-time that"}
+{"find": "druggist a work. of so much", "replace": "druggist a work of so much"}

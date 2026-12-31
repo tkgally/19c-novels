@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 213]]"}
+{"find": "“Lf would do so, by all means.” 213\n\n", "replace": ""}
+{"find": "CHAPTER XIV. “T WOULD DO $0, BY ALL MEANS.”", "replace": "# Chapter XIV.\n[[subtitle]] “I Would Do So, by All Means.”"}
+{"find": "LarBERRY, when", "replace": "L<sc>arberry</sc>, when"}

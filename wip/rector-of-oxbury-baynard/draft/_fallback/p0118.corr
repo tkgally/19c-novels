@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 110]]"}
+{"find": "110 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "only check he encountered", "replace": "[[cont]]only check he encountered"}
+{"find": "in his dogcart,", "replace": "in his dog-cart,"}
+{"find": "“T think it ud be better", "replace": "“I think it ’ud be better"}

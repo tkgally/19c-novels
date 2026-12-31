@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 200]]"}
+{"find": "200 The Rector of Oxbury.\n\nhelp that day", "replace": "[[cont]]help that day"}
+{"find": "schismatical fellowworker in", "replace": "schismatical fellow-worker in"}
+{"find": "heaven, and answered, There", "replace": "heaven, and answered. There"}
+{"find": "and in that, crowded congregation", "replace": "and in that crowded congregation"}
+{"find": "and the curate,. the latter", "replace": "and the curate, the latter"}
+{"find": "as usual to an.", "replace": "as usual to an"}

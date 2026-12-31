@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 203]]"}
+{"find": "A Flard Gallop. 203\n\nhad all", "replace": "[[cont]]had all"}
+{"find": "“T saw the name", "replace": "“I saw the name"}
+{"find": "over a grocers shop", "replace": "over a grocer’s shop"}

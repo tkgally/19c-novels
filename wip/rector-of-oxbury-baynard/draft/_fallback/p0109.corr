@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 101]]"}
+{"find": "A Surprise. 101\n\n", "replace": ""}
+{"find": "“Ves,” he said,", "replace": "“Yes,” he said,"}
+{"find": "He has dbcen asked in church this morning!”", "replace": "<i>He has been asked in church this morning!</i>”"}
+{"find": "hear it 2”", "replace": "hear it?”"}

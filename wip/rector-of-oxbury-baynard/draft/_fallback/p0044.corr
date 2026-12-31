@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 36]]"}
+{"find": "36 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "the question. And", "replace": "[[cont]] the question. And"}
+{"find": "at all,’ said", "replace": "at all,” said"}
+{"find": "| Nesw", "replace": "“Yes.”"}

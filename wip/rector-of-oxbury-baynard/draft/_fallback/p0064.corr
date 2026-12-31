@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 56]]"}
+{"find": "56 The Rector of Oxbury.\n\nmatter of", "replace": "[[cont]] matter of"}
+{"find": "many a siip there", "replace": "many a slip there"}
+{"find": "be perma- Nene", "replace": "be permanent.”"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 72]]"}
+{"find": "72 The Rector of Oxbury.\n\nsauntering to", "replace": "[[cont]] sauntering to"}
+{"find": "brusque\n\nway:", "replace": "brusque way:"}
+{"find": "it is zof Mr.", "replace": "it is <i>not</i> Mr."}

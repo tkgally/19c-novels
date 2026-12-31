@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 16]]"}
+{"find": "16 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "to follow her", "replace": "[[cont]] to follow her"}
+{"find": "at the schoolroom door.", "replace": "at the school-room door."}

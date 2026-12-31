@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 24]]"}
+{"find": "24 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "suave dignity,", "replace": "[[cont]] suave dignity,"}
+{"find": "the post~ office.", "replace": "the post-office."}
+{"find": "he encotintered Mrs.", "replace": "he encountered Mrs."}
+{"find": "CON Nirces Crock whe rsaidamsal etind", "replace": "“Ah! Mrs. Crock,” he said, “I find"}
+{"find": "“See, said Warberry,", "replace": "“See,” said Larberry,"}

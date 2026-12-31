@@ -1,0 +1,3 @@
+{"find": "[[page ?]]", "replace": "[[page 65]]"}
+{"find": "A Concession. 65\n\nattend the", "replace": "[[cont]] attend the"}
+{"find": "\n\nVOL. I. 5", "replace": ""}

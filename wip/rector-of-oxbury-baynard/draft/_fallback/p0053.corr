@@ -1,0 +1,6 @@
+{"find": "[[page ?]]", "replace": "[[page 45]]"}
+{"find": "Crossing the Rubicon. 45\n\n", "replace": ""}
+{"find": "twelve miles from", "replace": "[[cont]] twelve miles from"}
+{"find": "chapelhouse", "replace": "chapel-house"}
+{"find": "house tonight,”", "replace": "house to-night,”"}
+{"find": "humble home, Would", "replace": "humble home. Would"}

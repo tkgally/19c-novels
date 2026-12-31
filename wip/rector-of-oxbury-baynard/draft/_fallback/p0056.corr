@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 48]]"}
+{"find": "48 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "attended, and the", "replace": "[[cont]] attended, and the"}
+{"find": "“T quite", "replace": "“I quite"}
+{"find": "Mr, Flint", "replace": "Mr. Flint"}

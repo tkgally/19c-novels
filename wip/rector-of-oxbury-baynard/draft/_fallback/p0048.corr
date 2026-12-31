@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 40]]"}
+{"find": "40 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "talked of now,", "replace": "[[cont]] talked of now,"}
+{"find": "“Yes; Iam ready.”", "replace": "“Yes; I am ready.”"}
+{"find": "‘“And, after all,", "replace": "“And, after all,"}

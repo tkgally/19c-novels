@@ -1,0 +1,5 @@
+{"find": "[[page ?]]", "replace": "[[page 28]]"}
+{"find": "28 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "elder daughter,", "replace": "[[cont]] elder daughter,"}
+{"find": "“Dalwood Farm, near Oxbury, 187—.\n\n“My DEAR SIR,\n\n' ©T fear", "replace": "<blockquote>\n[[right]] “<i>Dalwood Farm, near Oxbury,</i> 187—.\n“M<sc>y dear</sc> S<sc>ir</sc>,\n“I fear"}
+{"find": "united, but alas", "replace": "united, but alas\n</blockquote>"}

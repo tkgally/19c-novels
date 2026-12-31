@@ -1,0 +1,7 @@
+{"find": "[[page ?]]", "replace": "[[page 222]]"}
+{"find": "222 The Rector of Oxbury.\n\nOn reflection", "replace": "[[cont]]On reflection"}
+{"find": "“J have told you", "replace": "“I have told you"}
+{"find": "ironmonger. ‘I gave them", "replace": "ironmonger. “I gave them"}
+{"find": "matter. It\n\nwas their", "replace": "matter. It was their"}
+{"find": "Larberry, ‘on the", "replace": "Larberry, “on the"}
+{"find": "next month,”", "replace": "next month.”"}

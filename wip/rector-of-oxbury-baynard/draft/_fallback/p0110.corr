@@ -1,0 +1,8 @@
+{"find": "[[page ?]]", "replace": "[[page 102]]"}
+{"find": "102 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "“Ves, uncle,”", "replace": "“Yes, uncle,”"}
+{"find": "“Tt makes me sick", "replace": "“It makes me sick"}
+{"find": "“The ‘second’ time", "replace": "“The ‘<i>second</i>’ time"}
+{"find": "last remark. ‘How is it,", "replace": "last remark. “How is it,"}
+{"find": "none of our people, I mean.”", "replace": "none of <i>our</i> people, I mean.”"}
+{"find": "name of Miss\n\nVaveley before.", "replace": "name of Miss Vaveley before."}

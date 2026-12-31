@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 181]]"}
+{"find": "A Manzfesto. 181\n\n(Cle MIEIME IR SCI0L, A MANIFESTO.", "replace": "# Chapter XII.\n\n[[subtitle]] A Manifesto."}
+{"find": "Mr. Hoiianp,", "replace": "M<sc>r.</sc> H<sc>olland</sc>,"}
+{"find": "out of. the house", "replace": "out of the house"}

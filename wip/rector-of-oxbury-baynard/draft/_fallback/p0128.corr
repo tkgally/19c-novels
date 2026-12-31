@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 120]]"}
+{"find": "120 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "in the sky, and tinging", "replace": "[[cont]]in the sky, and tinging"}
+{"find": "‘All will be set right,”", "replace": "“All will be set right,”"}

@@ -1,0 +1,4 @@
+{"find": "[[page ?]]", "replace": "[[page 10]]"}
+{"find": "10 The Rector of Oxbury.\n\n", "replace": ""}
+{"find": "stood up, and touched", "replace": "[[cont]] stood up, and touched"}
+{"find": "“Tt be, sir,", "replace": "“It be, sir,"}
