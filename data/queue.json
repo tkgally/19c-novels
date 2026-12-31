@@ -7711,11 +7711,13 @@
    "volumes": 1,
    "ia": "eightbellstaleof00nisb",
    "images": 354,
-   "status": "in progress",
+   "status": "published",
    "setting": "South Seas and New Guinea",
    "period": "Late 19th century",
    "eligibility": "Checked 2026-12-30: Complete Fisher / University of Toronto scan (eightbellstaleof00nisb, 354 leaves, 360 ppi, _jp2.zip, _scandata.xml, _djvu.txt, London: Ward and Downey, 1892; first ed. 1889). Mid-text sample readable English prose novel. PG (pg_catalog.csv): no match. Wikisource author page lists title without transcription; SE/Faded Page/Online Books Page: no reading edition found. Quoted phrase search ('feeling very hot and confused at the multitude of eyes which were directed towards us'): 0 hits. OL: OL15262197W (1892 only), no post-1914 print edition. Pre-1914 public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "val-maria-turnbull",
@@ -7788,11 +7790,13 @@
    "volumes": 1,
    "ia": "saintlegerromanc00kimbuoft",
    "images": 404,
-   "status": "in progress",
+   "status": "published",
    "setting": "Scotland (incl. St. Kilda), England, and Germany",
    "period": "Mid-19th century (first published 1850)",
    "eligibility": "Checked 2026-12-30: original English philosophical romance first published in 1850 as Saint Leger, or The Threads of Life, here in the 1862 New York edition (George P. Putnam). Complete, readable 500 ppi Robarts (University of Toronto) scan on IA (saintlegerromanc00kimbuoft_jp2.zip, 404 images; _djvu.txt runs from title page through Ch. XLI “THE END.”). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Wikisource (Author:Richard_Burleigh_Kimball lists 1850 ed. only as “start transcription”), Faded Page, Online Books Page, or Google quoted-phrase searches (“Leila is happy in the arms of Heinrich Wallenroth”; “Come, Macklorne, let us out into life”; “and thus the afternoon passed away; some ten or twelve St. Kildans”). Open Library (OL4871798W, OL17652300W, OL4871799W) and web search show only 1850–1862 editions and CreateSpace / Creative Media Partners POD replicas; no post-1914 reset print edition or free digital reading text. Richard Burleigh Kimball (1816–1892) died >70 years ago (Rule 5 met).",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "abraham-page-esq-holt",

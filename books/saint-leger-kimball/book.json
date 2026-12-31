@@ -1,0 +1,96 @@
+{
+  "id": "saint-leger-kimball",
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "Saint Leger",
+  "subtitle": "A Romance",
+  "short_title": "Saint Leger",
+  "authors": [
+    {
+      "name": "Richard B. Kimball",
+      "sort": "Kimball, Richard B.",
+      "born": 1816,
+      "died": 1892
+    }
+  ],
+  "place": "New York",
+  "publisher": "George P. Putnam",
+  "year": 1862,
+  "volumes": 1,
+  "edition_statement": "New York edition, 1862 (first published 1850)",
+  "setting": "Warwickshire, Scotland (including St. Kilda), England, and Germany",
+  "period": "Mid-19th century",
+  "subjects": [
+    "philosophical romance",
+    "Bildungsroman",
+    "Scotland",
+    "St. Kilda",
+    "Germany"
+  ],
+  "summary": "A first-person philosophical romance by the American lawyer and novelist Richard Burleigh Kimball (1816–1892), first published in 1850 as Saint Leger, or The Threads of Life and here presented from the 1862 New York edition. Looking back at age twenty-three from the threshold of death, William Henry Saint Leger recounts his upbringing at Bertold Castle in Warwickshire, travels in the Scottish Highlands and on the remote island of St. Kilda, and university years in Germany. Structured in five books, the narrative follows his encounters with Count Vautrey, Leila, Theresa Von Hofrath, and German thinkers as he searches for religious certainty.",
+  "source": {
+    "ia_identifier": "saintlegerromanc00kimbuoft",
+    "contributor": "Robarts - University of Toronto",
+    "hidden_leaves": []
+  },
+  "frontispiece": "p0008-1",
+  "keep_hyphens": [
+    "p0048",
+    "p0139"
+  ],
+  "omitted_from_reading": "The binding, blank flyleaves, handwritten ownership inscription, digitization notice, tissue guard, and end-of-book library slip are omitted from the reading editions.",
+  "notes_on_text": [
+    "Unmistakable compositor errors (such as “Gandia” for “Gaudia” in the title-page epigraph, turned letters like “ouly”, “uot”, and “gentlemau”, and dropped full stops) are corrected and marked in the JSON.",
+    "Worn or chipped stereotype-plate letters that temporarily looked like other sorts in the scan are restored to the intended word.",
+    "The opening prologue on p0013 is printed entirely in italics and is rendered in roman in the reading editions while remaining italic in the JSON."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2026-12-30",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Frontispiece"
+    },
+    {
+      "at": "p0011",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0013",
+      "kind": "preface",
+      "title": "Prologue"
+    },
+    {
+      "at": "p0015",
+      "kind": "part",
+      "title": "Book I"
+    },
+    {
+      "at": "p0201",
+      "kind": "part",
+      "title": "Book II"
+    },
+    {
+      "at": "p0239",
+      "kind": "part",
+      "title": "Book III"
+    },
+    {
+      "at": "p0311",
+      "kind": "part",
+      "title": "Book IV"
+    },
+    {
+      "at": "p0355",
+      "kind": "part",
+      "title": "Book V"
+    }
+  ]
+}
