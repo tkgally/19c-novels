@@ -1,0 +1,73 @@
+{
+ "id": "isidra-steell",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "Isidra",
+ "subtitle": "",
+ "short_title": "Isidra",
+ "authors": [
+  {
+   "name": "Willis Steell",
+   "sort": "Steell, Willis",
+   "born": 1866,
+   "died": 1941
+  }
+ ],
+ "place": "Boston",
+ "publisher": "Ticknor and Company",
+ "year": 1883,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Morelia, Mexico",
+ "period": "1860s",
+ "subjects": [
+  "Mexico",
+  "French intervention",
+  "historical fiction"
+ ],
+ "summary": "Willis Steell’s novel is set in Morelia, Mexico, in 1864 during the French intervention. It follows Isidra Querraro, the daughter of a Mexican patriot, and Paul d’Amyot, a French captain stationed in the occupied town, as political conflict, divided loyalties, and military fighting draw them together against the backdrop of the struggle between Imperial and Liberal forces. The Boston Public Library copy scanned at the Internet Archive prints 1883 on the title page and 1888 on the copyright page.",
+ "source": {
+  "ia_identifier": "isidra00stee",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   281
+  ]
+ },
+ "omitted_from_reading": "The front cover, the library stamp leaf, the half-title, and the printed table of contents are in the JSON only.",
+ "notes_on_text": [
+  "The title page prints “1883” (a printer’s error, corrected via editorial markup to “1888”), while the copyright page prints “Copyright, 1888, by Ticknor and Company.”",
+  "Printed spellings and names, such as “Querraro” and “millionnaire”, are preserved as printed.",
+  "Because direct drafting hit an automated recitation filter, 249 pages were drafted via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan images and a full Gemini Flash second pass: p0008, p0013–p0032, and p0048–p0275."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  }
+ ],
+ "keep_hyphens": [
+  "p0253"
+ ]
+}
