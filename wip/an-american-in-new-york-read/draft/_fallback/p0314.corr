@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 301]]"}
-{"find": "An American in New York\n\n", "replace": ""}
-{"find": "that some of", "replace": "[[cont]] that some of"}
-{"find": "shadow. ‘“‘Ah, this", "replace": "shadow. “Ah, this"}
-{"find": "Dick. ‘My sister,", "replace": "Dick. “My sister,"}
-{"find": "investments?”’", "replace": "investments?”"}
-{"find": "on? I'd like", "replace": "on? I’d like"}
-{"find": "\n\n301\n", "replace": "\n"}

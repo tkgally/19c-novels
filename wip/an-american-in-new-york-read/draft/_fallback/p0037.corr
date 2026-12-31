@@ -1,5 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 30]]"}
-{"find": "An American in New York\n\n", "replace": ""}
-{"find": "CHAPTER II.\n\nTHE COLONEL HAS SOMETHING TO SAY ON POLITICAL ECONOMY.", "replace": "# Chapter II.\n\n[[subtitle]] The Colonel Has Something to Say on Political Economy."}
-{"find": "replied, ‘“‘but that", "replace": "replied, “but that"}
-{"find": "\n\n30\n", "replace": "\n"}

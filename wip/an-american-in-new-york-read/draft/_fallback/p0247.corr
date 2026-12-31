@@ -1,8 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 234]]"}
-{"find": "An American in New York\n\nward a box", "replace": "[[cont]] ward a box"}
-{"find": "bon-bon. ‘But tell", "replace": "bon-bon. “But tell"}
-{"find": "Sammy and.\n\n", "replace": "Sammy and——”\n\n"}
-{"find": "keep a tollgate out", "replace": "keep a toll-gate out"}
-{"find": "Bardstown pike “4", "replace": "Bardstown pike——”"}
-{"find": "did, we'll let", "replace": "did, we’ll let"}
-{"find": "\n\n234\n", "replace": "\n"}

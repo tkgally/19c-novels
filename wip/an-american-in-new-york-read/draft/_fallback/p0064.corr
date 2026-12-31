@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 55]]"}
-{"find": "An American in New York\n\n", "replace": ""}
-{"find": "the sword and said", "replace": "[[cont]] the sword and said"}
-{"find": "““Well, every once", "replace": "“‘Well, every once"}
-{"find": "a while they'd drop", "replace": "a while they’d drop"}
-{"find": "says he, “‘Buck, you", "replace": "says he, “Buck, you"}
-{"find": "\n\n55\n", "replace": "\n"}

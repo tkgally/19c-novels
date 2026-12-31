@@ -1,7 +1,0 @@
-{"find": "[[page ?]]", "replace": "[[page 100]]"}
-{"find": "An American in New York\n\n", "replace": ""}
-{"find": "thing I ever", "replace": "[[cont]] thing I ever"}
-{"find": "I ever saw.””", "replace": "I ever saw.”"}
-{"find": "“Tsn’t that it?”", "replace": "“Isn’t that it?”"}
-{"find": "upturmed parentheses", "replace": "upturned parentheses"}
-{"find": "\n\n100", "replace": ""}
