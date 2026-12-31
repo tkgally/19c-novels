@@ -1,0 +1,82 @@
+{
+ "id": "deacon-bradbury-dix",
+ "version": 1,
+ "date": "2026-12-31",
+ "title": "Deacon Bradbury",
+ "subtitle": "A Novel",
+ "short_title": "Deacon Bradbury",
+ "authors": [
+  {
+   "name": "Edwin Asa Dix",
+   "sort": "Dix, Edwin Asa",
+   "born": 1860,
+   "died": 1911
+  }
+ ],
+ "place": "New York",
+ "publisher": "The Century Co.",
+ "year": 1901,
+ "volumes": 1,
+ "edition_statement": "Copyright 1900; this printing dated 1901",
+ "setting": "Felton, a rural farm town in Vermont, New England",
+ "period": "Late 19th century",
+ "subjects": [
+  "New England",
+  "Vermont",
+  "small-town life",
+  "religious doubt",
+  "family conflict"
+ ],
+ "summary": "A novel by American writer Edwin Asa Dix (1860–1911), set in the rural Vermont town of Felton. Nathan Bradbury, a prosperous farmer and deacon of the town’s Congregational church, mortgages his farm to pay back money missing from the post-office cash-drawer after his teenage son Charlie, a clerk there, seems to admit taking it. Charlie leaves home, and Bradbury, shaken in his religious faith by the ordeal, formally withdraws from the church despite the pleading of his minister, the Rev. Mr. Marshall, and neighbor Miss Jewett. The story follows the family’s isolation, a local dispute over town water quality, and the eventual inquiry into what actually happened on the night the money disappeared.",
+ "source": {
+  "ia_identifier": "deaconbradburyno00dixe",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   309,
+   310,
+   311,
+   312,
+   313
+  ]
+ },
+ "omitted_from_reading": "The half-titles and the printed table of contents are preserved in the JSON only.",
+ "notes_on_text": [
+  "Transcribed from the 1901 printing (New York: The Century Co., copyright 1900; printed by the De Vinne Press) held by the Boston Public Library. The title page is dated 1901, while the copyright notice on its verso reads 1900.",
+  "Ninety-four leaves (p0013, p0016–p0034, p0041–p0059, p0145–p0149, p0151–p0184, p0195–p0199, p0203, p0205, p0245–p0249, p0251, p0260, p0280, and p0283) were drafted via local Tesseract OCR corrected line-by-line against the scans by Gemini Pro (ocr_fallback.py) after an automated recitation filter blocked direct drafting; all 293 transcribed leaves went through the same independent Gemini Flash second pass, blind Gemini Pro judging, magnified scan-crop checks, and full-text word-stream verification.",
+  "The Century Co.’s printer’s device on the title page (leaf p0009) is reproduced as an inline ornament.",
+  "Original spellings, period forms (such as “forebore,” “envelop,” “eying,” “indorsement,” and “partizanship”), and New England dialect renderings (such as “comf’tablest,” “distric’,” “hunderds,” “respons’ble,” “precep’s,” “statin’,” and “thet”) are kept as printed; De Vinne Press spaced standard contractions (“I ’d,” “did n’t,” “he ’d”) are closed up to modern spacing."
+ ],
+ "keep_hyphens": [
+  "p0037"
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-31",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title"
+  }
+ ]
+}
