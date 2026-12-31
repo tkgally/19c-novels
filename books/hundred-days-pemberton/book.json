@@ -1,0 +1,68 @@
+{
+ "id": "hundred-days-pemberton",
+ "version": 1,
+ "date": "2026-12-30",
+ "title": "The Hundred Days",
+ "subtitle": "",
+ "short_title": "The Hundred Days",
+ "authors": [
+  {
+   "name": "Max Pemberton",
+   "sort": "Pemberton, Max",
+   "born": 1863,
+   "died": 1950
+  }
+ ],
+ "place": "Toronto and London",
+ "publisher": "The Copp, Clark Co., Limited; Cassell and Company, Limited",
+ "year": 1905,
+ "volumes": 1,
+ "edition_statement": "Illustrated edition, with eight illustrations by F. H. Townsend",
+ "setting": "France",
+ "period": "1815 (Napoleonic Hundred Days)",
+ "subjects": [
+  "Napoleon I",
+  "Hundred Days",
+  "Waterloo",
+  "France",
+  "historical romance"
+ ],
+ "summary": "In the spring of 1815, Bernard St. Armand, an Englishman living in exile in a chalet above Grasse, is drawn from solitude when Napoleon escapes from Elba and marches toward Paris. After shielding a young royalist woman, Yvonne de Feyrolles, from pursuing officers and encountering the Emperor on the road north, Bernard travels with her through Grenoble, Lyon, and Paris during the Hundred Days. Caught between Bourbon conspirators, Bonapartist generals, and his own loyalties, he is enlisted to serve with the artillery and follows the campaign to Belgium and Waterloo before returning to Yvonne.",
+ "source": {
+  "ia_identifier": "hundreddays00pemb",
+  "contributor": "Fisher - University of Toronto",
+  "hidden_leaves": [
+   0,
+   377
+  ]
+ },
+ "omitted_from_reading": "The covers, bookplates, blank flyleaves, blank backs of inserted plates, printed table of contents, and list of illustrations are in the JSON only.",
+ "notes_on_text": [
+  "The eight full-page illustrations by F. H. Townsend were bound as unnumbered inserted plates on glossy stock; each appears in the text at its scanned position.",
+  "Because automated output filters blocked direct drafting on this novel, 342 text pages (p0017–p0068, p0071–p0098, p0101–p0136, p0139–p0218, p0221–p0292, p0295–p0296, p0299–p0334, p0337–p0372) were initially transcribed by local Tesseract OCR and then proofread and corrected against the scans by Gemini Pro, followed by a full second-pass Gemini Flash verification and blind Gemini Pro judging of disagreements."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2026-12-30",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "contents"
+  },
+  {
+   "at": "p0013",
+   "kind": "front",
+   "reading": false,
+   "title": "List of Illustrations"
+  }
+ ],
+ "frontispiece": "p0006-1"
+}

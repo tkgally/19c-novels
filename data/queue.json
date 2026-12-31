@@ -7870,11 +7870,13 @@
    "volumes": 1,
    "ia": "hundreddays00pemb",
    "images": 378,
-   "status": "in progress",
+   "status": "published",
    "setting": "France",
    "period": "1815 (Napoleonic Hundred Days)",
    "eligibility": "Checked 2026-12-30: IA scan hundreddays00pemb (Fisher - University of Toronto, 378 leaves, 350 ppi, _jp2.zip 175.7 MB + _scandata.xml, Toronto: Copp, Clark / London: Cassell, 1905) verified complete through 'THE END.' on p. 344 and Cassell printer's colophon. Project Gutenberg pg_catalog.csv, Standard Ebooks, Faded Page, and quoted-phrase web search ('ridden to the capital with the Count of Foix'): no free digital reading edition. English Wikisource API hit 'The Hundred Days' is George Robert Russell's 1858 Atlantic Monthly article, not this novel. Open Library OL6922471W / OL37515495W: no post-1914 print edition. English novel, pre-1914 satisfies public domain.",
-   "started": "2026-12-30"
+   "started": "2026-12-30",
+   "version": 1,
+   "published": "2026-12-30"
   },
   {
    "slug": "in-the-shadow-of-islam-vaka",
