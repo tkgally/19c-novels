@@ -1,0 +1,3 @@
+judge gemini-pro: 5 spots on 4 pages: {'verified': 4, 'draft': 1}
+p0283 #2 [verified, sure: medium] draft 's locality to enable' | verified 's locality tc enable' | judge reads 's locality tc enable'
+p0293 #1 [draft, sure: medium] draft 'Lawson had learned this ' | verified 'Lawson had earned this ' | judge reads 'Lawson had learned this '
