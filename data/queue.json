@@ -7999,11 +7999,13 @@
    "volumes": 1,
    "ia": "mothersanddaught00goreuoft",
    "images": 492,
-   "status": "in progress",
+   "status": "published",
    "setting": "London and English country houses",
    "period": "c. 1830",
    "eligibility": "Checked 2026-12-30: IA scan mothersanddaught00goreuoft (Robarts - University of Toronto, 492 leaves, 500 ppi, _jp2.zip 211.0 MB, London: R. Bentley; Edinburgh: Bell and Bradfute, 1834) verified complete through final paragraph on p. 463 ('Although I have lived until the year 1830 — I do not wish to disavow my sovereign contempt for the plots and manoeuvres of fashionable MOTHERS AND DAUGHTERS. THE END.') and A. Spottiswoode presswork line. Project Gutenberg pg_catalog.csv, English Wikisource API, Standard Ebooks, Faded Page, Penn Online Books Page (HathiTrust page images only), and quoted-phrase web search ('the news of his grace of Lisborough's engagement was first circulated'): no free digital reading edition. Open Library OL49347W: 1831, 1834, 1849 print editions plus 2018 Creative Media Partners and 2020 HardPress POD scan replicas; no reset post-1914 print edition. Note: author is Catherine Grace Frances Gore (1799–1861); first published 1831 in 3 vols., here single-volume Bentley Standard Novels edition (1834). English novel, pre-1914 satisfies public domain.",
-   "started": "2026-12-31"
+   "started": "2026-12-31",
+   "version": 1,
+   "published": "2026-12-31"
   },
   {
    "slug": "widowed-bride-cartwright",
