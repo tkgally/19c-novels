@@ -8612,19 +8612,6 @@
    "eligibility": "Checked 2027-01-01: English novel in one volume by Fred Wallace Lawrence (Cincinnati: The Editor Publishing Co., 1900). Clean 300 ppi Library of Congress scan on IA (transmissionanov00lawr, _jp2.zip, 326 leaves, 19 chapters). Not in data/queue.json; check_duplicate.py 0.03% (6/17248) max vs brothers-andrews. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
   },
   {
-   "slug": "a-rift-in-the-cloud-cleaveland",
-   "title": "A Rift in the Cloud: A Novel",
-   "author": "Frank Edward Cleaveland",
-   "year": 1904,
-   "volumes": 1,
-   "ia": "riftincloudnovel00clea",
-   "images": 166,
-   "setting": "United States",
-   "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English novel in one volume by Frank Edward Cleaveland ('Written by one who sees only with the eyes of the mind'; Washington, D.C.: Columbia Polytechnic Institute for the Blind, 1904). Clean 300 ppi Library of Congress scan on IA (riftincloudnovel00clea, _jp2.zip, 166 leaves, 31 chapters + institute appendix). Not in data/queue.json; check_duplicate.py 0.01% (3/31220) max vs wonderful-wheel-earle. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
-  },
-  {
    "slug": "helen-sinclair-spence",
    "title": "Helen Sinclair: A Novel",
    "author": "Elizabeth Isabella Spence",
@@ -10490,6 +10477,13 @@
    "year": 1798,
    "ia": "bim_eighteenth-century_ianth-or-the-flower-of_clark-emily-novelist_1798_1",
    "why": "Incomplete IA scans (bim_eighteenth-century_ianth-or-the-flower-of_clark-emily-novelist_1798_1/_2): Vol. I missing leaf F12 (pp. 119-120); Vol. II missing leaves F5-F8 (pp. 105-112) and duplicates pp. 212-213. Checked 2026-12-31; no alternate scans on IA."
+  },
+  {
+   "title": "A Rift in the Cloud: A Novel",
+   "author": "Frank Edward Cleaveland",
+   "year": 1904,
+   "ia": "riftincloudnovel00clea",
+   "why": "Incomplete IA scan (riftincloudnovel00clea): missing printed pp. 136-137 (balanced duplicate of printed pp. 138-139; invisible to scandata.xml). Checked 2027-01-01; no alternate scan on IA."
   }
  ]
 }
