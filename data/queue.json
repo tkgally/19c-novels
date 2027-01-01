@@ -8908,9 +8908,11 @@
    "images": 382,
    "setting": "United States",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel by Barbara Yechton (Boston & New York: Houghton, Mifflin and Co., 1900). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (382 leaves; ends cleanly before Riverside Press colophon). Not in data/queue.json; check_duplicate.py PASS 0.03% (32/95198 shared 8-word sequences) max vs oer-moor-and-fen-walsingham. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted web search. Open Library shows only 1900 Houghton Mifflin; Palala Press 2015 is POD replica.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "the-successors-of-mary-the-first-phelps",

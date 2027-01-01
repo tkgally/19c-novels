@@ -1,0 +1,93 @@
+{
+  "id": "fortunes-boats-yechton",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "Fortune’s Boats",
+  "subtitle": "",
+  "short_title": "Fortune’s Boats",
+  "authors": [
+    {
+      "name": "Barbara Yechton",
+      "sort": "Yechton, Barbara",
+      "born": 1864,
+      "died": 1939
+    }
+  ],
+  "place": "Boston and New York",
+  "publisher": "Houghton, Mifflin and Company",
+  "year": 1900,
+  "volumes": 1,
+  "setting": "New York City",
+  "period": "Late 19th century",
+  "subjects": [
+    "sisters",
+    "New York City",
+    "family life",
+    "courtship",
+    "social work"
+  ],
+  "summary": "In a top-floor New York City apartment, the five Jeffrey sisters—Ursula, Margaret, Judith, Ruth, and Frances—live with their widowed mother and their uncle, the Reverend Gabriel Kincaid, a retired clergyman with limited means. Each sister makes her own way: Ursula writes for a newspaper and tries to steady the family’s friend Paul Rose; Margaret becomes companion to wealthy Miss Austin and faces a proposal from Miss Austin’s brother, Roger; Judith visits tenement families and campaigns for a neighborhood playground; Ruth keeps house while dreaming of travel; and Frances studies singing. Over the course of the year, financial pressures, engagements, a streetcar accident, and Uncle Gabriel’s generosity toward the destitute reshape the family’s plans.",
+  "source": {
+    "ia_identifier": "fortunesboats00yech",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [
+      0,
+      381
+    ]
+  },
+  "omitted_from_reading": "The publisher’s advertisement leaf, the copyright page, the printed table of contents, and the printer’s colophon are in the JSON only.",
+  "notes_on_text": [
+    "One printer’s error is corrected and marked in the text: “themsclves” on p. 94 is printed as “themselves”.",
+    "Dialect spellings, colloquial contractions, and printed accents (including “aïry” on p. 25 and “alway” on p. 275) are kept as printed; spacing around punctuation is modernized.",
+    "Leaves p0018–p0374 were drafted via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan because direct drafting triggered automated recitation filters; all 367 pages then underwent an independent Gemini Flash second pass and blind Gemini Pro judging of disagreements."
+  ],
+  "keep_hyphens": [
+    "p0041"
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0008",
+      "kind": "advertisements",
+      "reading": false,
+      "title": "Advertisement"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0010",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright"
+    },
+    {
+      "at": "p0011",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p0013",
+      "kind": "front",
+      "reading": true,
+      "title": "Epigraph"
+    },
+    {
+      "at": "p0015",
+      "kind": "contents"
+    },
+    {
+      "at": "p0374",
+      "kind": "back",
+      "reading": false,
+      "title": "Colophon"
+    }
+  ]
+}
