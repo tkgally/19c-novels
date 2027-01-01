@@ -1,0 +1,60 @@
+{
+  "id": "berenice-keplinger",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "Berenice: A Novel",
+  "subtitle": "",
+  "short_title": "Berenice",
+  "authors": [
+    {
+      "name": "E. M. Keplinger",
+      "sort": "Keplinger, E. M."
+    }
+  ],
+  "place": "New Orleans",
+  "publisher": "Miss S. M. Haight",
+  "year": 1878,
+  "volumes": 1,
+  "keep_hyphens": ["p0401"],
+  "setting": "United States (Louisiana / South) and Paris",
+  "period": "Late 19th century",
+  "subjects": [
+    "domestic drama",
+    "inheritance",
+    "Paris",
+    "orphanage",
+    "stage life"
+  ],
+  "summary": "Published in New Orleans in 1878, E. M. Keplinger’s novel opens in an orphanage where the young Ruth Ward befriends the proud, older Eunice, later known as Berenice. Told largely through journal extracts and letters across three books, the story follows Ruth from the household at Mount Marah—dominated by the guardian Victorine Aubrey, Rudolph Gault, and the physician Dr. Wyatt—to Paris, where she encounters stage life, an astrologer, intrigue, and rival claims to the Aubrey estate. Questions of parentage, betrayal, suicide, and old secrets drive the plot back to Mount Marah for a final reckoning over the family’s misfortunes.",
+  "source": {
+    "ia_identifier": "berenicenovel00kepl",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 415]
+  },
+  "omitted_from_reading": "The dedication leaf (which precedes the title page in the original printing), the copyright page, the printed table of contents, and the blank versos are in the JSON only.",
+  "notes_on_text": [
+    "In Book Third, the printed chapter numbering jumps directly from Chapter IX to Chapter XII in both the table of contents and the text; the original numbering is preserved.",
+    "Pages 343 (p0347) and 351 (p0355) are misnumbered 243 and 251 in the original printing.",
+    "The 1878 edition frequently prints the numeral 1 in place of the pronoun I (and in 1mpossible on p. 380) and occasionally turns u as n (np for up on p. 398), alongside numerous typographical errors noted in the author’s preface. Unmistakable compositor errors are corrected in the reading editions and marked [[corr printed|corrected]] in the JSON.",
+    "The blank verso following the final text page (leaf p0410) shows faint mirrored offset from an errata slip whose printed face is not present in the Internet Archive scan."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0005", "kind": "dedication", "reading": false},
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p0008", "kind": "front", "reading": false},
+    {"at": "p0009", "kind": "contents"},
+    {"at": "p0011", "kind": "preface"}
+  ],
+  "parts": [
+    {"before": "p0013", "title": "Book First"},
+    {"before": "p0089", "title": "Book Second"},
+    {"before": "p0273", "title": "Book Third"}
+  ]
+}

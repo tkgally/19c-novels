@@ -1,0 +1,179 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (9)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0125: …ngruities, noc-|turnal wanderin… (hyphen removed; check)
+            - hyphen join at p0220: … a <i>bona-</i>|<i>fide</i> wil… (hyphen removed; check)
+            - hyphen join at p0238: …d into the tum-|bler from which… (hyphen removed; check)
+            - hyphen join at p0243: …’t need it any-|how. She is an … (hyphen removed; check)
+            - hyphen join at p0254: …ur fault is ob-|stinacy, which,… (hyphen removed; check)
+            - hyphen join at p0274: … spell. Its in-|flux was ever d… (hyphen removed; check)
+            - hyphen join at p0283: …he had a compe-|tence for my su… (hyphen removed; check)
+            - hyphen join at p0355: …judgment an im-|placable, quiet… (hyphen removed; check)
+            - (and 27 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p0347: page 243 after page 342 (p0346)
+            - p0348: page 344 after page 243 (p0347)
+            - p0355: page 251 after page 350 (p0354)
+            - p0356: page 352 after page 251 (p0355)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (54)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0013: closing ” with no opening “: 'Here we may behold the triumph of Faith, the perfect work of'
+            - p0016: closing ” with no opening “: 'The child with the dark lustrous eyes and pale, sad face joi'
+            - p0020: closing ” with no opening “: '“Ruth! A Ruth’s face, too,” said she, looking fixedly into t'
+            - p0027: closing ” with no opening “: 'Four long, weary years passed at Mount Marah, yet the “germ”'
+            - p0027: unclosed “ (next block does not continue quotation): '“For Berenice I have a bad feeling, I fear it is hatred. Yet'
+            - p0028: unclosed “ (next block does not continue quotation): '“A joyful thought comes to me. It brings me the prospect of '
+            - p0031: unclosed “ (next block does not continue quotation): '“I would rather have gone alone. I feared Berenice and her r'
+            - p0032: unclosed “ (next block does not continue quotation): '“Child! Why had I not realized the sweet protectiveness of t'
+            - p0032: unclosed “ (next block does not continue quotation): '“Oh Eunice! My loved and lost friend; how I long for the sym'
+            - p0034: closing ” with no opening “: '“Yes, my education was to have been completed, which, indeed'
+            - p0037: unclosed “ (next block does not continue quotation): '“My child, make the best of what is near. That distant bliss'
+            - p0040: closing ” with no opening “: '“No right,” assuredly Berenice, but the one I would assume a'
+            - p0047: closing ” with no opening “: 'Ruth, what has changed your heart? You never failed me until'
+            - p0047: closing ” with no opening “: '“There is no better time than this to tell her what she ough'
+            - p0051: closing ” with no opening “: '“You are unhappy, I fear,” said she; your eyes, with their f'
+            - p0061: closing ” with no opening “: 'We can suffer through ages, countless as the sands of the se'
+            - p0072: closing ” with no opening “: 'Berenice, as plainly as eyes can interrogate one, asked, “Wh'
+            - p0079: closing ” with no opening “: '“Not I. I don’t think it a good face.” Who would impose upon'
+            - p0080: closing ” with no opening “: '“I think we should,” she replied. We are looking through sta'
+            - p0080: unclosed “ (next block does not continue quotation): '“Your happiness is now my sole aim; your advancement, the st'
+            - p0097: closing ” with no opening “: '“Yes,” joined in others, let him speak.”'
+            - p0105: closing ” with no opening “: '“Yes,” she drew me with her magnetic glance, her glittering '
+            - p0121: closing ” with no opening “: '“Stand here, Ruth,” she continued. Mount Marah from this poi'
+            - p0142: closing ” with no opening “: '“Stop, sir!” said she to the lawyer, imperatively. That will'
+            - p0150: unclosed “ (next block does not continue quotation): '“Let me relate to you my early disappointment. I love the dr'
+            - p0156: closing ” with no opening “: '“Ceres and Proserpine,” Blanche says introductorily, as we s'
+            - p0165: closing ” with no opening “: 'Would this be world enough for thee? Would it, Euniec? It wo'
+            - p0179: unclosed “ (next block does not continue quotation): '“I never felt more at ease in my life than with this new fri'
+            - p0179: closing ” with no opening “: 'Eunice.”'
+            - p0189: unclosed “ (next block does not continue quotation): '“Why, Miss Rossmere, know you not of a naivette in your mann'
+            - p0195: closing ” with no opening “: '“My husband and I do not live happily.” The words were hurri'
+            - p0216: closing ” with no opening “: '“Miss Pinkington,” said she, mockingly, to the little lady, '
+            - p0216: unclosed “ (next block does not continue quotation): '“I am inclined to give it credence. The rumor may exist. Of '
+            - p0216: closing ” with no opening “: 'A very few will interest themselves about me. Had it not bee'
+            - p0218: closing ” with no opening “: 'Was it my vanity that gave to his manner a tenderness even g'
+            - p0227: unclosed “ (next block does not continue quotation): '“Your note is a mystery. I can not, even with Dr. Moore’s as'
+            - p0227: closing ” with no opening “: 'Berenice.”'
+            - p0234: closing ” with no opening “: 'He did not return here to see her with the idea of making he'
+            - p0250: closing ” with no opening “: '“Mephistopheles, indeed,” chimed in Dr. Wyatt. Eric Ethel lo'
+            - p0257: closing ” with no opening “: 'Eunice no longer pressed us to stay. Her air and manner were'
+            … 14 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (39)] contents: entries of the printed contents with no matching heading
+            - p0009: 'IV.—Eaves-dropping.,—In sense with mind magicians 29'
+            - p0009: 'V.—A short letter from the “Clover Queen” 38'
+            - p0009: 'VI.—Fair promises, made in the street paved with good intentions 41'
+            - p0009: 'VII.—Entering, with Faint Heart, forbidden ground.—No fields of Enna! '
+            - p0009: 'VIII.—Old scenes in new lights.—Sister Barbara 54'
+            - p0009: 'IX.—Asleep under the Linden trees 64'
+            - p0009: 'X.—The face upon the easel.—The artist.—Italian Saints 74'
+            - p0009: 'I.—Long-looked for, come at last 85'
+            - p0009: 'II.—Circe 94'
+            - p0009: 'III.—“Queen of fantastic realms.” 100'
+            - p0009: 'IV.—Skeletons behind the door 109'
+            - p0009: 'V.—The little adder 113'
+            - p0009: 'VI.—“Want a cab, Miss? 129'
+            - p0009: 'VII.—Opening of the Will 137'
+            - p0009: 'VIII.—Stature, and stage effect 142'
+            - p0009: 'IX.—The astrologer’s house 149'
+            - p0009: 'X.—The “obstinate and incredulous” girl 158'
+            - p0009: 'XI.—A waif on the world 167'
+            - p0009: 'XII.—“Noah, my brother” 176'
+            - p0009: 'XIII.—Madame Cardave’s visit and its results 187'
+            - p0010: 'XIV.—Recriminations, remorse and love 203'
+            - p0010: 'XV.—Nemesis 209'
+            - p0010: 'XVI.—Behind the footlights 226'
+            - p0010: 'XVII.—Cleopatra and “the Cæsar” 241'
+            - p0010: 'XVIII.—The pretty Swiss cottage 248'
+            - p0010: 'I.—When virtue parleys it is near surrender. 269'
+            - p0010: 'II.—Soiled doves in gilded cages 281'
+            - p0010: 'III.—What became of the fairest woman in Paris 291'
+            - p0010: 'IV.—Withered garlands.—The St. John’s head 297'
+            - p0010: 'V.—The bridal of Victorine Aubrey 309'
+            - p0010: 'VI.—Ruth’s inheritance 319'
+            - p0010: 'VII.—The “Garden of Gethsemane” 325'
+            - p0010: 'VIII.—“You give me husks and bid me feast” 331'
+            - p0010: 'IX.—No light in Heaven to make night holy 338'
+            - p0010: 'XII.—The janitor and the magic key 346'
+            - p0010: 'XIII.—The last day 361'
+            - p0010: 'XIV.—Mount Marah’s visitors.—Old grey beard 368'
+            - p0010: 'XV.—Stray leaves gathered in Autumn 383'
+            - p0010: 'XVI.—The bourne.—Life’s rewards 392'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (36)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0020: “worldy” — “worldly” is common (931; a letter dropped or transposed?)
+            - p0035: “delighed” — “delighted” is common (2872; a letter dropped or transposed?)
+            - p0049: “succeding” — “succeeding” is common (576; a letter dropped or transposed?)
+            - p0054: “decitful” — “deceitful” is common (258; a letter dropped or transposed?)
+            - p0055: “secoud” — “second” is common (5966)
+            - p0056: “luxurant” — “luxuriant” is common (251; a letter dropped or transposed?)
+            - p0059: “frends” — “friends” is common (13929; a letter dropped or transposed?)
+            - p0074: “decendants” — “descendants” is common (205; a letter dropped or transposed?)
+            - p0084: “acquantance” — “acquaintance” is common (4451; a letter dropped or transposed?)
+            - p0095: “bused” — “busied” is common (386; a letter dropped or transposed?)
+            - p0101: “remiud” — “remind” is common (707)
+            - p0128: “wiil” — “will” is common (106190)
+            - p0134: “wodner” — “wonder” is common (6249; a letter dropped or transposed?)
+            - p0166: “strenth” — “strength” is common (5023; a letter dropped or transposed?)
+            - p0174: “frout” — “front” is common (4348)
+            - p0177: “suuny” — “sunny” is common (749)
+            - p0209: “mysef” — “myself” is common (20034; a letter dropped or transposed?)
+            - p0234: “appliant” — “applicant” is common (52; a letter dropped or transposed?)
+            - p0249: “eratic” — “erratic” is common (84; a letter dropped or transposed?)
+            - p0249: “pevish” — “peevish” is common (174; a letter dropped or transposed?)
+            - p0274: “tempations” — “temptations” is common (319; a letter dropped or transposed?)
+            - p0299: “hadsome” — “handsome” is common (4658; a letter dropped or transposed?)
+            - p0301: “usuaily” — “usually” is common (2087)
+            - p0302: “wispered” — “whispered” is common (3537; a letter dropped or transposed?)
+            - p0302: “exqisite” — “exquisite” is common (1295; a letter dropped or transposed?)
+            - p0303: “probaby” — “probably” is common (4014; a letter dropped or transposed?)
+            - p0310: “repiy” — “reply” is common (5776)
+            - p0326: “intercouse” — “intercourse” is common (1176; a letter dropped or transposed?)
+            - p0332: “faires” — “fairest” is common (302; a letter dropped or transposed?)
+            - p0335: “steathily” — “stealthily” is common (175; a letter dropped or transposed?)
+            - p0349: “magificence” — “magnificence” is common (381; a letter dropped or transposed?)
+            - p0352: “reproachfnl” — “reproachful” is common (223)
+            - p0359: “suliy” — “sully” is common (57)
+            - p0376: “oid” — “old” is common (41403)
+            - p0397: “urned” — “turned” is common (15894; a letter dropped or transposed?)
+            - p0404: “contrastiug” — “contrasting” is common (134)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[ look (4)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0014: “when He” in …“God will let you die when He wants to.”…
+            - p0163: “given His” in …“He hath given His angels charge ov…
+            - p0267: “set His” in …mmortality mean that God set His seal upon us,…
+            - p0314: “appease His” in …tribution! We should, to appease His wrath, cast awa…
+[ look (2)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0065: “here. while” in …ere blest as I, lie here. while I am left. It…
+            - p0264: “ah. me” in …rm them, the second—ah. me! My God! that…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: berenice-keplinger v1 — 0 to fix, 0 waived; to look at: hyphen-joins 9, folios 4, quote-balance 54, contents 39, rare-forms 36, missing-stop 4, lowercase-after-stop 2 — tools@69bc8052c 2027-01-01
