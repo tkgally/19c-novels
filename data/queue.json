@@ -9031,8 +9031,9 @@
    "images": 978,
    "setting": "England",
    "period": "Early 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English three-volume novel by Julia Wedgwood (London: Hurst and Blackett, 1858). All three volumes present on IA as Robarts - University of Toronto scans (500/500/400 ppi) with _jp2.zip (328 + 328 + 322 = 978 leaves; Vol. 3 ends cleanly 'the shadow that has clouded his youth. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.38% (318/83887 shared 8-word sequences) max vs browns-and-the-smiths-davies across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only 1858 plus POD replicas (Creative Media Partners 2015/2018, HardPress 2020)."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English three-volume novel by Julia Wedgwood (London: Hurst and Blackett, 1858). All three volumes present on IA as Robarts - University of Toronto scans (500/500/400 ppi) with _jp2.zip (328 + 328 + 322 = 978 leaves; Vol. 3 ends cleanly 'the shadow that has clouded his youth. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.38% (318/83887 shared 8-word sequences) max vs browns-and-the-smiths-davies across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only 1858 plus POD replicas (Creative Media Partners 2015/2018, HardPress 2020).",
+   "started": "2027-01-01"
   },
   {
    "slug": "maurice-dering-lawrence",
