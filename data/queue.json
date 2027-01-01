@@ -8584,9 +8584,11 @@
    "images": 130,
    "setting": "United States",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel in one volume by Ann E. Porter (New York: Harper & Brothers, 1878). Clean 300 ppi Library of Congress scan on IA (cousinpollysgold00port, _jp2.zip, 130 leaves, publisher ads at back). Not in data/queue.json; check_duplicate.py 0.02% (13/64050) max vs charteris-meline. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "berenice-keplinger",
