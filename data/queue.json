@@ -8776,8 +8776,9 @@
    "images": 940,
    "setting": "England",
    "period": "Late 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English three-volume novel by M. A. Bengough (London: R. Bentley, 1891). All three volumes present on IA as 360 ppi Harry Ransom Center / UT Austin Wolff Collection scans (WOLFF 384 v.1–3) with _jp2.zip (318 + 328 + 294 = 940 leaves; ends cleanly: 'it was her wedding-day. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (13/124375 shared 8-word sequences) max vs in-london-town-jenner. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted web search. Open Library shows only 1891 R. Bentley; Hansebooks / British Library Historical Print Editions / Creative Media Partners 2018 are POD replicas."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English three-volume novel by M. A. Bengough (London: R. Bentley, 1891). All three volumes present on IA as 360 ppi Harry Ransom Center / UT Austin Wolff Collection scans (WOLFF 384 v.1–3) with _jp2.zip (318 + 328 + 294 = 940 leaves; ends cleanly: 'it was her wedding-day. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (13/124375 shared 8-word sequences) max vs in-london-town-jenner. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted web search. Open Library shows only 1891 R. Bentley; Hansebooks / British Library Historical Print Editions / Creative Media Partners 2018 are POD replicas.",
+   "started": "2027-01-01"
   },
   {
    "slug": "the-price-she-paid-benedict",
@@ -9030,8 +9031,9 @@
    "images": 950,
    "setting": "England",
    "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English three-volume novel by John Berry Torr (London: Thomas Cautley Newby, 1849). All three volumes present on IA as 400 ppi University of California Libraries scans with _jp2.zip (312 + 316 + 322 = 950 leaves; Vol. 3 ends cleanly 'the light and ornament of his cheerful home. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (4/50673 shared 8-word sequences) max vs wooing-and-warring-in-the-wilderness-kirk across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1849 edition (no post-1914 editions)."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English three-volume novel by John Berry Torr (London: Thomas Cautley Newby, 1849). All three volumes present on IA as 400 ppi University of California Libraries scans with _jp2.zip (312 + 316 + 322 = 950 leaves; Vol. 3 ends cleanly 'the light and ornament of his cheerful home. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (4/50673 shared 8-word sequences) max vs wooing-and-warring-in-the-wilderness-kirk across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1849 edition (no post-1914 editions).",
+   "started": "2027-01-01"
   },
   {
    "slug": "framleigh-hall-wedgwood",
@@ -9080,8 +9082,9 @@
    "images": 542,
    "setting": "England",
    "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English two-volume novel by George Alfred Lawrence (London: Tinsley Brothers, 1864). Both volumes present on IA as 400 ppi University of California Libraries scans with _jp2.zip (276 + 266 = 542 leaves; Vol. 2 ends cleanly 'when the Rock is dust that bears Tarpeia’s name. THE END.'). Not in data/queue.json (different novel from rejected Sword and Gown); check_duplicate.py PASS 0.01% (2/29696 shared 8-word sequences) max vs beauforts-berkley across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only 1864 plus Creative Media Partners 2015/2018 POD replicas."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English two-volume novel by George Alfred Lawrence (London: Tinsley Brothers, 1864). Both volumes present on IA as 400 ppi University of California Libraries scans with _jp2.zip (276 + 266 = 542 leaves; Vol. 2 ends cleanly 'when the Rock is dust that bears Tarpeia’s name. THE END.'). Not in data/queue.json (different novel from rejected Sword and Gown); check_duplicate.py PASS 0.01% (2/29696 shared 8-word sequences) max vs beauforts-berkley across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only 1864 plus Creative Media Partners 2015/2018 POD replicas.",
+   "started": "2027-01-01"
   },
   {
    "slug": "good-bye-proud-world-kirk",
@@ -9093,8 +9096,9 @@
    "images": 386,
    "setting": "New England",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English single-volume novel by Ellen Olney Kirk (Boston and New York: Houghton, Mifflin and Company, 1903). Complete 500 ppi Boston Public Library scan on IA with _jp2.zip (386 leaves; ends cleanly 'the young moon was shining in the western sky.'). Not in data/queue.json (different novel from published marcia-kirk); check_duplicate.py PASS 0.11% (99/86196 shared 8-word sequences) max vs marcia-kirk across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1903 edition (no post-1914 editions)."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English single-volume novel by Ellen Olney Kirk (Boston and New York: Houghton, Mifflin and Company, 1903). Complete 500 ppi Boston Public Library scan on IA with _jp2.zip (386 leaves; ends cleanly 'the young moon was shining in the western sky.'). Not in data/queue.json (different novel from published marcia-kirk); check_duplicate.py PASS 0.11% (99/86196 shared 8-word sequences) max vs marcia-kirk across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1903 edition (no post-1914 editions).",
+   "started": "2027-01-01"
   },
   {
    "slug": "the-spirit-of-the-pines-morse",
@@ -9106,8 +9110,9 @@
    "images": 186,
    "setting": "New England",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English single-volume novel by Margaret Morse (Boston and New York: Houghton, Mifflin and Company, 1906). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (186 leaves; ends cleanly on p. 158 '“No,” Constance answered, “you were human.”' followed by Riverside Press colophon, before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.05% (12/21991 shared 8-word sequences) max vs pine-lake-magwood across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1906 edition (no post-1914 editions)."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English single-volume novel by Margaret Morse (Boston and New York: Houghton, Mifflin and Company, 1906). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (186 leaves; ends cleanly on p. 158 '“No,” Constance answered, “you were human.”' followed by Riverside Press colophon, before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.05% (12/21991 shared 8-word sequences) max vs pine-lake-magwood across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1906 edition (no post-1914 editions).",
+   "started": "2027-01-01"
   }
  ],
  "rejected": [
