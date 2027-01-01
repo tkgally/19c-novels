@@ -8378,9 +8378,11 @@
    "images": 978,
    "setting": "England",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English novel in three volumes (London: R. Bentley, 1864). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scans for all three volumes (vol. 1: 330 leaves, 360 ppi, ends 'END OF VOL. I.'; vol. 2: 328 leaves, 360 ppi, ends 'END OF VOL. II.'; vol. 3: 320 leaves, 360 ppi, ends 'THE END.'; _jp2.zip, _scandata.xml, and _djvu.txt present for all). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: phoebe-owings: 0.01% (4/53015 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('giving the young lecturer great credit for his energy and talent' 'Lachlan') found no free digital reading edition. Open Library OL9436788W / OL9436789W / OL17486156W list 1864 Bentley/Griffith Farran Browne plus Kessinger, British Library Historical Print Editions, and Hansebooks POD replicas; no real post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "mary-elwood-barker",

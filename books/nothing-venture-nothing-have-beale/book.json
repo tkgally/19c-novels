@@ -1,0 +1,143 @@
+{
+  "id": "nothing-venture-nothing-have-beale",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "Nothing Venture, Nothing Have",
+  "subtitle": "A Novel",
+  "short_title": "Nothing Venture, Nothing Have",
+  "authors": [
+    {
+      "name": "Anne Beale",
+      "sort": "Beale, Anne",
+      "born": 1816,
+      "died": 1900
+    }
+  ],
+  "place": "London",
+  "publisher": "Richard Bentley",
+  "year": 1864,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "Dorset countryside, London, and Australia",
+  "period": "Mid-19th century",
+  "subjects": [
+    "domestic fiction",
+    "English country life",
+    "family inheritance"
+  ],
+  "summary": "Anne Beale’s three-volume novel follows Lachlan Lyons, a young man raised in Australia who returns to his ancestral Dorset countryside to seek his fortune, and Aline, the blind-raised daughter of a mysterious widow living at the Downs Farm. Published in London by Richard Bentley in 1864, this edition combines all three volumes into one.",
+  "source": {
+    "ia_identifier": "nothingventureno00beal",
+    "contributor": "Harry Ransom Center, University of Texas at Austin",
+    "hidden_leaves": [
+      0,
+      329
+    ],
+    "items": [
+      {
+        "ia_identifier": "nothingventureno00beal",
+        "first_leaf": "p0000",
+        "hidden_leaves": [
+          0,
+          329
+        ],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "nothingventureno00beal_0",
+        "first_leaf": "p1000",
+        "hidden_leaves": [
+          0,
+          327
+        ],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "nothingventureno00beal_1",
+        "first_leaf": "p2000",
+        "hidden_leaves": [
+          0,
+          319
+        ],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "cover": "images/cover.jpg",
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "title": "Imprint"
+    },
+    {
+      "at": "p0009",
+      "kind": "contents",
+      "title": "Contents (Volume I)",
+      "reading": false
+    },
+    {
+      "at": "p1007",
+      "kind": "front",
+      "title": "Volume II Title Page",
+      "reading": false
+    },
+    {
+      "at": "p1008",
+      "kind": "front",
+      "title": "Volume II Imprint",
+      "reading": false
+    },
+    {
+      "at": "p1009",
+      "kind": "contents",
+      "title": "Contents (Volume II)",
+      "reading": false
+    },
+    {
+      "at": "p2007",
+      "kind": "front",
+      "title": "Volume III Title Page",
+      "reading": false
+    },
+    {
+      "at": "p2008",
+      "kind": "front",
+      "title": "Volume III Imprint",
+      "reading": false
+    },
+    {
+      "at": "p2009",
+      "kind": "contents",
+      "title": "Contents (Volume III)",
+      "reading": false
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0011",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1011",
+      "title": "Volume II"
+    },
+    {
+      "before": "p2011",
+      "title": "Volume III"
+    }
+  ],
+  "omitted_from_reading": "The printed tables of contents for all three volumes, and the title pages and printer imprints of Volumes II and III, are kept in the JSON edition and omitted from the single-volume reading editions.",
+  "notes_on_text": "Transcribed from the three-volume 1864 Richard Bentley edition (Harry Ransom Center, University of Texas at Austin, Wolff collection, scanned at the Internet Archive). Original spelling, punctuation, and capitalization are retained; unmistakable printer’s errors are marked and corrected.",
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First published."
+    }
+  ]
+}
