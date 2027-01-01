@@ -8730,8 +8730,9 @@
    "images": 388,
    "setting": "New England and Europe",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English novel by Clara Louise Burnham (Boston & New York: Houghton, Mifflin and Co., 1901). Complete 500 ppi Boston Public Library scan on IA with _jp2.zip (388 leaves; ends cleanly: 'Thank God for this ending to my wedding trip!'). Distinct from leaven-of-love-burnham and wise-woman-burnham; check_duplicate.py PASS 0.01% (13/88035 shared 8-word sequences) max vs wise-woman-burnham. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource (author page lists external scan only), Faded Page, or quoted web search. Open Library shows only 1901 Houghton Mifflin & Grosset & Dunlap; Wentworth Press 2019 is POD replica."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English novel by Clara Louise Burnham (Boston & New York: Houghton, Mifflin and Co., 1901). Complete 500 ppi Boston Public Library scan on IA with _jp2.zip (388 leaves; ends cleanly: 'Thank God for this ending to my wedding trip!'). Distinct from leaven-of-love-burnham and wise-woman-burnham; check_duplicate.py PASS 0.01% (13/88035 shared 8-word sequences) max vs wise-woman-burnham. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource (author page lists external scan only), Faded Page, or quoted web search. Open Library shows only 1901 Houghton Mifflin & Grosset & Dunlap; Wentworth Press 2019 is POD replica.",
+   "started": "2027-01-01"
   },
   {
    "slug": "the-honor-of-the-braxtons-fosdick",
@@ -8830,8 +8831,9 @@
    "images": 868,
    "setting": "England",
    "period": "Regency",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English three-volume novel (London: Longman, Hurst, Rees, Orme, and Brown, 1815). All three volumes present on IA as 500 ppi UIUC 19thcennov scans with _jp2.zip (244 + 290 + 334 = 868 leaves; Vol. 3 ends cleanly 'FINIS.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (10/138906 shared 8-word sequences) max vs king-of-the-peak-bennet. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Only POD scan replicas (Forgotten Books, Editions Recreasoft 2026, Gyan Books) found; no real post-1914 print edition."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English three-volume novel (London: Longman, Hurst, Rees, Orme, and Brown, 1815). All three volumes present on IA as 500 ppi UIUC 19thcennov scans with _jp2.zip (244 + 290 + 334 = 868 leaves; Vol. 3 ends cleanly 'FINIS.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (10/138906 shared 8-word sequences) max vs king-of-the-peak-bennet. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Only POD scan replicas (Forgotten Books, Editions Recreasoft 2026, Gyan Books) found; no real post-1914 print edition.",
+   "started": "2027-01-01"
   },
   {
    "slug": "donald-monteith-davenport",
@@ -8892,8 +8894,9 @@
    "images": 792,
    "setting": "London",
    "period": "Late 19th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English three-volume novel by Lizzie Alldridge (London: F. V. White, 1882). All three volumes present on IA as 360 ppi Harry Ransom Center / UT Austin Wolff Collection scans (WOLFF 94 v.1–3) with _jp2.zip (260 + 260 + 272 = 792 leaves; Vol. 3 ends cleanly 'THE END.' followed by short Appendix). Not in data/queue.json; check_duplicate.py PASS 0.01% (5/46571 shared 8-word sequences) max vs my-early-adventures-bunbury. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted web search. Open Library shows only 1882 F. V. White; Palala Press 2015 is POD replica."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English three-volume novel by Lizzie Alldridge (London: F. V. White, 1882). All three volumes present on IA as 360 ppi Harry Ransom Center / UT Austin Wolff Collection scans (WOLFF 94 v.1–3) with _jp2.zip (260 + 260 + 272 = 792 leaves; Vol. 3 ends cleanly 'THE END.' followed by short Appendix). Not in data/queue.json; check_duplicate.py PASS 0.01% (5/46571 shared 8-word sequences) max vs my-early-adventures-bunbury. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted web search. Open Library shows only 1882 F. V. White; Palala Press 2015 is POD replica.",
+   "started": "2027-01-01"
   },
   {
    "slug": "fortunes-boats-yechton",
@@ -8905,8 +8908,9 @@
    "images": 382,
    "setting": "United States",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English novel by Barbara Yechton (Boston & New York: Houghton, Mifflin and Co., 1900). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (382 leaves; ends cleanly before Riverside Press colophon). Not in data/queue.json; check_duplicate.py PASS 0.03% (32/95198 shared 8-word sequences) max vs oer-moor-and-fen-walsingham. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted web search. Open Library shows only 1900 Houghton Mifflin; Palala Press 2015 is POD replica."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English novel by Barbara Yechton (Boston & New York: Houghton, Mifflin and Co., 1900). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (382 leaves; ends cleanly before Riverside Press colophon). Not in data/queue.json; check_duplicate.py PASS 0.03% (32/95198 shared 8-word sequences) max vs oer-moor-and-fen-walsingham. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted web search. Open Library shows only 1900 Houghton Mifflin; Palala Press 2015 is POD replica.",
+   "started": "2027-01-01"
   },
   {
    "slug": "the-successors-of-mary-the-first-phelps",
@@ -8918,8 +8922,9 @@
    "images": 312,
    "setting": "New England",
    "period": "Early 20th century",
-   "status": "queued",
-   "eligibility": "Checked 2027-01-01: English domestic novel by Elizabeth Stuart Phelps (Boston: Houghton, Mifflin and Co., 1901). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (312 leaves; ends cleanly before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.02% (8/32130 shared 8-word sequences) max vs henderson-young. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted web search. Open Library shows 1901 Houghton Mifflin; Kessinger 2005/2007 and Read Books 2009 are POD scan replicas."
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English domestic novel by Elizabeth Stuart Phelps (Boston: Houghton, Mifflin and Co., 1901). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (312 leaves; ends cleanly before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.02% (8/32130 shared 8-word sequences) max vs henderson-young. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted web search. Open Library shows 1901 Houghton Mifflin; Kessinger 2005/2007 and Read Books 2009 are POD scan replicas.",
+   "started": "2027-01-01"
   },
   {
    "slug": "the-green-shay-wasson",
