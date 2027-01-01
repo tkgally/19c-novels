@@ -1,0 +1,77 @@
+{
+  "id": "transmission-lawrence",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "Transmission",
+  "subtitle": "A Novel",
+  "short_title": "Transmission",
+  "authors": [
+    {
+      "name": "Fred Wallace Lawrence",
+      "sort": "Lawrence, Fred Wallace"
+    }
+  ],
+  "place": "Cincinnati",
+  "publisher": "The Editor Publishing Co.",
+  "year": 1900,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "Georgia, Illinois, Wisconsin, and Cuba",
+  "period": "1864–1898",
+  "subjects": [
+    "American Civil War",
+    "Spanish-American War",
+    "Chicago",
+    "Wisconsin",
+    "Cuba",
+    "social commentary"
+  ],
+  "summary": "Published in 1900 by Fred Wallace Lawrence, Transmission opens on a Georgia plantation outside Savannah in July 1864, where two newborn twins of a Confederate colonel are separated during the American Civil War. Raised in the North as the adopted son of a Union officer, Phil grows up to become a wealthy Chicago businessman, while his friend Ash Collins and the Wisconsin woodsman John Williams join him in extended conversations about religion, philanthropy, labor, and race. When the Spanish-American War begins in 1898, Phil enlists, is wounded in the charge up San Juan Hill, and travels to Havana, where he discovers his long-lost twin sister and works to free his father from Morro Castle.",
+  "source": {
+    "ia_identifier": "transmissionanov00lawr",
+    "contributor": "Library of Congress",
+    "hidden_leaves": [0, 325]
+  },
+  "omitted_from_reading": "The front and back covers, library stamps, blank endpapers, and the printed table of contents are in the JSON only (the printed contents are replaced by the generated table of contents).",
+  "notes_on_text": [
+    "Fourteen unmistakable printer’s errors in the 1900 Editor Publishing Co. edition are corrected and marked in the JSON (including turned letters in “ɯail” on p. 30 and “twius” on p. 275, “fel-lews” for “fel-lows” at the break to p. 79, “genera-ation” at the break on p. 172, “socities,” “brethern,” “nignt,” “numbr,” “diety,” and “excitment,” and four misplaced punctuation marks on pp. 148, 193, and 277). A broken capital “I” on p. 282 is transcribed as “I.”",
+    "Period and authorial spellings (such as “protege,” “protegè,” “protegé,” “superïntendent,” and “Appomatox”) and dialect renderings in dialogue are retained as printed."
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false
+    },
+    {
+      "at": "p0009",
+      "kind": "contents",
+      "reading": false
+    },
+    {
+      "at": "p0011",
+      "kind": "preface",
+      "title": "Preface"
+    },
+    {
+      "at": "p0013",
+      "kind": "front",
+      "reading": false
+    },
+    {
+      "at": "p0015",
+      "kind": "chapter"
+    }
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First digital edition, transcribed from the Internet Archive scan transmissionanov00lawr."
+    }
+  ]
+}
