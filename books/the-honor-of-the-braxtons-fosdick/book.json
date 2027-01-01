@@ -1,0 +1,54 @@
+{
+  "id": "the-honor-of-the-braxtons-fosdick",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "The Honor of the Braxtons",
+  "subtitle": "A Novel",
+  "short_title": "The Honor of the Braxtons",
+  "authors": [
+    {
+      "name": "J. William Fosdick",
+      "sort": "Fosdick, J. William"
+    }
+  ],
+  "place": "New York",
+  "publisher": "J. F. Taylor & Company",
+  "year": 1902,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "France, Italy, and the United States",
+  "period": "Late 19th century",
+  "subjects": [
+    "American artists in France",
+    "Art students",
+    "Normandy",
+    "Paris",
+    "Friendship",
+    "Marriage"
+  ],
+  "summary": "Alina Durlan travels from Montclair, New Jersey, to study painting in Paris, where she meets Felix and Ben Braxton, two cousins from Virginia studying at the Académie Julian. After a quarrel drives Felix to Italy, where he briefly marries a young model, he returns to Paris broken in spirit and afraid of failing to fulfill the terms of his art scholarship. Alina, Ben, and Felix spend months painting along the Normandy coast at Bréport, where their ambitions and loyalties collide with local villagers, a hostile rival painter, and the memory of Felix’s unfinished canvas. The novel follows the cousins and Alina through Normandy, Rouen, and Paris as Felix struggles to complete his painting and uphold what his family calls the honor of the Braxtons.",
+  "source": {
+    "ia_identifier": "honorofbraxtonsn00fosd_0",
+    "contributor": "Getty Research Institute",
+    "hidden_leaves": [0, 11, 12, 421]
+  },
+  "divisions": [
+    {"at": "p0007", "kind": "front", "reading": false},
+    {"at": "p0010", "kind": "front"},
+    {"at": "p0013", "kind": "titlepage"},
+    {"at": "p0015", "kind": "chapter"}
+  ],
+  "omitted_from_reading": "The front and back covers, library paste-downs and barcode, blank endpapers, tissue guards, the half-title leaf, and the sixteen pages of publisher’s advertisements at the end are omitted from the reading editions (the half-title is in the JSON only).",
+  "keep_hyphens": ["p0103", "p0278"],
+  "notes_on_text": [
+    "The author’s name is printed “J. William Fosdick” on both the front cloth cover and the title page.",
+    "Because an automated recitation filter blocked direct drafting on a large portion of the text, 303 pages (p0015–p0021, p0023–p0033, p0035–p0038, p0056–p0057, p0059–p0063, p0065–p0068, p0072–p0079, p0081–p0091, p0093–p0099, p0101–p0109, p0111–p0119, p0121–p0123, p0152–p0159, p0161–p0169, p0171–p0177, p0179–p0185, p0187–p0193, p0195–p0209, p0211–p0217, p0219–p0225, p0227–p0235, p0237–p0247, p0249–p0255, p0257–p0263, p0265–p0271, p0273–p0281, p0283–p0289, p0291–p0295, p0297–p0301, p0303–p0311, p0313–p0319, p0321–p0331, p0333–p0343, p0345–p0355, p0357–p0365, p0367–p0373, p0375–p0387, and p0389–p0399) were drafted using local Tesseract OCR with Gemini Pro image-checked corrections, followed by independent Gemini Flash proofreading and blind Gemini Pro spot judging."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First digital edition."
+    }
+  ]
+}

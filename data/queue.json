@@ -8743,9 +8743,11 @@
    "images": 422,
    "setting": "France and United States",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel by William J. Fosdick (New York: J. F. Taylor & Co., 1902). Complete 500 ppi Getty Research Institute scan on IA with _jp2.zip (422 leaves; ends cleanly on p. 305 before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.01% (3/49819 shared 8-word sequences) max vs aureola-mackenzie. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted web search. Open Library shows only 1902 J. F. Taylor & Co.; no post-1914 print edition found.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "so-near-akin-bengough",
