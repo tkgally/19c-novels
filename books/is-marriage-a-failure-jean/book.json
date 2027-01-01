@@ -1,0 +1,63 @@
+{
+  "id": "is-marriage-a-failure-jean",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "Is Marriage a Failure?",
+  "subtitle": "A Novel",
+  "short_title": "Is Marriage a Failure?",
+  "authors": [
+    {
+      "name": "Hana Jean",
+      "sort": "Jean, Hana"
+    }
+  ],
+  "place": "Omaha, Neb.",
+  "publisher": "American Book Publishing Co.",
+  "year": 1898,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "United States",
+  "period": "Late 19th century",
+  "subjects": [
+    "marriage",
+    "courtship",
+    "domestic life"
+  ],
+  "summary": "Following four schoolfriends—Editha Lavance, Evadne Erleigh, Madge Greville, and Thelma Alwyne—after graduation, Hana Jean’s novel contrasts marriages made for money, title, and social display with those built on affection and shared responsibility. Editha marries the wealthy Adair Aberdeen only to discover his concealed past and infidelity, while Evadne’s ambitious mother arranges her marriage to a European count against her father’s wishes. Across twenty-four chapters set in America and abroad, deaths, misunderstandings, and quiet endurance lead to a final reckoning between happy and unhappy unions.",
+  "source": {
+    "ia_identifier": "ismarriagefailur00jean",
+    "contributor": "Library of Congress",
+    "hidden_leaves": [
+      0
+    ]
+  },
+  "omitted_from_reading": "The copyright page and the printed table of contents are in the JSON only.",
+  "notes_on_text": [
+    "The title page gives the date 1898 and bears a Library of Congress copyright-deposit stamp dated February 11, 1898; the copyright page carries the notice “Copyrighted by The Author, 1896.”",
+    "Printed pages 5–6 are absent from the scanned copy between the table of contents (pp. 3–4) and Chapter I (p. 7); the narrative begins on p. 7 and runs continuously to p. 154.",
+    "Spelling, capitalization, and punctuation follow the original printing (including minor variations such as “Enearthed” in the printed Contents for Chapter X and inconsistent full-capital or small-capital chapter openings after decorative initials). Unmistakable printer’s errors are corrected in place and marked in the text and JSON."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright page"
+    },
+    {
+      "at": "p0009",
+      "kind": "contents"
+    }
+  ]
+}

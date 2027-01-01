@@ -8520,9 +8520,11 @@
    "images": 172,
    "setting": "United States",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel in one volume by Hana Jean (Omaha, Neb.: American Book Publishing Co., 1898). Clean 300 ppi Library of Congress scan on IA (ismarriagefailur00jean, _jp2.zip, 172 leaves, ends with '[THE END.]' after Ch. XXIV). Not in data/queue.json; check_duplicate.py 0.01% (4/31935) max vs john-van-buren-politician-anon. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "the-speaker-of-the-house-teal",

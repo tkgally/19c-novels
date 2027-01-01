@@ -1,0 +1,96 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (4)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0026: … rose and chif-|fon; and she an… (hyphen removed; check)
+            - hyphen join at p0034: …hey are produc-|tive of the gre… (hyphen removed; check)
+            - hyphen join at p0077: …, “your unlady-|like excitement… (hyphen removed; check)
+            - (and 5 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (10)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0020: unclosed “ (next block does not continue quotation): '“Compliments of Adair Aberdeen.’'
+            - p0047: closing ” with no opening “: 'My dear sir it is not wealth that brings happiness. The youn'
+            - p0069: closing ” with no opening “: '‘I forgot my shooting jacket and had to return for it; I fel'
+            - p0079: closing ” with no opening “: 'Will you send Mr. Aberdeen to me?” was the request Editha ma'
+            - p0096: closing ” with no opening “: 'Did you have a sorrow in your own life, Mr. Abbyford?”'
+            - p0100: unclosed “ (next block does not continue quotation): '“The tiny little babe was left entirely to the care of the n'
+            - p0127: closing ” with no opening “: 'MRS. ERLEIGH, I have not noticed Alvan in the parlors this e'
+            - p0127: unclosed “ (next block does not continue quotation): '“Oh, I am not surprised. I have no doubt he is in the nurser'
+            - p0132: closing ” with no opening “: 'If they only concerned you individually I should not think o'
+            - p0152: unclosed “ (next block does not continue quotation): '“Happy marriage is the key-note to life. The two greatest ev'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[look (20)] contents: entries of the printed contents with no matching heading
+            - p0009: 'Chapter X.——A Family Skeleton Enearthed, 68'
+            - p0010: 'Chapter XXII.—Alvan and Thelma’s First Born, 141'
+            - p0011: 'IS MARRIAGE A FAILURE?'
+            - p0011: '“A bachelor old and cranky,'
+            - p0011: 'Sat alone in his room;'
+            - p0011: 'His toes with the gout were aching,'
+            - p0011: 'His face o’er-spread with gloom.”'
+            - p0011: '“No medical aid was lacking,'
+            - p0011: 'The servants answered his ring,'
+            - p0011: 'Respectfully heard his orders,'
+            - p0011: 'And supplied him with everything.”'
+            - p0011: '“But still there was something wanting,'
+            - p0011: 'Something he couldn’t command,'
+            - p0011: 'The kindly word of compassion,'
+            - p0011: 'The touch of a gentle hand.”'
+            - p0011: '“And he said as his brow grew darker,'
+            - p0011: 'As he rang for the hired nurse,'
+            - p0011: 'Well, marriage may be a failure,'
+            - p0011: 'But this is a blamed sight worse.”'
+            - p0011: '—Courier.'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[look (12)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0011: opening in full capitals ('A FAIR young girl, with her hands behind'); most chapters open in small capitals
+            - p0016: opening in full capitals ('A BRIGHT sunny morning ushered June in.'); most chapters open in small capitals
+            - p0041: opening in full capitals ('ALVAN and two young American gentlemen w'); most chapters open in small capitals
+            - p0049: opening in full capitals ('WHEN Mr. Erleigh asked his wife if she w'); most chapters open in small capitals
+            - p0052: opening in full capitals ('A RAP at Madge’s door was followed by th'); most chapters open in small capitals
+            - p0085: opening in full capitals ('ONE day as Editha was taking one of her '); most chapters open in small capitals
+            - p0093: opening in full capitals ('THE next morning after her talk with Ade'); most chapters open in small capitals
+            - p0103: opening in full capitals ('AFTER Editha came and the leaves began t'); most chapters open in small capitals
+            - p0108: opening in full capitals ('IT was a month since Editha had laid her'); most chapters open in small capitals
+            - p0115: opening in full capitals ('IT HAS been three years since the marria'); most chapters open in small capitals
+            - p0120: opening in full capitals ('ON their trip over they became acquainte'); most chapters open in small capitals
+            - p0127: opening in full capitals ('MRS. ERLEIGH, I have not noticed Alvan i'); most chapters open in small capitals
+[ look (3)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0017: verse continued from p0016: stanzas before [6] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0096: verse continued from p0095: stanzas before [4, 4, 4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p0158: verse continued from p0157: stanzas before [17] | here [26] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (2)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …arriages made for money, title, and social display with those built on affection and shared responsibilit…
+            - book.json summary: …oad, deaths, misunderstandings, and quiet endurance lead to a final reckoning between happy and unhappy unions.…
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0101: “could He” in …d took my babe home. Why could He not have left…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: is-marriage-a-failure-jean v1 — 0 to fix, 0 waived; to look at: hyphen-joins 4, quote-balance 10, contents 20, openings 12, verse-joins 3, serial-commas 2, missing-stop 1 — tools@d493dc8e5 2027-01-01
