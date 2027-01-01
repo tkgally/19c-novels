@@ -4,7 +4,7 @@ IA: `almacksnovel01hudsuoft`, `almacksnovel02hudsuoft`, `almacksnovel03hudsuoft`
 Eligibility: re-checked 2027-01-01; `check_duplicate.py` PASS (0 matches >= 10.0% across 416 published novels; highest: `at-home-burdett` 0.01% (16/156718 shared 8-word sequences)).
 
 ## Status
-Stage reached: Stage 1 (fetched, prepped, inspected all 31 contact sheets + 13 full-size leaves, cover cropped, Drive cache packing) | Next step: Stage 2 Pro drafting
+Stage reached: Stage 2 complete (1,159/1,159 Pro draft pages checked & normalized; 47 Flash verify batches prepared) | Next step: Stage 3 Flash second-pass verify
 
 ## Page map
 - **Volume I** (`almacksnovel01hudsuoft`, offset 0, 414 images: `p0001`–`p0410`, `p0412`–`p0415`; IA `scandata.xml` `hidden_leaves: [412, 413, 414, 415]`):
