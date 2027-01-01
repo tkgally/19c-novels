@@ -1,0 +1,49 @@
+{
+  "id": "leola-griffin",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "Leola",
+  "subtitle": "",
+  "short_title": "Leola",
+  "authors": [
+    {
+      "name": "John A. Griffin",
+      "sort": "Griffin, John A."
+    }
+  ],
+  "place": "Troy, N.Y.",
+  "publisher": "Published by the author",
+  "year": 1890,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "England, Italy, and the United States",
+  "period": "Late 19th century",
+  "subjects": [
+    "British aristocracy",
+    "arranged marriage",
+    "duelling",
+    "travel"
+  ],
+  "summary": "A short novel by John A. Griffin, self-published in Troy, New York, in 1890. Ruined by gambling debts, the Earl of Lyde agrees to arrange a secret marriage between his young daughter, Leola, and the Duke of Montrose to settle his obligations. Years later, as the neglected young duchess falls ill in Europe, she travels with her father and physician to St. Augustine, Florida, to recover her health, while the ambitious Lady Rose Voilaine schemes against her and precipitates a duel between the duke and Lord Harry Ray.",
+  "source": {
+    "ia_identifier": "leolaanovel00grif",
+    "contributor": "The Library of Congress",
+    "hidden_leaves": [0, 113]
+  },
+  "omitted_from_reading": "The front wrapper, the half-title, the printed table of contents, and the local business advertisements before and after the text are omitted from the reading editions.",
+  "notes_on_text": [
+    "The printed table of contents lists Chapter XIV as pp. 92–100, although the novel ends with “THE END.” on p. 93."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0009", "kind": "front", "reading": false, "title": "Half-title"},
+    {"at": "p0011", "kind": "titlepage"},
+    {"at": "p0013", "kind": "contents"}
+  ]
+}
