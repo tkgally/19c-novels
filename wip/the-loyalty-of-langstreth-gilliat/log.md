@@ -4,7 +4,7 @@ IA: `loyaltyoflangstr00gill` (Library of Congress; 286 leaves; 300 ppi).
 Eligibility: re-checked 2027-01-01: English novel in one volume by John R. V. Gilliat (Chicago: Morrill, Higgins & Co.; copyright 1892; LC stamp Jan. 16, 1893). Not in `data/queue.json` duplicates or `rejected`. `check_duplicate.py` PASS: 0 matches ≥ 10.0% across 426 published novels (highest: `agnes-cheswick-haymond`, 0.02%, 4/22910 shared 8-word sequences).
 
 ## Status
-Stage reached: Stage 1 complete (IA fetched, duplicate-checked, 286 leaves prepared, contact sheets and full-size sample inspected, cached to Google Drive, cover extracted, draft batches prepared) | Next step: Pro draft (`p0005`–`p0277`, 11 batches).
+Stage reached: Pro draft checked & normalized (273/273, 0 recitation blocks; `normalize.py`: 111 files changed) | Next step: Flash verify (`p0005`–`p0277`, 11 batches).
 
 ## Page map
 - `p0000` colour card (hidden)
@@ -31,6 +31,7 @@ Scan check: all 8 contact sheets (`sheet-01.jpg`–`sheet-08.jpg`) and 8 full-si
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2027-01-01 | Gemini Pro | 273 (`p0005`–`p0277`) | 11 batches, 0 recitation blocks; `normalize.py` changed 111 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
