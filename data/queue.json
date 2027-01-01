@@ -8375,8 +8375,9 @@
    "images": 978,
    "setting": "England",
    "period": "Mid-19th century",
-   "status": "queued",
-   "eligibility": "Checked 2026-12-31: English novel in three volumes (London: R. Bentley, 1864). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scans for all three volumes (vol. 1: 330 leaves, 360 ppi, ends 'END OF VOL. I.'; vol. 2: 328 leaves, 360 ppi, ends 'END OF VOL. II.'; vol. 3: 320 leaves, 360 ppi, ends 'THE END.'; _jp2.zip, _scandata.xml, and _djvu.txt present for all). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: phoebe-owings: 0.01% (4/53015 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('giving the young lecturer great credit for his energy and talent' 'Lachlan') found no free digital reading edition. Open Library OL9436788W / OL9436789W / OL17486156W list 1864 Bentley/Griffith Farran Browne plus Kessinger, British Library Historical Print Editions, and Hansebooks POD replicas; no real post-1914 print edition. Pre-1914 satisfies public domain."
+   "status": "in progress",
+   "eligibility": "Checked 2026-12-31: English novel in three volumes (London: R. Bentley, 1864). Complete Harry Ransom Center (University of Texas at Austin, Wolff collection) IA scans for all three volumes (vol. 1: 330 leaves, 360 ppi, ends 'END OF VOL. I.'; vol. 2: 328 leaves, 360 ppi, ends 'END OF VOL. II.'; vol. 3: 320 leaves, 360 ppi, ends 'THE END.'; _jp2.zip, _scandata.xml, and _djvu.txt present for all). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: phoebe-owings: 0.01% (4/53015 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('giving the young lecturer great credit for his energy and talent' 'Lachlan') found no free digital reading edition. Open Library OL9436788W / OL9436789W / OL17486156W list 1864 Bentley/Griffith Farran Browne plus Kessinger, British Library Historical Print Editions, and Hansebooks POD replicas; no real post-1914 print edition. Pre-1914 satisfies public domain.",
+   "started": "2027-01-01"
   },
   {
    "slug": "mary-elwood-barker",
@@ -8465,6 +8466,223 @@
    "started": "2026-12-31",
    "version": 1,
    "published": "2026-12-31"
+  },
+  {
+   "slug": "agnes-cheswick-haymond",
+   "title": "Agnes Cheswick: A Novel",
+   "author": "Mrs. W. E. Haymond",
+   "year": 1901,
+   "volumes": 1,
+   "ia": "agnescheswicknov00haym",
+   "images": 138,
+   "setting": "England",
+   "period": "Late Victorian / Edwardian",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by Mrs. W. E. Haymond (New York: Isaac H. Blanchard Company, 1901; LC deposit Jan. 13, 1902; title-page OCR reads 'RAYMOND' for Haymond). Clean 300 ppi Library of Congress scan on IA (agnescheswicknov00haym, _jp2.zip, 138 leaves, ends cleanly after Ch. XXII). Not in data/queue.json; check_duplicate.py 0.02% (4/23437) max vs mrs-greville-ursula. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search ('should not have allowed your attentions to Eleanor'). No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "queenshithe-rowe",
+   "title": "Queenshithe",
+   "author": "Henrietta Gould Rowe",
+   "year": 1895,
+   "volumes": 1,
+   "ia": "queenshitheanove00rowe",
+   "images": 196,
+   "setting": "New England (United States)",
+   "period": "Late 19th century",
+   "status": "in progress",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by Henrietta Gould Rowe (Buffalo: Charles Wells Moulton, 1895). Clean 300 ppi Library of Congress scan on IA (queenshitheanove00rowe, _jp2.zip, 196 leaves, ends with 'THE END.'). Not in data/queue.json; check_duplicate.py 0.01% (7/47022) max vs baron-stiegel-stine. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search ('the very happiest girl in all Bestport' \"Queenshithe\"). Only Nabu Press POD replica (2012) found; no real post-1914 print edition.",
+   "started": "2027-01-01"
+  },
+  {
+   "slug": "is-marriage-a-failure-jean",
+   "title": "Is Marriage a Failure?: A Novel",
+   "author": "Hana Jean",
+   "year": 1898,
+   "volumes": 1,
+   "ia": "ismarriagefailur00jean",
+   "images": 172,
+   "setting": "United States",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by Hana Jean (Omaha, Neb.: American Book Publishing Co., 1898). Clean 300 ppi Library of Congress scan on IA (ismarriagefailur00jean, _jp2.zip, 172 leaves, ends with '[THE END.]' after Ch. XXIV). Not in data/queue.json; check_duplicate.py 0.01% (4/31935) max vs john-van-buren-politician-anon. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "the-speaker-of-the-house-teal",
+   "title": "The Speaker of the House: A Novel",
+   "author": "Angeline Teal",
+   "year": 1894,
+   "volumes": 1,
+   "ia": "speakerofhousean00teal",
+   "images": 260,
+   "setting": "United States",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume (illustrated) by Angeline Teal (Chicago: Laird & Lee, June 1894). Clean 300 ppi Library of Congress scan on IA (speakerofhousean00teal, _jp2.zip, 260 leaves, Ch. XXI + publisher ads at end). Not in data/queue.json (unrelated to Gardner Teall); check_duplicate.py 0.00% (2/43568) max vs cruel-london-hatton. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "the-loyalty-of-langstreth-gilliat",
+   "title": "The Loyalty of Langstreth: A Novel",
+   "author": "John R. V. Gilliat",
+   "year": 1892,
+   "volumes": 1,
+   "ia": "loyaltyoflangstr00gill",
+   "images": 286,
+   "setting": "Paris and England / United States",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by John R. V. Gilliat (Chicago: Morrill, Higgins, 1892). Clean 300 ppi Library of Congress scan on IA (loyaltyoflangstr00gill, _jp2.zip, 286 leaves, 20 chapters). Not in data/queue.json; check_duplicate.py 0.01% (6/48031) max vs haunted-bridal-chamber-augustin. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "mobilia-miller",
+   "title": "Mobilia: A Novel",
+   "author": "George Ernest Miller",
+   "year": 1886,
+   "volumes": 1,
+   "ia": "mobilianovel00mill",
+   "images": 152,
+   "setting": "Mobile, Alabama (United States)",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by George Ernest Miller (Mobile, Ala., 1886). Clean 300 ppi Library of Congress scan on IA (mobilianovel00mill, _jp2.zip, 152 leaves, 29 chapters). Not in data/queue.json; check_duplicate.py 0.02% (7/42092) max vs precipitate-choice-anon. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "leola-griffin",
+   "title": "Leola",
+   "author": "John A. Griffin",
+   "year": 1890,
+   "volumes": 1,
+   "ia": "leolaanovel00grif",
+   "images": 114,
+   "setting": "Europe and United States",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by John A. Griffin (Troy, N.Y.: The author, 1890). Clean 300 ppi Library of Congress scan on IA (leolaanovel00grif, _jp2.zip, 114 leaves, ends with Ch. XIV + local ads). Not in data/queue.json; check_duplicate.py 0.05% (9/16408) max vs saint-leger-kimball. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "cousin-pollys-gold-mine-porter",
+   "title": "Cousin Polly’s Gold Mine: A Novel",
+   "author": "Ann E. Porter",
+   "year": 1878,
+   "volumes": 1,
+   "ia": "cousinpollysgold00port",
+   "images": 130,
+   "setting": "United States",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by Ann E. Porter (New York: Harper & Brothers, 1878). Clean 300 ppi Library of Congress scan on IA (cousinpollysgold00port, _jp2.zip, 130 leaves, publisher ads at back). Not in data/queue.json; check_duplicate.py 0.02% (13/64050) max vs charteris-meline. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "berenice-keplinger",
+   "title": "Berenice: A Novel",
+   "author": "E. M. Keplinger",
+   "year": 1878,
+   "volumes": 1,
+   "ia": "berenicenovel00kepl",
+   "images": 416,
+   "setting": "United States (Louisiana / South)",
+   "period": "Late 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by E. M. Keplinger (New Orleans: S. M. Haight, 1878). Distinct from berenice-de-lesdernier (Emily Pierpont De Lesdernier, 1856). Clean 300 ppi Library of Congress scan on IA (berenicenovel00kepl, _jp2.zip, 416 leaves). check_duplicate.py 0.01% (5/77001) max vs strife-wallace. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. Only Forgotten Books POD replica found; no real post-1914 print edition."
+  },
+  {
+   "slug": "transmission-lawrence",
+   "title": "Transmission",
+   "author": "Fred Wallace Lawrence",
+   "year": 1900,
+   "volumes": 1,
+   "ia": "transmissionanov00lawr",
+   "images": 326,
+   "setting": "United States",
+   "period": "Turn of the 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by Fred Wallace Lawrence (Cincinnati: The Editor Publishing Co., 1900). Clean 300 ppi Library of Congress scan on IA (transmissionanov00lawr, _jp2.zip, 326 leaves, 19 chapters). Not in data/queue.json; check_duplicate.py 0.03% (6/17248) max vs brothers-andrews. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "a-rift-in-the-cloud-cleaveland",
+   "title": "A Rift in the Cloud: A Novel",
+   "author": "Frank Edward Cleaveland",
+   "year": 1904,
+   "volumes": 1,
+   "ia": "riftincloudnovel00clea",
+   "images": 166,
+   "setting": "United States",
+   "period": "Early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in one volume by Frank Edward Cleaveland ('Written by one who sees only with the eyes of the mind'; Washington, D.C.: Columbia Polytechnic Institute for the Blind, 1904). Clean 300 ppi Library of Congress scan on IA (riftincloudnovel00clea, _jp2.zip, 166 leaves, 31 chapters + institute appendix). Not in data/queue.json; check_duplicate.py 0.01% (3/31220) max vs wonderful-wheel-earle. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "helen-sinclair-spence",
+   "title": "Helen Sinclair: A Novel",
+   "author": "Elizabeth Isabella Spence",
+   "year": 1799,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_helen-sinclair-a-novel_spence-elizabeth-isabel_1799_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_helen-sinclair-a-novel_spence-elizabeth-isabel_1799_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_helen-sinclair-a-novel_spence-elizabeth-isabel_1799_2"
+    }
+   ],
+   "images": 451,
+   "setting": "Britain",
+   "period": "Late 18th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in two volumes by Elizabeth Isabella Spence (London: Printed for T. Cadell jun. and W. Davies, 1799). Both volumes present on IA as 800 ppi BIM scans with _jp2.zip (219 + 232 = 451 leaves; both end cleanly). Not in data/queue.json; check_duplicate.py 0.01% (7/69517) max vs marston-st-clair. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource (DNB bio only), Faded Page, OBP, CWWR, or web search. No post-1914 print edition found on Open Library or web search."
+  },
+  {
+   "slug": "the-shrine-of-bertha-robinson",
+   "title": "The Shrine of Bertha: A Novel",
+   "author": "Mary Elizabeth Robinson",
+   "year": 1794,
+   "volumes": 2,
+   "ia": "bim_eighteenth-century_the-shrine-of-bertha-a-_robinson-mary-elizabeth_1794_1",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "bim_eighteenth-century_the-shrine-of-bertha-a-_robinson-mary-elizabeth_1794_1"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "bim_eighteenth-century_the-shrine-of-bertha-a-_robinson-mary-elizabeth_1794_2"
+    }
+   ],
+   "images": 482,
+   "setting": "England",
+   "period": "Late 18th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English epistolary novel in two volumes by Mary Elizabeth Robinson (1794). Both volumes present on IA as 800 ppi BIM scans with _jp2.zip (243 + 239 = 482 leaves; both end cleanly). Not in data/queue.json (unrelated to Emma Robinson); check_duplicate.py 0.01% (2/25267) max vs matchless-rogue-anon. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or web search. Only Gale ECCO/NCCO Print Editions POD replicas found; no real post-1914 print edition."
+  },
+  {
+   "slug": "country-quarters-blessington",
+   "title": "Country Quarters: A Novel",
+   "author": "Marguerite, Countess of Blessington",
+   "year": 1850,
+   "volumes": 3,
+   "ia": "countryquartersn00bles",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "countryquartersn00bles"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "countryquartersn00bles_0"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "countryquartersn00bles_1"
+    }
+   ],
+   "images": 1060,
+   "setting": "Ireland and England",
+   "period": "Mid-19th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel in three volumes by Marguerite, Countess of Blessington, with a memoir by her niece Miss Power (London: W. Shoberl, 1850). All three volumes present on IA as 360 ppi Harry Ransom Center / UT Austin Wolff Collection scans with _jp2.zip (354 + 316 + 390 = 1060 leaves; Vol. I–III complete). Distinct from grace-cassidy-blessington and two-friends-blessington; check_duplicate.py 0.01% (15/147372) max vs grace-cassidy-blessington. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource (DNB only), Faded Page, or CWWR; OBP lists IA scans only. Tauchnitz 1877 reprint exists (pre-1914); no post-1914 print edition found."
   }
  ],
  "rejected": [
