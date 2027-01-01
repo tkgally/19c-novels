@@ -8730,9 +8730,11 @@
    "images": 388,
    "setting": "New England and Europe",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel by Clara Louise Burnham (Boston & New York: Houghton, Mifflin and Co., 1901). Complete 500 ppi Boston Public Library scan on IA with _jp2.zip (388 leaves; ends cleanly: 'Thank God for this ending to my wedding trip!'). Distinct from leaven-of-love-burnham and wise-woman-burnham; check_duplicate.py PASS 0.01% (13/88035 shared 8-word sequences) max vs wise-woman-burnham. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource (author page lists external scan only), Faded Page, or quoted web search. Open Library shows only 1901 Houghton Mifflin & Grosset & Dunlap; Wentworth Press 2019 is POD replica.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "the-honor-of-the-braxtons-fosdick",

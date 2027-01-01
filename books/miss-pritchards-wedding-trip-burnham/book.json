@@ -1,0 +1,85 @@
+{
+  "id": "miss-pritchards-wedding-trip-burnham",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "Miss Pritchard’s Wedding Trip",
+  "subtitle": "A Novel",
+  "short_title": "Miss Pritchard’s Wedding Trip",
+  "authors": [
+    {
+      "name": "Clara Louise Burnham",
+      "sort": "Burnham, Clara Louise",
+      "born": 1854,
+      "died": 1927
+    }
+  ],
+  "place": "Boston and New York",
+  "publisher": "Houghton, Mifflin and Company",
+  "year": 1901,
+  "volumes": 1,
+  "edition_statement": "First edition",
+  "setting": "England, Wales, Scotland, France, Italy, Germany, and Switzerland",
+  "period": "1890s",
+  "subjects": [
+    "European travel",
+    "courtship",
+    "New England",
+    "American travelers",
+    "chaperone"
+  ],
+  "summary": "In her youth in the 1860s, New Englander Eunice Pritchard loves Edwin Wilder, who instead marries her cousin Alicia. Years later, after both parents die, the orphaned sixteen-year-old Edwina Wilder comes to live with Eunice, who raises her and, in the 1890s, takes her on an extended European tour. Traveling through England, Wales, Windermere, Scotland, Paris, Cannes, Rome, Capri, Venice, Oberammergau, Switzerland, and Berlin, Eunice intends to shield Edwina from unwanted suitors, including Ralph Glenn back home. Along the way, however, they repeatedly cross paths with Howard Champion, a fellow American traveler and architect. On the return voyage across the Atlantic, Champion asks for Eunice’s blessing to marry Edwina, and Miss Pritchard makes peace with her own past.",
+  "source": {
+    "ia_identifier": "misspritchardswe00burn_0",
+    "contributor": "Boston Public Library",
+    "hidden_leaves": [
+      0,
+      387
+    ]
+  },
+  "omitted_from_reading": "The front advertisement leaf, the copyright notice, the printed table of contents, and the printer’s colophon are in the JSON only.",
+  "notes_on_text": [
+    "Because direct transcription of body text triggered an automated recitation filter, 368 of the 375 transcribed leaves (p0015–p0382) were drafted via local Tesseract OCR corrected against the page scans by Gemini Pro, and then proofread independently by Gemini Flash."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0008",
+      "kind": "front",
+      "reading": false,
+      "title": "Works by Clara Louise Burnham"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0010",
+      "kind": "front",
+      "reading": false,
+      "title": "Copyright notice"
+    },
+    {
+      "at": "p0011",
+      "kind": "dedication"
+    },
+    {
+      "at": "p0013",
+      "kind": "contents"
+    },
+    {
+      "at": "p0382",
+      "kind": "back",
+      "reading": false,
+      "title": "Colophon"
+    }
+  ],
+  "keep_hyphens": [
+    "p0140"
+  ]
+}
