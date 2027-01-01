@@ -1,0 +1,97 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0073: …to there blind-|fold! O the pas… (hyphen removed; check)
+            - hyphen join at p1157: …onder, and pre-|tended to make … (hyphen removed; check)
+            - hyphen join at p1196: …Her brother-in-|law’s appearanc… (hyphen removed; check)
+            - hyphen join at p2112: …onsiderable am-|plitude. “Why a… (hyphen removed; check)
+            - (and 22 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p1012: page 2 after page 243 (p0253)
+            - p2012: page 2 after page 241 (p1251)
+            - p2227: page 2 after page 216 (p2226)
+            - p2228: page 218 after page 2 (p2227)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (22)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0047: unclosed “ (next block does not continue quotation): '“My dear Sir,—I have often recalled with pleasure the brief '
+            - p0079: unclosed “ (next block does not continue quotation): '“Too real! There was a freshness in the new verdure of the t'
+            - p0096: closing ” with no opening “: 'Ah, my dear, widows and orphans are rarely over-burdened wit'
+            - p0096: unclosed “ (next block does not continue quotation): '“Tower Hill, S.E.'
+            - p0120: unclosed “ (next block does not continue quotation): 'Carruthers is a distinctly Border name, as common in Birrend'
+            - p0125: closing ” with no opening “: '“Now, Mr. Carruthers,” said she,” “come in. I’m afraid you m'
+            - p0131: closing ” with no opening “: '“Oh those Vienese girls!” exclaimed Mac, turning his eyes up'
+            - p0150: unclosed “ (next block does not continue quotation): '“A very dear girl! A very dear girl! And Her daughter! “They'
+            - p0153: unclosed “ (next block does not continue quotation): '“I’d go this morning only I can’t put off ‘Hartington’s affa'
+            - p0197: unclosed “ (next block does not continue quotation): '“So I used to say on the Coast. I did work there and no mist'
+            - p0198: unclosed “ (next block does not continue quotation): '“It may yet be possible,” he exclaimed. “Why not strive for '
+            - p0246: unclosed “ (next block does not continue quotation): 'He was not the man to say to Robbins: “Clear out the big roo'
+            - p1024: closing ” with no opening “: '“I did notice something of the sort,” said Mary (“Have I giv'
+            - p1162: closing ” with no opening “: '“No, no, I can’t have you say that!” ‘The Street of The Litt'
+            - p1168: closing ” with no opening “: '“I must tell John Harbuckle all,” he said. ‘It will be a bit'
+            - p1237: closing ” with no opening “: '“If so—he’s a cad, a cad you’re well rid of!” exclaimed Arth'
+            - p2043: closing ” with no opening “: '“It might have killed him!—and I’ve been thinking such horri'
+            - p2069: unclosed “ (next block does not continue quotation): '“Oh, it is!—it’s Mac’s—it’s Mac’s very own! Oh, dear, dear, '
+            - p2140: unclosed “ (next block does not continue quotation): '“For one moment only, then! said Mac, wearily, and Jessie, o'
+            - p2189: closing ” with no opening “: '“‘I’ll give you until the following day, then.’” So I agreed'
+            - p2218: closing ” with no opening “: '“I hope you will, old fellow,” returned Alec, significantly,'
+            - p2255: unclosed “ (next block does not continue quotation): '“Well, on the Carlisle platform we met a man whom we hadn’t '
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[ look (2)] contents: entries of the printed contents with no matching heading
+            - p0009: 'VI.—Wiliness of an Ingenuous Gentleman 72'
+            - p0009: 'XV.—The Finest Square in Europe 230'
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[ look (6)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0011: opening in full capitals ('IT was the night of the seventh of April'); most chapters open in small capitals
+            - p0022: opening in full capitals ('AMONG the rounded hill tops that gently '); most chapters open in small capitals
+            - p0040: opening in full capitals ('IT was the evening of the seventh of Apr'); most chapters open in small capitals
+            - p0082: opening in full capitals ('IT was the second morning after that eve'); most chapters open in small capitals
+            - p1079: opening in full capitals ('ARNOLD BIRKETT’S temper was subject to v'); most chapters open in small capitals
+            - p2124: opening in full capitals ('JESSIE was destined never to forget that'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (5)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p1113: “foring” — “forming” is common (730; a letter dropped or transposed?)
+            - p1248: “sconing” — “scorning” is common (43; a letter dropped or transposed?)
+            - p2020: “soh” — “sob” is common (499)
+            - p2141: “yarned” — “yearned” is common (178; a letter dropped or transposed?)
+            - p2149: “yarning” — “yearning” is common (344; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ished in three volumes in 1882, Lizzie Alldridge’s novel follows Jessie Bayliss and her sister Alison af…
+            - book.json summary: … father, Captain James Bayliss, drives them and their widowed mother…
+            - book.json summary: …t at sea—under an assumed name, culminating in a reckoning in both London and Scotland.…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0086: “extent. but” in …ature, to a certain extent. but in this case n…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (5)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0005→p0007: …THE TOWER GARDENS. | THE TOWER GARDENS.…
+            - p0228→p0229: …you!” said Jessie. | “Jessie, this is…
+            - p1005→p1007: …THE TOWER GARDENS. | THE TOWER GARDENS.…
+            - p2005→p2007: …THE TOWER GARDENS. | THE TOWER GARDENS.…
+            - p2081→p2082: …to go. Ugh! | ugh! ugh! How…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: the-tower-gardens-alldridge v1 — 0 to fix, 5 waived; to look at: hyphen-joins 5, folios 4, quote-balance 22, contents 2, openings 6, rare-forms 5, serial-commas 3, lowercase-after-stop 1, catchwords 5 — tools@b80676f94 2027-01-01

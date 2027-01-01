@@ -1,0 +1,95 @@
+{
+  "id": "the-tower-gardens-alldridge",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "The Tower Gardens",
+  "subtitle": "A Novel",
+  "short_title": "The Tower Gardens",
+  "authors": [
+    {
+      "name": "Lizzie Alldridge",
+      "sort": "Alldridge, Lizzie"
+    }
+  ],
+  "place": "London",
+  "publisher": "F. V. White & Co.",
+  "year": 1882,
+  "volumes": 3,
+  "edition_statement": "First edition, in three volumes",
+  "setting": "London",
+  "period": "Late 19th century",
+  "subjects": [
+    "London",
+    "Tower Hill",
+    "Scotland",
+    "family",
+    "courtship"
+  ],
+  "summary": "Published in three volumes in 1882, Lizzie Alldridge’s novel follows Jessie Bayliss and her sister Alison after the death of their father, Captain James Bayliss, drives them and their widowed mother from Birrendale in Scotland to London. They settle in the house of their bachelor uncle, John Harbuckle, in Trinity Square, overlooking the Tower Gardens. The story traces the sisters’ contrasting temperaments, Alison’s attachment to the old City churches, Jessie’s courtship by Malcolm Carruthers, and the sudden return of Arthur Bayliss—long presumed lost at sea—under an assumed name, culminating in a reckoning in both London and Scotland.",
+  "source": {
+    "ia_identifier": "towergardensnove00alld",
+    "contributor": "Harry Ransom Center, University of Texas at Austin",
+    "hidden_leaves": [0, 259],
+    "items": [
+      {
+        "ia_identifier": "towergardensnove00alld",
+        "first_leaf": "p0000",
+        "hidden_leaves": [0, 259],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "towergardensnove00alld_0",
+        "first_leaf": "p1000",
+        "hidden_leaves": [0, 259],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "towergardensnove00alld_1",
+        "first_leaf": "p2000",
+        "hidden_leaves": [0, 271],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The half-titles, publisher’s advertisements, printer’s imprints, and printed tables of contents appear in the JSON only. The title pages of Volumes II and III are also kept in the JSON only.",
+  "notes_on_text": [
+    "Pages `p0009` through `p2264` (747 of 750 transcribed leaves) were drafted via local Tesseract OCR followed by Gemini Pro JSONL corrections against the scan because direct Pro drafting triggered an automated recitation filter on the body text; all 750 leaves were then proofread independently by Gemini Flash and audited with blind Gemini Pro judging and scan-crop checks.",
+    "The cover image is taken from the gilt cloth front cover of Volume I (`p0001`). The handwritten presentation inscription on Volume I’s title page (“With Lizzie’s love. Christmas 1882.”) and the handwritten note “Turn over.” at the foot of Volume III, p. 249 (`p2259`) are omitted from the text. On Volume I’s title page (`p0007`), the right edge clips the final D of “STRAND” (confirmed complete on Volumes II and III).",
+    "On Volume III, p. 217 (`p2227`), the printer dropped the last two digits of the folio, printing “2” instead of “217”. The musical chime footnote on Volume III, p. 10 (`p2020`) is reproduced as an inline image."
+  ],
+  "keep_hyphens": [
+    "p0046",
+    "p1046"
+  ],
+  "waivers": [
+    {"check": "leaves", "match": "p0006", "why": "Publisher series advertisement skipped (not part of the novel text)."},
+    {"check": "leaves", "match": "p0010", "why": "Internet Archive digitization stamp skipped (not part of the book)."},
+    {"check": "leaves", "match": "p1006", "why": "Publisher series advertisement skipped (not part of the novel text)."},
+    {"check": "leaves", "match": "p1010", "why": "Internet Archive digitization stamp skipped (not part of the book)."},
+    {"check": "leaves", "match": "p2006", "why": "Publisher series advertisement skipped (not part of the novel text)."}
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {"at": "p0005", "kind": "front", "reading": false, "title": "Half-title"},
+    {"at": "p0007", "kind": "titlepage"},
+    {"at": "p0008", "kind": "front", "reading": false, "title": "Printer’s imprint"},
+    {"at": "p0009", "kind": "contents"},
+    {"at": "p1005", "kind": "front", "reading": false, "title": "Front matter (Volume II)"},
+    {"at": "p1009", "kind": "front", "reading": false, "title": "Contents (Volume II)"},
+    {"at": "p2005", "kind": "front", "reading": false, "title": "Front matter (Volume III)"},
+    {"at": "p2009", "kind": "front", "reading": false, "title": "Contents (Volume III)"},
+    {"at": "p2261", "kind": "back", "title": "Appendix"},
+    {"at": "p2264", "kind": "back", "reading": false, "title": "Printer’s imprint"}
+  ],
+  "parts": [
+    {"before": "p0011", "title": "Volume I"},
+    {"before": "p1011", "title": "Volume II"},
+    {"before": "p2011", "title": "Volume III"}
+  ]
+}
