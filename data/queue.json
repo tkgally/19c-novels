@@ -8927,9 +8927,11 @@
    "images": 338,
    "setting": "New England coast",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English maritime novel by George S. Wasson (Boston & New York: Houghton, Mifflin and Co., 1905). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (338 leaves; ends cleanly before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.02% (8/32130 shared 8-word sequences) max vs henderson-young. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted web search. Open Library shows 1905 Houghton Mifflin; Kessinger 2007 and 2022 Legare/POD are scan replicas.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   }
  ],
  "rejected": [
