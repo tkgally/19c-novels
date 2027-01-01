@@ -9086,6 +9086,176 @@
    "status": "in progress",
    "eligibility": "Checked 2027-01-01: English single-volume novel by Margaret Morse (Boston and New York: Houghton, Mifflin and Company, 1906). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (186 leaves; ends cleanly on p. 158 '“No,” Constance answered, “you were human.”' followed by Riverside Press colophon, before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.05% (12/21991 shared 8-word sequences) max vs pine-lake-magwood across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1906 edition (no post-1914 editions).",
    "started": "2027-01-01"
+  },
+  {
+   "slug": "joan-fitz-john",
+   "title": "Joan!!!: A Novel",
+   "author": "Matilda Fitz John",
+   "year": 1796,
+   "volumes": 4,
+   "ia": "joannovel01fitz",
+   "ia_items": [
+    {
+     "label": "vols. 1-2",
+     "ia_identifier": "joannovel01fitz"
+    },
+    {
+     "label": "vols. 3-4",
+     "ia_identifier": "joannovel03fitz"
+    }
+   ],
+   "images": 1228,
+   "setting": "England",
+   "period": "Late 18th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English four-volume novel by Matilda Fitz John (London: Printed for Hookham and Carpenter, Old Bond Street, 1796). Bound in two complete IA scans from Duke University Libraries (400 ppi) with _jp2.zip (joannovel01fitz = Vols. I-II, 566 leaves, ends 'END OF THE SECOND VOLUME.'; joannovel03fitz = Vols. III-IV, 662 leaves, ends 'FINIS.' followed by errata for Vols. I-IV). Not in data/queue.json; check_duplicate.py PASS 0.01% (9/69341 shared 8-word sequences) max vs woodland-cottage-1796 across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search; Open Library (/works/OL15354943W) lists only 1796 Hookham and Carpenter."
+  },
+  {
+   "slug": "high-life-burdett",
+   "title": "High Life: A Novel",
+   "author": "Mrs. C. D. Burdett",
+   "year": 1827,
+   "volumes": 3,
+   "ia": "highlifenovel01burd",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "highlifenovel01burd"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "highlifenovel02burd"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "highlifenovel03burd"
+    }
+   ],
+   "images": 1118,
+   "setting": "London and England",
+   "period": "Regency",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English three-volume novel by Mrs. C. D. Burdett (Catherine Dorothea Burdett; London: Saunders and Otley, Conduit Street, 1827). All three volumes present on IA as 500 ppi University of Illinois Urbana-Champaign scans with _jp2.zip (326 + 394 + 398 = 1118 leaves; Vol. 3 ends cleanly 'FINIS. Printed by J. F. Dove, St. John's Square.'). Author has two other novels published (english-fashionables-abroad, at-home); this title is distinct and check_duplicate.py PASS 0.06% (35/61013 shared 8-word sequences) max vs isabella-gray-anon across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search; no post-1914 non-POD edition found in web search or Open Library."
+  },
+  {
+   "slug": "oldcourt-shee",
+   "title": "Oldcourt: A Novel",
+   "author": "Sir Martin Archer Shee",
+   "year": 1829,
+   "volumes": 3,
+   "ia": "oldcourtnovel01shee",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "oldcourtnovel01shee"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "oldcourtnovel02shee"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "oldcourtnovel03shee"
+    }
+   ],
+   "images": 1222,
+   "setting": "England",
+   "period": "Early 19th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English three-volume novel by Sir Martin Archer Shee (London: Henry Colburn, 1829). All three volumes present on IA as 500 ppi University of Illinois Urbana-Champaign scans with _jp2.zip (390 + 414 + 418 = 1222 leaves; Vol. 3 ends cleanly 'the once universally admired GRACE OLDCOURT. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (6/97848 shared 8-word sequences) max vs davenels-anon across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search. Open Library (/works/OL7667836W) lists only 1829; web search shows only POD replicas (Forgotten Books, Nabu Press)."
+  },
+  {
+   "slug": "fitzgeorge-sterling",
+   "title": "Fitzgeorge: A Novel",
+   "author": "John Sterling",
+   "year": 1832,
+   "volumes": 3,
+   "ia": "fitzgeorgenovel01ster",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "fitzgeorgenovel01ster"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "fitzgeorgenovel02ster"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "fitzgeorgenovel03ster"
+    }
+   ],
+   "images": 894,
+   "setting": "London and England",
+   "period": "Regency",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English three-volume novel by John Sterling (London: Effingham Wilson, 1832). All three volumes present on IA as 500 ppi University of Illinois Urbana-Champaign scans with _jp2.zip (316 + 312 + 266 = 894 leaves; Vol. 3 ends cleanly '\"Vanity of vanities — all is vanity.\" THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (4/44649 shared 8-word sequences) max vs cent-per-cent-jerrold across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search. Open Library (/works/OL16749298W) lists only 1832 E. Wilson."
+  },
+  {
+   "slug": "the-blue-ribbon-stephenson",
+   "title": "The Blue Ribbon: A Novel",
+   "author": "Eliza Tabor Stephenson",
+   "year": 1874,
+   "volumes": 1,
+   "ia": "blueribbonnovel00stepuoft",
+   "images": 646,
+   "setting": "England",
+   "period": "Victorian",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel by Eliza Tabor Stephenson (New York: Harper & Brothers, 1874; published anonymously as by the author of 'St. Olave's'). Complete single-volume Robarts - University of Toronto scan (400 ppi) with _jp2.zip (646 leaves; ends cleanly 'what you told me that night at Oban.'). Author has Dimplethorpe (1880) published; this title is distinct and check_duplicate.py PASS 0.03% (23/91196 shared 8-word sequences) max vs road-of-living-men-comfort across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search. Open Library (/works/OL8752423W) lists only 1874 Harper; web search shows only Hansebooks 2017 POD replica."
+  },
+  {
+   "slug": "four-crotchets-to-a-bar-venn",
+   "title": "Four Crotchets to a Bar: A Novel",
+   "author": "Susanna Carnegie Venn",
+   "year": 1881,
+   "volumes": 3,
+   "ia": "fourcrotchetstob01venn",
+   "ia_items": [
+    {
+     "label": "vol. 1",
+     "ia_identifier": "fourcrotchetstob01venn"
+    },
+    {
+     "label": "vol. 2",
+     "ia_identifier": "fourcrotchetstob02venn"
+    },
+    {
+     "label": "vol. 3",
+     "ia_identifier": "fourcrotchetstob03venn"
+    }
+   ],
+   "images": 990,
+   "setting": "England",
+   "period": "Late Victorian",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English three-volume novel by Susanna Carnegie Venn (London: Smith, Elder, & Co., 1881). All three volumes present on IA as Fisher - University of Toronto scans (360/500/400 ppi) with _jp2.zip (314 + 354 + 322 = 990 leaves; Vol. 3 ends cleanly 'live and die among them there in health. THE END.'). Author has The Dailys of Sodden Fen (1884) published; this title is distinct and check_duplicate.py PASS 0.42% (390/91772 shared 8-word sequences) max vs perfect-path-glaister across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search. No post-1914 non-POD edition found (only POD replicas)."
+  },
+  {
+   "slug": "redcloud-of-the-lakes-burton",
+   "title": "Redcloud of the Lakes: A Novel",
+   "author": "Frederick R. Burton",
+   "year": 1909,
+   "volumes": 1,
+   "ia": "redcloudoflakesn00burt",
+   "images": 402,
+   "setting": "Great Lakes",
+   "period": "Early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel by Frederick R. Burton (New York: G. W. Dillingham Company, 1909). Complete Internet Archive scan (350 ppi) with _jp2.zip (402 leaves; ends cleanly 'the vision of my grandfather has been fulfilled. THE END.' before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.01% (2/31220 shared 8-word sequences) max vs wonderful-wheel-earle across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search (centurypast.org lists metadata only). Open Library (/works/OL5010589W) lists only 1909 G. W. Dillingham."
+  },
+  {
+   "slug": "the-breaking-point-pattee",
+   "title": "The Breaking-Point: A Novel",
+   "author": "Fred Lewis Pattee",
+   "year": 1912,
+   "volumes": 1,
+   "ia": "breakingpoint00pattiala",
+   "images": 426,
+   "setting": "United States",
+   "period": "Early 20th century",
+   "status": "queued",
+   "eligibility": "Checked 2027-01-01: English novel by Fred Lewis Pattee (Boston: Small, Maynard & Company, 1912). Complete University of California Libraries scan (400 ppi) with _jp2.zip (426 leaves; ends cleanly 'shuts out the world of the flesh forever. THE END' before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.01% (9/64500 shared 8-word sequences) max vs larger-faith-coulter across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search; Online Books Page links only to HathiTrust page images. Open Library (/works/OL3674764W) lists only 1912 Small, Maynard & Co."
   }
  ],
  "rejected": [
@@ -10943,6 +11113,20 @@
    "year": 1849,
    "ia": "uncleslegacynove01torriala",
    "why": "Rule 1 (scan defect, checked 2027-01-01): missing printed pp. 134–135 in Vol. III (uncleslegacynove03torriala). Leaves p2140–p2141 (0140.jp2, 0141.jp2; distinct CRCs 0x923f54bc, 0x7c70e1) are duplicate scans of pp. 132–133 (p2138–p2139, CRCs 0x29e6be5e, 0xdeb93e11), jumping directly from p. 133 to p. 136 (p2142). No alternate scan found on IA, Google, or HathiTrust."
+  },
+  {
+   "title": "A Tale of the Times",
+   "author": "Jane West",
+   "year": 1799,
+   "ia": "taleoftimes01westuoft",
+   "why": "Rule 4 (checked 2027-01-01): modern scholarly reprint published by Garland Pub., 1974 (Feminist Controversy in England, 1788-1810, ISBN 0824008863 / 9780824008864; Open Library /works/OL3293692W)."
+  },
+  {
+   "title": "Hogan, M.P.",
+   "author": "May Laffan",
+   "year": 1881,
+   "ia": "hoganmpnovel00laffuoft",
+   "why": "Rule 4 (checked 2027-01-01): modern scholarly reprint published by Garland Pub., 1979 (Open Library /works/OL6552106W)."
   }
  ]
 }
