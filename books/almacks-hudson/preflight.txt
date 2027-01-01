@@ -1,0 +1,176 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (27)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0013: … by their bene-|fits, are yet u… (hyphen removed; check)
+            - hyphen join at p0017: …ther was a dis-|graced exile in… (hyphen removed; check)
+            - hyphen join at p0033: …fore the Refor-|mation: the lan… (hyphen removed; check)
+            - hyphen join at p0135: …ur <i>inno-</i>|<i>cente douceu… (hyphen removed; check)
+            - hyphen join at p0182: …allican produc-|tion, inasmuch … (hyphen removed; check)
+            - hyphen join at p0227: …ng up her swan-|like neck, that… (hyphen removed; check) — the book prints “swan-like” elsewhere: keep_hyphens?
+            - hyphen join at p0251: …vulgar kitchen-|hop? No! never,… (hyphen removed; check)
+            - hyphen join at p0330: …he “<i>Her-</i>|<i>mite de la C… (hyphen removed; check)
+            - hyphen join at p0378: …cond son Ferdi-|nand, who is co… (hyphen removed; check)
+            - hyphen join at p0387: …perty near New-|bury came into … (hyphen removed; check)
+            - hyphen join at p1104: …iffness of old-|fashioned polit… (hyphen removed; check) — the book prints “old-fashioned” elsewhere: keep_hyphens?
+            - hyphen join at p1115: …her <i>vis-</i>|<i>à-vis</i> in… (hyphen removed; check)
+            - hyphen join at p1132: … ideas are cen-|tred in feeding… (hyphen removed; check)
+            - hyphen join at p2029: …nd of the much-|injured Lady Lo… (hyphen removed; check) — the book hyphenates other “much-” words: keep_hyphens?
+            - hyphen join at p2033: …y, but she con-|soles herself b… (hyphen removed; check)
+            - hyphen join at p2052: … near the fire-|place, my love,… (hyphen removed; check) — the book prints “fire-place” elsewhere: keep_hyphens?
+            - hyphen join at p2091: …ng some lack-a-|daisical ballad… (hyphen removed; check)
+            - hyphen join at p2094: … is so soon ob-|viated, my dear… (hyphen removed; check)
+            - hyphen join at p2105: …unt of the dis-|missal of old L… (hyphen removed; check)
+            - hyphen join at p2161: …d with the lan-|guid insipidity… (hyphen removed; check)
+            - hyphen join at p2182: …on the landing-|place, waiting … (hyphen removed; check) — the book prints “landing-place” elsewhere: keep_hyphens?
+            - hyphen join at p2185: …h oui, j’o-</i>|<i>béis, mais b… (hyphen removed; check)
+            - hyphen join at p2217: …were eight mag-|pies, and that … (hyphen removed; check)
+            - hyphen join at p2232: …was the master-|spirit that rul… (hyphen removed; check) — the book hyphenates other “master-” words: keep_hyphens?
+            - hyphen join at p2246: …he is, and all-|powerful as he … (hyphen removed; check) — the book prints “all-powerful” elsewhere: keep_hyphens?
+            - hyphen join at p2279: …a <i>vis-à-</i>|<i>vis</i> who … (hyphen removed; check) — the book prints “à-vis” elsewhere: keep_hyphens?
+            - (and 105 joins giving a word the book prints whole elsewhere: not listed)
+[ look (2)] joins: page joins: missing [[cont]]
+            - p2010: no [[cont]] but the page before ends …'ins shot a timorous ray;”' and this one starts 'which is simply to tell y'
+            - p2175: no [[cont]] but the page before ends …'ucephalus of Rotton-row,”' and this one starts 'to gaze upon her pretty f'
+[ look (2)] folios: printed page numbers that break the sequence
+            - p1010: page 2 after page 390 (p0404)
+            - p2010: page 2 after page 346 (p1354)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (51)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0105: unclosed “ (next block does not continue quotation): '“Say a thousand kind things, de ma part, to Julia and your d'
+            - p0139: unclosed “ (next block does not continue quotation): '“Shall I endeavour to get you a subscription for the Philhar'
+            - p0142: closing ” with no opening “: '“Oh, then you require exciting; a little exertion is always '
+            - p0146: closing ” with no opening “: '“No, no!” said Mr. Mildmay, ‘Rule Britannia’ must be the gra'
+            - p0221: closing ” with no opening “: 'However, as her ladyship is related to every right honourabl'
+            - p0309: closing ” with no opening “: 'Poor Mrs. Sydenham, too! To the natives in the country it is'
+            - p0324: closing ” with no opening “: 'Lady Margaret was apparently in deep consultation with Lady '
+            - p0357: closing ” with no opening “: 'Lady Anne was fortunately, at that moment, so interested in '
+            - p0375: closing ” with no opening “: '“True, true,” said Lord Norbury, “I quite forgot to-morrow. '
+            - p0379: unclosed “ (next block does not continue quotation): '“Oh, that I will, with the greatest pleasure: I have been a '
+            - p0379: closing ” with no opening “: '‘The hounds of old Merton for me!’”'
+            - p0382: unclosed “ (next block does not continue quotation): '“On his high horse, I protest; turned sulky: thought Lady An'
+            - p0392: closing ” with no opening “: '“Oh, oh!” thought Lady Anne: he is jealous of some Parisian '
+            - p1073: closing ” with no opening “: 'Where did I get that line from, I wonder? Oh, from Homer, Po'
+            - p1127: unclosed “ (next block does not continue quotation): '“My uncle Glenmore, the stern patriot, the man of the people'
+            - p1129: closing ” with no opening “: 'Hazlemere.”'
+            - p1146: unclosed “ (next block does not continue quotation): '“Oh, first of all, he puts his date,—Cork, or Dublin, or Gla'
+            - p1161: unclosed “ (next block does not continue quotation): '“Your most affectionate friend,'
+            - p1161: closing ” with no opening “: 'Baronne de Wallestein.”'
+            - p1209: closing ” with no opening “: 'I think it is the excellent Paley who has observed that a st'
+            - p1259: unclosed “ (next block does not continue quotation): '“Now, is not this perfectly odious? Then comes a list of you'
+            - p1286: unclosed “ (next block does not continue quotation): '“I dare say she votes it all a sad bore,” said Madame de Wal'
+            - p1330: 2 quotations left open: '“Oh! I give myself some credit for it. When I found out thes'
+            - p1335: closing ” with no opening “: 'There would be a Patroness for you! such a one, I fear, as I'
+            - p1339: closing ” with no opening “: 'In a minute or two Lady Hauton rose suddenly, and rang the b'
+            - p1339: unclosed “ (next block does not continue quotation): '“There is one thing you forget,” said Lady Anne; “she probab'
+            - p1346: unclosed “ (next block does not continue quotation): 'Lady Hauton put her hand before her mouth: “I never tell sec'
+            - p2011: unclosed “ (next block does not continue quotation): '“I announce a revolution in the State,” said the Baron; “and'
+            - p2014: closing ” with no opening “: '“Indeed, I can’t,” said Louisa; I know none of the London fa'
+            - p2024: unclosed “ (next block does not continue quotation): '“King-street, St. James’s.'
+            - p2024: closing ” with no opening “: 'Saturday, April 6th, 182..”'
+            - p2025: unclosed “ (next block does not continue quotation): '“The Duchess of Stavordale.'
+            - p2025: unclosed “ (next block does not continue quotation): '“King-street, St. James’s, April 6th, 182..'
+            - p2032: closing ” with no opening “: 'Next came the Marchioness of Plinlimmon, who is quite in ano'
+            - p2067: closing ” with no opening “: 'But we have prolonged the rich repast already too much, and '
+            - p2096: unclosed “ (next block does not continue quotation): '“Dear! there is a horrid knock,” said Lady Birmingham, affec'
+            - p2100: unclosed “ (next block does not continue quotation): '“Birmingham House, Monday morning.'
+            - p2113: closing ” with no opening “: 'But who knows her, pray?”'
+            - p2131: closing ” with no opening “: 'I shall prove a true prophetess, you will see; qu’en dites-v'
+            - p2142: unclosed “ (next block does not continue quotation): '“We have seen a MS. instruction, which, alas! never was prin'
+            … 11 more (-v)
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (4)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p2190: verse continued from p2189: stanzas before [2] | here [2] (a stanza ending at the page foot needs no [[cont]])
+            - p2219: verse continued from p2218: stanzas before [2] | here [21] (a stanza ending at the page foot needs no [[cont]])
+            - p2220: verse continued from p2219: stanzas before [2] | here [11] (a stanza ending at the page foot needs no [[cont]])
+            - p2283: verse continued from p2282: stanzas before [6] | here [7] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[look (70)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0005, p0009, p0010, p0012, p0014, p0015…); à (p0051, p0059, p0065, p0079, p0080, p0103…)
+            - addresses: addresses (p0271); addressés (p1161)
+            - arrive: arrive (p0065, p0091, p1023, p1160, p1165, p1208…); arrivé (p1234)
+            - assure: assure (p0044, p0047, p0049, p0062, p0067, p0121…); assuré (p1064)
+            - bergere: bergere (p1238); bergère (p0085, p0322, p1070, p2357)
+            - ca: ca (p1031, p1328); ça (p1031)
+            - cause: cause (p0035, p0053, p0183, p0187, p0257, p0278…); causé (p0079)
+            - cela: cela (p1158, p1174, p1236, p1244, p1253, p1254…); cèla (p2395)
+            - change: change (p0028, p0041, p0052, p0056, p0060, p0064…); changé (p0075)
+            - chevelure: chevelure (p1178); chévelure (p1072)
+            - comedie: comedie (p1049, p2348); comédie (p1305, p2349)
+            - consequence: consequence (p0054, p0087, p0163, p0189, p0321, p0347…); consequënce (p1033)
+            - cote: cote (p2384); coté (p0099, p1115, p1234, p1235, p2027, p2032); côte (p0333); côté (p1239, p2256)
+            - creatures: creatures (p0290, p1074, p1097, p1200, p1304, p1345…); créatures (p1254)
+            - debarques: debarqués (p2279); débarqués (p0094)
+            - decide: decide (p0185, p1216, p1243, p1307, p2015, p2018…); décidé (p1245, p2017, p2020, p2150)
+            - demande: demande (p0361); demandé (p2048)
+            - desire: desire (p0125, p1113, p1143, p1219, p1276, p1277…); désire (p0088)
+            - devote: devote (p0323); dévote (p2014)
+            - diable: diable (p0360); dìable (p1267)
+            - e: e (p0147, p0218, p0300, p1163, p1180, p1181…); è (p2101)
+            - ecarte: ecarté (p1117); écarté (p0249, p0361, p0362, p0363, p1271, p1311…)
+            - education: education (p0050, p0088, p0160, p1249, p2190); éducation (p1249)
+            - elegante: elegante (p2361); élégante (p0085, p0088)
+            - eloise: eloise (p0076, p0181, p0182, p0184, p0186, p0218…); eloïse (p0178)
+            - erica: erīca (p0208); erĭcă (p0208)
+            - espere: espere (p2319); espère (p1233, p1264, p2384)
+            - ete: été (p0182, p0331, p1159, p1236, p1242); ĕté (p2280)
+            - etiquette: etiquette (p1349); étiquette (p1316)
+            - extreme: extreme (p0078, p0244, p0348, p1130, p1273, p2077…); extrême (p1265)
+            - forme: forme (p0181, p0341); formé (p1158)
+            - fut: fut (p1265); fût (p0081)
+            - general: general (p0012, p0017, p0048, p0051, p0085, p0121…); général (p0102, p1249)
+            - gout: gout (p0231, p0282, p1052, p1221, p1272, p2020…); goût (p0183, p1251, p2382)
+            - grace: grace (p0157, p0256, p0266, p0285, p0286, p0290…); grâce (p0074, p1282, p2254)
+            - graces: graces (p0054, p0101, p0134, p0179, p0267, p1013…); grâces (p1253)
+            - hotel: hotel (p0047, p0060, p0080, p0084, p0091, p0092…); hôtel (p0061, p0085, p0102, p0143)
+            - ideal: ideal (p0209); idéal (p0193, p1301, p1313)
+            - la: la (p0047, p0057, p0061, p0065, p0079, p0080…); là (p0183, p1234, p1254, p2027, p2031, p2121)
+            - lie: lie (p0286, p1109, p1336, p2382); lié (p0104)
+            … 30 more (-v)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0080: “expriment” — “experiment” is common (401; a letter dropped or transposed?)
+            - p0331: “valut” — “vault” is common (295; a letter dropped or transposed?)
+            - p2189: “piace” — “place” is common (23184)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (4)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …n the early nineteenth century, published anonymously in 1826 and reprinted in this 18…
+            - book.json summary: …house visits, balls, rivalries, and matchmaking across London and the provinces, the n…
+            - book.json summary: …rizes the manners, pretensions, and social politics of the Ladies Patronesses and the ton.…
+            - book.json omitted_from_reading: …d III, the printer’s colophons, and the library endpapers and stamps are omitted f…
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0400: “was He” in …ight bless them! sure it was He who had sent…
+[ look (5)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0160: “crim. con” in …een engaged in some crim. con. affair, with…
+            - p1098: “crim. con” in …cles to pore over a crim. con. affair in the…
+            - p1139: “crim. con” in …went abroad after a crim. con. affair; he wa…
+            - p1258: “crim. con” in …of Captain ——, for crim. con. with her Lady…
+            - p1295: “crim. cons” in …ts say that all the crim. cons. of last year…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (2)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p1114→p1115: …be her vis- | à-vis in the…
+            - p2278→p2279: …have a vis-à- | vis who dances…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: almacks-hudson v1 — 0 to fix, 0 waived; to look at: hyphen-joins 27, joins 2, folios 2, quote-balance 51, verse-joins 4, accents 70, rare-forms 3, serial-commas 4, missing-stop 1, lowercase-after-stop 5, catchwords 2 — tools@23b1a53bc 2027-01-01

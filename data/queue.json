@@ -8350,9 +8350,11 @@
    "images": 1210,
    "setting": "London",
    "period": "Regency",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English society novel in three volumes (London: Saunders and Otley, 1827, 2nd ed.). Complete Robarts - University of Toronto IA scans for all three volumes (vol. 1: 414 leaves, 500 ppi, ends 'END OF THE FIRST VOLUME.'; vol. 2: 362 leaves, 400 ppi, ends 'END OF THE SECOND VOLUME.'; vol. 3: 434 leaves, 400 ppi, ends 'END OF THE THIRD VOLUME.'; _jp2.zip, _scandata.xml, and _djvu.txt present for all). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: at-home-burdett: 0.01% (16/156718 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('those musty folios, you know, are really now quite out of vogue' 'Almack's') found no free digital reading edition. Open Library OL13163668W / OL22203707W / OL22229049W list 1826/1827 Saunders and Otley plus Franklin Classics, Creative Media Partners, and HardPress POD replicas; no real post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "nothing-venture-nothing-have-beale",
