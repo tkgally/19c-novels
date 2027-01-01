@@ -8644,8 +8644,9 @@
       "images": 451,
       "setting": "Britain",
       "period": "Late 18th century",
-      "status": "queued",
-      "eligibility": "Checked 2027-01-01: English novel in two volumes by Elizabeth Isabella Spence (London: Printed for T. Cadell jun. and W. Davies, 1799). Both volumes present on IA as 800 ppi BIM scans with _jp2.zip (219 + 232 = 451 leaves; both end cleanly). Not in data/queue.json; check_duplicate.py 0.01% (7/69517) max vs marston-st-clair. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource (DNB bio only), Faded Page, OBP, CWWR, or web search. No post-1914 print edition found on Open Library or web search."
+      "status": "in progress",
+      "eligibility": "Checked 2027-01-01: English novel in two volumes by Elizabeth Isabella Spence (London: Printed for T. Cadell jun. and W. Davies, 1799). Both volumes present on IA as 800 ppi BIM scans with _jp2.zip (219 + 232 = 451 leaves; both end cleanly). Not in data/queue.json; check_duplicate.py 0.01% (7/69517) max vs marston-st-clair. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource (DNB bio only), Faded Page, OBP, CWWR, or web search. No post-1914 print edition found on Open Library or web search.",
+      "started": "2027-01-01"
     },
     {
       "slug": "the-shrine-of-bertha-robinson",
