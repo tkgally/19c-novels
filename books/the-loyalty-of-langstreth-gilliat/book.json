@@ -1,0 +1,62 @@
+{
+ "id": "the-loyalty-of-langstreth-gilliat",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "The Loyalty of Langstreth",
+ "subtitle": "A Novel",
+ "short_title": "The Loyalty of Langstreth",
+ "authors": [
+  {
+   "name": "John R. V. Gilliat",
+   "sort": "Gilliat, John R. V."
+  }
+ ],
+ "place": "Chicago",
+ "publisher": "Morrill, Higgins & Co.",
+ "year": 1892,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "New York, Newport, and Paris",
+ "period": "Late 19th century",
+ "subjects": [
+  "high society",
+  "New York",
+  "Paris",
+  "wealth and marriage",
+  "friendship"
+ ],
+ "summary": "John R. V. Gilliat’s society novel, copyrighted in 1892 and published in Chicago by Morrill, Higgins & Co., follows Archie Langstreth, a handsome but impecunious young New Yorker, and Viola Chesinde, a woman determined to marry great wealth. Moving between New York, Newport, and Paris, the story traces Viola’s engagements to wealthy suitors Guy Clandon and Valentine Mortayne and Langstreth’s quiet loyalty to his friends and to Viola. The novel opens with a dedication to Hugh Weguelin and Albert Stopford and an epigraph from “Notre Dame des Sept Douleurs,” and comprises twenty numbered chapters ending in New York in 1892.",
+ "source": {
+  "ia_identifier": "loyaltyoflangstr00gill",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [0, 285]
+ },
+ "keep_hyphens": ["p0063"],
+ "notes_on_text": [
+  "The printed edition numbers both the sixth chapter (p. 62) and the seventh chapter (p. 81) as “CHAPTER VII.” The heading at p. 62 has been corrected to “Chapter VI.” and marked as a correction in the JSON.",
+  "Thirteen unmistakable printer’s errors (including three misprinted words, one duplicated chapter numeral, and nine missing or wrong-sort quotation marks) are corrected and marked in the JSON; French accents and spellings are retained as printed."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0007",
+   "kind": "dedication"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "title": "Epigraph",
+   "reading": true
+  }
+ ]
+}
