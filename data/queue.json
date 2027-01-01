@@ -8833,9 +8833,11 @@
    "images": 868,
    "setting": "England",
    "period": "Regency",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English three-volume novel (London: Longman, Hurst, Rees, Orme, and Brown, 1815). All three volumes present on IA as 500 ppi UIUC 19thcennov scans with _jp2.zip (244 + 290 + 334 = 868 leaves; Vol. 3 ends cleanly 'FINIS.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (10/138906 shared 8-word sequences) max vs king-of-the-peak-bennet. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Only POD scan replicas (Forgotten Books, Editions Recreasoft 2026, Gyan Books) found; no real post-1914 print edition.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "donald-monteith-davenport",
