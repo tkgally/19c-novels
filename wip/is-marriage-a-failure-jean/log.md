@@ -4,7 +4,7 @@ IA: ismarriagefailur00jean (Library of Congress; 172 leaves).
 Eligibility: re-checked 2027-01-01: English novel in one volume by Hana Jean (Omaha, Neb.: American Book Publishing Co., 1898; copyright notice 1896). Complete 300 ppi LC scan (`_jp2.zip`, 172 leaves). Not in `data/queue.json` (checked both `books` and `rejected` for `Jean` / `Is Marriage a Failure`). `check_duplicate.py` PASS: 0 matches >= 10.0% across 426 published novels (highest: `john-van-buren-politician-anon` 0.01%, 4/31935 shared 8-word sequences).
 
 ## Status
-Stage reached: Stage 1 complete (pending Drive upload confirmation and draft batches) | Next step: Draft `p0007`–`p0158` (`Model: "pro"`)
+Stage reached: Stage 2 complete (draft checked & normalized; verify batches ready) | Next step: Flash verify `p0007`–`p0158` (`Model: "flash"`)
 
 ## Page map
 - `p0000` colour card
@@ -33,6 +33,7 @@ Scan check: all 5 contact sheets (`sheet-01.jpg`–`sheet-05.jpg`) and 11 full-s
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2027-01-01 | Gemini Pro | `p0007`–`p0158` (152) | 7 batches, 0 recitation blocks, `check-draft` 152/152 complete, `normalize.py` changed 73 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
