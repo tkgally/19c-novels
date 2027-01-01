@@ -33,7 +33,10 @@
    151
   ]
  },
- "notes_on_text": [],
+ "notes_on_text": [
+  "The source copy at the Internet Archive (`mobilianovel00mill`) is the only scanned copy available. Two physical tears remove small portions of text: a top-right corner tear on p. 4 (`p0010`) clips the ends of lines 1, 2, and 4; and a top-center triangular tear on the leaf containing pp. 73–74 (`p0079`–`p0080`) removes text from the top four lines of p. 73 and the top three lines of p. 74. Clearly inferable words or letters are supplied in context with `[[supplied …]]` (plain in the reading editions, marked in the JSON); unrecoverable fragments are marked `[…]` (`[[gap]]`).",
+  "The title page prints “Copyright, by the Author, 1886.” with no city or publisher name; Library of Congress metadata supplies George Ernest Miller’s birth year (1855). Printed p. 71 (`p0077`) is misnumbered “17” in the original; the printed folio is retained in the transcription."
+ ],
  "history": [
   {
    "version": 1,
@@ -45,10 +48,6 @@
   {
    "at": "p0007",
    "kind": "titlepage"
-  },
-  {
-   "at": "p0008",
-   "kind": "epigraph"
   }
  ]
 }
