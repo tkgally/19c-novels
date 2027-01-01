@@ -1,0 +1,92 @@
+{
+ "id": "the-successors-of-mary-the-first-phelps",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "The Successors of Mary the First",
+ "subtitle": "",
+ "short_title": "The Successors of Mary the First",
+ "authors": [
+  {
+   "name": "Elizabeth Stuart Phelps",
+   "sort": "Phelps, Elizabeth Stuart",
+   "born": 1844,
+   "died": 1911
+  }
+ ],
+ "place": "Boston and New York",
+ "publisher": "Houghton, Mifflin and Company",
+ "year": 1901,
+ "edition_statement": "First edition",
+ "setting": "New England",
+ "period": "Early 20th century",
+ "subjects": [
+  "domestic servants",
+  "suburban life",
+  "satire",
+  "housekeeping"
+ ],
+ "summary": "Mrs. George Hollis, a suburban New England housewife married to a high school principal, loses her devoted maid of thirteen years, Mary, when Mary leaves to marry a plumber. What follows is a domestic chronicle of the family’s attempts to replace her through friends, intelligence offices, and newspaper advertisements. Over the course of the year, a succession of hired cooks and housekeepers passes through the Hollis kitchen—among them a second Mary, a Swedish woman named Edda, an applicant from a “Non-Intelligence Office,” a German girl named Lottchen, a pair of twin sisters, and a trained lady housekeeper named Kathia Maiden—testing the patience of Mrs. Hollis, her husband Perley, and their daughter Hazel. Originally serialized in the Ladies’ Home Journal in 1900–1901, the novel examines the daily friction and comedy of middle-class housekeeping at the turn of the twentieth century.",
+ "source": {
+  "ia_identifier": "successorsofmary00phel",
+  "contributor": "Boston Public Library",
+  "hidden_leaves": [
+   0,
+   13,
+   14,
+   311
+  ]
+ },
+ "omitted_from_reading": "The front and back dust jacket, the cloth covers, the library bookplates and digitization notice, the publisher’s list of works by the author, the tissue guard, the copyright page, the printed tables of contents and illustrations, the printer’s colophon, and the blank versos are omitted from the reading editions or kept in the JSON only.",
+ "notes_on_text": [
+  "Because direct drafting hit automated recitation filters after the frontispiece (p0012) and title page (p0015), pages p0016–p0302 were initially read with local Tesseract OCR and corrected against the scan images by Gemini Pro subagents using JSONL patches (tools/ocr_fallback.py), then independently proofread letter by letter against the scans by Gemini Flash subagents and judged blindly by a fresh Gemini Pro subagent.",
+  "The seven illustrations by Arthur I. Keller (frontispiece and six landscape plates facing printed pp. 84, 110, 128, 176, 222, and 240) and the two inline musical staves (pp. 12 and 262) are cropped from full-size scan leaves; the six landscape plates are rotated upright."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0012",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0015",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0016",
+   "kind": "front",
+   "reading": false,
+   "title": "Copyright"
+  },
+  {
+   "at": "p0017",
+   "kind": "preface",
+   "title": "Note"
+  },
+  {
+   "at": "p0019",
+   "kind": "contents"
+  },
+  {
+   "at": "p0021",
+   "kind": "contents",
+   "title": "List of Illustrations"
+  },
+  {
+   "at": "p0302",
+   "kind": "back",
+   "reading": false,
+   "title": "Colophon"
+  }
+ ],
+ "keep_hyphens": [
+  "p0087"
+ ]
+}
