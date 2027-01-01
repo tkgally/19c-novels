@@ -8488,9 +8488,11 @@
    "images": 138,
    "setting": "England",
    "period": "Late Victorian / Edwardian",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel in one volume by Mrs. W. E. Haymond (New York: Isaac H. Blanchard Company, 1901; LC deposit Jan. 13, 1902; title-page OCR reads 'RAYMOND' for Haymond). Clean 300 ppi Library of Congress scan on IA (agnescheswicknov00haym, _jp2.zip, 138 leaves, ends cleanly after Ch. XXII). Not in data/queue.json; check_duplicate.py 0.02% (4/23437) max vs mrs-greville-ursula. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search ('should not have allowed your attentions to Eleanor'). No post-1914 print edition found on Open Library or web search.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "queenshithe-rowe",
