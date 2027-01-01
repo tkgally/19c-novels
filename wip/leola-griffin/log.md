@@ -4,7 +4,7 @@ IA: `leolaanovel00grif` (The Library of Congress; 114 leaves, 300 ppi).
 Eligibility: re-checked 2027-01-01: English novel in one volume by John A. Griffin (Troy, N.Y.: Published by the author, 1890). No duplicate author or title in `data/queue.json`; `check_duplicate.py` PASS (0 matches ≥ 10.0% across 426 published novels; highest: `saint-leger-kimball` at 0.05%, 9/16408 shared 8-word sequences).
 
 ## Status
-Stage reached: Prepared pages, cached to Drive, cropped cover, generated draft batches | Next step: Pro draft transcription (`wip/leola-griffin/draft/batches/batch-01.md`–`batch-04.md`, leaves `p0009`–`p0097`).
+Stage reached: Pro draft normalized (89/89, 0 blocks); verify batches prepared | Next step: Flash second-pass verify (`wip/leola-griffin/verify/batches/batch-01.md`–`batch-04.md`).
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -48,6 +48,7 @@ Scan check: all 3 contact sheets (`sheet-01.jpg`–`sheet-03.jpg`) and full-size
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2027-01-01 | Gemini Pro | `p0009`–`p0097` (89) | 89/89 complete, 0 recitation blocks; `normalize.py` changed 35 files. Drafter flags to check: `p0093`–`p0094` letter formatting; `p0018` `ax`, `p0027` `accouchment`, `p0031` `good look`, `p0038` `saphires`, `p0057` `tranformed`, `p0069` `straihgt`/`lieing`. |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
