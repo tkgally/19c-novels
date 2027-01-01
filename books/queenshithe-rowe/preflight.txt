@@ -1,0 +1,79 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[       ok] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (11)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0083: unclosed “ (next block does not continue quotation): '“Well, you see, while Parker was putting up the things, I to'
+            - p0084: closing ” with no opening “: 'I jumped as if I’d been kicked in eend, and I tell you my he'
+            - p0111: closing ” with no opening “: 'Yes, yes, of course, that’s understood. Mis Bardin told me t'
+            - p0136: unclosed “ (next block does not continue quotation): '“When she come home from your house that mornin’, she says t'
+            - p0138: closing ” with no opening “: 'I felt pretty womblecropt, f’r I never had looked at it in t'
+            - p0139: unclosed “ (next block does not continue quotation): '“It seemed so good to be able to help you in a way that nobo'
+            - p0141: closing ” with no opening “: 'That’s all—and now Roxy, can you forgive me, and not lay it '
+            - p0168: closing ” with no opening “: 'What is ‘queens-hithe,’ grandpapa?”'
+            - p0168: closing ” with no opening “: '“Hithe is the old English word for a small port or harbor, a'
+            - p0183: unclosed “ (next block does not continue quotation): '“’Twas when Peg disappeared, and I honestly thought that she'
+            - p0184: closing ” with no opening “: 'At last I couldn’t stand it no longer, and I knelt down ther'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (19)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0041: “darst” — “darts” is common (99; a letter dropped or transposed?)
+            - p0041: “bawlin” — “bawling” is common (44; a letter dropped or transposed?)
+            - p0048: “resignin” — “resigning” is common (90; a letter dropped or transposed?)
+            - p0065: “colorin” — “coloring” is common (168; a letter dropped or transposed?)
+            - p0066: “enlargin” — “enlarging” is common (64; a letter dropped or transposed?)
+            - p0066: “secertary” — “secretary” is common (534; a letter dropped or transposed?)
+            - p0103: “rhumatic” — “rheumatic” is common (42; a letter dropped or transposed?)
+            - p0104: “pourin” — “pouring” is common (529; a letter dropped or transposed?)
+            - p0104: “includin” — “including” is common (312; a letter dropped or transposed?)
+            - p0106: “nourishin” — “nourishing” is common (43; a letter dropped or transposed?)
+            - p0107: “pinin” — “pining” is common (133; a letter dropped or transposed?)
+            - p0107: “rememberin” — “remembering” is common (508; a letter dropped or transposed?)
+            - p0122: “curch” — “church” is common (5874; a letter dropped or transposed?)
+            - p0133: “flauntin” — “flaunting” is common (49; a letter dropped or transposed?)
+            - p0134: “yeself” — “yerself” is common (45; a letter dropped or transposed?)
+            - p0137: “swallowin” — “swallowing” is common (86; a letter dropped or transposed?)
+            - p0154: “overgown” — “overgrown” is common (142; a letter dropped or transposed?)
+            - p0172: “provin” — “proving” is common (334; a letter dropped or transposed?)
+            - p0177: “ferce” — “fierce” is common (1398; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (5)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …n, the widow Dorindy Jefferson, watches Prue sleepwalk and steals the secret of…
+            - book.json summary: …ng passage to Washington, D.C., with a friendly sea captain and his wife, she seeks …
+            - book.json summary: … gains a hearing for her claim, and returns home to find Dorindy’s household undone and her own modest busin…
+            - book.json notes_on_text: …ctions against the scan images, then independently verified by Gemini Flash and blind Gemini Pro jud…
+            - book.json notes_on_text: …ish” on p. 164, “fr” on p. 167, and missing or broken quotation mar…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: queenshithe-rowe v1 — 0 to fix, 0 waived; to look at: quote-balance 11, rare-forms 19, serial-commas 5 — tools@ceaabf050 2027-01-01
