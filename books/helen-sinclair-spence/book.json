@@ -1,0 +1,105 @@
+{
+ "id": "helen-sinclair-spence",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "Helen Sinclair: A Novel",
+ "subtitle": "",
+ "short_title": "Helen Sinclair",
+ "authors": [
+  {
+   "name": "Elizabeth Isabella Spence",
+   "sort": "Spence, Elizabeth Isabella",
+   "born": 1768,
+   "died": 1832
+  }
+ ],
+ "place": "London",
+ "publisher": "T. Cadell, Jun. and W. Davies",
+ "year": 1799,
+ "volumes": 2,
+ "edition_statement": "First edition, in two volumes",
+ "setting": "Perthshire, Edinburgh, London, and Devonshire",
+ "period": "Late eighteenth century",
+ "subjects": [
+  "Scottish Highlands",
+  "London society",
+  "courtship",
+  "family conflict"
+ ],
+ "summary": "First published anonymously in two volumes in 1799 and dedicated to her aunt Mrs. Fordyce under her own name, Elizabeth Isabella Spence’s novel follows Helen Sinclair, the orphaned daughter of a Scottish army officer living on the banks of the Tay near Perth. Sent to London under the care of her estranged uncle Lord Montgomery, Helen enters fashionable society, where she encounters her cousin Mortimer, Lady Olivia Villiers, and the rival claims of family pride, duty, and affection. The novel is set across Perthshire, Edinburgh, London, and Devonshire in the late eighteenth century.",
+ "source": {
+  "ia_identifier": "bim_eighteenth-century_helen-sinclair-a-novel_spence-elizabeth-isabel_1799_1",
+  "contributor": "Harvard University (Eighteenth Century Collections Online / BIM)",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "bim_eighteenth-century_helen-sinclair-a-novel_spence-elizabeth-isabel_1799_1",
+    "first_leaf": "p0000",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "bim_eighteenth-century_helen-sinclair-a-novel_spence-elizabeth-isabel_1799_2",
+    "first_leaf": "p1000",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title page and verso of Volume II are in the JSON only. Duplicate microfilm exposures of Volume I pp. 24–25 (leaves p0031–p0032) are omitted.",
+ "notes_on_text": [
+  "Long s (ſ) is rendered as s; printed catchwords and printer’s signatures are omitted.",
+  "In Volume I, printed p. 98 (leaf p0105) is misnumbered 68."
+ ],
+ "keep_hyphens": [
+  "p1053",
+  "p1068",
+  "p1081"
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0031",
+   "why": "Duplicate microfilm exposure of Volume I printed p. 24 (transcribed at p0029)."
+  },
+  {
+   "check": "leaves",
+   "match": "p0032",
+   "why": "Duplicate microfilm exposure of Volume I printed p. 25 (transcribed at p0030)."
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0000",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0002",
+   "kind": "dedication",
+   "title": "Dedication"
+  },
+  {
+   "at": "p1000",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0006",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1002",
+   "title": "Volume II"
+  }
+ ]
+}

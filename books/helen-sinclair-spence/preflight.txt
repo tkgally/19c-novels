@@ -1,0 +1,83 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (16)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0008: … beyond the li-|mits of their c… (hyphen removed; check)
+            - hyphen join at p0018: … a neat summer-|house overhung … (hyphen removed; check) — the book prints “summer-house” elsewhere: keep_hyphens?
+            - hyphen join at p0039: …ithout the daz-|zle of beauty, … (hyphen removed; check)
+            - hyphen join at p0067: …etended to dis-|regard it, stil… (hyphen removed; check)
+            - hyphen join at p0077: …at once to dis-|solve every tie… (hyphen removed; check)
+            - hyphen join in a quotation at p0085: …o unjust an im-|putation, my Lo… (hyphen removed; check)
+            - hyphen join at p0093: …battlement, ar-|rayed in armour… (hyphen removed; check)
+            - hyphen join at p0097: …noble; his fea-|tures manly; an… (hyphen removed; check)
+            - hyphen join at p0107: …e door announc-|ced visitors, a… (hyphen removed; check)
+            - hyphen join at p0212: … who I am?” in-|quired he eager… (hyphen removed; check)
+            - hyphen join at p1004: …e very good hu-|mouredly to her… (hyphen removed; check)
+            - hyphen join at p1011: …e in his sport-|ing jacket; but… (hyphen removed; check)
+            - hyphen join at p1071: …rept the bloom-|ing myrtle. And… (hyphen removed; check)
+            - hyphen join at p1118: … Cowper or Zim-|mermann, for th… (hyphen removed; check)
+            - hyphen join in a quotation at p1209: …you in my esti-|mation. You mus… (hyphen removed; check)
+            - (and 57 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (3)] folios: printed page numbers that break the sequence
+            - p0105: page 68 after page 97 (p0104)
+            - p0106: page 99 after page 68 (p0105)
+            - p1003: page 2 after page 211 (p0218)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (14)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0075: unclosed “ (next block does not continue quotation): '“Send an early answer to'
+            - p0128: closing ” with no opening “: '“Heavens!” said Lady Agnes, what can all this mean?”'
+            - p0130: closing ” with no opening “: '“Miss Sinclair,” said his lordship, I will do myself the hon'
+            - p0180: unclosed “ (next block does not continue quotation): '“Could I be so selfish to think Montague Villiers was to liv'
+            - p0196: closing ” with no opening “: 'She then explained her acquaintance with Lady Olivia, told h'
+            - p0200: closing ” with no opening “: '“You are very cruel, very unkind; is your heart then invulne'
+            - p0211: closing ” with no opening “: '“You know not who I am?” inquired he eagerly, forgetting at '
+            - p1014: closing ” with no opening “: 'Helen happened to glance a look towards Lady Agnes at the mo'
+            - p1020: unclosed “ (next block does not continue quotation): 'Helen would probably have been tormented with the Duke of St'
+            - p1054: unclosed “ (next block does not continue quotation): '“Heavens!” exclaimed she, trembling violently, “it must be m'
+            - p1065: closing ” with no opening “: '“If he don’t, I shall quarrel with him.—Be ready,” said she '
+            - p1113: unclosed “ (next block does not continue quotation): 'It was now he first ventured to view her stedfastly; and he '
+            - p1150: closing ” with no opening “: 'Seeing her greatly confused—affecting a laugh, he good-humou'
+            - p1198: unclosed “ (next block does not continue quotation): '“Villiers,” returned her Ladyship, “is gone out for the day.'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (3)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0000, p0002, p0003, p0006, p0007, p0008…); à (p0046, p0176, p0199, p1076)
+            - awa: awa (p0071); awà (p0215)
+            - tete: téte (p0046, p1076); tête (p0064, p0164, p0176, p0199)
+[ look (1)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p1049: “Th” in …Montgomery, and Captain Th-s-by, of the 44th regime…
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0035: “stilness” — “stillness” is common (595; a letter dropped or transposed?)
+            - p0071: “siler” — “silver” is common (2142; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: helen-sinclair-spence v1 — 0 to fix, 2 waived; to look at: hyphen-joins 16, folios 3, quote-balance 14, accents 3, misprints 1, rare-forms 2 — tools@cbf2547a6 2027-01-01
