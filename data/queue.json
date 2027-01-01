@@ -8172,9 +8172,11 @@
    "images": 1322,
    "setting": "England (London and countryside)",
    "period": "Regency era",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English novel in three volumes by Alethea Lewis (published anonymously as 'By the author of \"Things by their right name,\"' London: Printed for Henry Colburn, 1816). Complete University of Illinois Urbana-Champaign scans on IA (rhodanovel01lewi: 358 leaves, _jp2.zip 98.6 MB, ends 'END OF VOL. I.'; rhodanovel02lewi: 520 leaves, _jp2.zip 138.0 MB, ends 'END OF VOL. II. PART II.'; rhodanovel03lewi: 444 leaves, _jp2.zip 123.9 MB, ends 'THE END.'; _scandata.xml and _djvu.txt present for all 3). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page ('No items were found'), or English Wikisource. Open Library OL16778946W / OL11115281W / OL11644486W record 1816 editions; OL28537667W is a 2018 Creative Media Partners POD facsimile; OL27457668W (Whiskey Creek Press, 2011) is an unrelated modern title. Web search shows only Palala, Nabu, and Creative Media Partners POD scan reprints; no free digital reading edition and no real post-1914 print edition. Pre-1914 satisfies public domain (Alethea Lewis, 1749–1827).",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "a-carpet-knight-flemming",

@@ -1,0 +1,136 @@
+{
+ "id": "rhoda-lewis",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "Rhoda",
+ "subtitle": "A Novel",
+ "short_title": "Rhoda",
+ "authors": [
+  {
+   "name": "Alethea Lewis",
+   "sort": "Lewis, Alethea",
+   "born": 1749,
+   "died": 1827
+  }
+ ],
+ "place": "London",
+ "publisher": "Henry Colburn; G. and S. Robinson",
+ "year": 1816,
+ "volumes": 3,
+ "edition_statement": "Second edition, in three volumes (Volume II bound in two separately paginated parts); title page reads “By the author of ‘Things by Their Right Names,’ ‘Plain Sense,’ &c.”",
+ "setting": "England (Byrkley, Overleigh Park, London, and the Isle of Wight)",
+ "period": "Regency era",
+ "subjects": [
+  "Regency novel",
+  "English society",
+  "courtship",
+  "marriage",
+  "domestic fiction"
+ ],
+ "summary": "Alethea Lewis (1749–1827) published Rhoda: A Novel anonymously in 1816 as “By the author of ‘Things by Their Right Names,’ ‘Plain Sense,’ &c.” Raised quietly in the country at Byrkley by the clergyman Mr. Wyburg and his daughter Frances, Rhoda Strictland values affection and simplicity until her wealthy aunt Mrs. Strictland brings her into fashionable London society. Drawn away from her first suitor, Mr. Ponsonby, by vanity and the praise of admirers such as Lord William St. Quintin, Rhoda marries the wealthier Sir James Osbourne. After the marriage, boredom, extravagance, and the influence of Lady Emily Grantham bring her into debt and public scandal before a duel and reconciliation with her oldest friends restore her to a retired life. Issued in three volumes (Volume II in two separately paginated parts), it is published here as one digital volume keeping each part’s chapter numbering.",
+ "source": {
+  "ia_identifier": "rhodanovel01lewi",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 232, 233, 357, 358, 359, 360, 361],
+  "items": [
+   {
+    "ia_identifier": "rhodanovel01lewi",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 232, 233, 357, 358, 359, 360, 361],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "rhodanovel02lewi",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 517, 518, 519, 520, 521],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "rhodanovel03lewi",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 441, 442, 443, 444, 445],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The printer’s imprint versos, the title pages of Volume II Part I, Volume II Part II, and Volume III, and the duplicate blurred scans of Volume I pp. 220–221 are omitted from the reading editions. Library bookplates, endpapers, covers, color/white cards, and handwritten pencil annotations are omitted.",
+ "notes_on_text": [
+  "Published in three volumes (Volume II issued in two separately paginated parts); presented here as a single digital volume with Volume I, Volume II, Part I, Volume II, Part II, and Volume III as part divisions, preserving each volume or part’s own chapter numbering.",
+  "The family surname is consistently printed “Strictland” throughout all three volumes (over 800 occurrences; never “Strickland”), and is retained as printed. One typographical omission (“Strictand,” Vol. II, Part II, p. 160 / leaf p1416) is marked with [[corr]].",
+  "Unusual and period spellings are retained as printed (including “shew,” “shewed,” “extasies,” “dependant,” “controul,” “expences,” “pennyless,” “eminence,” “convenance,” “complacence,” and “societé” / “société”).",
+  "In Volume I, leaf p0146 (printed p. 136) carries a duplicate page number “135.” In Volume II, Part I, p. 208 (leaf p1218), a stray closing bracket after “girl” (“girl]—my”) is omitted from the reading text. Clear compositor errors (such as “undóne,” “bnt,” “bê,” “to-inorrow,” “arguinent,” “s ntimental,” “aud,” “Byrhley,” “a tist,” “des rve,” “consciousess,” “imaginatiou,” and “Soulkey” for “Southey”) are marked with [[corr]]."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0010",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s imprint (Volume I)"
+  },
+  {
+   "at": "p1009",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II, Part I)"
+  },
+  {
+   "at": "p1010",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s imprint (Volume II, Part I)"
+  },
+  {
+   "at": "p1255",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II, Part II)"
+  },
+  {
+   "at": "p1256",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s imprint (Volume II, Part II)"
+  },
+  {
+   "at": "p2007",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume III)"
+  },
+  {
+   "at": "p2008",
+   "kind": "front",
+   "reading": false,
+   "title": "Printer’s imprint (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0011",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1011",
+   "title": "Volume II, Part I"
+  },
+  {
+   "before": "p1257",
+   "title": "Volume II, Part II"
+  },
+  {
+   "before": "p2009",
+   "title": "Volume III"
+  }
+ ]
+}
