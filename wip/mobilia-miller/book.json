@@ -1,0 +1,54 @@
+{
+ "id": "mobilia-miller",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "Mobilia: A Novel",
+ "subtitle": "",
+ "short_title": "Mobilia",
+ "authors": [
+  {
+   "name": "George Ernest Miller",
+   "sort": "Miller, George Ernest"
+  }
+ ],
+ "place": "Mobile, Alabama",
+ "publisher": "Published by the Author",
+ "year": 1886,
+ "volumes": 1,
+ "edition_statement": "First edition",
+ "setting": "Mobile, Alabama; New Orleans, Louisiana; White Sulphur Springs, West Virginia; and the White Mountains, New Hampshire",
+ "period": "Late nineteenth century",
+ "subjects": [
+  "American South",
+  "New Orleans",
+  "courtship",
+  "society"
+ ],
+ "summary": "George Ernest Miller’s 1886 novel follows Alexander Clearview, a New York lawyer traveling in the post-Civil War American South, and Mobilia, a young woman whose parentage is tangled in family secrets stretching back to Mexico and Louisiana. Opening on a Mississippi River plantation during the Civil War, the narrative moves through the New Orleans Exposition, Mobile, White Sulphur Springs, New York, Paris, and the White Mountains, combining courtship, social commentary, and melodrama across twenty-nine chapters.",
+ "source": {
+  "ia_identifier": "mobilianovel00mill",
+  "contributor": "Library of Congress",
+  "hidden_leaves": [
+   0,
+   151
+  ]
+ },
+ "notes_on_text": [],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0008",
+   "kind": "epigraph"
+  }
+ ]
+}

@@ -8520,8 +8520,9 @@
       "images": 172,
       "setting": "United States",
       "period": "Late 19th century",
-      "status": "queued",
-      "eligibility": "Checked 2027-01-01: English novel in one volume by Hana Jean (Omaha, Neb.: American Book Publishing Co., 1898). Clean 300 ppi Library of Congress scan on IA (ismarriagefailur00jean, _jp2.zip, 172 leaves, ends with '[THE END.]' after Ch. XXIV). Not in data/queue.json; check_duplicate.py 0.01% (4/31935) max vs john-van-buren-politician-anon. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+      "status": "in progress",
+      "eligibility": "Checked 2027-01-01: English novel in one volume by Hana Jean (Omaha, Neb.: American Book Publishing Co., 1898). Clean 300 ppi Library of Congress scan on IA (ismarriagefailur00jean, _jp2.zip, 172 leaves, ends with '[THE END.]' after Ch. XXIV). Not in data/queue.json; check_duplicate.py 0.01% (4/31935) max vs john-van-buren-politician-anon. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search.",
+      "started": "2027-01-01"
     },
     {
       "slug": "the-speaker-of-the-house-teal",
@@ -8562,8 +8563,9 @@
       "images": 152,
       "setting": "Mobile, Alabama (United States)",
       "period": "Late 19th century",
-      "status": "queued",
-      "eligibility": "Checked 2027-01-01: English novel in one volume by George Ernest Miller (Mobile, Ala., 1886). Clean 300 ppi Library of Congress scan on IA (mobilianovel00mill, _jp2.zip, 152 leaves, 29 chapters). Not in data/queue.json; check_duplicate.py 0.02% (7/42092) max vs precipitate-choice-anon. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search."
+      "status": "in progress",
+      "eligibility": "Checked 2027-01-01: English novel in one volume by George Ernest Miller (Mobile, Ala., 1886). Clean 300 ppi Library of Congress scan on IA (mobilianovel00mill, _jp2.zip, 152 leaves, 29 chapters). Not in data/queue.json; check_duplicate.py 0.02% (7/42092) max vs precipitate-choice-anon. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search.",
+      "started": "2027-01-01"
     },
     {
       "slug": "leola-griffin",
