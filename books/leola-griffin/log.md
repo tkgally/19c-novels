@@ -4,7 +4,7 @@ IA: `leolaanovel00grif` (The Library of Congress; 114 leaves, 300 ppi).
 Eligibility: re-checked 2027-01-01: English novel in one volume by John A. Griffin (Troy, N.Y.: Published by the author, 1890). No duplicate author or title in `data/queue.json`; `check_duplicate.py` PASS (0 matches ≥ 10.0% across 426 published novels; highest: `saint-leger-kimball` at 0.05%, 9/16408 shared 8-word sequences).
 
 ## Status
-Stage reached: Pro draft normalized (89/89, 0 blocks); verify batches prepared | Next step: Flash second-pass verify (`wip/leola-griffin/verify/batches/batch-01.md`–`batch-04.md`).
+Stage reached: Ready to publish (`preflight PASS`, v1) | Next step: `@publisher` runs `tools/publish.py leola-griffin`, `carousel.py`, `notes/metrics.md`, `notes/sessions.md`, commit/push.
 
 ## Page map
 - `p0000`: colour card (`hidden_leaves`)
@@ -48,8 +48,12 @@ Scan check: all 3 contact sheets (`sheet-01.jpg`–`sheet-03.jpg`) and full-size
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
-| Draft | 2027-01-01 | Gemini Pro | `p0009`–`p0097` (89) | 89/89 complete, 0 recitation blocks; `normalize.py` changed 35 files. Drafter flags to check: `p0093`–`p0094` letter formatting; `p0018` `ax`, `p0027` `accouchment`, `p0031` `good look`, `p0038` `saphires`, `p0057` `tranformed`, `p0069` `straihgt`/`lieing`. |
+| Draft | 2027-01-01 | Gemini Pro | `p0009`–`p0097` (89) | 89/89 complete, 0 recitation blocks; `normalize.py` changed 35 files. Drafter flags checked in Stage 4. |
+| Verify | 2027-01-01 | Gemini Flash | `p0009`–`p0097` (89) | 89/89 complete, 2 corrections applied (`p0085`, `p0090`), 0 skipped, 0 unapplied, 0 `[[cont]]`/markup changes. |
+| Judge | 2027-01-01 | Gemini Pro | `p0085`, `p0090` (2 spots) | Both settled for `verified` (medium); hi-res JP2 crops then confirmed `p0085` prints a wrong-sort period (`gorgeous[[corr .\|,]] beautiful`) while `p0090` has only a faint paper speck after `the` (period removed). |
+| Stage 4 | 2027-01-01 | main + crops | `p0009`–`p0097` (89) | Crop-verified and applied: `p0024` (joined broken speech paragraph), `p0025` (`[[corr \|”]]`), `p0027` (`[[corr accouchment\|accouchement]]`), `p0031` (`[[corr look\|luck]]`), `p0038` (`[[corr saphires\|sapphires]]`), `p0057` (`[[corr tranformed\|transformed]]`), `p0069` (`[[corr straihgt\|straight]]`; `lieing` left as printed), `p0077` (`[[corr \|”]]`), `p0085` (`[[corr .\|,]]`), `p0090` (removed speck). `worddiff.py`: 0 dropped words/lines (`djvu=16430`, `ours=15273`, 4 flagged = wrapper/LC stamp/omitted back ads). `compile_book.py`: 17 divisions, 89 pages, 3 hyphen joins (`Lydewood`, `Montrose`, `unrivalled`). `preflight.py` PASS (epubcheck 0/0/0, ODT ok). |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
 |---|---|---|---|---|
+| 1 | 2027-01-01 | `preflight PASS: leola-griffin v1 — 0 to fix, 0 waived; to look at: hyphen-joins 2, contents 12, serial-commas 3 — tools@0b2d7224b 2027-01-01` | — | 8 `[[corr]]` markers; ~15,703 words. |
