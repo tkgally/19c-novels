@@ -8324,9 +8324,11 @@
    "images": 1248,
    "setting": "England and the Low Countries",
    "period": "17th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2026-12-31: English historical novel in three volumes (London: H. Colburn, 1826). Complete Robarts - University of Toronto IA scans for all three volumes (vol. 1: 396 leaves, 400 ppi, ends 'END OF VOL. I.'; vol. 2: 418 leaves, 500 ppi, ends 'END OF VOL. II.'; vol. 3: 434 leaves, 500 ppi, ends 'FINIS.' before publisher ads; _jp2.zip, _scandata.xml, and _djvu.txt present for all). One-edition check: author/title not in queue.json books or rejected; check_duplicate.py PASS (0 matches >= 10.0% across 406 published novels; highest: husband-hunting-sljn: 0.02% (20/120443 shared 8-word sequences)). Not in Project Gutenberg (pg_catalog.csv), Standard Ebooks, Faded Page, Penn Online Books Page, or English Wikisource; quoted-phrase web search ('safely landed in the then Spanish port of Ostend' 'Brambletye') found no free digital reading edition. Open Library OL6803642W / OL7941686W list 1826 Colburn editions; OL22241468W lists 2020/2023 Creative Media Partners and HardPress POD replicas; web search shows only Antigonos/HardPress POD reprints, no real post-1914 print edition. Pre-1914 satisfies public domain.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "almacks-hudson",
