@@ -8533,9 +8533,11 @@
    "images": 260,
    "setting": "United States",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel in one volume (illustrated) by Angeline Teal (Chicago: Laird & Lee, June 1894). Clean 300 ppi Library of Congress scan on IA (speakerofhousean00teal, _jp2.zip, 260 leaves, Ch. XXI + publisher ads at end). Not in data/queue.json (unrelated to Gardner Teall); check_duplicate.py 0.00% (2/43568) max vs cruel-london-hatton. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or quoted-phrase web search. No post-1914 print edition found on Open Library or web search.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "the-loyalty-of-langstreth-gilliat",
