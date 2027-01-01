@@ -1,0 +1,126 @@
+{
+  "id": "the-price-she-paid-benedict",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "The Price She Paid",
+  "subtitle": "A Novel",
+  "short_title": "The Price She Paid",
+  "authors": [
+    {
+      "name": "Frank Lee Benedict",
+      "sort": "Benedict, Frank Lee",
+      "born": 1834,
+      "died": 1910
+    }
+  ],
+  "place": "London",
+  "publisher": "F. V. White & Co.",
+  "year": 1883,
+  "volumes": 3,
+  "edition_statement": "First English edition, in three volumes",
+  "setting": "Pennsylvania (countryside near Wachuset), New York, and Newport",
+  "period": "Late 19th century",
+  "subjects": [
+    "American fiction",
+    "Domestic fiction",
+    "Country life",
+    "Wealth",
+    "Courtship",
+    "Pennsylvania"
+  ],
+  "summary": "Frank Lee Benedict (1834–1910) was an American novelist and poet. First published in Philadelphia in 1882 and issued in three volumes in London by F. V. White & Co. in 1883, The Price She Paid follows Georgia Grosvenor, a wealthy young New Yorker who leaves the city in May for a rural Pennsylvania farmhouse kept by her half-brother’s former nurse, Grandma Davis, and the capable young manager Phillis French. There, surrounded by her brother Maurice Peyton, the neighbouring gentleman farmer Denis Bourke, and her older suitor Robert Caruthers, Georgia confronts competing expectations about wealth, independence, and marriage, while hidden ties between the households emerge over the course of the summer. The three original volumes are combined here into a single digital edition, keeping the title pages of Volumes II and III in the JSON only.",
+  "source": {
+    "ia_identifier": "priceshepaidnove00bene",
+    "contributor": "University of Texas at Austin (Harry Ransom Center, Wolff Collection 381)",
+    "hidden_leaves": [
+      0,
+      253
+    ],
+    "items": [
+      {
+        "ia_identifier": "priceshepaidnove00bene",
+        "first_leaf": "p0000",
+        "hidden_leaves": [
+          0,
+          253
+        ],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "priceshepaidnove00bene_0",
+        "first_leaf": "p1000",
+        "hidden_leaves": [
+          0,
+          273
+        ],
+        "label": "Volume II"
+      },
+      {
+        "ia_identifier": "priceshepaidnove00bene_1",
+        "first_leaf": "p2000",
+        "hidden_leaves": [
+          0,
+          255
+        ],
+        "label": "Volume III"
+      }
+    ]
+  },
+  "omitted_from_reading": "The covers, endpapers, blank leaves, the publisher’s Select Novels advertisement on the verso of each title page, the eight-page publisher’s catalogue at the end of Volume III, decorative chapter headpieces and tailpieces, and the title pages of Volumes II and III are omitted from the reading editions; the title pages of Volumes II and III are kept in the JSON only.",
+  "notes_on_text": [
+    "Published originally in three volumes (printed by Colston and Son, Edinburgh); combined here into a single digital edition with Volumes I, II, and III as Parts, keeping each volume’s own chapter numbering underneath.",
+    "Fifty-six leaves (p0005, p0007, p0009–p0011, p0017, p0057–p0081, p0107–p0131) were drafted directly by Gemini Pro; the remaining 683 leaves (p0012–p0016, p0018–p0056, p0082–p0106, p0132–p0245, p1005, p1007–p1268, p2005, p2007–p2242), which triggered an automated recitation filter during direct drafting, were prepared using local Tesseract OCR corrected against the scans by Gemini Pro via ocr_fallback.py (0 blocks). All 739 leaves were then proofread independently by Gemini Flash.",
+    "Following the house style of Colston and Son, “Mr” and “Mrs” are printed without periods throughout and are preserved as printed; spacing before semicolons, question marks, and exclamation marks is modernized.",
+    "On Volume II, page 15 (p1021), two short press dropouts at the right edge of the type block omit letters restored from context and marked in the JSON: “so long [[supplied to]] recall” and “Wh[[supplied ile]] floating passively along”.",
+    "In Volume II, scan leaf p1269 is blank although Internet Archive scandata labels it page 263; the volume ends on p1268 (printed page 262, “END OF VOL. II.”).",
+    "In Volume I, page 162 (p0170) is misnumbered “62” in the print."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First publication."
+    }
+  ],
+  "parts": [
+    {
+      "title": "Volume I",
+      "before": "p0009"
+    },
+    {
+      "title": "Volume II",
+      "before": "p1007"
+    },
+    {
+      "title": "Volume III",
+      "before": "p2007"
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0005",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0007",
+      "kind": "dedication"
+    },
+    {
+      "at": "p1005",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume II)"
+    },
+    {
+      "at": "p2005",
+      "kind": "front",
+      "reading": false,
+      "title": "Title page (Volume III)"
+    }
+  ],
+  "keep_hyphens": [
+    "p0245",
+    "p1125",
+    "p2225"
+  ]
+}

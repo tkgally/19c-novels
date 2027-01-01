@@ -8800,9 +8800,11 @@
    "images": 784,
    "setting": "United States",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English three-volume novel by Frank Lee Benedict (London: F. V. White, 1883; first US ed. Lippincott, 1882). All three volumes present on IA as 360 ppi Harry Ransom Center / UT Austin Wolff Collection scans (WOLFF 381 v.1–3) with _jp2.zip (254 + 274 + 256 = 784 leaves; Vol. 3 ends cleanly p. 236 'THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (3/58702 shared 8-word sequences) max vs his-other-self-goodman. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted web search. Open Library shows 1882/1883 editions; Kessinger 2007, Forgotten Books, and Wentworth 2019 are POD replicas.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "sketches-of-character-anon",

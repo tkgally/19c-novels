@@ -1,0 +1,117 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (7)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0122: …atrimonial pro-|positions, whic… (hyphen removed; check)
+            - hyphen join at p0160: …quick and sure-|handed, for a p… (hyphen removed; check)
+            - hyphen join at p0202: …at of the pony-|carriage with a… (hyphen removed; check)
+            - hyphen join at p0231: …s winter’s col-|legiate course,… (hyphen removed; check)
+            - hyphen join at p1086: …n, even rattle-|snakes were ple… (hyphen removed; check)
+            - hyphen join at p1164: … fashion to im-|part something … (hyphen removed; check)
+            - (and 36 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p0170: page 62 after page 161 (p0169)
+            - p0171: page 163 after page 62 (p0170)
+            - p1008: page 2 after page 237 (p0245)
+            - p2008: page 2 after page 262 (p1268)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (27)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0021: unclosed “ (next block does not continue quotation): '“Miss Georgia Grosvenor, please answer for yourself, said sh'
+            - p0114: closing ” with no opening “: '‘But what dreadful thing is he doing, Patrick? Don’t be so m'
+            - p0200: closing ” with no opening “: '“Fix it anyhow you like, it’ll be all hunkey, I know,” cried'
+            - p0204: unclosed “ (next block does not continue quotation): '“Push them further out, Joe,” he called; “I am going to jump'
+            - p0207: unclosed “ (next block does not continue quotation): '“That’s all right, then,” rejoined Peyton; and, by way of fi'
+            - p0240: closing ” with no opening “: '“Oh, bother your general brotherhood, and fighting for impos'
+            - p1048: closing ” with no opening “: 'People usually are sorry after they have done all the mischi'
+            - p1065: unclosed “ (next block does not continue quotation): '“Poor Miss Raines!” laughed Georgia. “I foresee that she wil'
+            - p1125: unclosed “ (next block does not continue quotation): '“I hope so, with all my heart, returned Bourke.'
+            - p1130: closing ” with no opening “: 'Georgia showed no inclination to do battle for the men of th'
+            - p1160: closing ” with no opening “: 'At this moment, to Georgia’s intense relief, Maurice’s voice'
+            - p1190: closing ” with no opening “: '“Phillis and I made acquaintance here,” said Georgia; ‘but w'
+            - p1194: closing ” with no opening “: '“My dear children, please don’t both attack me, as if I had '
+            - p1199: closing ” with no opening “: '“I’m so’s to be about without boostin,” I thank you,” replie'
+            - p1201: closing ” with no opening “: '“I must not keep you up, Mrs Davis,” the spinster exclaimed;'
+            - p1209: unclosed “ (next block does not continue quotation): '“Let me kiss you!” she said. “That was all I wanted. “Oh, Mi'
+            - p1258: closing ” with no opening “: 'She is a very restless little person certainly,” returned Mr'
+            - p2009: closing ” with no opening “: '“Oh, giving a little money is nothing,” replied Georgia; but'
+            - p2030: closing ” with no opening “: '“I have been meaning for several days to speak,” continued M'
+            - p2081: closing ” with no opening “: '“I hardly ever get a visit from you,” she pleaded, and this '
+            - p2091: closing ” with no opening “: '“‘To err is human,’” began Maurice pompously; ‘to forgive—’”'
+            - p2126: closing ” with no opening “: '“You see I have spent mine—I told you I wanted to get out of'
+            - p2139: closing ” with no opening “: '“I hated to tell you,” continued Georgia, really pitying her'
+            - p2184: closing ” with no opening “: '“I understand,” Phillis said, speaking with difficulty. She '
+            - p2193: unclosed “ (next block does not continue quotation): '“Then write. Joe Grimshaw is here to take Whitefoot home; he'
+            - p2202: closing ” with no opening “: '“Georgia, we shall be late—we must go!” cried Mrs Conyngham.'
+            - p2220: closing ” with no opening “: '‘No, no!’ cried Maurice. What did the despatch say, Joe?”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[look (19)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0009: opening in full capitals ('IT was only the first week in May, but t'); most chapters open in small capitals
+            - p0029: opening in full capitals ('JUST pleasantly fatigued, Miss Grosvenor'); most chapters open in small capitals
+            - p0048: opening in full capitals ('BY the time Miss Grosvenor had been a fo'); most chapters open in small capitals
+            - p0060: opening in full capitals ('WE should all be ready enough to admit t'); most chapters open in small capitals
+            - p0077: opening in full capitals ('FOR a couple of days after the adventure'); most chapters open in small capitals
+            - p0108: opening in full capitals ('TWO days passed without Denis Bourke’s m'); most chapters open in small capitals
+            - p0120: opening in full capitals ('GEORGIA GROSVENOR was a very astonished '); most chapters open in small capitals
+            - p0227: opening in full capitals ('MISS GROSVENOR’S surprise—long since for'); most chapters open in small capitals
+            - p1007: opening in full capitals ('THE next morning Georgia and Maurice wal'); most chapters open in small capitals
+            - p1102: opening in full capitals ('GEORGIA wished, with the remorseful hear'); most chapters open in small capitals
+            - p1126: opening in full capitals ('IF the others slept no more than Georgia'); most chapters open in small capitals
+            - p1231: opening in full capitals ('MR CARUTHERS had been growing restless a'); most chapters open in small capitals
+            - p2007: opening in full capitals ('“YOU are not going to get rid of me as s'); most chapters open in small capitals
+            - p2024: opening in full capitals ('IT would not be a thing that one could p'); most chapters open in small capitals
+            - p2064: opening in full capitals ('THE days slipped by, and now with an inc'); most chapters open in small capitals
+            - p2088: opening in full capitals ('IT would require the powers of an epic p'); most chapters open in small capitals
+            - p2102: opening in full capitals ('THE girls had given strict orders to the'); most chapters open in small capitals
+            - p2122: opening in full capitals ('THE two men walked towards Bourke’s hous'); most chapters open in small capitals
+            - p2144: opening in full capitals ('AFTER the train had gone, Peyton rode ov'); most chapters open in small capitals
+[       ok] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (1)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0005, p0009, p0010, p0011, p0012, p0013…); à (p0039, p0233, p1127, p1153, p1163, p1181…)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[look (10)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0135: “snaked” — “sneaked” is common (44; a letter dropped or transposed?)
+            - p0143: “fince” — “since” is common (14491)
+            - p0144: “haird” — “haired” is common (544; a letter dropped or transposed?)
+            - p0197: “hammerin” — “hammering” is common (41; a letter dropped or transposed?)
+            - p0200: “engagin” — “engaging” is common (572; a letter dropped or transposed?)
+            - p1199: “suspectin” — “suspecting” is common (268; a letter dropped or transposed?)
+            - p1215: “morin” — “mornin” is common (202; a letter dropped or transposed?)
+            - p2017: “conversin” — “conversing” is common (482; a letter dropped or transposed?)
+            - p2038: “scorchin” — “scorching” is common (114; a letter dropped or transposed?)
+            - p2039: “committin” — “committing” is common (250; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: … into a single digital edition, keeping the title pages of Volumes II and III in the JSON only…
+            - book.json omitted_from_reading: …logue at the end of Volume III, decorative chapter headpieces and tailpieces, and the …
+            - book.json omitted_from_reading: …pter headpieces and tailpieces, and the title pages of Volumes II and III are omitted from…
+[ look (1)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p2233: “since His” in …d God become all in all, since His creation must be a…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p2192→p2193: …still. Oh, Phil, | Phil, what will…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: the-price-she-paid-benedict v1 — 0 to fix, 0 waived; to look at: hyphen-joins 7, folios 4, quote-balance 27, openings 19, accents 1, rare-forms 10, serial-commas 3, missing-stop 1, catchwords 1 — tools@5de4f8e74 2027-01-01
