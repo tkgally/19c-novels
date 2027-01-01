@@ -4,7 +4,7 @@ IA: `bim_eighteenth-century_helen-sinclair-a-novel_spence-elizabeth-isabel_1799_
 Eligibility: re-checked 2027-01-01: not in `data/queue.json` `books` or `rejected` (only `helen-sinclair-spence` itself queued). `check_duplicate.py` PASS (`0 matches >= 10.0% across 426 published novels`, highest `marston-st-clair`: 0.01%, 7/69517 shared 8-word sequences).
 
 ## Status
-Stage reached: Stage 1 complete (IA fetched, duplicate check PASS, 451 greyscale pages prepared, all 12 contact sheets + full-size sample inspected, cached to Google Drive folder `1FBPGoo2njn6h39tMM2pfKMxfpNd2_nKE`, `cover.jpg` cropped and verified, `draft/batches/` prepared for 449 unique leaves). | Next step: Gemini Pro drafting (`@coordinator`).
+Stage reached: Stage 2 complete (`check-draft`: 449/449 complete, 0 recitation blocks; `normalize.py`: 284 files changed; `prepare-verify`: 18 batches ready). | Next step: Gemini Flash second-pass verify (`@coordinator`).
 
 ## Page map
 ### Volume I (`bim_eighteenth-century_helen-sinclair-a-novel_spence-elizabeth-isabel_1799_1`, 219 leaves, `hidden_leaves: []`)
@@ -35,6 +35,7 @@ Scan check: all 12 contact sheets (`sheet-01.jpg`–`sheet-12.jpg`) and full-siz
 | Fetch & prep | 2027-01-01 | — | 451 | `src-v1` (219, offset 0) + `src-v2` (232, offset 1000) |
 | Duplicate check | 2027-01-01 | — | all | PASS, max 0.01% (`marston-st-clair`) |
 | Drive cache | 2027-01-01 | — | 451 | 21 parts uploaded to `1FBPGoo2njn6h39tMM2pfKMxfpNd2_nKE` |
+| Draft | 2027-01-01 | pro | 449 | 18 batches, 0 recitation blocks, 0 `〓`; `normalize.py`: 284 files changed |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
