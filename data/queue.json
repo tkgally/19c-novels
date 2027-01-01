@@ -8663,9 +8663,11 @@
    "images": 482,
    "setting": "England",
    "period": "Late 18th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English epistolary novel in two volumes by Mary Elizabeth Robinson (1794). Both volumes present on IA as 800 ppi BIM scans with _jp2.zip (243 + 239 = 482 leaves; both end cleanly). Not in data/queue.json (unrelated to Emma Robinson); check_duplicate.py 0.01% (2/25267) max vs matchless-rogue-anon. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, CWWR, or web search. Only Gale ECCO/NCCO Print Editions POD replicas found; no real post-1914 print edition.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "country-quarters-blessington",

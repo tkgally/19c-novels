@@ -1,0 +1,103 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (10)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0022: …aydn’s som-</i>|<i>niferous son… (hyphen removed; check)
+            - hyphen join at p0155: …ality, and œco-|nomy; “things, … (hyphen removed; check)
+            - hyphen join at p0160: …f no ill conse-|quences. Oh! Pe… (hyphen removed; check)
+            - hyphen join at p0224: …>light fan-</i>|<i>tastic toe</… (hyphen removed; check)
+            - hyphen join at p1081: …nd, is now suc-|ceeded by the m… (hyphen removed; check)
+            - hyphen join at p1110: …>all</i> my pa-|trimony——and a … (hyphen removed; check)
+            - hyphen join at p1111: …hushed, we dis-|tinctly heard t… (hyphen removed; check)
+            - hyphen join at p1113: …<i>last</i> re-|source,—the wav… (hyphen removed; check)
+            - hyphen join at p1173: …>must</i> inhe-|rit. My <i>pove… (hyphen removed; check)
+            - (and 28 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p0147: page 831 after page 137 (p0146)
+            - p0148: page 139 after page 831 (p0147)
+            - p1005: page 2 after page 232 (p0241)
+            - p1075: page 72 after page 72 (p1074)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (30)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0022: closing ” with no opening “: 'or content themselves with oblivion.—Oblivion! oh! horrible!'
+            - p0042: unclosed “ (next block does not continue quotation): '“Belinda,” said I, “for heaven’s sake now exert some resolut'
+            - p0057: closing ” with no opening “: '“Alas!” said Etienne, at length recovering from his surprise'
+            - p0068: closing ” with no opening “: 'We proceeded towards the convent; before we arrived at the g'
+            - p0093: closing ” with no opening “: '“Sacre bleu!” was the pious ejaculation that awakened me fro'
+            - p0096: closing ” with no opening “: 'I believe, had not the convent been imprinted on my shattere'
+            - p0099: unclosed “ (next block does not continue quotation): 'The postillion, with his vile clacking whip, prevented my sa'
+            - p0110: unclosed “ (next block does not continue quotation): 'YOU tax me as formally as though you supposed that I were re'
+            - p0183: closing ” with no opening “: 'Not conscious of having deserved such an accusation, I was h'
+            - p0200: unclosed “ (next block does not continue quotation): 'I had, in the course of the evening, ordered my servant, an '
+            - p1005: unclosed “ (next block does not continue quotation): '“Yes, beloved, amiable Edward, your Ophelia has confidence i'
+            - p1005: closing ” with no opening “: 'OPHELIA.”'
+            - p1024: closing ” with no opening “: 'I have a great mind not to tell you that I have made your pe'
+            - p1049: closing ” with no opening “: 'Alas! Sophia, what shall I say in answer to his letter? Shal'
+            - p1070: unclosed “ (next block does not continue quotation): '“Ah!” said Terese, “she was god mother to my grandson, who w'
+            - p1078: closing ” with no opening “: '“I hope it will,” replied Madame St. Bruno; Nay—I most earne'
+            - p1079: unclosed “ (next block does not continue quotation): '“I believe you,” rejoined Madame St. Bruno, “and never will '
+            - p1116: unclosed “ (next block does not continue quotation): '“Well, my dainty,” said he, “how long have you left your Pop'
+            - p1118: unclosed “ (next block does not continue quotation): '“Don’t flout, little one,——mean no offence,——mayhap you don’'
+            - p1143: unclosed “ (next block does not continue quotation): '“I am happy to hear it,” replied Miss Winterton, “for the yo'
+            - p1146: unclosed “ (next block does not continue quotation): '“Miss What?” said he in a half whisper, “Miss Winter-green, '
+            - p1147: unclosed “ (next block does not continue quotation): '“What are you snikering at, my little rantipole wags? enquir'
+            - p1151: closing ” with no opening “: '“I think,” said she, my Lord Moreland’s reproof merits the h'
+            - p1162: unclosed “ (next block does not continue quotation): '“The dread of punishment restrained our ill-fated sister fro'
+            - p1175: unclosed “ (next block does not continue quotation): '“Tell me, oh! tell me, Laura, that she has not deceived me.'
+            - p1186: closing ” with no opening “: '“Now, Henry,” said he, permit me to introduce you.”'
+            - p1205: unclosed “ (next block does not continue quotation): 'I continued——“The wretched being, whose miseries touch her f'
+            - p1212: unclosed “ (next block does not continue quotation): '“A short time after the dreadful news reached Vienna, an all'
+            - p1216: unclosed “ (next block does not continue quotation): '“Shortly afterwards Lord Litchfield came to Switzerland, in '
+            - p1234: closing ” with no opening “: '“Depend upon my zeal and my tenderness,” said I;——it shall b'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (7)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0080: verse continued from p0079: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0081: verse continued from p0080: stanzas before [4, 4, 4] | here [4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0213: verse continued from p0212: stanzas before [4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0214: verse continued from p0213: stanzas before [4, 4, 4] | here [4, 4, 4] (a stanza ending at the page foot needs no [[cont]])
+            - p0215: verse continued from p0214: stanzas before [4, 4, 4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+            - p1026: verse continued from p1025: stanzas before [6] | here [6] (a stanza ending at the page foot needs no [[cont]])
+            - p1197: verse continued from p1196: stanzas before [10, 10, 4] | here [6, 10] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (7)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0000, p0002, p0006, p0007, p0009, p0010…); à (p1022)
+            - attendant: attendant (p0038, p0096, p0150, p1030); attendànt (p0061)
+            - fetes: fetes (p0032); fêtes (p1226)
+            - know: know (p0013, p0021, p0022, p0033, p0036, p0043…); knòw (p1118)
+            - literature: literature (p1102); litérature (p0017)
+            - masque: masque (p0027); masqué (p1104, p1115)
+            - returned: returned (p0036, p0054, p0059, p0101, p0105, p0123…); returnèd (p0135)
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[       ok] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (1)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p1144→p1145: …he continued, “come, | come, my pretty…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: the-shrine-of-bertha-robinson v1 — 0 to fix, 6 waived; to look at: hyphen-joins 10, folios 4, quote-balance 30, verse-joins 7, accents 7, catchwords 1 — tools@a7f467127 2027-01-01

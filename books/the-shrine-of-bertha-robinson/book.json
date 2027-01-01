@@ -1,0 +1,130 @@
+{
+  "id": "the-shrine-of-bertha-robinson",
+  "version": 1,
+  "date": "2027-01-01",
+  "title": "The Shrine of Bertha: A Novel, in a Series of Letters",
+  "subtitle": "",
+  "short_title": "The Shrine of Bertha",
+  "authors": [
+    {
+      "name": "Mary Elizabeth Robinson",
+      "sort": "Robinson, Mary Elizabeth"
+    }
+  ],
+  "place": "London",
+  "publisher": "Printed for the Author, by W. Lane, at the Minerva-Press",
+  "year": 1794,
+  "volumes": 2,
+  "edition_statement": "First edition, in two volumes",
+  "setting": "England and Switzerland",
+  "period": "Late 18th century",
+  "subjects": [
+    "epistolary fiction",
+    "Gothic fiction",
+    "England",
+    "Switzerland"
+  ],
+  "summary": "An epistolary novel in two volumes by Mary Elizabeth Robinson, published in London by the Minerva Press in 1794. Written in a series of letters between Laura Fitz-Owen, Sophia Cleveland, Henry Percival, and their circle, the story moves between a convent at Lausanne, London, and country estates in England, following courtship, family conflict, and the mystery surrounding a ruin called the Shrine of Bertha. The text is transcribed from an Internet Archive microfilm scan of the British Library copy; later-volume front matter is preserved in the JSON edition only.",
+  "source": {
+    "ia_identifier": "bim_eighteenth-century_the-shrine-of-bertha-a-_robinson-mary-elizabeth_1794_1",
+    "contributor": "Internet Archive",
+    "hidden_leaves": [],
+    "items": [
+      {
+        "ia_identifier": "bim_eighteenth-century_the-shrine-of-bertha-a-_robinson-mary-elizabeth_1794_1",
+        "first_leaf": "p0000",
+        "hidden_leaves": [],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "bim_eighteenth-century_the-shrine-of-bertha-a-_robinson-mary-elizabeth_1794_2",
+        "first_leaf": "p1000",
+        "hidden_leaves": [],
+        "label": "Volume II"
+      }
+    ]
+  },
+  "omitted_from_reading": "The half-titles, the title page of Volume II, the printed errata list (applied in the text with corrections marked in the JSON), and duplicate microfilm exposures are in the JSON only (or skipped where duplicated).",
+  "notes_on_text": [
+    "Original long s (ſ) is rendered as s.",
+    "Microfilm leaves p0049–p0052 in Volume I (printed pp. 44–47, with a dark band obscuring the top of p0052) were cleanly re-photographed on leaves p0053–p0056, which are used for this transcription. Leaves p1229–p1230 in Volume II duplicate leaves p1227–p1228 (printed pp. 224–225) and are skipped."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-01",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0000",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title (Volume I)"
+    },
+    {
+      "at": "p0002",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0004",
+      "kind": "dedication",
+      "title": "Dedication"
+    },
+    {
+      "at": "p0005",
+      "kind": "errata",
+      "reading": false,
+      "title": "Errata"
+    },
+    {
+      "at": "p1000",
+      "kind": "front",
+      "reading": false,
+      "title": "Front matter (Volume II)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0006",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1004",
+      "title": "Volume II"
+    }
+  ],
+  "waivers": [
+    {
+      "check": "leaves",
+      "match": "p0049",
+      "why": "First microfilm exposure of Vol. I p. 44, cleanly re-photographed as p0053."
+    },
+    {
+      "check": "leaves",
+      "match": "p0050",
+      "why": "First microfilm exposure of Vol. I p. 45, cleanly re-photographed as p0054."
+    },
+    {
+      "check": "leaves",
+      "match": "p0051",
+      "why": "First microfilm exposure of Vol. I p. 46, cleanly re-photographed as p0055."
+    },
+    {
+      "check": "leaves",
+      "match": "p0052",
+      "why": "First microfilm exposure of Vol. I p. 47 (black bar obscuring top), cleanly re-photographed as p0056."
+    },
+    {
+      "check": "leaves",
+      "match": "p1229",
+      "why": "Exact duplicate microfilm exposure of Vol. II p. 224 (p1227)."
+    },
+    {
+      "check": "leaves",
+      "match": "p1230",
+      "why": "Exact duplicate microfilm exposure of Vol. II p. 225 (p1228)."
+    }
+  ]
+}
