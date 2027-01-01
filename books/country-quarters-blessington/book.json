@@ -1,0 +1,132 @@
+{
+ "id": "country-quarters-blessington",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "Country Quarters",
+ "subtitle": "A Novel",
+ "short_title": "Country Quarters",
+ "authors": [
+  {
+   "name": "Marguerite, Countess of Blessington",
+   "sort": "Blessington, Marguerite, Countess of",
+   "born": 1789,
+   "died": 1849
+  }
+ ],
+ "place": "London",
+ "publisher": "William Shoberl",
+ "year": 1850,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes, with a memoir by Miss Power",
+ "setting": "Ireland and England",
+ "period": "Mid-19th century",
+ "subjects": [
+  "garrison town",
+  "Ireland",
+  "courtship",
+  "marriage",
+  "high society"
+ ],
+ "summary": "Published posthumously in 1850 with a memoir of the author by her niece Marguerite A. Power, Country Quarters is a three-volume novel by Marguerite, Countess of Blessington (1789–1849). Set initially in a small garrison town in the south of Ireland and moving to England, the story follows the arrival of an English regiment and the resulting courtships, rivalries, and marriages among the officers and the local families—including the proud, modest Grace O’Neill and her grandmother, Countess O’Neill, alongside the O’Flahertys and Fitzgeralds. Originally issued in three volumes; this digital edition combines all three into a single volume.",
+ "frontispiece": "p0008-1",
+ "source": {
+  "ia_identifier": "countryquartersn00bles",
+  "contributor": "Harry Ransom Center, University of Texas at Austin",
+  "hidden_leaves": [0, 353],
+  "items": [
+   {
+    "ia_identifier": "countryquartersn00bles",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 353],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "countryquartersn00bles_0",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 315],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "countryquartersn00bles_1",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 389],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The half-title and caution notice of Volume I and the title pages and printer’s imprints of Volumes II and III are in the JSON only; the bound-in publisher’s advertisements at the rear of Volumes I and III are omitted.",
+ "notes_on_text": [
+  "Published originally in three volumes; combined here into a single digital volume with each volume’s own chapter numbering preserved under Volume I, Volume II, and Volume III.",
+  "Fifteen unmistakable printer’s errors (turned, dropped, or transposed letters, a numeral set for the pronoun “I”, and periods set for commas) have been corrected and recorded in the JSON. On Volume II, page 183, the letters “de” in “decent” are supplied where obscured by a slipped piece of type.",
+  "Original 1850 spellings (including “courtsies”, “gaiety”, “honour”, and Irish dialect forms such as “chate”, “belouring”, “particklars”, “misthis”, and “sarpent”) and printed French forms and accents are preserved."
+ ],
+ "waivers": [
+  {
+   "check": "leaves",
+   "match": "p0007",
+   "why": "Internet Archive digitization card (not part of the printed book)."
+  }
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0005",
+   "kind": "front",
+   "reading": false,
+   "title": "Half-title (Volume I)"
+  },
+  {
+   "at": "p0006",
+   "kind": "front",
+   "reading": false,
+   "title": "Caution"
+  },
+  {
+   "at": "p0008",
+   "kind": "front",
+   "reading": false,
+   "title": "Frontispiece"
+  },
+  {
+   "at": "p0009",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0011",
+   "kind": "preface",
+   "title": "Memoir of the Countess of Blessington"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0033",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1007",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2007",
+   "title": "Volume III"
+  }
+ ]
+}

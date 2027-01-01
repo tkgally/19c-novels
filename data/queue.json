@@ -8693,9 +8693,11 @@
    "images": 1060,
    "setting": "Ireland and England",
    "period": "Mid-19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel in three volumes by Marguerite, Countess of Blessington, with a memoir by her niece Miss Power (London: W. Shoberl, 1850). All three volumes present on IA as 360 ppi Harry Ransom Center / UT Austin Wolff Collection scans with _jp2.zip (354 + 316 + 390 = 1060 leaves; Vol. I–III complete). Distinct from grace-cassidy-blessington and two-friends-blessington; check_duplicate.py 0.01% (15/147372) max vs grace-cassidy-blessington. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource (DNB only), Faded Page, or CWWR; OBP lists IA scans only. Tauchnitz 1877 reprint exists (pre-1914); no post-1914 print edition found.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   }
  ],
  "rejected": [
