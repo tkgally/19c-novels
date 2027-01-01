@@ -9008,34 +9008,6 @@
    "eligibility": "Checked 2027-01-01: English three-volume silver-fork novel by Lady Charlotte Bury (London: Henry Colburn, 1827). All three volumes present on IA as 400 ppi University of California Libraries scans with _jp2.zip (312 + 336 + 400 = 1048 leaves; Vol. 3 ends cleanly 'through the Perilous Mazes of Flirtation. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.02% (26/120443 shared 8-word sequences) max vs husband-hunting-sljn across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or quoted phrase web search; Online Books Page links only to HathiTrust page images (1836 Baudry). Open Library shows only 1827 plus Creative Media Partners 2018/2023 POD replicas."
   },
   {
-   "slug": "the-uncles-legacy-torr",
-   "title": "The Uncle’s Legacy: A Novel",
-   "author": "John Berry Torr",
-   "year": 1849,
-   "volumes": 3,
-   "ia": "uncleslegacynove01torriala",
-   "ia_items": [
-    {
-     "label": "vol. 1",
-     "ia_identifier": "uncleslegacynove01torriala"
-    },
-    {
-     "label": "vol. 2",
-     "ia_identifier": "uncleslegacynove02torriala"
-    },
-    {
-     "label": "vol. 3",
-     "ia_identifier": "uncleslegacynove03torriala"
-    }
-   ],
-   "images": 950,
-   "setting": "England",
-   "period": "Mid-19th century",
-   "status": "in progress",
-   "eligibility": "Checked 2027-01-01: English three-volume novel by John Berry Torr (London: Thomas Cautley Newby, 1849). All three volumes present on IA as 400 ppi University of California Libraries scans with _jp2.zip (312 + 316 + 322 = 950 leaves; Vol. 3 ends cleanly 'the light and ornament of his cheerful home. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (4/50673 shared 8-word sequences) max vs wooing-and-warring-in-the-wilderness-kirk across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1849 edition (no post-1914 editions).",
-   "started": "2027-01-01"
-  },
-  {
    "slug": "framleigh-hall-wedgwood",
    "title": "Framleigh Hall: A Novel",
    "author": "Julia Wedgwood",
@@ -10963,6 +10935,13 @@
    "year": 1912,
    "ia": "lovesoldsweetson00bing",
    "why": "Rule 6 (one edition per novel, checked 2027-01-01): already published as books/loves-old-sweet-song-bingham (check_duplicate.py FAIL 91.05%, 46517/51088 shared 8-word sequences)."
+  },
+  {
+   "title": "The Uncle’s Legacy: A Novel",
+   "author": "John Berry Torr",
+   "year": 1849,
+   "ia": "uncleslegacynove01torriala",
+   "why": "Rule 1 (scan defect, checked 2027-01-01): missing printed pp. 134–135 in Vol. III (uncleslegacynove03torriala). Leaves p2140–p2141 (0140.jp2, 0141.jp2; distinct CRCs 0x923f54bc, 0x7c70e1) are duplicate scans of pp. 132–133 (p2138–p2139, CRCs 0x29e6be5e, 0xdeb93e11), jumping directly from p. 133 to p. 136 (p2142). No alternate scan found on IA, Google, or HathiTrust."
   }
  ]
 }
