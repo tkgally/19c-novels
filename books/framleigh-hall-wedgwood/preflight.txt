@@ -1,0 +1,90 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (6)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0142: …erated, and ac-|cidents are not… (hyphen removed; check)
+            - hyphen join at p0171: …ecital with un-|abated ardour t… (hyphen removed; check)
+            - hyphen join at p1194: …g all the much-|loved tokens of… (hyphen removed; check)
+            - hyphen join at p1301: …king about Swe-|dish turnips. I… (hyphen removed; check)
+            - hyphen join at p2064: …n with an auto-|maton, if such … (hyphen removed; check)
+            - (and 43 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (4)] folios: printed page numbers that break the sequence
+            - p1008: page 2 after page 315 (p0319)
+            - p2008: page 2 after page 310 (p1316)
+            - p2222: page 246 after page 215 (p2221)
+            - p2224: page 218 after page 247 (p2223)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (10)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0095: closing ” with no opening “: 'Now, why is pars treated as singular in the first clause, an'
+            - p0145: closing ” with no opening “: 'Poor Lucy!—who so rejoiced over this letter, who thought tha'
+            - p1048: closing ” with no opening “: '“You must come to Framleigh the next time Milly does, my dea'
+            - p1105: closing ” with no opening “: 'The yard at Tattersalls was crowded, and Maurice had some di'
+            - p2017: unclosed “ (next block does not continue quotation): '“One person did not feel it, Isabella. Do you know what were'
+            - p2051: closing ” with no opening “: 'And now comes Mr. Villars, and cuts away my bladders in the '
+            - p2164: closing ” with no opening “: 'But Death had set its seal on Isabella’s love for her father'
+            - p2171: unclosed “ (next block does not continue quotation): '“Isabella,—Dearest, kindest, best—you who have forgiven so m'
+            - p2224: closing ” with no opening “: '“And yet,” suggested Maurice, “there is no calculating on th'
+            - p2293: unclosed “ (next block does not continue quotation): '“And is he not? Good God? Where is he, Maurice?'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (2)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p1054: verse continued from p1053: stanzas before [2] | here [2] (a stanza ending at the page foot needs no [[cont]])
+            - p1165: verse continued from p1164: stanzas before [4, 4, 4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[ look (5)] accents: words the book spells with different accents (or with and without): look at each group on the scan
+            - a: a (p0003, p0005, p0006, p0007, p0008, p0009…); à (p0021, p0238, p0258, p1205, p1213, p1281…)
+            - de: de (p0126, p0213, p0220, p0240, p0276, p0283…); dé (p0240)
+            - lempriere: lempriere (p0085, p0087); lemprière (p1062)
+            - tete: téte (p1205, p1213, p2031, p2308); tête (p0021, p0238, p0258, p1281, p2043, p2157)
+            - tetes: tétes (p2031); têtes (p2157)
+[ look (3)] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+            - p0187: “th” in …a captain in the —th regiment mentioned in th…
+            - p0264: “th” in …Delamere, late of the ——th regiment—(he was in Mort…
+            - p0317: “th” in …u knew Delamere of the ——th, a son of Sir Arthur’s.”…
+[ look (2)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0094: “tempora” — “temporal” is common (172; a letter dropped or transposed?)
+            - p0098: “informe” — “informed” is common (3523; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …ter returned to Framleigh Hall, he becomes entangled in the rivalries and ambitions of his fam…
+            - book.json summary: …is family and their neighbours, including his cousin Eugenia Churchill and Isabella Grenville. …
+            - book.json omitted_from_reading: …the publisher’s advertisements, and the printer’s colophons are in the JSON only or omitted.…
+[ look (4)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p1073: “what He” in …result produced must be what He intended, whether…
+            - p1158: “is His” in …you, God knows; but this is His will.”…
+            - p1158: “is His” in …“I don’t believe it is His will that Maur…
+            - p1187: “her Then” in …her Then you will be f…
+[ look (3)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p0317: “dig. sort” in …was quite an infra dig. sort of marriage. N…
+            - p1201: “coming. because” in …always remember his coming. because that was the t…
+            - p2240: “Oh. you” in …“Oh. you are anxious en…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (4)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0175→p0176: …so much from—” | “From ennui and…
+            - p1242→p1243: …he was there, | there was no…
+            - p2079→p2080: …sorrow was shared. | Shared! how strange…
+            - p2278→p2279: …the general dislike—” | “Dislike!”…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: framleigh-hall-wedgwood v1 — 0 to fix, 0 waived; to look at: hyphen-joins 6, folios 4, quote-balance 10, verse-joins 2, accents 5, misprints 3, rare-forms 2, serial-commas 3, missing-stop 4, lowercase-after-stop 3, catchwords 4 — tools@f5f5cae7b 2027-01-02
