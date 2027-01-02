@@ -1,0 +1,70 @@
+{
+  "id": "gray-mist-cunliffe-owen",
+  "version": 1,
+  "date": "2027-01-02",
+  "title": "Gray Mist",
+  "subtitle": "A Novel",
+  "short_title": "Gray Mist",
+  "authors": [
+    {
+      "name": "Marguerite Cunliffe-Owen",
+      "sort": "Cunliffe-Owen, Marguerite",
+      "born": 1859,
+      "died": 1927
+    }
+  ],
+  "place": "New York and London",
+  "publisher": "Harper & Brothers",
+  "year": 1906,
+  "edition_statement": "First edition, published October 1906",
+  "setting": "Brittany, France",
+  "period": "Early 20th century",
+  "subjects": [
+    "Brittany",
+    "coastal villages",
+    "family conflict"
+  ],
+  "summary": "A novel set on the coast of Brittany, France, following a Breton widow, her son Pierrek, a local priest, and neighboring families amid village rivalries, customs, and tragedies along the sea.",
+  "source": {
+    "ia_identifier": "graymistnovelbya00cunluoft",
+    "contributor": "Robarts - University of Toronto",
+    "hidden_leaves": []
+  },
+  "frontispiece": {
+    "image": "frontispiece.jpg",
+    "caption": "The Road to the Pardon",
+    "alt": "Water-color painting of a ruined stone tower beside a river or estuary at dusk, with three mounted figures wading near the foreground bank."
+  },
+  "divisions": [
+    {
+      "at": "p0011",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0012",
+      "kind": "copyright"
+    },
+    {
+      "at": "p0013",
+      "kind": "illustrations"
+    },
+    {
+      "at": "p0017",
+      "kind": "epigraph"
+    },
+    {
+      "at": "p0018",
+      "kind": "preface"
+    }
+  ],
+  "notes_on_text": [
+    "The four water-color plates by the author are reproduced in full colour from the Internet Archive scan."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-02",
+      "note": "First publication."
+    }
+  ]
+}

@@ -9425,8 +9425,9 @@
       "images": 314,
       "setting": "Brittany, France",
       "period": "Early 20th century",
-      "status": "queued",
-      "eligibility": "Checked 2027-01-02: English novel by Marguerite Cunliffe-Owen (New York and London: Harper & Brothers, 1906). Complete 400 ppi Robarts - University of Toronto scan with _jp2.zip (314 leaves; ends cleanly 'fold its pitying wings mercifully around him. THE END'). Not in data/queue.json; check_duplicate.py PASS 0.0061% (3/48996 shared 8-word sequences) max vs prophets-landing-dix across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL6099882W) lists only 1906 Harper; Leopold Classic Library 2016 is an archival facsimile POD replica."
+      "status": "in progress",
+      "eligibility": "Checked 2027-01-02: English novel by Marguerite Cunliffe-Owen (New York and London: Harper & Brothers, 1906). Complete 400 ppi Robarts - University of Toronto scan with _jp2.zip (314 leaves; ends cleanly 'fold its pitying wings mercifully around him. THE END'). Not in data/queue.json; check_duplicate.py PASS 0.0061% (3/48996 shared 8-word sequences) max vs prophets-landing-dix across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL6099882W) lists only 1906 Harper; Leopold Classic Library 2016 is an archival facsimile POD replica.",
+      "started": "2027-01-02"
     },
     {
       "slug": "unquenched-fire-gerstenberg",
