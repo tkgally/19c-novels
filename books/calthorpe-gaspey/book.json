@@ -1,0 +1,106 @@
+{
+ "id": "calthorpe-gaspey",
+ "version": 1,
+ "date": "2027-01-02",
+ "title": "Calthorpe; or, Fallen Fortunes",
+ "subtitle": "A Novel",
+ "short_title": "Calthorpe",
+ "authors": [
+  {
+   "name": "Thomas William Gaspey",
+   "sort": "Gaspey, Thomas William",
+   "born": 1788,
+   "died": 1871
+  }
+ ],
+ "place": "London",
+ "publisher": "Longman, Hurst, Rees, Orme, and Brown",
+ "year": 1821,
+ "volumes": 3,
+ "edition_statement": "First edition (published anonymously as “By the Author of The Mystery; or, Forty Years Ago”)",
+ "setting": "England (Richmond, London, Derbyshire) and Germany (Saxony, Leipzig, Hamburg)",
+ "period": "Early 19th century (including the 1813 war in Saxony)",
+ "subjects": [
+  "Crime",
+  "Family",
+  "Inheritance and succession",
+  "London (England)",
+  "Napoleonic Wars, 1800-1815"
+ ],
+ "summary": "Thomas William Gaspey (1788–1871) was an English journalist, historian, and novelist. Published anonymously in three volumes in 1821, Calthorpe; or, Fallen Fortunes follows Henry Burleigh and his sister Harriet after their father’s sudden, apparently self-inflicted death leaves the family in reduced circumstances. Henry declines patronage from his uncle Lord Burleigh and travels to Germany during the 1813 war in Saxony with Brinkman and his daughter Louisa, while Harriet contends in England with Sir James Denville and the loyalty of Pierrepoint. The three original volumes are presented here as a single digital edition, with Volumes II and III title pages kept in the JSON only.",
+ "source": {
+  "ia_identifier": "calthorpeorfalle01gasp",
+  "contributor": "University of Illinois Urbana-Champaign",
+  "hidden_leaves": [0, 341, 342, 343, 344, 345],
+  "items": [
+   {
+    "ia_identifier": "calthorpeorfalle01gasp",
+    "first_leaf": "p0000",
+    "hidden_leaves": [0, 341, 342, 343, 344, 345],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "calthorpeorfalle02gasp",
+    "first_leaf": "p1000",
+    "hidden_leaves": [0, 311, 312, 313, 314, 315],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "calthorpeorfalle03gasp",
+    "first_leaf": "p2000",
+    "hidden_leaves": [0, 361, 362, 363, 364, 365],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The covers, library bookplates, circulation slips, endpapers, blank flyleaves, and blank versos behind title pages are omitted from the reading editions; the title pages of Volumes II and III are kept in the JSON only.",
+ "notes_on_text": [
+  "Published anonymously in three volumes; verified directly on the title pages that calthorpeorfalle01gasp is Volume I, calthorpeorfalle02gasp is Volume II, and calthorpeorfalle03gasp is Volume III.",
+  "Printed printer’s signatures at the foot of pages (such as VOL. I. B, B 2, etc.) and colophons are omitted per standard policy.",
+  "Drop-head book titles printed above Chapter I of each volume (p0011, p1009, p2009) are omitted from the reading editions.",
+  "On p2319 (Volume III, p. 311), the first line is tightly set in the printed edition (“Georgethoughtherecognisedhisoffspring,”); it is transcribed with normal word spacing.",
+  "All 969 pages were drafted directly by Gemini Pro with zero recitation blocks and proofread independently by Gemini Flash."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-02",
+   "note": "First publication."
+  }
+ ],
+ "parts": [
+  {
+   "title": "Volume I",
+   "before": "p0011"
+  },
+  {
+   "title": "Volume II",
+   "before": "p1009"
+  },
+  {
+   "title": "Volume III",
+   "before": "p2009"
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0007",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p0009",
+   "kind": "preface",
+   "title": "Preface"
+  },
+  {
+   "at": "p1007",
+   "kind": "front",
+   "reading": false
+  },
+  {
+   "at": "p2007",
+   "kind": "front",
+   "reading": false
+  }
+ ]
+}

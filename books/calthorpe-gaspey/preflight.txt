@@ -1,0 +1,111 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[look (16)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0111: …the foaming ca-|taract, too, I … (hyphen removed; check)
+            - hyphen join at p0215: …he hope of pos-|sessing her han… (hyphen removed; check)
+            - hyphen join at p0299: … present thral-|dom, and screen… (hyphen removed; check)
+            - hyphen join at p0313: …d, without sub-|jecting the spe… (hyphen removed; check)
+            - hyphen join at p0327: …ion against do-|mineering wealt… (hyphen removed; check)
+            - hyphen join at p1066: …ine contra-</i>|<i>dicente</i>;… (hyphen removed; check)
+            - hyphen join at p1101: …save the Brick-|makers from the… (hyphen removed; check) — the book hyphenates other “brick-” words: keep_hyphens?
+            - hyphen join at p1116: …attempt at con-|cealment. At le… (hyphen removed; check)
+            - hyphen join at p1132: …they were prac-|tised, great fa… (hyphen removed; check)
+            - hyphen join at p1162: …into the coach-|office, and pay… (hyphen removed; check) — the book hyphenates other “coach-” words: keep_hyphens?
+            - hyphen join at p1213: …teful. This be-|trays him at ti… (hyphen removed; check)
+            - hyphen join at p1291: …rom the Rocket-|corps, that wer… (hyphen removed; check)
+            - hyphen join at p2011: …n or his grand-|children, if hi… (hyphen removed; check) — the book hyphenates other “grand-” words: keep_hyphens?
+            - hyphen join at p2103: …ed from the in-|clemency of the… (hyphen removed; check)
+            - hyphen join at p2304: …ntolerably per-|plexing in all … (hyphen removed; check)
+            - (and 95 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[ look (9)] folios: printed page numbers that break the sequence
+            - p0170: page 60 after page 159 (p0169)
+            - p0171: page 161 after page 60 (p0170)
+            - p1010: page 2 after page 324 (p0334)
+            - p1218: page 210 after page 210 (p1217)
+            - p1275: page 278 after page 266 (p1274)
+            - p1276: page 268 after page 278 (p1275)
+            - p2010: page 2 after page 295 (p1303)
+            - p2206: page 981 after page 197 (p2205)
+            - p2207: page 199 after page 981 (p2206)
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[look (30)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0057: closing ” with no opening “: '“I think,” said Alexandrina, pa looks remarkably well.”'
+            - p0058: closing ” with no opening “: '“Now who was ridiculous?” inquired Mrs. Hanson?”'
+            - p0061: closing ” with no opening “: 'It would be no great matter if he were in the church-yard, t'
+            - p0141: unclosed “ (next block does not continue quotation): '“‘I want none. The consciousness of having been of service t'
+            - p0164: closing ” with no opening “: '“I will drink it in a bumper,” said Henry, pouring one out w'
+            - p0171: closing ” with no opening “: '“I threw out none,” replied Pierrepoint, and thought of none'
+            - p0172: unclosed “ (next block does not continue quotation): 'He retired, and the Deputy and his lady became as usual very'
+            - p0176: closing ” with no opening “: '“My dear friend, don’t talk of offence,” said the Deputy, th'
+            - p0219: closing ” with no opening “: '“Death,” Dr. Franklin has well remarked, “is as necessary to'
+            - p0326: closing ” with no opening “: 'and it became my duty to atone, as far as might be, for the '
+            - p1013: closing ” with no opening “: '“Tell this,” said Mr. Hanson, to any body but me, my dear. Y'
+            - p1048: closing ” with no opening “: 'At the mention of the words “charity school,” the whole comp'
+            - p1083: closing ” with no opening “: '“Take him away!” cried the Alderman;” and his reproving glan'
+            - p1120: closing ” with no opening “: 'The other passengers appealed to the master of the vessel, i'
+            - p1137: unclosed “ (next block does not continue quotation): '“I merely asked the question,” said Brinkman “because—becaus'
+            - p1162: unclosed “ (next block does not continue quotation): '“I don’t care for the guard,” replied Mr. Barabbas Blubberli'
+            - p1199: closing ” with no opening “: 'The stranger receded. He had been allowed to enter in conseq'
+            - p1212: unclosed “ (next block does not continue quotation): '“Pierrepoint was surprised at the careless ease with which t'
+            - p1220: unclosed “ (next block does not continue quotation): '“This building,” thought he, “formerly charmed the eye, by t'
+            - p1229: closing ” with no opening “: '“And are these all?”—was there nothing more?—no connecting v'
+            - p1231: closing ” with no opening “: '“Stay!” cried Sir James, tell Dr. FitzOsborne that the suffe'
+            - p1286: closing ” with no opening “: 'While I thus spoke, my door opened. The servant had knocked;'
+            - p2033: unclosed “ (next block does not continue quotation): '“Ah! why, when I first appeared at your feet, did you not de'
+            - p2140: unclosed “ (next block does not continue quotation): 'Le Blun retired, and Henry followed, Brinkman having request'
+            - p2245: unclosed “ (next block does not continue quotation): '“In consequence of this event, I hastened to England, when I'
+            - p2245: closing ” with no opening “: 'The fraud appeared to me so apparent, that the claim thus pr'
+            - p2257: unclosed “ (next block does not continue quotation): '“My alarm was great before, but it now became terrible; and '
+            - p2294: closing ” with no opening “: 'So you see I have been detained wholly through my anxiety to'
+            - p2333: unclosed “ (next block does not continue quotation): 'The awful voice of Brinkman replied. “At length the honest l'
+            - p2334: unclosed “ (next block does not continue quotation): '“More time,” Brinkman sternly remarked, “remains to you for '
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[       ok] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+[ look (3)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0220: verse continued from p0219: stanzas before [8, 4] | here [4, 8, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p0221: verse continued from p0220: stanzas before [8, 8, 4] | here [4, 8] (a stanza ending at the page foot needs no [[cont]])
+            - p2291: verse continued from p2290: stanzas before [2] | here [4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (3)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p1234: “beautie” — “beauties” is common (1147; a letter dropped or transposed?)
+            - p2110: “thinke” — “thinker” is common (70; a letter dropped or transposed?)
+            - p2313: “darings” — “darlings” is common (93; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[ look (3)] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+            - book.json summary: …volumes in 1821, Calthorpe; or, Fallen Fortunes follows Henry Burleigh and his sister Harriet a…
+            - book.json summary: …inkman and his daughter Louisa, while Harriet contends in England with Sir James Denville and the loyalty of Pierr…
+            - book.json summary: …re as a single digital edition, with Volumes II and III title pages kept…
+[       ok] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+[ look (1)] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+            - p2071: “tower. and” in …ent directed to the tower. and they then reti…
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[ look (2)] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+            - p0218→p0219: …religion teaches that | that separation shall…
+            - p1169→p1170: …you did it.” | “‘Did it to…
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: calthorpe-gaspey v1 — 0 to fix, 0 waived; to look at: hyphen-joins 16, folios 9, quote-balance 30, verse-joins 3, rare-forms 3, serial-commas 3, lowercase-after-stop 1, catchwords 2 — tools@d083e9fbc 2027-01-02
