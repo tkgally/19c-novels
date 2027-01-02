@@ -9272,9 +9272,11 @@
    "images": 426,
    "setting": "United States",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel by Fred Lewis Pattee (Boston: Small, Maynard & Company, 1912). Complete University of California Libraries scan (400 ppi) with _jp2.zip (426 leaves; ends cleanly 'shuts out the world of the flesh forever. THE END' before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.01% (9/64500 shared 8-word sequences) max vs larger-faith-coulter across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search; Online Books Page links only to HathiTrust page images. Open Library (/works/OL3674764W) lists only 1912 Small, Maynard & Co.",
-   "started": "2027-01-02"
+   "started": "2027-01-02",
+   "version": 1,
+   "published": "2027-01-02"
   },
   {
    "slug": "talbot-hall-carter",

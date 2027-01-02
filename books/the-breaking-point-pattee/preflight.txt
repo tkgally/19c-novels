@@ -1,0 +1,83 @@
+[       ok] meta: book.json: required fields present and sane
+[       ok] markup: page files: every [[…]] is a known form, inline tags balanced, no 〓
+[       ok] compile: compile warnings other than page-break hyphen joins (notes, images, [[cont]], divisions)
+[       ok] conservation: the words of the page files are in the JSON, and the reading parts in HTML, EPUB and ODT, in order, nothing else
+[       ok] stray-markup: no markup ([[…]], escaped tags, 〓) shows in the reading editions
+[       ok] straight-quotes: no straight ' or " in the text
+[       ok] spacing: modern spacing: no space before ; : ! ? , . or inside quotation marks, no doubled spaces
+[       ok] sc-caps: text inside <sc> is typed in lower case with real capitals, not in capitals
+[       ok] heading-caps: headings, chapter titles and captions are in upper and lower case, not all capitals
+[       ok] links: every link inside the book's web pages and EPUB has a target
+[       ok] wellformed: HTML pages, EPUB documents and ODT XML parse
+[       ok] nav: contents: at least one reading division; each has a title and text
+[       ok] epubcheck: epubcheck: 0 fatals / 0 errors / 0 warnings
+[       ok] odt: LibreOffice opens the ODT and converts it to PDF
+[ look (5)] hyphen-joins: page-break hyphen joins (hyphen removed) that the book does not settle: read the list once
+            - hyphen join at p0199: …itter or melan-|choly. She look… (hyphen removed; check)
+            - hyphen join at p0236: … social obliga-|tions of a doze… (hyphen removed; check)
+            - hyphen join at p0251: …God. This rudi-|mentary human s… (hyphen removed; check)
+            - hyphen join at p0314: … had become in-|fatuated with t… (hyphen removed; check)
+            - (and 26 joins giving a word the book prints whole elsewhere: not listed)
+[       ok] joins: page joins: missing [[cont]]
+[       ok] folios: printed page numbers that break the sequence
+[       ok] leaves: no leaf without a page file between the first and the last page file (a draft refused or lost); leaves IA hides do not count
+[ look (4)] quote-balance: paragraphs with a closing double quote and no opening one, or the reverse at the paragraph end
+            - p0121: closing ” with no opening “: 'Tennyson voiced that. We reject nothing that is good. We tak'
+            - p0304: closing ” with no opening “: 'When Galt went home an hour later the struggle and the bitte'
+            - p0343: unclosed “ (next block does not continue quotation): '“PASTOR ELOPES WITH FAIR MAGDALEN.'
+            - p0343: closing ” with no opening “: 'Scandal in Church Circles.”'
+[       ok] image-splits: a paragraph cut in two by a picture: text before it unclosed, text after it in lower case (no [[cont]] after the caption)
+[       ok] contents: entries of the printed contents with no matching heading
+[       ok] site-text: book.json text shown on the site (titles, summary, notes, contents entries): no straight ' or "
+[       ok] note-tail: text after a page's notes that is not a note (a table or paragraph of a note set as body text)
+[       ok] caption-tail: a short line after a picture's caption (a cross-reference, “To face p. N”): part of the caption, or left out?
+[       ok] image-before-heading: a picture above a # heading on the same page (not an ornament): it falls into the division before; move it after the heading?
+[       ok] drop-head-title: centered text above a # heading at the top of a page (drop-head title?): falls into the division before; omit if it repeats the book title
+[ look (3)] openings: chapter openings typed in a style unlike the book's other chapters (full capitals or small capitals): look at each on the scan
+            - p0182: opening in full capitals ('IT was late in the evening when Galt fou'); most chapters open in small capitals
+            - p0204: opening in full capitals ('ON Thursday afternoon Dick came again to'); most chapters open in small capitals
+            - p0218: opening in full capitals ('IT was ten days before Galt called at Mo'); most chapters open in small capitals
+[ look (1)] verse-joins: verse continued at a page top ([[cont]]): stanza lengths on both sides, to compare on the scan
+            - p0321: verse continued from p0320: stanzas before [4] | here [4] (a stanza ending at the page foot needs no [[cont]])
+[       ok] cover: images/cover.jpg (or .png) exists: the front cover if its title is readable, otherwise the title page
+[       ok] accents: words the book spells with different accents (or with and without): look at each group on the scan
+[       ok] misprints: common words with a turned or wrong letter (tbe, aud, iu, conld …) not marked [[corr]]: look at each on the scan
+[ look (1)] rare-forms: words found once or twice in all the books, a confusable letter (n/u, b/h, c/e, l/i, t/f, f/s, li/h) away from a common word: look at each on the scan
+            - p0412: “personae” — “personage” is common (591; a letter dropped or transposed?)
+[       ok] title-page: the reading editions do not begin with the book's title page (divisions: kind "titlepage")
+[       ok] contents-reading: a reading division titled Contents or Table of Contents (printed contents belong in JSON only)
+[       ok] hidden-front-reading: a non-reading kind="front" division titled Dedication, Preface, etc. (silently omitted from reading editions)
+[       ok] serial-commas: book.json text of ours with a list that may lack the comma before its last and/or (style.md §Site text)
+[look (25)] missing-stop: a sentence-opening word (The, He, His, It, There …) after a lower-case word with no stop between: look at each on the scan
+            - p0067: “all His” in …ivid the Christ Man with all His infinite pity and…
+            - p0094: “was His” in …on earth, and the pastor was His representative. To come…
+            - p0105: “gave His” in …an the four Gospels?  ;  gave His hand to the ve…
+            - p0107: “give His” in …n to help the vilest, to give His own hand and…
+            - p0129: “since His” in …our creeds have all come since His day.” She was…
+            - p0142: “all His” in …Christ: why not that of all His followers?…
+            - p0142: “if He” in …torate of a large church if He should come agai…
+            - p0142: “would He” in …He should come again, or would He rather work here…
+            - p0142: “think He” in …“Yes, I think He would,” she sai…
+            - p0174: “received His” in …e. “Christ, as you know, received His training in the Es…
+            - p0174: “deny His” in …f an eastern mystic. You deny His divinity.”…
+            - p0192: “would He” in …lie. If there was a God, would He put me into h…
+            - p0196: “need He” in …this moment, and in your need He has come to y…
+            - p0226: “what He” in …ing to make of your life what He meant it to be,…
+            - p0228: “only His” in …’t misunderstand me. I’m only His agent. He works…
+            - p0228: “all His” in …orks through me,—through all His children. He came…
+            - p0238: “when He” in …; this is what God meant when He said, ‘I will…
+            - p0256: “make His” in …im with the pumpkin pie; make His praise glorious…
+            - p0266: “know He” in …If it is a pure love, I know He did. It’s sen…
+            - p0270: “would He” in …he adulterous woman. And would He not forgive h…
+            - p0270: “if He” in …would He not forgive her if He were on earth…
+            - p0276: “did His” in …hy and real help. Christ did His work without a…
+            - p0315: “if He” in …l. God is still God, and if He be ruled out…
+            - p0315: “church He” in …f He be ruled out of the church He will still be…
+            - p0355: “do His” in …no other purpose than to do His work. It is no…
+[       ok] lowercase-after-stop: a lower-case word immediately after a full stop outside abbreviations and Roman numerals: broken comma or compositor typo?
+[       ok] italic-brackets: parentheses or square brackets placed inside <i>…</i> tags: keep roman brackets outside <i>…</i>
+[       ok] catchwords: word(s) or hyphenated prefix at the foot of a page repeated at the top of the next page: kept printer's catchword?
+[       ok] chapter-levels: ## Chapter / ## Chap. heading when the book uses # for chapters (would bury the chapter under the previous one)
+[       ok] images: image files not used by any page
+[       ok] source: source.json: the Drive cache of the page images is recorded
+preflight PASS: the-breaking-point-pattee v1 — 0 to fix, 0 waived; to look at: hyphen-joins 5, quote-balance 4, openings 3, verse-joins 1, rare-forms 1, missing-stop 25 — tools@f5c7b77e6 2027-01-02
