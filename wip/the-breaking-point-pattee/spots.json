@@ -1,0 +1,66 @@
+{
+ "p0013": [
+  {
+   "n": 1,
+   "kind": "words",
+   "find": "J<sc>ohn Galt’s</sc>",
+   "replace": "J<sc>ohn galt’s</sc>",
+   "draft": "J<sc>ohn Galt’s</sc>",
+   "verified": "J<sc>ohn galt’s</sc>",
+   "context": "er I ⏎  ⏎ [[subtitle]] A Woman Which Was in the City, a Sinner ⏎  ⏎ J<sc>ohn Galt’s</sc> blue Monday had begun early. The reaction had come before h"
+  }
+ ],
+ "p0398": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "lay still—a moment,",
+   "replace": "lay still,—a moment,",
+   "draft": "lay still—a moment,",
+   "verified": "lay still,—a moment,",
+   "context": "olled over and over in the mud under the bumping wheels and lay still—a moment, and then a policeman was bearing him crushed and limp to th"
+  }
+ ],
+ "p0410": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "o’clock at night, Jimmy",
+   "replace": "o’clock at night,’ Jimmy",
+   "draft": "ck at night, Jimmy",
+   "verified": "ck at night,’ Jimmy",
+   "context": " was like a hoarse chuckle. ⏎  ⏎ “‘Dumped in a puddle at eleven o’clock at night, Jimmy Dukane vociferated resentfully. ⏎  ⏎ “In the caravan just depar"
+  }
+ ],
+ "p0413": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "‘The Prodigal Pro Tem,’”—",
+   "replace": "‘The Prodigal Pro Tem.’”—",
+   "draft": "igal Pro Tem,’”—",
+   "verified": "igal Pro Tem.’”—",
+   "context": "l of life and picturesqueness in simplicity, one recommends ‘The Prodigal Pro Tem,’”—<i>Chicago Inter-Ocean</i>. ⏎  ⏎ [[center]] SMALL, MAYNARD & COM"
+  }
+ ],
+ "p0417": [
+  {
+   "n": 1,
+   "kind": "punctuation",
+   "find": "‘Liz, the Mother,” “Salem",
+   "replace": "‘Liz, the Mother,’” “Salem",
+   "draft": " the Mother,” “Salem",
+   "verified": " the Mother,’” “Salem",
+   "context": "c Debate,” ‘Mr. Sheldon Wrestles and Is Thrown,” “‘Don’ and ‘Liz, the Mother,” “Salem via Scandinavia,” “Bridegrooms and the French Revolution,” "
+  },
+  {
+   "n": 2,
+   "kind": "punctuation",
+   "find": "“Her Husband’s Wife,” “The Bad",
+   "replace": "“Her Husband’s Wife,’” “The Bad",
+   "draft": "band’s Wife,” “The Bad",
+   "verified": "band’s Wife,’” “The Bad",
+   "context": "of Society’ and Mrs. Fiske,” “‘Little Eyolf’ and Nazimova,” “Her Husband’s Wife,” “The Bad Morals of Good Plays,” “Bare Feet and Beethoven”; Part III:"
+  }
+ ]
+}
