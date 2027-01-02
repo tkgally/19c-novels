@@ -9369,8 +9369,9 @@
       "images": 432,
       "setting": "Rio de Janeiro, Brazil",
       "period": "Late 19th century",
-      "status": "queued",
-      "eligibility": "Checked 2027-01-02: English novel by Frank D. Y. Carpenter (Chicago: Jansen, McClurg & Company, 1884; copyright 1883). Complete 500 ppi University of California Libraries scan with _jp2.zip (432 leaves; ends cleanly 'fall into the discipline that was awaiting him.' before library slip). Not in data/queue.json (Edmund J. Carpenter is distinct); check_duplicate.py PASS 0.0076% (8/105537 shared 8-word sequences) max vs tremaine-ward across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL7894823W, /works/OL22315647W) lists only 1884 Jansen, McClurg."
+      "status": "in progress",
+      "eligibility": "Checked 2027-01-02: English novel by Frank D. Y. Carpenter (Chicago: Jansen, McClurg & Company, 1884; copyright 1883). Complete 500 ppi University of California Libraries scan with _jp2.zip (432 leaves; ends cleanly 'fall into the discipline that was awaiting him.' before library slip). Not in data/queue.json (Edmund J. Carpenter is distinct); check_duplicate.py PASS 0.0076% (8/105537 shared 8-word sequences) max vs tremaine-ward across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL7894823W, /works/OL22315647W) lists only 1884 Jansen, McClurg.",
+      "started": "2027-01-02"
     },
     {
       "slug": "diana-wentworth-fothergill",
@@ -9409,8 +9410,9 @@
       "images": 384,
       "setting": "United States and England",
       "period": "Early 20th century",
-      "status": "queued",
-      "eligibility": "Checked 2027-01-02: English novel by Helen Campbell (Boston: Little, Brown and Company, 1901). Complete 500 ppi University of California Libraries scan with _jp2.zip (384 leaves; publisher ads at back after text end — verify exact end leaf during Phase 1). Not in data/queue.json (other Campbell authors are distinct); check_duplicate.py PASS 0.0049% (3/61392 shared 8-word sequences) max vs inlander-robertson across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Faded Page, or web search (Wikisource API returned 429); Online Books Page links only to HathiTrust page images. Open Library (/works/OL4764522W) lists only 1901 Little, Brown and Co. (/works/OL161807W is Kessinger Publishing 2007 POD replica)."
+      "status": "in progress",
+      "eligibility": "Checked 2027-01-02: English novel by Helen Campbell (Boston: Little, Brown and Company, 1901). Complete 500 ppi University of California Libraries scan with _jp2.zip (384 leaves; publisher ads at back after text end — verify exact end leaf during Phase 1). Not in data/queue.json (other Campbell authors are distinct); check_duplicate.py PASS 0.0049% (3/61392 shared 8-word sequences) max vs inlander-robertson across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Faded Page, or web search (Wikisource API returned 429); Online Books Page links only to HathiTrust page images. Open Library (/works/OL4764522W) lists only 1901 Little, Brown and Co. (/works/OL161807W is Kessinger Publishing 2007 POD replica).",
+      "started": "2027-01-02"
     },
     {
       "slug": "gray-mist-cunliffe-owen",
