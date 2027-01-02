@@ -4,7 +4,7 @@ IA: `redcloudoflakesn00burt` (Internet Archive; 402 leaves, 350 ppi).
 Eligibility: re-checked 2027-01-02: English novel by Frederick R. Burton (1861–1909), New York: G. W. Dillingham Company, 1909. Complete text scan (pp. 9–374, Chapters I–XXXVI, ending "THE END."). `check_duplicate.py` on `redcloudoflakesn00burt_djvu.txt`: PASS, 0 matches >= 10.0% across 446 published novels (highest: `wonderful-wheel-earle`, 0.01%, 2/31220 shared 8-word sequences).
 
 ## Status
-Stage reached: Phase 1 complete (Drive cached: `1LF2ApAW3Uz36jksIV0Jk6YlQe-TcMtHS`, 16 draft batches prepared) | Next step: Pro draft wave
+Stage reached: Draft complete (382/382 normalized; 25 direct Pro + 4 blanks + 4 plates + 349 fallback Pro JSONL; 16 verify batches prepared) | Next step: Flash second-pass verify wave
 
 ## Page map
 - `p0000` Color Card (hidden, `addToAccessFormats="false"`)
