@@ -9083,9 +9083,11 @@
    "images": 186,
    "setting": "New England",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English single-volume novel by Margaret Morse (Boston and New York: Houghton, Mifflin and Company, 1906). Complete 360 ppi Boston Public Library scan on IA with _jp2.zip (186 leaves; ends cleanly on p. 158 '“No,” Constance answered, “you were human.”' followed by Riverside Press colophon, before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.05% (12/21991 shared 8-word sequences) max vs pine-lake-magwood across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1906 edition (no post-1914 editions).",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "joan-fitz-john",

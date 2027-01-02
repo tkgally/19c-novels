@@ -1,0 +1,12 @@
+{"find": "TURN DOWN .AN EMPTY GLASS 301", "replace": "[[page 301]]"}
+{"find": "Life is a struggle", "replace": "[[cont]]Life is a struggle"}
+{"find": "my-\nself", "replace": "myself"}
+{"find": "is\nin a glow.", "replace": "is in a glow."}
+{"find": "see\nthe", "replace": "see the"}
+{"find": "in\nJapan.", "replace": "in Japan."}
+{"find": "pyramids\nof", "replace": "pyramids of"}
+{"find": "tem-\nples", "replace": "temples"}
+{"find": "AStna.\nI", "replace": "Ætna. I"}
+{"find": "and\nVienna.", "replace": "and Vienna."}
+{"find": "my\nroom", "replace": "my room"}
+{"find": "King\ngloomily.", "replace": "King gloomily."}

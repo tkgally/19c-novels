@@ -1,0 +1,99 @@
+{
+ "id": "framleigh-hall-wedgwood",
+ "version": 1,
+ "date": "2027-01-01",
+ "title": "Framleigh Hall: A Novel",
+ "subtitle": "",
+ "short_title": "Framleigh Hall",
+ "authors": [
+  {
+   "name": "Julia Wedgwood",
+   "sort": "Wedgwood, Julia",
+   "born": 1833,
+   "died": 1913
+  }
+ ],
+ "place": "London",
+ "publisher": "Hurst and Blackett, Publishers, Successors to Henry Colburn",
+ "year": 1858,
+ "volumes": 3,
+ "edition_statement": "First edition, in three volumes",
+ "setting": "England",
+ "period": "Early 19th century",
+ "subjects": [
+  "English country houses",
+  "family life",
+  "courtship",
+  "honour"
+ ],
+ "summary": "Placeholder summary — to be completed from the transcribed text before preflight.",
+ "source": {
+  "ia_identifier": "framleighhallnov01wedguoft",
+  "contributor": "Robarts - University of Toronto",
+  "hidden_leaves": [],
+  "items": [
+   {
+    "ia_identifier": "framleighhallnov01wedguoft",
+    "first_leaf": "p0001",
+    "hidden_leaves": [],
+    "label": "Volume I"
+   },
+   {
+    "ia_identifier": "framleighhallnov02wedguoft",
+    "first_leaf": "p1001",
+    "hidden_leaves": [],
+    "label": "Volume II"
+   },
+   {
+    "ia_identifier": "framleighhallnov03wedguoft",
+    "first_leaf": "p2001",
+    "hidden_leaves": [],
+    "label": "Volume III"
+   }
+  ]
+ },
+ "omitted_from_reading": "The title pages of Volumes II and III, the library bookplates and stamps, the publisher’s advertisements, and the printer’s colophon are in the JSON only or omitted.",
+ "notes_on_text": [
+  "Published anonymously; attributed to Julia Wedgwood (1833–1913).",
+  "Printed duplicate chapter numbers in the first edition are preserved as printed: Volume I has two chapters numbered XII (leaves p0175 and p0188), and Volume II has two chapters numbered VII (leaves p1122 and p1148)."
+ ],
+ "history": [
+  {
+   "version": 1,
+   "date": "2027-01-01",
+   "note": "First publication."
+  }
+ ],
+ "divisions": [
+  {
+   "at": "p0003",
+   "kind": "titlepage"
+  },
+  {
+   "at": "p1005",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume II)"
+  },
+  {
+   "at": "p2005",
+   "kind": "front",
+   "reading": false,
+   "title": "Title page (Volume III)"
+  }
+ ],
+ "parts": [
+  {
+   "before": "p0005",
+   "title": "Volume I"
+  },
+  {
+   "before": "p1007",
+   "title": "Volume II"
+  },
+  {
+   "before": "p2007",
+   "title": "Volume III"
+  }
+ ]
+}

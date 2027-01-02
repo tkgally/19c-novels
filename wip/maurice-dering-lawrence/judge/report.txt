@@ -1,0 +1,3 @@
+judge gemini-pro: 6 spots on 6 pages: {'verified': 5, 'draft': 1}
+p0031 #1 [draft, sure: high] draft '—<i>pas si béte</i>—who' | verified '—<i>pas si bête</i>—who' | judge reads '—<i>pas si béte</i>—who'
+p0155 #1 [verified, sure: medium] draft 'brief <i>tête-à-tête</i' | verified 'brief <i>téte-à-tête</i' | judge reads 'brief <i>téte-à-tête</i'
