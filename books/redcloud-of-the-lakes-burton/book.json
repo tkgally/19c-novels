@@ -1,0 +1,64 @@
+{
+  "id": "redcloud-of-the-lakes-burton",
+  "version": 1,
+  "date": "2027-01-02",
+  "title": "Redcloud of the Lakes",
+  "subtitle": "A Novel",
+  "short_title": "Redcloud of the Lakes",
+  "authors": [
+    {
+      "name": "Frederick R. Burton",
+      "sort": "Burton, Frederick R.",
+      "born": 1861,
+      "died": 1909
+    }
+  ],
+  "place": "New York",
+  "publisher": "G. W. Dillingham Company",
+  "year": 1909,
+  "volumes": 1,
+  "setting": "Great Lakes (Lake Huron and Lake Superior region)",
+  "period": "Late nineteenth and early twentieth centuries",
+  "subjects": [
+    "Ojibway",
+    "Great Lakes",
+    "Indigenous peoples",
+    "family",
+    "assimilation"
+  ],
+  "summary": "Frederick R. Burton’s novel follows three generations of an Ojibway family around the Great Lakes from the youth of Megissun through the life of his grandson Redcloud. Shaped by Megissun’s early vision of change, the family navigates the coming of fur traders, missionaries, schools, and white settlers across the reservation and nearby towns. Through Redcloud’s boyhood, his marriage to Tsigaysha, his friendship with the artist Alfred Lawrence, and the education of his children, the story traces the pressures and choices facing Ojibway communities at the turn of the twentieth century.",
+  "source": {
+    "ia_identifier": "redcloudoflakesn00burt",
+    "contributor": "Internet Archive",
+    "hidden_leaves": [0, 7, 8, 401]
+  },
+  "omitted_from_reading": "The half-title, the printed table of contents, the list of illustrations, and the publisher’s advertisements are in the JSON only (except advertisements, which are omitted).",
+  "notes_on_text": [
+    "The physical book contains a frontispiece portrait of Redcloud (listed on the Illustrations page as facing the title page) which the Internet Archive scanner skipped between leaves 6 and 9; only the protective tissue guard (leaves 7–8, marked non-access) appears in the scan. The other four inserted plates by Elfrieda Burton (facing pages 61, 113, 186, and 203) are present and included.",
+    "Because of automated recitation-filter blocks during direct drafting, 349 pages (p0034–p0390 excluding the four plate leaves and their blank versos) were drafted using local Tesseract OCR corrected against the scans by Gemini Pro JSONL patches and then independently verified by Gemini Flash.",
+    "Six unmistakable printer’s errors are corrected in place with [[corr]] markup: “dsecend” (p. 15), “superflous” (p. 209), “ocasion” (p. 228), “vast-ry” (p. 243), “swetheart” (p. 304), and “hubsand” (p. 358). On p. 306 (p0322), the faded letters “ld,” in “held,” are supplied as [[supplied ld,]]. Original dialect and non-standard spellings (such as “shaps,” “wrily,” and Redcloud’s letter in Chapter XXXVI) are preserved as printed."
+  ],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-02",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0013",
+      "kind": "contents"
+    },
+    {
+      "at": "p0015",
+      "kind": "front",
+      "reading": false,
+      "title": "Illustrations"
+    }
+  ]
+}
