@@ -8776,9 +8776,11 @@
    "images": 940,
    "setting": "England",
    "period": "Late 19th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English three-volume novel by M. A. Bengough (London: R. Bentley, 1891). All three volumes present on IA as 360 ppi Harry Ransom Center / UT Austin Wolff Collection scans (WOLFF 384 v.1–3) with _jp2.zip (318 + 328 + 294 = 940 leaves; ends cleanly: 'it was her wedding-day. THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (13/124375 shared 8-word sequences) max vs in-london-town-jenner. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted web search. Open Library shows only 1891 R. Bentley; Hansebooks / British Library Historical Print Editions / Creative Media Partners 2018 are POD replicas.",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "the-price-she-paid-benedict",
