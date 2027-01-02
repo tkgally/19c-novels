@@ -4,7 +4,7 @@ IA: `fitzgeorgenovel01ster` (318 leaves), `fitzgeorgenovel02ster` (314 leaves), 
 Eligibility: re-checked 2027-01-02: English three-volume novel published anonymously (London: Effingham Wilson, Royal Exchange, 1832); attributed to John Sterling (1806–1844). Printed volume numbers verified on title pages (`p0009` = VOL. I., `p1009` = VOL. II., `p2009` = VOL. III.). `check_duplicate.py` PASS: 0 matches ≥ 10.0% across 446 published novels (highest: `cent-per-cent-jerrold` 0.01%, 4/44649 shared 8-word sequences).
 
 ## Status
-Stage reached: Phase 1 complete (IA fetched, prepared, all 23 contact sheets + full-size samples checked, cover extracted, 19 parts uploaded to Drive `1y2xjz_SOSK-9HFJEfHjA738-EeXpEctF`, 34 draft batches prepared) | Next step: Pro draft wave
+Stage reached: Pro draft complete (845/845; 842 direct + 3 fallback `p1087`, `p1088`, `p1091`), normalized, 34 Flash verify batches prepared | Next step: Flash second-pass verify wave
 
 ## Page map
 - **Volume I** (`fitzgeorgenovel01ster`, offset 0, `hidden_leaves`: `[0, 313, 314, 315, 316, 317]`):
@@ -36,6 +36,8 @@ Scan check: all 23 contact sheets and full-size samples (`p0001`, `p0009`, `p001
 ## Runs
 | Stage | Date | Model | Pages | Notes |
 |---|---|---|---|---|
+| Draft | 2027-01-02 | Pro | 842/845 | 34 batches; 3 pages hit recitation (`p1087`, `p1088`, `p1091`) |
+| Fallback | 2027-01-02 | Tesseract + Pro | 3 (`p1087`, `p1088`, `p1091`) | `OMP_THREAD_LIMIT=1` Tesseract + Pro JSONL corrections applied; `normalize.py` changed 630 files |
 
 ## Versions
 | Version | Date | Preflight stamp | Audit | Notes |
