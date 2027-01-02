@@ -9071,9 +9071,11 @@
    "images": 386,
    "setting": "New England",
    "period": "Early 20th century",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English single-volume novel by Ellen Olney Kirk (Boston and New York: Houghton, Mifflin and Company, 1903). Complete 500 ppi Boston Public Library scan on IA with _jp2.zip (386 leaves; ends cleanly 'the young moon was shining in the western sky.'). Not in data/queue.json (different novel from published marcia-kirk); check_duplicate.py PASS 0.11% (99/86196 shared 8-word sequences) max vs marcia-kirk across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only the 1903 edition (no post-1914 editions).",
-   "started": "2027-01-01"
+   "started": "2027-01-01",
+   "version": 1,
+   "published": "2027-01-01"
   },
   {
    "slug": "the-spirit-of-the-pines-morse",
