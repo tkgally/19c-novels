@@ -8979,8 +8979,9 @@
       "images": 1022,
       "setting": "England",
       "period": "Early 19th century",
-      "status": "queued",
-      "eligibility": "Checked 2027-01-01: English three-volume novel by Thomas William Gaspey (London: Longman, Hurst, Rees, Orme, and Brown, 1821). All three volumes present on IA as 500 ppi UIUC scans with _jp2.zip (344 + 314 + 364 = 1022 leaves; Vol. 3 ends cleanly 'THE END. Printed by A. and R. Spottiswoode'). Not in data/queue.json; check_duplicate.py PASS 0.01% (17/148265 shared 8-word sequences) max vs king-of-the-peak-bennet across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only 1821 plus POD replicas (Creative Media Partners 2018/2021, Gale NCCO Print Editions 2017)."
+      "status": "in progress",
+      "eligibility": "Checked 2027-01-01: English three-volume novel by Thomas William Gaspey (London: Longman, Hurst, Rees, Orme, and Brown, 1821). All three volumes present on IA as 500 ppi UIUC scans with _jp2.zip (344 + 314 + 364 = 1022 leaves; Vol. 3 ends cleanly 'THE END. Printed by A. and R. Spottiswoode'). Not in data/queue.json; check_duplicate.py PASS 0.01% (17/148265 shared 8-word sequences) max vs king-of-the-peak-bennet across 436 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, OBP, or quoted phrase web search. Open Library shows only 1821 plus POD replicas (Creative Media Partners 2018/2021, Gale NCCO Print Editions 2017).",
+      "started": "2027-01-02"
     },
     {
       "slug": "flirtation-bury",
