@@ -9199,9 +9199,11 @@
    "images": 894,
    "setting": "London and England",
    "period": "Regency",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English three-volume novel by John Sterling (London: Effingham Wilson, 1832). All three volumes present on IA as 500 ppi University of Illinois Urbana-Champaign scans with _jp2.zip (316 + 312 + 266 = 894 leaves; Vol. 3 ends cleanly '\"Vanity of vanities — all is vanity.\" THE END.'). Not in data/queue.json; check_duplicate.py PASS 0.01% (4/44649 shared 8-word sequences) max vs cent-per-cent-jerrold across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search. Open Library (/works/OL16749298W) lists only 1832 E. Wilson.",
-   "started": "2027-01-02"
+   "started": "2027-01-02",
+   "version": 1,
+   "published": "2027-01-02"
   },
   {
    "slug": "the-blue-ribbon-stephenson",
