@@ -1,0 +1,95 @@
+{
+  "id": "first-and-last-white",
+  "version": 1,
+  "date": "2027-01-02",
+  "title": "First and Last",
+  "subtitle": "A Novel",
+  "short_title": "First and Last",
+  "authors": [
+    {
+      "name": "F. Vernon White",
+      "sort": "White, F. Vernon"
+    }
+  ],
+  "place": "London",
+  "publisher": "Samuel Tinsley",
+  "year": 1873,
+  "volumes": 2,
+  "edition_statement": "First edition, in two volumes",
+  "setting": "England",
+  "period": "Victorian",
+  "subjects": [
+    "aristocracy",
+    "courtship",
+    "marriage",
+    "society"
+  ],
+  "summary": "A two-volume Victorian novel by F. Vernon White, published by Samuel Tinsley in 1873. Set in English fashionable society, it follows Hugh Childerton Hammersley, Baron Carnmore, and Edith Stewart from their early attachment and estrangement through later marriages, rivalries, and the consequences of past choices. Draft summary to be revised after reading the full text.",
+  "source": {
+    "ia_identifier": "firstlastnovel01whit",
+    "contributor": "University of Illinois Urbana-Champaign",
+    "hidden_leaves": [0, 313, 314, 315, 316, 317],
+    "items": [
+      {
+        "ia_identifier": "firstlastnovel01whit",
+        "first_leaf": "p0000",
+        "hidden_leaves": [0, 313, 314, 315, 316, 317],
+        "label": "Volume I"
+      },
+      {
+        "ia_identifier": "firstlastnovel02whit",
+        "first_leaf": "p1000",
+        "hidden_leaves": [0, 228, 229, 305, 306, 307, 308, 309],
+        "label": "Volume II"
+      }
+    ]
+  },
+  "omitted_from_reading": "The half-titles, the title page of Volume II, the printer’s imprints, the printed tables of contents, and the publisher’s advertisements are in the JSON only.",
+  "notes_on_text": [],
+  "history": [
+    {
+      "version": 1,
+      "date": "2027-01-02",
+      "note": "First publication."
+    }
+  ],
+  "divisions": [
+    {
+      "at": "p0007",
+      "kind": "front",
+      "reading": false,
+      "title": "Half-title (Volume I)"
+    },
+    {
+      "at": "p0009",
+      "kind": "titlepage"
+    },
+    {
+      "at": "p0010",
+      "kind": "front",
+      "reading": false,
+      "title": "Printer’s imprint (Volume I)"
+    },
+    {
+      "at": "p0011",
+      "kind": "contents",
+      "reading": false
+    },
+    {
+      "at": "p1007",
+      "kind": "front",
+      "reading": false,
+      "title": "Front matter (Volume II)"
+    }
+  ],
+  "parts": [
+    {
+      "before": "p0013",
+      "title": "Volume I"
+    },
+    {
+      "before": "p1013",
+      "title": "Volume II"
+    }
+  ]
+}

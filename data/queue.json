@@ -9329,8 +9329,9 @@
       "images": 622,
       "setting": "England",
       "period": "Victorian",
-      "status": "queued",
-      "eligibility": "Checked 2027-01-02: English two-volume novel by F. Vernon White (London: Samuel Tinsley, 1873). Both volumes present on IA as 400 ppi UIUC scans with _jp2.zip (316 + 306 = 622 leaves; Vol. 2 ends cleanly 'THE END. John Heywood, Excelsior Printing Works'). Not in data/queue.json (other White authors are distinct); check_duplicate.py PASS 0.0196% (16/81841 shared 8-word sequences) max vs sedgeborough-world-farebrother across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL15372183W, /works/OL15371379W) lists only 1873 Samuel Tinsley; Forgotten Books 2018 is a POD replica."
+      "status": "in progress",
+      "eligibility": "Checked 2027-01-02: English two-volume novel by F. Vernon White (London: Samuel Tinsley, 1873). Both volumes present on IA as 400 ppi UIUC scans with _jp2.zip (316 + 306 = 622 leaves; Vol. 2 ends cleanly 'THE END. John Heywood, Excelsior Printing Works'). Not in data/queue.json (other White authors are distinct); check_duplicate.py PASS 0.0196% (16/81841 shared 8-word sequences) max vs sedgeborough-world-farebrother across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL15372183W, /works/OL15371379W) lists only 1873 Samuel Tinsley; Forgotten Books 2018 is a POD replica.",
+      "started": "2027-01-02"
     },
     {
       "slug": "a-very-old-question-pemberton",
