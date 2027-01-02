@@ -4,7 +4,7 @@ IA: `breakingpoint00pattiala` (University of California Libraries; 426 leaves; n
 Eligibility: re-checked 2027-01-02: `check_duplicate.py` PASS — 0 matches ≥ 10.0% across 446 published novels (highest: `larger-faith-coulter`: 0.01%, 9/64500 shared 8-word sequences).
 
 ## Status
-Stage reached: Phase 1 (fetched, prepped, contact sheets checked, Drive upload & draft prep next) | Next step: Pro draft wave
+Stage reached: Draft phase complete (27 direct Pro + 388 Tesseract + Pro JSONL fallback = 415/415) | Next step: Flash second-pass verify wave (17 batches)
 
 ## Page map
 - `p0001`: front cover (green ribbed cloth, gold-stamped title & author; cropped as `images/cover.jpg`)
