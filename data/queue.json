@@ -9267,6 +9267,162 @@
       "status": "in progress",
       "eligibility": "Checked 2027-01-01: English novel by Fred Lewis Pattee (Boston: Small, Maynard & Company, 1912). Complete University of California Libraries scan (400 ppi) with _jp2.zip (426 leaves; ends cleanly 'shuts out the world of the flesh forever. THE END' before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.01% (9/64500 shared 8-word sequences) max vs larger-faith-coulter across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search; Online Books Page links only to HathiTrust page images. Open Library (/works/OL3674764W) lists only 1912 Small, Maynard & Co.",
       "started": "2027-01-02"
+    },
+    {
+      "slug": "talbot-hall-carter",
+      "title": "Talbot Hall: A Novel",
+      "author": "Robert S. Carter",
+      "year": 1855,
+      "volumes": 3,
+      "ia": "talbothallnovel01cart",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "talbothallnovel01cart"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "talbothallnovel02cart"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "talbothallnovel03cart"
+        }
+      ],
+      "images": 1134,
+      "setting": "Ireland",
+      "period": "Mid-Victorian",
+      "status": "queued",
+      "eligibility": "Checked 2027-01-02: English three-volume novel by Robert S. Carter (London: Thomas Cautley Newby, 1855). All three volumes present on IA as 500 ppi UIUC scans with _jp2.zip (378 + 334 + 422 = 1134 leaves; Vol. 3 ends cleanly 'THE END. T. C. Newby, Printer'). Not in data/queue.json; check_duplicate.py PASS 0.0150% (8/53379 shared 8-word sequences) max vs out-of-the-foam-cooke across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL6796782W) lists only 1855 T. C. Newby."
+    },
+    {
+      "slug": "first-and-last-white",
+      "title": "First and Last: A Novel",
+      "author": "F. Vernon White",
+      "year": 1873,
+      "volumes": 2,
+      "ia": "firstlastnovel01whit",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "firstlastnovel01whit"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "firstlastnovel02whit"
+        }
+      ],
+      "images": 622,
+      "setting": "England",
+      "period": "Victorian",
+      "status": "queued",
+      "eligibility": "Checked 2027-01-02: English two-volume novel by F. Vernon White (London: Samuel Tinsley, 1873). Both volumes present on IA as 400 ppi UIUC scans with _jp2.zip (316 + 306 = 622 leaves; Vol. 2 ends cleanly 'THE END. John Heywood, Excelsior Printing Works'). Not in data/queue.json (other White authors are distinct); check_duplicate.py PASS 0.0196% (16/81841 shared 8-word sequences) max vs sedgeborough-world-farebrother across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL15372183W, /works/OL15371379W) lists only 1873 Samuel Tinsley; Forgotten Books 2018 is a POD replica."
+    },
+    {
+      "slug": "a-very-old-question-pemberton",
+      "title": "A Very Old Question: A Novel",
+      "author": "T. Edgar Pemberton",
+      "year": 1877,
+      "volumes": 3,
+      "ia": "veryoldquestionn01pemb",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "veryoldquestionn01pemb"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "veryoldquestionn02pemb"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "veryoldquestionn03pemb"
+        }
+      ],
+      "images": 878,
+      "setting": "England",
+      "period": "Victorian",
+      "status": "queued",
+      "eligibility": "Checked 2027-01-02: English three-volume novel by T. Edgar Pemberton (London: Tinsley, 1877). All three volumes present on IA as 500 ppi UIUC scans with _jp2.zip (286 + 292 + 300 = 878 leaves; Vol. 1 ends 'END OF VOL. I.', Vol. 2 ends 'END OF VOL. II.', Vol. 3 continues to publisher ads at back — verify exact end leaf during Phase 1). Not in data/queue.json (Max Pemberton is his brother, a distinct author); check_duplicate.py PASS 0.0183% (15/81841 shared 8-word sequences) max vs sedgeborough-world-farebrother across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource (DNB bio only), Faded Page, or web search. Open Library (/works/OL16787254W) lists only 1877 Tinsley; Nabu Press 2010 is a POD replica."
+    },
+    {
+      "slug": "round-about-rio-carpenter",
+      "title": "Round about Rio",
+      "author": "Frank D. Y. Carpenter",
+      "year": 1884,
+      "volumes": 1,
+      "ia": "roundaboutrionov00carprich",
+      "images": 432,
+      "setting": "Rio de Janeiro, Brazil",
+      "period": "Late 19th century",
+      "status": "queued",
+      "eligibility": "Checked 2027-01-02: English novel by Frank D. Y. Carpenter (Chicago: Jansen, McClurg & Company, 1884; copyright 1883). Complete 500 ppi University of California Libraries scan with _jp2.zip (432 leaves; ends cleanly 'fall into the discipline that was awaiting him.' before library slip). Not in data/queue.json (Edmund J. Carpenter is distinct); check_duplicate.py PASS 0.0076% (8/105537 shared 8-word sequences) max vs tremaine-ward across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL7894823W, /works/OL22315647W) lists only 1884 Jansen, McClurg."
+    },
+    {
+      "slug": "diana-wentworth-fothergill",
+      "title": "Diana Wentworth: A Novel",
+      "author": "Caroline Fothergill",
+      "year": 1889,
+      "volumes": 3,
+      "ia": "dianawentworthno01foth",
+      "ia_items": [
+        {
+          "label": "vol. 1",
+          "ia_identifier": "dianawentworthno01foth"
+        },
+        {
+          "label": "vol. 2",
+          "ia_identifier": "dianawentworthno02foth"
+        },
+        {
+          "label": "vol. 3",
+          "ia_identifier": "dianawentworthno03foth"
+        }
+      ],
+      "images": 910,
+      "setting": "England",
+      "period": "Late 19th century",
+      "status": "queued",
+      "eligibility": "Checked 2027-01-02: English three-volume novel by Caroline Fothergill (Edinburgh: William Blackwood and Sons, 1889). All three volumes present on IA as 500 ppi UIUC scans with _jp2.zip (302 + 290 + 318 = 910 leaves; Vol. 2 ends 'END OF THE SECOND VOLUME.', Vol. 3 ends cleanly 'THE END. PRINTED BY WILLIAM BLACKWOOD AND SONS.'). Not in data/queue.json; check_duplicate.py PASS 0.0157% (13/82754 shared 8-word sequences) max vs in-shallow-waters-armitt across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Faded Page, or web search (Wikisource API returned 429). Open Library (/works/OL14778694W) lists 1889 W. Blackwood plus Creative Media Partners 2023 POD; Hansebooks 2017, Legare Street Press 2023, British Library Historical Print Editions, and Forgotten Books are all POD replicas."
+    },
+    {
+      "slug": "ballantyne-campbell",
+      "title": "Ballantyne: A Novel",
+      "author": "Helen Campbell",
+      "year": 1901,
+      "volumes": 1,
+      "ia": "ballantyneanovel00camprich",
+      "images": 384,
+      "setting": "United States and England",
+      "period": "Early 20th century",
+      "status": "queued",
+      "eligibility": "Checked 2027-01-02: English novel by Helen Campbell (Boston: Little, Brown and Company, 1901). Complete 500 ppi University of California Libraries scan with _jp2.zip (384 leaves; publisher ads at back after text end — verify exact end leaf during Phase 1). Not in data/queue.json (other Campbell authors are distinct); check_duplicate.py PASS 0.0049% (3/61392 shared 8-word sequences) max vs inlander-robertson across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Faded Page, or web search (Wikisource API returned 429); Online Books Page links only to HathiTrust page images. Open Library (/works/OL4764522W) lists only 1901 Little, Brown and Co. (/works/OL161807W is Kessinger Publishing 2007 POD replica)."
+    },
+    {
+      "slug": "gray-mist-cunliffe-owen",
+      "title": "Gray Mist: A Novel",
+      "author": "Marguerite Cunliffe-Owen",
+      "year": 1906,
+      "volumes": 1,
+      "ia": "graymistnovelbya00cunluoft",
+      "images": 314,
+      "setting": "Brittany, France",
+      "period": "Early 20th century",
+      "status": "queued",
+      "eligibility": "Checked 2027-01-02: English novel by Marguerite Cunliffe-Owen (New York and London: Harper & Brothers, 1906). Complete 400 ppi Robarts - University of Toronto scan with _jp2.zip (314 leaves; ends cleanly 'fold its pitying wings mercifully around him. THE END'). Not in data/queue.json; check_duplicate.py PASS 0.0061% (3/48996 shared 8-word sequences) max vs prophets-landing-dix across 446 published novels. No hits in PG pg_catalog.csv, Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL6099882W) lists only 1906 Harper; Leopold Classic Library 2016 is an archival facsimile POD replica."
+    },
+    {
+      "slug": "unquenched-fire-gerstenberg",
+      "title": "Unquenched Fire: A Novel",
+      "author": "Alice Gerstenberg",
+      "year": 1912,
+      "volumes": 1,
+      "ia": "unquenchedfireno00gersiala",
+      "images": 440,
+      "setting": "Chicago and New York",
+      "period": "Early 20th century",
+      "status": "queued",
+      "eligibility": "Checked 2027-01-02: English novel by Alice Gerstenberg (Boston: Small, Maynard and Company, 1912). Complete 400 ppi University of California Libraries scan with _jp2.zip (440 leaves; ends cleanly 'Gaston had made her a star.'). Not in data/queue.json; check_duplicate.py PASS 0.0062% (2/32168 shared 8-word sequences) max vs bread-and-wine-king across 446 published novels. No hits in PG pg_catalog.csv (only her Alice in Wonderland dramatization #35688), Standard Ebooks, Wikisource, Faded Page, or web search. Open Library (/works/OL4377830W) lists only 1912 Small, Maynard and Company; Kessinger Publishing is a POD replica."
     }
   ],
   "rejected": [
@@ -11138,6 +11294,27 @@
       "year": 1881,
       "ia": "hoganmpnovel00laffuoft",
       "why": "Rule 4 (checked 2027-01-01): modern scholarly reprint published by Garland Pub., 1979 (Open Library /works/OL6552106W)."
+    },
+    {
+      "title": "An Isle of Surrey: A Novel",
+      "author": "Richard Dowling",
+      "year": 1889,
+      "ia": "isleofsurreynove01dowl",
+      "why": "Rule 3 (checked 2027-01-02): free digital reading edition available on Project Gutenberg (#42756)."
+    },
+    {
+      "title": "The Land of Frozen Suns: A Novel",
+      "author": "Bertrand W. Sinclair",
+      "year": 1910,
+      "ia": "landoffrozensuns00sincuoft",
+      "why": "Rule 3 (checked 2027-01-02): free digital reading edition available on Project Gutenberg (#35031)."
+    },
+    {
+      "title": "The Cryptogram: A Novel",
+      "author": "James De Mille",
+      "year": 1871,
+      "ia": "cryptogramnovel00demi",
+      "why": "Rule 3 (checked 2027-01-02): free digital reading edition available on Project Gutenberg (#28435)."
     }
   ]
 }
