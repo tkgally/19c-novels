@@ -9213,9 +9213,11 @@
    "images": 646,
    "setting": "England",
    "period": "Victorian",
-   "status": "in progress",
+   "status": "published",
    "eligibility": "Checked 2027-01-01: English novel by Eliza Tabor Stephenson (New York: Harper & Brothers, 1874; published anonymously as by the author of 'St. Olave's'). Complete single-volume Robarts - University of Toronto scan (400 ppi) with _jp2.zip (646 leaves; ends cleanly 'what you told me that night at Oban.'). Author has Dimplethorpe (1880) published; this title is distinct and check_duplicate.py PASS 0.03% (23/91196 shared 8-word sequences) max vs road-of-living-men-comfort across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search. Open Library (/works/OL8752423W) lists only 1874 Harper; web search shows only Hansebooks 2017 POD replica.",
-   "started": "2027-01-02"
+   "started": "2027-01-02",
+   "version": 1,
+   "published": "2027-01-02"
   },
   {
    "slug": "four-crotchets-to-a-bar-venn",
