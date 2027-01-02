@@ -9251,8 +9251,9 @@
       "images": 402,
       "setting": "Great Lakes",
       "period": "Early 20th century",
-      "status": "queued",
-      "eligibility": "Checked 2027-01-01: English novel by Frederick R. Burton (New York: G. W. Dillingham Company, 1909). Complete Internet Archive scan (350 ppi) with _jp2.zip (402 leaves; ends cleanly 'the vision of my grandfather has been fulfilled. THE END.' before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.01% (2/31220 shared 8-word sequences) max vs wonderful-wheel-earle across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search (centurypast.org lists metadata only). Open Library (/works/OL5010589W) lists only 1909 G. W. Dillingham."
+      "status": "in progress",
+      "eligibility": "Checked 2027-01-01: English novel by Frederick R. Burton (New York: G. W. Dillingham Company, 1909). Complete Internet Archive scan (350 ppi) with _jp2.zip (402 leaves; ends cleanly 'the vision of my grandfather has been fulfilled. THE END.' before publisher ads). Not in data/queue.json; check_duplicate.py PASS 0.01% (2/31220 shared 8-word sequences) max vs wonderful-wheel-earle across 441 published novels. No hits in PG/Standard Ebooks/Faded Page/Wikisource/quoted phrase web search (centurypast.org lists metadata only). Open Library (/works/OL5010589W) lists only 1909 G. W. Dillingham.",
+      "started": "2027-01-02"
     },
     {
       "slug": "the-breaking-point-pattee",
